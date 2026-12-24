@@ -9,6 +9,7 @@ Checks:
   * physical checks exist for every registered asset
   * no email address or phone number in any published file
   * required public labels are present in index.html
+  * no superseded spec lines in published copy (see CORRECTIONS.md)
 Exit code 0 = all checks passed.
 """
 import json
@@ -24,6 +25,9 @@ PLACEHOLDER = re.compile(r"\b(TBD|TODO|placeholder|lorem ipsum|example\.com|xxx)
 EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 PHONE = re.compile(r"(?:\+\d{1,3}[\s.-]?)?(?:\(\d{2,4}\)[\s.-]?)?\d{3}[\s.-]\d{3}[\s.-]\d{4}\b")
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+# superseded spec lines that must not appear in published copy (see CORRECTIONS.md)
+FORBIDDEN = ["no public short book", "market-neutral", "roughly 29 to 35", "29 to 35 stocks", "IADP", "never be short and no leverage"]
 
 errors, warnings, passed = [], [], []
 
@@ -149,7 +153,17 @@ def main():
     new = [r for r in rows if r["date"] > ev["last_review_date"]]
     ok(f"'what changed' window: {len(new)} rows newer than {ev['last_review_date']}")
 
-    pub = [ROOT / "index.html", ROOT / "app.js", ROOT / "styles.css", ROOT / "README.md"] + sorted((ROOT / "data").glob("*.json"))
+    # superseded spec lines must not appear in published copy (see CORRECTIONS.md)
+    for p in [ROOT / "README.md", ROOT / "CORRECTIONS.md", ROOT / "index.html", ROOT / "app.js"]:
+        if not p.exists():
+            continue
+        low = p.read_text(encoding="utf-8").lower()
+        for phrase in FORBIDDEN:
+            if phrase.lower() in low:
+                err(f"superseded spec phrase '{phrase}' found in {p.name}")
+    ok("published copy scanned for superseded spec lines")
+
+    pub = [ROOT / "index.html", ROOT / "app.js", ROOT / "styles.css", ROOT / "README.md", ROOT / "CORRECTIONS.md"] + sorted((ROOT / "data").glob("*.json"))
     for p in pub:
         if not p.exists():
             continue
