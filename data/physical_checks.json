@@ -1,0 +1,366 @@
+{
+  "as_of": "2026-12-24T19:39:06Z",
+  "method": "Geocode the published address (Nominatim) where coordinates are not already verified, then query Earth Search STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last 90 days. Records availability only. No change detection was run and no physical change is claimed.",
+  "assets": {
+    "nittetsu-torigatayama": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "nittetsu-arqueros": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "nippon-soda-takaoka": {
+      "status": "checked",
+      "lat": 36.7659,
+      "lon": 137.0169,
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-25",
+        "window_end": "2026-12-24",
+        "scenes_in_window": 23,
+        "scenes_under_30pct_cloud": 8,
+        "latest_scene": {
+          "id": "S2A_53SPA_20261222_0_L2A",
+          "datetime": "2026-12-22T01:47:11.325000Z",
+          "cloud_cover": 43.006572,
+          "platform": "sentinel-2a"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2C_53SPA_20261011_0_L2A",
+          "datetime": "2026-10-11T01:47:13.987000Z",
+          "cloud_cover": 0.404481,
+          "platform": "sentinel-2c"
+        }
+      }
+    },
+    "yamamura-harima": {
+      "status": "checked",
+      "geocoded": {
+        "lat": 34.7152522,
+        "lon": 134.8678549,
+        "matched": "播磨町, 加古郡, 兵庫県, 日本",
+        "source": "OpenStreetMap Nominatim (ODbL)"
+      },
+      "lat": 34.7152522,
+      "lon": 134.8678549,
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-25",
+        "window_end": "2026-12-24",
+        "scenes_in_window": 23,
+        "scenes_under_30pct_cloud": 5,
+        "latest_scene": {
+          "id": "S2C_53SMU_20261223_0_L2A",
+          "datetime": "2026-12-23T01:57:45.330000Z",
+          "cloud_cover": 99.999219,
+          "platform": "sentinel-2c"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2B_53SMU_20261009_0_L2A",
+          "datetime": "2026-10-09T01:57:43.878000Z",
+          "cloud_cover": 0.537029,
+          "platform": "sentinel-2b"
+        }
+      }
+    },
+    "toho-onahama": {
+      "status": "checked",
+      "geocoded": {
+        "lat": 36.947989,
+        "lon": 140.7854278,
+        "matched": "いわき小名浜IC, 小名浜道路, 高倉町, いわき市, 福島県, 974-8241, 日本",
+        "source": "OpenStreetMap Nominatim (ODbL)"
+      },
+      "lat": 36.947989,
+      "lon": 140.7854278,
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-25",
+        "window_end": "2026-12-24",
+        "scenes_in_window": 46,
+        "scenes_under_30pct_cloud": 19,
+        "latest_scene": {
+          "id": "S2C_54SVF_20261224_0_L2A",
+          "datetime": "2026-12-24T01:27:08.333000Z",
+          "cloud_cover": 1.640826,
+          "platform": "sentinel-2c"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2C_54SVF_20261127_0_L2A",
+          "datetime": "2026-11-27T01:37:03.388000Z",
+          "cloud_cover": 0.001772,
+          "platform": "sentinel-2c"
+        }
+      }
+    },
+    "youngpoong-seokpo": {
+      "status": "checked",
+      "lat": 37.0432031,
+      "lon": 129.0580563,
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-25",
+        "window_end": "2026-12-24",
+        "scenes_in_window": 92,
+        "scenes_under_30pct_cloud": 49,
+        "latest_scene": {
+          "id": "S2B_52SDF_20261224_0_L2A",
+          "datetime": "2026-12-24T02:17:28.817000Z",
+          "cloud_cover": 98.781538,
+          "platform": "sentinel-2b"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2C_52SDG_20261010_0_L2A",
+          "datetime": "2026-10-10T02:17:13.938000Z",
+          "cloud_cover": 0.006054,
+          "platform": "sentinel-2c"
+        }
+      }
+    },
+    "taekwang-ulsan": {
+      "status": "checked",
+      "geocoded": {
+        "lat": 35.515582,
+        "lon": 129.3404634,
+        "matched": "산업로, 야음동, 야음장생포동, 남구, 울산광역시, 44766, 대한민국",
+        "source": "OpenStreetMap Nominatim (ODbL)"
+      },
+      "lat": 35.515582,
+      "lon": 129.3404634,
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-25",
+        "window_end": "2026-12-24",
+        "scenes_in_window": 23,
+        "scenes_under_30pct_cloud": 14,
+        "latest_scene": {
+          "id": "S2B_52SEE_20261224_0_L2A",
+          "datetime": "2026-12-24T02:17:39.812000Z",
+          "cloud_cover": 87.457454,
+          "platform": "sentinel-2b"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2B_52SEE_20261015_0_L2A",
+          "datetime": "2026-10-15T02:17:36.561000Z",
+          "cloud_cover": 0.017077,
+          "platform": "sentinel-2b"
+        }
+      }
+    },
+    "dongkuk-dangjin": {
+      "status": "checked",
+      "geocoded": {
+        "lat": 36.91614,
+        "lon": 126.73652,
+        "matched": "송악읍, 당진시, 충청남도, 31746, 대한민국",
+        "source": "OpenStreetMap Nominatim (ODbL)"
+      },
+      "lat": 36.91614,
+      "lon": 126.73652,
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-25",
+        "window_end": "2026-12-24",
+        "scenes_in_window": 23,
+        "scenes_under_30pct_cloud": 7,
+        "latest_scene": {
+          "id": "S2C_52SBF_20261222_0_L2A",
+          "datetime": "2026-12-22T02:27:28.657000Z",
+          "cloud_cover": 98.264819,
+          "platform": "sentinel-2c"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2B_52SBF_20261008_0_L2A",
+          "datetime": "2026-10-08T02:27:30.179000Z",
+          "cloud_cover": 0.047405,
+          "platform": "sentinel-2b"
+        }
+      }
+    },
+    "salzgitter-flachstahl": {
+      "status": "checked",
+      "lat": 52.161794,
+      "lon": 10.409371,
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-25",
+        "window_end": "2026-12-24",
+        "scenes_in_window": 54,
+        "scenes_under_30pct_cloud": 10,
+        "latest_scene": {
+          "id": "S2B_32UNC_20261224_0_L2A",
+          "datetime": "2026-12-24T10:36:32.011000Z",
+          "cloud_cover": 69.961047,
+          "platform": "sentinel-2b"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2B_32UNC_20260925_0_L2A",
+          "datetime": "2026-09-25T10:36:29.573000Z",
+          "cloud_cover": 0.010017,
+          "platform": "sentinel-2b"
+        }
+      }
+    },
+    "bekaert-zwevegem": {
+      "status": "checked",
+      "geocoded": {
+        "lat": 50.8149082,
+        "lon": 3.3396114,
+        "matched": "2, Bekaertstraat, Zwevegem, Kortrijk, West-Vlaanderen, Vlaanderen, 8550, België / Belgique / Belgien",
+        "source": "OpenStreetMap Nominatim (ODbL)"
+      },
+      "lat": 50.8149082,
+      "lon": 3.3396114,
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-25",
+        "window_end": "2026-12-24",
+        "scenes_in_window": 52,
+        "scenes_under_30pct_cloud": 9,
+        "latest_scene": {
+          "id": "S2B_31UES_20261223_0_L2A",
+          "datetime": "2026-12-23T11:06:53.749000Z",
+          "cloud_cover": 94.369662,
+          "platform": "sentinel-2b"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2B_31UES_20261004_0_L2A",
+          "datetime": "2026-10-04T11:06:51.611000Z",
+          "cloud_cover": 0.009075,
+          "platform": "sentinel-2b"
+        }
+      }
+    },
+    "heidelberg-wiesloch": {
+      "status": "checked",
+      "geocoded": {
+        "lat": 49.2920226,
+        "lon": 8.6602803,
+        "matched": "Gutenbergring, Wiesloch, Frauenweiler, Walldorf, VVG der Stadt Wiesloch, Rhein-Neckar-Kreis, Baden-Württemberg, 69168, Deutschland",
+        "source": "OpenStreetMap Nominatim (ODbL)"
+      },
+      "lat": 49.2920226,
+      "lon": 8.6602803,
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-25",
+        "window_end": "2026-12-24",
+        "scenes_in_window": 51,
+        "scenes_under_30pct_cloud": 14,
+        "latest_scene": {
+          "id": "S2B_32UMV_20261224_0_L2A",
+          "datetime": "2026-12-24T10:37:19.215000Z",
+          "cloud_cover": 100,
+          "platform": "sentinel-2b"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2B_32UMV_20261114_0_L2A",
+          "datetime": "2026-11-14T10:37:17.766000Z",
+          "cloud_cover": 0.019708,
+          "platform": "sentinel-2b"
+        }
+      }
+    },
+    "wackerneuson-reichertshofen": {
+      "status": "checked",
+      "geocoded": {
+        "lat": 48.6518202,
+        "lon": 11.4779145,
+        "matched": "Wacker Neuson, 6, Wackerstraße, Gotteshofen, Agelsberg, Reichertshofen, Landkreis Pfaffenhofen an der Ilm, Bayern, 85084, Deutschland",
+        "source": "OpenStreetMap Nominatim (ODbL)"
+      },
+      "lat": 48.6518202,
+      "lon": 11.4779145,
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-25",
+        "window_end": "2026-12-24",
+        "scenes_in_window": 100,
+        "scenes_under_30pct_cloud": 22,
+        "latest_scene": {
+          "id": "S2C_32UPU_20261223_0_L2A",
+          "datetime": "2026-12-23T10:17:31.039000Z",
+          "cloud_cover": 99.995577,
+          "platform": "sentinel-2c"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2A_32UPU_20261006_0_L2A",
+          "datetime": "2026-10-06T10:17:42.903000Z",
+          "cloud_cover": 0.005307,
+          "platform": "sentinel-2a"
+        }
+      }
+    },
+    "ponsse-vierema": {
+      "status": "checked",
+      "lat": 63.7483,
+      "lon": 27.0085,
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-25",
+        "window_end": "2026-12-24",
+        "scenes_in_window": 100,
+        "scenes_under_30pct_cloud": 12,
+        "latest_scene": {
+          "id": "S2A_35VML_20261126_0_L2A",
+          "datetime": "2026-11-26T09:42:58.376000Z",
+          "cloud_cover": 0.61655,
+          "platform": "sentinel-2a"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2A_35VML_20261106_0_L2A",
+          "datetime": "2026-11-06T09:42:59.232000Z",
+          "cloud_cover": 0.113838,
+          "platform": "sentinel-2a"
+        }
+      }
+    },
+    "bulten-hallstahammar": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "danieli-buttrio": {
+      "status": "checked",
+      "geocoded": {
+        "lat": 46.0046039,
+        "lon": 13.338555,
+        "matched": "41, Via Nazionale, Danieli & C. Officine Meccaniche S.p.A., Caminetto, Buttrio, Udine, Friuli-Venezia Giulia, 33042, Italia",
+        "source": "OpenStreetMap Nominatim (ODbL)"
+      },
+      "lat": 46.0046039,
+      "lon": 13.338555,
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-25",
+        "window_end": "2026-12-24",
+        "scenes_in_window": 100,
+        "scenes_under_30pct_cloud": 37,
+        "latest_scene": {
+          "id": "S2C_33TUL_20261223_0_L2A",
+          "datetime": "2026-12-23T10:18:07.702000Z",
+          "cloud_cover": 55.100209,
+          "platform": "sentinel-2c"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2C_33TUL_20261031_0_L2A",
+          "datetime": "2026-10-31T10:08:07.614000Z",
+          "cloud_cover": 0.00586,
+          "platform": "sentinel-2c"
+        }
+      }
+    }
+  }
+}
