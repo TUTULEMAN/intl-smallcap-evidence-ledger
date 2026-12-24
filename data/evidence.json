@@ -8,12 +8,15 @@
       "company_id": "nittetsu-mining",
       "event_type": "Buyback resolution and cancellation",
       "category": "Ownership and alignment",
-      "decisions": ["Enter", "Add"],
+      "decisions": [
+        "Enter",
+        "Add"
+      ],
       "date": "2026-02-27",
       "date_as_of": "Board resolution and announcement date",
       "title_original": "自己株式取得に係る事項の決定及び自己株式の消却に関するお知らせ",
       "summary_en": "Board resolved to buy back up to 5,000,000 common shares for up to JPY 10,000 million from 2026-04-01 to 2027-01-29 by market purchase on the TSE, and to cancel all acquired shares on 2027-03-31.",
-      "magnitude_text": "Up to 5,000,000 shares = 6.3% of issued shares excluding treasury (stated in filing). Buyback cap is 5.1% of market cap (derived: JPY 10.0bn / JPY 196.7bn at 2026-12-24).",
+      "magnitude_text": "Up to 5,000,000 shares = 6.3% of issued shares excluding treasury (stated in filing). Buyback cap JPY 10.0bn (stated in filing).",
       "magnitude_pct": 6.3,
       "magnitude_basis": "issued shares excluding treasury",
       "magnitude_derived": false,
@@ -29,7 +32,9 @@
       "company_id": "nittetsu-mining",
       "event_type": "Buyback execution progress",
       "category": "Ownership and alignment",
-      "decisions": ["Add"],
+      "decisions": [
+        "Add"
+      ],
       "date": "2026-09-02",
       "date_as_of": "Monthly status report date",
       "title_original": "自己株式の取得状況に関するお知らせ",
@@ -50,15 +55,18 @@
       "company_id": "nippon-soda",
       "event_type": "Buyback resolution",
       "category": "Ownership and alignment",
-      "decisions": ["Enter", "Add"],
+      "decisions": [
+        "Enter",
+        "Add"
+      ],
       "date": "2026-11-12",
       "date_as_of": "Board resolution and announcement date",
       "title_original": "自己株式取得に係る事項の決定に関するお知らせ",
       "summary_en": "Board resolved to buy back up to 700,000 shares for up to JPY 2,000,000,000 from 2026-11-13 to 2027-02-28 by market purchase.",
-      "magnitude_text": "Up to 700,000 shares = 1.27% of 55,294,534 issued shares (derived). Cap is 0.90% of market cap of JPY 221.7bn at 2026-12-23 (derived, third-party market cap).",
-      "magnitude_pct": 1.27,
-      "magnitude_basis": "issued shares",
-      "magnitude_derived": true,
+      "magnitude_text": "Up to 700,000 shares = 1.30% of 53,820,840 issued shares excluding treasury at 2026-09-30 (stated in filing). Buyback cap JPY 2.0bn (stated). Treasury shares 1,473,694 (stated).",
+      "magnitude_pct": 1.3,
+      "magnitude_basis": "issued shares excluding treasury (stated in filing)",
+      "magnitude_derived": false,
       "materiality": "medium",
       "confidence": "High",
       "confidence_note": "Direct TDnet filing PDF, fetched and checked.",
@@ -71,7 +79,9 @@
       "company_id": "nippon-soda",
       "event_type": "Buyback execution status report",
       "category": "Ownership and alignment",
-      "decisions": ["Add"],
+      "decisions": [
+        "Add"
+      ],
       "date": "2026-12-11",
       "date_as_of": "EDINET status report filing date (period 2026-11-13 to 2026-11-30)",
       "title_original": "自己株券買付状況報告書",
@@ -92,7 +102,10 @@
       "company_id": "nippon-soda",
       "event_type": "Forecast and dividend raise",
       "category": "Guidance credibility",
-      "decisions": ["Enter", "Hold"],
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
       "date": "2026-11-12",
       "date_as_of": "Announcement date",
       "title_original": "2027年3月期第2四半期（中間期）連結業績予想値と実績値との差異および通期連結業績予想値の修正ならびに剰余金の配当（中間配当）および期末配当予想の修正（増配）に関するお知らせ",
@@ -113,7 +126,9 @@
       "company_id": "nippon-soda",
       "event_type": "Plant accident notice",
       "category": "Governance and safety",
-      "decisions": ["Hold"],
+      "decisions": [
+        "Hold"
+      ],
       "date": "2026-11-30",
       "date_as_of": "Announcement date (accident on 2026-11-30 around 10:00)",
       "title_original": "高岡工場における事故の発生について",
@@ -134,7 +149,9 @@
       "company_id": "nihon-yamamura-glass",
       "event_type": "Large-holding change report No. 10",
       "category": "Governance and minority",
-      "decisions": ["Exit"],
+      "decisions": [
+        "Exit"
+      ],
       "date": "2026-03-10",
       "date_as_of": "EDINET filing date (report obligation date 2026-03-03)",
       "title_original": "変更報告書No.10（株式会社MI2・村上貴輝）",
@@ -155,7 +172,9 @@
       "company_id": "nihon-yamamura-glass",
       "event_type": "Large-holding change report No. 11: stake falls below 5%",
       "category": "Governance and minority",
-      "decisions": ["Exit"],
+      "decisions": [
+        "Exit"
+      ],
       "date": "2026-05-01",
       "date_as_of": "EDINET filing date (report obligation date 2026-04-23)",
       "title_original": "変更報告書No.11（株式会社MI2・村上貴輝）",
@@ -176,15 +195,18 @@
       "company_id": "nihon-yamamura-glass",
       "event_type": "Divestment of 69% stake in Arglass Yamamura LLC",
       "category": "Capital allocation",
-      "decisions": ["Enter", "Hold"],
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
       "date": "2023-11-24",
       "date_as_of": "Board resolution and announcement date",
       "title_original": "持分法適用関連会社の異動（持分譲渡）および特別利益の発生に関するお知らせ",
       "summary_en": "Company resolved to sell its entire 69% equity interest (50% voting) in US associate Arglass Yamamura LLC for USD 15m plus an earn-out, and expected a gain of about JPY 2.1bn. The JV had been behind plan since 2019.",
-      "magnitude_text": "Gain of about JPY 2.1bn = about 15% of December 2023 market cap of about JPY 14.3bn (derived; third-party historical market cap, approximate).",
-      "magnitude_pct": 15,
-      "magnitude_basis": "market cap (approximate, derived)",
-      "magnitude_derived": true,
+      "magnitude_text": "Expected gain of about JPY 2.1bn on the sale of the 69% stake (stated in release, approximate). Market cap comparison: not checked, so no percentage is given.",
+      "magnitude_pct": null,
+      "magnitude_basis": "not enough data (market cap not checked)",
+      "magnitude_derived": false,
       "materiality": "medium",
       "confidence": "High",
       "confidence_note": "Company release PDF, fetched and checked.",
@@ -197,7 +219,9 @@
       "company_id": "toho-zinc",
       "event_type": "Business regeneration plan: smelting shutdown and capital injection",
       "category": "Corporate action",
-      "decisions": ["Exit"],
+      "decisions": [
+        "Exit"
+      ],
       "date": "2024-12-18",
       "date_as_of": "Board resolution and announcement date",
       "title_original": "第三者割当によるA種優先株式及びB種劣後株式の発行、定款の一部変更、臨時株主総会招集のための基準日設定、事業再編に伴う希望退職者の募集及び配置転換、並びに主要株主である筆頭株主の異動等に関するお知らせ",
@@ -218,7 +242,10 @@
       "company_id": "toho-zinc",
       "event_type": "Completion of JPY 7.5bn third-party allotment",
       "category": "Corporate action",
-      "decisions": ["Exit", "Hold"],
+      "decisions": [
+        "Exit",
+        "Hold"
+      ],
       "date": "2025-03-13",
       "date_as_of": "Announcement date (payment completed)",
       "title_original": "第三者割当による種類株式発行にかかる払込の完了に関するお知らせ",
@@ -239,7 +266,9 @@
       "company_id": "toho-zinc",
       "event_type": "Share acquisition rights by third-party allotment (potential dilution)",
       "category": "Capital allocation",
-      "decisions": ["Exit"],
+      "decisions": [
+        "Exit"
+      ],
       "date": "2026-02-27",
       "date_as_of": "Board resolution and announcement date",
       "title_original": "Notice Regarding Issuance of the 1st Series Share Acquisition Rights with Exercise Price Reset Provision by Way of a Third-Party Allotment",
@@ -260,12 +289,15 @@
       "company_id": "young-poong",
       "event_type": "Treasury share cancellation",
       "category": "Capital allocation",
-      "decisions": ["Enter", "Hold"],
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
       "date": "2025-12-18",
       "date_as_of": "Board decision date (effective 2025-12-26)",
       "title_original": "주식소각결정",
       "summary_en": "Board decided to cancel 1,030,500 treasury common shares on 2025-12-26. Issued shares fall to 18,077,950.",
-      "magnitude_text": "1,030,500 shares = 5.40% of 19,108,450 shares then issued (stated; ratio 5.39% derived). Book value KRW 15,191,373,114.",
+      "magnitude_text": "1,030,500 shares = 5.40% of 19,108,450 shares then issued (stated in filing). Book value KRW 15,191,373,114.",
       "magnitude_pct": 5.4,
       "magnitude_basis": "issued shares",
       "magnitude_derived": false,
@@ -281,7 +313,9 @@
       "company_id": "young-poong",
       "event_type": "Second treasury share cancellation",
       "category": "Capital allocation",
-      "decisions": ["Hold"],
+      "decisions": [
+        "Hold"
+      ],
       "date": "2026-03-25",
       "date_as_of": "Board decision date (effective 2026-04-15)",
       "title_original": "주식소각결정",
@@ -302,12 +336,14 @@
       "company_id": "taekwang-industrial",
       "event_type": "Exchangeable bond on treasury shares: decision deferred",
       "category": "Governance and minority",
-      "decisions": ["Exit"],
+      "decisions": [
+        "Exit"
+      ],
       "date": "2025-10-31",
       "date_as_of": "Correction filing date (original board decision 2025-06-27)",
       "title_original": "주요사항보고서(교환사채권발행결정) 정정신고",
       "summary_en": "Board approved a private zero-coupon exchangeable bond of KRW 318,581,482,019 that could exchange 271,769 treasury shares for operating funds. After an injunction and shareholder objections, the 2025-10-31 board deferred the decision to end-November 2025.",
-      "magnitude_text": "271,769 treasury shares = 24.41% of issued shares, about 1.16x the outside float of about 21.07% (derived: 1,113,400 issued minus 271,769 treasury minus 607,102 related-party shares). Exchange price KRW 1,172,251.",
+      "magnitude_text": "271,769 treasury shares = 24.41% of issued shares (stated in filing). Outside float about 21.07% of shares, calculated from stated figures (1,113,400 issued minus 271,769 treasury minus 607,102 related-party shares). Exchange price KRW 1,172,251.",
       "magnitude_pct": 24.41,
       "magnitude_basis": "issued shares (treasury pool)",
       "magnitude_derived": false,
@@ -323,12 +359,14 @@
       "company_id": "dongkuk-steel",
       "event_type": "Major holder block purchase",
       "category": "Ownership and alignment",
-      "decisions": ["Add"],
+      "decisions": [
+        "Add"
+      ],
       "date": "2026-04-09",
       "date_as_of": "Report date (trade on 2026-04-07)",
       "title_original": "주식등의대량보유상황보고서(일반)",
       "summary_en": "Dongkuk Holdings bought 1,839,008 shares in an after-hours block trade at KRW 9,030, total own funds KRW 16,614,545,360. Its stake with related parties rose from 33.71% to 37.41%, with stated purpose 'influence over management'.",
-      "magnitude_text": "1,839,008 shares = 3.70% of voting shares (stated). About 6.4% of free float of 57.46% (derived; free float from third-party quote page).",
+      "magnitude_text": "1,839,008 shares = 3.70% of voting shares (stated in filing). Free float: not checked.",
       "magnitude_pct": 3.7,
       "magnitude_basis": "voting shares",
       "magnitude_derived": false,
@@ -344,7 +382,10 @@
       "company_id": "dongkuk-steel",
       "event_type": "Dividend cut (three consecutive years)",
       "category": "Capital allocation",
-      "decisions": ["Hold", "Trim"],
+      "decisions": [
+        "Hold",
+        "Trim"
+      ],
       "date": "2026-03-13",
       "date_as_of": "Annual report filing date (FY2025 figures)",
       "title_original": "사업보고서 (2025.12)",
@@ -365,12 +406,14 @@
       "company_id": "salzgitter",
       "event_type": "Takeover consideration announced (ad hoc)",
       "category": "Corporate action",
-      "decisions": ["Exit"],
+      "decisions": [
+        "Exit"
+      ],
       "date": "2024-11-04",
       "date_as_of": "Ad hoc release date (Article 17 MAR)",
       "title_original": "Salzgitter AG Insiderinformation gemaess Artikel 17 MAR",
       "summary_en": "Ad hoc release: a consortium (GP Guenter Papenburg and TSR Recycling) considered submitting a voluntary public takeover offer, subject to a minimum acceptance condition of 45% plus one share.",
-      "magnitude_text": "Offer not yet priced in the release. Later non-binding proposal of EUR 18.50 per share (2025-01-23) was equal to +16.8% versus the 2024-12-31 close of EUR 15.84 (derived; Reuters, Eurex note).",
+      "magnitude_text": "Offer not yet priced in the release of 2024-11-04. Later non-binding indicative offer of EUR 18.50 per share, stated in the Salzgitter ad hoc release of 2025-01-23 (linked below). Premium to the market price: not checked here.",
       "magnitude_pct": null,
       "magnitude_basis": "not enough data at announcement",
       "magnitude_derived": false,
@@ -379,14 +422,24 @@
       "confidence_note": "Ad hoc PDF fetched and checked.",
       "thesis_effect": "watch",
       "source_url": "https://salzgitter-ag.com/fileadmin/footage/MEDIA/presse/szag_ad_hoc/pdf/2024/20241104_Salzgitter_AG_Insiderinformation_gemaess_Artikel_17_MAR_EN.pdf",
-      "source_type": "Ad hoc release (MAR)"
+      "source_type": "Ad hoc release (MAR)",
+      "extra_sources": [
+        {
+          "label": "Salzgitter ad hoc release, 23 Jan 2025 (indicative EUR 18.50 per share)",
+          "url": "https://www.salzgitter-ag.com/fileadmin/footage/MEDIA/presse/szag_ad_hoc/pdf/2025/20250123_Salzgitter_AG_Insiderinformation_gemaess_Artikel_17_MAR_EN.pdf",
+          "date": "2025-01-23"
+        }
+      ]
     },
     {
       "id": "E19",
       "company_id": "salzgitter",
       "event_type": "Takeover talks ended; P28 savings target raised",
       "category": "Capital allocation",
-      "decisions": ["Enter", "Hold"],
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
       "date": "2025-04-11",
       "date_as_of": "Press release date",
       "title_original": "Salzgitter AG to remain independent",
@@ -407,7 +460,10 @@
       "company_id": "bekaert",
       "event_type": "EUR 200m share buyback programme launched",
       "category": "Ownership and alignment",
-      "decisions": ["Enter", "Add"],
+      "decisions": [
+        "Enter",
+        "Add"
+      ],
       "date": "2024-11-22",
       "date_as_of": "Announcement date",
       "title_original": "Bekaert starts Share Buyback Program",
@@ -428,7 +484,9 @@
       "company_id": "bekaert",
       "event_type": "Buyback first tranche completed; FY2025 execution",
       "category": "Ownership and alignment",
-      "decisions": ["Add"],
+      "decisions": [
+        "Add"
+      ],
       "date": "2025-02-28",
       "date_as_of": "Announcement date (tranche ran 2024-11-22 to 2025-02-21)",
       "title_original": "Update on the Share Buyback Program and the Liquidity Agreement",
@@ -449,7 +507,9 @@
       "company_id": "heidelberger-druckmaschinen",
       "event_type": "Future plan for Wiesloch-Walldorf site: about 450 jobs cut",
       "category": "Capital allocation",
-      "decisions": ["Hold"],
+      "decisions": [
+        "Hold"
+      ],
       "date": "2024-12-09",
       "date_as_of": "Company press release date",
       "title_original": "Zukunftsplan fuer Standort Wiesloch-Walldorf zur Staerkung der Wettbewerbsfaehigkeit als Teil der Wachstumsstrategie",
@@ -470,7 +530,10 @@
       "company_id": "heidelberger-druckmaschinen",
       "event_type": "Guidance cut (ad hoc)",
       "category": "Guidance credibility",
-      "decisions": ["Exit", "Trim"],
+      "decisions": [
+        "Exit",
+        "Trim"
+      ],
       "date": "2026-04-15",
       "date_as_of": "Ad hoc release date (17:59 CEST)",
       "title_original": "HEIDELBERG adjusts earnings forecast for the 2025/2026 financial year",
@@ -491,7 +554,10 @@
       "company_id": "heidelberger-druckmaschinen",
       "event_type": "Guidance adjusted again for FY2026/27",
       "category": "Guidance credibility",
-      "decisions": ["Exit", "Trim"],
+      "decisions": [
+        "Exit",
+        "Trim"
+      ],
       "date": "2026-11-12",
       "date_as_of": "Q2 FY2026/27 release date",
       "title_original": "HEIDELBERG press release on Q2 FY2026/27",
@@ -505,14 +571,23 @@
       "confidence_note": "Company press release page, fetched and checked.",
       "thesis_effect": "breaks",
       "source_url": "https://www.heidelberg.com/global/en/about_heidelberg/press_relations/press_release/press_release_details/press_release_279680.jsp",
-      "source_type": "Company press release"
+      "source_type": "Company press release",
+      "extra_sources": [
+        {
+          "label": "HEIDELBERG Annual Report 2025/2026, 10 June 2026 (6.6% adjusted EBITDA margin)",
+          "url": "https://www.heidelberg.com/global/media/en/global_media/investor_relations/ir_reports_and_presentations/2025_26/260610_cfs_2526_report.pdf",
+          "date": "2026-06-10"
+        }
+      ]
     },
     {
       "id": "E25",
       "company_id": "wacker-neuson",
       "event_type": "Guidance cut for FY2024",
       "category": "Guidance credibility",
-      "decisions": ["Exit"],
+      "decisions": [
+        "Exit"
+      ],
       "date": "2024-07-17",
       "date_as_of": "Release date",
       "title_original": "Wacker Neuson Group: half-year 2024 results lower due to weak market compared to previous year - revised guidance for the fiscal year 2024",
@@ -533,7 +608,9 @@
       "company_id": "wacker-neuson",
       "event_type": "Guidance narrowed for FY2025",
       "category": "Guidance credibility",
-      "decisions": ["Hold"],
+      "decisions": [
+        "Hold"
+      ],
       "date": "2025-11-13",
       "date_as_of": "Release date",
       "title_original": "Wacker Neuson Group improves further in the third quarter and narrows the guidance for the financial year 2025",
@@ -554,7 +631,9 @@
       "company_id": "ponsse",
       "event_type": "Profit warning: 2024 guidance lowered",
       "category": "Guidance credibility",
-      "decisions": ["Exit"],
+      "decisions": [
+        "Exit"
+      ],
       "date": "2024-08-09",
       "date_as_of": "Release date",
       "title_original": "Insider information, profit warning: Ponsse lowers its guidance for 2024",
@@ -575,7 +654,10 @@
       "company_id": "ponsse",
       "event_type": "FY2025 results, dividend raise and buyback authorisation",
       "category": "Capital allocation",
-      "decisions": ["Hold", "Add"],
+      "decisions": [
+        "Hold",
+        "Add"
+      ],
       "date": "2026-02-17",
       "date_as_of": "Financial statements release date",
       "title_original": "Ponsse's Financial Statements for 1 January - 31 December 2025",
@@ -596,7 +678,9 @@
       "company_id": "bulten",
       "event_type": "Divestment of European automotive contract manufacturing; impairment",
       "category": "Corporate action",
-      "decisions": ["Exit"],
+      "decisions": [
+        "Exit"
+      ],
       "date": "2026-07-09",
       "date_as_of": "Binding agreement announced; completed 2026-10-01",
       "title_original": "Bulten enters into binding agreement to divest European automotive contract manufacturing operations to Maelir AB",
@@ -610,19 +694,29 @@
       "confidence_note": "Q2 2026 and Q3 2026 reports (MFN storage PDFs) fetched and checked.",
       "thesis_effect": "breaks",
       "source_url": "https://storage.mfn.se/364c95f2-b4d8-4ef7-8b23-a7ecc1b9f4d3/bulten-q2-report-2026.pdf",
-      "source_type": "Company interim report"
+      "source_type": "Company interim report",
+      "extra_sources": [
+        {
+          "label": "Bulten press release, 9 July 2026 (enterprise value SEK 484m / EUR 44.5m, net sales SEK 1,900m, 1,000 employees)",
+          "url": "https://www.bulten.com/en/news/press-releases?slug=bulten-enters-into-binding-agreement-to-divest-european-automotive-contract-manufacturing-operations-to-maelir-ab",
+          "date": "2026-07-09"
+        }
+      ]
     },
     {
       "id": "E30",
       "company_id": "bulten",
       "event_type": "AGM: dividend suspended; buyback and issue authorisations",
       "category": "Capital allocation",
-      "decisions": ["Exit", "Trim"],
+      "decisions": [
+        "Exit",
+        "Trim"
+      ],
       "date": "2026-04-23",
       "date_as_of": "AGM date",
       "title_original": "Press release from the Annual General Meeting of Bulten AB, April 23, 2026",
       "summary_en": "AGM resolved no dividend for FY2025 (FY2024: SEK 2.75 per share). It authorised a buyback of up to 10% of outstanding shares and a new-share issue of up to 10%.",
-      "magnitude_text": "Dividend cut from SEK 2.75 to SEK 0 (100% cut). Buyback and issue authorisations each up to 10% of shares (2,104,020 shares).",
+      "magnitude_text": "Dividend for FY2025 set at SEK 0, against SEK 2.75 per share for FY2024 (Bulten AGM release, 28 Apr 2025, linked below): a 100% cut. Buyback and issue authorisations each up to 10% of shares (2,104,020 shares).",
       "magnitude_pct": 100.0,
       "magnitude_basis": "dividend per share",
       "magnitude_derived": false,
@@ -631,14 +725,23 @@
       "confidence_note": "Company AGM release page, fetched and checked.",
       "thesis_effect": "breaks",
       "source_url": "https://www.bulten.com/en/news/press-releases?slug=press-release-from-the-annual-general-meeting-of-bulten-ab-april-23-2026",
-      "source_type": "Company AGM release"
+      "source_type": "Company AGM release",
+      "extra_sources": [
+        {
+          "label": "Bulten AGM release, 28 Apr 2025 (FY2024 dividend SEK 2.75 per share)",
+          "url": "https://storage.mfn.se/9de06ba6-0a51-4f04-b35f-2897629fc9ce/press-release-from-the-annual-general-meeting-of-bulten-ab-april-28-2025.pdf",
+          "date": "2025-04-28"
+        }
+      ]
     },
     {
       "id": "E31",
       "company_id": "danieli",
       "event_type": "AGM: dividend approved and buyback authorisation renewed",
       "category": "Capital allocation",
-      "decisions": ["Hold"],
+      "decisions": [
+        "Hold"
+      ],
       "date": "2026-10-28",
       "date_as_of": "AGM date",
       "title_original": "Deliberazioni dell'Assemblea Ordinaria dei Soci di Danieli & C. S.p.A.",
@@ -649,9 +752,9 @@
       "magnitude_derived": true,
       "materiality": "low",
       "confidence": "High",
-      "confidence_note": "Company press release PDF on the authorised storage site (emarketstorage), opened during research; the host blocks command-line clients with HTTP 403, so re-check in a browser.",
+      "confidence_note": "Company press release PDF on the authorised storage site (emarketstorage), dated 28 October 2026; the host blocks command-line clients with HTTP 403, so re-check in a browser.",
       "thesis_effect": "confirms",
-      "source_url": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-10/20261007_190283.pdf",
+      "source_url": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-10/20261028_191096.pdf",
       "source_type": "Company press release (authorised storage)"
     },
     {
@@ -659,12 +762,15 @@
       "company_id": "danieli",
       "event_type": "Corporate governance report: controlling holder and treasury shares",
       "category": "Governance and minority",
-      "decisions": ["Hold", "Exit"],
+      "decisions": [
+        "Hold",
+        "Exit"
+      ],
       "date": "2026-10-07",
       "date_as_of": "Report publication date (ownership at 2026-06-30)",
       "title_original": "Relazione sul governo societario 2026",
       "summary_en": "Sind International holds 68.216% of ordinary share capital and 81.35% of voting rights (including enhanced-vote shares). Treasury shares: 4,511,571 ordinary (11.03%) and 5,220,254 savings (12.91%).",
-      "magnitude_text": "Ordinary free float about 20.75% (derived: 100 minus 68.216 minus 11.03). Controlling holder voting rights 81.35% (stated).",
+      "magnitude_text": "Ordinary free float about 20.75%, calculated from stated holdings (100 minus 68.216 minus 11.03). Controlling holder voting rights 81.35% (stated).",
       "magnitude_pct": 81.35,
       "magnitude_basis": "voting rights (controlling holder, stated)",
       "magnitude_derived": false,
