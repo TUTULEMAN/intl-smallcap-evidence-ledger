@@ -16,11 +16,11 @@ Live site (GitHub Pages, `main` branch, root): https://tutuleman.github.io/lizar
 - **Thesis contracts**: one card per company with the thesis, kill criteria, and the rows that confirm, break or watch it.
 - **Monday review pack**: dated `2026-12-28`, drafted in the Lizard Monday sequence.
 - **Daily exception list**: maximum five rows filed since the last review, ranked; demo-only triage buttons.
-- **Physical Reality**: 15 registered assets. 12 have a free Sentinel-2 L2A availability check (scenes in the last 90 days over the registered point). 3 are marked "asset registered, no free image check yet". **No change detection was run and no physical change is claimed.**
+- **Physical Reality**: 15 registered assets. 12 have a free Sentinel-2 L2A availability check (scenes in the last 90 days within about 650 m of a geocoded point; the point is not the plant polygon for every asset). 3 are marked "asset registered, no free image check yet". **No change detection was run and no physical change is claimed.**
 
 ## Spec corrections
 
-Some lines in the research spec were wrong against primary sources (mandate and short book, emerging markets history, turnover, stock count, ownership, source separation, SEC alt-data example, SkySat prices, demand-score labels, satellite cost range). The corrected wording, sources and the repository scan result are in [CORRECTIONS.md](CORRECTIONS.md). The demo site does not repeat the superseded lines; `scripts/validate_data.py` checks for them.
+Some lines in the research spec were wrong against primary sources (mandate and short book, emerging markets history, turnover, stock count, ownership, source separation, SEC alt-data example, SkySat prices, demand-score labels, satellite cost range). The corrected wording and sources are in [CORRECTIONS.md](CORRECTIONS.md). The demo site does not repeat the superseded lines. `scripts/validate_data.py` scans `README.md`, `CORRECTIONS.md`, `index.html` and `app.js` for six superseded phrases only (items 1 and 4 and the data-provider acronym typo); it does not scan `data/*.json` and does not cover all ten items.
 
 ## Data rules
 
@@ -28,6 +28,7 @@ Some lines in the research spec were wrong against primary sources (mandate and 
 - Every evidence row links to a primary filing, notice or company regulatory release.
 - Magnitudes marked "derived" use only numbers stated in the cited sources and show the inputs.
 - Missing data stays visibly missing: "not checked" or "not enough data".
+- Market cap stays "not verified" for Ponsse and Danieli; free float stays "not checked" where not proven; no prices or weights are shown.
 
 ## Files
 
@@ -39,7 +40,7 @@ Some lines in the research spec were wrong against primary sources (mandate and 
 - `scripts/fetch_physical_checks.py` - re-runs the free check: OpenStreetMap Nominatim geocoding + Element 84 Earth Search STAC (Sentinel-2 L2A). Rewrites `data/physical_checks.json`.
 - `scripts/validate_data.py` - offline schema, coverage, missing-data and privacy checks (no email, no phone, no placeholders, no superseded spec lines).
 - `scripts/check_site.py` - local checks: references, JS syntax, served smoke test.
-- `scripts/check_links.py` - online check that every cited URL still returns HTTP 200 (one host, emarketstorage.it, blocks command-line clients with 403 and was opened in a browser).
+- `scripts/check_links.py` - online check that every cited URL still returns HTTP 200 (one host, emarketstorage.it, blocks command-line clients with 403 and was opened in a browser), and that the linked document date and title match the row date and cited title (URL file name date, PDF metadata date, HTML date and title words).
 - `scripts/smoke_dom.js` - jsdom smoke test that renders every view (needs `jsdom` and a local server).
 - `CORRECTIONS.md` - copy corrections record: corrected wording and primary sources for the audit items.
 
