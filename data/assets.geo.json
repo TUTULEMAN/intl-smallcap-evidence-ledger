@@ -1,5 +1,5 @@
 {
-  "note": "Registered physical assets for the Physical Reality view. Coordinates are used only to ask the free Sentinel-2 archive whether scenes exist over the site. Availability check only; no change detection.",
+  "note": "Registered physical assets for the Physical Reality view. Coordinates are used only to ask the free Sentinel-2 archive whether scenes exist within about 650 m of the point. The point is geocoded from the published address and is not the plant polygon for every asset. Availability check only; no change detection.",
   "assets": [
     {
       "id": "nittetsu-torigatayama",
@@ -49,8 +49,10 @@
       "location": "10 Aza Yoshihama, Onahama, Iwaki, Fukushima 971-8101, Japan",
       "asset_type": "Zinc refinery / recycling",
       "source": "http://www.toho-zinc.co.jp/company/map/onahama.html",
-      "source_note": "Official plant page. Zinc roaster and sulfuric acid line stopped under the Dec 2024 plan.",
-      "geocode_query": "Onahama, Iwaki, Fukushima, Japan"
+      "source_note": "Official plant page. Map on the official page is centred on the plant at 36.9483958 N, 140.8738402 E. The earlier Nominatim town query matched the Onahama expressway interchange and was replaced by that point. Zinc roaster and sulfuric acid line stopped under the Dec 2024 plan.",
+      "geocode_query": null,
+      "lat": 36.9483958,
+      "lon": 140.8738402
     },
     {
       "id": "youngpoong-seokpo",
