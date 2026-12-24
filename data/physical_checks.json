@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24T19:39:06Z",
+  "as_of": "2026-12-24T20:31:15Z",
   "method": "Geocode the published address (Nominatim) where coordinates are not already verified, then query Earth Search STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last 90 days. Records availability only. No change detection was run and no physical change is claimed.",
   "assets": {
     "nittetsu-torigatayama": {
@@ -68,14 +68,8 @@
     },
     "toho-onahama": {
       "status": "checked",
-      "geocoded": {
-        "lat": 36.947989,
-        "lon": 140.7854278,
-        "matched": "いわき小名浜IC, 小名浜道路, 高倉町, いわき市, 福島県, 974-8241, 日本",
-        "source": "OpenStreetMap Nominatim (ODbL)"
-      },
-      "lat": 36.947989,
-      "lon": 140.7854278,
+      "lat": 36.9483958,
+      "lon": 140.8738402,
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
