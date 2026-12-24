@@ -7,9 +7,9 @@ Checks:
   * every evidence row cites an https primary source and carries a date, confidence and decision
   * no placeholder text or invented "TBD" values
   * physical checks exist for every registered asset
-  * no email address or phone number in any published file
+  * no email address or phone number in any published file (US, European, Japanese and Korean layouts)
   * required public labels are present in index.html
-  * no superseded spec lines in published copy (see CORRECTIONS.md)
+  * six superseded spec phrases in README.md, CORRECTIONS.md, index.html, app.js (see CORRECTIONS.md)
 Exit code 0 = all checks passed.
 """
 import json
@@ -24,9 +24,21 @@ EFFECT = {"confirms", "breaks", "watch", "neutral"}
 PLACEHOLDER = re.compile(r"\b(TBD|TODO|placeholder|lorem ipsum|example\.com|xxx)\b", re.I)
 EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 PHONE = re.compile(r"(?:\+\d{1,3}[\s.-]?)?(?:\(\d{2,4}\)[\s.-]?)?\d{3}[\s.-]\d{3}[\s.-]\d{4}\b")
+# Japanese and Korean layouts: 03-1234-5678, 0246-54-4111, 0120-123-456, +81 3 1234 5678,
+# 02-123-4567, 010-1234-5678, 031-123-4567, +82 2 123 4567
+PHONE_JPKR = re.compile(
+    r"(?<!\d)(?:"
+    r"\+?81[\s-]?\d{1,4}[\s-]\d{1,4}[\s-]\d{3,4}"
+    r"|0\d{1,4}-\d{1,4}-\d{3,4}"
+    r"|0\d{1,4}\(\d{1,4}\)\d{3,4}"
+    r"|\+?82[\s-]?(?:0)?\d{1,2}[\s-]\d{3,4}[\s-]\d{4}"
+    r"|0\d{1,2}-\d{3,4}-\d{4}"
+    r")(?!\d)"
+)
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
-# superseded spec lines that must not appear in published copy (see CORRECTIONS.md)
+# Six superseded spec phrases (items 1 and 4 and the IADP typo).
+# Scope of this scan: README.md, CORRECTIONS.md, index.html, app.js only. Not data/*.json, not all ten items.
 FORBIDDEN = ["no public short book", "market-neutral", "roughly 29 to 35", "29 to 35 stocks", "IADP", "never be short and no leverage"]
 
 errors, warnings, passed = [], [], []
@@ -137,6 +149,11 @@ def main():
             warnings.append(f"row {r['id']} mentions 'derived' but magnitude_derived is false")
         if r["magnitude_derived"] and r["magnitude_pct"] is None:
             err(f"row {r['id']} derived but no magnitude_pct")
+        for s in r.get("extra_sources") or []:
+            if not s.get("label") or not str(s.get("url", "")).startswith("https://"):
+                err(f"row {r['id']} extra source missing label or https url")
+            if s.get("date") and not DATE.match(s["date"]):
+                err(f"row {r['id']} extra source bad date {s['date']}")
     if len(rows) < 10:
         err(f"only {len(rows)} evidence rows; need a starter set of real rows")
     else:
@@ -153,7 +170,8 @@ def main():
     new = [r for r in rows if r["date"] > ev["last_review_date"]]
     ok(f"'what changed' window: {len(new)} rows newer than {ev['last_review_date']}")
 
-    # superseded spec lines must not appear in published copy (see CORRECTIONS.md)
+    # Six superseded spec phrases (items 1 and 4 and the IADP typo) must not appear.
+    # Scope: README.md, CORRECTIONS.md, index.html, app.js only. Not data/*.json, not all ten items.
     for p in [ROOT / "README.md", ROOT / "CORRECTIONS.md", ROOT / "index.html", ROOT / "app.js"]:
         if not p.exists():
             continue
@@ -161,7 +179,7 @@ def main():
         for phrase in FORBIDDEN:
             if phrase.lower() in low:
                 err(f"superseded spec phrase '{phrase}' found in {p.name}")
-    ok("published copy scanned for superseded spec lines")
+    ok("six superseded spec phrases scanned in README.md, CORRECTIONS.md, index.html, app.js (not data/*.json)")
 
     pub = [ROOT / "index.html", ROOT / "app.js", ROOT / "styles.css", ROOT / "README.md", ROOT / "CORRECTIONS.md"] + sorted((ROOT / "data").glob("*.json"))
     for p in pub:
@@ -170,8 +188,9 @@ def main():
         text = p.read_text(encoding="utf-8")
         if EMAIL.search(text):
             err(f"email address found in published file {p.name}: {EMAIL.search(text).group(0)}")
-        if PHONE.search(text):
-            err(f"phone-like number found in published file {p.name}: {PHONE.search(text).group(0)}")
+        for rx, tag in ((PHONE, "phone-like number"), (PHONE_JPKR, "Japanese or Korean phone-like number")):
+            if rx.search(text):
+                err(f"{tag} found in published file {p.name}: {rx.search(text).group(0)}")
         if p.suffix == ".json" or p.name in ("index.html",):
             m = PLACEHOLDER.search(text)
             if m:
