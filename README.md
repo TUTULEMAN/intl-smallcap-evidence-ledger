@@ -1,2 +1,57 @@
-# lizard-evidence-ledger
-Research demo: Evidence Ledger and Physical Reality dashboard for Lizard Investors. Not investment advice. No customer commitment.
+# Lizard Evidence Ledger · Physical Reality (research demo)
+
+A public research demo: a decision dashboard built around the five decisions in the
+Evidence Ledger + Physical Reality Feed concept (Max Le, 24 December 2026).
+
+**Research demo, not investment advice. No customer commitment.**
+Owner: Max Le · Chicago, Illinois, USA (name and mailing location only; no phone or email is published).
+
+Live site (GitHub Pages, `main` branch, root): https://tutuleman.github.io/lizard-evidence-ledger/
+
+## What is in the demo
+
+- **What changed** (first screen): evidence rows filed since the last review (`2026-11-01`), ranked.
+- **Five decision views**: Enter, Hold, Add, Trim, Exit. Each shows the question from the spec and the cited rows that touch it.
+- **Evidence Ledger**: 32 cited rows across 14 asset-heavy international small caps (4 Japan, 3 Korea, 7 Europe). Each row has company, country, event, date, magnitude versus shares outstanding / free float / market cap, primary source link, confidence and the decision it touches.
+- **Thesis contracts**: one card per company with the thesis, kill criteria, and the rows that confirm, break or watch it.
+- **Monday review pack**: dated `2026-12-28`, drafted in the Lizard Monday sequence.
+- **Daily exception list**: maximum five rows filed since the last review, ranked; demo-only triage buttons.
+- **Physical Reality**: 15 registered assets. 12 have a free Sentinel-2 L2A availability check (scenes in the last 90 days over the registered point). 3 are marked "asset registered, no free image check yet". **No change detection was run and no physical change is claimed.**
+
+## Data rules
+
+- Free data only. No paid feeds (no Planet, 2iQ, Bloomberg).
+- Every evidence row links to a primary filing, notice or company regulatory release.
+- Magnitudes marked "derived" use only numbers stated in the cited sources and show the inputs.
+- Missing data stays visibly missing: "not checked" or "not enough data".
+
+## Files
+
+- `index.html`, `app.js`, `styles.css` - static site, no build step, no external scripts.
+- `data/companies.json` - 14 companies, thesis, kill criteria, market cap / free float with source or "not checked".
+- `data/evidence.json` - 32 evidence rows with primary source links and as-of dates.
+- `data/assets.geo.json` - registered physical assets with address / coordinates source.
+- `data/physical_checks.json` - output of the free Sentinel-2 STAC availability check (as-of timestamp inside).
+- `scripts/fetch_physical_checks.py` - re-runs the free check: OpenStreetMap Nominatim geocoding + Element 84 Earth Search STAC (Sentinel-2 L2A). Rewrites `data/physical_checks.json`.
+- `scripts/validate_data.py` - offline schema, coverage, missing-data and privacy checks (no email, no phone, no placeholders).
+- `scripts/check_site.py` - local checks: references, JS syntax, served smoke test.
+- `scripts/check_links.py` - online check that every cited URL still returns HTTP 200 (one host, emarketstorage.it, blocks command-line clients with 403 and was opened in a browser).
+- `scripts/smoke_dom.js` - jsdom smoke test that renders every view (needs `jsdom` and a local server).
+
+## Re-run the checks
+
+```bash
+python3 scripts/validate_data.py      # offline data + privacy checks
+python3 scripts/check_site.py         # static + served smoke test
+python3 scripts/check_links.py        # online link check (needs internet)
+python3 scripts/fetch_physical_checks.py   # refresh the free Sentinel-2 availability check
+NODE_PATH=/path/to/node_modules node scripts/smoke_dom.js http://127.0.0.1:3000/
+```
+
+GitHub Actions is not used (blocked by a billing issue on this account). All checks are run locally.
+
+## Notes on the pilot
+
+- This is a starter set, not a 500-name universe. It is a hand-audited sample of 14 names and 15 assets.
+- No prices, valuation, entry ladders or bear/base return scenarios are computed; the portfolio manager owns those assumptions.
+- Fields that a live product would carry but this demo does not have are labelled "not checked" or "not enough data".
