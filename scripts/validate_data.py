@@ -1,0 +1,180 @@
+#!/usr/bin/env python3
+"""Offline data and publication checks for the Evidence Ledger demo.
+
+Checks:
+  * schema and required fields on every evidence row, company and asset
+  * starter universe size and country spread (Japan, Korea, Europe; at least 10 names)
+  * every evidence row cites an https primary source and carries a date, confidence and decision
+  * no placeholder text or invented "TBD" values
+  * physical checks exist for every registered asset
+  * no email address or phone number in any published file
+  * required public labels are present in index.html
+Exit code 0 = all checks passed.
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DECISIONS = {"Enter", "Hold", "Add", "Trim", "Exit"}
+CONF = {"High", "Medium", "Low"}
+EFFECT = {"confirms", "breaks", "watch", "neutral"}
+PLACEHOLDER = re.compile(r"\b(TBD|TODO|placeholder|lorem ipsum|example\.com|xxx)\b", re.I)
+EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
+PHONE = re.compile(r"(?:\+\d{1,3}[\s.-]?)?(?:\(\d{2,4}\)[\s.-]?)?\d{3}[\s.-]\d{3}[\s.-]\d{4}\b")
+DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+errors, warnings, passed = [], [], []
+
+
+def ok(msg):
+    passed.append(msg)
+
+
+def err(msg):
+    errors.append(msg)
+
+
+def load(name):
+    return json.loads((ROOT / "data" / name).read_text(encoding="utf-8"))
+
+
+def main():
+    site = load("site.json")
+    comp = load("companies.json")["companies"]
+    ev = load("evidence.json")
+    rows = ev["rows"]
+    assets = load("assets.geo.json")["assets"]
+    checks = load("physical_checks.json")
+
+    html = (ROOT / "index.html").read_text(encoding="utf-8")
+    for label in ["RESEARCH DEMO · NOT INVESTMENT ADVICE", "NO CUSTOMER COMMITMENT"]:
+        if label not in html:
+            err(f"index.html missing required label: {label}")
+        else:
+            ok(f"label present: {label}")
+    if "Max Le" not in html:
+        err("index.html missing owner name Max Le")
+    else:
+        ok("owner name Max Le present in index.html")
+
+    cids = set()
+    for c in comp:
+        for f in ["id", "name", "ticker", "exchange", "country", "region", "sector", "lifecycle", "thesis", "kill_criteria", "assets", "market_cap", "free_float"]:
+            if f not in c or c[f] in (None, "", []):
+                err(f"company {c.get('id')} missing {f}")
+        if c["id"] in cids:
+            err(f"duplicate company id {c['id']}")
+        cids.add(c["id"])
+        if c["region"] not in {"Japan", "Korea", "Europe"}:
+            err(f"company {c['id']} unexpected region {c['region']}")
+    if len(comp) < 10:
+        err(f"only {len(comp)} companies; at least 10 required")
+    else:
+        ok(f"{len(comp)} companies in starter universe")
+    for region in ["Japan", "Korea", "Europe"]:
+        n = sum(1 for c in comp if c["region"] == region)
+        if n == 0:
+            err(f"no company from region {region}")
+        else:
+            ok(f"{n} companies from {region}")
+
+    aids = set()
+    for a in assets:
+        for f in ["id", "company_id", "name", "location", "asset_type", "source", "source_note"]:
+            if f not in a:
+                err(f"asset {a.get('id')} missing {f}")
+        if a["company_id"] not in cids:
+            err(f"asset {a['id']} references unknown company {a['company_id']}")
+        if a["id"] in aids:
+            err(f"duplicate asset id {a['id']}")
+        aids.add(a["id"])
+    for c in comp:
+        for aid in c["assets"]:
+            if aid not in aids:
+                err(f"company {c['id']} references unknown asset {aid}")
+
+    for aid in aids:
+        ch = checks.get("assets", {}).get(aid)
+        if ch is None:
+            err(f"asset {aid} has no entry in physical_checks.json")
+            continue
+        if ch["status"] == "checked":
+            s = ch.get("stac") or {}
+            if not s.get("window_end") or s.get("scenes_in_window", 0) < 1 or not s.get("latest_scene"):
+                err(f"asset {aid} marked checked without complete STAC result")
+        elif ch["status"] == "not_geocoded":
+            if not ch.get("note"):
+                err(f"asset {aid} not checked but has no explanation note")
+    ok(f"physical checks cover {len(aids)} registered assets (as_of {checks.get('as_of')})")
+
+    ids = set()
+    for r in rows:
+        for f in ["id", "company_id", "event_type", "category", "decisions", "date", "title_original", "summary_en", "magnitude_text", "magnitude_basis", "confidence", "confidence_note", "thesis_effect", "source_url", "source_type"]:
+            if f not in r or r[f] in (None, "", []):
+                err(f"row {r.get('id')} missing {f}")
+        if r["id"] in ids:
+            err(f"duplicate row id {r['id']}")
+        ids.add(r["id"])
+        if r["company_id"] not in cids:
+            err(f"row {r['id']} unknown company {r['company_id']}")
+        if not DATE.match(r["date"]):
+            err(f"row {r['id']} bad date {r['date']}")
+        if not r["source_url"].startswith("https://"):
+            err(f"row {r['id']} source is not https")
+        if not set(r["decisions"]).issubset(DECISIONS):
+            err(f"row {r['id']} bad decision {r['decisions']}")
+        if r["confidence"] not in CONF:
+            err(f"row {r['id']} bad confidence")
+        if r["thesis_effect"] not in EFFECT:
+            err(f"row {r['id']} bad thesis effect")
+        if "derived" in r["magnitude_text"].lower() and not r["magnitude_derived"] and "not enough data" not in r["magnitude_text"].lower():
+            warnings.append(f"row {r['id']} mentions 'derived' but magnitude_derived is false")
+        if r["magnitude_derived"] and r["magnitude_pct"] is None:
+            err(f"row {r['id']} derived but no magnitude_pct")
+    if len(rows) < 10:
+        err(f"only {len(rows)} evidence rows; need a starter set of real rows")
+    else:
+        ok(f"{len(rows)} evidence rows validated")
+    for d in DECISIONS:
+        n = sum(1 for r in rows if d in r["decisions"])
+        if n == 0:
+            err(f"no evidence row touches decision {d}")
+        else:
+            ok(f"decision {d}: {n} rows")
+    for c in comp:
+        if not any(r["company_id"] == c["id"] for r in rows):
+            err(f"company {c['id']} has no evidence row")
+    new = [r for r in rows if r["date"] > ev["last_review_date"]]
+    ok(f"'what changed' window: {len(new)} rows newer than {ev['last_review_date']}")
+
+    pub = [ROOT / "index.html", ROOT / "app.js", ROOT / "styles.css", ROOT / "README.md"] + sorted((ROOT / "data").glob("*.json"))
+    for p in pub:
+        if not p.exists():
+            continue
+        text = p.read_text(encoding="utf-8")
+        if EMAIL.search(text):
+            err(f"email address found in published file {p.name}: {EMAIL.search(text).group(0)}")
+        if PHONE.search(text):
+            err(f"phone-like number found in published file {p.name}: {PHONE.search(text).group(0)}")
+        if p.suffix == ".json" or p.name in ("index.html",):
+            m = PLACEHOLDER.search(text)
+            if m:
+                err(f"placeholder text '{m.group(0)}' found in {p.name}")
+    ok("published files scanned for email, phone and placeholder text")
+
+    for k in ["owner", "owner_mailing_address", "as_of", "last_review_date", "next_review_date", "disclaimer", "data_policy"]:
+        if not site.get(k):
+            err(f"site.json missing {k}")
+
+    print(f"validate_data.py: {len(passed)} checks passed, {len(warnings)} warnings, {len(errors)} errors")
+    for w in warnings:
+        print("  WARN:", w)
+    for e in errors:
+        print("  FAIL:", e)
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
