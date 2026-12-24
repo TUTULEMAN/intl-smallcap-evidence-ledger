@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evidence Ledger · Research Demo for Lizard Investors</title>
+<meta name="description" content="Research demo. Evidence Ledger and Physical Reality checks for international small caps. Not investment advice. No customer commitment.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header class="masthead">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">EL</div>
+      <div>
+        <div class="brand-title">Evidence Ledger <span class="brand-sub">/ Physical Reality</span></div>
+        <div class="brand-tag">Decision system for long-only international small caps</div>
+      </div>
+    </div>
+    <div class="mast-right">
+      <div class="asof">Data as of <strong id="asof-date">—</strong></div>
+      <div class="owner" id="owner-line">Prepared by Max Le · Chicago, Illinois, USA</div>
+    </div>
+  </header>
+
+  <div class="label-bar" role="note">
+    <span class="pill warn">RESEARCH DEMO · NOT INVESTMENT ADVICE</span>
+    <span class="pill">NO CUSTOMER COMMITMENT</span>
+    <span class="pill">FREE DATA ONLY</span>
+    <span class="label-text">Every figure carries a primary source link and an as-of date. Missing data stays marked <em>not checked</em> or <em>not enough data</em>.</span>
+  </div>
+
+  <nav class="tabs" id="tabs" aria-label="Views"></nav>
+
+  <main id="view" aria-live="polite">
+    <div class="loading">Loading data…</div>
+  </main>
+
+  <footer class="foot">
+    <div>
+      <strong>Research demo, not investment advice.</strong> No customer commitment. This site is a pitch aid and a working prototype.
+      No phone number or email address is published here. Owner: Max Le, mailing address on file with the project owner (Chicago, Illinois, USA).
+    </div>
+    <div class="foot-meta" id="foot-meta"></div>
+  </footer>
+</div>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button class="modal-close" id="modal-close" aria-label="Close">×</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
