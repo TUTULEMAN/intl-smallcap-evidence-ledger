@@ -63,7 +63,7 @@ def main():
         host = urlparse(u).netloc
         if code == "200":
             good.append((label, u))
-        elif code in (403, 429) and host in BOT_BLOCKED:
+        elif code in ("403", "429") and host in BOT_BLOCKED:
             blocked.append((label, u, code))
         else:
             fails.append((label, u, code))
