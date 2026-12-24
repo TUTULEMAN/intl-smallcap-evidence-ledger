@@ -1,0 +1,159 @@
+{
+  "note": "Registered physical assets for the Physical Reality view. Coordinates are used only to ask the free Sentinel-2 archive whether scenes exist over the site. Availability check only; no change detection.",
+  "assets": [
+    {
+      "id": "nittetsu-torigatayama",
+      "company_id": "nittetsu-mining",
+      "name": "Torigatayama Quarry Complex",
+      "location": "Tosa, Kochi Prefecture, Japan",
+      "asset_type": "Limestone quarry",
+      "source": "https://www.nittetsukou.co.jp/eng/ir/library/pdf/2026_integrated_report_en.pdf",
+      "source_note": "Integrated Report 2026: largest domestic limestone mine, ~half of company limestone output.",
+      "geocode_query": null
+    },
+    {
+      "id": "nittetsu-arqueros",
+      "company_id": "nittetsu-mining",
+      "name": "Arqueros copper mine",
+      "location": "La Serena, Coquimbo Region, Chile",
+      "asset_type": "Copper mine (development)",
+      "source": "https://www.nittetsukou.co.jp/company/group/",
+      "source_note": "Group page lists Arqueros mine in La Serena, Coquimbo Region.",
+      "geocode_query": null
+    },
+    {
+      "id": "nippon-soda-takaoka",
+      "company_id": "nippon-soda",
+      "name": "Takaoka Plant",
+      "location": "300 Mukainohonmachi, Takaoka, Toyama 933-8507, Japan",
+      "asset_type": "Chemical plant",
+      "source": "https://www.nippon-soda.co.jp/profile/domestic.html",
+      "source_note": "Official domestic sites page; map link gives approx. 36.7659 N, 137.0169 E.",
+      "lat": 36.7659,
+      "lon": 137.0169
+    },
+    {
+      "id": "yamamura-harima",
+      "company_id": "nihon-yamamura-glass",
+      "name": "Harima Plant",
+      "location": "5 Shinjima, Harima-cho, Kako-gun, Hyogo 675-0155, Japan",
+      "asset_type": "Glass plant",
+      "source": "https://www.yamamura.co.jp/company/branch.html",
+      "source_note": "Official office and plant list.",
+      "geocode_query": "Harima-cho, Kako-gun, Hyogo, Japan"
+    },
+    {
+      "id": "toho-onahama",
+      "company_id": "toho-zinc",
+      "name": "Onahama Refinery",
+      "location": "10 Aza Yoshihama, Onahama, Iwaki, Fukushima 971-8101, Japan",
+      "asset_type": "Zinc refinery / recycling",
+      "source": "http://www.toho-zinc.co.jp/company/map/onahama.html",
+      "source_note": "Official plant page. Zinc roaster and sulfuric acid line stopped under the Dec 2024 plan.",
+      "geocode_query": "Onahama, Iwaki, Fukushima, Japan"
+    },
+    {
+      "id": "youngpoong-seokpo",
+      "company_id": "young-poong",
+      "name": "Seokpo Refinery",
+      "location": "16 Seungbu-gil, Seokpo-myeon, Bonghwa-gun, Gyeongsangbuk-do, South Korea",
+      "asset_type": "Zinc smelter",
+      "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000753",
+      "source_note": "2025 business report; site listed in DART filings. Coordinates from public map place data.",
+      "lat": 37.0432031,
+      "lon": 129.0580563
+    },
+    {
+      "id": "taekwang-ulsan",
+      "company_id": "taekwang-industrial",
+      "name": "Ulsan petrochemical and fibre complex",
+      "location": "304 Saneop-ro, Nam-gu, Ulsan, South Korea",
+      "asset_type": "Petrochemical / fibre plant",
+      "source": "http://taekwang.co.kr/about/network_kr3.asp",
+      "source_note": "Official plant network page.",
+      "geocode_query": "304 Saneop-ro, Nam-gu, Ulsan, South Korea"
+    },
+    {
+      "id": "dongkuk-dangjin",
+      "company_id": "dongkuk-steel",
+      "name": "Dangjin Steel Works",
+      "location": "25 Godae-gongdan 1-gil, Songak-eup, Dangjin-si, Chungcheongnam-do, South Korea",
+      "asset_type": "Steel plate mill",
+      "source": "https://www.dongkuk.com/ko/company/network",
+      "source_note": "Official plant network page.",
+      "geocode_query": "Songak-eup, Dangjin, Chungcheongnam-do, South Korea"
+    },
+    {
+      "id": "salzgitter-flachstahl",
+      "company_id": "salzgitter",
+      "name": "Salzgitter Flachstahl integrated steelworks",
+      "location": "Eisenhuettenstrasse 99, 38239 Salzgitter, Germany",
+      "asset_type": "Integrated steelworks",
+      "source": "https://www.salzgitter-ag.com/en/company/business-units/steel-production.html",
+      "source_note": "Official business unit page. Coordinates from Global Energy Monitor wiki (52.161794, 10.409371).",
+      "lat": 52.161794,
+      "lon": 10.409371
+    },
+    {
+      "id": "bekaert-zwevegem",
+      "company_id": "bekaert",
+      "name": "Bekaert Zwevegem site (registered office)",
+      "location": "Bekaertstraat 2, 8550 Zwevegem, Belgium",
+      "asset_type": "Wire products plant / HQ",
+      "source": "https://www.bekaert.com/content/dam/corporate/investors/ar25/Bekaert%20Annual%20Report%202025%20Document%20%2819%29.pdf",
+      "source_note": "Annual Report 2025 registered office address.",
+      "geocode_query": "Bekaertstraat 2, 8550 Zwevegem, Belgium"
+    },
+    {
+      "id": "heidelberg-wiesloch",
+      "company_id": "heidelberger-druckmaschinen",
+      "name": "Wiesloch-Walldorf press factory",
+      "location": "Gutenbergring, 69168 Wiesloch, Germany",
+      "asset_type": "Printing press factory",
+      "source": "https://www.heidelberg.com/global/en/about_heidelberg/company/production_sites/germany/wiesloch_walldorf/germany___wiesloch_walldorf.jsp",
+      "source_note": "Official site page: largest printing press factory.",
+      "geocode_query": "Gutenbergring, 69168 Wiesloch, Germany"
+    },
+    {
+      "id": "wackerneuson-reichertshofen",
+      "company_id": "wacker-neuson",
+      "name": "Reichertshofen plant",
+      "location": "Wackerstrasse 6, 85084 Reichertshofen, Germany",
+      "asset_type": "Compact equipment plant",
+      "source": "https://www.wackerneuson.co.uk/about-us/our-production-sites/reichertshofen-site",
+      "source_note": "Official production site page: 102,000 square metre facility.",
+      "geocode_query": "Wackerstrasse 6, 85084 Reichertshofen, Germany"
+    },
+    {
+      "id": "ponsse-vierema",
+      "company_id": "ponsse",
+      "name": "Vierema factory",
+      "location": "Ponssentie 22, FI-74200 Vierema, Finland",
+      "asset_type": "Forest machine factory",
+      "source": "https://www.ponsse.com/en/company/about-ponsse/factory",
+      "source_note": "Official factory page; coordinates approx. 63.7483 N, 27.0085 E (GLEIF geocode).",
+      "lat": 63.7483,
+      "lon": 27.0085
+    },
+    {
+      "id": "bulten-hallstahammar",
+      "company_id": "bulten",
+      "name": "Hallstahammar industrial property",
+      "location": "Hallstahammar, Sweden",
+      "asset_type": "Fastener plant / property (sale agreed)",
+      "source": "https://storage.mfn.se/27ad5ae6-f506-445d-8b66-8fd372ab7f2c/bulten-q3-report-2026.pdf",
+      "source_note": "Q3 2026 report: sale agreed, possession transfer scheduled December 2026. Street address not verified.",
+      "geocode_query": null
+    },
+    {
+      "id": "danieli-buttrio",
+      "company_id": "danieli",
+      "name": "Buttrio works (registered office)",
+      "location": "Via Nazionale 41, 33042 Buttrio (Udine), Italy",
+      "asset_type": "Steel plant engineering works",
+      "source": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-10/20261007_190283.pdf",
+      "source_note": "Corporate governance report 2026-10-07 lists registered office.",
+      "geocode_query": "Via Nazionale 41, 33042 Buttrio, Udine, Italy"
+    }
+  ]
+}
