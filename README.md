@@ -18,6 +18,10 @@ Live site (GitHub Pages, `main` branch, root): https://tutuleman.github.io/lizar
 - **Daily exception list**: maximum five rows filed since the last review, ranked; demo-only triage buttons.
 - **Physical Reality**: 15 registered assets. 12 have a free Sentinel-2 L2A availability check (scenes in the last 90 days over the registered point). 3 are marked "asset registered, no free image check yet". **No change detection was run and no physical change is claimed.**
 
+## Spec corrections
+
+Some lines in the research spec were wrong against primary sources (mandate and short book, emerging markets history, turnover, stock count, ownership, source separation, SEC alt-data example, SkySat prices, demand-score labels, satellite cost range). The corrected wording, sources and the repository scan result are in [CORRECTIONS.md](CORRECTIONS.md). The demo site does not repeat the superseded lines; `scripts/validate_data.py` checks for them.
+
 ## Data rules
 
 - Free data only. No paid feeds (no Planet, 2iQ, Bloomberg).
@@ -33,10 +37,11 @@ Live site (GitHub Pages, `main` branch, root): https://tutuleman.github.io/lizar
 - `data/assets.geo.json` - registered physical assets with address / coordinates source.
 - `data/physical_checks.json` - output of the free Sentinel-2 STAC availability check (as-of timestamp inside).
 - `scripts/fetch_physical_checks.py` - re-runs the free check: OpenStreetMap Nominatim geocoding + Element 84 Earth Search STAC (Sentinel-2 L2A). Rewrites `data/physical_checks.json`.
-- `scripts/validate_data.py` - offline schema, coverage, missing-data and privacy checks (no email, no phone, no placeholders).
+- `scripts/validate_data.py` - offline schema, coverage, missing-data and privacy checks (no email, no phone, no placeholders, no superseded spec lines).
 - `scripts/check_site.py` - local checks: references, JS syntax, served smoke test.
 - `scripts/check_links.py` - online check that every cited URL still returns HTTP 200 (one host, emarketstorage.it, blocks command-line clients with 403 and was opened in a browser).
 - `scripts/smoke_dom.js` - jsdom smoke test that renders every view (needs `jsdom` and a local server).
+- `CORRECTIONS.md` - copy corrections record: corrected wording and primary sources for the audit items.
 
 ## Re-run the checks
 
