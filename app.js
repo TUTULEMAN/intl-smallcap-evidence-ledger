@@ -52,8 +52,12 @@
     return h;
   }
 
+  function extraLinks(r) {
+    return (r.extra_sources || []).map((s) => ` <a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)} ↗</a>`).join("");
+  }
+
   function sourceLink(r) {
-    return `<a href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer">${esc(r.source_type)} ↗</a>`;
+    return `<a href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer">${esc(r.source_type)} ↗</a>${extraLinks(r)}`;
   }
 
   function rankCard(r, idx) {
@@ -100,7 +104,7 @@
       <div class="stat"><div class="v">${D.companies.length}</div><div class="l">Companies in starter universe</div></div>
       <div class="stat"><div class="v">${countries.length}</div><div class="l">Countries covered</div></div>
       <div class="stat"><div class="v">${totalRows}</div><div class="l">Cited evidence rows in total</div></div>
-      <div class="stat good"><div class="v">${physChecked}/${D.assets.assets.length}</div><div class="l">Registered assets with free Sentinel-2 scenes (last 90 days)</div></div>
+      <div class="stat good"><div class="v">${physChecked}/${D.assets.assets.length}</div><div class="l">Registered assets with free Sentinel-2 scenes within about 650 m of a geocoded point (last 90 days)</div></div>
       <div class="stat warn"><div class="v">0</div><div class="l">Physical changes claimed (change analysis not run)</div></div>
     </div>`;
 
@@ -114,7 +118,7 @@
     h += `<h2>Physical reality checks run on ${esc(D.site.as_of)}</h2>
     <div class="panel">
       <div class="note">${esc(D.checks.method)}</div>
-      <div class="note" style="margin-top:6px">Result: <strong>${physChecked} of ${D.assets.assets.length}</strong> registered assets have free Sentinel-2 L2A scenes over the site in the last 90 days.
+      <div class="note" style="margin-top:6px">Result: <strong>${physChecked} of ${D.assets.assets.length}</strong> registered assets have free Sentinel-2 L2A scenes within about 650 m of a geocoded point in the last 90 days. The point is geocoded from the published address and is not the plant polygon for every asset.
       <strong>No change detection was run. No physical change is claimed on this screen.</strong> See the Physical Reality view for each asset.</div>
     </div>`;
 
@@ -258,7 +262,7 @@
         const st = ch.status === "checked" ? `free Sentinel-2 scenes available (${ch.stac.scenes_in_window} in 90 days)` : "asset registered, no free image check yet";
         return `${esc(a.name)}: ${st}`;
       });
-      const linkRow = (r) => `<div class="ev-link"><span class="d">${esc(r.date)}</span><span class="chip ${r.thesis_effect}">${esc(r.thesis_effect)}</span><span>${esc(r.event_type)}. ${esc(r.magnitude_text.split(".")[0])}. <a href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer">source ↗</a></span></div>`;
+      const linkRow = (r) => `<div class="ev-link"><span class="d">${esc(r.date)}</span><span class="chip ${r.thesis_effect}">${esc(r.thesis_effect)}</span><span>${esc(r.event_type)}. ${esc(r.magnitude_text.split(".")[0])}. <a href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer">source ↗</a>${extraLinks(r)}</span></div>`;
       h += `<div class="contract">
         <div class="contract-top">
           <div><h3>${esc(c.name)}</h3><div class="meta">${esc(c.ticker)} · ${esc(c.exchange)} · ${esc(c.country)} · ${esc(c.sector)} · lifecycle: ${esc(c.lifecycle)}</div></div>
@@ -431,7 +435,7 @@
         <div><span class="k">POINT:</span> ${coords}</div>
         <div><span class="k">CHECK AS-OF:</span> ${esc(D.checks.as_of)}</div>
       </div>
-      <div class="small">${geoNote}</div>
+      <div class="small">${geoNote} Scenes are counted within about 650 m of this point.</div>
       <div class="claim"><b>No physical change claimed.</b> Change detection (footprint, yard, stockpile, construction stage) was not run. A free image being available is not evidence of activity or idleness.</div>`;
     } else {
       obs = `<div class="obs"><div><span class="k">STATUS:</span> asset registered, no free image check yet</div><div><span class="k">REASON:</span> ${esc(ch.note || "no verified address or coordinates")}</div></div>
@@ -448,11 +452,11 @@
   function viewPhysical() {
     const checked = D.assets.assets.filter((a) => (check(a.id) || {}).status === "checked").length;
     let h = `<h1>Physical Reality</h1>
-    <p class="sub">Asset-heavy names only. This view does one thing with free data: it asks the open Sentinel-2 archive whether scenes exist over each registered asset.
-    That is an <strong>availability check</strong>, not change detection. <strong>No physical change is claimed anywhere on this page.</strong></p>
+    <p class="sub">Asset-heavy names only. This view does one thing with free data: it asks the open Sentinel-2 archive whether scenes exist within about 650 m of the geocoded point for each registered asset.
+    The point is geocoded from the published address (town, street or site centroid) and is not the plant polygon for every asset. That is an <strong>availability check</strong>, not change detection. <strong>No physical change is claimed anywhere on this page.</strong></p>
     <div class="panel">
       <div class="note"><strong>Method (as of ${esc(D.checks.as_of)}):</strong> ${esc(D.checks.method)}</div>
-      <div class="note" style="margin-top:6px"><strong>Result:</strong> ${checked} of ${D.assets.assets.length} registered assets have free Sentinel-2 scenes in the last 90 days; the rest are marked <em>asset registered, no free image check yet</em>.</div>
+      <div class="note" style="margin-top:6px"><strong>Result:</strong> ${checked} of ${D.assets.assets.length} registered assets have free Sentinel-2 scenes within about 650 m of a geocoded point in the last 90 days; the rest are marked <em>asset registered, no free image check yet</em>. The point is not the plant polygon for every asset; each card shows the matched place name where the point was geocoded.</div>
       <div class="note warn" style="margin-top:6px"><strong>What this is not:</strong> no footprint, yard, stockpile, ship or construction measurement was run. No claim is made that a plant is busy, idle, expanding or damaged. Free optical scenes are cloud dependent; revisit is about 5 days. Commercial imagery (Planet, SkySat, SAR) was not bought or used.</div>
     </div>
     <h2>Registered assets <span class="count">${D.assets.assets.length} assets · ${D.companies.length} companies</span></h2>
