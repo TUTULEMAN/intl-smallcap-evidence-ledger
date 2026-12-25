@@ -21,6 +21,7 @@ import re
 import subprocess
 import sys
 import tempfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -169,9 +170,11 @@ def doc_issues(item, data):
 def main():
     items = urls()
     fails, blocked, good, docfails, infos = [], [], [], [], []
-    for item in items:
+    # Fetch concurrently; keep the original order for output and decisions.
+    with ThreadPoolExecutor(max_workers=10) as pool:
+        fetched = list(pool.map(lambda item: fetch(item["url"]), items))
+    for item, (code, data) in zip(items, fetched):
         label, u = item["label"], item["url"]
-        code, data = fetch(u)
         host = urlparse(u).netloc
         if code == "200":
             good.append((label, u))
