@@ -5,6 +5,9 @@ Each fact maps a wording in the walkthrough to one or more values computed from
 data/*.json. If a value in the doc differs from the data, or the wording is gone,
 the check names the doc line, the expected value and the actual value.
 
+The module is also imported by scripts/refresh_for_demo.py to compare figures
+and to rewrite only the changed figure substrings.
+
 Run:  python3 scripts/check_doc_numbers.py
 Exit 0 = one PASS line. Exit 1 = at least one mismatch.
 """
@@ -28,12 +31,8 @@ def search(pattern, text, what):
     return m.group(1)
 
 
-def main():
-    if not DOC.exists():
-        print("check_doc_numbers.py: FAIL docs/JON_DEMO.md not found")
-        return 1
-    lines = DOC.read_text(encoding="utf-8").splitlines()
-
+def build_facts():
+    """Return (checks, data_fails) for the current data files."""
     site = load("site.json")
     comp = load("companies.json")["companies"]
     ev = load("evidence.json")
@@ -133,38 +132,74 @@ def main():
     if on_scenes is not None:
         add("Onahama scenes", r"shows \*\*(\d+)\*\* scenes in its 90-day window", on_scenes)
     add("market cap not verified", r"\*\*(\d+)\*\* names \(Ponsse and Danieli\) show market cap not verified", len(mc_unverified))
+    return chk, data_fails
 
-    fails = list(data_fails)
+
+def mismatch_label(m):
+    return m["label"] + (f" ({m['field']})" if m["field"] else "")
+
+
+def mismatch_message(m):
+    return f"docs/JON_DEMO.md line {m['line_no']}: {mismatch_label(m)}: expected {m['new']}, actual {m['old']}"
+
+
+def evaluate(lines, checks):
+    """Compare doc lines with fact checks.
+
+    Returns (mismatches, missing, matched). Each mismatch is a dict with
+    line_no, label, field, old, new, start, end and line (text without newline).
+    """
+    mismatches, missing = [], []
     matched = 0
-    for c in chk:
+    for c in checks:
         hits = []
-        for no, line in enumerate(lines, 1):
+        for no, raw in enumerate(lines, 1):
+            line = raw.rstrip("\r\n")
             for m in re.finditer(c["pattern"], line):
-                hits.append((no, m))
+                hits.append((no, line, m))
         if not hits:
             exp = "/".join(c["expected"]) if isinstance(c["expected"], tuple) else c["expected"]
-            fails.append(f"docs/JON_DEMO.md: {c['label']}: expected {exp}, actual not found on any line")
+            missing.append(f"docs/JON_DEMO.md: {c['label']}: expected {exp}, actual not found on any line")
             continue
-        for no, m in hits:
+        for no, line, m in hits:
             groups = m.groups()
             exp = c["expected"]
             if isinstance(exp, tuple):
-                for name, e, a in zip(c["fields"], exp, groups):
+                for gi, (name, e) in enumerate(zip(c["fields"], exp)):
                     matched += 1
+                    a = groups[gi]
                     if a != e:
-                        fails.append(f"docs/JON_DEMO.md line {no}: {c['label']} ({name}): expected {e}, actual {a}")
+                        s, en = m.span(gi + 1)
+                        mismatches.append({
+                            "line_no": no, "label": c["label"], "field": name,
+                            "old": a, "new": e, "start": s, "end": en, "line": line,
+                        })
             else:
                 matched += 1
                 a = groups[0]
                 if a != exp:
-                    fails.append(f"docs/JON_DEMO.md line {no}: {c['label']}: expected {exp}, actual {a}")
+                    s, en = m.span(1)
+                    mismatches.append({
+                        "line_no": no, "label": c["label"], "field": None,
+                        "old": a, "new": exp, "start": s, "end": en, "line": line,
+                    })
+    return mismatches, missing, matched
 
+
+def main():
+    if not DOC.exists():
+        print("check_doc_numbers.py: FAIL docs/JON_DEMO.md not found")
+        return 1
+    lines = DOC.read_text(encoding="utf-8").splitlines()
+    checks, data_fails = build_facts()
+    mismatches, missing, matched = evaluate(lines, checks)
+    fails = list(data_fails) + missing + [mismatch_message(m) for m in mismatches]
     if fails:
         for f in fails:
             print("FAIL:", f)
-        print(f"check_doc_numbers.py: FAIL ({len(fails)} mismatches, {len(chk)} facts checked)")
+        print(f"check_doc_numbers.py: FAIL ({len(fails)} mismatches, {len(checks)} facts checked)")
         return 1
-    print(f"check_doc_numbers.py: PASS ({len(chk)} facts, {matched} values matched live data)")
+    print(f"check_doc_numbers.py: PASS ({len(checks)} facts, {matched} values matched live data)")
     return 0
 
 
