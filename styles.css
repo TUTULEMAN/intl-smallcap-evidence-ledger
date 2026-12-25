@@ -355,3 +355,13 @@ tr:hover td{background:#1a110c}
 
 #sound-toggle{margin-left:auto;letter-spacing:.08em}
 @media(max-width:900px){#sound-toggle{margin-left:0}}
+
+/* 390 px phone width: rank and exception headers wrap so name, ticker, score and bars stay visible. */
+@media(max-width:600px){
+  .rank-head{flex-wrap:wrap;white-space:normal;overflow:visible;row-gap:4px}
+  .rank-head .glyph,.rank-head .tick,.rank-head .co,.rank-head .score,.rank-head .bars,.rank-head .chip{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+  .rank-head .tick{flex:0 0 auto}
+  .rank-head .score{margin-left:auto}
+  .rank-card>div,.exc .rank-card>div{min-width:0}
+  .pack-head{flex-wrap:wrap;gap:8px}
+}

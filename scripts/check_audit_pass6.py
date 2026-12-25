@@ -857,6 +857,31 @@ def proof_16_static():
     return out
 
 
+def proof_17_browser():
+    """390 px rank header must wrap so name, ticker, score and bars all show."""
+    dst, _td = copy_repo()
+    mutate(
+        dst / "styles.css",
+        ".rank-head{flex-wrap:wrap;white-space:normal;overflow:visible;row-gap:4px}",
+        ".rank-head{flex-wrap:nowrap;white-space:nowrap;overflow:hidden;row-gap:4px}",
+    )
+    run([sys.executable, "scripts/make_offline_bundle.py"], dst, timeout=60)
+    code, text = run([sys.executable, "scripts/check_ui_states.py"], dst, timeout=240)
+    return [record("browser 390 px narrow header nowrap on rank cards, decisions, Monday pack and exceptions", "check_ui_states.py with narrow .rank-head restored to nowrap", code, text, "390 px narrow layout")]
+
+
+def proof_17_static():
+    """Browser-free narrow CSS guard catches the nowrap header rule."""
+    dst, _td = copy_repo()
+    mutate(
+        dst / "styles.css",
+        ".rank-head{flex-wrap:wrap;white-space:normal;overflow:visible;row-gap:4px}",
+        ".rank-head{flex-wrap:nowrap;white-space:nowrap;overflow:hidden;row-gap:4px}",
+    )
+    code, text = run([sys.executable, "scripts/check_ui_states.py", "--static"], dst, env=NO_BROWSER_ENV, timeout=30)
+    return [record("static narrow CSS guard (no browser)", "PATH='' python3 scripts/check_ui_states.py --static", code, text, "[narrow layout]")]
+
+
 PROOFS = {
     1: (proof_1_browser, proof_1_static),
     2: (proof_2, None),
@@ -874,6 +899,7 @@ PROOFS = {
     14: (proof_14, None),
     15: (proof_15_browser, proof_15_static),
     16: (proof_16_browser, proof_16_static),
+    17: (proof_17_browser, proof_17_static),
 }
 
 

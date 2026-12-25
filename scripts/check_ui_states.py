@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Playwright pass over the reachable stranger states in Smallcap Codex.
 
+Also checks 390 px narrow layout in What changed, decision views, Monday pack
+and Daily exceptions (headers must wrap so name, ticker, score and bars stay
+visible). Run with --static for the browser-free narrow CSS guard.
+
 States checked across all 11 views:
   * view opened without a hash (default What changed)
   * view opened by hash deep link
@@ -17,6 +21,7 @@ or page error. Failures print the state, view, expected and actual values.
 Run: python3 scripts/check_ui_states.py
 """
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -27,7 +32,75 @@ sys.path.insert(0, str(SCRIPTS))
 import check_live_figures as clf  # noqa: E402
 
 
+def static_narrow_check():
+    """Browser-free guard for the 390 px rank header CSS and exception header markup."""
+    findings = []
+    css_path = ROOT / "styles.css"
+    try:
+        css = css_path.read_text(encoding="utf-8")
+    except Exception as e:  # noqa: BLE001
+        print(f'check_ui_states.py: FAIL [narrow layout] styles.css expected="readable CSS" actual="{e}"')
+        return 1
+    css = re.sub(r"/\*.*?\*/", " ", css, flags=re.S)
+
+    def media_blocks(text, width=600):
+        out = []
+        for m in re.finditer(r"@media\s*\(\s*max-width\s*:\s*" + str(width) + r"px\s*\)\s*\{", text):
+            i = m.end()
+            start = i
+            depth = 1
+            while i < len(text) and depth:
+                if text[i] == "{":
+                    depth += 1
+                elif text[i] == "}":
+                    depth -= 1
+                i += 1
+            out.append(text[start:i - 1])
+        return out
+
+    narrow = "\n".join(media_blocks(css, 600))
+    for prop, need in (("flex-wrap", "wrap"), ("white-space", "normal"), ("overflow", "visible")):
+        vals = []
+        for block in re.findall(r"\.rank-head\s*\{([^}]*)\}", css):
+            for m in re.finditer(r"(?:^|;)\s*" + prop + r"\s*:\s*([^;]+)", block):
+                vals.append(m.group(1).strip())
+        actual = vals[-1] if vals else "missing"
+        if actual != need:
+            findings.append(f'styles.css .rank-head last {prop} expected="{need}" actual="{actual}"')
+    if not narrow:
+        findings.append('styles.css expected="a @media(max-width:600px) block" actual="missing"')
+    else:
+        head_rules = " ".join(re.findall(r"\.rank-head\s*\{([^}]*)\}", narrow))
+        for prop, need in (("flex-wrap", "wrap"), ("white-space", "normal"), ("overflow", "visible")):
+            if not re.search(r"(?:^|;)\s*" + prop + r"\s*:\s*" + need + r"\b", head_rules):
+                findings.append(f'styles.css narrow .rank-head expected="{prop}: {need}" actual="missing in @media(max-width:600px)"')
+        if not re.search(r"\.rank-card\s*>\s*div[^{]*\{[^}]*min-width\s*:\s*0", narrow):
+            findings.append('styles.css narrow expected=".rank-card > div min-width: 0" actual="missing in @media(max-width:600px)"')
+        if not re.search(r"\.pack-head\s*\{[^}]*flex-wrap\s*:\s*wrap", narrow):
+            findings.append('styles.css narrow expected=".pack-head flex-wrap: wrap" actual="missing in @media(max-width:600px)"')
+    try:
+        app_src = (ROOT / "app.js").read_text(encoding="utf-8")
+    except Exception as e:  # noqa: BLE001
+        app_src = ""
+        findings.append(f'app.js expected="readable source for exception header check" actual="{e}"')
+    if app_src:
+        start = app_src.find("function viewExceptions()")
+        end = app_src.find("function assetCard", start if start >= 0 else 0)
+        seg = app_src[start:end] if start >= 0 and end > start else ""
+        if 'class="score"' not in seg or "signalBars(r._score)" not in seg:
+            findings.append('app.js viewExceptions header expected="score and signalBars in the rank-head" actual="missing"')
+    if findings:
+        for f in findings:
+            print(f"check_ui_states.py: FAIL [narrow layout] {f}")
+        print(f"check_ui_states.py: FAIL [narrow layout] ({len(findings)} problem(s))")
+        return 1
+    print("check_ui_states.py: PASS --static [narrow layout] (narrow media wraps .rank-head with flex-wrap wrap, white-space normal, overflow visible, min-width 0 and wrapping pack-head; Daily exceptions header includes score and signal bars)")
+    return 0
+
+
 def main():
+    if "--static" in sys.argv[1:]:
+        return static_narrow_check()
     runner = SCRIPTS / "ui_states_runner.js"
     offline = ROOT / "dist" / "smallcap-codex-offline.html"
     if not runner.is_file():

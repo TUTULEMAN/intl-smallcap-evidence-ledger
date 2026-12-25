@@ -233,6 +233,69 @@ async function verify(page, watcher, before, state, view, h1, sentences, extra) 
     });
     await ctx.close();
 
+    /* ---------- 390 px narrow layout: headers wrap, all parts visible ---------- */
+    const ctxN = await browser.newContext({ viewport: { width: 390, height: 844 } });
+    const pageN = await ctxN.newPage();
+    const watcherN = watchPage(pageN);
+    const narrowViews = ["changed", "dec-Enter", "dec-Hold", "dec-Add", "dec-Trim", "dec-Exit", "monday", "exceptions"];
+    for (const v of narrowViews) {
+      await pageN.goto(base + "?narrow=" + v + "#" + v, { waitUntil: "networkidle" });
+      await pageN.waitForSelector("#tabs button");
+      before = watcherN.errors.length;
+      watcherN.tag.state = "390 px narrow layout"; watcherN.tag.view = v;
+      await verify(pageN, watcherN, before, "390 px narrow layout", v, H1[v], SENTENCE[v], async (p) => {
+        const r = await p.evaluate(() => {
+          const clean = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
+          const vw = window.innerWidth;
+          const docOverflow = document.documentElement.scrollWidth - vw;
+          const heads = Array.from(document.querySelectorAll("#view .rank-head"));
+          const problems = [];
+          if (!heads.length) problems.push({ kind: "no rank head", detail: "no .rank-head found in view" });
+          heads.forEach((head, idx) => {
+            const hr = head.getBoundingClientRect();
+            const hcs = getComputedStyle(head);
+            if (hcs.flexWrap !== "wrap") problems.push({ kind: "head not wrapping", detail: `head#${idx} flex-wrap=${hcs.flexWrap} expected wrap` });
+            if (hcs.whiteSpace !== "normal") problems.push({ kind: "head nowrap", detail: `head#${idx} white-space=${hcs.whiteSpace} expected normal` });
+            if (hcs.overflow === "hidden") problems.push({ kind: "head overflow hidden", detail: `head#${idx} overflow=${hcs.overflow} expected visible` });
+            const headOverflow = head.scrollWidth - head.clientWidth;
+            if (headOverflow > 1) problems.push({ kind: "head overflow", detail: `head#${idx} scrollWidth ${head.scrollWidth} clientWidth ${head.clientWidth}` });
+            if (hr.right > vw + 0.5 || hr.left < -0.5) problems.push({ kind: "head outside viewport", detail: `head#${idx} left ${hr.left.toFixed(1)} right ${hr.right.toFixed(1)} vw ${vw}` });
+            for (const sel of [".tick", ".co", ".score", ".bars"]) {
+              const el = head.querySelector(sel);
+              if (!el) { problems.push({ kind: "missing " + sel, detail: `head#${idx} ${clean(head.textContent).slice(0, 60)} missing ${sel}` }); continue; }
+              const cs = getComputedStyle(el);
+              const r = el.getBoundingClientRect();
+              if (cs.display === "none" || cs.visibility === "hidden" || r.width <= 0 || r.height <= 0) {
+                problems.push({ kind: "hidden " + sel, detail: `head#${idx} ${sel} display=${cs.display} visibility=${cs.visibility} size=${r.width}x${r.height}` });
+                continue;
+              }
+              if (r.left < hr.left - 1.5 || r.right > hr.right + 1.5 || r.right > vw + 0.5 || r.left < -0.5) {
+                problems.push({ kind: "clipped " + sel, detail: `head#${idx} ${sel} rect ${r.left.toFixed(1)}..${r.right.toFixed(1)} head ${hr.left.toFixed(1)}..${hr.right.toFixed(1)} vw ${vw}` });
+              }
+            }
+            for (const el of Array.from(head.children)) {
+              const cs = getComputedStyle(el);
+              if (cs.display === "none" || cs.visibility === "hidden") continue;
+              const r = el.getBoundingClientRect();
+              if (r.width <= 0 || r.height <= 0) continue;
+              if (r.left < hr.left - 1.5 || r.right > hr.right + 1.5 || r.right > vw + 0.5 || r.left < -0.5) {
+                problems.push({ kind: "child clipped", detail: `head#${idx} child ${el.className || el.tagName} rect ${r.left.toFixed(1)}..${r.right.toFixed(1)} head ${hr.left.toFixed(1)}..${hr.right.toFixed(1)} vw ${vw}` });
+              }
+            }
+          });
+          return { vw, docOverflow, heads: heads.length, problems: problems.slice(0, 8) };
+        });
+        const ok = r.vw === 390 && r.docOverflow <= 1 && r.problems.length === 0;
+        return {
+          ok,
+          expected: "390 px viewport: document scrollWidth <= 390 and every rank head wraps with ticker, name, score and bars visible inside the head and viewport",
+          actual: `innerWidth=${r.vw} docOverflow=${r.docOverflow} heads=${r.heads} problems=${r.problems.map((x) => x.kind + ": " + x.detail).join(" | ") || "none"}`,
+          why: "390 px rank header layout failed",
+        };
+      });
+    }
+    await ctxN.close();
+
     /* ---------- online page loaded, then browser network off ---------- */
     const ctx2 = await browser.newContext({ viewport: { width: 1440, height: 1000 } });
     const page2 = await ctx2.newPage();

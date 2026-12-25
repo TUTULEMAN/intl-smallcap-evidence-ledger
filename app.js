@@ -555,6 +555,8 @@
             <span class="co">${esc(c.name)}</span><span class="tick" data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.ticker)} · ${esc(c.country)}</span>
             <span class="chip" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "event_type"))}">${esc(r.event_type)}</span>
             ${(r.decisions || []).map((d) => `<span class="chip dec">${esc(d)}</span>`).join(" ")}
+            <span class="score" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "rank_score"))}" title="Composite rank score: recency 45%, materiality 35%, confidence 10%, thesis effect 10%">σ ${r._score.toFixed(2)}</span>
+            ${signalBars(r._score)}
           </div>
           <div class="ev-sum" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "summary_en"))}">${esc(r.summary_en)}</div>
           <div class="ev-mag" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "magnitude_text"))}">MAGNITUDE: ${esc(r.magnitude_text)}</div>
