@@ -172,3 +172,33 @@ td.src{font-family:var(--mono);font-size:11px;white-space:nowrap}
 .empty{padding:24px;text-align:center;color:var(--muted);font-family:var(--mono);border:1px dashed var(--line2);border-radius:6px;background:var(--bg2)}
 .small{font-size:11.5px;color:var(--muted)}
 hr.sep{border:none;border-top:1px solid var(--line);margin:14px 0}
+
+/* Narrow phone widths: single-column cards, wrapping chips and text, no sideways page scroll. */
+@media(max-width:600px){
+  #app{padding:0 12px 24px}
+  .masthead{gap:8px}
+  .brand{min-width:0}
+  .brand-title{font-size:17px;overflow-wrap:anywhere}
+  .brand-tag{overflow-wrap:anywhere}
+  .mast-right{text-align:left}
+  .contracts,.asset-grid{grid-template-columns:1fr}
+  .contract,.asset,.two-col>div,.grid2>div{min-width:0}
+  .rank-card{grid-template-columns:28px minmax(0,1fr);gap:8px;padding:10px}
+  .rank-card>div,.contract-top>div{min-width:0}
+  .rank-card .chip,.contract-top .chip{white-space:normal;overflow-wrap:anywhere}
+  .ev-title,.ev-sum,.ev-mag,.ev-foot,.rank-head,.ev-link,.ev-link>span,.contract .meta,.contract .thesis,.contract li,.asset .name,.asset .where,.asset .obs,.asset .claim,.asset .small,.panel,.note,.pack-sec,.mini-table td,.mini-table th{overflow-wrap:anywhere}
+  .ev-link{flex-wrap:wrap}
+  .ev-link>span:last-child{min-width:0}
+  .foot-meta{white-space:normal}
+  .filters label{max-width:100%}
+  .filters input{min-width:0;width:100%}
+  .mini-table td,.mini-table th{white-space:normal}
+  .pack{padding:12px}
+  .tabs{gap:2px}
+  .tabs button{padding:8px 9px;font-size:12.5px}
+  .tabs .grp{margin-right:2px;padding-right:2px}
+  .modal{padding:20px 10px}
+  .modal-box{padding:16px 14px}
+  h1{font-size:19px}
+  .stat .v{font-size:20px}
+}
