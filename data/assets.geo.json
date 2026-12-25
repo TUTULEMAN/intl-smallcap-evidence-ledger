@@ -1,5 +1,5 @@
 {
-  "note": "Registered physical assets for the Physical Reality view. Coordinates are used only to ask the free Sentinel-2 archive whether scenes exist within about 650 m of the point. The point is geocoded from the published address and is not the plant polygon for every asset. Availability check only; no change detection.",
+  "note": "Registered physical assets for the Physical Reality view. Coordinates are used only to ask the free Sentinel-2 archive whether scenes exist within about 650 m of the point. Where coordinates are recorded they come from the source named on the card (official site map, public map place data, Global Energy Monitor wiki or GLEIF); otherwise the published address is geocoded once with OpenStreetMap Nominatim. The point is not the plant polygon for every asset. Availability check only; no change detection.",
   "assets": [
     {
       "id": "nittetsu-torigatayama",
@@ -29,6 +29,7 @@
       "asset_type": "Chemical plant",
       "source": "https://www.nippon-soda.co.jp/profile/domestic.html",
       "source_note": "Official domestic sites page; map link gives approx. 36.7659 N, 137.0169 E.",
+      "coord_source": "Official Nippon Soda domestic sites page map link (approximate coordinates)",
       "lat": 36.7659,
       "lon": 137.0169
     },
@@ -50,6 +51,7 @@
       "asset_type": "Zinc refinery / recycling",
       "source": "http://www.toho-zinc.co.jp/company/map/onahama.html",
       "source_note": "Official plant page. Map on the official page is centred on the plant at 36.9483958 N, 140.8738402 E. The earlier Nominatim town query matched the Onahama expressway interchange and was replaced by that point. Zinc roaster and sulfuric acid line stopped under the Dec 2024 plan.",
+      "coord_source": "Official Toho Zinc Onahama plant page map point",
       "geocode_query": null,
       "lat": 36.9483958,
       "lon": 140.8738402
@@ -62,6 +64,7 @@
       "asset_type": "Zinc smelter",
       "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000753",
       "source_note": "2025 business report; site listed in DART filings. Coordinates from public map place data.",
+      "coord_source": "Public map place data",
       "lat": 37.0432031,
       "lon": 129.0580563
     },
@@ -93,6 +96,7 @@
       "asset_type": "Integrated steelworks",
       "source": "https://www.salzgitter-ag.com/en/company/business-units/steel-production.html",
       "source_note": "Official business unit page. Coordinates from Global Energy Monitor wiki (52.161794, 10.409371).",
+      "coord_source": "Global Energy Monitor wiki",
       "lat": 52.161794,
       "lon": 10.409371
     },
@@ -134,6 +138,7 @@
       "asset_type": "Forest machine factory",
       "source": "https://www.ponsse.com/en/company/about-ponsse/factory",
       "source_note": "Official factory page; coordinates approx. 63.7483 N, 27.0085 E (GLEIF geocode).",
+      "coord_source": "GLEIF geocode",
       "lat": 63.7483,
       "lon": 27.0085
     },
