@@ -6,7 +6,7 @@ For Max. Open the live site: https://tutuleman.github.io/lizard-evidence-ledger/
 
 ## Minute 0: What changed (opens first)
 
-The site opens on **What changed**. The data as-of date is **2026-12-24**, the last review date is **2026-11-01**, and the next Monday pack date is **2026-12-28**.
+The site opens on **What changed**. The data as-of date is **2026-12-25**, the last review date is **2026-11-01**, and the next Monday pack date is **2026-12-28**.
 
 Read the stat cards across the top:
 - **5** new evidence rows since the last review.
@@ -35,9 +35,9 @@ Open **Monday pack**. Review date **2026-12-28**; the window runs since **2026-1
 
 ## Minute 4: Physical Reality
 
-Open **Physical Reality**. It lists **15** registered assets across **14** companies. **12** have free Sentinel-2 L2A scenes within about 650 m of a geocoded point in the last 90 days; **3** are marked "asset registered, no free image check yet". The check ran as of **2026-12-24T20:31:15Z**.
+Open **Physical Reality**. It lists **15** registered assets across **14** companies. **12** have free Sentinel-2 L2A scenes within about 650 m of a geocoded point in the last 90 days; **3** are marked "asset registered, no free image check yet". The check ran as of **2026-12-25T11:51:26Z**.
 
-Read the warning on the page: "What this is not: no footprint, yard, stockpile, ship or construction measurement was run. No claim is made that a plant is busy, idle, expanding or damaged." Each card shows the scene count, window, latest scene, clearest scene, point and check as-of. The point is not the plant polygon for every asset; each card shows the matched place name where the point was geocoded. The Onahama card uses the plant map point on the official Toho Zinc page, **36.9484 N, 140.8738 E**, and shows **46** scenes in its 90-day window.
+Read the warning on the page: "What this is not: no footprint, yard, stockpile, ship or construction measurement was run. No claim is made that a plant is busy, idle, expanding or damaged." Each card shows the scene count, window, latest scene, clearest scene, point and check as-of. The point is not the plant polygon for every asset; each card shows the matched place name where the point was geocoded. The Onahama card uses the plant map point on the official Toho Zinc page, **36.9484 N, 140.8738 E**, and shows **45** scenes in its 90-day window.
 
 ## Minute 5: three things to say out loud about limits
 
@@ -48,3 +48,8 @@ Read the warning on the page: "What this is not: no footprint, yard, stockpile, 
 ## Before you meet Jon
 
 Every number in this file is checked against the data files by `python3 scripts/check_doc_numbers.py`. Run it with the other checks after any data change; the README lists the routine.
+
+## Meeting day
+Run `python3 scripts/refresh_for_demo.py` and read the PASS line.
+If a figure moved, run `python3 scripts/refresh_for_demo.py --update-doc`, then read the PASS line again.
+Then open the live URL: https://tutuleman.github.io/lizard-evidence-ledger/
