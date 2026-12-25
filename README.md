@@ -43,12 +43,14 @@ Some lines in the research spec were wrong against primary sources (mandate and 
 - `scripts/check_links.py` - online check that every cited URL still returns HTTP 200 (one host, emarketstorage.it, blocks command-line clients with 403 and was opened in a browser), and that the linked document date and title match the row date and cited title (URL file name date, PDF metadata date, HTML date and title words).
 - `scripts/smoke_dom.js` - jsdom smoke test that renders every view (needs `jsdom` and a local server).
 - `scripts/check_doc_numbers.py` - checks every figure in `docs/JON_DEMO.md` against the data files (exit 0 = one PASS line; exit 1 names the doc line, expected value and actual value).
-- `docs/JON_DEMO.md` - five-minute walkthrough for Max before a demo for Jon: what to open first, the five decision views, the Monday pack, Physical Reality and the three spoken limits.
+- `scripts/refresh_for_demo.py` - meeting-day one command: fetch physical checks, rebuild derived `data/site.json` as_of, run every check, compare doc figures; exits 1 on stale figures without rewriting the doc; `--update-doc` rewrites only the changed figures and re-runs the checks.
+- `docs/JON_DEMO.md` - five-minute walkthrough for Max before a demo for Jon: what to open first, the five decision views, the Monday pack, Physical Reality, the three spoken limits and the four-line meeting-day steps.
 - `CORRECTIONS.md` - copy corrections record: corrected wording and primary sources for the audit items.
 
 ## Re-run the checks
 
 ```bash
+python3 scripts/refresh_for_demo.py   # meeting day: fetch, rebuild, every check, compare doc figures
 python3 scripts/validate_data.py      # offline data + privacy checks
 python3 scripts/check_site.py         # static + served smoke test
 python3 scripts/check_doc_numbers.py  # figures in docs/JON_DEMO.md match data/*.json
