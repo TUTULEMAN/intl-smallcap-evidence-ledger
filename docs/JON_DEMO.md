@@ -1,0 +1,50 @@
+# Walkthrough for Jon (about 5 minutes)
+
+For Max. Open the live site: https://tutuleman.github.io/lizard-evidence-ledger/
+
+**What this is not:** a research demo, not investment advice. There is no customer commitment. It uses free data only. No physical change is claimed.
+
+## Minute 0: What changed (opens first)
+
+The site opens on **What changed**. The data as-of date is **2026-12-24**, the last review date is **2026-11-01**, and the next Monday pack date is **2026-12-28**.
+
+Read the stat cards across the top:
+- **5** new evidence rows since the last review.
+- **14** companies in the starter universe, across **7** countries (4 Japan, 3 Korea, 7 Europe).
+- **32** cited evidence rows in total.
+- **12/15** registered assets have free Sentinel-2 scenes within about 650 m of a geocoded point in the last 90 days.
+- **0** physical changes claimed.
+
+Below the cards, the 5 new rows are ranked. They touch 2 companies, Heidelberg Druckmaschinen and Nippon Soda, in 2 countries, Germany and Japan. Each card names the source, the as-of date and the rank score.
+
+## Minutes 1 and 2: the five decision views
+
+Each decision view repeats the question from the spec and lists the cited rows that touch it. Read the question first, then the four counts.
+
+- **Enter** asks: "Is this orphan quality before coverage and perception normalise, at a price offering the required three-year bear and base return?" The view has **7** rows, **6** companies, **2** new rows, **0** break a thesis line. A note says valuation, the three-year bear and base return test and price zones are not checked; the portfolio manager owns those assumptions.
+- **Hold** asks: "Is quality persisting, reinvention real, capital allocation aligned, and governance not leaking value from minorities?" The view has **13** rows, **10** companies, **2** new rows, **0** break a thesis line. A note says quality scores are not computed.
+- **Add** asks: "Is there a perception or liquidity dislocation without a thesis break, with insider, major-holder, or buyback alignment and a wider valuation gap?" The view has **8** rows, **5** companies, **2** new rows, **0** break a thesis line.
+- **Trim** asks: "Has price run ahead of evidence, local retail euphoria risen, position liquidity risk grown, or lifecycle quality faded?" The view has **4** rows, **3** companies, **1** new row, **3** break a thesis line. The yellow warning says the starter set has no verified price, attention or liquidity feed, so these are filed capital-return signals only and not a complete Trim screen.
+- **Exit** asks: "Did thesis evidence break, guidance credibility collapse, an auditor or governance red flag appear, a controlling holder expropriate minorities, the balance sheet weaken, or a tender or squeeze-out force a decision?" The view has **14** rows, **9** companies, **1** new row, **10** break a thesis line.
+
+If Jon asks for the raw list, open **Evidence Ledger** (**32** rows; filter by decision, country or text). **Thesis contracts** has **14** company cards with thesis, kill criteria and the rows that confirm, break or watch. **Daily exceptions** shows **5** items today.
+
+## Minute 3: Monday pack
+
+Open **Monday pack**. Review date **2026-12-28**; the window runs since **2026-11-01**. Section 01 states **14** companies across **7** countries and **32** cited evidence rows, with **5** new rows touching **2** companies and **2** countries. Section 02 says no portfolio weights, position sizes or prices are shown: no position data and no price feed. Section 05, reporting calendar: "Not enough data." Section 07 shows three physical-evidence cards, availability only. Section 08, decision journal: not started.
+
+## Minute 4: Physical Reality
+
+Open **Physical Reality**. It lists **15** registered assets across **14** companies. **12** have free Sentinel-2 L2A scenes within about 650 m of a geocoded point in the last 90 days; **3** are marked "asset registered, no free image check yet". The check ran as of **2026-12-24T20:31:15Z**.
+
+Read the warning on the page: "What this is not: no footprint, yard, stockpile, ship or construction measurement was run. No claim is made that a plant is busy, idle, expanding or damaged." Each card shows the scene count, window, latest scene, clearest scene, point and check as-of. The point is not the plant polygon for every asset; each card shows the matched place name where the point was geocoded. The Onahama card uses the plant map point on the official Toho Zinc page, **36.9484 N, 140.8738 E**, and shows **46** scenes in its 90-day window.
+
+## Minute 5: three things to say out loud about limits
+
+1. **Free data only.** The site label says "FREE DATA ONLY". The Physical Reality page says commercial imagery (Planet, SkySat, SAR) was not bought or used. The checks use free Sentinel-2 scenes and free OpenStreetMap Nominatim geocoding.
+2. **No price or attention feed.** The Monday pack says no position data and no price feed. The Trim warning says no verified price, attention or liquidity feed. No prices or weights are shown. **2** names (Ponsse and Danieli) show market cap not verified; free float is not checked for most names.
+3. **No physical change claimed.** Physical Reality is an availability check only: it asks whether free Sentinel-2 scenes exist within about 650 m of the geocoded point, not what happens at the site. Change detection was not run. The view shows **0** physical changes claimed, and the note says "No physical change claimed" on every checked asset card.
+
+## Before you meet Jon
+
+Every number in this file is checked against the data files by `python3 scripts/check_doc_numbers.py`. Run it with the other checks after any data change; the README lists the routine.
