@@ -80,7 +80,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   const tb = doc.querySelector("[data-triage]");
   if (tb) { tb.click(); await sleep(20); if (!doc.querySelector(".triage button.on")) { console.error("FAIL triage did not toggle"); fail++; } }
 
-  if (!doc.querySelector(".label-bar").textContent.includes("RESEARCH DEMO")) { console.error("FAIL disclaimer missing"); fail++; }
+  if (!doc.querySelector(".label-bar").textContent.includes("OPEN SOURCE")) { console.error("FAIL disclaimer missing"); fail++; }
 
   if (errors.length) { console.error("Console/jsdom errors:", errors.slice(0, 5)); fail++; }
   console.log(fail ? `smoke_dom: ${fail} FAILURES` : "smoke_dom: all views rendered OK");

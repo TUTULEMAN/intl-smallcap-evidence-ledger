@@ -25,7 +25,7 @@ GEO_IN = ROOT / "data" / "assets.geo.json"
 OUT = ROOT / "data" / "physical_checks.json"
 STAC = "https://earth-search.aws.element84.com/v1/search"
 NOMINATIM = "https://nominatim.openstreetmap.org/search"
-UA = "lizard-evidence-ledger-research-demo/1.0 (public research demo)"
+UA = "smallcap-codex/1.0 (open-source international small-cap research tool)"
 WINDOW_DAYS = 90
 STAC_PAGE_LIMIT = 100
 

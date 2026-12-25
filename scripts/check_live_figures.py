@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Live figure check for the Evidence Ledger demo.
+"""Live figure check for Smallcap Codex.
 
 Starts the site locally, loads it in headless Chromium, clicks all 11 views and
 collects every visible number with its view and label. Each rendered figure is
@@ -32,9 +32,9 @@ The browser runner lives in scripts/live_figures_runner.js and its view
 extraction in scripts/live_figures_extract.js.
 
 Run:  python3 scripts/check_live_figures.py
-      python3 scripts/check_live_figures.py --offline dist/lizard-demo-offline.html
+      python3 scripts/check_live_figures.py --offline dist/smallcap-codex-offline.html
 Requires Node with Playwright (headless Chromium) and acorn. If the npm packages
-are missing, the script installs them once into ~/.cache/lizard-live-node.
+are missing, the script installs them once into ~/.cache/smallcap-codex-live-node.
 """
 import argparse
 import json
@@ -66,8 +66,8 @@ def module_dirs():
         if part:
             out.append(part)
     out += [str(ROOT / "node_modules"),
-            str(Path.home() / ".cache" / "lizard-demo-node" / "node_modules"),
-            str(Path.home() / ".cache" / "lizard-live-node" / "node_modules")]
+            str(Path.home() / ".cache" / "smallcap-codex-node" / "node_modules"),
+            str(Path.home() / ".cache" / "smallcap-codex-live-node" / "node_modules")]
     return out
 
 
@@ -77,7 +77,7 @@ def ensure_modules():
     acorn = find_module(dirs, "acorn")
     if pw and acorn:
         return pw, acorn
-    cache = Path.home() / ".cache" / "lizard-live-node"
+    cache = Path.home() / ".cache" / "smallcap-codex-live-node"
     print(f"check_live_figures.py: installing playwright and acorn once into {cache}", flush=True)
     env = os.environ.copy()
     env["PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD"] = "1"
@@ -94,7 +94,7 @@ def ensure_modules():
 
 
 def find_chromium():
-    env = os.environ.get("LIZARD_CHROMIUM")
+    env = os.environ.get("SMALLCAP_CHROMIUM")
     if env and Path(env).is_file():
         return env
     home_cache = Path(os.environ.get("PLAYWRIGHT_BROWSERS_PATH") or (Path.home() / ".cache" / "ms-playwright"))
@@ -133,7 +133,7 @@ def q(s, limit=180):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Audit rendered figures in the Lizard demo.")
+    ap = argparse.ArgumentParser(description="Audit rendered figures in Smallcap Codex.")
     ap.add_argument("--offline", metavar="HTML", help="audit a self-contained offline HTML file over file://")
     args = ap.parse_args()
     offline = None
@@ -152,7 +152,7 @@ def main():
         return 1
     env = build_env(pw, acorn)
     env["LIVE_EXTRACT"] = str(EXTRACT_JS_PATH)
-    with tempfile.TemporaryDirectory(prefix="lizard-live-") as tmp:
+    with tempfile.TemporaryDirectory(prefix="smallcap-codex-live-") as tmp:
         runner = Path(tmp) / "live_runner.js"
         runner.write_text(RUNNER_JS_PATH.read_text(encoding="utf-8"), encoding="utf-8")
         cmd = ["node", str(runner), str(ROOT)] + ([str(offline)] if offline else [])

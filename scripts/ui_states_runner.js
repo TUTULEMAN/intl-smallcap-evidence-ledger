@@ -1,4 +1,4 @@
-/* Playwright pass over the states a stranger can reach in the Lizard demo.
+/* Playwright pass over the states a stranger can reach in Smallcap Codex.
    Checks all 11 views: deep links, no hash, unknown hashes, reload, filters
    with no matches, companies/assets with no physical check, and the offline
    bundle with the browser network off. Requires playwright in LIVE_PLAYWRIGHT. */
@@ -8,7 +8,7 @@ const http = require("http");
 const { chromium } = require(process.env.LIVE_PLAYWRIGHT || "playwright");
 
 const ROOT = path.resolve(process.argv[2] || ".");
-const OFFLINE = path.resolve(process.argv[3] || path.join(ROOT, "dist", "lizard-demo-offline.html"));
+const OFFLINE = path.resolve(process.argv[3] || path.join(ROOT, "dist", "smallcap-codex-offline.html"));
 const MIME = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json; charset=utf-8" };
 const VIEWS = ["changed", "dec-Enter", "dec-Hold", "dec-Add", "dec-Trim", "dec-Exit", "ledger", "contracts", "monday", "exceptions", "physical"];
 const H1 = {

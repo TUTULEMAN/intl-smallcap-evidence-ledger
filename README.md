@@ -1,26 +1,41 @@
-# Lizard Evidence Ledger · Physical Reality (research demo)
+# Smallcap Codex - International Small-Cap Evidence Ledger
 
-A public research demo: a decision dashboard built around the five decisions in the
-Evidence Ledger + Physical Reality Feed concept (Max Le, 24 December 2026).
+An open-source research tool for anyone interested in international small-cap stocks.
+It is a semantic-zoom decision dashboard built around five decisions - Enter, Hold,
+Add, Trim, Exit - with every evidence row linked to a primary source.
 
-**Research demo, not investment advice. No customer commitment.**
-Owner: Max Le · Chicago, Illinois, USA (name and mailing location only; no phone or email is published).
+**Open-source research tool, not investment advice. MIT licensed.**
+Maintainer: Max Le, Chicago, Illinois, USA.
 
-Live site (GitHub Pages, `main` branch, root): https://tutuleman.github.io/lizard-evidence-ledger/
+Live site: GitHub Pages from the `main` branch root (see the repository home page
+for the current URL). To run it yourself, serve this folder with any static file
+server and open `index.html`. There is no build step and no backend.
 
-## What is in the demo
+## Who this is for
+
+- Individual investors and students researching non-US small caps in Japan, Korea,
+  and Europe who want primary filings in one place, in English, with magnitudes
+  sized against shares outstanding, free float, or market cap.
+- Anyone who wants a forkable starting point: add your own companies, evidence
+  rows, and physical assets in `data/*.json`, keep the provenance checks, and
+  publish your own ledger. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## What is in the tool
+
 
 - **What changed** (first screen): evidence rows filed since the last review (`2026-11-01`), ranked.
 - **Five decision views**: Enter, Hold, Add, Trim, Exit. Each shows the question from the spec and the cited rows that touch it.
 - **Evidence Ledger**: 32 cited rows across 14 asset-heavy international small caps (4 Japan, 3 Korea, 7 Europe). Each row has company, country, event, date, magnitude versus shares outstanding / free float / market cap, primary source link, confidence and the decision it touches.
 - **Thesis contracts**: one card per company with the thesis, kill criteria, and the rows that confirm, break or watch it.
-- **Monday review pack**: dated `2026-12-28`, drafted in the Lizard Monday sequence.
-- **Daily exception list**: maximum five rows filed since the last review, ranked; demo-only triage buttons.
+- **Monday review pack**: dated `2026-12-28`, a weekly review sequence anyone can reuse.
+- **Daily exception list**: maximum five rows filed since the last review, ranked; in-browser triage buttons.
 - **Physical Reality**: 15 registered assets. 12 have a free Sentinel-2 L2A availability check (scenes in the last 90 days within about 650 m of a recorded point; the point is not the plant polygon for every asset). 3 are marked "asset registered, no free image check yet". **No change detection was run and no physical change is claimed.**
 
-## Spec corrections
+## Corrections record
 
-Some lines in the research spec were wrong against primary sources (mandate and short book, emerging markets history, turnover, stock count, ownership, source separation, SEC alt-data example, SkySat prices, demand-score labels, satellite cost range). The corrected wording and sources are in [CORRECTIONS.md](CORRECTIONS.md). The demo site does not repeat the superseded lines. `scripts/validate_data.py` scans `README.md`, `CORRECTIONS.md`, `index.html` and `app.js` for six superseded phrases only (items 1 and 4 and the data-provider acronym typo); it does not scan `data/*.json` and does not cover all ten items.
+Claims checked against primary sources, and wording that was corrected or dropped,
+are recorded in [CORRECTIONS.md](CORRECTIONS.md) so future copy does not repeat
+superseded lines.
 
 ## Data rules
 
@@ -39,42 +54,42 @@ Some lines in the research spec were wrong against primary sources (mandate and 
 - `data/physical_checks.json` - output of the free Sentinel-2 STAC availability check (as-of timestamp inside).
 - `data/provenance.json` - machine-readable provenance for every rendered figure: source file, committed-file sha256, field path, fetched date, build date (`built_at`, kept separate from fetched dates) and stable content-derived id. Click any figure on the page to open its one-line source note.
 - `scripts/fetch_physical_checks.py` - re-runs the free check: uses recorded coordinates where present (point source named per asset) or OpenStreetMap Nominatim geocoding where not, then Element 84 Earth Search STAC (Sentinel-2 L2A) with next-link pagination so scene counts are complete. Rewrites `data/physical_checks.json`.
-- `scripts/validate_data.py` - offline schema, coverage, missing-data and privacy checks (no email, no phone, no placeholders, no superseded spec lines).
+- `scripts/validate_data.py` - offline schema, coverage, missing-data and privacy checks (no email, no phone, no placeholders).
 - `scripts/check_site.py` - local checks: references, JS syntax, walkthrough figures (`check_doc_numbers.py`), served smoke test.
 - `scripts/check_links.py` - online check that every cited URL still returns HTTP 200 (four hosts that block command-line clients with 403 are allowlisted and reported as blocked: emarketstorage.it for E31, E32 and the Danieli free float; ft.com for the Yamamura free float; fisco.jp for the Toho market cap; marketscreener.com for the Dongkuk free float, six links in total, all opened in a browser during research), and that the linked document date and title match the row date and cited title (URL file name date, PDF metadata date, HTML date and title words). Fetches URLs concurrently, keeping the same output order.
 - `scripts/check_capped_rule.py` - runs the stored capped-count fixture every time: renders `app.js` with `tests/fixtures/capped_count_sample.json` (capped must read "at least N"; uncapped must read exact) and requires the STAC page guard to reject a full 100-feature page with no next link and no cap flag.
 - `scripts/check_ui_states.py` - Playwright pass over the states a stranger can reach in all 11 views: no hash, hash deep links, unknown hashes, reload mid-view, ledger filter/search with no match, companies/assets with no physical check, network off after load, and the offline bundle over `file://` with the network off. Each state must show its short true sentence and no console error.
 - `scripts/smoke_dom.js` - jsdom smoke test that renders every view (needs `jsdom` and a local server).
-- `scripts/check_doc_numbers.py` - checks every figure in `docs/JON_DEMO.md` against the data files (exit 0 = one PASS line; exit 1 names the doc line, expected value and actual value).
-- `scripts/check_live_figures.py` - starts the site locally in headless Chromium, clicks all 11 views, traces every visible number to `data/*.json` through the rendering code in `app.js`, and fails on any number with no data source or a wrong value. It also fails on a rendered figure sentence cut at a partial decimal or ending in a dangling operator, an unlabelled third-party quote-page figure, a capped scene count rendered as exact, and any phone or email (including `tel:` and `mailto:` links); it checks all 11 views for that contact rule and checks the exact owner line. Ignored non-data elements are listed in the script with reasons and counted in the output. With `--offline dist/lizard-demo-offline.html` it runs the same audit over `file://`, using the bundled data and requiring it to match `data/*.json`, with zero failed or external requests. Needs Node with Playwright (Chromium) and acorn; installs the npm packages once into `~/.cache/lizard-live-node` if missing. The Chromium and system libraries must be installed once on a clean machine (see "Re-run the checks").
+- `scripts/check_doc_numbers.py` - checks every figure in `docs/WALKTHROUGH.md` against the data files (exit 0 = one PASS line; exit 1 names the doc line, expected value and actual value).
+- `scripts/check_live_figures.py` - starts the site locally in headless Chromium, clicks all 11 views, traces every visible number to `data/*.json` through the rendering code in `app.js`, and fails on any number with no data source or a wrong value. It also fails on a rendered figure sentence cut at a partial decimal or ending in a dangling operator, an unlabelled third-party quote-page figure, a capped scene count rendered as exact, and any phone or email (including `tel:` and `mailto:` links); it checks all 11 views for that contact rule and checks the exact owner line. Ignored non-data elements are listed in the script with reasons and counted in the output. With `--offline dist/smallcap-codex-offline.html` it runs the same audit over `file://`, using the bundled data and requiring it to match `data/*.json`, with zero failed or external requests. Needs Node with Playwright (Chromium) and acorn; installs the npm packages once into `~/.cache/smallcap-codex-live-node` if missing. The Chromium and system libraries must be installed once on a clean machine (see "Re-run the checks").
 - `scripts/build_provenance.py` - rebuilds `data/provenance.json` from headless Chromium renders of all 11 views: writes file sha256 and fetched dates, lets the runtime stamp every figure, then writes the content-derived figure records and fails if any figure is missing a valid stamp.
 - `scripts/check_provenance.py` - renders all 11 views in headless Chromium and verifies every figure found by the existing rendered-text extraction has a stamp; every stamp names one of the five data files with matching sha256 and an existing field path; ids are content-derived; fetched dates stay separate from `built_at`; and `data/provenance.json` has the matching record. Exits 1 with a named failure class (missing stamp, wrong hash, missing field, and related provenance errors).
-- `scripts/make_offline_bundle.py` - builds `dist/lizard-demo-offline.html`, a single file with `styles.css`, `app.js` and all six `data/*.json` files inlined. Works from `file://` with no network. `dist/` is gitignored; run this command on meeting day or use the copy built by `refresh_for_demo.py`.
-- `scripts/refresh_for_demo.py` - meeting-day one command: fetch physical checks, rebuild derived `data/site.json` as_of, rebuild `data/provenance.json`, build the offline bundle, run every check including `check_provenance.py` and the offline `file://` audit, compare doc figures; exits 1 on stale figures without rewriting the doc; `--update-doc` rewrites only the changed figures and re-runs the checks. It writes local files only: it does not commit or push, so the live site shows the last published commit until you publish, and `dist/lizard-demo-offline.html` is the fresh copy.
-- `docs/JON_DEMO.md` - five-minute walkthrough for Max before a demo for Jon: what to open first, the five decision views, the Monday pack, Physical Reality, the three spoken limits, the offline fallback section and the meeting-day steps.
+- `scripts/make_offline_bundle.py` - builds `dist/smallcap-codex-offline.html`, a single file with `styles.css`, `app.js` and all six `data/*.json` files inlined. Works from `file://` with no network. `dist/` is gitignored; run this command before sharing or use the copy built by `refresh.py`.
+- `scripts/refresh.py` - one-command refresh: fetch physical checks, rebuild derived `data/site.json` as_of, rebuild `data/provenance.json`, build the offline bundle, run every check including `check_provenance.py` and the offline `file://` audit, compare doc figures; exits 1 on stale figures without rewriting the doc; `--update-doc` rewrites only the changed figures and re-runs the checks. It writes local files only: it does not commit or push, so the live site shows the last published commit until you publish, and `dist/smallcap-codex-offline.html` is the fresh copy.
+- `docs/WALKTHROUGH.md` - five-minute walkthrough: what to open first, the five decision views, the Monday pack, Physical Reality, the three limits, the offline fallback and the refresh steps.
 - `CORRECTIONS.md` - copy corrections record: corrected wording and primary sources for the audit items.
 
 ## Re-run the checks
 
-On a clean machine, install Playwright's Chromium and its Linux system libraries once. The headless figure check uses the Playwright and acorn packages installed into `~/.cache/lizard-live-node`:
+On a clean machine, install Playwright's Chromium and its Linux system libraries once. The headless figure check uses the Playwright and acorn packages installed into `~/.cache/smallcap-codex-live-node`:
 
 ```bash
-npm install --prefix ~/.cache/lizard-live-node --no-audit --no-fund playwright acorn
-~/.cache/lizard-live-node/node_modules/.bin/playwright install --with-deps chromium
+npm install --prefix ~/.cache/smallcap-codex-live-node --no-audit --no-fund playwright acorn
+~/.cache/smallcap-codex-live-node/node_modules/.bin/playwright install --with-deps chromium
 ```
 
-`--with-deps` needs root for the system libraries (`sudo` the second command if needed). To use a different Chromium, set `LIZARD_CHROMIUM` to its path; to use another module folder, set `NODE_PATH`. Without Chromium and its system libraries, `check_live_figures.py` fails with "Chromium libraries missing".
+`--with-deps` needs root for the system libraries (`sudo` the second command if needed). To use a different Chromium, set `SMALLCAP_CHROMIUM` to its path; to use another module folder, set `NODE_PATH`. Without Chromium and its system libraries, `check_live_figures.py` fails with "Chromium libraries missing".
 
 ```bash
-python3 scripts/refresh_for_demo.py   # meeting day: fetch, rebuild, every check, compare doc figures
+python3 scripts/refresh.py   # fetch, rebuild, every check, compare doc figures
 python3 scripts/validate_data.py      # offline data + privacy checks
 python3 scripts/check_site.py         # static + served smoke test
-python3 scripts/check_doc_numbers.py  # figures in docs/JON_DEMO.md match data/*.json
+python3 scripts/check_doc_numbers.py  # figures in docs/WALKTHROUGH.md match data/*.json
 python3 scripts/check_live_figures.py # rendered site figures match data/*.json (headless Chromium)
 python3 scripts/build_provenance.py    # rebuild data/provenance.json from rendered figures
 python3 scripts/check_provenance.py    # every figure stamped, hashes and fields match committed data
-python3 scripts/make_offline_bundle.py # build dist/lizard-demo-offline.html (single file, no network)
-python3 scripts/check_live_figures.py --offline dist/lizard-demo-offline.html  # audit the offline copy over file://
+python3 scripts/make_offline_bundle.py # build dist/smallcap-codex-offline.html (single file, no network)
+python3 scripts/check_live_figures.py --offline dist/smallcap-codex-offline.html  # audit the offline copy over file://
 python3 scripts/check_capped_rule.py  # capped-count fixture and STAC full-page guard
 python3 scripts/check_ui_states.py    # Playwright state pass across all 11 views
 python3 scripts/check_links.py        # online link check (needs internet)
@@ -82,10 +97,17 @@ python3 scripts/fetch_physical_checks.py   # refresh the free Sentinel-2 availab
 NODE_PATH=/path/to/node_modules node scripts/smoke_dom.js http://127.0.0.1:3000/
 ```
 
-GitHub Actions is not used (blocked by a billing issue on this account). All checks are run locally.
+Checks are run locally; there is no CI workflow in this repo yet. Contributions that add one are welcome.
 
-## Notes on the pilot
+## Notes on the starter set
 
 - This is a starter set, not a 500-name universe. It is a hand-audited sample of 14 names and 15 assets.
-- No prices, valuation, entry ladders or bear/base return scenarios are computed; the portfolio manager owns those assumptions.
-- Fields that a live product would carry but this demo does not have are labelled "not checked" or "not enough data".
+- No prices, valuation, entry ladders or bear/base return scenarios are computed; the reader owns those assumptions.
+- Fields that a fuller product would carry but this tool does not have are labelled "not checked" or "not enough data".
+
+## License
+
+MIT. See [LICENSE](LICENSE). Data rows link to their primary sources; source
+documents remain the property of their publishers. Satellite scene availability
+comes from free Sentinel-2 data via Element 84 Earth Search STAC, and some asset
+points come from OpenStreetMap Nominatim (ODbL), named per asset.

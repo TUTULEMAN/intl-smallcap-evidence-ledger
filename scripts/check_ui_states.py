@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Playwright pass over the reachable stranger states in the Lizard demo.
+"""Playwright pass over the reachable stranger states in Smallcap Codex.
 
 States checked across all 11 views:
   * view opened without a hash (default What changed)
@@ -29,7 +29,7 @@ import check_live_figures as clf  # noqa: E402
 
 def main():
     runner = SCRIPTS / "ui_states_runner.js"
-    offline = ROOT / "dist" / "lizard-demo-offline.html"
+    offline = ROOT / "dist" / "smallcap-codex-offline.html"
     if not runner.is_file():
         print(f"check_ui_states.py: FAIL (missing runner {runner})")
         return 1

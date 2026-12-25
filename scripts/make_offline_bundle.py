@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Build a single-file offline copy of the Lizard demo.
+"""Build a single-file offline copy of Smallcap Codex.
 
-Writes dist/lizard-demo-offline.html with styles.css, app.js and every data/*.json
+Writes dist/smallcap-codex-offline.html with styles.css, app.js and every data/*.json
 file inlined. Opened through file://, the page makes zero network requests.
 The generated file stays out of git (dist/ is ignored).
 
@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DEST = ROOT / "dist" / "lizard-demo-offline.html"
+DEST = ROOT / "dist" / "smallcap-codex-offline.html"
 DATA_FILES = [
     "data/site.json",
     "data/companies.json",

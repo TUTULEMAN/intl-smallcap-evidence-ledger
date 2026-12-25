@@ -189,13 +189,13 @@ function instrument(src, ast) {
   out = out.replace(/\.textContent =/g, ".innerHTML =");
   const bootNeedle = "D = { site, companies: comp.companies, evidence: ev, assets, checks, provenance: prov || null };";
   if (!out.includes(bootNeedle)) throw new Error("boot data assignment not found in app.js");
-  out = out.replace(bootNeedle, bootNeedle + " window.__lizardData = D; window.__pathIndex = null; window.__idmap = null;");
+  out = out.replace(bootNeedle, bootNeedle + " window.__smallcapData = D; window.__pathIndex = null; window.__idmap = null;");
   const helper = `
 window.__figs = [];
 window.__pathIndex = null;
 window.__idmap = null;
 function __ensureIndex() {
-  var D = window.__lizardData;
+  var D = window.__smallcapData;
   if (!D || window.__pathIndex) return;
   var wm = new WeakMap();
   function walk(v, segs) {
@@ -514,8 +514,8 @@ function escapeRegExp(s) {
   let base;
   let offlineTempDir = "";
   if (OFFLINE_PATH) {
-    offlineTempDir = fs.mkdtempSync(path.join(require("os").tmpdir(), "lizard-offline-audit-"));
-    const tmpHtml = path.join(offlineTempDir, "lizard-demo-offline.html");
+    offlineTempDir = fs.mkdtempSync(path.join(require("os").tmpdir(), "smallcap-codex-offline-audit-"));
+    const tmpHtml = path.join(offlineTempDir, "smallcap-codex-offline.html");
     fs.writeFileSync(tmpHtml, offlineInstrumentedHtml, "utf8");
     base = require("url").pathToFileURL(tmpHtml).href;
   } else {

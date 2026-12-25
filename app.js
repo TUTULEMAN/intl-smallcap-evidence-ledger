@@ -1,4 +1,4 @@
-/* Evidence Ledger research demo. Vanilla JS, no dependencies, no network calls at runtime. */
+/* Evidence Ledger open-source research tool. Vanilla JS, no dependencies, no network calls at runtime. */
 (function () {
   "use strict";
 
@@ -196,10 +196,10 @@
       h += `<div class="panel"><div class="note warn"><strong>Missing data warning.</strong> The Trim question depends on price versus evidence, local retail attention and position liquidity. This starter set has <strong>no verified price, attention or liquidity feed</strong> (free data only, not checked). The rows below are filed capital-return signals that touch Trim; they are not a complete Trim screen.</div></div>`;
     }
     if (key === "Enter") {
-      h += `<div class="panel"><div class="note"><strong>Enter coverage:</strong> this demo shows evidence that touches the Enter question. Valuation, the three-year bear and base return test and price zones are <em>not checked</em>: the portfolio manager owns those assumptions and no target price is shown.</div></div>`;
+      h += `<div class="panel"><div class="note"><strong>Enter coverage:</strong> this tool shows evidence that touches the Enter question. Valuation, the three-year bear and base return test and price zones are <em>not checked</em>: the portfolio manager owns those assumptions and no target price is shown.</div></div>`;
     }
     if (key === "Hold") {
-      h += `<div class="panel"><div class="note">Hold combines quality persistence, reinvention, capital allocation and minority treatment. Quality scores are <em>not computed</em> in this demo; each row below is filed evidence a reviewer can read at the source.</div></div>`;
+      h += `<div class="panel"><div class="note">Hold combines quality persistence, reinvention, capital allocation and minority treatment. Quality scores are <em>not computed</em> in this tool; each row below is filed evidence a reviewer can read at the source.</div></div>`;
     }
 
     h += `<h2>Evidence rows touching ${esc(key)} <span class="count" data-pf="data/evidence.json" data-pd="rows">${rows.length}</span></h2>`;
@@ -361,7 +361,7 @@
       <div class="pack-head">
         <div><h1>Monday review pack</h1>
         <div class="small">Review date: <strong data-pf="data/site.json" data-pd="next_review_label">${esc(D.site.next_review_label)}</strong> · auto-drafted from the Evidence Ledger · window since <strong data-pf="data/evidence.json" data-pd="last_review_date">${esc(D.evidence.last_review_date)}</strong></div></div>
-        <div><span class="pill warn">RESEARCH DEMO · NOT INVESTMENT ADVICE</span> <span class="pill">NO CUSTOMER COMMITMENT</span></div>
+        <div><span class="pill warn">OPEN SOURCE · NOT INVESTMENT ADVICE</span> <span class="pill">MIT LICENSED</span></div>
       </div>
 
       <div class="pack-sec"><h2><span class="no">01</span>Review window and coverage</h2>
@@ -375,7 +375,7 @@
           <div><h3>By country</h3><table class="mini-table"><thead><tr><th>Country</th><th class="num">Names</th></tr></thead><tbody>${kv(byCountry)}</tbody></table></div>
           <div><h3>By lifecycle stage</h3><table class="mini-table"><thead><tr><th>Stage</th><th class="num">Names</th></tr></thead><tbody>${kv(byLife)}</tbody></table></div>
         </div>
-        <div class="small" style="margin-top:6px">No portfolio weights, position sizes or prices are shown: this demo has <em>no position data and no price feed</em>. Exposures are counts of the starter universe only.</div>
+        <div class="small" style="margin-top:6px">No portfolio weights, position sizes or prices are shown: this tool has <em>no position data and no price feed</em>. Exposures are counts of the starter universe only.</div>
       </div>
 
       <div class="pack-sec"><h2><span class="no">03</span>Holdings evidence changes (new since <span data-pf="data/evidence.json" data-pd="last_review_date">${esc(D.evidence.last_review_date)}</span>)</h2>
@@ -449,14 +449,14 @@
             ${chipsForRow(r)}
             ${sourceLink(r)}
           </div>
-          <div class="triage" aria-label="Demo triage">
-            <span class="small" style="align-self:center">Demo triage (not saved, nothing sent):</span>
+          <div class="triage" aria-label="Triage">
+            <span class="small" style="align-self:center">Triage (not saved, nothing sent):</span>
             ${btn("useful")}${btn("noise")}${btn("already knew")}${btn("acted")}
           </div>
         </div>
       </div>`;
     }).join("")}</div>
-    <div class="panel" style="margin-top:12px"><div class="note">Triage buttons work in this browser tab only. This demo has no server and stores no decision journal. A real deployment would record the triage, reason, evidence link and date.</div></div>`;
+    <div class="panel" style="margin-top:12px"><div class="note">Triage buttons work in this browser tab only. This tool has no server and stores no decision journal. A real deployment would record the triage, reason, evidence link and date.</div></div>`;
     return h;
   }
 
@@ -763,7 +763,7 @@
       const modalEl = $("#modal");
       if (modalEl) modalEl.addEventListener("click", (e) => { if (e.target === modalEl) modalEl.hidden = true; });
     }).catch(() => {
-      $("#view").innerHTML = `<div class="empty">Could not load data files. Check your connection, or open dist/lizard-demo-offline.html from the project folder.</div>`;
+      $("#view").innerHTML = `<div class="empty">Could not load data files. Check your connection, or open dist/smallcap-codex-offline.html from the project folder.</div>`;
     });
   }
 

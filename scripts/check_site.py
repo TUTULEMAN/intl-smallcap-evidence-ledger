@@ -66,7 +66,7 @@ def main():
             detail = (r.stdout or r.stderr).strip().splitlines()
             err("check_doc_numbers.py failed: " + (detail[0] if detail else "no output"))
         else:
-            ok("docs/JON_DEMO.md figures match the data files")
+            ok("docs/WALKTHROUGH.md figures match the data files")
     except FileNotFoundError:
         err("cannot run scripts/check_doc_numbers.py")
 
@@ -105,7 +105,7 @@ def main():
                 err(f"GET {path} failed: {e}")
         ok("served smoke test: page, script, style and 5 data files return 200 and parse")
         st, body = get("/")
-        for label in ["Research demo, not investment advice", "No customer commitment", "Max Le"]:
+        for label in ["Open-source research tool, not investment advice", "MIT licensed", "Max Le"]:
             if label.lower() not in body.lower():
                 err(f"served page missing label: {label}")
         ok("served page contains disclaimer and owner name")

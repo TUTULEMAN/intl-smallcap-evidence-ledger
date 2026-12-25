@@ -29,7 +29,7 @@ def fail(label, expected, actual):
 
 def find_jsdom_dir():
     candidates = [p for p in os.environ.get("NODE_PATH", "").split(os.pathsep) if p]
-    candidates += [str(ROOT / "node_modules"), str(Path.home() / ".cache" / "lizard-demo-node" / "node_modules")]
+    candidates += [str(ROOT / "node_modules"), str(Path.home() / ".cache" / "smallcap-codex-node" / "node_modules")]
     for c in candidates:
         if (Path(c) / "jsdom" / "package.json").is_file():
             return c
@@ -46,7 +46,7 @@ def main():
 
     jsdom_dir = find_jsdom_dir()
     if not jsdom_dir:
-        return fail("jsdom", "jsdom in node_modules or ~/.cache/lizard-demo-node", "not found")
+        return fail("jsdom", "jsdom in node_modules or ~/.cache/smallcap-codex-node", "not found")
     env = os.environ.copy()
     env["NODE_PATH"] = os.pathsep.join([jsdom_dir] + ([env["NODE_PATH"]] if env.get("NODE_PATH") else []))
     r = subprocess.run(

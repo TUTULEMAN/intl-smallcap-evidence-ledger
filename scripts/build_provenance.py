@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build data/provenance.json from the rendered demo.
+"""Build data/provenance.json from the rendered site.
 
 Steps:
   1. Compute the committed sha256 and fetched date for each of the five data files.

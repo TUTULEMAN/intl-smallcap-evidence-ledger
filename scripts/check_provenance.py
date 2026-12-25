@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify provenance stamps for every rendered figure in the Lizard demo.
+"""Verify provenance stamps for every rendered figure in Smallcap Codex.
 
 The browser runner (scripts/live_figures_runner.js) renders all 11 views,
 collects every visible numeric token, and reports the provenance stamp
@@ -35,7 +35,7 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPTS_DIR))
 import check_live_figures as clf  # noqa: E402
 
-SCHEMA = "lizard-provenance-v1"
+SCHEMA = "smallcap-codex-provenance-v1"
 ALLOWED_FILES = [
     "data/evidence.json",
     "data/companies.json",
@@ -136,7 +136,7 @@ def run_runner():
         raise RuntimeError("Node packages playwright and acorn are not available")
     env = clf.build_env(pw, acorn)
     env["LIVE_EXTRACT"] = str(clf.EXTRACT_JS_PATH)
-    with tempfile.TemporaryDirectory(prefix="lizard-provenance-") as tmp:
+    with tempfile.TemporaryDirectory(prefix="smallcap-codex-provenance-") as tmp:
         runner = Path(tmp) / "live_runner.js"
         runner.write_text(clf.RUNNER_JS_PATH.read_text(encoding="utf-8"), encoding="utf-8")
         try:

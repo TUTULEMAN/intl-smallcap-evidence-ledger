@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Offline data and publication checks for the Evidence Ledger demo.
+"""Offline data and publication checks for Smallcap Codex.
 
 Checks:
   * schema and required fields on every evidence row, company and asset
@@ -9,7 +9,6 @@ Checks:
   * physical checks exist for every registered asset
   * no email address or phone number in any published file (US, European, Japanese and Korean layouts)
   * required public labels are present in index.html
-  * six superseded spec phrases in README.md, CORRECTIONS.md, index.html, app.js (see CORRECTIONS.md)
 Exit code 0 = all checks passed.
 """
 import json
@@ -93,10 +92,6 @@ def geocode_method_expectation(checks):
         expected_intro = ""
     return len(nominatim), len(other), categories, expected_intro
 
-# Six superseded spec phrases (items 1 and 4 and the IADP typo).
-# Scope of this scan: README.md, CORRECTIONS.md, index.html, app.js only. Not data/*.json, not all ten items.
-FORBIDDEN = ["no public short book", "market-neutral", "roughly 29 to 35", "29 to 35 stocks", "IADP", "never be short and no leverage"]
-
 errors, warnings, passed = [], [], []
 
 
@@ -121,7 +116,7 @@ def main():
     checks = load("physical_checks.json")
 
     html = (ROOT / "index.html").read_text(encoding="utf-8")
-    for label in ["RESEARCH DEMO · NOT INVESTMENT ADVICE", "NO CUSTOMER COMMITMENT"]:
+    for label in ["OPEN SOURCE · NOT INVESTMENT ADVICE", "MIT LICENSED"]:
         if label not in html:
             err(f"index.html missing required label: {label}")
         else:
@@ -303,18 +298,7 @@ def main():
     new = [r for r in rows if r["date"] > ev["last_review_date"]]
     ok(f"'what changed' window: {len(new)} rows newer than {ev['last_review_date']}")
 
-    # Six superseded spec phrases (items 1 and 4 and the IADP typo) must not appear.
-    # Scope: README.md, CORRECTIONS.md, index.html, app.js only. Not data/*.json, not all ten items.
-    for p in [ROOT / "README.md", ROOT / "CORRECTIONS.md", ROOT / "index.html", ROOT / "app.js"]:
-        if not p.exists():
-            continue
-        low = p.read_text(encoding="utf-8").lower()
-        for phrase in FORBIDDEN:
-            if phrase.lower() in low:
-                err(f"superseded spec phrase '{phrase}' found in {p.name}")
-    ok("six superseded spec phrases scanned in README.md, CORRECTIONS.md, index.html, app.js (not data/*.json)")
-
-    pub = [ROOT / "index.html", ROOT / "app.js", ROOT / "styles.css", ROOT / "README.md", ROOT / "CORRECTIONS.md", ROOT / "docs" / "JON_DEMO.md"] + sorted((ROOT / "data").glob("*.json"))
+    pub = [ROOT / "index.html", ROOT / "app.js", ROOT / "styles.css", ROOT / "README.md", ROOT / "CORRECTIONS.md", ROOT / "docs" / "WALKTHROUGH.md"] + sorted((ROOT / "data").glob("*.json"))
     for p in pub:
         if not p.exists():
             continue

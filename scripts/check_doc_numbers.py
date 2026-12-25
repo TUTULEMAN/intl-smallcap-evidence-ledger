@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Check every data figure in docs/JON_DEMO.md against the live data files.
+"""Check every data figure in docs/WALKTHROUGH.md against the live data files.
 
 Each fact maps a wording in the walkthrough to one or more values computed from
 data/*.json. If a value in the doc differs from the data, or the wording is gone,
 the check names the doc line, the expected value and the actual value.
 
-The module is also imported by scripts/refresh_for_demo.py to compare figures
+The module is also imported by scripts/refresh.py to compare figures
 and to rewrite only the changed figure substrings.
 
 Run:  python3 scripts/check_doc_numbers.py
@@ -17,7 +17,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DOC = ROOT / "docs" / "JON_DEMO.md"
+DOC = ROOT / "docs" / "WALKTHROUGH.md"
 
 
 def load(name):
@@ -32,7 +32,7 @@ def search(pattern, text, what):
 
 
 def publish_wording_issues(lines):
-    """Check the Meeting day publish wording in docs/JON_DEMO.md.
+    """Check the refresh-and-publish wording in docs/WALKTHROUGH.md.
 
     Required: the doc says the refresh writes local files only, does not commit
     or push, and that the live URL shows the last published commit. Any sentence
@@ -44,12 +44,12 @@ def publish_wording_issues(lines):
         ("refresh writes local files only", "The refresh writes local files only."),
         ("refresh does not commit or push", "It does not commit or push."),
         ("live URL shows last published commit", "The live URL shows the last published commit"),
-        ("fresh offline copy is named", "dist/lizard-demo-offline.html"),
+        ("fresh offline copy is named", "dist/smallcap-codex-offline.html"),
     ]
     for label, phrase in required:
         if phrase not in flat:
             issues.append(
-                f'docs/JON_DEMO.md: publish wording ({label}): expected "{phrase}", actual "not found"'
+                f'docs/WALKTHROUGH.md: publish wording ({label}): expected "{phrase}", actual "not found"'
             )
     live_re = re.compile(r"\blive\s+(?:URL|site|page)\b", re.I)
     open_re = re.compile(r"\bopen\s+(?:the\s+)?live\s+(?:URL|site|page)\b", re.I)
@@ -66,14 +66,14 @@ def publish_wording_issues(lines):
             if not live_re.search(sentence):
                 continue
             opens_live = bool(open_re.search(sentence))
-            # Opening the live site for the demo is fine outside the publish
-            # instructions. Inside the Meeting day section, opening the live
+            # Opening the live site is fine outside the publish
+            # instructions. Inside the refresh section, opening the live
             # site implies it shows the fresh refresh, so that is rejected.
-            opens_live_after_refresh = opens_live and (section == "meeting day" or bool(then_open_re.search(sentence)))
+            opens_live_after_refresh = opens_live and (section == "refresh and publish" or bool(then_open_re.search(sentence)))
             implies_fresh = bool(misleading_re.search(sentence)) and not re.search(r"last published commit", sentence, re.I)
             if opens_live_after_refresh or implies_fresh:
                 issues.append(
-                    f'docs/JON_DEMO.md line {no}: publish wording: expected "no sentence says or implies the live URL shows the refresh (keep: The refresh writes local files only. It does not commit or push. The live URL shows the last published commit.)", actual "{sentence}"'
+                    f'docs/WALKTHROUGH.md line {no}: publish wording: expected "no sentence says or implies the live URL shows the refresh (keep: The refresh writes local files only. It does not commit or push. The live URL shows the last published commit.)", actual "{sentence}"'
                 )
     return issues
 
@@ -193,7 +193,7 @@ def mismatch_label(m):
 
 
 def mismatch_message(m):
-    return f"docs/JON_DEMO.md line {m['line_no']}: {mismatch_label(m)}: expected {m['new']}, actual {m['old']}"
+    return f"docs/WALKTHROUGH.md line {m['line_no']}: {mismatch_label(m)}: expected {m['new']}, actual {m['old']}"
 
 
 def evaluate(lines, checks):
@@ -207,7 +207,7 @@ def evaluate(lines, checks):
     for no, raw in enumerate(lines, 1):
         line = raw.rstrip("\r\n")
         for m in re.finditer(r"\b\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z\b", line):
-            missing.append(f"docs/JON_DEMO.md line {no}: moving physical-check timestamp: expected no hard-coded check timestamp, actual {m.group(0)}")
+            missing.append(f"docs/WALKTHROUGH.md line {no}: moving physical-check timestamp: expected no hard-coded check timestamp, actual {m.group(0)}")
     for c in checks:
         hits = []
         for no, raw in enumerate(lines, 1):
@@ -216,7 +216,7 @@ def evaluate(lines, checks):
                 hits.append((no, line, m))
         if not hits:
             exp = "/".join(c["expected"]) if isinstance(c["expected"], tuple) else c["expected"]
-            missing.append(f"docs/JON_DEMO.md: {c['label']}: expected {exp}, actual not found on any line")
+            missing.append(f"docs/WALKTHROUGH.md: {c['label']}: expected {exp}, actual not found on any line")
             continue
         for no, line, m in hits:
             groups = m.groups()
@@ -246,7 +246,7 @@ def evaluate(lines, checks):
 
 def main():
     if not DOC.exists():
-        print("check_doc_numbers.py: FAIL docs/JON_DEMO.md not found")
+        print("check_doc_numbers.py: FAIL docs/WALKTHROUGH.md not found")
         return 1
     lines = DOC.read_text(encoding="utf-8").splitlines()
     checks, data_fails = build_facts()
