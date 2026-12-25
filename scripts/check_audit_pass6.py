@@ -67,31 +67,61 @@ def save_json(path, data):
     path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
 
 
+class Output(str):
+    """Combined stdout+stderr text that keeps the streams separate for the head-of-stderr rule."""
+
+    def __new__(cls, stdout, stderr=""):
+        obj = str.__new__(cls, (stdout or "") + (stderr or ""))
+        obj.stdout = stdout or ""
+        obj.stderr = stderr or ""
+        return obj
+
+
 def run(cmd, cwd, env=None, timeout=240):
     e = os.environ.copy()
     if env is not None:
         e.update(env)
     try:
         p = subprocess.run(cmd, cwd=str(cwd), capture_output=True, text=True, env=e, timeout=timeout)
-        out = (p.stdout or "") + (p.stderr or "")
-        return p.returncode, out
+        return p.returncode, Output(p.stdout or "", p.stderr or "")
     except subprocess.TimeoutExpired:
-        return 124, "timed out"
+        return 124, Output("", "timed out")
+    except Exception as e:  # noqa: BLE001
+        return 125, Output("", f"cannot run command: {e}")
 
 
 def run_py(copy, code, env=None):
     return run([sys.executable, "-c", code], copy, env=env)
 
 
-def tail_relevant(out, limit=6):
-    lines = [ln.strip() for ln in out.splitlines() if ln.strip()]
-    wanted = [ln for ln in lines if ("FAIL" in ln or "PASS" in ln or "Error" in ln or "Traceback" in ln or "issues" in ln)]
-    use = wanted or lines
-    return use[-limit:]
+def head_lines(text, limit=8):
+    """Return the first non-empty lines, never the tail."""
+    return [ln.rstrip() for ln in str(text or "").splitlines() if ln.strip()][:limit]
 
 
-def record(label, cmd_display, code, out):
-    return {"label": label, "cmd": cmd_display, "code": code, "ok": code != 0, "out": out}
+def proof_ok(code, out, stderr, expected):
+    """A red proof passes only for exit 1, no traceback, and the expected failure class."""
+    if code != 1:
+        return False
+    if not expected:
+        return False
+    classes = expected if isinstance(expected, (list, tuple)) else [expected]
+    if not any(cls in out for cls in classes):
+        return False
+    if "Traceback (most recent call last)" in out or "Traceback (most recent call last)" in stderr:
+        return False
+    return True
+
+
+def record(label, cmd_display, code, out, expected=""):
+    text = str(out)
+    stdout = getattr(out, "stdout", text)
+    stderr = getattr(out, "stderr", "")
+    return {
+        "label": label, "cmd": cmd_display, "code": code,
+        "ok": proof_ok(code, text, stderr, expected),
+        "out": text, "stdout": stdout, "stderr": stderr, "expected": expected,
+    }
 
 
 def run_static_check(dst):
@@ -134,7 +164,8 @@ def proof_1_browser():
     out = []
     for script in ("scripts/check_provenance.py", "scripts/check_live_figures.py"):
         code, text = run([sys.executable, script], dst, timeout=240)
-        out.append(record(f"browser {script}", f"python3 {script}", code, text))
+        expected = "[string binding]" if "provenance" in script else "string field bindings: FAIL"
+        out.append(record(f"browser {script}", f"python3 {script}", code, text, expected))
     return out
 
 
@@ -153,7 +184,7 @@ def proof_1_static():
         raise RuntimeError("fixture binding ledger rows[0].magnitude_text not found")
     save_json(fp, fixture)
     code, text = run_static_check(dst)
-    return [record("static check_provenance.py --static (no browser)", "PATH='' python3 scripts/check_provenance.py --static", code, text)]
+    return [record("static check_provenance.py --static (no browser)", "PATH='' python3 scripts/check_provenance.py --static", code, text, "[string binding]")]
 
 
 def proof_2():
@@ -172,7 +203,7 @@ def proof_2():
     }
     save_json(prov_path, prov)
     code, text = run([sys.executable, "scripts/check_provenance.py", "--derived-only"], dst, timeout=60)
-    return [record("provenance derived-only", "python3 scripts/check_provenance.py --derived-only", code, text)]
+    return [record("provenance derived-only", "python3 scripts/check_provenance.py --derived-only", code, text, "[derived formula]")]
 
 
 def proof_3():
@@ -211,7 +242,7 @@ def proof_3():
     curl.chmod(curl.stat().st_mode | stat.S_IXUSR | stat.S_IXGRP | stat.S_IXOTH)
     env = {"PATH": f"{stub}:{os.environ.get('PATH', '')}"}
     code, text = run([sys.executable, "scripts/check_links.py"], dst, env=env, timeout=120)
-    out.append(record("unlisted 403 URL on listed host", "check_links.py with stub curl returning 403 for FAKE URL", code, text))
+    out.append(record("unlisted 403 URL on listed host", "check_links.py with stub curl returning 403 for FAKE URL", code, text, "FAIL:"))
 
     # B. Fake DART rcpNo failure must not be tolerated by refresh.link_check_status.
     dst2, _td2 = copy_repo()
@@ -222,7 +253,7 @@ def proof_3():
         "allow, errs = check_links.load_allowlist()\n"
         "urls = [e['url'] for e in allow['tolerated_failures']['links']]\n"
         "fake = 'https://dart.fss.or.kr/dsaf001/main.do?rcpNo=99999999999999'\n"
-        "fails = urls + [fake]\n"
+        "fails = urls[1:] + [fake]\n"
         "out = f\"check_links.py: 57 OK, 5 known bot-blocked, {len(fails)} FAILED, 0 DOC MISMATCH, total 79\\n\"\n"
         "out += ''.join(f\"  FAIL: fake {i} -> {u} [403]\\n\" for i, u in enumerate(fails))\n"
         "ok, n, msg = refresh.link_check_status(1, out)\n"
@@ -230,7 +261,7 @@ def proof_3():
         "raise SystemExit(0 if ok else 1)\n"
     )
     code, text = run_py(dst2, py)
-    out.append(record("fake DART rcpNo tolerated by refresh", "python3 -c refresh.link_check_status with 7 fails including fake DART URL", code, text))
+    out.append(record("fake DART rcpNo tolerated by refresh", "python3 -c refresh.link_check_status with 6 fails where one listed URL is replaced by a fake DART URL", code, text, "unlisted failed URL"))
 
     # C. Listed URL with no last_hand_checked date must fail before any fetch.
     dst3, _td3 = copy_repo()
@@ -239,7 +270,7 @@ def proof_3():
     allow["bot_blocked"]["links"][0].pop("last_hand_checked", None)
     save_json(ap, allow)
     code, text = run([sys.executable, "scripts/check_links.py"], dst3, timeout=30)
-    out.append(record("allowlist entry with no date", "check_links.py with first listed URL date removed", code, text))
+    out.append(record("allowlist entry with no date", "check_links.py with first listed URL date removed", code, text, "last_hand_checked"))
 
     # D. expected_count differs from the listed URLs must fail before any fetch.
     dst4, _td4 = copy_repo()
@@ -248,7 +279,7 @@ def proof_3():
     allow["bot_blocked"]["expected_count"] = 6
     save_json(ap, allow)
     code, text = run([sys.executable, "scripts/check_links.py"], dst4, timeout=30)
-    out.append(record("allowlist expected_count mismatch", "check_links.py with bot_blocked expected_count=6 and 5 listed URLs", code, text))
+    out.append(record("allowlist expected_count mismatch", "check_links.py with bot_blocked expected_count=6 and 5 listed URLs", code, text, "expected_count"))
     return out
 
 
@@ -267,7 +298,7 @@ def proof_4():
     )
     mutate(path, old, new)
     code, text = run([sys.executable, "scripts/check_links.py", "--self-test"], dst, timeout=30)
-    return [record("stale loop code on FAIL line", "python3 scripts/check_links.py --self-test on injected stale-code bug", code, text)]
+    return [record("stale loop code on FAIL line", "python3 scripts/check_links.py --self-test on injected stale-code bug", code, text, "FAIL check_links.py self-test")]
 
 
 def proof_5():
@@ -281,7 +312,7 @@ def proof_5():
             break
     save_json(ap, assets)
     code, text = run([sys.executable, "scripts/validate_data.py"], dst, timeout=60)
-    return [record("asset note plant-state claim", "validate_data.py with 'stopped' appended to Toho Onahama note", code, text)]
+    return [record("asset note plant-state claim", "validate_data.py with 'stopped' appended to Toho Onahama note", code, text, "physical state claim")]
 
 
 def proof_6_browser():
@@ -294,7 +325,8 @@ def proof_6_browser():
     out = []
     for script in ("scripts/check_provenance.py", "scripts/check_live_figures.py"):
         code, text = run([sys.executable, script], dst, timeout=240)
-        out.append(record(f"browser {script}", f"python3 {script} with Enter filter stamped rows.visible.length", code, text))
+        expected = "[filtered ledger]" if "provenance" in script else "filtered ledger count: FAIL"
+        out.append(record(f"browser {script}", f"python3 {script} with Enter filter stamped rows.visible.length", code, text, expected))
     return out
 
 
@@ -313,7 +345,7 @@ def proof_6_static():
         raise RuntimeError("fixture filtered state Enter not found")
     save_json(fp, fixture)
     code, text = run_static_check(dst)
-    return [record("static check_provenance.py --static (no browser)", "PATH='' python3 scripts/check_provenance.py --static", code, text)]
+    return [record("static check_provenance.py --static (no browser)", "PATH='' python3 scripts/check_provenance.py --static", code, text, "[filtered ledger]")]
 
 
 def proof_7_browser():
@@ -326,7 +358,7 @@ def proof_7_browser():
         "scene timestamps shown as before",
     )
     code, text = run([sys.executable, "scripts/check_provenance.py"], dst, timeout=240)
-    return [record("browser README date-only rule declaration", "check_provenance.py with README scene datetime declaration removed", code, text)]
+    return [record("browser README date-only rule declaration", "check_provenance.py with README scene datetime declaration removed", code, text, "[precision declaration]")]
 
 
 def proof_7_static():
@@ -339,7 +371,7 @@ def proof_7_static():
         "scene timestamps shown as before",
     )
     code, text = run_static_check(dst)
-    return [record("static check_provenance.py --static (no browser)", "PATH='' python3 scripts/check_provenance.py --static", code, text)]
+    return [record("static check_provenance.py --static (no browser)", "PATH='' python3 scripts/check_provenance.py --static", code, text, "[precision declaration]")]
 
 
 def proof_8():
@@ -349,7 +381,7 @@ def proof_8():
     dst, _td = copy_repo()
     mutate(dst / "scripts" / "fetch_physical_checks.py", "CLOUD_COVER_THRESHOLD_PCT = 30", "CLOUD_COVER_THRESHOLD_PCT = 25")
     code, text = run([sys.executable, "scripts/check_physical_constants.py"], dst, timeout=30)
-    out.append(record("fetch constant disagrees with data", "check_physical_constants.py with CLOUD_COVER_THRESHOLD_PCT=25", code, text))
+    out.append(record("fetch constant disagrees with data", "check_physical_constants.py with CLOUD_COVER_THRESHOLD_PCT=25", code, text, "constants expected"))
 
     dst2, _td2 = copy_repo()
     app = dst2 / "app.js"
@@ -364,7 +396,7 @@ def proof_8():
         "nominal at about 5 days",
     )
     code, text = run([sys.executable, "scripts/check_physical_constants.py"], dst2, timeout=30)
-    out.append(record("page text hard-codes constants", "check_physical_constants.py with app.js 30% and 5 days restored as literals", code, text))
+    out.append(record("page text hard-codes constants", "check_physical_constants.py with app.js 30% and 5 days restored as literals", code, text, "hard-coded literal"))
     return out
 
 
@@ -386,7 +418,7 @@ def proof_9():
         raise RuntimeError("fixture country state not found")
     save_json(fp, fixture)
     code, text = run_static_check(dst)
-    out.append(record("country-only filtered count stamped rows.visible.length", "PATH='' python3 scripts/check_provenance.py --static", code, text))
+    out.append(record("country-only filtered count stamped rows.visible.length", "PATH='' python3 scripts/check_provenance.py --static", code, text, "[filtered ledger]"))
 
     # B. Text filtered derived record removed from data/provenance.json.
     dst2, _td2 = copy_repo()
@@ -398,7 +430,7 @@ def proof_9():
     del prov["derived"][field]
     save_json(prov_path, prov)
     code, text = run_static_check(dst2)
-    out.append(record("text filtered derived record missing", "PATH='' python3 scripts/check_provenance.py --static", code, text))
+    out.append(record("text filtered derived record missing", "PATH='' python3 scripts/check_provenance.py --static", code, text, "[bad derived]"))
 
     # C. Combined count forgets the text part of the field path.
     dst3, _td3 = copy_repo()
@@ -414,7 +446,7 @@ def proof_9():
         raise RuntimeError("fixture combined state not found")
     save_json(fp, fixture)
     code, text = run_static_check(dst3)
-    out.append(record("combined filtered count path omits text state", "PATH='' python3 scripts/check_provenance.py --static", code, text))
+    out.append(record("combined filtered count path omits text state", "PATH='' python3 scripts/check_provenance.py --static", code, text, "[filtered ledger]"))
     return out
 
 
@@ -431,7 +463,7 @@ def proof_10():
     allow["bot_blocked"]["expected_count"] = len(allow["bot_blocked"]["links"])
     save_json(ap, allow)
     code, text = run([sys.executable, "scripts/check_links.py"], dst, timeout=30)
-    out.append(record("duplicate exact URL in allowlist", "check_links.py with shared emarketstorage URL listed twice", code, text))
+    out.append(record("duplicate exact URL in allowlist", "check_links.py with shared emarketstorage URL listed twice", code, text, "duplicate URL"))
 
     # B. Citing records list must name every record, including Danieli free_float.
     dst2, _td2 = copy_repo()
@@ -443,7 +475,7 @@ def proof_10():
             break
     save_json(ap, allow)
     code, text = run([sys.executable, "scripts/check_links.py"], dst2, timeout=30)
-    out.append(record("allowlist records missing danieli free_float", "check_links.py with danieli free_float removed from shared URL records", code, text))
+    out.append(record("allowlist records missing danieli free_float", "check_links.py with danieli free_float removed from shared URL records", code, text, "records:"))
 
     # C. expected_count must count URLs, not citations (old 6 citations vs 5 URLs).
     dst3, _td3 = copy_repo()
@@ -452,7 +484,7 @@ def proof_10():
     allow["bot_blocked"]["expected_count"] = 6
     save_json(ap, allow)
     code, text = run([sys.executable, "scripts/check_links.py"], dst3, timeout=30)
-    out.append(record("allowlist expected_count counts citations", "check_links.py with bot_blocked expected_count=6 and 5 listed URLs", code, text))
+    out.append(record("allowlist expected_count counts citations", "check_links.py with bot_blocked expected_count=6 and 5 listed URLs", code, text, "expected_count"))
     return out
 
 
@@ -472,7 +504,7 @@ def proof_11():
         '"size high = 1, medium = 0.6, low = 0.25; "',
     )
     code, text = run([sys.executable, "scripts/check_provenance.py", "--derived-only"], dst, timeout=60)
-    out.append(record("derived formula drops spec input materiality", "check_provenance.py --derived-only with materiality dropped from RANK_FORMULA", code, text))
+    out.append(record("derived formula drops spec input materiality", "check_provenance.py --derived-only with materiality dropped from RANK_FORMULA", code, text, "[bad derived]"))
 
     dst2, _td2 = copy_repo()
     old = (
@@ -489,7 +521,7 @@ def proof_11():
     )
     mutate(dst2 / "scripts" / "provenance_derived.py", old, new)
     code, text = run([sys.executable, "scripts/check_provenance.py", "--derived-only"], dst2, timeout=60)
-    out.append(record("spec category changed while formula still names Guidance credibility", "check_provenance.py --derived-only with spec/formula mismatch changing the count", code, text))
+    out.append(record("spec category changed while formula still names Guidance credibility", "check_provenance.py --derived-only with spec/formula mismatch changing the count", code, text, "[bad derived]"))
     return out
 
 
@@ -524,12 +556,72 @@ def records_for(n, mode):
     return records
 
 
+def relevant_lines(r, limit=6):
+    text = r.get("out") or ""
+    lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
+    expected = r.get("expected") or ""
+    classes = expected if isinstance(expected, (list, tuple)) else [expected]
+    hits = [ln for ln in lines if any(cls and cls in ln for cls in classes)]
+    if hits:
+        return hits[:limit]
+    wanted = [ln for ln in lines if ("FAIL" in ln or "Error" in ln or "Traceback" in ln or "expected" in ln)]
+    return (wanted or lines)[:limit]
+
+
 def show_proof(n, records):
     for r in records:
-        state = "FAILED AS EXPECTED" if r["ok"] else "UNEXPECTED PASS (defect not caught)"
-        print(f"  [{n}] {r['label']}: {r['cmd']} -> exit {r['code']} ({state})")
-        for line in tail_relevant(r["out"]):
+        if r["ok"]:
+            state = "FAILED AS EXPECTED"
+        elif r["code"] == 0:
+            state = "UNEXPECTED PASS (defect not caught)"
+        elif r["code"] != 1:
+            state = f"BROKEN SETUP (target check exited {r['code']}, not a caught defect)"
+        else:
+            state = "BROKEN SETUP (expected failure class missing or traceback)"
+        print(f"  [{n}] {r['label']}: {r['cmd']} -> exit {r['code']} (expected class {r['expected']!r}; {state})")
+        for line in relevant_lines(r):
             print("      " + line)
+        stderr = r.get("stderr") or ""
+        if stderr.strip():
+            for line in head_lines(stderr, 6):
+                print("      stderr head: " + line)
+        if not r["ok"] and not any(cls and cls in (r.get("out") or "") for cls in (r["expected"] if isinstance(r["expected"], (list, tuple)) else [r["expected"]])):
+            print(f"      expected failure class {r['expected']!r} missing from target check output")
+
+
+def self_test_setup_guards():
+    """Class 2 proof: a crash or a nonzero exit without the expected class must fail a proof."""
+    checks = []
+    checks.append(("nonzero exit without expected class is rejected", proof_ok(1, "some failure with no class", "", "[string binding]") is False))
+    checks.append(("crash with traceback is rejected", proof_ok(1, "Traceback (most recent call last):\nRuntimeError: boom", "Traceback (most recent call last):\nRuntimeError: boom", "[string binding]") is False))
+    checks.append(("zero exit is rejected", proof_ok(0, "PASS [string binding]", "", "[string binding]") is False))
+    checks.append(("unexpected exit code 2 is rejected", proof_ok(2, "FAIL [string binding]", "", "[string binding]") is False))
+    checks.append(("exit 1 with expected class is accepted", proof_ok(1, "check_provenance.py: FAIL [string binding] rendered token", "", "[string binding]") is True))
+    sample = "\n".join(f"stderr-line-{i}" for i in range(1, 10))
+    checks.append(("stderr shows the head, not the last line", head_lines(sample, 4) == ["stderr-line-1", "stderr-line-2", "stderr-line-3", "stderr-line-4"]))
+    # Precision declaration must fail check_provenance before any browser/node launch.
+    dst, _td = copy_repo()
+    mutate(
+        dst / "README.md",
+        "scene datetimes truncated to the date (YYYY-MM-DD) from the stored ISO timestamp, with the count of records that use that rule reported on PASS",
+        "scene timestamps shown as before",
+    )
+    code, text = run([sys.executable, "scripts/check_provenance.py"], dst, env=NO_BROWSER_ENV, timeout=60)
+    out = str(text)
+    checks.append((
+        "precision declaration runs before any browser",
+        code == 1 and "[precision declaration]" in out and "no browser launched" in out and "runner exit" not in out and "node not found" not in out,
+    ))
+    failed = 0
+    for name, ok in checks:
+        print(f"  [self-test] {name}: {'PASS' if ok else 'FAIL'}")
+        if not ok:
+            failed += 1
+    if failed:
+        print(f"check_audit_pass6.py: FAIL self-test ({failed} broken-setup guard(s) did not reject)")
+        return 1
+    print("check_audit_pass6.py: PASS self-test (broken setup rejected: crash, nonzero exit without expected class, zero exit and unexpected exit code all fail the proof; stderr head printed; precision declaration checked before any browser)")
+    return 0
 
 
 def main():
@@ -537,9 +629,15 @@ def main():
     ap.add_argument("--red", type=int, choices=sorted(PROOFS), help="run one red proof and exit with the target check's code")
     ap.add_argument("--mode", choices=["auto", "browser", "static"], default="auto", help="proof mode for classes 1, 6 and 7 (default auto)")
     ap.add_argument("--static", action="store_true", help="alias for --mode static")
+    ap.add_argument("--self-test", action="store_true", help="verify broken-setup guards for class 2")
     args = ap.parse_args()
     if args.static:
         args.mode = "static"
+    if args.self_test:
+        try:
+            return self_test_setup_guards()
+        finally:
+            cleanup_tmp()
     if args.mode == "auto":
         mode = "browser" if browser_ready() else "static"
     else:
@@ -555,13 +653,17 @@ def main():
             show_proof(n, records)
             if records and all(r["ok"] for r in records):
                 code = records[0]["code"]
-                print(f"check_audit_pass6.py: RED PROOF {n} OK (target check failed with exit {code}, as expected; mode={mode}, {static_note})")
+                print(f"check_audit_pass6.py: RED PROOF {n} OK (target check failed with exit {code} and the expected failure class; mode={mode}, {static_note})")
                 return code if code != 0 else 1
-            print(f"check_audit_pass6.py: RED PROOF {n} FAILED (at least one target check passed on injected defect; mode={mode})")
+            print(f"check_audit_pass6.py: RED PROOF {n} FAILED (broken setup rejected: target did not fail with exit 1 and the expected failure class; mode={mode})")
             return 2
 
         all_ok = True
-        for n in sorted(PROOFS):
+        order = sorted(PROOFS)
+        if mode == "browser":
+            # Class 7 (precision declaration) runs before any browser proof.
+            order = [7] + [n for n in order if n != 7]
+        for n in order:
             try:
                 records = records_for(n, mode)
             except Exception as e:  # noqa: BLE001
@@ -572,9 +674,9 @@ def main():
             if not records or not all(r["ok"] for r in records):
                 all_ok = False
         if not all_ok:
-            print("check_audit_pass6.py: FAIL (one or more injected defects were not caught)")
+            print("check_audit_pass6.py: FAIL (one or more injected defects were not caught, or a proof had a broken setup)")
             return 1
-        print(f"check_audit_pass6.py: PASS ({len(PROOFS)} red proofs caught; all injected defects made their target checks fail; mode={mode}, {static_note})")
+        print(f"check_audit_pass6.py: PASS ({len(PROOFS)} red proofs caught; all injected defects made their target checks fail with exit 1 and the expected failure class; mode={mode}, {static_note}; required static mode is run separately with --mode static)")
         return 0
     finally:
         cleanup_tmp()

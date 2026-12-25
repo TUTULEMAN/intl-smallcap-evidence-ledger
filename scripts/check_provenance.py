@@ -1000,6 +1000,13 @@ def main():
             "saved DOM snapshot tests/fixtures/dom_snapshot.json; no browser launched)"
         )
         return 0
+    # Precision declaration runs before any browser launch.
+    pre_issues = precision_declaration_issues()
+    if pre_issues:
+        for issue in pre_issues:
+            print(f"check_provenance.py: FAIL [precision declaration] {issue}")
+        print(f"check_provenance.py: FAIL ({len(pre_issues)} precision declaration problem(s); no browser launched)")
+        return 1
     try:
         runner_data = run_runner()
     except Exception as e:  # noqa: BLE001

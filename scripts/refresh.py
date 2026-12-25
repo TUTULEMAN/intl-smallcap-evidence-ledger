@@ -294,6 +294,8 @@ def run_all_checks(node_path):
     code, out = run_cmd([sys.executable, "scripts/check_ui_states.py"], timeout=300)
     add("check_ui_states.py", code, out)
 
+    code, out = run_cmd([sys.executable, "scripts/check_audit_pass6.py", "--mode", "static"], timeout=600)
+    add("check_audit_pass6.py --mode static", code, out)
     code, out = run_cmd([sys.executable, "scripts/check_audit_pass6.py"], timeout=600)
     add("check_audit_pass6.py", code, out)
     return results
