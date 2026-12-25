@@ -931,6 +931,78 @@
       "thesis_effect": "confirms",
       "source_url": "https://cultured-aardwolf.files.svdcdn.com/production/FY27-Interim-Statement.pdf?dm=1795525553",
       "source_type": "Company interim results"
+    },
+    {
+      "id": "E39",
+      "company_id": "ibstock",
+      "event_type": "FY2025 annual report: revenue stable, profit down and £19.5m exceptional charge",
+      "category": "Operating results",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2026-03-17",
+      "date_as_of": "Annual report PDF dated 2026-03-17; Board approved 2026-03-04; financial year ended 2025-12-31",
+      "title_original": "Ibstock Plc Annual Report and Accounts 2025",
+      "summary_en": "Ibstock is a UK manufacturer of clay bricks, concrete products and quarries. FY2025 revenue was £372.1m (FY2024: £366.2m), adjusted EBITDA £71.0m (£79.4m) and statutory profit before tax £0.9m (£20.7m), after a £19.5m exceptional charge. Basic EPS was 0.8p (3.8p) and adjusted EPS 5.7p (7.7p). Net debt was £120m (£122m), capital expenditure £44.8m and total dividend 3.0p (4.0p). The audited income statement reports statutory PBT of £0.9m; some narrative shows £6.9m, an internal inconsistency.",
+      "magnitude_text": "Exceptional charge £19.5m = 4.76p per issued share (derived: £19.5m / 409,631,594 ordinary shares of £0.01 in issue at 2025-12-31; both inputs stated in Annual Report 2025). Revenue £372.1m vs £366.2m; adjusted EBITDA £71.0m vs £79.4m; statutory PBT £0.9m vs £20.7m (audited income statement); total dividend 3.0p vs 4.0p; net debt £120m vs £122m (stated).",
+      "magnitude_pct": 4.76,
+      "magnitude_basis": "issued shares (derived: exceptional charge / shares in issue)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "Medium",
+      "confidence_note": "Annual Report 2025 PDF fetched from ibstockplc.com and checked; audited income statement PDF p.126 (printed p.124) reports PBT £0.896m and basic EPS 0.8p, while narrative PDF p.33 shows £6.9m and highlights PDF p.3 shows £1m with EPS 0.8p; the row uses the audited income statement. Shares in issue PDF p.160 (printed p.158). Premium listing on the London Stock Exchange PDF p.131; the coverage doc lists no ticker trap for Ibstock.",
+      "thesis_effect": "watch",
+      "source_url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+      "source_type": "Company annual report"
+    },
+    {
+      "id": "E40",
+      "company_id": "ibstock",
+      "event_type": "Annual report: 13 disclosed holders own 72.09% by share count; dividend reduced",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold",
+        "Exit"
+      ],
+      "date": "2026-03-17",
+      "date_as_of": "Annual report PDF dated 2026-03-17; substantial shareholdings as at 2025-12-31",
+      "title_original": "Ibstock Plc Annual Report and Accounts 2025",
+      "summary_en": "At 31 December 2025 Ibstock disclosed 13 holdings of 3% or more: Lansdowne Partners 39,282,856 shares (9.95%), Janus Henderson Investors 29,574,270 (7.49%), Vulcan Value Partners 26,074,875 (table prints 26,074.875; 6.61%), JO Hambro Capital Management 26,041,631 (6.60%), Cobas Asset Management 23,798,177 (6.03%), Jupiter Asset Management 22,849,013 (5.79%), Vanguard Group 21,573,860 (5.47%), Hargreaves Lansdown 21,253,753 (5.39%), Perpetual Limited 20,316,541 (5.15%), Ameriprise Financial 19,329,707 (4.90%), Man GLG 16,352,946 (4.14%), Columbia Threadneedle Investments 16,196,889 (4.10%) and Lancaster Investment Management 12,646,219 (3.20%). BlackRock and GLG Partners are listed as interested below 5% without share counts. The total dividend for 2025 was cut to 3.0p from 4.0p.",
+      "magnitude_text": "13 disclosed holders held 295,290,737 shares = 72.09% of 409,631,594 issued shares (derived: sum of the 13 disclosed shareholdings / shares in issue at 2025-12-31; inputs stated in Annual Report 2025). The annual report percentage column sums to 74.82%, which does not match those disclosed shares divided by 409,631,594; the row uses the share-count calculation. Total dividend 3.0p vs 4.0p (stated).",
+      "magnitude_pct": 72.09,
+      "magnitude_basis": "issued shares (derived: disclosed holdings / shares in issue)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "Medium",
+      "confidence_note": "Annual Report 2025 PDF p.114 (printed p.112) substantial shareholdings; p.160 share capital; p.175 total dividend and stated market capitalisation. Disclosed share counts do not reconcile with the stated percentages or with the stated £544.8m closing market cap (409,631,594 shares × 140p = £573.5m derived). Free float not checked.",
+      "thesis_effect": "watch",
+      "source_url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+      "source_type": "Company annual report"
+    },
+    {
+      "id": "E41",
+      "company_id": "ibstock",
+      "event_type": "H1 2026 results: statutory loss after £25m impairment; dividend cut",
+      "category": "Operating results",
+      "decisions": [
+        "Hold",
+        "Exit"
+      ],
+      "date": "2026-08-05",
+      "date_as_of": "Results announcement dated 2026-08-05; six months ended 2026-06-30",
+      "title_original": "Interim results for the six months ended 30 June 2026",
+      "summary_en": "Ibstock reported H1 2026 revenue of £164m (H1 2025: £193m), down 15.1% (like-for-like down 10%), adjusted EBITDA of £26m (£36m) with margin 15.7% (18.4%), and a statutory loss before tax of £27m (profit £8m) after a £25m non-cash impairment charge on soft mud and mothballed facilities. Statutory loss per share was 5.1p (EPS 1.4p) and adjusted EPS 0.7p (3.0p). Net debt was £151m (£145m) with leverage 2.5x (1.9x). The interim dividend was cut to 0.5p from 1.5p.",
+      "magnitude_text": "Impairment charge £25m = 6.10p per issued share (derived: £25m / 409,631,594 ordinary shares in issue at 2025-12-31; inputs stated in Interim Results 2026 and Annual Report 2025). Statutory loss before tax £27m = 6.59p per issued share (derived: £27m / 409,631,594). Revenue £164m vs £193m; adjusted EBITDA £26m vs £36m; net debt £151m vs £145m; leverage 2.5x vs 1.9x; interim dividend 0.5p vs 1.5p (stated).",
+      "magnitude_pct": 6.1,
+      "magnitude_basis": "issued shares (derived: impairment charge / shares in issue)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Interim results PDF fetched from ibstockplc.com and checked; statutory results PDF p.1, impairment and net debt PDF p.2, financial review PDF p.6. Shares in issue from Annual Report 2025 p.160. The coverage doc lists no ticker trap for Ibstock.",
+      "thesis_effect": "watch",
+      "source_url": "https://assets.ctfassets.net/eta2vegx3yuv/2rWEEA1Jczf9OVifP1MPsn/b7fcc19a76324c3ee5d6125fa8b3cf2b/Ibstock-HY26-Results.pdf",
+      "source_type": "Company interim results"
     }
   ]
 }

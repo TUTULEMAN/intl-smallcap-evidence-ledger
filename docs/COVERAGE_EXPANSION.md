@@ -1,10 +1,10 @@
 # Coverage expansion: the missing international small-cap firms
 
 Open-source research tool, not investment advice. As of 25 December 2026 the
-ledger covers 16 companies: Japan 4 (Nittetsu Mining, Nippon Soda, Nihon
+ledger covers 17 companies: Japan 4 (Nittetsu Mining, Nippon Soda, Nihon
 Yamamura Glass, Toho Zinc), Korea 3 (Young Poong, Taekwang Industrial,
-Dongkuk Steel), Europe 8 (Salzgitter, Bekaert, Heidelberger Druckmaschinen,
-Wacker Neuson, Ponsse, Bulten, Danieli, Severfield), India 1 (MOIL). That is a starter universe, not
+Dongkuk Steel), Europe 9 (Salzgitter, Bekaert, Heidelberger Druckmaschinen,
+Wacker Neuson, Ponsse, Bulten, Danieli, Severfield, Ibstock), India 1 (MOIL). That is a starter universe, not
 coverage. The full international small-cap pond is roughly 2,007 MSCI EAFE
 Small Cap constituents plus 1,742 MSCI Emerging Markets Small Cap
 constituents at 30 November 2026, before Canada, frontier markets and the
@@ -21,15 +21,14 @@ first because the ledger can check them; that bias is deliberate and should
 be corrected over time with consumer, healthcare and services names. Rumored
 deals are labelled rumored and are not facts.
 
-## Developed markets ex-US: 54 missing firms
+## Developed markets ex-US: 53 missing firms
 
-As of 25 December 2026 the ledger covers 16 companies (Japan 4, Korea 3, Europe 8, India 1). The geographic holes are France, the Nordics beyond Finland and Sweden, the Netherlands, Switzerland, Spain, Ireland, Australia, New Zealand, Canada, Israel, Singapore and Hong Kong. The 54 firms below are expansion candidates, not covered companies: identity, ticker, exchange and broad business fit were checked in December 2026 research, but market cap, free float, liquidity, controlling holders, debt and filing evidence still need company-level checks before any name enters `data/companies.json`.
+As of 25 December 2026 the ledger covers 17 companies (Japan 4, Korea 3, Europe 9, India 1). The geographic holes are France, the Nordics beyond Finland and Sweden, the Netherlands, Switzerland, Spain, Ireland, Australia, New Zealand, Canada, Israel, Singapore and Hong Kong. The 53 firms below are expansion candidates, not covered companies: identity, ticker, exchange and broad business fit were checked in December 2026 research, but market cap, free float, liquidity, controlling holders, debt and filing evidence still need company-level checks before any name enters `data/companies.json`.
 
 Classification rule: developed status depends on the provider. Korea is Developed under FTSE Russell and Emerging under MSCI; Taiwan is Emerging (MSCI) / Advanced Emerging (FTSE), so Taiwan names sit in the EM section as an adjacent watchlist. Greece became FTSE Developed on 21 September 2026 with MSCI Developed scheduled at the May 2027 review; Poland is FTSE Developed and MSCI Emerging. The ledger tags classification-sensitive countries instead of hiding the choice. [FTSE vs MSCI classification](https://vwrp.co.uk/ftse-vs-msci-country-classification/)
 
 | Company | Ticker / exchange | Country | Sector | Why it fits | Primary filing source |
 |---|---|---|---|---|---|
-| Ibstock | IBST / LSE Main | United Kingdom | Building materials | Clay brick plants, quarries, housing volumes | FCA NSM, LSE RNS, Companies House |
 | Forterra | FORT / LSE Main | United Kingdom | Building materials | Bricks, blocks, precast capacity and dispatch | FCA NSM, LSE RNS, Companies House |
 | James Halstead | JHD / AIM | United Kingdom | Flooring manufacturing | Factories, warehouses, export footprint | LSE RNS, Companies House |
 | Vicat | VCT / Euronext Paris | France | Cement, aggregates | Plants, quarries, ready-mix; family control, upper-small-cap flag | AMF, ESEF annual report |
@@ -84,7 +83,7 @@ Classification rule: developed status depends on the provider. Korea is Develope
 | Vitasoy International | 345 / HKEX | Hong Kong | Plant-based beverages | Plants, distribution, mainland exposure | HKEXnews |
 | Yue Yuen Industrial | 551 / HKEX | Hong Kong | Footwear manufacturing | Factories, orders, labor, customer concentration | HKEXnews |
 
-Ticker traps verified: Recticel is RECT not REC, Vetropack is VETN not VET, Mincon is MIO in Dublin and MCON on AIM, Origin Enterprises is OIZ in Dublin and OGN on AIM. Severfield was added to the ledger on 25 December 2026 and is no longer a candidate; the ticker trap list has no warning for SFR.
+Ticker traps verified: Recticel is RECT not REC, Vetropack is VETN not VET, Mincon is MIO in Dublin and MCON on AIM, Origin Enterprises is OIZ in Dublin and OGN on AIM. Severfield and Ibstock were added to the ledger on 25 December 2026 and are no longer candidates; the ticker trap list has no warning for SFR or IBST.
 
 Excluded traps: Irish Continental Group delisted 23 November 2026 after take-private; Kloeckner & Co delisted from Frankfurt 12 August 2026 after the Worthington Steel takeover; NS United Kaiun (9110) was designated a Security Under Supervision by TSE from 31 July 2026 on a takeover/delisting path. Do not add any of the three.
 
@@ -109,7 +108,7 @@ Primary filing map, developed: UK FCA NSM + LSE RNS + Companies House (AIM needs
 
 ## Emerging, frontier and the 2027 listing pipeline
 
-*As of 25 December 2026. Screening list for research prioritisation, not investment advice. Ticker/exchange existence was checked against the web sources cited; market capitalisation, free float, liquidity, analyst coverage, foreign-ownership limits and investability were **not** re-verified name-by-name and must be checked in primary filings before adding any name to `companies.json`. Several names are borderline small/mid-cap by index-provider definitions. Current ledger coverage is 16 names: Japan 4, Korea 3, Europe 8, India 1.*
+*As of 25 December 2026. Screening list for research prioritisation, not investment advice. Ticker/exchange existence was checked against the web sources cited; market capitalisation, free float, liquidity, analyst coverage, foreign-ownership limits and investability were **not** re-verified name-by-name and must be checked in primary filings before adding any name to `companies.json`. Several names are borderline small/mid-cap by index-provider definitions. Current ledger coverage is 17 names: Japan 4, Korea 3, Europe 9, India 1.*
 
 ## Universe context: how big is the pond?
 

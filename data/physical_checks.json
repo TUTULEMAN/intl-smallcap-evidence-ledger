@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25T22:04:57Z",
+  "as_of": "2026-12-25T22:25:21Z",
   "physical_changes_claimed": 0,
   "constants": {
     "cloud_cover_threshold_pct": 30,
@@ -414,6 +414,18 @@
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
     },
     "severfield-bellary": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "ibstock-atlas": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "ibstock-nostell": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "ibstock-eclipse-cebastone": {
       "status": "not_geocoded",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
     }

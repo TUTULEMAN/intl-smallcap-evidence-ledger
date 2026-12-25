@@ -211,7 +211,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -261,6 +261,15 @@
       "field": "companies[0].ticker",
       "tokens": [
         "1515"
+      ]
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[38].event_type",
+      "tokens": [
+        "2025",
+        "19.5"
       ]
     },
     {
@@ -340,7 +349,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -377,6 +386,16 @@
       "field": "rows[33].event_type",
       "tokens": [
         "64.69%"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[40].event_type",
+      "tokens": [
+        "1",
+        "2026",
+        "25"
       ]
     },
     {
@@ -420,6 +439,24 @@
       "field": "companies[1].ticker",
       "tokens": [
         "4041"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[39].event_type",
+      "tokens": [
+        "13",
+        "72.09%"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[38].event_type",
+      "tokens": [
+        "2025",
+        "19.5"
       ]
     },
     {
@@ -555,7 +592,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -680,7 +717,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -721,7 +758,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -738,6 +775,16 @@
       "field": "rows[33].event_type",
       "tokens": [
         "64.69%"
+      ]
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/evidence.json",
+      "field": "rows[40].event_type",
+      "tokens": [
+        "1",
+        "2026",
+        "25"
       ]
     },
     {
@@ -781,6 +828,15 @@
       "field": "companies[3].ticker",
       "tokens": [
         "5707"
+      ]
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/evidence.json",
+      "field": "rows[39].event_type",
+      "tokens": [
+        "13",
+        "72.09%"
       ]
     },
     {
@@ -876,7 +932,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -1726,6 +1782,128 @@
     {
       "view": "ledger",
       "file": "data/evidence.json",
+      "field": "rows[40].date",
+      "tokens": [
+        "2026-08-05"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[40].event_type",
+      "tokens": [
+        "1",
+        "2026",
+        "25"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[40].title_original",
+      "tokens": [
+        "30",
+        "2026"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[40].summary_en",
+      "tokens": [
+        "1",
+        "2026",
+        "164",
+        "1",
+        "2025",
+        "193",
+        "15.1%",
+        "10%",
+        "26",
+        "36",
+        "15.7%",
+        "18.4%",
+        "27",
+        "8",
+        "25",
+        "5.1",
+        "1.4",
+        "0.7",
+        "3.0",
+        "151",
+        "145",
+        "2.5",
+        "1.9",
+        "0.5",
+        "1.5"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[40].magnitude_text",
+      "tokens": [
+        "25",
+        "6.10",
+        "25",
+        "409,631,594",
+        "2025-12-31",
+        "2026",
+        "2025",
+        "27",
+        "6.59",
+        "27",
+        "409,631,594",
+        "164",
+        "193",
+        "26",
+        "36",
+        "151",
+        "145",
+        "2.5",
+        "1.9",
+        "0.5",
+        "1.5"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[40].confidence_note",
+      "tokens": [
+        "1,",
+        "2,",
+        "6",
+        "2025",
+        "160"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[40].source_url",
+      "tokens": [
+        "2",
+        "3",
+        "2",
+        "1",
+        "9",
+        "1",
+        "7",
+        "19",
+        "76324",
+        "3",
+        "5",
+        "6125",
+        "8",
+        "3",
+        "2",
+        "26"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
       "field": "rows[28].date",
       "tokens": [
         "2026-07-09"
@@ -2295,6 +2473,245 @@
       "tokens": [
         "001",
         "20260325801490"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[39].date",
+      "tokens": [
+        "2026-03-17"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[39].event_type",
+      "tokens": [
+        "13",
+        "72.09%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[39].title_original",
+      "tokens": [
+        "2025"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[39].summary_en",
+      "tokens": [
+        "31",
+        "2025",
+        "13",
+        "3%",
+        "39,282,856",
+        "9.95%",
+        "29,574,270",
+        "7.49%",
+        "26,074,875",
+        "26,074.875",
+        "6.61%",
+        "26,041,631",
+        "6.60%",
+        "23,798,177",
+        "6.03%",
+        "22,849,013",
+        "5.79%",
+        "21,573,860",
+        "5.47%",
+        "21,253,753",
+        "5.39%",
+        "20,316,541",
+        "5.15%",
+        "19,329,707",
+        "4.90%",
+        "16,352,946",
+        "4.14%",
+        "16,196,889",
+        "4.10%",
+        "12,646,219",
+        "3.20%",
+        "5%",
+        "2025",
+        "3.0",
+        "4.0"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[39].magnitude_text",
+      "tokens": [
+        "13",
+        "295,290,737",
+        "72.09%",
+        "409,631,594",
+        "13",
+        "2025-12-31",
+        "2025",
+        "74.82%",
+        "409,631,594",
+        "3.0",
+        "4.0"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[39].confidence_note",
+      "tokens": [
+        "2025",
+        "114",
+        "112",
+        "160",
+        "175",
+        "544.8",
+        "409,631,594",
+        "140",
+        "573.5"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[39].source_url",
+      "tokens": [
+        "2",
+        "3",
+        "7",
+        "8",
+        "9",
+        "9",
+        "86",
+        "631333",
+        "66",
+        "4",
+        "963",
+        "5356",
+        "3",
+        "2025"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[38].date",
+      "tokens": [
+        "2026-03-17"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[38].event_type",
+      "tokens": [
+        "2025",
+        "19.5"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[38].title_original",
+      "tokens": [
+        "2025"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[38].summary_en",
+      "tokens": [
+        "2025",
+        "372.1",
+        "2024",
+        "366.2",
+        "71.0",
+        "79.4",
+        "0.9",
+        "20.7",
+        "19.5",
+        "0.8",
+        "3.8",
+        "5.7",
+        "7.7",
+        "120",
+        "122",
+        "44.8",
+        "3.0",
+        "4.0",
+        "0.9",
+        "6.9"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[38].magnitude_text",
+      "tokens": [
+        "19.5",
+        "4.76",
+        "19.5",
+        "409,631,594",
+        "0.01",
+        "2025-12-31",
+        "2025",
+        "372.1",
+        "366.2",
+        "71.0",
+        "79.4",
+        "0.9",
+        "20.7",
+        "3.0",
+        "4.0",
+        "120",
+        "122"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[38].confidence_note",
+      "tokens": [
+        "2025",
+        "126",
+        "124",
+        "0.896",
+        "0.8",
+        "33",
+        "6.9",
+        "3",
+        "1",
+        "0.8",
+        "160",
+        "158",
+        "131"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[38].source_url",
+      "tokens": [
+        "2",
+        "3",
+        "7",
+        "8",
+        "9",
+        "9",
+        "86",
+        "631333",
+        "66",
+        "4",
+        "963",
+        "5356",
+        "3",
+        "2025"
       ]
     },
     {
@@ -3330,7 +3747,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -5145,10 +5562,178 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[16].kill_criteria[0]",
+      "tokens": [
+        "2027",
+        "1",
+        "2026",
+        "2.5",
+        "150"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[40].date",
+      "tokens": [
+        "2026-08-05"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[40].event_type",
+      "tokens": [
+        "1",
+        "2026",
+        "25"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[40].magnitude_text",
+      "tokens": [
+        "25",
+        "6.10",
+        "25",
+        "409,631,594",
+        "2025-12-31",
+        "2026",
+        "2025",
+        "27",
+        "6.59",
+        "27",
+        "409,631,594",
+        "164",
+        "193",
+        "26",
+        "36",
+        "151",
+        "145",
+        "2.5",
+        "1.9",
+        "0.5",
+        "1.5"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[39].date",
+      "tokens": [
+        "2026-03-17"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[39].event_type",
+      "tokens": [
+        "13",
+        "72.09%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[39].magnitude_text",
+      "tokens": [
+        "13",
+        "295,290,737",
+        "72.09%",
+        "409,631,594",
+        "13",
+        "2025-12-31",
+        "2025",
+        "74.82%",
+        "409,631,594",
+        "3.0",
+        "4.0"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[38].date",
+      "tokens": [
+        "2026-03-17"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[38].event_type",
+      "tokens": [
+        "2025",
+        "19.5"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[38].magnitude_text",
+      "tokens": [
+        "19.5",
+        "4.76",
+        "19.5",
+        "409,631,594",
+        "0.01",
+        "2025-12-31",
+        "2025",
+        "372.1",
+        "366.2",
+        "71.0",
+        "79.4",
+        "0.9",
+        "20.7",
+        "3.0",
+        "4.0",
+        "120",
+        "122"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[16].market_cap.value",
+      "tokens": [
+        "278.68"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[16].market_cap.as_of",
+      "tokens": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[16].market_cap.note",
+      "tokens": [
+        "70.55",
+        "2026-12-24"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ]
+    },
+    {
+      "view": "contracts",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -5411,6 +5996,23 @@
     },
     {
       "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[38].event_type",
+      "tokens": [
+        "2025",
+        "19.5"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[38].date",
+      "tokens": [
+        "2026-03-17"
+      ]
+    },
+    {
+      "view": "monday",
       "file": "data/companies.json",
       "field": "companies[4].ticker",
       "tokens": [
@@ -5560,7 +6162,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -5641,7 +6243,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -5722,7 +6324,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -5739,7 +6341,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -6079,7 +6681,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -6095,7 +6697,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -6212,7 +6814,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -6303,7 +6905,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -6385,7 +6987,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -6474,7 +7076,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -6562,7 +7164,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -6651,7 +7253,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -6732,7 +7334,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -6814,7 +7416,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -6903,7 +7505,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -6984,7 +7586,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -7074,7 +7676,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -7166,7 +7768,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -7281,10 +7883,44 @@
     },
     {
       "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[20].source_note",
+      "tokens": [
+        "2025,",
+        "74",
+        "24",
+        "64"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[21].source_note",
+      "tokens": [
+        "2025,",
+        "74",
+        "24",
+        "45"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[22].source_note",
+      "tokens": [
+        "2025,",
+        "74",
+        "131",
+        "67",
+        "6"
+      ]
+    },
+    {
+      "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -7633,6 +8269,123 @@
     {
       "view": "ledger-filtered-Enter",
       "file": "data/evidence.json",
+      "field": "rows[38].date",
+      "tokens": [
+        "2026-03-17"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[38].event_type",
+      "tokens": [
+        "2025",
+        "19.5"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[38].title_original",
+      "tokens": [
+        "2025"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[38].summary_en",
+      "tokens": [
+        "2025",
+        "372.1",
+        "2024",
+        "366.2",
+        "71.0",
+        "79.4",
+        "0.9",
+        "20.7",
+        "19.5",
+        "0.8",
+        "3.8",
+        "5.7",
+        "7.7",
+        "120",
+        "122",
+        "44.8",
+        "3.0",
+        "4.0",
+        "0.9",
+        "6.9"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[38].magnitude_text",
+      "tokens": [
+        "19.5",
+        "4.76",
+        "19.5",
+        "409,631,594",
+        "0.01",
+        "2025-12-31",
+        "2025",
+        "372.1",
+        "366.2",
+        "71.0",
+        "79.4",
+        "0.9",
+        "20.7",
+        "3.0",
+        "4.0",
+        "120",
+        "122"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[38].confidence_note",
+      "tokens": [
+        "2025",
+        "126",
+        "124",
+        "0.896",
+        "0.8",
+        "33",
+        "6.9",
+        "3",
+        "1",
+        "0.8",
+        "160",
+        "158",
+        "131"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[38].source_url",
+      "tokens": [
+        "2",
+        "3",
+        "7",
+        "8",
+        "9",
+        "9",
+        "86",
+        "631333",
+        "66",
+        "4",
+        "963",
+        "5356",
+        "3",
+        "2025"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
       "field": "rows[0].date",
       "tokens": [
         "2026-02-27"
@@ -7888,7 +8641,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -8196,7 +8949,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -8378,7 +9131,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -8619,7 +9372,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -8782,7 +9535,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -8961,7 +9714,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     },
     {
@@ -9078,7 +9831,7 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-25T22:04:57Z"
+        "2026-12-25T22:25:21Z"
       ]
     }
   ],
@@ -9092,8 +9845,8 @@
         "country": "All",
         "text": ""
       },
-      "shown": "9",
-      "rowCount": 9,
+      "shown": "10",
+      "rowCount": 10,
       "visibleRowIds": [
         "E01",
         "E03",
@@ -9103,12 +9856,13 @@
         "E19",
         "E20",
         "E33",
-        "E36"
+        "E36",
+        "E39"
       ],
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
-      "provId": "fig-647a7255ffce57e4",
-      "modalText": "9 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 b29b1b27d7215055c84948f94416cd025fe50005ef4aa5ba211992f15ef4d24f · id fig-647a7255ffce57e4"
+      "provId": "fig-8a4d2c21ab8890b4",
+      "modalText": "10 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 b6bbadd0f086a34896f8560b21a7d54cd7fef9c92f706a57c8aad2d71ea5488c · id fig-8a4d2c21ab8890b4"
     },
     {
       "name": "country",
@@ -9129,7 +9883,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20636200a21a1",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 b29b1b27d7215055c84948f94416cd025fe50005ef4aa5ba211992f15ef4d24f · id fig-d9d20636200a21a1"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 b6bbadd0f086a34896f8560b21a7d54cd7fef9c92f706a57c8aad2d71ea5488c · id fig-d9d20636200a21a1"
     },
     {
       "name": "text",
@@ -9150,7 +9904,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 b29b1b27d7215055c84948f94416cd025fe50005ef4aa5ba211992f15ef4d24f · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 b6bbadd0f086a34896f8560b21a7d54cd7fef9c92f706a57c8aad2d71ea5488c · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -9172,7 +9926,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 b29b1b27d7215055c84948f94416cd025fe50005ef4aa5ba211992f15ef4d24f · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 b6bbadd0f086a34896f8560b21a7d54cd7fef9c92f706a57c8aad2d71ea5488c · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -9193,7 +9947,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20.length",
       "provId": "fig-a4a3f8ace70555c2",
-      "modalText": "3 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 · fetched 2026-12-24 · sha256 b29b1b27d7215055c84948f94416cd025fe50005ef4aa5ba211992f15ef4d24f · id fig-a4a3f8ace70555c2"
+      "modalText": "3 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 · fetched 2026-12-24 · sha256 b6bbadd0f086a34896f8560b21a7d54cd7fef9c92f706a57c8aad2d71ea5488c · id fig-a4a3f8ace70555c2"
     },
     {
       "name": "country-text",
@@ -9214,7 +9968,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 b29b1b27d7215055c84948f94416cd025fe50005ef4aa5ba211992f15ef4d24f · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 b6bbadd0f086a34896f8560b21a7d54cd7fef9c92f706a57c8aad2d71ea5488c · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -9233,7 +9987,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 b29b1b27d7215055c84948f94416cd025fe50005ef4aa5ba211992f15ef4d24f · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 b6bbadd0f086a34896f8560b21a7d54cd7fef9c92f706a57c8aad2d71ea5488c · id fig-0dcc81f203ea3d98"
     }
   ]
 }

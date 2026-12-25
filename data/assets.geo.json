@@ -211,6 +211,36 @@
       "source": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
       "source_note": "Annual Report 2026, PDF pp.21 and 29 (printed pp.19 and 27): JSW Severfield Structures Limited (50:50 joint venture) fabrication facility at Bellary, Karnataka; approximately 114,000 tonnes annual in-house capacity. No verified coordinate.",
       "geocode_query": null
+    },
+    {
+      "id": "ibstock-atlas",
+      "company_id": "ibstock",
+      "name": "Atlas Factory, Aldridge",
+      "location": "Aldridge, West Midlands, United Kingdom",
+      "asset_type": "Clay brick factory",
+      "source": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+      "source_note": "Annual Report 2025, PDF p.74: Board site visit to Atlas Factory, Aldridge, West Midlands; PDF p.24 describes the Atlas Pathfinder factory and £64m investment. Town and region published; no verified site coordinate.",
+      "geocode_query": null
+    },
+    {
+      "id": "ibstock-nostell",
+      "company_id": "ibstock",
+      "name": "Nostell Factory",
+      "location": "Nostell, West Yorkshire, United Kingdom",
+      "asset_type": "Clay brick factory",
+      "source": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+      "source_note": "Annual Report 2025, PDF p.74: Board site visit to Nostell Factory, West Yorkshire; PDF p.24 describes the Nostell Horizon factory and £45m investment. Town and county published; no verified site coordinate.",
+      "geocode_query": null
+    },
+    {
+      "id": "ibstock-eclipse-cebastone",
+      "company_id": "ibstock",
+      "name": "Eclipse and Cebastone Factories",
+      "location": "Ibstock, Leicestershire, United Kingdom",
+      "asset_type": "Clay brick factories",
+      "source": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+      "source_note": "Annual Report 2025, PDF p.74: Board site visit to the Eclipse and Cebastone Factories, Ibstock, Leicestershire; PDF p.131 gives registered office at Leicester Road, Ibstock, Leicestershire LE67 6HS. Postal address published for the registered office; no verified factory coordinate.",
+      "geocode_query": null
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "note": "Starter universe for the open-source research tool. 16 international small-cap asset-heavy / orphan names. Every figure states its source and as-of date, or is marked missing as 'not checked' or 'not enough data'.",
+  "note": "Starter universe for the open-source research tool. 17 international small-cap asset-heavy / orphan names. Every figure states its source and as-of date, or is marked missing as 'not checked' or 'not enough data'.",
   "companies": [
     {
       "id": "nittetsu-mining",
@@ -321,6 +321,26 @@
         "JSSL capacity work at Gujarat or Odisha slips, or Indian order intake weakens, without a disclosed schedule or funding update."
       ],
       "assets": ["severfield-dalton", "severfield-lostock", "severfield-bellary"]
+    },
+    {
+      "id": "ibstock",
+      "name": "Ibstock plc",
+      "local_name": "Ibstock plc",
+      "ticker": "IBST",
+      "exchange": "London Stock Exchange Main Market",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "sector": "Clay bricks, concrete products and quarries",
+      "lifecycle": "Mature / cyclical",
+      "market_cap": {"value": "278.68", "unit": "GBP m", "as_of": "2026-12-24", "source": "https://stockanalysis.com/quote/lon/IBST/market-cap/", "note": "third-party quote page (S&P Global Market Intelligence data), not a filing; price 70.55p at 2026-12-24 close"},
+      "free_float": {"value": null, "note": "not checked"},
+      "thesis": "UK clay brick and concrete products manufacturer with a network of factories, quarries and distribution sites, whose earnings track UK housing and repair, maintenance and improvement demand. The case depends on whether the Atlas and Nostell investments and cost actions lift returns as the market recovers and net debt falls.",
+      "kill_criteria": [
+        "UK housing and RMI demand stays weak into 2027 and adjusted EBITDA fails to recover from the H1 2026 decline, leaving leverage near 2.5x and net debt above £150m.",
+        "Further non-cash impairments or restructuring charges arise at soft mud or other facilities, or the Atlas and Nostell investments fail to deliver planned output and unit-cost benefits.",
+        "The dividend is cut again or covenant headroom narrows without a credible funding or asset-sale plan."
+      ],
+      "assets": ["ibstock-atlas", "ibstock-nostell", "ibstock-eclipse-cebastone"]
     }
   ]
 }
