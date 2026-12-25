@@ -2,8 +2,11 @@
 """Physical Reality check: free data only.
 
 For each registered asset in data/assets.geo.json:
-  1. Geocode the published address with OpenStreetMap Nominatim (free, ODbL) if coordinates are missing.
+  1. Use the recorded coordinates where present (point source named per asset), or geocode the published
+     address with OpenStreetMap Nominatim (free, ODbL) if coordinates are missing.
   2. Query the free Earth Search STAC API (Element 84, AWS) for Sentinel-2 L2A scenes over the last N days.
+     Follow the STAC next links until every page is fetched, so counts are complete; flag count_capped
+     if the pagination guard is reached before the archive total.
   3. Record what the archive actually returns (scene count, latest scene, lowest cloud cover).
      This is an AVAILABILITY check, not change detection. It never claims a physical change.
 
@@ -60,17 +63,44 @@ def stac_check(lat, lon, start, end):
         "limit": 100,
         "sortby": [{"field": "properties.datetime", "direction": "desc"}],
     }
-    res = http_json(STAC, body)
-    feats = res.get("features", [])
     scenes = []
-    for f in feats:
-        p = f.get("properties", {})
-        scenes.append({
-            "id": f.get("id"),
-            "datetime": p.get("datetime"),
-            "cloud_cover": p.get("eo:cloud_cover"),
-            "platform": p.get("platform"),
-        })
+    seen = set()
+    pages = 0
+    capped = False
+    matched = None
+    while True:
+        res = http_json(STAC, body)
+        pages += 1
+        feats = res.get("features", [])
+        for f in feats:
+            fid = f.get("id")
+            if fid in seen:
+                continue
+            seen.add(fid)
+            p = f.get("properties", {})
+            scenes.append({
+                "id": fid,
+                "datetime": p.get("datetime"),
+                "cloud_cover": p.get("eo:cloud_cover"),
+                "platform": p.get("platform"),
+            })
+        if res.get("numberMatched") is not None:
+            matched = int(res["numberMatched"])
+        elif isinstance(res.get("context"), dict) and res["context"].get("matched") is not None:
+            matched = int(res["context"]["matched"])
+        if matched is not None and len(scenes) >= matched:
+            break
+        if not feats:
+            break
+        nxt = next((l.get("body") for l in res.get("links", []) if l.get("rel") == "next"), None)
+        if not nxt:
+            break
+        if pages >= 100:
+            capped = True
+            break
+        body = nxt
+    if matched is not None and len(scenes) < matched:
+        capped = True
     clear = [s for s in scenes if s["cloud_cover"] is not None and s["cloud_cover"] < 30]
     return {
         "collection": "sentinel-2-l2a",
@@ -79,6 +109,8 @@ def stac_check(lat, lon, start, end):
         "window_end": end,
         "scenes_in_window": len(scenes),
         "scenes_under_30pct_cloud": len(clear),
+        "count_capped": capped,
+        "pages_fetched": pages,
         "latest_scene": scenes[0] if scenes else None,
         "lowest_cloud_scene": min(clear, key=lambda s: s["cloud_cover"]) if clear else None,
     }
@@ -91,10 +123,13 @@ def main():
     start = (now - timedelta(days=WINDOW_DAYS)).strftime("%Y-%m-%d")
     out = {
         "as_of": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "physical_changes_claimed": 0,
         "method": (
-            "Geocode the published address (Nominatim) where coordinates are not already "
-            "verified, then query Earth Search STAC for Sentinel-2 L2A scenes within ~650 m "
-            "of the point over the last %d days. Records availability only. No change "
+            "Use recorded coordinates where present (from an official site map, public map place "
+            "data, Global Energy Monitor wiki or GLEIF, named per asset); otherwise geocode the "
+            "published address once with OpenStreetMap Nominatim (ODbL). Then query Earth Search "
+            "STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last %d days; "
+            "follow STAC next links so counts are complete. Records availability only. No change "
             "detection was run and no physical change is claimed." % WINDOW_DAYS
         ),
         "assets": {},
@@ -103,6 +138,7 @@ def main():
         aid = a["id"]
         rec = {"status": None}
         lat, lon = a.get("lat"), a.get("lon")
+        point_source = a.get("coord_source") if lat is not None and lon is not None else None
         if lat is None or lon is None:
             if a.get("geocode_query"):
                 try:
@@ -114,6 +150,7 @@ def main():
                 if g:
                     lat, lon = g["lat"], g["lon"]
                     rec["geocoded"] = g
+                    point_source = g["source"]
             else:
                 rec["status"] = "not_geocoded"
                 rec["note"] = "Asset registered, no free image check yet: no verified address or coordinates."
@@ -127,6 +164,7 @@ def main():
             print(f"{aid}: geocode failed (registered only)")
             continue
         rec["lat"], rec["lon"] = lat, lon
+        rec["point_source"] = point_source or "Recorded coordinates from the asset source"
         try:
             rec["stac"] = stac_check(lat, lon, start, end)
             rec["status"] = "checked" if rec["stac"]["scenes_in_window"] else "no_scenes"
@@ -135,7 +173,7 @@ def main():
             rec["error"] = str(e)
         out["assets"][aid] = rec
         s = rec.get("stac") or {}
-        print(f"{aid}: {rec['status']} scenes={s.get('scenes_in_window')} clear={s.get('scenes_under_30pct_cloud')} latest={(s.get('latest_scene') or {}).get('datetime')}")
+        print(f"{aid}: {rec['status']} scenes={s.get('scenes_in_window')} clear={s.get('scenes_under_30pct_cloud')} capped={s.get('count_capped')} pages={s.get('pages_fetched')} latest={(s.get('latest_scene') or {}).get('datetime')}")
         time.sleep(0.3)
     OUT.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Wrote {OUT} (as_of {out['as_of']})")
