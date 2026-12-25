@@ -104,8 +104,8 @@
       <div class="stat"><div class="v">${D.companies.length}</div><div class="l">Companies in starter universe</div></div>
       <div class="stat"><div class="v">${countries.length}</div><div class="l">Countries covered</div></div>
       <div class="stat"><div class="v">${totalRows}</div><div class="l">Cited evidence rows in total</div></div>
-      <div class="stat good"><div class="v">${physChecked}/${D.assets.assets.length}</div><div class="l">Registered assets with free Sentinel-2 scenes within about 650 m of a geocoded point (last 90 days)</div></div>
-      <div class="stat warn"><div class="v">0</div><div class="l">Physical changes claimed (change analysis not run)</div></div>
+      <div class="stat good"><div class="v">${physChecked}/${D.assets.assets.length}</div><div class="l">Registered assets with free Sentinel-2 scenes within about 650 m of a recorded point (last 90 days)</div></div>
+      <div class="stat warn"><div class="v">${D.checks.physical_changes_claimed}</div><div class="l">Physical changes claimed (change analysis not run)</div></div>
     </div>`;
 
     h += `<h2>New evidence rows ranked <span class="count">${news.length} rows · ${esc(decNew.join(" / "))}</span></h2>`;
@@ -118,7 +118,7 @@
     h += `<h2>Physical reality checks run on ${esc(D.site.as_of)}</h2>
     <div class="panel">
       <div class="note">${esc(D.checks.method)}</div>
-      <div class="note" style="margin-top:6px">Result: <strong>${physChecked} of ${D.assets.assets.length}</strong> registered assets have free Sentinel-2 L2A scenes within about 650 m of a geocoded point in the last 90 days. The point is geocoded from the published address and is not the plant polygon for every asset.
+      <div class="note" style="margin-top:6px">Result: <strong>${physChecked} of ${D.assets.assets.length}</strong> registered assets have free Sentinel-2 L2A scenes within about 650 m of a recorded point in the last 90 days. The point source is named on each card: OpenStreetMap Nominatim, or an official site map, public map place data, Global Energy Monitor wiki or GLEIF. It is not the plant polygon for every asset.
       <strong>No change detection was run. No physical change is claimed on this screen.</strong> See the Physical Reality view for each asset.</div>
     </div>`;
 
@@ -259,10 +259,10 @@
       const wa = rows.filter((r) => r.thesis_effect === "watch");
       const assetBits = c.assets.map((aid) => {
         const a = asset(aid), ch = check(aid) || {};
-        const st = ch.status === "checked" ? `free Sentinel-2 scenes available (${ch.stac.scenes_in_window} in 90 days)` : "asset registered, no free image check yet";
+        const st = ch.status === "checked" ? `free Sentinel-2 scenes available (${ch.stac.count_capped === true ? "at least " : ""}${ch.stac.scenes_in_window} in 90 days)` : "asset registered, no free image check yet";
         return `${esc(a.name)}: ${st}`;
       });
-      const linkRow = (r) => `<div class="ev-link"><span class="d">${esc(r.date)}</span><span class="chip ${r.thesis_effect}">${esc(r.thesis_effect)}</span><span>${esc(r.event_type)}. ${esc(r.magnitude_text.split(".")[0])}. <a href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer">source ↗</a>${extraLinks(r)}</span></div>`;
+      const linkRow = (r) => `<div class="ev-link"><span class="d">${esc(r.date)}</span><span class="chip ${r.thesis_effect}">${esc(r.thesis_effect)}</span><span>${esc(r.event_type)}. ${esc(r.magnitude_text)} <a href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer">source ↗</a>${extraLinks(r)}</span></div>`;
       h += `<div class="contract">
         <div class="contract-top">
           <div><h3>${esc(c.name)}</h3><div class="meta">${esc(c.ticker)} · ${esc(c.exchange)} · ${esc(c.country)} · ${esc(c.sector)} · lifecycle: ${esc(c.lifecycle)}</div></div>
@@ -278,8 +278,8 @@
         <h3>Watch items (${wa.length})</h3>
         ${wa.length ? wa.map(linkRow).join("") : '<div class="small">None in the starter set.</div>'}
         <div class="kv">
-          <span>Market cap: <b>${c.market_cap.value ? esc(c.market_cap.value + " " + c.market_cap.unit) + " at " + esc(c.market_cap.as_of) : "not verified"}</b></span>
-          <span>Free float: <b>${esc(c.free_float.value || "not checked")}</b></span>
+          <span>Market cap: <b>${c.market_cap.value ? esc(c.market_cap.value + " " + c.market_cap.unit) + " at " + esc(c.market_cap.as_of) : "not verified"}</b>${/third-party|quote page/i.test(c.market_cap.note || "") ? " (" + esc(c.market_cap.note) + ")" : ""}</span>
+          <span>Free float: <b>${esc(c.free_float.value || "not checked")}</b>${/third-party|quote page/i.test(c.free_float.note || "") ? " (" + esc(c.free_float.note) + ")" : ""}</span>
         </div>
         <div class="kv"><span>Physical assets: <b>${assetBits.join("; ")}</b></span></div>
         <div class="kv"><span>Next review: <b>${esc(D.site.next_review_label)}</b></span></div>
@@ -425,10 +425,11 @@
       const latest = s.latest_scene || {};
       const low = s.lowest_cloud_scene;
       const coords = `${ch.lat.toFixed(4)}, ${ch.lon.toFixed(4)}`;
-      const geoNote = ch.geocoded ? `Point geocoded from the published address (town or street centroid, not the plant polygon): ${esc(ch.geocoded.matched)}.` : "Point from the source noted in the registry.";
+      const pointSrc = ch.point_source || (ch.geocoded ? ch.geocoded.source : "source noted in the registry");
+      const geoNote = ch.geocoded ? `Point source: ${esc(pointSrc)} (town or street centroid, not the plant polygon): ${esc(ch.geocoded.matched)}.` : `Point source: ${esc(pointSrc)} (not the plant polygon for every asset).`;
       obs = `<div class="obs">
         <div><span class="k">STATUS:</span> free Sentinel-2 L2A scenes exist over the registered point</div>
-        <div><span class="k">SCENES IN 90-DAY WINDOW:</span> ${s.scenes_in_window} (${s.scenes_under_30pct_cloud} with cloud cover under 30%)</div>
+        <div><span class="k">SCENES IN 90-DAY WINDOW:</span> ${s.count_capped === true ? "at least " + s.scenes_in_window : s.scenes_in_window} (${s.count_capped === true ? "at least " + s.scenes_under_30pct_cloud : s.scenes_under_30pct_cloud} with cloud cover under 30%)</div>
         <div><span class="k">WINDOW:</span> ${esc(s.window_start)} to ${esc(s.window_end)}</div>
         <div><span class="k">LATEST SCENE:</span> ${esc((latest.datetime || "").slice(0, 10))} · cloud ${latest.cloud_cover != null ? latest.cloud_cover.toFixed(1) + "%" : "n/a"} · ${esc(latest.id || "")}</div>
         ${low ? `<div><span class="k">CLEAREST SCENE:</span> ${esc((low.datetime || "").slice(0, 10))} · cloud ${low.cloud_cover.toFixed(1)}% · ${esc(low.id)}</div>` : `<div><span class="k">CLEAREST SCENE:</span> none under 30% cloud in window</div>`}
@@ -452,12 +453,12 @@
   function viewPhysical() {
     const checked = D.assets.assets.filter((a) => (check(a.id) || {}).status === "checked").length;
     let h = `<h1>Physical Reality</h1>
-    <p class="sub">Asset-heavy names only. This view does one thing with free data: it asks the open Sentinel-2 archive whether scenes exist within about 650 m of the geocoded point for each registered asset.
-    The point is geocoded from the published address (town, street or site centroid) and is not the plant polygon for every asset. That is an <strong>availability check</strong>, not change detection. <strong>No physical change is claimed anywhere on this page.</strong></p>
+    <p class="sub">Asset-heavy names only. This view does one thing with free data: it asks the open Sentinel-2 archive whether scenes exist within about 650 m of the recorded point for each registered asset.
+    The point comes from OpenStreetMap Nominatim or from another published source named on the card (official site map, public map place data, Global Energy Monitor wiki or GLEIF). It is not the plant polygon for every asset. That is an <strong>availability check</strong>, not change detection. <strong>No physical change is claimed anywhere on this page.</strong></p>
     <div class="panel">
       <div class="note"><strong>Method (as of ${esc(D.checks.as_of)}):</strong> ${esc(D.checks.method)}</div>
-      <div class="note" style="margin-top:6px"><strong>Result:</strong> ${checked} of ${D.assets.assets.length} registered assets have free Sentinel-2 scenes within about 650 m of a geocoded point in the last 90 days; the rest are marked <em>asset registered, no free image check yet</em>. The point is not the plant polygon for every asset; each card shows the matched place name where the point was geocoded.</div>
-      <div class="note warn" style="margin-top:6px"><strong>What this is not:</strong> no footprint, yard, stockpile, ship or construction measurement was run. No claim is made that a plant is busy, idle, expanding or damaged. Free optical scenes are cloud dependent; revisit is about 5 days. Commercial imagery (Planet, SkySat, SAR) was not bought or used.</div>
+      <div class="note" style="margin-top:6px"><strong>Result:</strong> ${checked} of ${D.assets.assets.length} registered assets have free Sentinel-2 scenes within about 650 m of the recorded point in the last 90 days; the rest are marked <em>asset registered, no free image check yet</em>. The point is not the plant polygon for every asset; each card names the point source and shows the matched place name where OpenStreetMap Nominatim was used.</div>
+      <div class="note warn" style="margin-top:6px"><strong>What this is not:</strong> no footprint, yard, stockpile, ship or construction measurement was run. No claim is made that a plant is busy, idle, expanding or damaged. Free optical scenes are cloud dependent; the Sentinel-2 revisit is nominal at about 5 days, and cloud cover and high-latitude winter light can leave gaps. Commercial imagery (Planet, SkySat, SAR) was not bought or used.</div>
     </div>
     <h2>Registered assets <span class="count">${D.assets.assets.length} assets · ${D.companies.length} companies</span></h2>
     <div class="asset-grid">${D.assets.assets.map((a) => assetCard(a)).join("")}</div>`;
