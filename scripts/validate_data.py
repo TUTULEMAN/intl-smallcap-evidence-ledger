@@ -111,6 +111,8 @@ def main():
             if aid not in aids:
                 err(f"company {c['id']} references unknown asset {aid}")
 
+    if "physical_changes_claimed" not in checks:
+        err("physical_checks.json missing physical_changes_claimed (scope statement must be data-backed)")
     for aid in aids:
         ch = checks.get("assets", {}).get(aid)
         if ch is None:
@@ -120,6 +122,10 @@ def main():
             s = ch.get("stac") or {}
             if not s.get("window_end") or s.get("scenes_in_window", 0) < 1 or not s.get("latest_scene"):
                 err(f"asset {aid} marked checked without complete STAC result")
+            if not isinstance(s.get("count_capped"), bool):
+                err(f"asset {aid} STAC result missing boolean count_capped (a capped count must never look exact)")
+            if not ch.get("point_source"):
+                err(f"asset {aid} checked without point_source (geocoding provenance must be recorded per point)")
         elif ch["status"] == "not_geocoded":
             if not ch.get("note"):
                 err(f"asset {aid} not checked but has no explanation note")
