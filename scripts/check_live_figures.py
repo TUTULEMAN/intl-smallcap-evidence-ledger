@@ -12,9 +12,14 @@ The check fails when:
   * a source value and the rendered value differ,
   * a hard-coded number in app.js or index.html appears on screen with no data.
 
-It also checks two standing rules:
+It also checks these standing rules:
+  * no rendered figure sentence ends in a cut decimal or a dangling operator,
+  * every market cap or free float whose data note names a third-party quote page
+    carries the third-party label on the page,
+  * a capped scene count is never shown as exact (it must read "at least N"),
   * the owner line reads exactly "Max Le · Chicago, Illinois, USA",
-  * the rendered page contains no phone number and no email address.
+  * every one of the 11 views contains no phone number and no email address,
+    including tel: and mailto: links.
 
 Ignored elements (names, section numbers, narrative constants) are listed in
 this script with a one-line reason and printed as a count on success.
@@ -195,8 +200,15 @@ def main():
             "view": "page", "viewName": "Page console", "label": "Browser error",
             "expected": "no console or page errors", "actual": err, "why": "browser reported an error while rendering",
         })
+    if data.get("contactViews") != len(expected_views):
+        failures.append({
+            "view": "all views", "viewName": "All views", "label": "Contact rule views",
+            "expected": f"contact rule scanned all {len(expected_views)} views",
+            "actual": f"scanned {data.get('contactViews')} views",
+            "why": "contact rule did not run on every view",
+        })
     owner_ok = bool(owner.get("pass"))
-    contact_ok = not phone_hits and not email_hits
+    contact_ok = not phone_hits and not email_hits and data.get("contactViews") == len(expected_views)
     n_fail = len(failures) + (0 if owner_ok else 1) + (0 if contact_ok else 1)
 
     print(f"check_live_figures.py: {len(views_seen)} views loaded in headless Chromium; {total} visible numbers collected")
@@ -204,14 +216,22 @@ def main():
         print(f"check_live_figures.py: offline copy: {offline} (loaded over file://)")
     for f in failures:
         print(f"  FAIL view=\"{q(f.get('viewName') or f.get('view'))}\" label=\"{q(f.get('label'))}\" expected=\"{q(f.get('expected'))}\" actual=\"{q(f.get('actual'))}\" - {q(f.get('why'), 200)}")
+    sent_fails = sum(1 for f in failures if f.get("kind") == "sentence")
+    tp_fails = sum(1 for f in failures if f.get("kind") == "third-party")
+    cap_fails = sum(1 for f in failures if f.get("kind") == "capped")
+    print(f"check_live_figures.py: figure sentences: {'FAIL' if sent_fails else 'PASS'} ({data.get('sentencesChecked', 0)} sentences checked; no cut decimal or dangling operator)")
+    print(f"check_live_figures.py: third-party labels: {'FAIL' if tp_fails else 'PASS'} ({data.get('thirdPartyChecked', 0)} quote-page figures checked in Thesis contracts)")
+    print(f"check_live_figures.py: capped scene counts: {'FAIL' if cap_fails else 'PASS'} ({data.get('sceneCountChecked', 0)} checked assets; {data.get('cappedSceneCounts', 0)} capped count(s) must read 'at least N')")
     if owner_ok:
         print("check_live_figures.py: owner line: PASS (reads exactly \"Max Le · Chicago, Illinois, USA\")")
     else:
         print(f"check_live_figures.py: owner line: FAIL (expected \"Max Le · Chicago, Illinois, USA\", actual \"{q(owner.get('actual'))}\")")
     if contact_ok:
-        print("check_live_figures.py: contact rule: PASS (no phone number and no email address on the rendered page)")
+        print(f"check_live_figures.py: contact rule: PASS ({data.get('contactViews')} views checked; no phone number and no email address, including tel: and mailto: links)")
     else:
         bits = []
+        if data.get("contactViews") != len(expected_views):
+            bits.append(f"contact scan ran on {data.get('contactViews')} of {len(expected_views)} views")
         if phone_hits:
             bits.append("phone: " + ", ".join(sorted(set(phone_hits))))
         if email_hits:
