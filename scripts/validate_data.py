@@ -36,6 +36,62 @@ PHONE_JPKR = re.compile(
     r")(?!\d)"
 )
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+SOURCE_COUNT_RE = re.compile(
+    r"\b(one|two|three|four|five|six|seven|eight|nine|ten|both|[1-9]|10)\s+"
+    r"(?:(?:cited|linked|separate|company|primary|annual|press|stock\s+exchange)\s+)*"
+    r"(releases?|sources?|filings?|notices?|links?|pages?)\b",
+    re.I,
+)
+WORD_NUMBER = {
+    "one": 1, "two": 2, "three": 3, "four": 4, "five": 5,
+    "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "both": 2,
+}
+
+
+def geocode_method_expectation(checks):
+    """Derive the method introduction from stored point_source values."""
+    checked = [ch for ch in (checks.get("assets") or {}).values() if ch.get("status") == "checked"]
+    nominatim = [ch for ch in checked if re.search(r"openstreetmap\s+nominatim", str(ch.get("point_source") or ""), re.I)]
+    other = [ch for ch in checked if ch not in nominatim]
+    srcs = [str(ch.get("point_source") or "") for ch in other]
+    categories = []
+
+    def add(name, cond):
+        if cond and name not in categories:
+            categories.append(name)
+
+    known = [
+        ("official site map", r"official.*(?:site|plant|domestic).*map|official.*page\s+map\s+point"),
+        ("public map place data", r"public\s+map\s+place\s+data"),
+        ("Global Energy Monitor wiki", r"global\s+energy\s+monitor"),
+        ("GLEIF", r"\bgleif\b"),
+    ]
+    for name, rx in known:
+        add(name, any(re.search(rx, s, re.I) for s in srcs))
+    for s in srcs:
+        if not any(re.search(rx, s, re.I) for _, rx in known):
+            add(s, True)
+    method_categories = list(categories)
+    if method_categories and method_categories[0] == "official site map":
+        method_categories[0] = "an official site map"
+    if len(method_categories) == 1:
+        phrase = method_categories[0]
+    elif len(method_categories) > 1:
+        phrase = ", ".join(method_categories[:-1]) + " or " + method_categories[-1]
+    else:
+        phrase = ""
+    if nominatim and other:
+        expected_intro = (
+            f"Use recorded coordinates where present (from {phrase}, named per asset); "
+            "otherwise geocode the published address once with OpenStreetMap Nominatim (ODbL)."
+        )
+    elif other:
+        expected_intro = f"Use recorded coordinates where present (from {phrase}, named per asset)."
+    elif nominatim:
+        expected_intro = "Geocode the published address once with OpenStreetMap Nominatim (ODbL)."
+    else:
+        expected_intro = ""
+    return len(nominatim), len(other), categories, expected_intro
 
 # Six superseded spec phrases (items 1 and 4 and the IADP typo).
 # Scope of this scan: README.md, CORRECTIONS.md, index.html, app.js only. Not data/*.json, not all ten items.
@@ -132,7 +188,21 @@ def main():
     ok(f"physical checks cover {len(aids)} registered assets (as_of {checks.get('as_of')})")
 
     ids = set()
+    source_count_checks = 0
     for r in rows:
+        links = 1 + len(r.get("extra_sources") or [])
+        for field in ("event_type", "title_original", "summary_en", "magnitude_text", "confidence_note"):
+            text = str(r.get(field) or "")
+            for m in SOURCE_COUNT_RE.finditer(text):
+                word = m.group(1).lower()
+                claimed = WORD_NUMBER.get(word, int(word) if word.isdigit() else 0)
+                source_count_checks += 1
+                if claimed != links:
+                    labels = "; ".join(str(s.get("label") or s.get("url") or "") for s in (r.get("extra_sources") or []))
+                    err(
+                        f"row {r['id']} {field}: source count '{m.group(0)}' expected {claimed} link(s), "
+                        f"actual {links} link(s) (primary source_url plus extra_sources: {labels or 'none'})"
+                    )
         for f in ["id", "company_id", "event_type", "category", "decisions", "date", "title_original", "summary_en", "magnitude_text", "magnitude_basis", "confidence", "confidence_note", "thesis_effect", "source_url", "source_type"]:
             if f not in r or r[f] in (None, "", []):
                 err(f"row {r.get('id')} missing {f}")
@@ -160,6 +230,63 @@ def main():
                 err(f"row {r['id']} extra source missing label or https url")
             if s.get("date") and not DATE.match(s["date"]):
                 err(f"row {r['id']} extra source bad date {s['date']}")
+    ok(f"row source-count claims checked against source links ({source_count_checks} claim(s))")
+    ponsse_two_release_rows = 0
+    for r in rows:
+        extra = r.get("extra_sources") or []
+        row_text = " ".join(
+            [str(r.get(k) or "") for k in ("event_type", "title_original", "summary_en", "magnitude_text", "confidence_note", "source_type")]
+            + [str(s.get("label") or "") for s in extra]
+        ).lower()
+        is_two_release_ponsse = "ponsse" in row_text and (
+            "two cited releases" in row_text or any("financial statements release" in str(s.get("label") or "").lower() for s in extra)
+        )
+        if not is_two_release_ponsse:
+            continue
+        ponsse_two_release_rows += 1
+        has_warning = "profit warning" in row_text
+        has_statements = "financial statements release" in row_text or ("financial statements" in row_text and "18 feb 2025" in row_text)
+        missing = []
+        if not has_warning:
+            missing.append("profit warning release")
+        if not has_statements:
+            missing.append("FY2024 financial statements release")
+        if missing:
+            err(
+                f"row {r['id']} Ponsse two-release text: expected row text names both releases "
+                f"(profit warning and FY2024 financial statements release), actual missing {', '.join(missing)}; "
+                f"text='{row_text[:260]}...'"
+            )
+    if ponsse_two_release_rows == 0:
+        err("rows: expected a Ponsse row citing both releases, actual none found")
+    else:
+        ok(f"Ponsse two-release row names both releases ({ponsse_two_release_rows} row(s))")
+    nom_n, other_n, categories, expected_intro = geocode_method_expectation(checks)
+    method_text = str(checks.get("method") or "")
+    if expected_intro and expected_intro not in method_text:
+        err(
+            f"data/physical_checks.json method: expected \"{expected_intro}\" "
+            f"(derived from point_source mix: {nom_n} OpenStreetMap Nominatim, {other_n} other), "
+            f"actual \"{method_text}\""
+        )
+    else:
+        ok(f"geocoding method matches stored point_source mix ({nom_n} OpenStreetMap Nominatim, {other_n} other)")
+    if nom_n and other_n:
+        phrase_parts = ", ".join(categories[:-1]) + " or " + categories[-1]
+        page_expected = (
+            "The point comes from OpenStreetMap Nominatim or from another published source named on the card "
+            f"({phrase_parts})."
+        )
+        app_text = re.sub(r"\s+", " ", (ROOT / "app.js").read_text(encoding="utf-8"))
+        if page_expected not in app_text:
+            app_m = re.search(r"The point comes from [^<]*?\.", app_text)
+            actual_page = app_m.group(0) if app_m else "not found"
+            err(
+                f"app.js Physical Reality point-source text: expected \"{page_expected}\" "
+                f"(derived from point_source mix: {nom_n} OpenStreetMap Nominatim, {other_n} other), actual \"{actual_page}\""
+            )
+        else:
+            ok("Physical Reality page point-source text matches stored point_source mix")
     if len(rows) < 10:
         err(f"only {len(rows)} evidence rows; need a starter set of real rows")
     else:
