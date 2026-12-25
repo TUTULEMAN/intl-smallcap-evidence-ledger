@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25T11:51:26Z",
+  "as_of": "2026-12-25T12:51:43Z",
   "method": "Geocode the published address (Nominatim) where coordinates are not already verified, then query Earth Search STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last 90 days. Records availability only. No change detection was run and no physical change is claimed.",
   "assets": {
     "nittetsu-torigatayama": {
@@ -237,13 +237,13 @@
     "heidelberg-wiesloch": {
       "status": "checked",
       "geocoded": {
-        "lat": 49.2896418,
-        "lon": 8.658901,
-        "matched": "Gutenbergring, Wiesloch, Frauenweiler, Wiesloch, VVG der Stadt Wiesloch, Rhein-Neckar-Kreis, Baden-Württemberg, 69168, Deutschland",
+        "lat": 49.2920226,
+        "lon": 8.6602803,
+        "matched": "Gutenbergring, Wiesloch, Frauenweiler, Walldorf, VVG der Stadt Wiesloch, Rhein-Neckar-Kreis, Baden-Württemberg, 69168, Deutschland",
         "source": "OpenStreetMap Nominatim (ODbL)"
       },
-      "lat": 49.2896418,
-      "lon": 8.658901,
+      "lat": 49.2920226,
+      "lon": 8.6602803,
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
