@@ -71,6 +71,8 @@ def build_facts():
     data_fails = []
     if not ("no change detection was run" in method.lower() and "no physical change is claimed" in method.lower()):
         data_fails.append("data/physical_checks.json method: expected 'No change detection was run and no physical change is claimed', actual wording does not state it")
+    if "physical_changes_claimed" not in checks:
+        data_fails.append("data/physical_checks.json: expected physical_changes_claimed field, actual missing")
     if not (len(mc_unverified) == 2 and all(n in " ".join(mc_unverified) for n in ("Ponsse", "Danieli"))):
         data_fails.append(f"data/companies.json: expected market cap not verified for Ponsse and Danieli (2 names), actual {mc_unverified}")
     if new_countries != ["Germany", "Japan"]:
@@ -99,11 +101,14 @@ def build_facts():
     add("companies by region", r"\((\d+) Japan, (\d+) Korea, (\d+) Europe\)", (region_count["Japan"], region_count["Korea"], region_count["Europe"]), ["Japan", "Korea", "Europe"])
     add("cited rows in total", r"\*\*(\d+)\*\* cited evidence rows in total", len(rows))
     add("assets with scenes / registered", r"\*\*(\d+)/(\d+)\*\* registered assets", (checked, len(assets)), ["with scenes", "registered"])
-    add("geocoded point radius", r"within about (\d+) m of (?:a|the) geocoded point", m650)
+    add("point radius", r"within about (\d+) m of (?:a|the) (?:geocoded|recorded) point", m650)
     add("lookback days", r"in the last (\d+) days", d90)
-    add("physical changes claimed", r"\*\*(\d+)\*\* physical changes claimed", 0)
+    add("physical changes claimed", r"\*\*(\d+)\*\* physical changes claimed", checks.get("physical_changes_claimed"))
     add("ranked new rows", r"Below the cards, the (\d+) new rows are ranked", len(new))
     add("new rows touching companies", r"ranked\. They touch (\d+) companies", len(new_cos))
+    for c in comp:
+        if c["id"] in new_cos:
+            add(f"new row company name {c['id']}", "(" + re.escape(c["name"]) + ")", c["name"])
     add("new rows in countries", r"in (\d+) countries, Germany and Japan", len(new_countries))
     for key in dec_names:
         add(
@@ -117,6 +122,7 @@ def build_facts():
     add("Daily exception items", r"\*\*Daily exceptions\*\* shows \*\*(\d+)\*\* items today", exceptions)
     add("Monday review date", r"Review date \*\*(\d{4}-\d{2}-\d{2})\*\*", site["next_review_date"])
     add("Monday window start", r"window runs since \*\*(\d{4}-\d{2}-\d{2})\*\*", ev["last_review_date"])
+    add("Monday pack physical-evidence cards", r"Section 07 shows \*\*(\d+)\*\* physical-evidence cards", min(3, checked))
     add(
         "Monday pack section 01",
         r"Section 01 states \*\*(\d+)\*\* companies across \*\*(\d+)\*\* countries and \*\*(\d+)\*\* cited evidence rows, with \*\*(\d+)\*\* new rows touching \*\*(\d+)\*\* companies and \*\*(\d+)\*\* countries",
@@ -126,7 +132,7 @@ def build_facts():
     add("Physical Reality assets and companies", r"\*\*(\d+)\*\* registered assets across \*\*(\d+)\*\* companies", (len(assets), len(assets_cos)), ["registered assets", "companies"])
     add("assets with scenes", r"\*\*(\d+)\*\* have free Sentinel-2 L2A scenes", checked)
     add("assets without image check", r'\*\*(\d+)\*\* are marked "asset registered, no free image check yet"', unchecked)
-    add("physical check as-of", r"check ran as of \*\*(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z)\*\*", checks["as_of"])
+    add("physical check as-of wording", r"check ran as of \*\*(the timestamp shown on the page)\*\*", "the timestamp shown on the page")
     if onahama is not None and onahama.get("lat") is not None:
         add("Onahama point", r"\*\*(\d+\.\d{4}) N, (\d+\.\d{4}) E\*\*", (f"{onahama['lat']:.4f}", f"{onahama['lon']:.4f}"), ["lat", "lon"])
     if on_scenes is not None:
@@ -151,6 +157,10 @@ def evaluate(lines, checks):
     """
     mismatches, missing = [], []
     matched = 0
+    for no, raw in enumerate(lines, 1):
+        line = raw.rstrip("\r\n")
+        for m in re.finditer(r"\b\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z\b", line):
+            missing.append(f"docs/JON_DEMO.md line {no}: moving physical-check timestamp: expected no hard-coded check timestamp, actual {m.group(0)}")
     for c in checks:
         hits = []
         for no, raw in enumerate(lines, 1):
