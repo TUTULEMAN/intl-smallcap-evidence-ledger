@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25T12:51:43Z",
+  "as_of": "2026-12-25T13:38:24Z",
   "method": "Geocode the published address (Nominatim) where coordinates are not already verified, then query Earth Search STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last 90 days. Records availability only. No change detection was run and no physical change is claimed.",
   "assets": {
     "nittetsu-torigatayama": {
