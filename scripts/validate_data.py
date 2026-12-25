@@ -181,7 +181,7 @@ def main():
                 err(f"superseded spec phrase '{phrase}' found in {p.name}")
     ok("six superseded spec phrases scanned in README.md, CORRECTIONS.md, index.html, app.js (not data/*.json)")
 
-    pub = [ROOT / "index.html", ROOT / "app.js", ROOT / "styles.css", ROOT / "README.md", ROOT / "CORRECTIONS.md"] + sorted((ROOT / "data").glob("*.json"))
+    pub = [ROOT / "index.html", ROOT / "app.js", ROOT / "styles.css", ROOT / "README.md", ROOT / "CORRECTIONS.md", ROOT / "docs" / "JON_DEMO.md"] + sorted((ROOT / "data").glob("*.json"))
     for p in pub:
         if not p.exists():
             continue
