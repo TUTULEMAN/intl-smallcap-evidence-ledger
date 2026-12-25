@@ -43,6 +43,7 @@ Some lines in the research spec were wrong against primary sources (mandate and 
 - `scripts/check_links.py` - online check that every cited URL still returns HTTP 200 (one host, emarketstorage.it, blocks command-line clients with 403 and was opened in a browser), and that the linked document date and title match the row date and cited title (URL file name date, PDF metadata date, HTML date and title words).
 - `scripts/smoke_dom.js` - jsdom smoke test that renders every view (needs `jsdom` and a local server).
 - `scripts/check_doc_numbers.py` - checks every figure in `docs/JON_DEMO.md` against the data files (exit 0 = one PASS line; exit 1 names the doc line, expected value and actual value).
+- `scripts/check_live_figures.py` - starts the site locally in headless Chromium, clicks all 11 views, traces every visible number to `data/*.json` through the rendering code in `app.js`, and fails on any number with no data source or a wrong value. Also checks the exact owner line and that no phone number or email address is on the page. Ignored non-data elements are listed in the script with reasons and counted in the output. Needs Node with Playwright (Chromium) and acorn; installs the npm packages once into `~/.cache/lizard-live-node` if missing.
 - `scripts/refresh_for_demo.py` - meeting-day one command: fetch physical checks, rebuild derived `data/site.json` as_of, run every check, compare doc figures; exits 1 on stale figures without rewriting the doc; `--update-doc` rewrites only the changed figures and re-runs the checks.
 - `docs/JON_DEMO.md` - five-minute walkthrough for Max before a demo for Jon: what to open first, the five decision views, the Monday pack, Physical Reality, the three spoken limits and the four-line meeting-day steps.
 - `CORRECTIONS.md` - copy corrections record: corrected wording and primary sources for the audit items.
@@ -54,6 +55,7 @@ python3 scripts/refresh_for_demo.py   # meeting day: fetch, rebuild, every check
 python3 scripts/validate_data.py      # offline data + privacy checks
 python3 scripts/check_site.py         # static + served smoke test
 python3 scripts/check_doc_numbers.py  # figures in docs/JON_DEMO.md match data/*.json
+python3 scripts/check_live_figures.py # rendered site figures match data/*.json (headless Chromium)
 python3 scripts/check_links.py        # online link check (needs internet)
 python3 scripts/fetch_physical_checks.py   # refresh the free Sentinel-2 availability check
 NODE_PATH=/path/to/node_modules node scripts/smoke_dom.js http://127.0.0.1:3000/
