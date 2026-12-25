@@ -13,7 +13,8 @@
   const STATE = {
     view: "changed",
     ledger: { decision: "All", country: "All", text: "", sort: "date", dir: -1 },
-    triage: {}
+    triage: {},
+    unknownHash: ""
   };
 
   let D = null; // loaded data
@@ -243,7 +244,7 @@
       </tr>`;
     });
     h += `</tbody></table></div>`;
-    if (!rows.length) h += `<div class="empty">No rows match these filters.</div>`;
+    if (!rows.length) h += `<div class="empty">No rows match these filters. Change a filter or clear the search to see more rows.</div>`;
     return h;
   }
 
@@ -257,6 +258,7 @@
       const cf = rows.filter((r) => r.thesis_effect === "confirms");
       const br = rows.filter((r) => r.thesis_effect === "breaks");
       const wa = rows.filter((r) => r.thesis_effect === "watch");
+      const hasCheckedPhysical = c.assets.some((aid) => (check(aid) || {}).status === "checked");
       const assetBits = c.assets.map((aid) => {
         const a = asset(aid), ch = check(aid) || {};
         const st = ch.status === "checked" ? `free Sentinel-2 scenes available (${ch.stac.count_capped === true ? "at least " : ""}${ch.stac.scenes_in_window} in 90 days)` : "asset registered, no free image check yet";
@@ -282,6 +284,7 @@
           <span>Free float: <b>${esc(c.free_float.value || "not checked")}</b>${/third-party|quote page/i.test(c.free_float.note || "") ? " (" + esc(c.free_float.note) + ")" : ""}</span>
         </div>
         <div class="kv"><span>Physical assets: <b>${assetBits.join("; ")}</b></span></div>
+        ${hasCheckedPhysical ? "" : '<div class="note">No physical check for this name yet. This view covers registered assets only.</div>'}
         <div class="kv"><span>Next review: <b>${esc(D.site.next_review_label)}</b></span></div>
       </div>`;
     });
@@ -491,6 +494,7 @@
     else if (v === "exceptions") html = viewExceptions();
     else if (v === "physical") html = viewPhysical();
     else html = viewChanged();
+    if (STATE.unknownHash) html = `<div class="panel"><div class="note">Unknown link. Showing What changed instead.</div></div>` + html;
     $("#view").innerHTML = html;
     bindView();
     window.scrollTo(0, 0);
@@ -525,6 +529,7 @@
 
   function setView(v) {
     STATE.view = v;
+    STATE.unknownHash = "";
     if (location.hash !== "#" + v) history.replaceState(null, "", "#" + v);
     render();
   }
@@ -547,23 +552,31 @@
       $("#foot-meta").textContent = `Evidence rows: ${D.evidence.rows.length} · Companies: ${D.companies.length} · Physical checks: ${D.checks.as_of}`;
       const hash = location.hash.replace("#", "");
       const valid = ["changed", "ledger", "contracts", "monday", "exceptions", "physical"].concat(DECISIONS.map((d) => "dec-" + d.key));
+      STATE.unknownHash = hash && !valid.includes(hash) ? hash : "";
       STATE.view = valid.includes(hash) ? hash : "changed";
       $("#tabs").addEventListener("click", (e) => {
         const b = e.target.closest("button[data-view]");
         if (b) setView(b.getAttribute("data-view"));
       });
       render();
-    }).catch((err) => {
-      $("#view").innerHTML = `<div class="empty">Could not load data files: ${esc(err.message)}</div>`;
+    }).catch(() => {
+      $("#view").innerHTML = `<div class="empty">Could not load data files. Check your connection, or open dist/lizard-demo-offline.html from the project folder.</div>`;
     });
   }
 
   window.addEventListener("hashchange", () => {
     if (!D) return;
     const hash = location.hash.replace("#", "");
-    if (hash && hash !== STATE.view) {
-      const ok = ["changed", "ledger", "contracts", "monday", "exceptions", "physical"].concat(DECISIONS.map((d) => "dec-" + d.key));
-      if (ok.includes(hash)) { STATE.view = hash; render(); }
+    if (!hash || hash === STATE.view) return;
+    const ok = ["changed", "ledger", "contracts", "monday", "exceptions", "physical"].concat(DECISIONS.map((d) => "dec-" + d.key));
+    if (ok.includes(hash)) {
+      STATE.unknownHash = "";
+      STATE.view = hash;
+      render();
+    } else {
+      STATE.unknownHash = hash;
+      STATE.view = "changed";
+      render();
     }
   });
 
