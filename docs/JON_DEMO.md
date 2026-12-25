@@ -12,10 +12,10 @@ Read the stat cards across the top:
 - **5** new evidence rows since the last review.
 - **14** companies in the starter universe, across **7** countries (4 Japan, 3 Korea, 7 Europe).
 - **32** cited evidence rows in total.
-- **12/15** registered assets have free Sentinel-2 scenes within about 650 m of a geocoded point in the last 90 days.
+- **12/15** registered assets have free Sentinel-2 scenes within about 650 m of a recorded point in the last 90 days.
 - **0** physical changes claimed.
 
-Below the cards, the 5 new rows are ranked. They touch 2 companies, Heidelberg Druckmaschinen and Nippon Soda, in 2 countries, Germany and Japan. Each card names the source, the as-of date and the rank score.
+Below the cards, the 5 new rows are ranked. They touch 2 companies, Heidelberger Druckmaschinen AG and Nippon Soda Co., Ltd., in 2 countries, Germany and Japan. Each card names the source, the as-of date and the rank score.
 
 ## Minutes 1 and 2: the five decision views
 
@@ -31,23 +31,23 @@ If Jon asks for the raw list, open **Evidence Ledger** (**32** rows; filter by d
 
 ## Minute 3: Monday pack
 
-Open **Monday pack**. Review date **2026-12-28**; the window runs since **2026-11-01**. Section 01 states **14** companies across **7** countries and **32** cited evidence rows, with **5** new rows touching **2** companies and **2** countries. Section 02 says no portfolio weights, position sizes or prices are shown: no position data and no price feed. Section 05, reporting calendar: "Not enough data." Section 07 shows three physical-evidence cards, availability only. Section 08, decision journal: not started.
+Open **Monday pack**. Review date **2026-12-28**; the window runs since **2026-11-01**. Section 01 states **14** companies across **7** countries and **32** cited evidence rows, with **5** new rows touching **2** companies and **2** countries. Section 02 says no portfolio weights, position sizes or prices are shown: no position data and no price feed. Section 05, reporting calendar: "Not enough data." Section 07 shows **3** physical-evidence cards, availability only. Section 08, decision journal: not started.
 
 ## Minute 4: Physical Reality
 
-Open **Physical Reality**. It lists **15** registered assets across **14** companies. **12** have free Sentinel-2 L2A scenes within about 650 m of a geocoded point in the last 90 days; **3** are marked "asset registered, no free image check yet". The check ran as of **2026-12-25T13:38:24Z**.
+Open **Physical Reality**. It lists **15** registered assets across **14** companies. **12** have free Sentinel-2 L2A scenes within about 650 m of a recorded point in the last 90 days; **3** are marked "asset registered, no free image check yet". The check ran as of **the timestamp shown on the page**.
 
-Read the warning on the page: "What this is not: no footprint, yard, stockpile, ship or construction measurement was run. No claim is made that a plant is busy, idle, expanding or damaged." Each card shows the scene count, window, latest scene, clearest scene, point and check as-of. The point is not the plant polygon for every asset; each card shows the matched place name where the point was geocoded. The Onahama card uses the plant map point on the official Toho Zinc page, **36.9484 N, 140.8738 E**, and shows **45** scenes in its 90-day window.
+Read the warning on the page: "What this is not: no footprint, yard, stockpile, ship or construction measurement was run. No claim is made that a plant is busy, idle, expanding or damaged." Each checked card shows the scene count, window, latest scene, clearest scene, point and check as-of. Unchecked cards show only the status and reason. The point is not the plant polygon for every asset; each card names the point source (OpenStreetMap Nominatim, an official site map, public map place data, Global Energy Monitor wiki or GLEIF), and shows the matched place name where OpenStreetMap Nominatim was used. The Onahama card uses the plant map point on the official Toho Zinc page, **36.9484 N, 140.8738 E**, and shows **45** scenes in its 90-day window.
 
 ## Minute 5: three things to say out loud about limits
 
-1. **Free data only.** The site label says "FREE DATA ONLY". The Physical Reality page says commercial imagery (Planet, SkySat, SAR) was not bought or used. The checks use free Sentinel-2 scenes and free OpenStreetMap Nominatim geocoding.
+1. **Free data only.** The site label says "FREE DATA ONLY". The Physical Reality page says commercial imagery (Planet, SkySat, SAR) was not bought or used. The checks use free Sentinel-2 scenes. Points come from OpenStreetMap Nominatim where a geocode is recorded, or from an official site map, public map place data, Global Energy Monitor wiki or GLEIF, named on each card.
 2. **No price or attention feed.** The Monday pack says no position data and no price feed. The Trim warning says no verified price, attention or liquidity feed. No prices or weights are shown. **2** names (Ponsse and Danieli) show market cap not verified; free float is not checked for most names.
-3. **No physical change claimed.** Physical Reality is an availability check only: it asks whether free Sentinel-2 scenes exist within about 650 m of the geocoded point, not what happens at the site. Change detection was not run. The view shows **0** physical changes claimed, and the note says "No physical change claimed" on every checked asset card.
+3. **No physical change claimed.** Physical Reality is an availability check only: it asks whether free Sentinel-2 scenes exist within about 650 m of the recorded point, not what happens at the site. Change detection was not run. The view shows **0** physical changes claimed, and the note says "No physical change claimed" on every checked asset card.
 
 ## Before you meet Jon
 
-Every number in this file is checked against the data files by `python3 scripts/check_doc_numbers.py`. Run it with the other checks after any data change; the README lists the routine.
+Every data figure in this file is checked against the data files by `python3 scripts/check_doc_numbers.py`. Run it with the other checks after any data change; the README lists the routine.
 
 ## If the live site is down
 
@@ -66,6 +66,6 @@ open dist/lizard-demo-offline.html
 On Linux use `xdg-open dist/lizard-demo-offline.html`; on Windows use `start dist\lizard-demo-offline.html`. The file works from `file://` and makes no network requests.
 
 ## Meeting day
-Run `python3 scripts/refresh_for_demo.py` and read the PASS line. This also builds the offline copy and checks it.
+Run `python3 scripts/refresh_for_demo.py` and read the PASS line. This fetches fresh physical checks, rebuilds `dist/lizard-demo-offline.html` and checks everything.
 If a figure moved, run `python3 scripts/refresh_for_demo.py --update-doc`, then read the PASS line again.
-Then open the live URL: https://tutuleman.github.io/lizard-evidence-ledger/
+The refresh writes local files only. It does not commit or push. The live URL shows the last published commit; the fresh copy is `dist/lizard-demo-offline.html` until you publish. To publish, commit the changed files under `data/` and `docs/JON_DEMO.md`, push them to `main`, wait for GitHub Pages, and check that the live `data/physical_checks.json` as-of timestamp matches the local one.
