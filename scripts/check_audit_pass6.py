@@ -663,6 +663,71 @@ def proof_13():
     return out
 
 
+def proof_14():
+    """Plant-state rule: synonyms, evidence and company text, specific asset id backing."""
+    out = []
+
+    dst, _td = copy_repo()
+    ap = dst / "data" / "assets.geo.json"
+    assets = load_json(ap)
+    for a in assets["assets"]:
+        if a["id"] == "toho-onahama":
+            a["source_note"] += " Zinc roaster halted and operating; site suspended, mothballed, ramping and shut."
+            break
+    save_json(ap, assets)
+    code, text = run([sys.executable, "scripts/validate_data.py"], dst, timeout=60)
+    out.append(record("asset source note with all six new plant-state synonyms", "validate_data.py with halted, operating, suspended, mothballed, ramping and shut appended to Toho Onahama note", code, text, "physical state claim"))
+
+    dst2, _td2 = copy_repo()
+    evp = dst2 / "data" / "evidence.json"
+    ev = load_json(evp)
+    for r in ev["rows"]:
+        if r["id"] == "E06":
+            r["summary_en"] += " Takaoka Plant halted and operating."
+            break
+    save_json(evp, ev)
+    code, text = run([sys.executable, "scripts/validate_data.py"], dst2, timeout=60)
+    out.append(record("evidence summary plant-state claim tied to Takaoka Plant", "validate_data.py with Takaoka Plant halted and operating appended to E06 summary", code, text, "physical state claim"))
+
+    dst3, _td3 = copy_repo()
+    cp = dst3 / "data" / "companies.json"
+    comp = load_json(cp)
+    for c in comp["companies"]:
+        if c["id"] == "young-poong":
+            c["thesis"] += " Seokpo Refinery shut."
+            break
+    save_json(cp, comp)
+    code, text = run([sys.executable, "scripts/validate_data.py"], dst3, timeout=60)
+    out.append(record("company thesis plant-state claim tied to Seokpo Refinery", "validate_data.py with Seokpo Refinery shut appended to young-poong thesis", code, text, "physical state claim"))
+
+    dst4, _td4 = copy_repo()
+    pp = dst4 / "data" / "physical_checks.json"
+    checks = load_json(pp)
+    checks["physical_changes_claimed"] = 1
+    save_json(pp, checks)
+    ap4 = dst4 / "data" / "assets.geo.json"
+    assets4 = load_json(ap4)
+    for a in assets4["assets"]:
+        if a["id"] == "toho-onahama":
+            a["source_note"] += " Zinc roaster stopped."
+            break
+    save_json(ap4, assets4)
+    code, text = run([sys.executable, "scripts/validate_data.py"], dst4, timeout=60)
+    out.append(record("global physical_changes_claimed flag does not back an asset claim", "validate_data.py with physical_changes_claimed=1 and stopped added to Toho Onahama note", code, text, "per-asset"))
+
+    dst5, _td5 = copy_repo()
+    evp5 = dst5 / "data" / "evidence.json"
+    ev5 = load_json(evp5)
+    for r in ev5["rows"]:
+        if r["id"] == "E01":
+            r["summary_en"] += " A plant was halted."
+            break
+    save_json(evp5, ev5)
+    code, text = run([sys.executable, "scripts/validate_data.py"], dst5, timeout=60)
+    out.append(record("evidence summary plant-state claim with no specific asset id", "validate_data.py with 'A plant was halted' appended to E01 summary", code, text, "tied to a specific registered asset id"))
+    return out
+
+
 PROOFS = {
     1: (proof_1_browser, proof_1_static),
     2: (proof_2, None),
@@ -677,6 +742,7 @@ PROOFS = {
     11: (proof_11, None),
     12: (proof_12, None),
     13: (proof_13, None),
+    14: (proof_14, None),
 }
 
 

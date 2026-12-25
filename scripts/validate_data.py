@@ -35,7 +35,27 @@ PHONE_JPKR = re.compile(
     r")(?!\d)"
 )
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
-PLANT_STATE_RE = re.compile(r"\b(stopped|idle|running|closed|damaged|expanded)\b", re.I)
+PLANT_STATE_RE = re.compile(
+    r"\b(stopped|idle|running|closed|damaged|expanded|halted|operating|suspended|mothballed|ramping|shut)\b",
+    re.I,
+)
+# Financial, dividend and programme phrases that use a plant-state word but do not
+# assert that a physical plant or asset is in that operating state.
+NON_PLANT_PHRASES = [
+    r"\boperating\s+(?:profits?|margins?|cash\s+flows?|funds?|costs?|expenses?|income|loss(?:es)?|revenues?|results?|performance|leverage|activities|subsidiary|subsidiaries|business|segment|profitability|eps|ebitda?)\b",
+    r"\boperating\s+suspension\b",
+    r"\bsuspended\s+(?:dividend|dividends|payments?|buyback|share\s+buyback)\b",
+    r"\bdividends?\s+(?:was\s+|were\s+|is\s+|are\s+|has\s+been\s+|have\s+been\s+)?suspended\b",
+    r"\bexpanded\b[^.;]{0,60}\b(?:programme|program|target|authorisation|authorization|buyback|plan)\b",
+    r"\bimpairment\b[^.;]{0,80}\bmothballed\b",
+]
+NON_PLANT_RES = [re.compile(p, re.I) for p in NON_PLANT_PHRASES]
+ASSET_NAME_STOP = {
+    "plant", "plants", "mine", "mines", "factory", "factories", "site", "sites", "works",
+    "refinery", "refineries", "complex", "fabrication", "facility", "facilities",
+    "registered", "office", "industrial", "property", "brick", "steel", "integrated",
+    "steelworks", "cement", "quarry", "terminal", "and", "the", "of",
+}
 SOURCE_COUNT_RE = re.compile(
     r"\b(one|two|three|four|five|six|seven|eight|nine|ten|both|[1-9]|10)\s+"
     r"(?:(?:cited|linked|separate|company|primary|annual|press|stock\s+exchange)\s+)*"
@@ -108,8 +128,19 @@ def load(name):
     return json.loads((ROOT / "data" / name).read_text(encoding="utf-8"))
 
 
-def plant_state_claims(text):
-    return [m.group(1).lower() for m in PLANT_STATE_RE.finditer(str(text or ""))]
+def plant_state_claims(text, prose=False):
+    """Return plant-state words in text.
+
+    Asset notes and physical-check notes use the full word list. Evidence and
+    company prose first removes phrases where the same word is financial or
+    administrative (operating profit, dividend suspended, expanded programme,
+    impairment on mothballed facilities).
+    """
+    raw = str(text or "")
+    if prose:
+        for rx in NON_PLANT_RES:
+            raw = rx.sub(" ", raw)
+    return [m.group(1).lower() for m in PLANT_STATE_RE.finditer(raw)]
 
 
 def main():
@@ -153,19 +184,54 @@ def main():
             ok(f"{n} companies from {region}")
 
     aids = set()
+    asset_by_id = {a["id"]: a for a in assets}
     state_claims_checked = 0
 
-    def check_plant_state(label, text, ch):
+    def asset_ids_for_company(company_id):
+        return [a["id"] for a in assets if a.get("company_id") == company_id]
+
+    def linked_asset_ids(text, company_id):
+        """Return the specific asset ids named in text for this company."""
+        txt = str(text or "").lower()
+        found = []
+        for a in assets:
+            if a.get("company_id") != company_id:
+                continue
+            aliases = {str(a.get("id") or "").lower(), str(a.get("name") or "").lower()}
+            for tok in re.findall(r"[a-z]{4,}", str(a.get("name") or "").lower()):
+                if tok not in ASSET_NAME_STOP:
+                    aliases.add(tok)
+            if any(alias and alias in txt for alias in aliases):
+                found.append(a["id"])
+        return sorted(set(found))
+
+    def check_plant_state(label, text, tied_ids, prose=False, company_id=None):
         nonlocal state_claims_checked
-        claims = plant_state_claims(text)
+        claims = plant_state_claims(text, prose=prose)
         if not claims:
             return
         state_claims_checked += 1
-        backed = int(checks.get("physical_changes_claimed") or 0) > 0 and ch.get("status") == "checked"
-        if not backed:
+        tied = sorted(set(tied_ids or []))
+        if not tied and company_id is not None:
+            tied = linked_asset_ids(text, company_id)
+        if not tied:
             err(
-                f"{label}: physical state claim expected=\"a physical check that backs state claims\" "
-                f"actual=\"claims {claims}, physical_changes_claimed={checks.get('physical_changes_claimed')}, status={ch.get('status')}\""
+                f"{label}: physical state claim expected=\"a claim tied to a specific registered asset id\" "
+                f"actual=\"claims {claims}, no specific asset id named\""
+            )
+            return
+        unbacked = []
+        for aid in tied:
+            ch = (checks.get("assets") or {}).get(aid) or {}
+            backed = ch.get("state_claims_backed") is True and ch.get("status") == "checked"
+            if not backed:
+                unbacked.append(
+                    f"{aid}(status={ch.get('status')}, state_claims_backed={ch.get('state_claims_backed')})"
+                )
+        if unbacked:
+            err(
+                f"{label}: physical state claim expected=\"a per-asset physical check that backs state claims for "
+                f"{', '.join(tied)}\" actual=\"claims {claims}, unbacked assets: {'; '.join(unbacked)}\""
             )
 
     for a in assets:
@@ -179,7 +245,7 @@ def main():
         aids.add(a["id"])
         ach = (checks.get("assets") or {}).get(a["id"]) or {}
         for field in ("name", "location", "asset_type", "source_note"):
-            check_plant_state(f"asset {a['id']} {field}", a.get(field), ach)
+            check_plant_state(f"asset {a['id']} {field}", a.get(field), [a["id"]])
     for c in comp:
         for aid in c["assets"]:
             if aid not in aids:
@@ -187,6 +253,12 @@ def main():
 
     if "physical_changes_claimed" not in checks:
         err("physical_checks.json missing physical_changes_claimed (scope statement must be data-backed)")
+    for c in comp:
+        check_plant_state(f"company {c['id']} thesis", c.get("thesis"), [], prose=True, company_id=c["id"])
+        for ki, k in enumerate(c.get("kill_criteria") or []):
+            check_plant_state(f"company {c['id']} kill_criteria[{ki}]", k, [], prose=True, company_id=c["id"])
+        for field in ("name", "sector", "lifecycle"):
+            check_plant_state(f"company {c['id']} {field}", c.get(field), [], prose=True, company_id=c["id"])
     for aid in aids:
         ch = checks.get("assets", {}).get(aid)
         if ch is None:
@@ -203,9 +275,9 @@ def main():
         elif ch["status"] == "not_geocoded":
             if not ch.get("note"):
                 err(f"asset {aid} not checked but has no explanation note")
-        check_plant_state(f"asset {aid} physical check note", ch.get("note"), ch)
+        check_plant_state(f"asset {aid} physical check note", ch.get("note"), [aid])
     ok(f"physical checks cover {len(aids)} registered assets (as_of {checks.get('as_of')})")
-    ok(f"plant state claims checked on asset notes and physical cards ({state_claims_checked} claim(s); all must be backed by a physical check)")
+    ok(f"plant state claims checked on asset notes, physical cards, evidence summaries and company text ({state_claims_checked} claim(s); all must be tied to a specific asset id and backed per asset)")
 
     ids = set()
     source_count_checks = 0
@@ -231,6 +303,8 @@ def main():
         ids.add(r["id"])
         if r["company_id"] not in cids:
             err(f"row {r['id']} unknown company {r['company_id']}")
+        for field in ("summary_en", "title_original", "event_type", "magnitude_text", "confidence_note"):
+            check_plant_state(f"row {r['id']} {field}", r.get(field), [], prose=True, company_id=r["company_id"])
         if not DATE.match(r["date"]):
             err(f"row {r['id']} bad date {r['date']}")
         if not r["source_url"].startswith("https://"):
