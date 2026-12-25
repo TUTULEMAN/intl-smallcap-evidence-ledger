@@ -6,8 +6,9 @@ One command that cannot silently publish stale numbers.
 Order in the default mode:
   1. Fetch fresh free Sentinel-2 availability checks (scripts/fetch_physical_checks.py).
   2. Rebuild the derived data the site reads (data/site.json as_of from the fresh check).
-  3. Run every check: validate_data.py, check_site.py, check_doc_numbers.py,
-     check_live_figures.py, check_links.py, node --check app.js, smoke_dom.js on a local server.
+  3. Run every check: build the single-file offline copy (make_offline_bundle.py),
+     then validate_data.py, check_site.py, check_doc_numbers.py, check_live_figures.py,
+     check_live_figures.py --offline, check_links.py, node --check app.js, smoke_dom.js.
   4. Compare every figure in docs/JON_DEMO.md with the fresh data.
 
 If a doc figure no longer matches, the script prints the doc line, the old value
@@ -67,7 +68,7 @@ def summary_line(out, fallback="ok"):
         s = line.strip()
         if re.match(r"^check_live_figures\.py: (?:PASS|FAIL) \(", s):
             return s
-        if re.match(r"^(validate_data|check_site|check_doc_numbers|check_links)\.py:", s):
+        if re.match(r"^(validate_data|check_site|check_doc_numbers|check_links|make_offline_bundle)\.py:", s):
             return s
         if s.startswith("smoke_dom:"):
             return s
@@ -184,6 +185,10 @@ def run_all_checks(node_path):
                 for line in tail:
                     print("    " + line)
 
+    code, out = run_cmd([sys.executable, "scripts/make_offline_bundle.py"], timeout=120)
+    add("make_offline_bundle.py", code, out)
+    bundle_ok = code == 0
+
     for name, cmd in [
         ("validate_data.py", [sys.executable, "scripts/validate_data.py"]),
         ("check_site.py", [sys.executable, "scripts/check_site.py"]),
@@ -192,6 +197,20 @@ def run_all_checks(node_path):
     ]:
         code, out = run_cmd(cmd, timeout=300)
         add(name, code, out)
+
+    if bundle_ok:
+        code, out = run_cmd(
+            [sys.executable, "scripts/check_live_figures.py", "--offline", "dist/lizard-demo-offline.html"],
+            timeout=300,
+        )
+        add("check_live_figures.py --offline", code, out)
+    else:
+        results.append({
+            "name": "check_live_figures.py --offline", "code": 1,
+            "out": "make_offline_bundle.py failed; offline check not run",
+            "ok": False, "note": "",
+        })
+        print("  check_live_figures.py --offline: exit 1 FAIL | make_offline_bundle.py failed; offline check not run")
 
     code, out = run_cmd([sys.executable, "scripts/check_links.py"], timeout=900)
     ok, tolerated, note = link_check_status(code, out)
