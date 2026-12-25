@@ -253,6 +253,8 @@ module.exports = async function extractView(page, view) {
         const fi = marker ? Number(marker.getAttribute("data-fi")) : null;
         const info = labelFor(el, token, txt, m.index, node);
         const aroundRaw = txt.slice(Math.max(0, m.index - 14), Math.min(txt.length, m.index + token.length + 14));
+        const rawLead = txt.slice(Math.max(0, m.index - 16), m.index);
+        const rawTrail = txt.slice(m.index + token.length, m.index + token.length + 16);
         const pvEl = el.closest("[data-prov]");
         out.push({
           view,
@@ -272,6 +274,8 @@ module.exports = async function extractView(page, view) {
           provFetched: pvEl ? pvEl.getAttribute("data-fetched") || "" : "",
           text: clean(txt).slice(0, 240),
           around: clean(aroundRaw),
+          rawLead,
+          rawTrail,
           pageAround: clean((info.around || "").slice(0, 260)),
           before: clean(info.before || "").slice(-90),
           after: clean(info.after || "").slice(0, 90),

@@ -2,7 +2,8 @@
 """Build a single-file offline copy of Smallcap Codex.
 
 Writes dist/smallcap-codex-offline.html with styles.css, app.js and every data/*.json
-file inlined. Opened through file://, the page makes zero network requests.
+file inlined (including provenance.json and provenance_build.json). Opened
+through file://, the page makes zero network requests.
 The generated file stays out of git (dist/ is ignored).
 
 Run:  python3 scripts/make_offline_bundle.py
@@ -24,6 +25,7 @@ DATA_FILES = [
     "data/assets.geo.json",
     "data/physical_checks.json",
     "data/provenance.json",
+    "data/provenance_build.json",
 ]
 
 FETCH_SHIM = r"""(function () {

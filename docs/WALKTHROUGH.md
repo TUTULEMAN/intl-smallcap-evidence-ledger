@@ -6,7 +6,7 @@ Open the live site from the GitHub Pages link on the repository home page, or se
 
 ## Minute 0: What changed (opens first)
 
-The site opens on **What changed**. The data as-of date is **2026-12-25**, the last review date is **2026-11-01**, and the next Monday pack date is **2026-12-28**. Click any figure to open its provenance note: source file, field, file hash, fetched date and stable id. The same stamps are in `data/provenance.json`.
+The site opens on **What changed**. The data as-of date is **2026-12-25**, the last review date is **2026-11-01**, and the next Monday pack date is **2026-12-28**. Click any figure to open its provenance note: source file, field, file hash, fetched date and stable id. Counts and rank scores are declared derived values; their note also shows the formula in plain words. The same stamps are in `data/provenance.json`.
 
 Read the stat cards across the top:
 - **5** new evidence rows since the last review.

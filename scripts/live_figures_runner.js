@@ -187,7 +187,7 @@ function instrument(src, ast) {
   let out = src;
   for (const ed of edits) out = out.slice(0, ed.start) + ed.repl + out.slice(ed.end);
   out = out.replace(/\.textContent =/g, ".innerHTML =");
-  const bootNeedle = "D = { site, companies: comp.companies, evidence: ev, assets, checks, provenance: prov || null };";
+  const bootNeedle = "D = { site, companies: comp.companies, evidence: ev, assets, checks, provenance: prov || null, provenanceBuild: build || null };";
   if (!out.includes(bootNeedle)) throw new Error("boot data assignment not found in app.js");
   out = out.replace(bootNeedle, bootNeedle + " window.__smallcapData = D; window.__pathIndex = null; window.__idmap = null;");
   const helper = `
@@ -707,7 +707,15 @@ function escapeRegExp(s) {
     const localContext = [t.before, t.token, t.after].filter(Boolean).join(" ");
     const context = [around, t.text, pageAround, t.before, t.after, localContext].join(" | ");
     // ignored list (short, explicit, printed as a count on success)
-    if ((t.token === "2" && /(?:Sentinel-2|L2A)/.test(around + " " + t.text)) || (t.token === "28" && /P28/.test(around))) {
+    // Name digits are ignored only when the token is part of the exact name:
+    // "Sentinel-2", "L2A" or "P28". A separate hard-coded number next to
+    // those words (for example "Sentinel-2 scenes 7") is not ignored.
+    const rawLead = t.rawLead || "";
+    const rawTrail = t.rawTrail || "";
+    const isSentinel2Digit = t.token === "2" && /(?:^|[^A-Za-z0-9])Sentinel-$/.test(rawLead) && (rawTrail === "" || !/^[A-Za-z0-9]/.test(rawTrail));
+    const isL2ADigit = t.token === "2" && /(?:^|[^A-Za-z0-9])L$/.test(rawLead) && /^A(?:$|[^A-Za-z0-9])/.test(rawTrail);
+    const isP28Digit = t.token === "28" && /(?:^|[^A-Za-z0-9])P$/.test(rawLead) && (rawTrail === "" || !/^[A-Za-z0-9]/.test(rawTrail));
+    if (isSentinel2Digit || isL2ADigit || isP28Digit) {
       ignored.push({ rule: "Name digits", reason: "digits inside a product or programme name (Sentinel-2, L2A, P28), not a figure", where, view: t.view }); tokenResults.push(tokenBase(t, false, "Name digits", true, "product or programme name")); continue;
     }
     if (t.isSectionNo) {

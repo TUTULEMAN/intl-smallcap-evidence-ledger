@@ -10,11 +10,20 @@ This check fails when:
   * a rendered figure has no provenance stamp,
   * a stamped file path is not one of the five allowed data files or does not exist,
   * a stamp or provenance record sha256 does not match the committed data file,
-  * a stamped field path is not present in its source data file,
+  * a stamped field path is not present in its source data file and is not a
+    declared derived value in data/provenance.json,
+  * a stamp points at a container (an array or object) instead of a scalar
+    field or a declared derived value,
+  * a stored value and the rendered token disagree beyond an explicit rounding
+    rule (latitude and longitude rounded to 4 decimals; cloud_cover rounded to
+    1 decimal with an optional % sign; rank scores declared rounded to 2 decimals),
+  * a declared derived value does not match the committed data recomputed from
+    its formula spec,
   * a figure id does not equal the content-derived id
     (FNV-1a 64 over file + newline + field + newline + rendered token),
   * a stamp's fetched date differs from the fetched date recorded in
-    data/provenance.json, which is kept separate from built_at,
+    data/provenance.json, which is kept separate from the build time in
+    data/provenance_build.json,
   * data/provenance.json does not contain the matching record for a rendered figure.
 
 Run:  python3 scripts/check_provenance.py
@@ -34,8 +43,9 @@ ROOT = Path(__file__).resolve().parent.parent
 SCRIPTS_DIR = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPTS_DIR))
 import check_live_figures as clf  # noqa: E402
+import provenance_derived as pder  # noqa: E402
 
-SCHEMA = "smallcap-codex-provenance-v1"
+SCHEMA = "smallcap-codex-provenance-v2"
 ALLOWED_FILES = [
     "data/evidence.json",
     "data/companies.json",
@@ -44,6 +54,8 @@ ALLOWED_FILES = [
     "data/site.json",
 ]
 MISSING = object()
+BUILD_FILE = "data/provenance_build.json"
+TOKEN_RE = re.compile(r"(?:\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}Z)?)|(?:\+?\d[\d,]*(?:\.\d+)?%?)")
 
 
 def sha256_file(rel):
@@ -59,7 +71,7 @@ def fetched_dates():
 
     Static research files use the research date stated in data/evidence.json.
     physical_checks.json uses its as_of timestamp and site.json uses its as_of date.
-    These stay separate from built_at in data/provenance.json.
+    These stay separate from the build time in data/provenance_build.json.
     """
     evidence = load_data("data/evidence.json")
     m = re.search(r"during research on (\d{4}-\d{2}-\d{2})", evidence.get("note", ""))
@@ -94,6 +106,18 @@ def file_meta():
     return out
 
 
+def read_build_meta():
+    """Build time lives outside data/provenance.json so a no-op rebuild has no diff."""
+    p = ROOT / BUILD_FILE
+    if not p.is_file():
+        return None
+    try:
+        meta = json.loads(p.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        return {"built_at": "", "error": "cannot parse data/provenance_build.json"}
+    return meta if isinstance(meta, dict) else {"built_at": "", "error": "data/provenance_build.json is not an object"}
+
+
 def fnv1a64(text):
     h = 0xCBF29CE484222325
     for b in text.encode("utf-8"):
@@ -126,6 +150,117 @@ def resolve_path(doc, path):
                 return MISSING
             cur = cur[idx]
     return cur
+
+
+def describe_value(value):
+    if isinstance(value, list):
+        return f"array with {len(value)} item(s) (a container, not the shown number)"
+    if isinstance(value, dict):
+        return f"object with {len(value)} key(s) (a container, not the shown number)"
+    if value is None:
+        return "null (not a scalar number or string)"
+    if isinstance(value, bool):
+        return f"boolean {value} (not a scalar number or string)"
+    return type(value).__name__
+
+
+def check_scalar_value(field, value, token):
+    """Return (ok, expected_display, reason) for a scalar field and rendered token."""
+    token = str(token)
+    if isinstance(value, str):
+        if token == value:
+            return True, value, ""
+        if (field.endswith(".datetime") and re.fullmatch(r"\d{4}-\d{2}-\d{2}", token)
+                and value[:10] == token):
+            return True, value[:10], ""
+        found = TOKEN_RE.findall(value)
+        if token in found:
+            return True, value, ""
+        expected = value if len(found) <= 1 else " / ".join(dict.fromkeys(found[:8]))
+        return False, expected, "rendered token is not a token of the stored string value"
+    if isinstance(value, bool) or value is None:
+        return False, describe_value(value), "field is not a scalar number or string"
+    if isinstance(value, (int, float)):
+        if field.endswith(".lat") or field.endswith(".lon"):
+            expected = f"{float(value):.4f}"
+            if re.fullmatch(r"-?\d+\.\d{4}", token) is not None and token == expected:
+                return True, expected, ""
+            return False, expected, "latitude and longitude must show the stored number rounded to exactly 4 decimals"
+        if field.endswith(".cloud_cover"):
+            expected = f"{float(value):.1f}"
+            norm = token[:-1] if token.endswith("%") else token
+            if (token in (expected, expected + "%")
+                    and re.fullmatch(r"-?\d+\.\d", norm) is not None
+                    and norm == expected):
+                return True, expected, ""
+            return False, expected, "cloud cover must show the stored number rounded to exactly 1 decimal, with an optional % sign"
+        expected = str(value)
+        if token == expected:
+            return True, expected, ""
+        return False, expected, "rendered token disagrees with the stored number"
+    return False, describe_value(value), "field is not a scalar number or string"
+
+
+def check_derived_value(entry, token):
+    """Return (ok, expected_display, reason) for a declared derived value and token."""
+    token = str(token)
+    expected = str(entry.get("value"))
+    rounding = entry.get("rounding")
+    formula = entry.get("formula") or ""
+    if rounding == "2dp":
+        ok = token == expected and re.fullmatch(r"-?\d+\.\d{2}", token) is not None
+        reason = f"derived value must show the declared value {expected} rounded to 2 decimals; formula: {formula}"
+        return ok, expected, "" if ok else reason
+    ok = token == expected
+    reason = f"derived value must equal the declared value {expected}; formula: {formula}"
+    return ok, expected, "" if ok else reason
+
+
+def validate_derived(prov, docs):
+    """Validate declared derived values and return (derived_map, failures)."""
+    failures = []
+    derived = prov.get("derived")
+    if not isinstance(derived, dict):
+        failures.append(("schema", 'data/provenance.json has no derived object (counts and rank scores must be declared derived values)'))
+        return {}, failures
+    out = {}
+    for key, entry in sorted(derived.items()):
+        if not isinstance(entry, dict):
+            failures.append(("bad derived", f'field="{q(key)}" expected="a derived value object" actual="not an object"'))
+            continue
+        file = entry.get("file")
+        value = entry.get("value")
+        formula = entry.get("formula")
+        rounding = entry.get("rounding")
+        spec = entry.get("spec")
+        if file not in ALLOWED_FILES:
+            failures.append(("bad derived", f'field="{q(key)}" expected="one of the five allowed data files" actual="{q(file)}"'))
+            continue
+        if not isinstance(formula, str) or not formula.strip():
+            failures.append(("bad derived", f'field="{q(key)}" expected="a plain-word formula" actual="{q(formula)}"'))
+            continue
+        if rounding not in ("exact", "2dp"):
+            failures.append(("bad derived", f'field="{q(key)}" expected="rounding exact or 2dp" actual="{q(rounding)}"'))
+            continue
+        try:
+            raw = pder.compute(spec, docs)
+            computed = pder.format_value(raw, rounding)
+        except Exception as e:  # noqa: BLE001
+            failures.append(("bad derived", f'field="{q(key)}" expected="a valid derived spec" actual="{q(e)}"'))
+            continue
+        if spec.get("file") != file:
+            failures.append((
+                "bad derived",
+                f'field="{q(key)}" file="{q(file)}" expected="primary file matches derived spec file {q(spec.get("file"))}" actual="{q(file)}"',
+            ))
+            continue
+        if str(value) != computed:
+            failures.append((
+                "derived mismatch",
+                f'field="{q(key)}" expected="{q(computed)}" actual="{q(value)}" - declared derived value disagrees with the committed data',
+            ))
+        out[key] = entry
+    return out, failures
 
 
 def run_runner():
@@ -170,10 +305,52 @@ def q(s, limit=180):
     return s if len(s) <= limit else s[: limit - 3] + "..."
 
 
+def field_problem(file, field, docs, derived):
+    """Return (kind, detail, expected_display, actual) for a stamp field.
+
+    kind is "ok", "missing", "container", "not scalar" or "derived undeclared file".
+    """
+    if field in derived:
+        entry = derived[field]
+        if entry.get("file") != file:
+            return (
+                "stamp mismatch",
+                f'file="{q(file)}" field="{q(field)}" expected="primary file {q(entry.get("file"))} for this derived value" actual="{q(file)}"',
+                entry.get("file"),
+                file,
+            )
+        return "ok", "", None, None
+    if file not in docs:
+        return "missing", 'expected="one of the five existing data files" actual="path does not exist or is not allowed"', "an allowed data file", file
+    value = resolve_path(docs[file], field)
+    if value is MISSING:
+        return (
+            "missing field",
+            f'expected="field present in {q(file)} or declared in data/provenance.json derived" actual="not found"',
+            "field present or declared derived",
+            "not found",
+        )
+    if isinstance(value, (list, dict)):
+        return (
+            "container field",
+            f'expected="a scalar field or declared derived value" actual="{describe_value(value)}" - stamp points at a container, not the shown number',
+            "a scalar field or declared derived value",
+            describe_value(value),
+        )
+    if value is None or isinstance(value, bool):
+        return (
+            "not scalar",
+            f'expected="a scalar number or string field" actual="{describe_value(value)}"',
+            "a scalar number or string field",
+            describe_value(value),
+        )
+    return "ok", "", None, None
+
+
 def validate(prov, runner_data):
     """Return (failures, summary_counts). Each failure is (class, line)."""
     failures = []
-    counts = {"figures": 0, "stamped": 0, "records": 0}
+    counts = {"figures": 0, "stamped": 0, "records": 0, "derived": 0}
 
     def fail(cls, msg):
         failures.append((cls, msg))
@@ -183,9 +360,8 @@ def validate(prov, runner_data):
         return failures, counts
     if prov.get("schema") != SCHEMA:
         fail("schema", f'data/provenance.json schema expected "{SCHEMA}", actual "{q(prov.get("schema"))}"')
-    built_at = prov.get("built_at")
-    if not isinstance(built_at, str) or not built_at:
-        fail("schema", "data/provenance.json has no built_at (build date must be recorded separately from fetched dates)")
+    if "built_at" in prov:
+        fail("schema", "data/provenance.json must not contain built_at; build time belongs in data/provenance_build.json")
 
     try:
         current = file_meta()
@@ -227,6 +403,10 @@ def validate(prov, runner_data):
         except Exception as e:  # noqa: BLE001
             fail("file", f'file="{rel}" cannot be parsed: {e}')
 
+    derived, derived_failures = validate_derived(prov, docs)
+    failures.extend(derived_failures)
+    counts["derived"] = len(prov.get("derived") or {}) if isinstance(prov.get("derived"), dict) else 0
+
     figures = prov.get("figures")
     if not isinstance(figures, dict):
         fail("schema", "data/provenance.json has no figures object")
@@ -238,7 +418,7 @@ def validate(prov, runner_data):
             continue
         file = rec.get("file")
         field = rec.get("field")
-        value = rec.get("value")
+        value = str(rec.get("value"))
         sha = rec.get("sha256")
         fetched = rec.get("fetched")
         if rec.get("id") != fid:
@@ -256,8 +436,25 @@ def validate(prov, runner_data):
                 "wrong fetched date",
                 f'figure="{q(fid)}" file="{file}" field="fetched" expected="{current[file]["fetched"]}" actual="{q(fetched)}"',
             )
-        if file in docs and resolve_path(docs[file], field) is MISSING:
-            fail("missing field", f'figure="{q(fid)}" file="{file}" field="{q(field)}" expected="field present in {file}" actual="not found"')
+        kind, detail, _exp, _act = field_problem(file, str(field), docs, derived)
+        if kind == "stamp mismatch":
+            fail(kind, f'figure="{q(fid)}" {detail}')
+        elif kind != "ok":
+            fail(kind, f'figure="{q(fid)}" file="{file}" field="{q(field)}" value="{q(value)}" {detail}')
+        elif field in derived:
+            ok, exp, why = check_derived_value(derived[field], value)
+            if not ok:
+                fail(
+                    "value mismatch",
+                    f'figure="{q(fid)}" file="{file}" field="{q(field)}" value="{q(value)}" expected="{q(exp)}" actual="{q(value)}" - {why}',
+                )
+        else:
+            ok, exp, why = check_scalar_value(str(field), resolve_path(docs[file], str(field)), value)
+            if not ok:
+                fail(
+                    "value mismatch",
+                    f'figure="{q(fid)}" file="{file}" field="{q(field)}" value="{q(value)}" expected="{q(exp)}" actual="{q(value)}" - {why}',
+                )
         expected_id = figure_id(file, str(field), str(value))
         if fid != expected_id:
             fail(
@@ -311,12 +508,29 @@ def validate(prov, runner_data):
                     f'{base} file="{prov_file}" field="stamp fetched" expected="{current[prov_file]["fetched"]}" actual="{q(prov_fetched)}"',
                 )
                 stamp_ok = False
-            if prov_file in docs and resolve_path(docs[prov_file], prov_field) is MISSING:
-                fail(
-                    "missing field",
-                    f'{base} file="{prov_file}" field="{q(prov_field)}" expected="field present in {prov_file}" actual="not found"',
-                )
+            kind, detail, _exp, _act = field_problem(prov_file, prov_field, docs, derived)
+            if kind == "stamp mismatch":
+                fail(kind, f"{base} {detail}")
                 stamp_ok = False
+            elif kind != "ok":
+                fail(kind, f'{base} file="{prov_file}" field="{q(prov_field)}" {detail}')
+                stamp_ok = False
+            elif prov_field in derived:
+                ok, exp, why = check_derived_value(derived[prov_field], t.get("token"))
+                if not ok:
+                    fail(
+                        "value mismatch",
+                        f'{base} file="{prov_file}" field="{q(prov_field)}" expected="{q(exp)}" actual="{q(t.get("token"))}" - {why}',
+                    )
+                    stamp_ok = False
+            else:
+                ok, exp, why = check_scalar_value(prov_field, resolve_path(docs[prov_file], prov_field), t.get("token"))
+                if not ok:
+                    fail(
+                        "value mismatch",
+                        f'{base} file="{prov_file}" field="{q(prov_field)}" expected="{q(exp)}" actual="{q(t.get("token"))}" - {why}',
+                    )
+                    stamp_ok = False
         expected_id = figure_id(prov_file, prov_field, str(t.get("token") or ""))
         if prov_id != expected_id:
             fail(
@@ -356,6 +570,25 @@ def validate(prov, runner_data):
     return failures, counts
 
 
+def print_failures(failures, counts):
+    order = [
+        "missing stamp", "wrong hash", "missing field", "container field", "not scalar",
+        "value mismatch", "derived mismatch", "bad derived", "wrong id",
+        "missing provenance record", "stamp mismatch",
+    ]
+    for cls in order:
+        for fcls, line in failures:
+            if fcls == cls:
+                print(f"check_provenance.py: FAIL [{cls}] {line}")
+    for fcls, line in failures:
+        if fcls not in order:
+            print(f"check_provenance.py: FAIL [{fcls}] {line}")
+    print(
+        f"check_provenance.py: FAIL ({counts['figures']} rendered figures checked, "
+        f"{counts['stamped']} stamped, {len(failures)} failure(s))"
+    )
+
+
 def main():
     prov_path = ROOT / "data" / "provenance.json"
     if not prov_path.is_file():
@@ -373,24 +606,21 @@ def main():
         return 1
     failures, counts = validate(prov, runner_data)
     if failures:
-        order = ["missing stamp", "wrong hash", "missing field"]
-        for cls in order:
-            for fcls, line in failures:
-                if fcls == cls:
-                    print(f"check_provenance.py: FAIL [{cls}] {line}")
-        for fcls, line in failures:
-            if fcls not in order:
-                print(f"check_provenance.py: FAIL [{fcls}] {line}")
-        print(
-            f"check_provenance.py: FAIL ({counts['figures']} rendered figures checked, "
-            f"{counts['stamped']} stamped, {len(failures)} failure(s))"
-        )
+        print_failures(failures, counts)
         return 1
+    build = read_build_meta()
+    if build is None:
+        build_note = "build time not recorded (data/provenance_build.json not present; kept separate from data/provenance.json)"
+    elif build.get("error"):
+        build_note = f"build time file problem: {build['error']}"
+    else:
+        build_note = f"build time in separate data/provenance_build.json={build.get('built_at')}; not in data/provenance.json"
     print(
         f"check_provenance.py: PASS ({counts['figures']} rendered figures checked, "
         f"{counts['stamped']} stamped, {counts['records']} figure records, "
-        f"{len(ALLOWED_FILES)} files sha256-matched; built_at={prov.get('built_at')}; "
-        f"fetched dates recorded per file, separate from build date)"
+        f"{counts['derived']} declared derived values, "
+        f"{len(ALLOWED_FILES)} files sha256-matched; {build_note}; "
+        f"fetched dates recorded per file, separate from build time)"
     )
     return 0
 

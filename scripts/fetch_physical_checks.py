@@ -133,6 +133,12 @@ def main():
     now = datetime.now(timezone.utc)
     end = now.strftime("%Y-%m-%d")
     start = (now - timedelta(days=WINDOW_DAYS)).strftime("%Y-%m-%d")
+    existing = None
+    if OUT.is_file():
+        try:
+            existing = json.loads(OUT.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            existing = None
     out = {
         "as_of": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "physical_changes_claimed": 0,
@@ -153,13 +159,18 @@ def main():
         lat, lon = a.get("lat"), a.get("lon")
         point_source = a.get("coord_source") if lat is not None and lon is not None else None
         if lat is None or lon is None:
+            old_ch = ((existing or {}).get("assets") or {}).get(aid) if isinstance(existing, dict) else None
+            cached_g = (old_ch or {}).get("geocoded") if isinstance(old_ch, dict) else None
             if a.get("geocode_query"):
-                try:
-                    g = geocode(a["geocode_query"])
-                except Exception as e:  # noqa: BLE001
-                    g = None
-                    rec["geocode_error"] = str(e)
-                time.sleep(1.1)  # Nominatim usage policy: max 1 request/second
+                if isinstance(cached_g, dict) and cached_g.get("lat") is not None and cached_g.get("lon") is not None:
+                    g = dict(cached_g)
+                else:
+                    try:
+                        g = geocode(a["geocode_query"])
+                    except Exception as e:  # noqa: BLE001
+                        g = None
+                        rec["geocode_error"] = str(e)
+                    time.sleep(1.1)  # Nominatim usage policy: max 1 request/second
                 if g:
                     lat, lon = g["lat"], g["lon"]
                     rec["geocoded"] = g
@@ -192,8 +203,12 @@ def main():
         s = rec.get("stac") or {}
         print(f"{aid}: {rec['status']} scenes={s.get('scenes_in_window')} clear={s.get('scenes_under_30pct_cloud')} capped={s.get('count_capped')} pages={s.get('pages_fetched')} latest={(s.get('latest_scene') or {}).get('datetime')}")
         time.sleep(0.3)
-    OUT.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"Wrote {OUT} (as_of {out['as_of']})")
+    if isinstance(existing, dict) and {k: v for k, v in existing.items() if k != "as_of"} == {k: v for k, v in out.items() if k != "as_of"}:
+        out["as_of"] = existing.get("as_of", out["as_of"])
+        print(f"Unchanged {OUT} (kept as_of {out['as_of']}; no-op refresh keeps data/provenance.json stable)")
+    else:
+        OUT.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        print(f"Wrote {OUT} (as_of {out['as_of']})")
     if fatal_ambiguous:
         for msg in fatal_ambiguous:
             print(f"FAIL: ambiguous STAC page (expected next link or count_capped=true): {msg}")

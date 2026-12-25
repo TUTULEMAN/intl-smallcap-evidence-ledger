@@ -171,6 +171,7 @@ td.src{font-family:var(--mono);font-size:11px;white-space:nowrap}
 .pv{cursor:help}
 .pv:hover{text-decoration:underline dotted;text-underline-offset:2px}
 .prov-note{font-size:13px;line-height:1.6;overflow-wrap:anywhere}
+.src-url{display:inline-block;max-width:58ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:bottom}
 
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media(max-width:1000px){.grid2{grid-template-columns:1fr}}

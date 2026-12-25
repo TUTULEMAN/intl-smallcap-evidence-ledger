@@ -1,0 +1,256 @@
+#!/usr/bin/env python3
+"""Declared derived values for Smallcap Codex provenance.
+
+Counts and rank scores are not scalar fields in the five source data files.
+They are declared here as explicit derived values, written into
+data/provenance.json under "derived", and recomputed from the committed data
+when provenance is checked. Each declaration has a plain-word formula for the
+click note and a small machine-readable spec for the check.
+"""
+from datetime import date
+
+EVID = "data/evidence.json"
+COMP = "data/companies.json"
+ASSETS = "data/assets.geo.json"
+CHECKS = "data/physical_checks.json"
+SITE = "data/site.json"
+
+DECISIONS = ["Enter", "Hold", "Add", "Trim", "Exit"]
+EFFECTS = ["confirms", "breaks", "watch"]
+
+RANK_FORMULA = (
+    "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; "
+    "recency = max(0, 1 - days/365) where days = site as_of minus row date; "
+    "materiality high = 1, medium = 0.6, low = 0.25; "
+    "confidence High = 1, Medium = 0.6, Low = 0.3; "
+    "thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals"
+)
+
+
+def resolve_path(doc, path):
+    """Resolve a simple JSON path such as rows, companies, assets.key.status."""
+    if not isinstance(path, str) or not path:
+        raise ValueError("path must be a non-empty string")
+    cur = doc
+    for seg in path.split("."):
+        if isinstance(cur, dict) and seg in cur:
+            cur = cur[seg]
+        else:
+            raise ValueError(f"path {path!r} is not present in the data file")
+    return cur
+
+
+def _get_field(item, name):
+    cur = item
+    for part in name.split("."):
+        if isinstance(cur, dict) and part in cur:
+            cur = cur[part]
+        else:
+            raise ValueError(f"field {name!r} is not present on an item")
+    return cur
+
+
+def _items(doc, path):
+    node = resolve_path(doc, path)
+    if isinstance(node, list):
+        return node
+    if isinstance(node, dict):
+        return list(node.values())
+    raise ValueError(f"path {path!r} is not a list or object")
+
+
+def _cond_match(item, cond, doc):
+    value = _get_field(item, cond["field"])
+    op = cond["op"]
+    if op == "eq":
+        return value == cond["value"]
+    if op == "contains":
+        return isinstance(value, list) and cond["value"] in value
+    if op == "gt_ref":
+        ref = resolve_path(doc, cond["ref"])
+        return str(value) > str(ref)
+    raise ValueError(f"unsupported derived condition {op!r}")
+
+
+def compute(spec, docs):
+    """Compute one derived value from the committed data files."""
+    if not isinstance(spec, dict):
+        raise ValueError("derived spec is not an object")
+    kind = spec.get("kind")
+    file = spec.get("file")
+    if file not in docs:
+        raise ValueError(f"derived spec names unknown file {file!r}")
+    doc = docs[file]
+    if kind == "length":
+        node = resolve_path(doc, spec["path"])
+        if not isinstance(node, (list, dict)):
+            raise ValueError(f"length needs a list or object at {spec['path']!r}")
+        return len(node)
+    if kind == "count":
+        items = _items(doc, spec["path"])
+        where = spec.get("where") or []
+        items = [it for it in items if all(_cond_match(it, c, doc) for c in where)]
+        via = spec.get("distinct_via")
+        if via:
+            other = docs[via["file"]]
+            rows = resolve_path(other, via["path"])
+            if not isinstance(rows, list):
+                raise ValueError("distinct_via path is not a list")
+            mapping = {r[via["key_field"]]: r[via["value_field"]] for r in rows}
+            values = [mapping.get(_get_field(it, via["item_field"])) for it in items]
+            return len({v for v in values if v is not None})
+        distinct = spec.get("distinct")
+        if distinct:
+            return len({_get_field(it, distinct) for it in items})
+        return len(items)
+    if kind == "rank_score":
+        rows = resolve_path(doc, spec["path"])
+        idx = spec.get("index")
+        if not isinstance(idx, int) or isinstance(idx, bool) or idx < 0 or idx >= len(rows):
+            raise ValueError(f"rank_score index {idx!r} is out of range")
+        row = rows[idx]
+        as_of_spec = spec["as_of"]
+        as_of = docs[as_of_spec["file"]][as_of_spec["field"]]
+        days = (date.fromisoformat(str(as_of)[:10]) - date.fromisoformat(str(row["date"])[:10])).days
+        days = max(0, days)
+        recency = max(0.0, 1.0 - days / 365.0)
+        mat = {"high": 1.0, "medium": 0.6, "low": 0.25}.get(row.get("materiality"), 0.25)
+        conf = {"High": 1.0, "Medium": 0.6, "Low": 0.3}.get(row.get("confidence"), 0.3)
+        eff = {"breaks": 0.3, "watch": 0.15, "confirms": 0.1, "neutral": 0.0}.get(row.get("thesis_effect"), 0.0)
+        return 0.45 * recency + 0.35 * mat + 0.10 * conf + 0.10 * eff
+    raise ValueError(f"unsupported derived spec kind {kind!r}")
+
+
+def format_value(raw, rounding):
+    """Format a derived value under its explicit rounding rule."""
+    if isinstance(raw, bool) or not isinstance(raw, (int, float)):
+        raise ValueError("derived value is not a number")
+    if rounding == "exact":
+        if isinstance(raw, float) and not raw.is_integer():
+            raise ValueError("exact rounding needs an integer value")
+        return str(int(raw))
+    if rounding == "2dp":
+        return f"{float(raw):.2f}"
+    raise ValueError(f"unsupported rounding rule {rounding!r}")
+
+
+def build_derived(docs):
+    """Return every derived value used by the rendered views, keyed by field path."""
+    out = {}
+
+    def add(key, file, spec, formula, rounding="exact"):
+        if spec.get("file") != file:
+            raise ValueError(f"derived {key}: primary file {file} differs from spec file {spec.get('file')}")
+        raw = compute(spec, docs)
+        out[key] = {
+            "file": file,
+            "value": format_value(raw, rounding),
+            "formula": formula,
+            "rounding": rounding,
+            "spec": spec,
+        }
+
+    rows = docs[EVID]["rows"]
+    companies = docs[COMP]["companies"]
+
+    add("rows.length", EVID, {"kind": "length", "file": EVID, "path": "rows"},
+        "count of entries in evidence rows")
+    add("rows.visible.length", EVID, {"kind": "length", "file": EVID, "path": "rows"},
+        "count of evidence rows shown in the Evidence Ledger after the active filters "
+        "(no filter active on first render; equals the count of entries in rows)")
+    add("rows.new_since_last_review.length", EVID,
+        {"kind": "count", "file": EVID, "path": "rows",
+         "where": [{"field": "date", "op": "gt_ref", "ref": "last_review_date"}]},
+        "count of evidence rows with date after last_review_date")
+    add("rows.new_since_last_review.companies.length", EVID,
+        {"kind": "count", "file": EVID, "path": "rows",
+         "where": [{"field": "date", "op": "gt_ref", "ref": "last_review_date"}],
+         "distinct": "company_id"},
+        "count of distinct company_id values among evidence rows with date after last_review_date")
+    add("rows.new_since_last_review.countries.length", EVID,
+        {"kind": "count", "file": EVID, "path": "rows",
+         "where": [{"field": "date", "op": "gt_ref", "ref": "last_review_date"}],
+         "distinct_via": {"file": COMP, "path": "companies", "key_field": "id",
+                          "value_field": "country", "item_field": "company_id"}},
+        "count of distinct countries of the companies named by evidence rows with date after last_review_date")
+    add("rows.breaks.guidance_credibility.length", EVID,
+        {"kind": "count", "file": EVID, "path": "rows",
+         "where": [{"field": "thesis_effect", "op": "eq", "value": "breaks"},
+                   {"field": "category", "op": "eq", "value": "Guidance credibility"}]},
+        'count of evidence rows with thesis_effect "breaks" and category "Guidance credibility"')
+
+    add("companies.length", COMP, {"kind": "length", "file": COMP, "path": "companies"},
+        "count of entries in companies")
+    add("companies.countries.length", COMP,
+        {"kind": "count", "file": COMP, "path": "companies", "distinct": "country"},
+        "count of distinct country values across companies")
+
+    add("assets.length", ASSETS, {"kind": "length", "file": ASSETS, "path": "assets"},
+        "count of entries in registered assets")
+    add("assets.checked_count", CHECKS,
+        {"kind": "count", "file": CHECKS, "path": "assets",
+         "where": [{"field": "status", "op": "eq", "value": "checked"}]},
+        'count of physical-check asset entries whose status is "checked"')
+
+    for key in DECISIONS:
+        add(f"rows.decisions.{key}.length", EVID,
+            {"kind": "count", "file": EVID, "path": "rows",
+             "where": [{"field": "decisions", "op": "contains", "value": key}]},
+            f'count of evidence rows whose decisions include "{key}"')
+        add(f"rows.decisions.{key}.companies.length", EVID,
+            {"kind": "count", "file": EVID, "path": "rows",
+             "where": [{"field": "decisions", "op": "contains", "value": key}],
+             "distinct": "company_id"},
+            f'count of distinct company_id values among evidence rows whose decisions include "{key}"')
+        add(f"rows.decisions.{key}.new.length", EVID,
+            {"kind": "count", "file": EVID, "path": "rows",
+             "where": [{"field": "decisions", "op": "contains", "value": key},
+                       {"field": "date", "op": "gt_ref", "ref": "last_review_date"}]},
+            f'count of evidence rows whose decisions include "{key}" and date after last_review_date')
+        add(f"rows.decisions.{key}.breaks.length", EVID,
+            {"kind": "count", "file": EVID, "path": "rows",
+             "where": [{"field": "decisions", "op": "contains", "value": key},
+                       {"field": "thesis_effect", "op": "eq", "value": "breaks"}]},
+            f'count of evidence rows whose decisions include "{key}" and thesis_effect is "breaks"')
+
+    for c in companies:
+        cid = c["id"]
+        for effect in EFFECTS:
+            add(f"rows.companies.{cid}.{effect}.length", EVID,
+                {"kind": "count", "file": EVID, "path": "rows",
+                 "where": [{"field": "company_id", "op": "eq", "value": cid},
+                           {"field": "thesis_effect", "op": "eq", "value": effect}]},
+                f'count of evidence rows for company_id "{cid}" with thesis_effect "{effect}"')
+        for key in DECISIONS:
+            add(f"rows.decisions.{key}.companies.{cid}.length", EVID,
+                {"kind": "count", "file": EVID, "path": "rows",
+                 "where": [{"field": "decisions", "op": "contains", "value": key},
+                           {"field": "company_id", "op": "eq", "value": cid}]},
+                f'count of evidence rows for company_id "{cid}" whose decisions include "{key}"')
+            for effect in EFFECTS:
+                add(f"rows.decisions.{key}.companies.{cid}.{effect}.length", EVID,
+                    {"kind": "count", "file": EVID, "path": "rows",
+                     "where": [{"field": "decisions", "op": "contains", "value": key},
+                               {"field": "company_id", "op": "eq", "value": cid},
+                               {"field": "thesis_effect", "op": "eq", "value": effect}]},
+                    f'count of evidence rows for company_id "{cid}" whose decisions include "{key}" '
+                    f'and thesis_effect is "{effect}"')
+
+    for country in sorted({c["country"] for c in companies}):
+        add(f"companies.count_by_country.{country}.length", COMP,
+            {"kind": "count", "file": COMP, "path": "companies",
+             "where": [{"field": "country", "op": "eq", "value": country}]},
+            f'count of companies whose country is "{country}"')
+    for lifecycle in sorted({c["lifecycle"] for c in companies}):
+        add(f"companies.count_by_lifecycle.{lifecycle}.length", COMP,
+            {"kind": "count", "file": COMP, "path": "companies",
+             "where": [{"field": "lifecycle", "op": "eq", "value": lifecycle}]},
+            f'count of companies whose lifecycle is "{lifecycle}"')
+
+    for i in range(len(rows)):
+        add(f"rows[{i}].rank_score", EVID,
+            {"kind": "rank_score", "file": EVID, "path": "rows", "index": i,
+             "as_of": {"file": SITE, "field": "as_of"}},
+            RANK_FORMULA, "2dp")
+
+    return dict(sorted(out.items()))
