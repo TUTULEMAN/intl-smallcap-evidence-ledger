@@ -174,6 +174,9 @@ def link_check_status(code, out):
     fails = re.findall(r"^\s+FAIL: .+? -> (\S+) \[(\d+)\]", out, re.M)
     if not m:
         return False, 0, "cannot parse check_links.py output"
+    if "ALLOWLIST FAIL" in out:
+        first = next((line.strip() for line in out.splitlines() if "ALLOWLIST FAIL" in line), "allowlist failure")
+        return False, 0, f"link allowlist check failed: {first[:240]}"
     failed, mism = int(m.group(3)), int(m.group(4))
     if mism:
         return False, 0, f"{mism} document mismatches"

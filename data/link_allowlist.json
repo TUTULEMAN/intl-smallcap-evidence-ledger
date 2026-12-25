@@ -1,5 +1,5 @@
 {
-  "note": "URL-level link check allowlist. One entry per exact URL. Each entry lists every record that cites the URL in records; expected_count counts URLs, not citations. Every listed URL must be hand-checked and dated. A URL that fails and is not listed here fails the link check. A listed URL with no date fails. A count that differs from the listed URLs fails.",
+  "note": "URL-level link check allowlist. One entry per exact URL. Each entry lists every record that cites the URL in records and the HTTP codes allowed for that URL in expected_codes. expected_count counts URLs, not citations. bot_blocked allows only code 403; 429 is a rate limit, not a 403 bot block. 404, 410 and 500 are never allowed. Every listed URL must be hand-checked within 30 days and still cited by data. A URL that fails and is not listed here fails the link check. A listed URL with no valid or fresh date fails. A count that differs from the listed URLs fails, and the observed bot_blocked URL multiset must match the listed bot_blocked URLs.",
   "bot_blocked": {
     "expected_count": 5,
     "links": [
@@ -10,7 +10,10 @@
           "E31 danieli"
         ],
         "reason": "emarketstorage returns 403 to command-line clients; the PDF is linked from the Borsa Italiana notice and was opened in a browser during research.",
-        "last_hand_checked": "2026-12-24"
+        "last_hand_checked": "2026-12-24",
+        "expected_codes": [
+          "403"
+        ]
       },
       {
         "url": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-10/20261007_190283.pdf",
@@ -21,7 +24,10 @@
           "danieli-buttrio asset"
         ],
         "reason": "emarketstorage returns 403 to command-line clients; the governance report is linked from the Borsa Italiana notice and was opened in a browser during research. One URL entry covers every citing record.",
-        "last_hand_checked": "2026-12-24"
+        "last_hand_checked": "2026-12-24",
+        "expected_codes": [
+          "403"
+        ]
       },
       {
         "url": "https://www.ft.com/quote/equity/5210:TYO",
@@ -30,7 +36,10 @@
           "nihon-yamamura-glass free_float"
         ],
         "reason": "FT quote page returns 403 to command-line clients; opened in a browser during research.",
-        "last_hand_checked": "2026-12-24"
+        "last_hand_checked": "2026-12-24",
+        "expected_codes": [
+          "403"
+        ]
       },
       {
         "url": "https://web.fisco.jp/platform/companies/0570700",
@@ -39,7 +48,10 @@
           "toho-zinc market_cap"
         ],
         "reason": "Fisco quote page returns 403 to command-line clients; opened in a browser during research.",
-        "last_hand_checked": "2026-12-24"
+        "last_hand_checked": "2026-12-24",
+        "expected_codes": [
+          "403"
+        ]
       },
       {
         "url": "https://www.marketscreener.com/quote/stock/DONGKUK-STEEL-MILL-CO-LTD-6496689/",
@@ -48,7 +60,10 @@
           "dongkuk-steel free_float"
         ],
         "reason": "MarketScreener quote page returns 403 to command-line clients; opened in a browser during research.",
-        "last_hand_checked": "2026-12-24"
+        "last_hand_checked": "2026-12-24",
+        "expected_codes": [
+          "403"
+        ]
       }
     ]
   },
@@ -62,7 +77,11 @@
           "E13 young-poong"
         ],
         "reason": "DART filing viewer blocks automated clients (403 or timeout); opened in a browser during research.",
-        "last_hand_checked": "2026-12-24"
+        "last_hand_checked": "2026-12-24",
+        "expected_codes": [
+          "000",
+          "403"
+        ]
       },
       {
         "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260325801490",
@@ -71,7 +90,11 @@
           "E14 young-poong"
         ],
         "reason": "DART filing viewer blocks automated clients (403 or timeout); opened in a browser during research.",
-        "last_hand_checked": "2026-12-24"
+        "last_hand_checked": "2026-12-24",
+        "expected_codes": [
+          "000",
+          "403"
+        ]
       },
       {
         "url": "https://kind.krx.co.kr/external/2025/10/31/000835/20251031001727/11326.htm",
@@ -80,7 +103,11 @@
           "E15 taekwang-industrial"
         ],
         "reason": "KRX KIND filing viewer blocks automated clients (403 or timeout); opened in a browser during research.",
-        "last_hand_checked": "2026-12-24"
+        "last_hand_checked": "2026-12-24",
+        "expected_codes": [
+          "000",
+          "403"
+        ]
       },
       {
         "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260409001881",
@@ -89,7 +116,11 @@
           "E16 dongkuk-steel"
         ],
         "reason": "DART filing viewer blocks automated clients (403 or timeout); opened in a browser during research.",
-        "last_hand_checked": "2026-12-24"
+        "last_hand_checked": "2026-12-24",
+        "expected_codes": [
+          "000",
+          "403"
+        ]
       },
       {
         "url": "https://kind.krx.co.kr/external/2026/03/13/000713/20260313002050/11011.htm",
@@ -98,7 +129,11 @@
           "E17 dongkuk-steel"
         ],
         "reason": "KRX KIND filing viewer blocks automated clients (403 or timeout); opened in a browser during research.",
-        "last_hand_checked": "2026-12-24"
+        "last_hand_checked": "2026-12-24",
+        "expected_codes": [
+          "000",
+          "403"
+        ]
       },
       {
         "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000753",
@@ -107,7 +142,11 @@
           "youngpoong-seokpo asset"
         ],
         "reason": "DART filing viewer blocks automated clients (403 or timeout); opened in a browser during research.",
-        "last_hand_checked": "2026-12-24"
+        "last_hand_checked": "2026-12-24",
+        "expected_codes": [
+          "000",
+          "403"
+        ]
       }
     ]
   }

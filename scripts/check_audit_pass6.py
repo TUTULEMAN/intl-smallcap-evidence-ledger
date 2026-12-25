@@ -90,8 +90,8 @@ def run(cmd, cwd, env=None, timeout=240):
         return 125, Output("", f"cannot run command: {e}")
 
 
-def run_py(copy, code, env=None):
-    return run([sys.executable, "-c", code], copy, env=env)
+def run_py(copy, code, env=None, timeout=240):
+    return run([sys.executable, "-c", code], copy, env=env, timeout=timeout)
 
 
 def head_lines(text, limit=8):
@@ -289,12 +289,19 @@ def proof_4():
     path = dst / "scripts" / "check_links.py"
     old = (
         '    for label, u, fail_code in report["fails"]:\n'
-        '        print(f"  FAIL: {label} -> {u} [{fail_code}] expected=\\"HTTP 200 or an allowlisted blocked URL\\" actual=\\"HTTP {fail_code} for an unlisted URL\\"")'
+        '        exp = (report.get("failed_expected") or {}).get((label, u, fail_code))\n'
+        '        if fail_code == "429":\n'
+        '            actual = "HTTP 429 rate limited, not a 403 bot block"\n'
+        '        elif exp:\n'
+        '            actual = f"HTTP {fail_code} for a listed URL with expected_codes={exp}"\n'
+        '        else:\n'
+        '            actual = f"HTTP {fail_code} for an unlisted URL"\n'
+        '        print(f"  FAIL: {label} -> {u} [{fail_code}] expected=\\"HTTP 200 or an allowlisted expected code\\" actual=\\"{actual}\\"")'
     )
     new = (
         '    last_code = "200"\n'
         '    for label, u, fail_code in report["fails"]:\n'
-        '        print(f"  FAIL: {label} -> {u} [{last_code}] expected=\\"HTTP 200 or an allowlisted blocked URL\\" actual=\\"HTTP {last_code} for an unlisted URL\\"")'
+        '        print(f"  FAIL: {label} -> {u} [{last_code}] expected=\\"HTTP 200 or an allowlisted expected code\\" actual=\\"HTTP {last_code} for an unlisted URL\\"")'
     )
     mutate(path, old, new)
     code, text = run([sys.executable, "scripts/check_links.py", "--self-test"], dst, timeout=30)
@@ -525,6 +532,104 @@ def proof_11():
     return out
 
 
+def write_stub_curl(tmp, overrides=None):
+    """Write a stub curl returning fixed HTTP codes; overrides map shell patterns to codes."""
+    stub = tmp / "bin"
+    stub.mkdir(parents=True, exist_ok=True)
+    lines = [
+        "#!/bin/sh\n",
+        "out=\"\"; url=\"\"\n",
+        "while [ $# -gt 0 ]; do\n",
+        "  case \"$1\" in\n",
+        "    -o|-A|-w|-m) if [ \"$1\" = \"-o\" ]; then out=\"$2\"; fi; shift 2;;\n",
+        "    -*) shift;;\n",
+        "    *) url=\"$1\"; shift;;\n",
+        "  esac\n",
+        "done\n",
+        "case \"$url\" in\n",
+    ]
+    for pat, code in (overrides or []):
+        lines.append(f"  {pat}) code={code};;\n")
+    lines += [
+        "  *emarketstorage*|*ft.com*|*fisco*|*marketscreener*) code=403;;\n",
+        "  *dart.fss.or.kr*|*kind.krx.co.kr*) code=000;;\n",
+        "  *) code=200;;\n",
+        "esac\n",
+        "[ -n \"$out\" ] && : > \"$out\"\n",
+        "printf '%s' \"$code\"\n",
+        "exit 0\n",
+    ]
+    curl = stub / "curl"
+    curl.write_text("".join(lines), encoding="utf-8")
+    curl.chmod(curl.stat().st_mode | stat.S_IXUSR | stat.S_IXGRP | stat.S_IXOTH)
+    return stub
+
+
+def proof_12():
+    """Allowlist honesty: expected codes, 429 apart, multiset, freshness, still cited."""
+    out = []
+    dst, tmp = copy_repo()
+    for i, bad in enumerate(("404", "410", "500", "429")):
+        stub = write_stub_curl(tmp / f"stub{i}", [("*ft.com*", bad)])
+        env = {"PATH": f"{stub}:{os.environ.get('PATH', '')}"}
+        code, text = run([sys.executable, "scripts/check_links.py"], dst, env=env, timeout=120)
+        label = f"listed bot_blocked URL returns HTTP {bad}"
+        out.append(record(label, f"check_links.py with stub curl returning {bad} for listed ft.com URL", code, text, "listed bot_blocked URL returned"))
+
+    stub = write_stub_curl(tmp / "stub_tol", [("*20251218800677*", "500")])
+    env = {"PATH": f"{stub}:{os.environ.get('PATH', '')}"}
+    code, text = run([sys.executable, "scripts/check_links.py"], dst, env=env, timeout=120)
+    out.append(record("listed tolerated URL returns HTTP 500", "check_links.py with stub curl returning 500 for listed DART URL", code, text, "listed tolerated URL returned an unexpected HTTP code"))
+
+    dst2, _td2 = copy_repo()
+    ap = dst2 / "data" / "link_allowlist.json"
+    allow = load_json(ap)
+    allow["bot_blocked"]["links"][0]["last_hand_checked"] = "2025-01-01"
+    save_json(ap, allow)
+    code, text = run([sys.executable, "scripts/check_links.py"], dst2, timeout=30)
+    out.append(record("stale last_hand_checked date", "check_links.py with last_hand_checked 2025-01-01", code, text, "freshness limit"))
+
+    dst3, _td3 = copy_repo()
+    comp_path = dst3 / "data" / "companies.json"
+    comp = load_json(comp_path)
+    for c in comp["companies"]:
+        if c["id"] == "nihon-yamamura-glass":
+            c["free_float"]["source"] = "https://example.invalid/no-longer-cited"
+            break
+    save_json(comp_path, comp)
+    code, text = run([sys.executable, "scripts/check_links.py"], dst3, timeout=30)
+    out.append(record("listed URL no longer cited by data", "check_links.py with ft.com URL removed from companies.json", code, text, "not cited by any record"))
+
+    dst4, _td4 = copy_repo()
+    ap = dst4 / "data" / "link_allowlist.json"
+    allow = load_json(ap)
+    allow["bot_blocked"]["links"][0]["expected_codes"] = ["404"]
+    save_json(ap, allow)
+    code, text = run([sys.executable, "scripts/check_links.py"], dst4, timeout=30)
+    out.append(record("bot_blocked expected_codes allows 404", "check_links.py with bot_blocked expected_codes [404]", code, text, "expected_codes"))
+
+    dst5, _td5 = copy_repo()
+    py = (
+        "import sys\n"
+        "sys.path.insert(0, 'scripts')\n"
+        "import check_links\n"
+        "allow, errs = check_links.load_allowlist()\n"
+        "blocked = [e['url'] for e in allow['bot_blocked']['links']]\n"
+        "urls = blocked[:-1] + ['https://example.invalid/swapped-blocked.pdf']\n"
+        "items = [{'label': 'blocked test', 'url': u, 'row': None} for u in urls]\n"
+        "fetched = [('403', b'') for _ in urls]\n"
+        "report = check_links.evaluate(items, fetched, allow)\n"
+        "mismatch = [m for m in report['allow_fails'] if 'bot_blocked URL multiset' in m]\n"
+        "for m in report['allow_fails']:\n"
+        "    print('  ALLOWLIST FAIL [allowlist]: ' + m)\n"
+        "print('multiset mismatch found:', bool(mismatch))\n"
+        "raise SystemExit(1 if mismatch else 0)\n"
+    )
+    code, text = run_py(dst5, py, timeout=30)
+    out.append(record("bot_blocked URL multiset differs with same count", "check_links.evaluate with 5 blocked URLs where one listed URL is swapped", code, text, "bot_blocked URL multiset"))
+    return out
+
+
 PROOFS = {
     1: (proof_1_browser, proof_1_static),
     2: (proof_2, None),
@@ -537,6 +642,7 @@ PROOFS = {
     9: (proof_9, None),
     10: (proof_10, None),
     11: (proof_11, None),
+    12: (proof_12, None),
 }
 
 

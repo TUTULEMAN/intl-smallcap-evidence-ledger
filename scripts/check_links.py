@@ -4,10 +4,10 @@
 For each unique cited URL in data/evidence.json (row source and extra sources),
 data/companies.json and data/assets.geo.json:
   * fetch it once with a browser-like user agent and require HTTP 200;
-  * a 403/429 response is treated as a blocked link only when the exact URL is
-    listed in data/link_allowlist.json under bot_blocked with host, records,
-    reason and a hand-checked date. Any other URL that fails is a failure, even
-    on a listed host;
+  * a response is allowed on a listed link only when its HTTP code is in that
+    entry's expected_codes: bot_blocked entries allow only 403; 429 rate limits
+    are treated apart from a 403 bot block and always fail; 404, 410 and 500
+    always fail. An unlisted URL that fails is a failure, even on a listed host;
   * check that the linked document matches the row: the document date must be within
     7 days of the row date (or the extra source date) where a date is readable from
     the URL file name, PDF metadata, or an HTML page;
@@ -15,10 +15,13 @@ data/companies.json and data/assets.geo.json:
   * for URL file names, a date in the file name must match the row date.
 
 The allowlist has one entry per exact URL. Each entry names every record that
-cites the URL in records. expected_count counts URLs, not citations. A listed
-URL with no valid hand-checked date fails, a duplicate URL entry fails, a
-records list that differs from the actual citing records fails, and a count that
-differs from the listed URLs fails.
+cites the URL in records and the HTTP codes allowed for it in expected_codes.
+expected_count counts URLs, not citations. A listed URL with no valid
+hand-checked date, or one older than the 30 day freshness limit, fails. A
+listed URL that is no longer cited by data fails. A duplicate URL entry fails,
+a records list that differs from the actual citing records fails, a count that
+differs from the listed URLs fails, and the observed bot_blocked URL multiset
+must equal the listed bot_blocked URLs.
 
 Run:  python3 scripts/check_links.py
 Exit code 0 = every non-allowlisted URL returned HTTP 200, no document mismatch,
@@ -31,6 +34,7 @@ import re
 import subprocess
 import sys
 import tempfile
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import urlparse
@@ -41,6 +45,18 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 STOP = {"press", "release", "company", "group", "update", "about", "their", "which", "share", "shares", "financial", "annual", "general", "meeting", "from", "with", "this", "that", "report"}
 DATE_TOLERANCE_DAYS = 7
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+MAX_HAND_CHECK_AGE_DAYS = 30
+FORBIDDEN_CODES = {"404", "410", "500"}
+
+
+def expected_codes(entry):
+    """Return the allowlisted HTTP codes for one entry."""
+    if not isinstance(entry, dict):
+        return []
+    codes = entry.get("expected_codes")
+    if not isinstance(codes, list):
+        return []
+    return [str(c).strip() for c in codes if isinstance(c, str) and c.strip()]
 
 
 def load_allowlist(path=None):
@@ -85,6 +101,8 @@ def load_allowlist(path=None):
                 errors.append(f"{where}.url: expected=\"one entry per exact URL\" actual=\"duplicate URL {url} (first listed at {seen_urls[url]})\"")
             else:
                 seen_urls[url] = where
+            if url not in citations:
+                errors.append(f"{where}.url: expected=\"a URL still cited by data/evidence.json, data/companies.json or data/assets.geo.json\" actual=\"not cited by any record: {url}\"")
             host = entry.get("host")
             actual_host = urlparse(url).netloc
             if not isinstance(host, str) or not host:
@@ -94,6 +112,22 @@ def load_allowlist(path=None):
             reason = entry.get("reason")
             if not isinstance(reason, str) or len(reason.strip()) < 8:
                 errors.append(f"{where}.reason: expected=\"a reason string of at least 8 chars\" actual={reason!r}")
+            codes = entry.get("expected_codes")
+            code_ok = isinstance(codes, list) and codes and all(isinstance(c, str) and re.fullmatch(r"\d{3}", c) for c in codes)
+            if not code_ok:
+                errors.append(f"{where}.expected_codes: expected=\"a nonempty list of three-digit HTTP code strings\" actual={codes!r}")
+            else:
+                if len(set(codes)) != len(codes):
+                    errors.append(f"{where}.expected_codes: expected=\"one entry per allowed HTTP code\" actual={codes!r}")
+                if group == "bot_blocked" and codes != ["403"]:
+                    errors.append(f"{where}.expected_codes: expected=\"bot_blocked allows only ['403'] (429 is a rate limit, not a 403 bot block)\" actual={codes!r}")
+                if group == "tolerated_failures":
+                    forbidden = sorted(set(codes) & (FORBIDDEN_CODES | {"429"}))
+                    if forbidden:
+                        errors.append(f"{where}.expected_codes: expected=\"no 404, 410, 500 or 429 code listed\" actual={forbidden!r}")
+                    other = sorted(set(codes) - {"000", "403"})
+                    if other:
+                        errors.append(f"{where}.expected_codes: expected=\"only timeout 000 or bot block 403 for tolerated failures\" actual={other!r}")
             records = entry.get("records")
             actual_records = sorted(citations.get(url, []))
             if not isinstance(records, list) or not records or not all(isinstance(x, str) and x for x in records):
@@ -112,6 +146,13 @@ def load_allowlist(path=None):
                     d = datetime.date.fromisoformat(checked)
                     if d > today:
                         errors.append(f"{where}.last_hand_checked: expected=\"date not in the future\" actual={checked!r}")
+                    else:
+                        age = (today - d).days
+                        if age > MAX_HAND_CHECK_AGE_DAYS:
+                            errors.append(
+                                f"{where}.last_hand_checked: expected=\"hand check within {MAX_HAND_CHECK_AGE_DAYS} days of {today.isoformat()} (freshness limit)\" "
+                                f"actual=\"{checked} ({age} days old)\""
+                            )
                 except ValueError:
                     errors.append(f"{where}.last_hand_checked: expected=\"a valid YYYY-MM-DD date\" actual={checked!r}")
     return data, errors
@@ -268,11 +309,16 @@ def doc_issues(item, data):
 def evaluate(items, fetched, allow):
     """Classify fetched link results and return a structured report."""
     blocked_list = (allow.get("bot_blocked") or {}).get("links") or []
-    listed_blocked = {e["url"] for e in blocked_list if isinstance(e, dict) and e.get("url")}
+    tolerated_list = (allow.get("tolerated_failures") or {}).get("links") or []
     blocked_meta = {e["url"]: e for e in blocked_list if isinstance(e, dict) and e.get("url")}
+    tolerated_meta = {e["url"]: e for e in tolerated_list if isinstance(e, dict) and e.get("url")}
     fails, blocked, good, docfails, infos = [], [], [], [], []
+    allow_fails = []
+    failed_expected = {}
     for item, (code, data) in zip(items, fetched):
         label, u = item["label"], item["url"]
+        b_entry = blocked_meta.get(u)
+        t_entry = tolerated_meta.get(u)
         if code == "200":
             good.append((label, u))
             if item.get("row") is not None:
@@ -281,7 +327,7 @@ def evaluate(items, fetched, allow):
                         infos.append((label, u, msg))
                     else:
                         docfails.append((label, u, msg))
-        elif code in ("403", "429") and u in listed_blocked:
+        elif b_entry is not None and code in expected_codes(b_entry):
             blocked.append((label, u, code))
             # still run the URL file name check on blocked links
             for msg in doc_issues(item, b""):
@@ -289,13 +335,50 @@ def evaluate(items, fetched, allow):
                     docfails.append((label, u, msg))
         else:
             fails.append((label, u, code))
-    allow_fails = []
-    expected_blocked = (allow.get("bot_blocked") or {}).get("expected_count")
-    if isinstance(expected_blocked, int) and len(blocked) != expected_blocked:
+            if b_entry is not None:
+                allowed = expected_codes(b_entry)
+                failed_expected[(label, u, code)] = allowed
+                if code == "429":
+                    allow_fails.append(
+                        f"listed bot_blocked URL returned HTTP 429 rate limit, not a 403 bot block: url={u} expected_codes={allowed} actual=\"429\""
+                    )
+                else:
+                    allow_fails.append(
+                        f"listed bot_blocked URL returned an unexpected HTTP code: url={u} expected_codes={allowed} actual=\"{code}\""
+                    )
+            elif t_entry is not None:
+                allowed = expected_codes(t_entry)
+                failed_expected[(label, u, code)] = allowed
+                if code not in allowed:
+                    if code == "429":
+                        allow_fails.append(
+                            f"listed tolerated URL returned HTTP 429 rate limit, not an expected code: url={u} expected_codes={allowed} actual=\"429\""
+                        )
+                    else:
+                        allow_fails.append(
+                            f"listed tolerated URL returned an unexpected HTTP code: url={u} expected_codes={allowed} actual=\"{code}\""
+                        )
+    listed_blocked_urls = [e["url"] for e in blocked_list if isinstance(e, dict) and e.get("url")]
+    observed_blocked = Counter(u for _, u, _ in blocked)
+    expected_blocked = Counter(listed_blocked_urls)
+    expected_count = (allow.get("bot_blocked") or {}).get("expected_count")
+    if isinstance(expected_count, int) and len(listed_blocked_urls) != expected_count:
         allow_fails.append(
-            f"bot_blocked count mismatch: expected=\"expected_count {expected_blocked} matching unique blocked URLs\" actual=\"observed {len(blocked)} unique blocked URL(s)\""
+            f"bot_blocked expected_count mismatch: expected=\"expected_count {expected_count} matching listed URLs\" actual=\"listed {len(listed_blocked_urls)} URL(s)\""
         )
-    tolerated_list = (allow.get("tolerated_failures") or {}).get("links") or []
+    if observed_blocked != expected_blocked:
+        extra = sorted((observed_blocked - expected_blocked).elements())
+        missing = sorted((expected_blocked - observed_blocked).elements())
+        detail = []
+        if extra:
+            detail.append("blocked URL(s) not in expected multiset: " + ", ".join(extra))
+        if missing:
+            detail.append("listed bot_blocked URL(s) not observed blocked: " + ", ".join(missing))
+        allow_fails.append(
+            "bot_blocked URL multiset differs from allowlist: expected=" + str(sorted(expected_blocked.elements()))
+            + " actual=" + str(sorted(observed_blocked.elements()))
+            + " (" + ("; ".join(detail) or "multiset differs") + ")"
+        )
     listed_tolerated = sorted({e["url"] for e in tolerated_list if isinstance(e, dict) and e.get("url")})
     expected_tolerated = (allow.get("tolerated_failures") or {}).get("expected_count")
     observed_tolerated = sorted({u for _, u, _ in fails})
@@ -317,6 +400,7 @@ def evaluate(items, fetched, allow):
     return {
         "good": good, "blocked": blocked, "fails": fails, "docfails": docfails,
         "infos": infos, "allow_fails": allow_fails, "blocked_meta": blocked_meta,
+        "failed_expected": failed_expected,
     }
 
 
@@ -325,21 +409,28 @@ def print_report(report):
         meta = report["blocked_meta"].get(u) or {}
         print(f"  BLOCKED (listed in data/link_allowlist.json; hand-checked {meta.get('last_hand_checked', 'missing')}): {label} -> {u} [{code}]")
     for label, u, fail_code in report["fails"]:
-        print(f"  FAIL: {label} -> {u} [{fail_code}] expected=\"HTTP 200 or an allowlisted blocked URL\" actual=\"HTTP {fail_code} for an unlisted URL\"")
+        exp = (report.get("failed_expected") or {}).get((label, u, fail_code))
+        if fail_code == "429":
+            actual = "HTTP 429 rate limited, not a 403 bot block"
+        elif exp:
+            actual = f"HTTP {fail_code} for a listed URL with expected_codes={exp}"
+        else:
+            actual = f"HTTP {fail_code} for an unlisted URL"
+        print(f"  FAIL: {label} -> {u} [{fail_code}] expected=\"HTTP 200 or an allowlisted expected code\" actual=\"{actual}\"")
     for label, u, msg in report["docfails"]:
         print(f"  DOC MISMATCH: {label} -> {u} [{msg}]")
     for label, u, msg in report["infos"]:
         print(f"  info: {label} -> {msg}")
     for msg in report["allow_fails"]:
-        print(f"  ALLOWLIST FAIL: {msg}")
+        print(f"  ALLOWLIST FAIL [allowlist]: {msg}")
 
 
 def main():
     allow, allow_errors = load_allowlist()
     if allow_errors:
         for msg in allow_errors:
-            print(f"  ALLOWLIST FAIL: {msg}")
-        print(f"check_links.py: FAIL ({len(allow_errors)} allowlist problem(s))")
+            print(f"  ALLOWLIST FAIL [allowlist]: {msg}")
+        print(f"check_links.py: FAIL ({len(allow_errors)} allowlist problem(s); no links fetched)")
         return 1
     items = urls()
     # Fetch concurrently; keep the original order for output and decisions.
@@ -371,7 +462,7 @@ def self_test():
     fetched = [("000", b""), ("200", b"")]
     allow = {
         "bot_blocked": {"expected_count": 0, "links": []},
-        "tolerated_failures": {"expected_count": 1, "links": [{"url": "https://example.invalid/timeout"}]},
+        "tolerated_failures": {"expected_count": 1, "links": [{"url": "https://example.invalid/timeout", "expected_codes": ["000"]}]},
     }
     report = evaluate(items, fetched, allow)
     if len(report["fails"]) != 1 or report["fails"][0][2] != "000":
