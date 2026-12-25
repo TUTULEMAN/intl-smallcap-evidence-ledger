@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24T20:31:15Z",
+  "as_of": "2026-12-25T11:51:26Z",
   "method": "Geocode the published address (Nominatim) where coordinates are not already verified, then query Earth Search STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last 90 days. Records availability only. No change detection was run and no physical change is claimed.",
   "assets": {
     "nittetsu-torigatayama": {
@@ -17,15 +17,15 @@
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-25",
-        "window_end": "2026-12-24",
-        "scenes_in_window": 23,
+        "window_start": "2026-09-26",
+        "window_end": "2026-12-25",
+        "scenes_in_window": 24,
         "scenes_under_30pct_cloud": 8,
         "latest_scene": {
-          "id": "S2A_53SPA_20261222_0_L2A",
-          "datetime": "2026-12-22T01:47:11.325000Z",
-          "cloud_cover": 43.006572,
-          "platform": "sentinel-2a"
+          "id": "S2B_53SPA_20261225_0_L2A",
+          "datetime": "2026-12-25T01:47:14.466000Z",
+          "cloud_cover": 99.056739,
+          "platform": "sentinel-2b"
         },
         "lowest_cloud_scene": {
           "id": "S2C_53SPA_20261011_0_L2A",
@@ -48,8 +48,8 @@
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-25",
-        "window_end": "2026-12-24",
+        "window_start": "2026-09-26",
+        "window_end": "2026-12-25",
         "scenes_in_window": 23,
         "scenes_under_30pct_cloud": 5,
         "latest_scene": {
@@ -73,9 +73,9 @@
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-25",
-        "window_end": "2026-12-24",
-        "scenes_in_window": 46,
+        "window_start": "2026-09-26",
+        "window_end": "2026-12-25",
+        "scenes_in_window": 45,
         "scenes_under_30pct_cloud": 19,
         "latest_scene": {
           "id": "S2C_54SVF_20261224_0_L2A",
@@ -98,9 +98,9 @@
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-25",
-        "window_end": "2026-12-24",
-        "scenes_in_window": 92,
+        "window_start": "2026-09-26",
+        "window_end": "2026-12-25",
+        "scenes_in_window": 88,
         "scenes_under_30pct_cloud": 49,
         "latest_scene": {
           "id": "S2B_52SDF_20261224_0_L2A",
@@ -119,19 +119,19 @@
     "taekwang-ulsan": {
       "status": "checked",
       "geocoded": {
-        "lat": 35.515582,
-        "lon": 129.3404634,
+        "lat": 35.5182595,
+        "lon": 129.342359,
         "matched": "산업로, 야음동, 야음장생포동, 남구, 울산광역시, 44766, 대한민국",
         "source": "OpenStreetMap Nominatim (ODbL)"
       },
-      "lat": 35.515582,
-      "lon": 129.3404634,
+      "lat": 35.5182595,
+      "lon": 129.342359,
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-25",
-        "window_end": "2026-12-24",
-        "scenes_in_window": 23,
+        "window_start": "2026-09-26",
+        "window_end": "2026-12-25",
+        "scenes_in_window": 22,
         "scenes_under_30pct_cloud": 14,
         "latest_scene": {
           "id": "S2B_52SEE_20261224_0_L2A",
@@ -160,9 +160,9 @@
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-25",
-        "window_end": "2026-12-24",
-        "scenes_in_window": 23,
+        "window_start": "2026-09-26",
+        "window_end": "2026-12-25",
+        "scenes_in_window": 22,
         "scenes_under_30pct_cloud": 7,
         "latest_scene": {
           "id": "S2C_52SBF_20261222_0_L2A",
@@ -185,10 +185,10 @@
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-25",
-        "window_end": "2026-12-24",
-        "scenes_in_window": 54,
-        "scenes_under_30pct_cloud": 10,
+        "window_start": "2026-09-26",
+        "window_end": "2026-12-25",
+        "scenes_in_window": 53,
+        "scenes_under_30pct_cloud": 9,
         "latest_scene": {
           "id": "S2B_32UNC_20261224_0_L2A",
           "datetime": "2026-12-24T10:36:32.011000Z",
@@ -196,10 +196,10 @@
           "platform": "sentinel-2b"
         },
         "lowest_cloud_scene": {
-          "id": "S2B_32UNC_20260925_0_L2A",
-          "datetime": "2026-09-25T10:36:29.573000Z",
-          "cloud_cover": 0.010017,
-          "platform": "sentinel-2b"
+          "id": "S2C_32UNC_20261007_0_L2A",
+          "datetime": "2026-10-07T10:26:34.088000Z",
+          "cloud_cover": 1.233072,
+          "platform": "sentinel-2c"
         }
       }
     },
@@ -216,8 +216,8 @@
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-25",
-        "window_end": "2026-12-24",
+        "window_start": "2026-09-26",
+        "window_end": "2026-12-25",
         "scenes_in_window": 52,
         "scenes_under_30pct_cloud": 9,
         "latest_scene": {
@@ -237,20 +237,20 @@
     "heidelberg-wiesloch": {
       "status": "checked",
       "geocoded": {
-        "lat": 49.2920226,
-        "lon": 8.6602803,
-        "matched": "Gutenbergring, Wiesloch, Frauenweiler, Walldorf, VVG der Stadt Wiesloch, Rhein-Neckar-Kreis, Baden-Württemberg, 69168, Deutschland",
+        "lat": 49.2896418,
+        "lon": 8.658901,
+        "matched": "Gutenbergring, Wiesloch, Frauenweiler, Wiesloch, VVG der Stadt Wiesloch, Rhein-Neckar-Kreis, Baden-Württemberg, 69168, Deutschland",
         "source": "OpenStreetMap Nominatim (ODbL)"
       },
-      "lat": 49.2920226,
-      "lon": 8.6602803,
+      "lat": 49.2896418,
+      "lon": 8.658901,
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-25",
-        "window_end": "2026-12-24",
-        "scenes_in_window": 51,
-        "scenes_under_30pct_cloud": 14,
+        "window_start": "2026-09-26",
+        "window_end": "2026-12-25",
+        "scenes_in_window": 50,
+        "scenes_under_30pct_cloud": 13,
         "latest_scene": {
           "id": "S2B_32UMV_20261224_0_L2A",
           "datetime": "2026-12-24T10:37:19.215000Z",
@@ -278,8 +278,8 @@
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-25",
-        "window_end": "2026-12-24",
+        "window_start": "2026-09-26",
+        "window_end": "2026-12-25",
         "scenes_in_window": 100,
         "scenes_under_30pct_cloud": 22,
         "latest_scene": {
@@ -303,8 +303,8 @@
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-25",
-        "window_end": "2026-12-24",
+        "window_start": "2026-09-26",
+        "window_end": "2026-12-25",
         "scenes_in_window": 100,
         "scenes_under_30pct_cloud": 12,
         "latest_scene": {
@@ -338,8 +338,8 @@
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-25",
-        "window_end": "2026-12-24",
+        "window_start": "2026-09-26",
+        "window_end": "2026-12-25",
         "scenes_in_window": 100,
         "scenes_under_30pct_cloud": 37,
         "latest_scene": {
