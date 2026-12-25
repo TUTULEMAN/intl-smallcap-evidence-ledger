@@ -434,9 +434,9 @@ function resolveMarker(entry, actualText) {
   // A render expression must read at least one data-backed name. A literal or
   // non-data expression (for example __fig((5), "5", ...)) is a hard-coded number.
   (function () {
-    const stripped = expr.replace(/"(?:\\\\.|[^"\\\\])*"|'(?:\\\\.|[^'\\\\])*'|`(?:\\\\.|[^`\\\\])*`/g, " ");
+    const stripped = expr.replace(/"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|`(?:\\.|[^`\\])*`/g, " ");
     const ids = [];
-    const rx = /(^|[^.\\w$])([A-Za-z_$][\\w$]*)/g;
+    const rx = /(^|[^.\w$])([A-Za-z_$][\w$]*)/g;
     let m;
     while ((m = rx.exec(stripped))) ids.push(m[2]);
     const allowed = new Set(Object.keys(raw).concat(["D", "company", "asset", "check"]));
