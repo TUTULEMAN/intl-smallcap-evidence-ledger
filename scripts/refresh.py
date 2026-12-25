@@ -127,6 +127,12 @@ def fetch_checks():
     return True
 
 
+def write_text_atomic(path, text, newline=None):
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_text(text, encoding="utf-8", newline=newline)
+    os.replace(tmp, path)
+
+
 def rebuild_derived():
     print("refresh.py: 2/4 rebuild derived data", flush=True)
     checks = json.loads((ROOT / "data" / "physical_checks.json").read_text(encoding="utf-8"))
@@ -137,7 +143,7 @@ def rebuild_derived():
     old = site.get("as_of")
     if old != new_date:
         site["as_of"] = new_date
-        site_path.write_text(json.dumps(site, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        write_text_atomic(site_path, json.dumps(site, indent=2, ensure_ascii=False) + "\n", newline="\n")
         print(f"data/site.json: as_of {old} -> {new_date} (derived from physical_checks as_of)")
     else:
         print(f"data/site.json: as_of unchanged ({new_date})")
@@ -302,8 +308,7 @@ def apply_doc_updates(mismatches):
             content = content[:e["start"]] + e["new"] + content[e["end"]:]
             changed += 1
         raw_lines[idx] = content + ending
-    with open(DOC, "w", encoding="utf-8", newline="") as f:
-        f.write("".join(raw_lines))
+    write_text_atomic(DOC, "".join(raw_lines), newline="")
     for m in sorted(mismatches, key=lambda x: (x["line_no"], x["start"])):
         print(f"  UPDATE docs/WALKTHROUGH.md line {m['line_no']}: {docnums.mismatch_label(m)}: {m['old']} -> {m['new']}")
     print(f"docs/WALKTHROUGH.md: rewrote {changed} figure(s) on {len(by_line)} line(s); all other text untouched")
@@ -316,12 +321,7 @@ def pass_line(as_of, results):
     return f"refresh.py: PASS (doc figures match fresh data, as_of {as_of}{extra})"
 
 
-def main():
-    ap = argparse.ArgumentParser(description="Refresh Smallcap Codex data and checks.")
-    ap.add_argument("--update-doc", action="store_true", help="rewrite only changed figures in docs/WALKTHROUGH.md, then run checks")
-    args = ap.parse_args()
-    os.chdir(ROOT)
-
+def run_refresh(args):
     if not fetch_checks():
         return 1
     as_of = rebuild_derived()
@@ -370,6 +370,53 @@ def main():
         return 1
     print(pass_line(as_of, results))
     return 0
+
+
+def snapshot_committed_files():
+    files = sorted((ROOT / "data").glob("*.json")) + [DOC]
+    return {p: (p.read_bytes() if p.is_file() else None) for p in files}
+
+
+def restore_committed_files(snap):
+    restored = []
+    for p, data in snap.items():
+        if data is None:
+            if p.exists():
+                p.unlink()
+                restored.append(str(p.relative_to(ROOT)))
+            continue
+        if not p.is_file() or p.read_bytes() != data:
+            tmp = p.with_name(p.name + ".rollback.tmp")
+            tmp.write_bytes(data)
+            os.replace(tmp, p)
+            restored.append(str(p.relative_to(ROOT)))
+    return restored
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Refresh Smallcap Codex data and checks.")
+    ap.add_argument("--update-doc", action="store_true", help="rewrite only changed figures in docs/WALKTHROUGH.md, then run checks")
+    args = ap.parse_args()
+    os.chdir(ROOT)
+    snap = snapshot_committed_files()
+    try:
+        code = run_refresh(args)
+    except BaseException as e:  # noqa: BLE001
+        restored = restore_committed_files(snap)
+        if restored:
+            print(f"refresh.py: restored committed files after failed run: {', '.join(restored)}")
+        if isinstance(e, subprocess.TimeoutExpired):
+            print(f"refresh.py: FAIL (command timed out: {e.cmd})")
+            return 1
+        if isinstance(e, Exception):
+            print(f"refresh.py: FAIL ({e})")
+            return 1
+        raise
+    if code != 0:
+        restored = restore_committed_files(snap)
+        if restored:
+            print(f"refresh.py: restored committed files after failed run: {', '.join(restored)}")
+    return code
 
 
 if __name__ == "__main__":

@@ -13,6 +13,7 @@ For each registered asset in data/assets.geo.json:
 Output: data/physical_checks.json (as-of timestamp written into the file).
 """
 import json
+import os
 import sys
 import time
 import urllib.parse
@@ -203,17 +204,19 @@ def main():
         s = rec.get("stac") or {}
         print(f"{aid}: {rec['status']} scenes={s.get('scenes_in_window')} clear={s.get('scenes_under_30pct_cloud')} capped={s.get('count_capped')} pages={s.get('pages_fetched')} latest={(s.get('latest_scene') or {}).get('datetime')}")
         time.sleep(0.3)
+    if fatal_ambiguous:
+        for msg in fatal_ambiguous:
+            print(f"FAIL: ambiguous STAC page (expected next link or count_capped=true): {msg}")
+        print(f"fetch_physical_checks.py: FAIL ({len(fatal_ambiguous)} ambiguous full STAC page(s); output not written; existing file unchanged)")
+        return 1
     if isinstance(existing, dict) and {k: v for k, v in existing.items() if k != "as_of"} == {k: v for k, v in out.items() if k != "as_of"}:
         out["as_of"] = existing.get("as_of", out["as_of"])
         print(f"Unchanged {OUT} (kept as_of {out['as_of']}; no-op refresh keeps data/provenance.json stable)")
     else:
-        OUT.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        tmp = OUT.with_name(OUT.name + ".tmp")
+        tmp.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+        os.replace(tmp, OUT)
         print(f"Wrote {OUT} (as_of {out['as_of']})")
-    if fatal_ambiguous:
-        for msg in fatal_ambiguous:
-            print(f"FAIL: ambiguous STAC page (expected next link or count_capped=true): {msg}")
-        print(f"fetch_physical_checks.py: FAIL ({len(fatal_ambiguous)} ambiguous full STAC page(s); output written for inspection)")
-        return 1
     return 0
 
 

@@ -24,6 +24,7 @@ This check fails when:
   * a stamp's fetched date differs from the fetched date recorded in
     data/provenance.json, which is kept separate from the build time in
     data/provenance_build.json,
+  * data/provenance.json has no figures object, or figures is empty,
   * data/provenance.json does not contain the matching record for a rendered figure.
 
 Run:  python3 scripts/check_provenance.py
@@ -263,7 +264,7 @@ def validate_derived(prov, docs):
     return out, failures
 
 
-def run_runner():
+def run_runner(bootstrap=None):
     if not clf.RUNNER_JS_PATH.is_file() or not clf.EXTRACT_JS_PATH.is_file():
         raise RuntimeError("missing runner files scripts/live_figures_runner.js or scripts/live_figures_extract.js")
     pw, acorn = clf.ensure_modules()
@@ -274,6 +275,10 @@ def run_runner():
     with tempfile.TemporaryDirectory(prefix="smallcap-codex-provenance-") as tmp:
         runner = Path(tmp) / "live_runner.js"
         runner.write_text(clf.RUNNER_JS_PATH.read_text(encoding="utf-8"), encoding="utf-8")
+        if bootstrap is not None:
+            boot = Path(tmp) / "provenance_bootstrap.json"
+            boot.write_text(json.dumps(bootstrap, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+            env["LIVE_PROVENANCE_BOOTSTRAP"] = str(boot)
         try:
             r = subprocess.run(
                 ["node", str(runner), str(clf.ROOT)],
@@ -407,10 +412,24 @@ def validate(prov, runner_data):
     failures.extend(derived_failures)
     counts["derived"] = len(prov.get("derived") or {}) if isinstance(prov.get("derived"), dict) else 0
 
-    figures = prov.get("figures")
-    if not isinstance(figures, dict):
-        fail("schema", "data/provenance.json has no figures object")
+    figures = prov.get("figures", MISSING)
+    if figures is MISSING:
+        fail(
+            "missing figures",
+            'file="data/provenance.json" field="figures" expected="a non-empty object of figure records" actual="missing"',
+        )
         figures = {}
+    elif not isinstance(figures, dict):
+        fail(
+            "schema",
+            f'file="data/provenance.json" field="figures" expected="a non-empty object of figure records" actual="{q(type(figures).__name__)}"',
+        )
+        figures = {}
+    elif not figures:
+        fail(
+            "empty figures",
+            'file="data/provenance.json" field="figures" expected="a non-empty object of figure records" actual="empty object (0 records)"',
+        )
     counts["records"] = len(figures)
     for fid, rec in sorted(figures.items()):
         if not isinstance(rec, dict):
@@ -572,6 +591,7 @@ def validate(prov, runner_data):
 
 def print_failures(failures, counts):
     order = [
+        "missing figures", "empty figures",
         "missing stamp", "wrong hash", "missing field", "container field", "not scalar",
         "value mismatch", "derived mismatch", "bad derived", "wrong id",
         "missing provenance record", "stamp mismatch",

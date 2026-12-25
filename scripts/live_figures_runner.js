@@ -7,6 +7,7 @@ const { chromium } = require(process.env.LIVE_PLAYWRIGHT || "playwright");
 
 const ROOT = process.argv[2];
 const OFFLINE_PATH = process.argv[3] || "";
+const PROVENANCE_BOOTSTRAP = process.env.LIVE_PROVENANCE_BOOTSTRAP || "";
 const DATA_FILES = ["data/site.json", "data/companies.json", "data/evidence.json", "data/assets.geo.json", "data/physical_checks.json"];
 const VIEWS = ["changed", "dec-Enter", "dec-Hold", "dec-Add", "dec-Trim", "dec-Exit", "ledger", "contracts", "monday", "exceptions", "physical"];
 const VIEW_NAMES = { changed: "What changed", "dec-Enter": "Decision view: Enter", "dec-Hold": "Decision view: Hold", "dec-Add": "Decision view: Add", "dec-Trim": "Decision view: Trim", "dec-Exit": "Decision view: Exit", ledger: "Evidence Ledger", contracts: "Thesis contracts", monday: "Monday pack", exceptions: "Daily exceptions", physical: "Physical Reality" };
@@ -286,6 +287,11 @@ const server = http.createServer((req, res) => {
     if (rel === "/app.js") {
       res.writeHead(200, { "Content-Type": MIME[".js"] });
       res.end(instrumented);
+      return;
+    }
+    if (rel === "/data/provenance.json" && PROVENANCE_BOOTSTRAP) {
+      res.writeHead(200, { "Content-Type": MIME[".json"] });
+      res.end(fs.readFileSync(PROVENANCE_BOOTSTRAP));
       return;
     }
     const fp = path.resolve(ROOT, "." + rel);
