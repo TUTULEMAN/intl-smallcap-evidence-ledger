@@ -35,7 +35,7 @@ Open **Monday pack**. Review date **2026-12-28**; the window runs since **2026-1
 
 ## Minute 4: Physical Reality
 
-Open **Physical Reality**. It lists **15** registered assets across **14** companies. **12** have free Sentinel-2 L2A scenes within about 650 m of a geocoded point in the last 90 days; **3** are marked "asset registered, no free image check yet". The check ran as of **2026-12-25T11:51:26Z**.
+Open **Physical Reality**. It lists **15** registered assets across **14** companies. **12** have free Sentinel-2 L2A scenes within about 650 m of a geocoded point in the last 90 days; **3** are marked "asset registered, no free image check yet". The check ran as of **2026-12-25T12:51:43Z**.
 
 Read the warning on the page: "What this is not: no footprint, yard, stockpile, ship or construction measurement was run. No claim is made that a plant is busy, idle, expanding or damaged." Each card shows the scene count, window, latest scene, clearest scene, point and check as-of. The point is not the plant polygon for every asset; each card shows the matched place name where the point was geocoded. The Onahama card uses the plant map point on the official Toho Zinc page, **36.9484 N, 140.8738 E**, and shows **45** scenes in its 90-day window.
 
