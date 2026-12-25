@@ -1,6 +1,6 @@
 # Copy corrections record
 
-Audit of the research spec against primary sources. Last checked: 2026-12-24.
+Audit of the research spec against primary sources. Last checked: 2026-12-25.
 
 Scope: this record covers the public demo site (`index.html`, `app.js`, `data/*.json`) and the repo docs.
 Check run on 2026-12-24: none of the superseded spec lines described in items 1 to 10 appeared in the
@@ -30,4 +30,4 @@ The corrected wording and sources are recorded here so any future copy uses them
 - Free float: not checked for most names; where shown it is a labelled third-party snapshot or derived from stated figures.
 - Market cap: not verified for Ponsse and Danieli; shown as "not verified".
 - Prices, portfolio weights, valuation, entry price ladders, reporting calendar: not checked, not estimated.
-- Physical Reality: archive availability check only, counted within about 650 m of a geocoded point. The point is geocoded from the published address and is not the plant polygon for every asset; each card shows the matched place name. The Onahama point uses the map on the official Toho Zinc plant page (36.9484 N, 140.8738 E); the earlier town geocode matched the Onahama expressway interchange and was replaced. No change detection was run and no physical change is claimed.
+- Physical Reality: archive availability check only, counted within about 650 m of a recorded point. The point is not the plant polygon for every asset. Point provenance is named on each card: OpenStreetMap Nominatim where a geocode is recorded, or the recorded source for Nippon Soda Takaoka (official domestic sites map link), Toho Onahama (official plant page map point), Young Poong Seokpo (public map place data), Salzgitter Flachstahl (Global Energy Monitor wiki) and Ponsse Vierema (GLEIF geocode); each card shows the matched place name where OpenStreetMap Nominatim was used. The Onahama point uses the map on the official Toho Zinc plant page (36.9484 N, 140.8738 E); the earlier town geocode matched the Onahama expressway interchange and was replaced. No change detection was run and no physical change is claimed.
