@@ -27,6 +27,11 @@ STAC = "https://earth-search.aws.element84.com/v1/search"
 NOMINATIM = "https://nominatim.openstreetmap.org/search"
 UA = "lizard-evidence-ledger-research-demo/1.0 (public research demo)"
 WINDOW_DAYS = 90
+STAC_PAGE_LIMIT = 100
+
+
+class AmbiguousPageError(RuntimeError):
+    """A full STAC page had no next link and was not marked capped."""
 
 
 def http_json(url, body=None):
@@ -56,11 +61,12 @@ def geocode(query):
 
 def stac_check(lat, lon, start, end):
     d = 0.006  # ~650 m half-box around the registered point
+    limit = STAC_PAGE_LIMIT
     body = {
         "collections": ["sentinel-2-l2a"],
         "bbox": [lon - d, lat - d, lon + d, lat + d],
         "datetime": f"{start}T00:00:00Z/{end}T23:59:59Z",
-        "limit": 100,
+        "limit": limit,
         "sortby": [{"field": "properties.datetime", "direction": "desc"}],
     }
     scenes = []
@@ -88,11 +94,17 @@ def stac_check(lat, lon, start, end):
             matched = int(res["numberMatched"])
         elif isinstance(res.get("context"), dict) and res["context"].get("matched") is not None:
             matched = int(res["context"]["matched"])
+        nxt = next((l.get("body") for l in res.get("links", []) if l.get("rel") == "next"), None)
+        more_expected = matched is not None and len(scenes) < matched
+        if len(feats) == limit and not nxt and not more_expected:
+            raise AmbiguousPageError(
+                f"STAC query returned exactly the page limit ({limit} features) with no next link and no cap flag; "
+                f"expected next link or count_capped=true, actual next_link=None count_capped=false (pages_fetched={pages})"
+            )
         if matched is not None and len(scenes) >= matched:
             break
         if not feats:
             break
-        nxt = next((l.get("body") for l in res.get("links", []) if l.get("rel") == "next"), None)
         if not nxt:
             break
         if pages >= 100:
@@ -134,6 +146,7 @@ def main():
         ),
         "assets": {},
     }
+    fatal_ambiguous = []
     for a in assets["assets"]:
         aid = a["id"]
         rec = {"status": None}
@@ -168,6 +181,10 @@ def main():
         try:
             rec["stac"] = stac_check(lat, lon, start, end)
             rec["status"] = "checked" if rec["stac"]["scenes_in_window"] else "no_scenes"
+        except AmbiguousPageError as e:
+            rec["status"] = "check_failed"
+            rec["error"] = str(e)
+            fatal_ambiguous.append(f"{aid}: {e}")
         except Exception as e:  # noqa: BLE001
             rec["status"] = "check_failed"
             rec["error"] = str(e)
@@ -177,6 +194,11 @@ def main():
         time.sleep(0.3)
     OUT.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Wrote {OUT} (as_of {out['as_of']})")
+    if fatal_ambiguous:
+        for msg in fatal_ambiguous:
+            print(f"FAIL: ambiguous STAC page (expected next link or count_capped=true): {msg}")
+        print(f"fetch_physical_checks.py: FAIL ({len(fatal_ambiguous)} ambiguous full STAC page(s); output written for inspection)")
+        return 1
     return 0
 
 
