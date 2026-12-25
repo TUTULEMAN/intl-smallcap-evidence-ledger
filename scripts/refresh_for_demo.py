@@ -7,7 +7,7 @@ Order in the default mode:
   1. Fetch fresh free Sentinel-2 availability checks (scripts/fetch_physical_checks.py).
   2. Rebuild the derived data the site reads (data/site.json as_of from the fresh check).
   3. Run every check: validate_data.py, check_site.py, check_doc_numbers.py,
-     check_links.py, node --check app.js, smoke_dom.js on a local server.
+     check_live_figures.py, check_links.py, node --check app.js, smoke_dom.js on a local server.
   4. Compare every figure in docs/JON_DEMO.md with the fresh data.
 
 If a doc figure no longer matches, the script prints the doc line, the old value
@@ -65,6 +65,8 @@ def run_cmd(cmd, env=None, timeout=900):
 def summary_line(out, fallback="ok"):
     for line in out.splitlines():
         s = line.strip()
+        if re.match(r"^check_live_figures\.py: (?:PASS|FAIL) \(", s):
+            return s
         if re.match(r"^(validate_data|check_site|check_doc_numbers|check_links)\.py:", s):
             return s
         if s.startswith("smoke_dom:"):
@@ -186,6 +188,7 @@ def run_all_checks(node_path):
         ("validate_data.py", [sys.executable, "scripts/validate_data.py"]),
         ("check_site.py", [sys.executable, "scripts/check_site.py"]),
         ("check_doc_numbers.py", [sys.executable, "scripts/check_doc_numbers.py"]),
+        ("check_live_figures.py", [sys.executable, "scripts/check_live_figures.py"]),
     ]:
         code, out = run_cmd(cmd, timeout=300)
         add(name, code, out)
