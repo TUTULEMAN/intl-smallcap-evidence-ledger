@@ -60,6 +60,16 @@ def main():
     except FileNotFoundError:
         err("node not found; cannot syntax-check app.js")
 
+    try:
+        r = subprocess.run([sys.executable, str(ROOT / "scripts" / "check_doc_numbers.py")], capture_output=True, text=True)
+        if r.returncode != 0:
+            detail = (r.stdout or r.stderr).strip().splitlines()
+            err("check_doc_numbers.py failed: " + (detail[0] if detail else "no output"))
+        else:
+            ok("docs/JON_DEMO.md figures match the data files")
+    except FileNotFoundError:
+        err("cannot run scripts/check_doc_numbers.py")
+
     for d in ["Enter", "Hold", "Add", "Trim", "Exit"]:
         if f'key: "{d}"' not in js:
             err(f"app.js missing decision {d}")
