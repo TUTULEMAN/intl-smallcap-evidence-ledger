@@ -1,0 +1,172 @@
+#!/usr/bin/env python3
+"""Check every data figure in docs/JON_DEMO.md against the live data files.
+
+Each fact maps a wording in the walkthrough to one or more values computed from
+data/*.json. If a value in the doc differs from the data, or the wording is gone,
+the check names the doc line, the expected value and the actual value.
+
+Run:  python3 scripts/check_doc_numbers.py
+Exit 0 = one PASS line. Exit 1 = at least one mismatch.
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DOC = ROOT / "docs" / "JON_DEMO.md"
+
+
+def load(name):
+    return json.loads((ROOT / "data" / name).read_text(encoding="utf-8"))
+
+
+def search(pattern, text, what):
+    m = re.search(pattern, text)
+    if not m:
+        raise SystemExit(f"check_doc_numbers.py: FAIL data file changed, cannot read {what}")
+    return m.group(1)
+
+
+def main():
+    if not DOC.exists():
+        print("check_doc_numbers.py: FAIL docs/JON_DEMO.md not found")
+        return 1
+    lines = DOC.read_text(encoding="utf-8").splitlines()
+
+    site = load("site.json")
+    comp = load("companies.json")["companies"]
+    ev = load("evidence.json")
+    rows = ev["rows"]
+    assets = load("assets.geo.json")["assets"]
+    checks = load("physical_checks.json")
+
+    countries = sorted({c["country"] for c in comp})
+    region_count = {r: sum(1 for c in comp if c["region"] == r) for r in ("Japan", "Korea", "Europe")}
+    new = [r for r in rows if r["date"] > ev["last_review_date"]]
+    new_cos = {r["company_id"] for r in new}
+    new_countries = sorted({c["country"] for c in comp if c["id"] in new_cos})
+    dec_names = ["Enter", "Hold", "Add", "Trim", "Exit"]
+    dec = {}
+    for key in dec_names:
+        rs = [r for r in rows if key in r["decisions"]]
+        dec[key] = (
+            len(rs),
+            len({r["company_id"] for r in rs}),
+            sum(1 for r in rs if r["date"] > ev["last_review_date"]),
+            sum(1 for r in rs if r["thesis_effect"] == "breaks"),
+        )
+    assets_cos = {a["company_id"] for a in assets}
+    status = {aid: (checks.get("assets", {}).get(aid) or {}).get("status") for aid in [a["id"] for a in assets]}
+    checked = sum(1 for s in status.values() if s == "checked")
+    unchecked = len(assets) - checked
+    onahama = next((a for a in assets if a["id"] == "toho-onahama"), None)
+    on = (checks.get("assets", {}).get("toho-onahama") or {})
+    on_scenes = ((on.get("stac") or {}).get("scenes_in_window"))
+    mc_unverified = [c["name"] for c in comp if not ((c.get("market_cap") or {}).get("value"))]
+    method = checks.get("method", "")
+    m650 = search(r"within ~(\d+) m", method, "650 m radius from physical_checks.method")
+    d90 = search(r"last (\d+) days", method, "90 day window from physical_checks.method")
+    exceptions = min(5, len(new))
+
+    data_fails = []
+    if not ("no change detection was run" in method.lower() and "no physical change is claimed" in method.lower()):
+        data_fails.append("data/physical_checks.json method: expected 'No change detection was run and no physical change is claimed', actual wording does not state it")
+    if not (len(mc_unverified) == 2 and all(n in " ".join(mc_unverified) for n in ("Ponsse", "Danieli"))):
+        data_fails.append(f"data/companies.json: expected market cap not verified for Ponsse and Danieli (2 names), actual {mc_unverified}")
+    if new_countries != ["Germany", "Japan"]:
+        data_fails.append(f"data/evidence.json: expected new rows in Germany and Japan, actual {new_countries}")
+    if onahama is None or onahama.get("lat") is None:
+        data_fails.append("data/assets.geo.json: expected toho-onahama coordinates, actual missing")
+    if on_scenes is None:
+        data_fails.append("data/physical_checks.json: expected toho-onahama scenes_in_window, actual missing")
+
+    chk = []
+
+    def add(label, pattern, expected, fields=None):
+        if isinstance(expected, (list, tuple)):
+            expected = tuple(str(x) for x in expected)
+            fields = fields or [str(i + 1) for i in range(len(expected))]
+        else:
+            expected = str(expected)
+        chk.append({"label": label, "pattern": pattern, "expected": expected, "fields": fields})
+
+    add("data as-of date", r"data as-of date is \*\*(\d{4}-\d{2}-\d{2})\*\*", site["as_of"])
+    add("last review date", r"last review date is \*\*(\d{4}-\d{2}-\d{2})\*\*", ev["last_review_date"])
+    add("next Monday pack date", r"next Monday pack date is \*\*(\d{4}-\d{2}-\d{2})\*\*", site["next_review_date"])
+    add("new evidence rows", r"\*\*(\d+)\*\* new evidence rows since the last review", len(new))
+    add("companies in starter universe", r"\*\*(\d+)\*\* companies in the starter universe", len(comp))
+    add("countries covered", r"\*\*(\d+)\*\* countries \(", len(countries))
+    add("companies by region", r"\((\d+) Japan, (\d+) Korea, (\d+) Europe\)", (region_count["Japan"], region_count["Korea"], region_count["Europe"]), ["Japan", "Korea", "Europe"])
+    add("cited rows in total", r"\*\*(\d+)\*\* cited evidence rows in total", len(rows))
+    add("assets with scenes / registered", r"\*\*(\d+)/(\d+)\*\* registered assets", (checked, len(assets)), ["with scenes", "registered"])
+    add("geocoded point radius", r"within about (\d+) m of (?:a|the) geocoded point", m650)
+    add("lookback days", r"in the last (\d+) days", d90)
+    add("physical changes claimed", r"\*\*(\d+)\*\* physical changes claimed", 0)
+    add("ranked new rows", r"Below the cards, the (\d+) new rows are ranked", len(new))
+    add("new rows touching companies", r"ranked\. They touch (\d+) companies", len(new_cos))
+    add("new rows in countries", r"in (\d+) countries, Germany and Japan", len(new_countries))
+    for key in dec_names:
+        add(
+            f"decision view {key}",
+            rf"- \*\*{key}\*\* asks: .*?The view has \*\*(\d+)\*\* rows, \*\*(\d+)\*\* companies, \*\*(\d+)\*\* new rows?, \*\*(\d+)\*\* break a thesis line",
+            dec[key],
+            ["rows", "companies", "new rows", "break rows"],
+        )
+    add("Evidence Ledger rows", r"\*\*Evidence Ledger\*\* \(\*\*(\d+)\*\* rows", len(rows))
+    add("Thesis contract cards", r"\*\*Thesis contracts\*\* has \*\*(\d+)\*\* company cards", len(comp))
+    add("Daily exception items", r"\*\*Daily exceptions\*\* shows \*\*(\d+)\*\* items today", exceptions)
+    add("Monday review date", r"Review date \*\*(\d{4}-\d{2}-\d{2})\*\*", site["next_review_date"])
+    add("Monday window start", r"window runs since \*\*(\d{4}-\d{2}-\d{2})\*\*", ev["last_review_date"])
+    add(
+        "Monday pack section 01",
+        r"Section 01 states \*\*(\d+)\*\* companies across \*\*(\d+)\*\* countries and \*\*(\d+)\*\* cited evidence rows, with \*\*(\d+)\*\* new rows touching \*\*(\d+)\*\* companies and \*\*(\d+)\*\* countries",
+        (len(comp), len(countries), len(rows), len(new), len(new_cos), len(new_countries)),
+        ["companies", "countries", "rows", "new rows", "new companies", "new countries"],
+    )
+    add("Physical Reality assets and companies", r"\*\*(\d+)\*\* registered assets across \*\*(\d+)\*\* companies", (len(assets), len(assets_cos)), ["registered assets", "companies"])
+    add("assets with scenes", r"\*\*(\d+)\*\* have free Sentinel-2 L2A scenes", checked)
+    add("assets without image check", r'\*\*(\d+)\*\* are marked "asset registered, no free image check yet"', unchecked)
+    add("physical check as-of", r"check ran as of \*\*(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z)\*\*", checks["as_of"])
+    if onahama is not None and onahama.get("lat") is not None:
+        add("Onahama point", r"\*\*(\d+\.\d{4}) N, (\d+\.\d{4}) E\*\*", (f"{onahama['lat']:.4f}", f"{onahama['lon']:.4f}"), ["lat", "lon"])
+    if on_scenes is not None:
+        add("Onahama scenes", r"shows \*\*(\d+)\*\* scenes in its 90-day window", on_scenes)
+    add("market cap not verified", r"\*\*(\d+)\*\* names \(Ponsse and Danieli\) show market cap not verified", len(mc_unverified))
+
+    fails = list(data_fails)
+    matched = 0
+    for c in chk:
+        hits = []
+        for no, line in enumerate(lines, 1):
+            for m in re.finditer(c["pattern"], line):
+                hits.append((no, m))
+        if not hits:
+            exp = "/".join(c["expected"]) if isinstance(c["expected"], tuple) else c["expected"]
+            fails.append(f"docs/JON_DEMO.md: {c['label']}: expected {exp}, actual not found on any line")
+            continue
+        for no, m in hits:
+            groups = m.groups()
+            exp = c["expected"]
+            if isinstance(exp, tuple):
+                for name, e, a in zip(c["fields"], exp, groups):
+                    matched += 1
+                    if a != e:
+                        fails.append(f"docs/JON_DEMO.md line {no}: {c['label']} ({name}): expected {e}, actual {a}")
+            else:
+                matched += 1
+                a = groups[0]
+                if a != exp:
+                    fails.append(f"docs/JON_DEMO.md line {no}: {c['label']}: expected {exp}, actual {a}")
+
+    if fails:
+        for f in fails:
+            print("FAIL:", f)
+        print(f"check_doc_numbers.py: FAIL ({len(fails)} mismatches, {len(chk)} facts checked)")
+        return 1
+    print(f"check_doc_numbers.py: PASS ({len(chk)} facts, {matched} values matched live data)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
