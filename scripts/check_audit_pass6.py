@@ -728,6 +728,73 @@ def proof_14():
     return out
 
 
+def proof_15_browser():
+    """Minus sign kept in token list; word-only stamped strings bound by rendered text."""
+    out = []
+
+    dst, _td = copy_repo()
+    mutate(
+        dst / "app.js",
+        'style="white-space:normal;min-width:220px;max-width:330px">${esc(r.magnitude_text)}</td>',
+        'style="white-space:normal;min-width:220px;max-width:330px">${esc(r.magnitude_text.replace("-22.0%", "22.0%"))}</td>',
+        count=1,
+    )
+    for script in ("scripts/check_provenance.py", "scripts/check_live_figures.py"):
+        code, text = run([sys.executable, script], dst, timeout=240)
+        expected = "[string binding]" if "provenance" in script else "string field bindings: FAIL"
+        out.append(record(f"browser minus sign dropped in ledger ({script})", f"python3 {script} with -22.0% rendered as 22.0%", code, text, expected))
+
+    dst2, _td2 = copy_repo()
+    mutate(
+        dst2 / "app.js",
+        '<span class="ev-inline" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "event_type"))}">${esc(r.event_type)}</span>',
+        '<span class="ev-inline" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "event_type"))}">${esc("Dividend cut")}</span>',
+        count=1,
+    )
+    for script in ("scripts/check_provenance.py", "scripts/check_live_figures.py"):
+        code, text = run([sys.executable, script], dst2, timeout=240)
+        expected = "[string binding]" if "provenance" in script else "string field bindings: FAIL"
+        out.append(record(f"browser word-only event_type rendered as different words ({script})", f"python3 {script} with rank-card event_type rendered as Dividend cut", code, text, expected))
+    return out
+
+
+def proof_15_static():
+    """Saved DOM snapshot: minus sign token and word-only rendered text are both bound."""
+    out = []
+
+    dst, _td = copy_repo()
+    fp = dst / "tests" / "fixtures" / "dom_snapshot.json"
+    fixture = load_json(fp)
+    hit = False
+    for b in fixture.get("stringBindings", []):
+        if b.get("view") == "ledger" and b.get("field") == "rows[26].magnitude_text":
+            b["tokens"] = [str(x).replace("-22.0%", "22.0%") for x in b.get("tokens", [])]
+            b["text"] = str(b.get("text") or "").replace("-22.0%", "22.0%")
+            hit = True
+            break
+    if not hit:
+        raise RuntimeError("fixture binding ledger rows[26].magnitude_text not found")
+    save_json(fp, fixture)
+    code, text = run_static_check(dst)
+    out.append(record("static minus sign dropped from saved token list", "PATH='' python3 scripts/check_provenance.py --static", code, text, "[string binding]"))
+
+    dst2, _td2 = copy_repo()
+    fp2 = dst2 / "tests" / "fixtures" / "dom_snapshot.json"
+    fixture2 = load_json(fp2)
+    hit = False
+    for b in fixture2.get("stringBindings", []):
+        if b.get("view") == "ledger" and b.get("field") == "rows[0].event_type" and not b.get("tokens"):
+            b["text"] = "Dividend cut"
+            hit = True
+            break
+    if not hit:
+        raise RuntimeError("fixture word-only binding ledger rows[0].event_type not found")
+    save_json(fp2, fixture2)
+    code, text = run_static_check(dst2)
+    out.append(record("static word-only stamped string rendered as different words", "PATH='' python3 scripts/check_provenance.py --static", code, text, "[string binding]"))
+    return out
+
+
 PROOFS = {
     1: (proof_1_browser, proof_1_static),
     2: (proof_2, None),
@@ -743,6 +810,7 @@ PROOFS = {
     12: (proof_12, None),
     13: (proof_13, None),
     14: (proof_14, None),
+    15: (proof_15_browser, proof_15_static),
 }
 
 

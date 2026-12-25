@@ -220649,14 +220649,6 @@
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
       "fetched": "2026-12-24"
     },
-    "fig-3c6de71e8933ff79": {
-      "id": "fig-3c6de71e8933ff79",
-      "value": "22.0%",
-      "file": "data/evidence.json",
-      "field": "rows[26].magnitude_text",
-      "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
-      "fetched": "2026-12-24"
-    },
     "fig-3c740f7882d579e5": {
       "id": "fig-3c740f7882d579e5",
       "value": "800",
@@ -225416,6 +225408,14 @@
       "field": "assets.dongkuk-dangjin.stac.lowest_cloud_scene.id",
       "sha256": "065f984a3720c07cb8ff26722b98bbed1ac77aa861d6febb683db7bccfcc7546",
       "fetched": "2026-12-25T22:37:35Z"
+    },
+    "fig-841694a123181a40": {
+      "id": "fig-841694a123181a40",
+      "value": "-22.0%",
+      "file": "data/evidence.json",
+      "field": "rows[26].magnitude_text",
+      "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
+      "fetched": "2026-12-24"
     },
     "fig-843f4176263d7db9": {
       "id": "fig-843f4176263d7db9",

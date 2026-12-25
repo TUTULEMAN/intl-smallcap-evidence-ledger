@@ -204,7 +204,7 @@
           ${signalBars(r._score)}
         </div>
         <div class="rank-body">
-          <div class="rank-meta"><span data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.exchange)} / ${esc(c.country)}</span><span class="chip">${esc(r.category)}</span></div>
+          <div class="rank-meta"><span><span data-pf="data/companies.json" data-pd="${esc(coPath(c, "exchange"))}">${esc(c.exchange)}</span> / <span data-pf="data/companies.json" data-pd="${esc(coPath(c, "country"))}">${esc(c.country)}</span></span><span class="chip">${esc(r.category)}</span></div>
           <div class="ev-title" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "title_original"))}">${esc(r.title_original)}</div>
           <div class="ev-sum" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "summary_en"))}">${esc(r.summary_en)}</div>
           <div class="ev-mag" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "magnitude_text"))}">MAGNITUDE: ${esc(r.magnitude_text)}</div>
@@ -631,7 +631,7 @@
 
   /* ---------- provenance stamps ---------- */
 
-  const TOKEN_RE = /(?:\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}Z)?)|(?:\+?\d[\d,]*(?:\.\d+)?%?)/g;
+  const TOKEN_RE = /(?:\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}Z)?)|(?:(?<![\w%.])-\d[\d,]*(?:\.\d+)?%?|\+?\d[\d,]*(?:\.\d+)?%?)/g;
 
   function fnv1a64(str) {
     let h = 0xcbf29ce484222325n;

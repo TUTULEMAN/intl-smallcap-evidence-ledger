@@ -74,7 +74,9 @@ ALLOWED_FILES = [
 ]
 MISSING = object()
 BUILD_FILE = "data/provenance_build.json"
-TOKEN_RE = re.compile(r"(?:\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}Z)?)|(?:\+?\d[\d,]*(?:\.\d+)?%?)")
+TOKEN_RE = re.compile(
+    r"(?:\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}Z)?)|(?:(?<![\w%.])-\d[\d,]*(?:\.\d+)?%?|\+?\d[\d,]*(?:\.\d+)?%?)"
+)
 DATETIME_DATE_ONLY_RULE = "scene datetimes truncated to the date (YYYY-MM-DD) from the stored ISO timestamp"
 
 
@@ -103,6 +105,25 @@ def expected_string_tokens(field, value):
     if isinstance(field, str) and field.endswith(".datetime") and re.match(r"^\d{4}-\d{2}-\d{2}", str(value)):
         return [str(value)[:10]]
     return TOKEN_RE.findall(str(value))
+
+
+def normalize_text(value):
+    return re.sub(r"\s+", " ", str(value or "")).strip()
+
+
+def binding_text_problem(field, value, text):
+    """Return a one-line problem when rendered text does not contain the stored string."""
+    if not isinstance(text, str) or not text.strip():
+        return 'expected="rendered text for the stamped string field" actual="missing rendered text" - word-only strings must bind too'
+    rendered = normalize_text(text)
+    stored = normalize_text(value)
+    need = stored[:10] if (isinstance(field, str) and field.endswith(".datetime") and re.match(r"^\d{4}-\d{2}-\d{2}", stored)) else stored
+    if need and need not in rendered:
+        return (
+            f'expected="rendered text contains stored string value {q(need)}" actual="{q(rendered)}" '
+            "- rendered words differ from the stored string value (word-only strings must bind too)"
+        )
+    return None
 
 
 def sha256_file(rel):
@@ -719,6 +740,13 @@ def validate(prov, runner_data):
                 '- rendered numbers differ from the stored string value',
             )
             continue
+        text_problem = binding_text_problem(str(field), val, b.get("text"))
+        if text_problem:
+            fail(
+                "string binding",
+                f'view="{q(view_names.get(vw, vw))}" file="{q(file)}" field="{q(field)}" {text_problem}',
+            )
+            continue
         valid_bindings.append((vw, file, str(field), actual_tokens))
         for tok in actual_tokens:
             covered_string_tokens.add((vw, file, str(field), str(tok)))
@@ -859,6 +887,13 @@ def validate_static(prov, docs, fixture):
                 f'expected="full ordered number tokens {" ".join(expected_tokens)}" '
                 f'actual="{" ".join(str(x) for x in actual_tokens)}" '
                 '- rendered numbers differ from the stored string value',
+            )
+            continue
+        text_problem = binding_text_problem(str(field), val, b.get("text"))
+        if text_problem:
+            fail(
+                "string binding",
+                f'snapshot view="{q(vw)}" file="{q(file)}" field="{q(field)}" {text_problem}',
             )
             continue
         valid_bindings += 1

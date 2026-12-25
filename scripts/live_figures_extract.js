@@ -3,7 +3,7 @@ module.exports = async function extractView(page, view) {
   return await page.evaluate((view) => {
     const clean = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
     const fmt = (s) => clean(s).slice(0, 180);
-    const TOKEN_RE = /(?:\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}Z)?)|(?:\+?\d[\d,]*(?:\.\d+)?%?)/g;
+    const TOKEN_RE = /(?:\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}Z)?)|(?:(?<![\w%.])-\d[\d,]*(?:\.\d+)?%?|\+?\d[\d,]*(?:\.\d+)?%?)/g;
     const reg = window.__figs || [];
     function exprOf(marker) { return marker ? (reg[Number(marker.getAttribute("data-fi"))] || {}).expr || "" : ""; }
     function textBeforeIn(container, node, offset) {

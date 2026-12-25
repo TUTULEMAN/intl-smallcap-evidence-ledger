@@ -543,7 +543,7 @@ function resolveFieldPath(doc, fieldPath) {
   return cur;
 }
 function tokenizeText(text) {
-  const rx = /(?:\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}Z)?)|(?:\+?\d[\d,]*(?:\.\d+)?%?)/g;
+  const rx = /(?:\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}Z)?)|(?:(?<![\w%.])-\d[\d,]*(?:\.\d+)?%?|\+?\d[\d,]*(?:\.\d+)?%?)/g;
   const out = [];
   let m;
   while ((m = rx.exec(String(text == null ? "" : text)))) out.push(m[0]);
@@ -553,7 +553,7 @@ async function collectStringBindings(page, viewName) {
   return await page.evaluate((viewName) => {
     const clean = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
     const tokenize = (text) => {
-      const rx = /(?:\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}Z)?)|(?:\+?\d[\d,]*(?:\.\d+)?%?)/g;
+      const rx = /(?:\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}Z)?)|(?:(?<![\w%.])-\d[\d,]*(?:\.\d+)?%?|\+?\d[\d,]*(?:\.\d+)?%?)/g;
       const out = [];
       let m;
       const s = String(text == null ? "" : text);
@@ -568,9 +568,10 @@ async function collectStringBindings(page, viewName) {
       if (cs.display === "none" || cs.visibility === "hidden") return;
       const nested = Array.from(el.querySelectorAll("[data-pf][data-pd]")).some((d) => !d.classList.contains("pv"));
       if (nested) return;
-      const tokens = tokenize(clean(el.textContent));
-      if (!tokens.length) return;
-      out.push({ view: viewName, file: el.getAttribute("data-pf") || "", field: el.getAttribute("data-pd") || "", tokens });
+      const text = clean(el.textContent);
+      if (!text) return;
+      const tokens = tokenize(text);
+      out.push({ view: viewName, file: el.getAttribute("data-pf") || "", field: el.getAttribute("data-pd") || "", tokens, text });
     });
     return out;
   }, viewName);
@@ -941,6 +942,22 @@ function escapeRegExp(s) {
         expected: expected.join(" "),
         actual: b.tokens.join(" "),
         why: "rendered numbers differ from the stored string value (all numbers in order must match)",
+        field: b.field,
+        file: b.file,
+      });
+    }
+    const renderedText = String(b.text == null ? "" : b.text).replace(/\s+/g, " ").trim();
+    const storedNorm = String(val).replace(/\s+/g, " ").trim();
+    const expectedText = (b.field.endsWith(".datetime") && /^\d{4}-\d{2}-\d{2}/.test(storedNorm)) ? storedNorm.slice(0, 10) : storedNorm;
+    if (!renderedText || !renderedText.includes(expectedText)) {
+      failures.push({
+        kind: "binding",
+        view: b.view,
+        viewName: VIEW_NAMES[b.view] || b.view,
+        label: `String field ${b.file} :: ${b.field}`,
+        expected: `rendered text contains stored string value "${expectedText}"`,
+        actual: renderedText || "(missing rendered text)",
+        why: "rendered words differ from the stored string value (word-only strings must bind too)",
         field: b.field,
         file: b.file,
       });
