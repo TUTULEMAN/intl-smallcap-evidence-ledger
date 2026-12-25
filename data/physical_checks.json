@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25T15:22:36Z",
+  "as_of": "2026-12-25T17:07:25Z",
   "physical_changes_claimed": 0,
   "method": "Use recorded coordinates where present (from an official site map, public map place data, Global Energy Monitor wiki or GLEIF, named per asset); otherwise geocode the published address once with OpenStreetMap Nominatim (ODbL). Then query Earth Search STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last 90 days; follow STAC next links so counts are complete. Records availability only. No change detection was run and no physical change is claimed.",
   "assets": {
@@ -132,13 +132,13 @@
     "taekwang-ulsan": {
       "status": "checked",
       "geocoded": {
-        "lat": 35.5182595,
-        "lon": 129.342359,
+        "lat": 35.515582,
+        "lon": 129.3404634,
         "matched": "산업로, 야음동, 야음장생포동, 남구, 울산광역시, 44766, 대한민국",
         "source": "OpenStreetMap Nominatim (ODbL)"
       },
-      "lat": 35.5182595,
-      "lon": 129.342359,
+      "lat": 35.515582,
+      "lon": 129.3404634,
       "point_source": "OpenStreetMap Nominatim (ODbL)",
       "stac": {
         "collection": "sentinel-2-l2a",
@@ -309,15 +309,15 @@
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
         "window_start": "2026-09-26",
         "window_end": "2026-12-25",
-        "scenes_in_window": 107,
+        "scenes_in_window": 109,
         "scenes_under_30pct_cloud": 29,
         "count_capped": false,
         "pages_fetched": 2,
         "latest_scene": {
-          "id": "S2C_32UPU_20261223_0_L2A",
-          "datetime": "2026-12-23T10:17:31.039000Z",
-          "cloud_cover": 99.995577,
-          "platform": "sentinel-2c"
+          "id": "S2A_32UPU_20261225_0_L2A",
+          "datetime": "2026-12-25T10:17:28.489000Z",
+          "cloud_cover": 99.984419,
+          "platform": "sentinel-2a"
         },
         "lowest_cloud_scene": {
           "id": "S2B_32UPV_20260929_0_L2A",
@@ -375,15 +375,15 @@
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
         "window_start": "2026-09-26",
         "window_end": "2026-12-25",
-        "scenes_in_window": 110,
+        "scenes_in_window": 112,
         "scenes_under_30pct_cloud": 44,
         "count_capped": false,
         "pages_fetched": 2,
         "latest_scene": {
-          "id": "S2B_33TUL_20261225_0_L2A",
-          "datetime": "2026-12-25T10:08:12.547000Z",
-          "cloud_cover": 97.655833,
-          "platform": "sentinel-2b"
+          "id": "S2A_33TUL_20261225_1_L2A",
+          "datetime": "2026-12-25T10:18:05.178000Z",
+          "cloud_cover": 98.199743,
+          "platform": "sentinel-2a"
         },
         "lowest_cloud_scene": {
           "id": "S2B_33TUM_20260926_0_L2A",
