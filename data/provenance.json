@@ -216212,7 +216212,7 @@
     "rows.new_since_last_review.countries.length": {
       "file": "data/evidence.json",
       "value": "4",
-      "formula": "count of distinct countries of the companies named by evidence rows with date after last_review_date",
+      "formula": "count of distinct country values where companies id matches company_id of evidence rows with date after last_review_date",
       "rounding": "exact",
       "spec": {
         "kind": "count",
@@ -216266,7 +216266,7 @@
     "rows[0].rank_score": {
       "file": "data/evidence.json",
       "value": "0.54",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216282,7 +216282,7 @@
     "rows[10].rank_score": {
       "file": "data/evidence.json",
       "value": "0.33",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216298,7 +216298,7 @@
     "rows[11].rank_score": {
       "file": "data/evidence.json",
       "value": "0.56",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216314,7 +216314,7 @@
     "rows[12].rank_score": {
       "file": "data/evidence.json",
       "value": "0.46",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216330,7 +216330,7 @@
     "rows[13].rank_score": {
       "file": "data/evidence.json",
       "value": "0.27",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216346,7 +216346,7 @@
     "rows[14].rank_score": {
       "file": "data/evidence.json",
       "value": "0.48",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216362,7 +216362,7 @@
     "rows[15].rank_score": {
       "file": "data/evidence.json",
       "value": "0.59",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216378,7 +216378,7 @@
     "rows[16].rank_score": {
       "file": "data/evidence.json",
       "value": "0.38",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216394,7 +216394,7 @@
     "rows[17].rank_score": {
       "file": "data/evidence.json",
       "value": "0.33",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216410,7 +216410,7 @@
     "rows[18].rank_score": {
       "file": "data/evidence.json",
       "value": "0.46",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216426,7 +216426,7 @@
     "rows[19].rank_score": {
       "file": "data/evidence.json",
       "value": "0.46",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216442,7 +216442,7 @@
     "rows[1].rank_score": {
       "file": "data/evidence.json",
       "value": "0.63",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216458,7 +216458,7 @@
     "rows[20].rank_score": {
       "file": "data/evidence.json",
       "value": "0.32",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216474,7 +216474,7 @@
     "rows[21].rank_score": {
       "file": "data/evidence.json",
       "value": "0.32",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216490,7 +216490,7 @@
     "rows[22].rank_score": {
       "file": "data/evidence.json",
       "value": "0.62",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216506,7 +216506,7 @@
     "rows[23].rank_score": {
       "file": "data/evidence.json",
       "value": "0.74",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216522,7 +216522,7 @@
     "rows[24].rank_score": {
       "file": "data/evidence.json",
       "value": "0.48",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216538,7 +216538,7 @@
     "rows[25].rank_score": {
       "file": "data/evidence.json",
       "value": "0.33",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216554,7 +216554,7 @@
     "rows[26].rank_score": {
       "file": "data/evidence.json",
       "value": "0.48",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216570,7 +216570,7 @@
     "rows[27].rank_score": {
       "file": "data/evidence.json",
       "value": "0.39",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216586,7 +216586,7 @@
     "rows[28].rank_score": {
       "file": "data/evidence.json",
       "value": "0.72",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216602,7 +216602,7 @@
     "rows[29].rank_score": {
       "file": "data/evidence.json",
       "value": "0.49",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216618,7 +216618,7 @@
     "rows[2].rank_score": {
       "file": "data/evidence.json",
       "value": "0.72",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216634,7 +216634,7 @@
     "rows[30].rank_score": {
       "file": "data/evidence.json",
       "value": "0.58",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216650,7 +216650,7 @@
     "rows[31].rank_score": {
       "file": "data/evidence.json",
       "value": "0.82",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216666,7 +216666,7 @@
     "rows[32].rank_score": {
       "file": "data/evidence.json",
       "value": "0.83",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216682,7 +216682,7 @@
     "rows[33].rank_score": {
       "file": "data/evidence.json",
       "value": "0.76",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216698,7 +216698,7 @@
     "rows[34].rank_score": {
       "file": "data/evidence.json",
       "value": "0.71",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216714,7 +216714,7 @@
     "rows[35].rank_score": {
       "file": "data/evidence.json",
       "value": "0.70",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216730,7 +216730,7 @@
     "rows[36].rank_score": {
       "file": "data/evidence.json",
       "value": "0.70",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216746,7 +216746,7 @@
     "rows[37].rank_score": {
       "file": "data/evidence.json",
       "value": "0.87",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216762,7 +216762,7 @@
     "rows[38].rank_score": {
       "file": "data/evidence.json",
       "value": "0.53",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216778,7 +216778,7 @@
     "rows[39].rank_score": {
       "file": "data/evidence.json",
       "value": "0.53",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216794,7 +216794,7 @@
     "rows[3].rank_score": {
       "file": "data/evidence.json",
       "value": "0.63",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216810,7 +216810,7 @@
     "rows[40].rank_score": {
       "file": "data/evidence.json",
       "value": "0.74",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216826,7 +216826,7 @@
     "rows[41].rank_score": {
       "file": "data/evidence.json",
       "value": "0.57",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216842,7 +216842,7 @@
     "rows[42].rank_score": {
       "file": "data/evidence.json",
       "value": "0.57",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216858,7 +216858,7 @@
     "rows[43].rank_score": {
       "file": "data/evidence.json",
       "value": "0.73",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216874,7 +216874,7 @@
     "rows[4].rank_score": {
       "file": "data/evidence.json",
       "value": "0.72",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216890,7 +216890,7 @@
     "rows[5].rank_score": {
       "file": "data/evidence.json",
       "value": "0.62",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216906,7 +216906,7 @@
     "rows[6].rank_score": {
       "file": "data/evidence.json",
       "value": "0.42",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216922,7 +216922,7 @@
     "rows[7].rank_score": {
       "file": "data/evidence.json",
       "value": "0.64",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216938,7 +216938,7 @@
     "rows[8].rank_score": {
       "file": "data/evidence.json",
       "value": "0.32",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",
@@ -216954,7 +216954,7 @@
     "rows[9].rank_score": {
       "file": "data/evidence.json",
       "value": "0.48",
-      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
+      "formula": "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; recency = max(0, 1 - days/365) where days = site as_of minus row date; materiality high = 1, medium = 0.6, low = 0.25; confidence High = 1, Medium = 0.6, Low = 0.3; thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals",
       "rounding": "2dp",
       "spec": {
         "kind": "rank_score",

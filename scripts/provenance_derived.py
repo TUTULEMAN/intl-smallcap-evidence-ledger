@@ -20,11 +20,11 @@ DECISIONS = ["Enter", "Hold", "Add", "Trim", "Exit"]
 EFFECTS = ["confirms", "breaks", "watch"]
 
 RANK_FORMULA = (
-    "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis effect; "
+    "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; "
     "recency = max(0, 1 - days/365) where days = site as_of minus row date; "
     "materiality high = 1, medium = 0.6, low = 0.25; "
     "confidence High = 1, Medium = 0.6, Low = 0.3; "
-    "thesis effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals"
+    "thesis_effect breaks = 0.3, watch = 0.15, confirms = 0.1, neutral = 0; rounded to 2 decimals"
 )
 
 
@@ -277,6 +277,8 @@ def _name_variants(term):
     if not t:
         return set()
     out = {t}
+    if "_" in t:
+        out.add(t.replace("_", " "))
     if t.endswith("y"):
         out.add(t[:-1] + "ies")
     if t.endswith("ies"):
@@ -287,8 +289,25 @@ def _name_variants(term):
     return out
 
 
+def _term_in_text(term, text):
+    """Match a spec input term as a whole word or phrase, not as a substring."""
+    for variant in _name_variants(term):
+        if re.search(r"(?<![a-z0-9_])" + re.escape(variant) + r"(?![a-z0-9_])", text):
+            return True
+    return False
+
+
+IDENT_RE = re.compile(r"\b[a-z][a-z0-9]*(?:_[a-z0-9]+)+\b")
+QUOTED_RE = re.compile(r'"([^"]+)"|\'([^\']+)\'')
+KNOWN_INPUT_WORDS = {
+    "date", "as_of", "materiality", "confidence", "thesis_effect", "company_id",
+    "decisions", "category", "country", "lifecycle", "status", "decision", "text",
+    "event_type", "title_original", "summary_en", "magnitude_text", "id",
+}
+
+
 def formula_inputs(spec):
-    """Return the data inputs that a derived spec reads."""
+    """Return every data input that compute() reads for a derived spec."""
     req = []
     if not isinstance(spec, dict):
         return req
@@ -309,6 +328,8 @@ def formula_inputs(spec):
             req.append(spec.get("distinct"))
         via = spec.get("distinct_via")
         if isinstance(via, dict):
+            req.append(via.get("key_field"))
+            req.append(via.get("item_field"))
             req.append(via.get("value_field"))
             vp = via.get("path")
             if isinstance(vp, str) and vp:
@@ -325,23 +346,54 @@ def formula_inputs(spec):
             req.append("text")
             req.extend(spec.get("text_ids") or [])
     elif kind == "rank_score":
+        for name in ("date", "materiality", "confidence", "thesis_effect"):
+            req.append(name)
         as_of = spec.get("as_of")
         if isinstance(as_of, dict):
             req.append(as_of.get("field"))
-            af = as_of.get("file")
-            if isinstance(af, str) and af:
-                req.append(af.rsplit("/", 1)[-1].split(".")[0])
     return [x for x in req if isinstance(x, str) and x.strip()]
 
 
 def formula_input_errors(spec, formula):
     """Return spec inputs that the plain-word formula does not name."""
     text = str(formula or "").lower()
-    missing = []
-    for term in formula_inputs(spec):
-        if not any(v in text for v in _name_variants(term)):
-            missing.append(term)
-    return missing
+    return [term for term in formula_inputs(spec) if not _term_in_text(term, text)]
+
+
+def formula_unexpected_terms(spec, formula):
+    """Return input names or quoted conditions the formula uses that the spec lacks."""
+    allowed = {str(x).lower() for x in formula_inputs(spec)}
+    variants = set(allowed)
+    for term in allowed:
+        variants |= {v.lower() for v in _name_variants(term)}
+    text = str(formula or "").lower()
+    unexpected = []
+    for m in IDENT_RE.finditer(text):
+        tok = m.group(0)
+        if tok not in allowed and tok not in variants:
+            unexpected.append(tok)
+    for m in QUOTED_RE.finditer(text):
+        val = (m.group(1) or m.group(2) or "").strip().lower()
+        if val and val not in allowed and val not in variants:
+            unexpected.append('"' + val + '"')
+    for word in KNOWN_INPUT_WORDS:
+        if word in allowed or word in variants:
+            continue
+        if re.search(r"(?<![a-z0-9_])" + re.escape(word) + r"(?![a-z0-9_])", text):
+            unexpected.append(word)
+    return sorted(set(unexpected))
+
+
+def formula_errors(spec, formula):
+    """Return every formula problem: missing spec inputs and extra spec inputs/conditions."""
+    problems = []
+    missing = formula_input_errors(spec, formula)
+    if missing:
+        problems.append("does not name spec input(s) " + ", ".join(missing))
+    unexpected = formula_unexpected_terms(spec, formula)
+    if unexpected:
+        problems.append("names input or condition(s) not in spec: " + ", ".join(unexpected))
+    return problems
 
 
 def build_derived(docs):
@@ -351,9 +403,9 @@ def build_derived(docs):
     def add(key, file, spec, formula, rounding="exact"):
         if spec.get("file") != file:
             raise ValueError(f"derived {key}: primary file {file} differs from spec file {spec.get('file')}")
-        missing = formula_input_errors(spec, formula)
-        if missing:
-            raise ValueError(f"derived {key}: formula does not name spec input(s) {', '.join(missing)}: {formula!r}")
+        problems = formula_errors(spec, formula)
+        if problems:
+            raise ValueError(f"derived {key}: formula {'; '.join(problems)}: {formula!r}")
         raw = compute(spec, docs)
         out[key] = {
             "file": file,
@@ -385,7 +437,7 @@ def build_derived(docs):
          "where": [{"field": "date", "op": "gt_ref", "ref": "last_review_date"}],
          "distinct_via": {"file": COMP, "path": "companies", "key_field": "id",
                           "value_field": "country", "item_field": "company_id"}},
-        "count of distinct countries of the companies named by evidence rows with date after last_review_date")
+        "count of distinct country values where companies id matches company_id of evidence rows with date after last_review_date")
     add("rows.breaks.guidance_credibility.length", EVID,
         {"kind": "count", "file": EVID, "path": "rows",
          "where": [{"field": "thesis_effect", "op": "eq", "value": "breaks"},

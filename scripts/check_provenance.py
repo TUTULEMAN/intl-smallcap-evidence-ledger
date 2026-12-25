@@ -317,12 +317,12 @@ def validate_derived(prov, docs):
         if rounding not in ("exact", "2dp"):
             failures.append(("bad derived", f'field="{q(key)}" expected="rounding exact or 2dp" actual="{q(rounding)}"'))
             continue
-        stored_inputs = pder.formula_input_errors(spec, formula) if isinstance(spec, dict) else []
-        if stored_inputs:
+        stored_problems = pder.formula_errors(spec, formula) if isinstance(spec, dict) else []
+        if stored_problems:
             failures.append((
                 "derived formula",
-                f'field="{q(key)}" expected="plain-word formula names every input of its spec" '
-                f'actual="formula {q(formula)} does not name spec input(s): {q(", ".join(stored_inputs))}"',
+                f'field="{q(key)}" expected="plain-word formula names every spec input and no input or condition outside its spec" '
+                f'actual="formula {q(formula)} {q("; ".join(stored_problems))}"',
             ))
         if formula != gen.get("formula"):
             failures.append((

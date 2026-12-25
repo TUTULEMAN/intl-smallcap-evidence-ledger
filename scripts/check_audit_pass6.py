@@ -456,6 +456,43 @@ def proof_10():
     return out
 
 
+def proof_11():
+    """Derived formula two-way rule: drop an input; spec/formula mismatch that changes the value."""
+    out = []
+
+    dst, _td = copy_repo()
+    mutate(
+        dst / "scripts" / "provenance_derived.py",
+        "0.35 x materiality + ",
+        "0.35 x size + ",
+    )
+    mutate(
+        dst / "scripts" / "provenance_derived.py",
+        '"materiality high = 1, medium = 0.6, low = 0.25; "',
+        '"size high = 1, medium = 0.6, low = 0.25; "',
+    )
+    code, text = run([sys.executable, "scripts/check_provenance.py", "--derived-only"], dst, timeout=60)
+    out.append(record("derived formula drops spec input materiality", "check_provenance.py --derived-only with materiality dropped from RANK_FORMULA", code, text))
+
+    dst2, _td2 = copy_repo()
+    old = (
+        '        {"kind": "count", "file": EVID, "path": "rows",\n'
+        '         "where": [{"field": "thesis_effect", "op": "eq", "value": "breaks"},\n'
+        '                   {"field": "category", "op": "eq", "value": "Guidance credibility"}]},\n'
+        "        'count of evidence rows with thesis_effect \"breaks\" and category \"Guidance credibility\"')"
+    )
+    new = (
+        '        {"kind": "count", "file": EVID, "path": "rows",\n'
+        '         "where": [{"field": "thesis_effect", "op": "eq", "value": "breaks"},\n'
+        '                   {"field": "category", "op": "eq", "value": "Capital allocation"}]},\n'
+        "        'count of evidence rows with thesis_effect \"breaks\" and category \"Guidance credibility\"')"
+    )
+    mutate(dst2 / "scripts" / "provenance_derived.py", old, new)
+    code, text = run([sys.executable, "scripts/check_provenance.py", "--derived-only"], dst2, timeout=60)
+    out.append(record("spec category changed while formula still names Guidance credibility", "check_provenance.py --derived-only with spec/formula mismatch changing the count", code, text))
+    return out
+
+
 PROOFS = {
     1: (proof_1_browser, proof_1_static),
     2: (proof_2, None),
@@ -467,6 +504,7 @@ PROOFS = {
     8: (proof_8, None),
     9: (proof_9, None),
     10: (proof_10, None),
+    11: (proof_11, None),
 }
 
 
@@ -536,7 +574,7 @@ def main():
         if not all_ok:
             print("check_audit_pass6.py: FAIL (one or more injected defects were not caught)")
             return 1
-        print(f"check_audit_pass6.py: PASS (10 red proofs caught; all injected defects made their target checks fail; mode={mode}, {static_note})")
+        print(f"check_audit_pass6.py: PASS ({len(PROOFS)} red proofs caught; all injected defects made their target checks fail; mode={mode}, {static_note})")
         return 0
     finally:
         cleanup_tmp()
