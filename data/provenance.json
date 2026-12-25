@@ -217513,6 +217513,14 @@
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
       "fetched": "2026-12-24"
     },
+    "fig-07d3936611acedb2": {
+      "id": "fig-07d3936611acedb2",
+      "value": "2025",
+      "file": "data/companies.json",
+      "field": "companies[11].market_cap.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
+      "fetched": "2026-12-24"
+    },
     "fig-081941b2c701a1e4": {
       "id": "fig-081941b2c701a1e4",
       "value": "5",
@@ -217583,6 +217591,14 @@
       "file": "data/evidence.json",
       "field": "rows[2].source_url",
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
+      "fetched": "2026-12-24"
+    },
+    "fig-098a338f367d612b": {
+      "id": "fig-098a338f367d612b",
+      "value": "71,861,123",
+      "file": "data/companies.json",
+      "field": "companies[14].free_float.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
       "fetched": "2026-12-24"
     },
     "fig-09ab0d5a280febb9": {
@@ -217912,6 +217928,14 @@
       "field": "assets.youngpoong-seokpo.stac.lowest_cloud_scene.datetime",
       "sha256": "065f984a3720c07cb8ff26722b98bbed1ac77aa861d6febb683db7bccfcc7546",
       "fetched": "2026-12-25T22:37:35Z"
+    },
+    "fig-0f1bf1166970526b": {
+      "id": "fig-0f1bf1166970526b",
+      "value": "2024-12-31",
+      "file": "data/companies.json",
+      "field": "companies[7].market_cap.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
+      "fetched": "2026-12-24"
     },
     "fig-0f2e4d009f4486ee": {
       "id": "fig-0f2e4d009f4486ee",
@@ -219001,6 +219025,14 @@
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
       "fetched": "2026-12-24"
     },
+    "fig-1fa8aade88948d28": {
+      "id": "fig-1fa8aade88948d28",
+      "value": "607,102",
+      "file": "data/companies.json",
+      "field": "companies[5].free_float.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
+      "fetched": "2026-12-24"
+    },
     "fig-1faf0adc88e6e384": {
       "id": "fig-1faf0adc88e6e384",
       "value": "30",
@@ -219505,6 +219537,14 @@
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
       "fetched": "2026-12-24"
     },
+    "fig-27c60b75407e8336": {
+      "id": "fig-27c60b75407e8336",
+      "value": "100",
+      "file": "data/companies.json",
+      "field": "companies[13].free_float.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
+      "fetched": "2026-12-24"
+    },
     "fig-27d0b422a0b0024e": {
       "id": "fig-27d0b422a0b0024e",
       "value": "3%",
@@ -219727,6 +219767,14 @@
       "file": "data/evidence.json",
       "field": "rows[28].magnitude_text",
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
+      "fetched": "2026-12-24"
+    },
+    "fig-2b5b5d03b5c4b996": {
+      "id": "fig-2b5b5d03b5c4b996",
+      "value": "2025",
+      "file": "data/companies.json",
+      "field": "companies[8].free_float.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
       "fetched": "2026-12-24"
     },
     "fig-2b5d2f638c06672b": {
@@ -220041,6 +220089,14 @@
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
       "fetched": "2026-12-24"
     },
+    "fig-32175e710911fffd": {
+      "id": "fig-32175e710911fffd",
+      "value": "2025",
+      "file": "data/companies.json",
+      "field": "companies[9].market_cap.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
+      "fetched": "2026-12-24"
+    },
     "fig-32906d056919f6bb": {
       "id": "fig-32906d056919f6bb",
       "value": "2",
@@ -220087,6 +220143,14 @@
       "file": "data/evidence.json",
       "field": "rows[28].extra_sources[0].label",
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
+      "fetched": "2026-12-24"
+    },
+    "fig-337f2c0dc818ca1e": {
+      "id": "fig-337f2c0dc818ca1e",
+      "value": "2",
+      "file": "data/companies.json",
+      "field": "companies[12].free_float.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
       "fetched": "2026-12-24"
     },
     "fig-33fb84f264d3727a": {
@@ -221545,6 +221609,14 @@
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
       "fetched": "2026-12-24"
     },
+    "fig-4aacc72176304e6e": {
+      "id": "fig-4aacc72176304e6e",
+      "value": "17",
+      "file": "data/companies.json",
+      "field": "companies[9].market_cap.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
+      "fetched": "2026-12-24"
+    },
     "fig-4ab75d70683baef3": {
       "id": "fig-4ab75d70683baef3",
       "value": "11.8%",
@@ -221689,6 +221761,14 @@
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
       "fetched": "2026-12-24"
     },
+    "fig-4dbca574df6667e6": {
+      "id": "fig-4dbca574df6667e6",
+      "value": "40,879,533",
+      "file": "data/companies.json",
+      "field": "companies[13].market_cap.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
+      "fetched": "2026-12-24"
+    },
     "fig-4e0f8c802f9a0546": {
       "id": "fig-4e0f8c802f9a0546",
       "value": "2026-03-25",
@@ -221703,6 +221783,14 @@
       "file": "data/evidence.json",
       "field": "rows[36].summary_en",
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
+      "fetched": "2026-12-24"
+    },
+    "fig-4e21f06639c8badd": {
+      "id": "fig-4e21f06639c8badd",
+      "value": "28.0",
+      "file": "data/companies.json",
+      "field": "companies[11].market_cap.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
       "fetched": "2026-12-24"
     },
     "fig-4e2790498ed6b9a4": {
@@ -221783,6 +221871,14 @@
       "file": "data/evidence.json",
       "field": "rows.decisions.Hold.companies.severfield.length",
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
+      "fetched": "2026-12-24"
+    },
+    "fig-4efaa1d301f264ce": {
+      "id": "fig-4efaa1d301f264ce",
+      "value": "2",
+      "file": "data/companies.json",
+      "field": "companies[12].market_cap.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
       "fetched": "2026-12-24"
     },
     "fig-4efe104e0974ef75": {
@@ -221895,6 +221991,14 @@
       "file": "data/evidence.json",
       "field": "rows.decisions.Trim.companies.heidelberger-druckmaschinen.confirms.length",
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
+      "fetched": "2026-12-24"
+    },
+    "fig-502bd170b2601ef2": {
+      "id": "fig-502bd170b2601ef2",
+      "value": "856.9",
+      "file": "data/companies.json",
+      "field": "companies[7].market_cap.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
       "fetched": "2026-12-24"
     },
     "fig-503dbad5be10a379": {
@@ -222313,6 +222417,14 @@
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
       "fetched": "2026-12-24"
     },
+    "fig-574f781cd9c85fc7": {
+      "id": "fig-574f781cd9c85fc7",
+      "value": "24.8%",
+      "file": "data/companies.json",
+      "field": "companies[12].free_float.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
+      "fetched": "2026-12-24"
+    },
     "fig-577e633af763f460": {
       "id": "fig-577e633af763f460",
       "value": "12.94%",
@@ -222673,6 +222785,22 @@
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
       "fetched": "2026-12-24"
     },
+    "fig-5c7cf651c06b2c7d": {
+      "id": "fig-5c7cf651c06b2c7d",
+      "value": "68.216%",
+      "file": "data/companies.json",
+      "field": "companies[13].free_float.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
+      "fetched": "2026-12-24"
+    },
+    "fig-5c7d2f446877139a": {
+      "id": "fig-5c7d2f446877139a",
+      "value": "2026",
+      "file": "data/companies.json",
+      "field": "companies[12].free_float.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
+      "fetched": "2026-12-24"
+    },
     "fig-5cafae47ed1977f6": {
       "id": "fig-5cafae47ed1977f6",
       "value": "29",
@@ -222927,6 +223055,14 @@
       "file": "data/evidence.json",
       "field": "rows[41].confidence_note",
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
+      "fetched": "2026-12-24"
+    },
+    "fig-5f2c12150b3915c0": {
+      "id": "fig-5f2c12150b3915c0",
+      "value": "11.34%",
+      "file": "data/companies.json",
+      "field": "companies[14].free_float.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
       "fetched": "2026-12-24"
     },
     "fig-5f54afe510ae4402": {
@@ -224022,6 +224158,14 @@
       "value": "55.6",
       "file": "data/companies.json",
       "field": "companies[17].kill_criteria[0]",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
+      "fetched": "2026-12-24"
+    },
+    "fig-6fdf4aec1038a27c": {
+      "id": "fig-6fdf4aec1038a27c",
+      "value": "271,769",
+      "file": "data/companies.json",
+      "field": "companies[5].free_float.note",
       "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
       "fetched": "2026-12-24"
     },
@@ -226353,6 +226497,14 @@
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
       "fetched": "2026-12-24"
     },
+    "fig-9517cb4b82108184": {
+      "id": "fig-9517cb4b82108184",
+      "value": "43.25",
+      "file": "data/companies.json",
+      "field": "companies[12].market_cap.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
+      "fetched": "2026-12-24"
+    },
     "fig-95b0c3dba4c25589": {
       "id": "fig-95b0c3dba4c25589",
       "value": "2026-03-28",
@@ -226520,6 +226672,14 @@
       "field": "assets.salzgitter-flachstahl.stac.lowest_cloud_scene.cloud_cover",
       "sha256": "065f984a3720c07cb8ff26722b98bbed1ac77aa861d6febb683db7bccfcc7546",
       "fetched": "2026-12-25T22:37:35Z"
+    },
+    "fig-9788e7461b7b2cef": {
+      "id": "fig-9788e7461b7b2cef",
+      "value": "11.03%",
+      "file": "data/companies.json",
+      "field": "companies[13].free_float.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
+      "fetched": "2026-12-24"
     },
     "fig-97a613f2229ed517": {
       "id": "fig-97a613f2229ed517",
@@ -226751,6 +226911,14 @@
       "file": "data/evidence.json",
       "field": "rows.decisions.Exit.companies.danieli.confirms.length",
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
+      "fetched": "2026-12-24"
+    },
+    "fig-9a3affb2d9671c4d": {
+      "id": "fig-9a3affb2d9671c4d",
+      "value": "234,529",
+      "file": "data/companies.json",
+      "field": "companies[5].free_float.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
       "fetched": "2026-12-24"
     },
     "fig-9a43f65c1c06cc6a": {
@@ -227817,6 +227985,14 @@
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
       "fetched": "2026-12-24"
     },
+    "fig-ab55d91d03510fe2": {
+      "id": "fig-ab55d91d03510fe2",
+      "value": "1,113,400",
+      "file": "data/companies.json",
+      "field": "companies[5].free_float.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
+      "fetched": "2026-12-24"
+    },
     "fig-ab720f13620f2936": {
       "id": "fig-ab720f13620f2936",
       "value": "4.96%",
@@ -227895,6 +228071,14 @@
       "file": "data/evidence.json",
       "field": "rows[37].confidence_note",
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
+      "fetched": "2026-12-24"
+    },
+    "fig-ad0a8df0f734cc4e": {
+      "id": "fig-ad0a8df0f734cc4e",
+      "value": "64.69%",
+      "file": "data/companies.json",
+      "field": "companies[14].free_float.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
       "fetched": "2026-12-24"
     },
     "fig-ad1e1ecd2edf0db7": {
@@ -229201,6 +229385,14 @@
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
       "fetched": "2026-12-24"
     },
+    "fig-c2ae7965305c2157": {
+      "id": "fig-c2ae7965305c2157",
+      "value": "1,026.8",
+      "file": "data/companies.json",
+      "field": "companies[10].market_cap.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
+      "fetched": "2026-12-24"
+    },
     "fig-c2d9c5a09bdfddbb": {
       "id": "fig-c2d9c5a09bdfddbb",
       "value": "0",
@@ -229321,6 +229513,14 @@
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
       "fetched": "2026-12-24"
     },
+    "fig-c5227b662c737b39": {
+      "id": "fig-c5227b662c737b39",
+      "value": "2026-06-30",
+      "file": "data/companies.json",
+      "field": "companies[12].free_float.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
+      "fetched": "2026-12-24"
+    },
     "fig-c5243230707f0c6f": {
       "id": "fig-c5243230707f0c6f",
       "value": "2026",
@@ -229343,6 +229543,14 @@
       "file": "data/evidence.json",
       "field": "rows[40].date",
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
+      "fetched": "2026-12-24"
+    },
+    "fig-c653dee87a5c4999": {
+      "id": "fig-c653dee87a5c4999",
+      "value": "2025",
+      "file": "data/companies.json",
+      "field": "companies[14].free_float.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
       "fetched": "2026-12-24"
     },
     "fig-c673bbdefe8e89ca": {
@@ -229945,6 +230153,14 @@
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
       "fetched": "2026-12-24"
     },
+    "fig-d1cb732de6779e8a": {
+      "id": "fig-d1cb732de6779e8a",
+      "value": "2026",
+      "file": "data/companies.json",
+      "field": "companies[12].market_cap.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
+      "fetched": "2026-12-24"
+    },
     "fig-d1d5e4496733898c": {
       "id": "fig-d1d5e4496733898c",
       "value": "74.82%",
@@ -230119,6 +230335,22 @@
       "file": "data/evidence.json",
       "field": "rows[41].magnitude_text",
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
+      "fetched": "2026-12-24"
+    },
+    "fig-d506ae44b59665fd": {
+      "id": "fig-d506ae44b59665fd",
+      "value": "2026-10-07",
+      "file": "data/companies.json",
+      "field": "companies[13].market_cap.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
+      "fetched": "2026-12-24"
+    },
+    "fig-d50755169e4e00b5": {
+      "id": "fig-d50755169e4e00b5",
+      "value": "20,988,000",
+      "file": "data/companies.json",
+      "field": "companies[12].market_cap.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
       "fetched": "2026-12-24"
     },
     "fig-d53e1394503b1856": {
@@ -230753,6 +230985,14 @@
       "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
       "fetched": "2026-12-24"
     },
+    "fig-dec54c6345706564": {
+      "id": "fig-dec54c6345706564",
+      "value": "40,425,033",
+      "file": "data/companies.json",
+      "field": "companies[13].market_cap.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
+      "fetched": "2026-12-24"
+    },
     "fig-dee3c1472d2c8fbb": {
       "id": "fig-dee3c1472d2c8fbb",
       "value": "195.1",
@@ -231097,6 +231337,14 @@
       "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
       "fetched": "2026-12-24"
     },
+    "fig-e42b04e7d14445ba": {
+      "id": "fig-e42b04e7d14445ba",
+      "value": "26,",
+      "file": "data/companies.json",
+      "field": "companies[14].free_float.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
+      "fetched": "2026-12-24"
+    },
     "fig-e43a51b29db12263": {
       "id": "fig-e43a51b29db12263",
       "value": "3",
@@ -231183,6 +231431,14 @@
       "file": "data/evidence.json",
       "field": "rows[43].confidence_note",
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
+      "fetched": "2026-12-24"
+    },
+    "fig-e58d945ebc1a26be": {
+      "id": "fig-e58d945ebc1a26be",
+      "value": "2025",
+      "file": "data/companies.json",
+      "field": "companies[8].market_cap.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
       "fetched": "2026-12-24"
     },
     "fig-e5b29615e964a6cd": {
@@ -231369,6 +231625,14 @@
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
       "fetched": "2026-12-24"
     },
+    "fig-e8695807a80ebb61": {
+      "id": "fig-e8695807a80ebb61",
+      "value": "2025",
+      "file": "data/companies.json",
+      "field": "companies[10].market_cap.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
+      "fetched": "2026-12-24"
+    },
     "fig-e88665abbd52dd28": {
       "id": "fig-e88665abbd52dd28",
       "value": "2025",
@@ -231383,6 +231647,14 @@
       "file": "data/assets.geo.json",
       "field": "assets[22].source_note",
       "sha256": "8a4ebbc05344cfab3eccefd729c802019aaaea92b3ddd024425a219b5bfa5bf9",
+      "fetched": "2026-12-24"
+    },
+    "fig-e89f5edbbb9595e6": {
+      "id": "fig-e89f5edbbb9595e6",
+      "value": "408",
+      "file": "data/companies.json",
+      "field": "companies[9].market_cap.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
       "fetched": "2026-12-24"
     },
     "fig-e8dc216a8edffa41": {
@@ -232041,6 +232313,22 @@
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
       "fetched": "2026-12-24"
     },
+    "fig-f2a8a54e127fcdbc": {
+      "id": "fig-f2a8a54e127fcdbc",
+      "value": "6",
+      "file": "data/companies.json",
+      "field": "companies[14].free_float.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
+      "fetched": "2026-12-24"
+    },
+    "fig-f2a8a64e127fcf6f": {
+      "id": "fig-f2a8a64e127fcf6f",
+      "value": "7",
+      "file": "data/companies.json",
+      "field": "companies[14].free_float.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
+      "fetched": "2026-12-24"
+    },
     "fig-f2b42419f6753a87": {
       "id": "fig-f2b42419f6753a87",
       "value": "2",
@@ -232271,6 +232559,14 @@
       "file": "data/evidence.json",
       "field": "rows.decisions.Enter.companies.bekaert.breaks.length",
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
+      "fetched": "2026-12-24"
+    },
+    "fig-f666365fbf88266f": {
+      "id": "fig-f666365fbf88266f",
+      "value": "53.35%",
+      "file": "data/companies.json",
+      "field": "companies[14].free_float.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
       "fetched": "2026-12-24"
     },
     "fig-f6847562828bc26a": {
@@ -232575,6 +232871,14 @@
       "file": "data/evidence.json",
       "field": "rows.decisions.Exit.companies.toho-zinc.watch.length",
       "sha256": "b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df",
+      "fetched": "2026-12-24"
+    },
+    "fig-fa58a4dbc5bcce5e": {
+      "id": "fig-fa58a4dbc5bcce5e",
+      "value": "26,",
+      "file": "data/companies.json",
+      "field": "companies[9].market_cap.note",
+      "sha256": "336c0792d84f688c03710b85f7de24f3690559318d699819877117e85000333a",
       "fetched": "2026-12-24"
     },
     "fig-fa58fabc6d3b2bf4": {

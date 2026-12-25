@@ -1,6 +1,6 @@
 {
   "note": "Saved DOM snapshot fixture for browser-free static provenance checks. Captured from the app.js render in the browser runner; regenerate after an intentional app.js or data change.",
-  "app_sha256": "e7ae1070b01567fdb0a529e20d364f1b23014fd61f0a04387f7d90f1577a70cd",
+  "app_sha256": "145b3bcddf1b13edbca63d5dae919bac625fab311ad7227436a63f9e8244cc0d",
   "stringBindings": [
     {
       "view": "changed",
@@ -6436,6 +6436,13 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[0].free_float.note",
+      "tokens": [],
+      "text": "not checked"
+    },
+    {
+      "view": "contracts",
       "file": "data/assets.geo.json",
       "field": "assets[0].name",
       "tokens": [],
@@ -6651,6 +6658,13 @@
         "2026-11-30"
       ],
       "text": "third-party quote page, not a filing; 55,294,534 issued shares at 2026-11-30 per TDnet"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[1].free_float.note",
+      "tokens": [],
+      "text": "not checked"
     },
     {
       "view": "contracts",
@@ -7045,6 +7059,13 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[3].free_float.note",
+      "tokens": [],
+      "text": "not checked"
+    },
+    {
+      "view": "contracts",
       "file": "data/assets.geo.json",
       "field": "assets[4].name",
       "tokens": [],
@@ -7189,6 +7210,13 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[4].free_float.note",
+      "tokens": [],
+      "text": "not checked"
+    },
+    {
+      "view": "contracts",
       "file": "data/assets.geo.json",
       "field": "assets[5].name",
       "tokens": [],
@@ -7312,6 +7340,18 @@
         "21.07%"
       ],
       "text": "about 21.07% (derived)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[5].free_float.note",
+      "tokens": [
+        "1,113,400",
+        "271,769",
+        "607,102",
+        "234,529"
+      ],
+      "text": "derived: 1,113,400 issued minus 271,769 treasury minus 607,102 related-party shares = 234,529 shares"
     },
     {
       "view": "contracts",
@@ -7626,6 +7666,23 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[7].market_cap.note",
+      "tokens": [
+        "856.9",
+        "2024-12-31"
+      ],
+      "text": "company share profile; EUR 856.9m at 2024-12-31"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[7].free_float.note",
+      "tokens": [],
+      "text": "not checked"
+    },
+    {
+      "view": "contracts",
       "file": "data/assets.geo.json",
       "field": "assets[8].name",
       "tokens": [],
@@ -7774,11 +7831,29 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[8].market_cap.note",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Annual Report 2025"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[8].free_float.value",
       "tokens": [
         "58.7%"
       ],
       "text": "58.7%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[8].free_float.note",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Annual Report 2025"
     },
     {
       "view": "contracts",
@@ -7971,6 +8046,25 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[9].market_cap.note",
+      "tokens": [
+        "2025",
+        "26,",
+        "17",
+        "408"
+      ],
+      "text": "Annual Report 2025/26, p.17 (prior year EUR 408m)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[9].free_float.note",
+      "tokens": [],
+      "text": "not checked"
+    },
+    {
+      "view": "contracts",
       "file": "data/assets.geo.json",
       "field": "assets[10].name",
       "tokens": [],
@@ -8116,6 +8210,23 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[10].market_cap.note",
+      "tokens": [
+        "2025",
+        "1,026.8"
+      ],
+      "text": "Annual Report 2025 (prior year EUR 1,026.8m)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[10].free_float.note",
+      "tokens": [],
+      "text": "not checked"
+    },
+    {
+      "view": "contracts",
       "file": "data/assets.geo.json",
       "field": "assets[11].name",
       "tokens": [],
@@ -8250,6 +8361,23 @@
         "36.8"
       ],
       "text": "Ponsse financial statements release, 18 Feb 2025 (FY2024 operating profit EUR 36.8m) ↗"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[11].market_cap.note",
+      "tokens": [
+        "28.0",
+        "2025"
+      ],
+      "text": "not verified (no live price checked); about 28.0m shares derived from FY2025 dividend note"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[11].free_float.note",
+      "tokens": [],
+      "text": "not checked"
     },
     {
       "view": "contracts",
@@ -8427,6 +8555,30 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[12].market_cap.note",
+      "tokens": [
+        "20,988,000",
+        "43.25",
+        "2",
+        "2026"
+      ],
+      "text": "derived: 20,988,000 shares x SEK 43.25 close, both in Q2 2026 report"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[12].free_float.note",
+      "tokens": [
+        "24.8%",
+        "2026-06-30",
+        "2",
+        "2026"
+      ],
+      "text": "not checked (largest holder Volito AB 24.8% at 2026-06-30 per Q2 2026 report)"
+    },
+    {
+      "view": "contracts",
       "file": "data/assets.geo.json",
       "field": "assets[13].name",
       "tokens": [],
@@ -8541,11 +8693,33 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[13].market_cap.note",
+      "tokens": [
+        "40,879,533",
+        "40,425,033",
+        "2026-10-07"
+      ],
+      "text": "not verified (no live price checked); 40,879,533 ordinary + 40,425,033 savings shares per 2026-10-07 governance report"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[13].free_float.value",
       "tokens": [
         "20.75%"
       ],
       "text": "about 20.75% of ordinary shares (derived)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[13].free_float.note",
+      "tokens": [
+        "100",
+        "68.216%",
+        "11.03%"
+      ],
+      "text": "derived: 100 minus Sind International 68.216% minus treasury 11.03%, both stated in governance report"
     },
     {
       "view": "contracts",
@@ -8771,6 +8945,22 @@
         "35.31%"
       ],
       "text": "35.31%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[14].free_float.note",
+      "tokens": [
+        "2025",
+        "26,",
+        "6",
+        "7",
+        "71,861,123",
+        "64.69%",
+        "53.35%",
+        "11.34%"
+      ],
+      "text": "Annual Return FY2025-26, pp.6-7: public/other than promoters 71,861,123 shares; promoters 64.69% (Central Government 53.35%, State Government 11.34%)"
     },
     {
       "view": "contracts",
@@ -9016,6 +9206,13 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[15].free_float.note",
+      "tokens": [],
+      "text": "not checked"
+    },
+    {
+      "view": "contracts",
       "file": "data/assets.geo.json",
       "field": "assets[17].name",
       "tokens": [],
@@ -9251,6 +9448,13 @@
         "2026-12-24"
       ],
       "text": "third-party quote page (S&P Global Market Intelligence data), not a filing; price 70.55p at 2026-12-24 close"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[16].free_float.note",
+      "tokens": [],
+      "text": "not checked"
     },
     {
       "view": "contracts",
@@ -9524,6 +9728,13 @@
         "2026-12-24"
       ],
       "text": "third-party quote page (S&P Global Market Intelligence data), not a filing; price 144.40p at 2026-12-24 close"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[17].free_float.note",
+      "tokens": [],
+      "text": "not checked"
     },
     {
       "view": "contracts",
@@ -16686,6 +16897,140 @@
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
       "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 b18c7cdafa23dc7b9b5f7b25436c788bc0da92fafeae68ff11bcf0dee9c5a4df · id fig-0dcc81f203ea3d98"
+    }
+  ],
+  "contractCards": [
+    {
+      "name": "Nittetsu Mining Co., Ltd.",
+      "marketCap": "Market cap: 196.7 JPY bn at 2026-12-24 (third-party quote page, not a filing)",
+      "freeFloat": "Free float: not checked (not checked)",
+      "physicalAssets": "Physical assets: Torigatayama Quarry Complex: asset registered, no free image check yet; Arqueros copper mine: asset registered, no free image check yet",
+      "derivedLabels": []
+    },
+    {
+      "name": "Nippon Soda Co., Ltd.",
+      "marketCap": "Market cap: 221.7 JPY bn at 2026-12-23 (third-party quote page, not a filing; 55,294,534 issued shares at 2026-11-30 per TDnet)",
+      "freeFloat": "Free float: not checked (not checked)",
+      "physicalAssets": "Physical assets: Takaoka Plant: free Sentinel-2 scenes available (24 in 90 days)",
+      "derivedLabels": []
+    },
+    {
+      "name": "Nihon Yamamura Glass Co., Ltd.",
+      "marketCap": "Market cap: 31.73 JPY bn at 2026-12-24 (third-party quote page; stockanalysis.com shows JPY 28.78bn at 2026-12-21)",
+      "freeFloat": "Free float: 8.99m shares (third-party quote page, not a filing)",
+      "physicalAssets": "Physical assets: Harima Plant: free Sentinel-2 scenes available (23 in 90 days)",
+      "derivedLabels": []
+    },
+    {
+      "name": "Toho Zinc Co., Ltd.",
+      "marketCap": "Market cap: 10.66 JPY bn at 2026-12-24 (third-party quote page, common equity only; preferred and subordinated shares are additional claims)",
+      "freeFloat": "Free float: not checked (not checked)",
+      "physicalAssets": "Physical assets: Onahama Refinery: free Sentinel-2 scenes available (45 in 90 days)",
+      "derivedLabels": []
+    },
+    {
+      "name": "Young Poong Corporation",
+      "marketCap": "Market cap: 534.75 KRW bn at 2026-12-18 (third-party quote page (S&P Global Market Intelligence data))",
+      "freeFloat": "Free float: not checked (not checked)",
+      "physicalAssets": "Physical assets: Seokpo Refinery: free Sentinel-2 scenes available (88 in 90 days)",
+      "derivedLabels": []
+    },
+    {
+      "name": "Taekwang Industrial Co., Ltd.",
+      "marketCap": "Market cap: 831.53 KRW bn at 2026-12-22 (third-party quote page (S&P Global Market Intelligence data))",
+      "freeFloat": "Free float: about 21.07% (derived) derived (derived: 1,113,400 issued minus 271,769 treasury minus 607,102 related-party shares = 234,529 shares)",
+      "physicalAssets": "Physical assets: Ulsan petrochemical and fibre complex: free Sentinel-2 scenes available (22 in 90 days)",
+      "derivedLabels": [
+        "derived"
+      ]
+    },
+    {
+      "name": "Dongkuk Steel Mill Co., Ltd.",
+      "marketCap": "Market cap: 465.82 KRW bn at 2026-12-21 (third-party quote page (S&P Global Market Intelligence data))",
+      "freeFloat": "Free float: 57.46% (third-party quote page, not a filing)",
+      "physicalAssets": "Physical assets: Dangjin Steel Works: free Sentinel-2 scenes available (22 in 90 days)",
+      "derivedLabels": []
+    },
+    {
+      "name": "Salzgitter AG",
+      "marketCap": "Market cap: 2,171.6 EUR m at 2025-12-31 (company share profile; EUR 856.9m at 2024-12-31)",
+      "freeFloat": "Free float: not checked (not checked)",
+      "physicalAssets": "Physical assets: Salzgitter Flachstahl integrated steelworks: free Sentinel-2 scenes available (53 in 90 days)",
+      "derivedLabels": []
+    },
+    {
+      "name": "Bekaert",
+      "marketCap": "Market cap: 1.9 EUR bn at 2025-12-31 (Annual Report 2025)",
+      "freeFloat": "Free float: 58.7% (Annual Report 2025)",
+      "physicalAssets": "Physical assets: Bekaert Zwevegem site (registered office): free Sentinel-2 scenes available (53 in 90 days)",
+      "derivedLabels": []
+    },
+    {
+      "name": "Heidelberger Druckmaschinen AG",
+      "marketCap": "Market cap: 338 EUR m at 2026-03-31 (Annual Report 2025/26, p.17 (prior year EUR 408m))",
+      "freeFloat": "Free float: not checked (not checked)",
+      "physicalAssets": "Physical assets: Wiesloch-Walldorf press factory: free Sentinel-2 scenes available (50 in 90 days)",
+      "derivedLabels": []
+    },
+    {
+      "name": "Wacker Neuson SE",
+      "marketCap": "Market cap: 1,721.9 EUR m at 2025-12-31 (Annual Report 2025 (prior year EUR 1,026.8m))",
+      "freeFloat": "Free float: not checked (not checked)",
+      "physicalAssets": "Physical assets: Reichertshofen plant: free Sentinel-2 scenes available (109 in 90 days)",
+      "derivedLabels": []
+    },
+    {
+      "name": "Ponsse Plc",
+      "marketCap": "Market cap: not verified (not verified (no live price checked); about 28.0m shares derived from FY2025 dividend note)",
+      "freeFloat": "Free float: not checked (not checked)",
+      "physicalAssets": "Physical assets: Vierema factory: free Sentinel-2 scenes available (100 in 90 days)",
+      "derivedLabels": []
+    },
+    {
+      "name": "Bulten AB",
+      "marketCap": "Market cap: 907.7 SEK m at 2026-06-30 derived (derived: 20,988,000 shares x SEK 43.25 close, both in Q2 2026 report)",
+      "freeFloat": "Free float: not checked (not checked (largest holder Volito AB 24.8% at 2026-06-30 per Q2 2026 report))",
+      "physicalAssets": "Physical assets: Hallstahammar industrial property: asset registered, no free image check yet",
+      "derivedLabels": [
+        "derived"
+      ]
+    },
+    {
+      "name": "Danieli & C. Officine Meccaniche S.p.A.",
+      "marketCap": "Market cap: not verified (not verified (no live price checked); 40,879,533 ordinary + 40,425,033 savings shares per 2026-10-07 governance report)",
+      "freeFloat": "Free float: about 20.75% of ordinary shares (derived) derived (derived: 100 minus Sind International 68.216% minus treasury 11.03%, both stated in governance report)",
+      "physicalAssets": "Physical assets: Buttrio works (registered office): free Sentinel-2 scenes available (112 in 90 days)",
+      "derivedLabels": [
+        "derived"
+      ]
+    },
+    {
+      "name": "MOIL Limited",
+      "marketCap": "Market cap: 48.42 INR bn at 2026-12-24 (third-party quote page (S&P Global Market Intelligence data), not a filing; BSE scrip code 533286)",
+      "freeFloat": "Free float: 35.31% (Annual Return FY2025-26, pp.6-7: public/other than promoters 71,861,123 shares; promoters 64.69% (Central Government 53.35%, State Government 11.34%))",
+      "physicalAssets": "Physical assets: Balaghat Mine: asset registered, no free image check yet; Dongri Buzurg Mine: asset registered, no free image check yet",
+      "derivedLabels": []
+    },
+    {
+      "name": "Severfield plc",
+      "marketCap": "Market cap: 155.2 GBP m at 2026-12-24 (third-party quote page (S&P Global Market Intelligence data), not a filing; price 52.40p at 2026-12-24 close; 296,181,987 shares in issue per Annual Report 2026 p.121)",
+      "freeFloat": "Free float: not checked (not checked)",
+      "physicalAssets": "Physical assets: Dalton Fabrication Site: asset registered, no free image check yet; Lostock Fabrication Site: asset registered, no free image check yet; Bellary Fabrication Facility (JSSL): asset registered, no free image check yet",
+      "derivedLabels": []
+    },
+    {
+      "name": "Ibstock plc",
+      "marketCap": "Market cap: 278.68 GBP m at 2026-12-24 (third-party quote page (S&P Global Market Intelligence data), not a filing; price 70.55p at 2026-12-24 close)",
+      "freeFloat": "Free float: not checked (not checked)",
+      "physicalAssets": "Physical assets: Atlas Factory, Aldridge: asset registered, no free image check yet; Nostell Factory: asset registered, no free image check yet; Eclipse and Cebastone Factories: asset registered, no free image check yet",
+      "derivedLabels": []
+    },
+    {
+      "name": "Forterra plc",
+      "marketCap": "Market cap: 288.19 GBP m at 2026-12-24 (third-party quote page (S&P Global Market Intelligence data), not a filing; price 144.40p at 2026-12-24 close)",
+      "freeFloat": "Free float: not checked (not checked)",
+      "physicalAssets": "Physical assets: Desford Brick Factory: asset registered, no free image check yet; Wilnecote Brick Factory: asset registered, no free image check yet; Accrington Brick Factory: asset registered, no free image check yet",
+      "derivedLabels": []
     }
   ]
 }

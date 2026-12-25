@@ -723,6 +723,7 @@ function escapeRegExp(s) {
             marketCap: kv.find((t) => /^Market cap:/.test(t)) || "",
             freeFloat: kv.find((t) => /^Free float:/.test(t)) || "",
             physicalAssets: kv.find((t) => /^Physical assets:/.test(t)) || "",
+            derivedLabels: Array.from(card.querySelectorAll(".kv .derived-label")).map((x) => clean(x.textContent)),
           };
         });
       });
@@ -1100,6 +1101,7 @@ function escapeRegExp(s) {
     ownerLine,
     filteredLedger,
     filteredStates,
+    contractCards,
     stringBindings,
     stringBindingsChecked,
     phoneHits,

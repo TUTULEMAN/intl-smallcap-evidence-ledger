@@ -795,6 +795,68 @@ def proof_15_static():
     return out
 
 
+def proof_16_browser():
+    """Thesis contracts must show the derived label and the inputs for computed values."""
+    out = []
+
+    dst, _td = copy_repo()
+    mutate(
+        dst / "app.js",
+        "? ' <span class=\"chip derived-label\">derived</span>' : \"\"",
+        '? "" : ""',
+        count=2,
+    )
+    code, text = run([sys.executable, "scripts/check_provenance.py"], dst, timeout=240)
+    out.append(record("browser derived label removed from market cap / free float rows", "check_provenance.py with derived-label chip removed", code, text, "[derived label]"))
+
+    dst2, _td2 = copy_repo()
+    mutate(
+        dst2 / "app.js",
+        "c.free_float.note ? ` (<span data-pf=\"data/companies.json\"",
+        "(c.free_float.note && /third-party|quote page/i.test(c.free_float.note)) ? ` (<span data-pf=\"data/companies.json\"",
+        count=1,
+    )
+    code, text = run([sys.executable, "scripts/check_provenance.py"], dst2, timeout=240)
+    out.append(record("browser derived free float inputs hidden again", "check_provenance.py with free_float note shown only for third-party notes", code, text, "[derived label]"))
+    return out
+
+
+def proof_16_static():
+    """Saved DOM snapshot: derived label and inputs are checked in browser-free mode too."""
+    out = []
+
+    dst, _td = copy_repo()
+    fp = dst / "tests" / "fixtures" / "dom_snapshot.json"
+    fixture = load_json(fp)
+    hit = False
+    for card in fixture.get("contractCards", []):
+        if card.get("name") == "Taekwang Industrial Co., Ltd.":
+            card["derivedLabels"] = []
+            hit = True
+            break
+    if not hit:
+        raise RuntimeError("fixture Taekwang contract card not found")
+    save_json(fp, fixture)
+    code, text = run_static_check(dst)
+    out.append(record("static derived label removed from saved Taekwang card", "PATH='' python3 scripts/check_provenance.py --static", code, text, "[derived label]"))
+
+    dst2, _td2 = copy_repo()
+    fp2 = dst2 / "tests" / "fixtures" / "dom_snapshot.json"
+    fixture2 = load_json(fp2)
+    hit = False
+    for card in fixture2.get("contractCards", []):
+        if card.get("name") == "Bulten AB":
+            card["marketCap"] = "Market cap: 907.7 SEK at 2026-12-24"
+            hit = True
+            break
+    if not hit:
+        raise RuntimeError("fixture Bulten contract card not found")
+    save_json(fp2, fixture2)
+    code, text = run_static_check(dst2)
+    out.append(record("static derived market cap inputs hidden from saved Bulten card", "PATH='' python3 scripts/check_provenance.py --static", code, text, "[derived label]"))
+    return out
+
+
 PROOFS = {
     1: (proof_1_browser, proof_1_static),
     2: (proof_2, None),
@@ -811,6 +873,7 @@ PROOFS = {
     13: (proof_13, None),
     14: (proof_14, None),
     15: (proof_15_browser, proof_15_static),
+    16: (proof_16_browser, proof_16_static),
 }
 
 

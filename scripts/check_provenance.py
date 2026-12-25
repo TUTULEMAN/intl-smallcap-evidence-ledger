@@ -419,6 +419,49 @@ def q(s, limit=180):
     return s if len(s) <= limit else s[: limit - 3] + "..."
 
 
+def contract_derived_issues(cards, docs):
+    """Return failure lines when Thesis contracts hide derived labels or note inputs."""
+    issues = []
+    companies = docs.get("data/companies.json", {}).get("companies", []) if isinstance(docs, dict) else []
+    if not isinstance(cards, list) or not cards:
+        return ['view="Thesis contracts" expected="rendered contract cards" actual="missing contract card data" - derived labels and inputs cannot be checked']
+    by_name = {str(c.get("name") or ""): c for c in cards if isinstance(c, dict)}
+    for c in companies:
+        name = str(c.get("name") or "")
+        card = by_name.get(name)
+        if not isinstance(card, dict):
+            issues.append(f'view="Thesis contracts" company="{q(name)}" expected="a rendered contract card" actual="missing"')
+            continue
+        labels = [str(x) for x in (card.get("derivedLabels") or [])]
+        for field, key in (("market_cap", "marketCap"), ("free_float", "freeFloat")):
+            obj = c.get(field) or {}
+            note = str(obj.get("note") or "")
+            value = str(obj.get("value") or "")
+            row = str(card.get(key) or "")
+            if not note:
+                continue
+            derived = bool(re.match(r"^derived\b", note, re.I) or "(derived)" in value.lower())
+            if note not in row:
+                issues.append(
+                    f'view="Thesis contracts" company="{q(name)}" field="{field}.note" '
+                    f'expected="contract shows inputs {q(note)}" actual="{q(row)}" '
+                    "- contract hides the inputs of a computed or annotated value"
+                )
+            if derived and "derived" not in labels:
+                issues.append(
+                    f'view="Thesis contracts" company="{q(name)}" field="{field}" '
+                    'expected="a visible derived label" actual="no derived-label span in the market cap / free float rows" '
+                    "- a computed value must show the derived label"
+                )
+            elif derived and "derived" not in row:
+                issues.append(
+                    f'view="Thesis contracts" company="{q(name)}" field="{field}" '
+                    f'expected="derived label inside the value row" actual="{q(row)}" '
+                    "- a computed value must show the derived label"
+                )
+    return issues
+
+
 def field_problem(file, field, docs, derived):
     """Return (kind, detail, expected_display, actual) for a stamp field.
 
@@ -825,6 +868,8 @@ def validate(prov, runner_data):
             elif rec.get("field") != expected_field or str(rec.get("value")) != shown:
                 fail("filtered ledger", f'state="{q(label)}" count="{q(shown)}" id="{q(pid)}" expected="record field={expected_field} value={shown}" actual="field={q(rec.get("field"))} value={q(rec.get("value"))}"')
     counts["filtered_states"] = checked_states
+    for issue in contract_derived_issues(runner_data.get("contractCards"), docs):
+        fail("derived label", issue)
     return failures, counts
 
 
@@ -947,6 +992,8 @@ def validate_static(prov, docs, fixture):
         elif rec.get("field") != expected_field or str(rec.get("value")) != expected_val:
             fail("filtered ledger", f'snapshot state="{q(label)}" id="{expected_pid}" expected="record field={expected_field} value={expected_val}" actual="field={q(rec.get("field"))} value={q(rec.get("value"))}"')
     counts["filtered_states"] = checked
+    for issue in contract_derived_issues(fixture.get("contractCards"), docs):
+        fail("derived label", issue)
     return failures, counts
 
 
@@ -955,7 +1002,7 @@ def print_failures(failures, counts):
         "missing figures", "empty figures", "precision declaration",
         "missing stamp", "wrong hash", "missing field", "container field", "not scalar",
         "string binding", "value mismatch", "derived spec", "derived formula",
-        "derived mismatch", "bad derived", "wrong id", "missing provenance record",
+        "derived mismatch", "bad derived", "derived label", "wrong id", "missing provenance record",
         "stamp mismatch", "filtered ledger", "static fixture",
     ]
     for cls in order:
@@ -1014,7 +1061,7 @@ def main():
         if failures:
             order = [
                 "precision declaration", "missing figures", "empty figures", "derived spec", "derived formula",
-                "derived mismatch", "bad derived", "string binding", "filtered ledger", "static fixture",
+                "derived mismatch", "bad derived", "derived label", "string binding", "filtered ledger", "static fixture",
             ]
             for cls in order:
                 for fcls, line in failures:
