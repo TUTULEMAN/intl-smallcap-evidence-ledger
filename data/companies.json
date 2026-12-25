@@ -1,5 +1,5 @@
 {
-  "note": "Starter universe for the research demo. 14 international small-cap asset-heavy / orphan names. Every figure carries its source and as-of date. Missing data is marked 'not checked' or 'not enough data'.",
+  "note": "Starter universe for the research demo. 14 international small-cap asset-heavy / orphan names. Every figure states its source and as-of date, or is marked missing as 'not checked' or 'not enough data'.",
   "companies": [
     {
       "id": "nittetsu-mining",
