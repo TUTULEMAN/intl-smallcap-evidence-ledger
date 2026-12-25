@@ -31,6 +31,53 @@ def search(pattern, text, what):
     return m.group(1)
 
 
+def publish_wording_issues(lines):
+    """Check the Meeting day publish wording in docs/JON_DEMO.md.
+
+    Required: the doc says the refresh writes local files only, does not commit
+    or push, and that the live URL shows the last published commit. Any sentence
+    that says or implies the live URL shows the refresh fails.
+    """
+    issues = []
+    flat = re.sub(r"\s+", " ", "\n".join(l.rstrip("\r\n") for l in lines))
+    required = [
+        ("refresh writes local files only", "The refresh writes local files only."),
+        ("refresh does not commit or push", "It does not commit or push."),
+        ("live URL shows last published commit", "The live URL shows the last published commit"),
+        ("fresh offline copy is named", "dist/lizard-demo-offline.html"),
+    ]
+    for label, phrase in required:
+        if phrase not in flat:
+            issues.append(
+                f'docs/JON_DEMO.md: publish wording ({label}): expected "{phrase}", actual "not found"'
+            )
+    live_re = re.compile(r"\blive\s+(?:URL|site|page)\b", re.I)
+    open_re = re.compile(r"\bopen\s+(?:the\s+)?live\s+(?:URL|site|page)\b", re.I)
+    then_open_re = re.compile(r"\bthen\s+(?:open|reload|check|read|show|use)\b[^.]*\blive\s+(?:URL|site|page)\b", re.I)
+    misleading_re = re.compile(r"\b(?:refresh(?:ed|es)?|fresh|new|latest|current|updated|up.to.date|synced)\b", re.I)
+    section = ""
+    for no, raw in enumerate(lines, 1):
+        line = raw.rstrip("\r\n")
+        heading = re.match(r"^#{1,6}\s+(.*)$", line)
+        if heading:
+            section = heading.group(1).strip().lower()
+        for sentence in re.split(r"(?<=[.!?])\s+", line):
+            sentence = sentence.strip()
+            if not live_re.search(sentence):
+                continue
+            opens_live = bool(open_re.search(sentence))
+            # Opening the live site for the demo is fine outside the publish
+            # instructions. Inside the Meeting day section, opening the live
+            # site implies it shows the fresh refresh, so that is rejected.
+            opens_live_after_refresh = opens_live and (section == "meeting day" or bool(then_open_re.search(sentence)))
+            implies_fresh = bool(misleading_re.search(sentence)) and not re.search(r"last published commit", sentence, re.I)
+            if opens_live_after_refresh or implies_fresh:
+                issues.append(
+                    f'docs/JON_DEMO.md line {no}: publish wording: expected "no sentence says or implies the live URL shows the refresh (keep: The refresh writes local files only. It does not commit or push. The live URL shows the last published commit.)", actual "{sentence}"'
+                )
+    return issues
+
+
 def build_facts():
     """Return (checks, data_fails) for the current data files."""
     site = load("site.json")
@@ -193,6 +240,7 @@ def evaluate(lines, checks):
                         "line_no": no, "label": c["label"], "field": None,
                         "old": a, "new": exp, "start": s, "end": en, "line": line,
                     })
+    missing.extend(publish_wording_issues(lines))
     return mismatches, missing, matched
 
 
