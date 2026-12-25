@@ -88,7 +88,7 @@ def build_facts():
     checks = load("physical_checks.json")
 
     countries = sorted({c["country"] for c in comp})
-    region_count = {r: sum(1 for c in comp if c["region"] == r) for r in ("Japan", "Korea", "Europe")}
+    region_count = {r: sum(1 for c in comp if c["region"] == r) for r in ("Japan", "Korea", "Europe", "India")}
     new = [r for r in rows if r["date"] > ev["last_review_date"]]
     new_cos = {r["company_id"] for r in new}
     new_countries = sorted({c["country"] for c in comp if c["id"] in new_cos})
@@ -122,8 +122,8 @@ def build_facts():
         data_fails.append("data/physical_checks.json: expected physical_changes_claimed field, actual missing")
     if not (len(mc_unverified) == 2 and all(n in " ".join(mc_unverified) for n in ("Ponsse", "Danieli"))):
         data_fails.append(f"data/companies.json: expected market cap not verified for Ponsse and Danieli (2 names), actual {mc_unverified}")
-    if new_countries != ["Germany", "Japan"]:
-        data_fails.append(f"data/evidence.json: expected new rows in Germany and Japan, actual {new_countries}")
+    if new_countries != ["Germany", "India", "Japan"]:
+        data_fails.append(f"data/evidence.json: expected new rows in Germany, India and Japan, actual {new_countries}")
     if onahama is None or onahama.get("lat") is None:
         data_fails.append("data/assets.geo.json: expected toho-onahama coordinates, actual missing")
     if on_scenes is None:
@@ -145,7 +145,7 @@ def build_facts():
     add("new evidence rows", r"\*\*(\d+)\*\* new evidence rows since the last review", len(new))
     add("companies in starter universe", r"\*\*(\d+)\*\* companies in the starter universe", len(comp))
     add("countries covered", r"\*\*(\d+)\*\* countries \(", len(countries))
-    add("companies by region", r"\((\d+) Japan, (\d+) Korea, (\d+) Europe\)", (region_count["Japan"], region_count["Korea"], region_count["Europe"]), ["Japan", "Korea", "Europe"])
+    add("companies by region", r"\((\d+) Japan, (\d+) Korea, (\d+) Europe, (\d+) India\)", (region_count["Japan"], region_count["Korea"], region_count["Europe"], region_count["India"]), ["Japan", "Korea", "Europe", "India"])
     add("cited rows in total", r"\*\*(\d+)\*\* cited evidence rows in total", len(rows))
     add("assets with scenes / registered", r"\*\*(\d+)/(\d+)\*\* registered assets", (checked, len(assets)), ["with scenes", "registered"])
     add("point radius", r"within about (\d+) m of (?:a|the) (?:geocoded|recorded) point", m650)
@@ -156,7 +156,8 @@ def build_facts():
     for c in comp:
         if c["id"] in new_cos:
             add(f"new row company name {c['id']}", "(" + re.escape(c["name"]) + ")", c["name"])
-    add("new rows in countries", r"in (\d+) countries, Germany and Japan", len(new_countries))
+    new_country_phrase = ", ".join(new_countries[:-1]) + " and " + new_countries[-1]
+    add("new rows in countries", rf"in (\d+) countries, {re.escape(new_country_phrase)}", len(new_countries))
     for key in dec_names:
         add(
             f"decision view {key}",

@@ -14,7 +14,7 @@ server and open `index.html`. There is no build step and no backend.
 ## Who this is for
 
 - Individual investors and students researching non-US small caps in Japan, Korea,
-  and Europe who want primary filings in one place, in English, with magnitudes
+  Europe and India who want primary filings in one place, in English, with magnitudes
   sized against shares outstanding, free float, or market cap.
 - Anyone who wants a forkable starting point: add your own companies, evidence
   rows, and physical assets in `data/*.json`, keep the provenance checks, and
@@ -25,12 +25,12 @@ server and open `index.html`. There is no build step and no backend.
 
 - **What changed** (first screen): evidence rows filed since the last review (`2026-11-01`), ranked.
 - **Five decision views**: Enter, Hold, Add, Trim, Exit. Each shows the question from the spec and the cited rows that touch it.
-- **Evidence Ledger**: 32 cited rows across 14 asset-heavy international small caps (4 Japan, 3 Korea, 7 Europe). Each row has company, country, event, date, magnitude versus shares outstanding / free float / market cap, primary source link, confidence and the decision it touches.
+- **Evidence Ledger**: 35 cited rows across 15 asset-heavy international small caps (4 Japan, 3 Korea, 7 Europe, 1 India). Each row has company, country, event, date, magnitude versus shares outstanding / free float / market cap, primary source link, confidence and the decision it touches.
 - **Thesis contracts**: one card per company with the thesis, kill criteria, and the rows that confirm, break or watch it.
 - **Monday review pack**: dated `2026-12-28`, a weekly review sequence anyone can reuse.
 - **Daily exception list**: maximum five rows filed since the last review, ranked; in-browser triage buttons.
 - **Haptic sound**: navigation feels physical, like the continuous-UI reference that inspired the altitude control. Zoom detents rise in pitch as you go Overview, Read, Inspect; expanding, collapsing, dragging to re-sort, traversing a decision edge, triage, sorting and the provenance note each have a short synthesized tick or thock (WebAudio, no audio files, no network), mirrored by vibration on devices that support it. Sound starts only after your first click and the SOUND ON/OFF toggle in the altitude bar is remembered in your browser.
-- **Physical Reality**: 15 registered assets. 12 have a free Sentinel-2 L2A availability check (scenes in the last 90 days within about 650 m of a recorded point; the point is not the plant polygon for every asset). 3 are marked "asset registered, no free image check yet". **No change detection was run and no physical change is claimed.**
+- **Physical Reality**: 17 registered assets. 12 have a free Sentinel-2 L2A availability check (scenes in the last 90 days within about 650 m of a recorded point; the point is not the plant polygon for every asset). 5 are marked "asset registered, no free image check yet". **No change detection was run and no physical change is claimed.**
 
 ## Corrections record
 
@@ -49,8 +49,8 @@ superseded lines.
 ## Files
 
 - `index.html`, `app.js`, `styles.css` - static site, no build step, no external scripts.
-- `data/companies.json` - 14 companies, thesis, kill criteria, market cap / free float with source or "not checked".
-- `data/evidence.json` - 32 evidence rows with primary source links and as-of dates.
+- `data/companies.json` - 15 companies, thesis, kill criteria, market cap / free float with source or "not checked".
+- `data/evidence.json` - 35 evidence rows with primary source links and as-of dates.
 - `data/assets.geo.json` - registered physical assets with address / coordinates source.
 - `data/physical_checks.json` - output of the free Sentinel-2 STAC availability check (as-of timestamp inside).
 - `data/provenance.json` - machine-readable provenance for every rendered figure: source file, committed-file sha256, a scalar field path or a declared derived path, fetched date and stable content-derived id. Counts and rank scores are declared under `derived` with a plain-word formula and recomputed from the committed data by the check. Build time lives in the separate `data/provenance_build.json`, so a no-op refresh has an empty diff in `data/provenance.json`. Click any figure on the page to open its one-line source note; derived values also show their formula.
@@ -105,7 +105,7 @@ Checks are run locally; there is no CI workflow in this repo yet. Contributions 
 
 ## Notes on the starter set
 
-- This is a starter set, not a 500-name universe. It is a hand-audited sample of 14 names and 15 assets.
+- This is a starter set, not a 500-name universe. It is a hand-audited sample of 15 names and 17 assets.
 - No prices, valuation, entry ladders or bear/base return scenarios are computed; the reader owns those assumptions.
 - Fields that a fuller product would carry but this tool does not have are labelled "not checked" or "not enough data".
 

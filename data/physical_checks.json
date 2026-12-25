@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25T18:05:57Z",
+  "as_of": "2026-12-25T19:51:43Z",
   "physical_changes_claimed": 0,
   "method": "Use recorded coordinates where present (from an official site map, public map place data, Global Energy Monitor wiki or GLEIF, named per asset); otherwise geocode the published address once with OpenStreetMap Nominatim (ODbL). Then query Earth Search STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last 90 days; follow STAC next links so counts are complete. Records availability only. No change detection was run and no physical change is claimed.",
   "assets": {
@@ -392,6 +392,14 @@
           "platform": "sentinel-2b"
         }
       }
+    },
+    "moil-balaghat": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "moil-dongri-buzurg": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
     }
   }
 }

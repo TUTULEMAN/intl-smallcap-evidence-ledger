@@ -1,5 +1,5 @@
 {
-  "note": "Evidence Ledger starter set. Every row links to a primary filing, notice or company regulatory release that was opened during research on 2026-12-24. Magnitudes marked 'derived' use only figures stated in the cited sources and show the inputs. 'not enough data' means no traceable magnitude was found.",
+  "note": "Evidence Ledger starter set. Every row links to a primary filing, notice or company regulatory release that was opened during research on 2026-12-24 and 2026-12-25. Magnitudes marked 'derived' use only figures stated in the cited sources and show the inputs. 'not enough data' means no traceable magnitude was found.",
   "last_review_date": "2026-11-01",
   "next_review_date": "2026-12-28",
   "rows": [
@@ -787,6 +787,78 @@
       "thesis_effect": "watch",
       "source_url": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-10/20261007_190283.pdf",
       "source_type": "Company governance report"
+    },
+    {
+      "id": "E33",
+      "company_id": "moil",
+      "event_type": "FY2025-26 annual report: record manganese ore output; lower realisation; capex and shaft expansion",
+      "category": "Operating results",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2026-10-15",
+      "date_as_of": "Annual report PDF date; financial year ended 2026-03-31",
+      "title_original": "64th Annual Report 2025-26",
+      "summary_en": "MOIL operates ten manganese ore mines in Balaghat district, Madhya Pradesh and Bhandara and Nagpur districts, Maharashtra. FY2025-26 revenue from operations was ₹1,472.84 crore (FY2024-25: ₹1,584.94 crore) and PAT was ₹267.48 crore (₹381.64 crore), with record manganese ore production of 19.07 lakh tonnes (+5.77%) and sales of 15.89 lakh tonnes; average sales realisation fell 5.66% to ₹8,645 per MT. Prices are reviewed monthly at parity with imported ore; the FY2026-27 capex target is ₹800 crore, and tendering is in progress for shafts at Dongri Buzurg (505 m), Kandri (425 m) and Chikla (408 m), while high-speed shaft work at Balaghat and Gumgaon continues.",
+      "magnitude_text": "Record manganese ore production 19.07 lakh tonnes, up 5.77% year on year (stated). Sales 15.89 lakh tonnes, up 0.13%. Average sales realisation ₹8,645 per MT, down 5.66% from ₹9,164 per MT (stated). Revenue from operations ₹1,472.84 crore vs ₹1,584.94 crore; PAT ₹267.48 crore vs ₹381.64 crore (stated). FY2026-27 capex target ₹800 crore; FY2025-26 capex ₹325.79 crore vs ₹321.95 crore (stated).",
+      "magnitude_pct": 5.77,
+      "magnitude_basis": "manganese ore production volume growth (stated)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Annual Report 2025-26 PDF fetched from the MOIL website and checked; figures on PDF pp.35-38 and 81 (printed pp.33-36 and 79).",
+      "thesis_effect": "watch",
+      "source_url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+      "source_type": "Company annual report"
+    },
+    {
+      "id": "E34",
+      "company_id": "moil",
+      "event_type": "Annual return: Government promoter shareholding 64.69%",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold",
+        "Exit"
+      ],
+      "date": "2026-08-24",
+      "date_as_of": "Annual return PDF date; shareholding at 2026-03-31",
+      "title_original": "Form No. MGT-7 Annual Return (other than OPCs and Small Companies) for FY2025-26",
+      "summary_en": "MOIL's FY2025-26 annual return lists Government promoters holding 131,624,088 shares (64.69%): Central Government 108,552,846 shares (53.35%) and State Government 23,071,242 shares (11.34%). Public/other than promoters hold 71,861,123 shares (35.31%).",
+      "magnitude_text": "Government promoter holding 64.69% = Central Government 53.35% + State Government 11.34% (total stated in annual return). Public/other than promoters 71,861,123 shares = 35.31% (stated).",
+      "magnitude_pct": 64.69,
+      "magnitude_basis": "promoter Government shareholding (stated)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Form MGT-7 annual return PDF fetched from the MOIL website; shareholding table on PDF pp.6-7.",
+      "thesis_effect": "watch",
+      "source_url": "https://backend.moil.nic.in/getFiles/public/document/69c3c544f0-annual-return-2025-26.pdf",
+      "source_type": "Company annual return (MGT-7)"
+    },
+    {
+      "id": "E35",
+      "company_id": "moil",
+      "event_type": "H1 FY2026-27 results: profit, production and sales up; interim dividend",
+      "category": "Operating results",
+      "decisions": [
+        "Hold",
+        "Add"
+      ],
+      "date": "2026-11-03",
+      "date_as_of": "Company press release dated 2026-11-03 (quarter and half year ended 2026-09-30)",
+      "title_original": "MOIL achieves remarkable growth in H1 FY '27: Net Profit Surges 22.5%",
+      "summary_en": "MOIL reported H1 FY2026-27 standalone revenue from operations of ₹740.01 crore (H1 FY2025-26: ₹680.8 crore) and PAT of ₹149.39 crore (₹121.94 crore), with manganese ore production of 9.61 lakh tonnes (9.44) and sales of 7.78 lakh tonnes (7.10). The board declared a first interim dividend of ₹2.20 per equity share of ₹10 each.",
+      "magnitude_text": "H1 FY2026-27 revenue from operations ₹740.01 crore vs ₹680.8 crore; PAT ₹149.39 crore vs ₹121.94 crore, up 22.5% (stated). Production 9.61 lakh tonnes vs 9.44; sales 7.78 lakh tonnes vs 7.10. Q2 FY2026-27 revenue ₹369.13 crore vs ₹332.74 crore; PAT ₹61.78 crore vs ₹70.44 crore (stated). Interim dividend ₹2.20 per share (stated).",
+      "magnitude_pct": 22.5,
+      "magnitude_basis": "profit after tax growth H1 FY2026-27 (stated)",
+      "magnitude_derived": false,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "Company press release PDF filed with NSE and BSE, fetched and checked.",
+      "thesis_effect": "confirms",
+      "source_url": "https://d162horukp7uyq.cloudfront.net/6c9c57a2bfeea7319b7372368ed63a7822308179bccdd98f34ff6b4708a807b9.pdf",
+      "source_type": "Company press release (NSE/BSE filing)"
     }
   ]
 }

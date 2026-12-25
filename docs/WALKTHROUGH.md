@@ -9,33 +9,33 @@ Open the live site from the GitHub Pages link on the repository home page, or se
 The site opens on **What changed**. The data as-of date is **2026-12-25**, the last review date is **2026-11-01**, and the next Monday pack date is **2026-12-28**. Click any figure to open its provenance note: source file, field, file hash, fetched date and stable id. Counts and rank scores are declared derived values; their note also shows the formula in plain words. The same stamps are in `data/provenance.json`.
 
 Read the stat cards across the top:
-- **5** new evidence rows since the last review.
-- **14** companies in the starter universe, across **7** countries (4 Japan, 3 Korea, 7 Europe).
-- **32** cited evidence rows in total.
-- **12/15** registered assets have free Sentinel-2 scenes within about 650 m of a recorded point in the last 90 days.
+- **6** new evidence rows since the last review.
+- **15** companies in the starter universe, across **8** countries (4 Japan, 3 Korea, 7 Europe, 1 India).
+- **35** cited evidence rows in total.
+- **12/17** registered assets have free Sentinel-2 scenes within about 650 m of a recorded point in the last 90 days.
 - **0** physical changes claimed.
 
-Below the cards, the 5 new rows are ranked. They touch 2 companies, Heidelberger Druckmaschinen AG and Nippon Soda Co., Ltd., in 2 countries, Germany and Japan. Each card names the source, the as-of date and the rank score.
+Below the cards, the 6 new rows are ranked. They touch 3 companies, Heidelberger Druckmaschinen AG, Nippon Soda Co., Ltd. and MOIL Limited, in 3 countries, Germany, India and Japan. Each card names the source, the as-of date and the rank score.
 
 ## Minutes 1 and 2: the five decision views
 
 Each decision view repeats its decision question and lists the cited rows that touch it. Read the question first, then the four counts.
 
-- **Enter** asks: "Is this orphan quality before coverage and perception normalise, at a price offering the required three-year bear and base return?" The view has **7** rows, **6** companies, **2** new rows, **0** break a thesis line. A note says valuation, the three-year bear and base return test and price zones are not checked; the reader owns those assumptions.
-- **Hold** asks: "Is quality persisting, reinvention real, capital allocation aligned, and governance not leaking value from minorities?" The view has **13** rows, **10** companies, **2** new rows, **0** break a thesis line. A note says quality scores are not computed.
-- **Add** asks: "Is there a perception or liquidity dislocation without a thesis break, with insider, major-holder, or buyback alignment and a wider valuation gap?" The view has **8** rows, **5** companies, **2** new rows, **0** break a thesis line.
+- **Enter** asks: "Is this orphan quality before coverage and perception normalise, at a price offering the required three-year bear and base return?" The view has **8** rows, **7** companies, **2** new rows, **0** break a thesis line. A note says valuation, the three-year bear and base return test and price zones are not checked; the reader owns those assumptions.
+- **Hold** asks: "Is quality persisting, reinvention real, capital allocation aligned, and governance not leaking value from minorities?" The view has **16** rows, **11** companies, **3** new rows, **0** break a thesis line. A note says quality scores are not computed.
+- **Add** asks: "Is there a perception or liquidity dislocation without a thesis break, with insider, major-holder, or buyback alignment and a wider valuation gap?" The view has **9** rows, **6** companies, **3** new rows, **0** break a thesis line.
 - **Trim** asks: "Has price run ahead of evidence, local retail euphoria risen, position liquidity risk grown, or lifecycle quality faded?" The view has **4** rows, **3** companies, **1** new row, **3** break a thesis line. The yellow warning says the starter set has no verified price, attention or liquidity feed, so these are filed capital-return signals only and not a complete Trim screen.
-- **Exit** asks: "Did thesis evidence break, guidance credibility collapse, an auditor or governance red flag appear, a controlling holder expropriate minorities, the balance sheet weaken, or a tender or squeeze-out force a decision?" The view has **14** rows, **9** companies, **1** new row, **10** break a thesis line.
+- **Exit** asks: "Did thesis evidence break, guidance credibility collapse, an auditor or governance red flag appear, a controlling holder expropriate minorities, the balance sheet weaken, or a tender or squeeze-out force a decision?" The view has **15** rows, **10** companies, **1** new row, **10** break a thesis line.
 
-For the raw list, open **Evidence Ledger** (**32** rows; filter by decision, country or text). **Thesis contracts** has **14** company cards with thesis, kill criteria and the rows that confirm, break or watch. **Daily exceptions** shows **5** items today.
+For the raw list, open **Evidence Ledger** (**35** rows; filter by decision, country or text). **Thesis contracts** has **15** company cards with thesis, kill criteria and the rows that confirm, break or watch. **Daily exceptions** shows **5** items today.
 
 ## Minute 3: Monday pack
 
-Open **Monday pack**. Review date **2026-12-28**; the window runs since **2026-11-01**. Section 01 states **14** companies across **7** countries and **32** cited evidence rows, with **5** new rows touching **2** companies and **2** countries. Section 02 says no portfolio weights, position sizes or prices are shown: no position data and no price feed. Section 05, reporting calendar: "Not enough data." Section 07 shows **3** physical-evidence cards, availability only. Section 08, decision journal: not started.
+Open **Monday pack**. Review date **2026-12-28**; the window runs since **2026-11-01**. Section 01 states **15** companies across **8** countries and **35** cited evidence rows, with **6** new rows touching **3** companies and **3** countries. Section 02 says no portfolio weights, position sizes or prices are shown: no position data and no price feed. Section 05, reporting calendar: "Not enough data." Section 07 shows **3** physical-evidence cards, availability only. Section 08, decision journal: not started.
 
 ## Minute 4: Physical Reality
 
-Open **Physical Reality**. It lists **15** registered assets across **14** companies. **12** have free Sentinel-2 L2A scenes within about 650 m of a recorded point in the last 90 days; **3** are marked "asset registered, no free image check yet". The check ran as of **the timestamp shown on the page**.
+Open **Physical Reality**. It lists **17** registered assets across **15** companies. **12** have free Sentinel-2 L2A scenes within about 650 m of a recorded point in the last 90 days; **5** are marked "asset registered, no free image check yet". The check ran as of **the timestamp shown on the page**.
 
 Read the warning on the page: "What this is not: no footprint, yard, stockpile, ship or construction measurement was run. No claim is made that a plant is busy, idle, expanding or damaged." Each checked card shows the scene count, window, latest scene, clearest scene, point and check as-of. Unchecked cards show only the status and reason. The point is not the plant polygon for every asset; each card names the point source (OpenStreetMap Nominatim, an official site map, public map place data, Global Energy Monitor wiki or GLEIF), and shows the matched place name where OpenStreetMap Nominatim was used. The Onahama card uses the plant map point on the official Toho Zinc page, **36.9484 N, 140.8738 E**, and shows **45** scenes in its 90-day window.
 

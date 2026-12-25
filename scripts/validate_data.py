@@ -3,7 +3,7 @@
 
 Checks:
   * schema and required fields on every evidence row, company and asset
-  * starter universe size and country spread (Japan, Korea, Europe; at least 10 names)
+  * starter universe size and country spread (Japan, Korea, Europe, India; at least 10 names)
   * every evidence row cites an https primary source and carries a date, confidence and decision
   * no placeholder text or invented "TBD" values
   * physical checks exist for every registered asset
@@ -134,13 +134,13 @@ def main():
         if c["id"] in cids:
             err(f"duplicate company id {c['id']}")
         cids.add(c["id"])
-        if c["region"] not in {"Japan", "Korea", "Europe"}:
+        if c["region"] not in {"Japan", "Korea", "Europe", "India"}:
             err(f"company {c['id']} unexpected region {c['region']}")
     if len(comp) < 10:
         err(f"only {len(comp)} companies; at least 10 required")
     else:
         ok(f"{len(comp)} companies in starter universe")
-    for region in ["Japan", "Korea", "Europe"]:
+    for region in ["Japan", "Korea", "Europe", "India"]:
         n = sum(1 for c in comp if c["region"] == region)
         if n == 0:
             err(f"no company from region {region}")

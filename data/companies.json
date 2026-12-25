@@ -1,5 +1,5 @@
 {
-  "note": "Starter universe for the open-source research tool. 14 international small-cap asset-heavy / orphan names. Every figure states its source and as-of date, or is marked missing as 'not checked' or 'not enough data'.",
+  "note": "Starter universe for the open-source research tool. 15 international small-cap asset-heavy / orphan names. Every figure states its source and as-of date, or is marked missing as 'not checked' or 'not enough data'.",
   "companies": [
     {
       "id": "nittetsu-mining",
@@ -281,6 +281,26 @@
         "Buyback authorisation is used for transactions that dilute or disadvantage minorities."
       ],
       "assets": ["danieli-buttrio"]
+    },
+    {
+      "id": "moil",
+      "name": "MOIL Limited",
+      "local_name": "MOIL Limited",
+      "ticker": "MOIL",
+      "exchange": "NSE / BSE",
+      "country": "India",
+      "region": "India",
+      "sector": "Manganese ore mining and processing",
+      "lifecycle": "Grower / cyclical",
+      "market_cap": {"value": "48.42", "unit": "INR bn", "as_of": "2026-12-24", "source": "https://stockanalysis.com/quote/nse/MOIL/market-cap/", "note": "third-party quote page (S&P Global Market Intelligence data), not a filing; BSE scrip code 533286"},
+      "free_float": {"value": "35.31%", "as_of": "2026-03-31", "source": "https://backend.moil.nic.in/getFiles/public/document/69c3c544f0-annual-return-2025-26.pdf", "note": "Annual Return FY2025-26, pp.6-7: public/other than promoters 71,861,123 shares; promoters 64.69% (Central Government 53.35%, State Government 11.34%)"},
+      "thesis": "India's largest manganese ore producer, a debt-free central public sector undertaking with ten named mines in Maharashtra and Madhya Pradesh and a large shaft-and-mine expansion programme. The case depends on whether added volumes offset imported-ore-linked pricing and state control.",
+      "kill_criteria": [
+        "Shaft or mine expansion at Balaghat, Gumgaon, Dongri Buzurg, Kandri or Chikla slips further without a disclosed schedule or funding update, keeping production below the 3.50 million MT 2030 target.",
+        "Manganese ore volumes or average sales realisation fall again, extending the FY2025-26 profit decline and weakening the dividend.",
+        "A state-directed capital-allocation, joint-venture or related-party decision transfers value away from minority shareholders."
+      ],
+      "assets": ["moil-balaghat", "moil-dongri-buzurg"]
     }
   ]
 }

@@ -161,6 +161,26 @@
       "source": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-10/20261007_190283.pdf",
       "source_note": "Corporate governance report 2026-10-07 lists registered office.",
       "geocode_query": "Via Nazionale 41, 33042 Buttrio, Udine, Italy"
+    },
+    {
+      "id": "moil-balaghat",
+      "company_id": "moil",
+      "name": "Balaghat Mine",
+      "location": "P.O. Bharveli, Balaghat District, Madhya Pradesh 481102, India",
+      "asset_type": "Manganese ore mine",
+      "source": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+      "source_note": "Annual Report 2025-26, p.14 (Balaghat district mine) and p.81 (address list); pp.37-38: 660 m revised-depth high-speed vertical shaft project, with planned production expansion from 3,00,000 MT to 8,00,000 MT (stated; PDF text has a typo '3,00,000 lakh MT'). Postal address published; no verified mine coordinate.",
+      "geocode_query": null
+    },
+    {
+      "id": "moil-dongri-buzurg",
+      "company_id": "moil",
+      "name": "Dongri Buzurg Mine",
+      "location": "P.O. Dongri Buzurg, Tah. Tumsar, District Bhandara, Maharashtra 441907, India",
+      "asset_type": "Manganese ore mine",
+      "source": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+      "source_note": "Annual Report 2025-26, pp.14 and 81 (address list; also lists a 1,500 TPY EMD plant at Dongri Buzurg); p.37: planned 505 m production shaft and two ventilation shafts, tendering in progress. Postal address published; no verified mine coordinate.",
+      "geocode_query": null
     }
   ]
 }
