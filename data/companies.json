@@ -1,5 +1,5 @@
 {
-  "note": "Starter universe for the open-source research tool. 17 international small-cap asset-heavy / orphan names. Every figure states its source and as-of date, or is marked missing as 'not checked' or 'not enough data'.",
+  "note": "Starter universe for the open-source research tool. 18 international small-cap asset-heavy / orphan names. Every figure states its source and as-of date, or is marked missing as 'not checked' or 'not enough data'.",
   "companies": [
     {
       "id": "nittetsu-mining",
@@ -341,6 +341,26 @@
         "The dividend is cut again or covenant headroom narrows without a credible funding or asset-sale plan."
       ],
       "assets": ["ibstock-atlas", "ibstock-nostell", "ibstock-eclipse-cebastone"]
+    },
+    {
+      "id": "forterra",
+      "name": "Forterra plc",
+      "local_name": "Forterra plc",
+      "ticker": "FORT",
+      "exchange": "London Stock Exchange Main Market",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "sector": "Clay bricks, concrete blocks and precast concrete",
+      "lifecycle": "Mature / cyclical",
+      "market_cap": {"value": "288.19", "unit": "GBP m", "as_of": "2026-12-24", "source": "https://stockanalysis.com/quote/lon/FORT/market-cap/", "note": "third-party quote page (S&P Global Market Intelligence data), not a filing; price 144.40p at 2026-12-24 close"},
+      "free_float": {"value": null, "note": "not checked"},
+      "thesis": "UK manufacturer of clay bricks, concrete blocks and precast concrete products, with eight brick factories in seven locations and a £20m share buyback announced with FY2025 results. The case depends on whether housing and RMI demand recovers, the Desford, Wilnecote and Accrington projects lift output and cost efficiency, and capital returns continue.",
+      "kill_criteria": [
+        "UK brick market despatches remain weak into 2027 and adjusted EBITDA fails to meet the £55.6m company-compiled consensus, keeping leverage above 1.5x and net debt elevated.",
+        "Desford, Wilnecote or Accrington fails to deliver planned production and cost benefits, or restructuring actions do not hold the £2m annual cost saving.",
+        "The £20m buyback is paused, the dividend is cut, or covenant headroom narrows without a credible funding plan."
+      ],
+      "assets": ["forterra-desford", "forterra-wilnecote", "forterra-accrington"]
     }
   ]
 }

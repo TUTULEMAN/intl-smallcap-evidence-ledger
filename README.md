@@ -25,12 +25,12 @@ server and open `index.html`. There is no build step and no backend.
 
 - **What changed** (first screen): evidence rows filed since the last review (`2026-11-01`), ranked.
 - **Five decision views**: Enter, Hold, Add, Trim, Exit. Each shows the question from the spec and the cited rows that touch it.
-- **Evidence Ledger**: 41 cited rows across 17 asset-heavy international small caps (4 Japan, 3 Korea, 9 Europe, 1 India). Each row has company, country, event, date, magnitude versus shares outstanding / free float / market cap, primary source link, confidence and the decision it touches.
+- **Evidence Ledger**: 44 cited rows across 18 asset-heavy international small caps (4 Japan, 3 Korea, 10 Europe, 1 India). Each row has company, country, event, date, magnitude versus shares outstanding / free float / market cap, primary source link, confidence and the decision it touches.
 - **Thesis contracts**: one card per company with the thesis, kill criteria, and the rows that confirm, break or watch it.
 - **Monday review pack**: dated `2026-12-28`, a weekly review sequence anyone can reuse.
 - **Daily exception list**: maximum five rows filed since the last review, ranked; in-browser triage buttons.
 - **Haptic sound**: navigation feels physical, like the continuous-UI reference that inspired the altitude control. Zoom detents rise in pitch as you go Overview, Read, Inspect; expanding, collapsing, dragging to re-sort, traversing a decision edge, triage, sorting and the provenance note each have a short synthesized tick or thock (WebAudio, no audio files, no network), mirrored by vibration on devices that support it. Sound starts only after your first click and the SOUND ON/OFF toggle in the altitude bar is remembered in your browser.
-- **Physical Reality**: 23 registered assets. 12 have a free Sentinel-2 L2A availability check (scenes in the last 90 days within about 650 m of a recorded point; the point is not the plant polygon for every asset). 11 are marked "asset registered, no free image check yet". **No change detection was run and no physical change is claimed.**
+- **Physical Reality**: 26 registered assets. 12 have a free Sentinel-2 L2A availability check (scenes in the last 90 days within about 650 m of a recorded point; the point is not the plant polygon for every asset). 14 are marked "asset registered, no free image check yet". **No change detection was run and no physical change is claimed.**
 
 ## Corrections record
 
@@ -49,8 +49,8 @@ superseded lines.
 ## Files
 
 - `index.html`, `app.js`, `styles.css` - static site, no build step, no external scripts.
-- `data/companies.json` - 17 companies, thesis, kill criteria, market cap / free float with source or "not checked".
-- `data/evidence.json` - 41 evidence rows with primary source links and as-of dates.
+- `data/companies.json` - 18 companies, thesis, kill criteria, market cap / free float with source or "not checked".
+- `data/evidence.json` - 44 evidence rows with primary source links and as-of dates.
 - `data/assets.geo.json` - registered physical assets with address / coordinates source.
 - `data/physical_checks.json` - output of the free Sentinel-2 STAC availability check (as-of timestamp inside).
 - `data/link_allowlist.json` - URL-level link allowlist with one entry per exact URL, each naming host, every citing record in `records`, reason and `last_hand_checked` date. `expected_count` for `bot_blocked` and `tolerated_failures` counts URLs, not citations. An unlisted failing URL fails, a duplicate URL entry fails, a `records` list that differs from the actual citing records fails, a listed URL with no valid date fails, and a count that differs from the listed URLs fails.
@@ -144,7 +144,7 @@ Checks are run locally; there is no CI workflow in this repo yet. Contributions 
 
 ## Notes on the starter set
 
-- This is a starter set, not a 500-name universe. It is a hand-audited sample of 17 names and 23 assets.
+- This is a starter set, not a 500-name universe. It is a hand-audited sample of 18 names and 26 assets.
 - No prices, valuation, entry ladders or bear/base return scenarios are computed; the reader owns those assumptions.
 - Fields that a fuller product would carry but this tool does not have are labelled "not checked" or "not enough data".
 

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25T22:25:21Z",
+  "as_of": "2026-12-25T22:37:35Z",
   "physical_changes_claimed": 0,
   "constants": {
     "cloud_cover_threshold_pct": 30,
@@ -426,6 +426,18 @@
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
     },
     "ibstock-eclipse-cebastone": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "forterra-desford": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "forterra-wilnecote": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "forterra-accrington": {
       "status": "not_geocoded",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
     }

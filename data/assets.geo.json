@@ -241,6 +241,36 @@
       "source": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
       "source_note": "Annual Report 2025, PDF p.74: Board site visit to the Eclipse and Cebastone Factories, Ibstock, Leicestershire; PDF p.131 gives registered office at Leicester Road, Ibstock, Leicestershire LE67 6HS. Postal address published for the registered office; no verified factory coordinate.",
       "geocode_query": null
+    },
+    {
+      "id": "forterra-desford",
+      "company_id": "forterra",
+      "name": "Desford Brick Factory",
+      "location": "Desford, United Kingdom",
+      "asset_type": "Clay brick factory",
+      "source": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+      "source_note": "Annual Report 2025, PDF p.16: eight brick factories in seven locations with about 600 million bricks annual installed capacity; PDF p.7 describes the flagship brick factory at Desford. Town published; no verified site coordinate.",
+      "geocode_query": null
+    },
+    {
+      "id": "forterra-wilnecote",
+      "company_id": "forterra",
+      "name": "Wilnecote Brick Factory",
+      "location": "Wilnecote, United Kingdom",
+      "asset_type": "Clay brick factory",
+      "source": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+      "source_note": "Annual Report 2025, PDF p.7: reconstruction of the Wilnecote brick factory with a new specification-focused product range; PDF p.16 lists eight brick factories in seven locations. Town published; no verified site coordinate.",
+      "geocode_query": null
+    },
+    {
+      "id": "forterra-accrington",
+      "company_id": "forterra",
+      "name": "Accrington Brick Factory",
+      "location": "Accrington, United Kingdom",
+      "asset_type": "Clay brick factory and brick slip line",
+      "source": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+      "source_note": "Annual Report 2025, PDF p.5: new brick slip line alongside the traditional brick factory in Accrington; PDF p.16 lists eight brick factories in seven locations. Town published; no verified site coordinate.",
+      "geocode_query": null
     }
   ]
 }

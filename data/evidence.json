@@ -1003,6 +1003,78 @@
       "thesis_effect": "watch",
       "source_url": "https://assets.ctfassets.net/eta2vegx3yuv/2rWEEA1Jczf9OVifP1MPsn/b7fcc19a76324c3ee5d6125fa8b3cf2b/Ibstock-HY26-Results.pdf",
       "source_type": "Company interim results"
+    },
+    {
+      "id": "E42",
+      "company_id": "forterra",
+      "event_type": "FY2025 annual report: profit growth, dividend doubled and £20m buyback announced",
+      "category": "Capital allocation",
+      "decisions": [
+        "Hold",
+        "Add"
+      ],
+      "date": "2026-03-24",
+      "date_as_of": "Annual report published 2026-03-24 (PDF metadata); Board approved 2026-03-10; financial year ended 2025-12-31",
+      "title_original": "Forterra plc Annual Report and Accounts 2025",
+      "summary_en": "Forterra is a UK manufacturer of clay bricks, concrete blocks and precast concrete products. FY2025 revenue was £386.0m (FY2024: £344.3m), adjusted EBITDA £61.6m (£52.0m), adjusted PBT £36.0m (£22.1m) and statutory PBT £23.3m (£24.8m). Statutory EPS was 8.1p (8.3p) and adjusted EPS 12.6p (7.6p). Exceptional costs of £6.7m related to exiting Formpave and Bison Bespoke Precast; net debt before leases fell to £55.7m (£84.9m). Total dividend was 6.2p (3.0p) and a £20m share buyback was announced for 2026.",
+      "magnitude_text": "Announced share buyback £20m = 5.07% of £394.54m year-end market capitalisation (derived: 212,803,389 ordinary shares in issue at 2025-12-31 × £1.854 closing share price on 2025-12-31 = £394.54m; both inputs stated in Annual Report 2025). Revenue £386.0m vs £344.3m, up 12.1% (stated); adjusted EBITDA £61.6m vs £52.0m, up 18.5% (stated); adjusted PBT £36.0m vs £22.1m, up 62.9% (stated); statutory PBT £23.3m vs £24.8m; net debt £55.7m vs £84.9m; total dividend 6.2p vs 3.0p (stated).",
+      "magnitude_pct": 5.07,
+      "magnitude_basis": "year-end market capitalisation (derived: buyback / shares in issue × closing share price)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Annual Report 2025 PDF fetched from forterraplc.com and checked; strategic report PDF p.13, financial review PDF pp.30-32, five-year summary PDF p.3, directors' report PDF p.125, share price PDF p.116, shares in issue PDF p.178. Listed on the London Stock Exchange PDF p.176 and main-market admission referenced PDF p.141; the coverage doc lists no ticker trap for Forterra.",
+      "thesis_effect": "confirms",
+      "source_url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+      "source_type": "Company annual report"
+    },
+    {
+      "id": "E43",
+      "company_id": "forterra",
+      "event_type": "Annual report: seven disclosed holders own 43.43%; Cobas stake rises",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold",
+        "Exit"
+      ],
+      "date": "2026-03-24",
+      "date_as_of": "Annual report published 2026-03-24; substantial shareholdings at 2025-12-31 and 2026-03-10",
+      "title_original": "Forterra plc Annual Report and Accounts 2025",
+      "summary_en": "At 31 December 2025 Forterra disclosed seven holdings above 3%: Lansdowne Partners 22,802,737 shares (10.72%), Vulcan Value Partners 20,379,023 (9.58%), Cobas Asset Management 10,731,743 (5.04%, rising to 14,454,764 or 7.14% by 10 March 2026), Aberforth Partners 10,870,862 (5.11%), JO Hambro Capital Management 10,647,332 (5.00%), MFS Investment Management 10,550,158 (4.96%) and Kayne Anderson Rudnick 6,432,738 (3.02%). The Board announced a £20m share buyback programme to run over the remainder of 2026, with shares to be cancelled.",
+      "magnitude_text": "Seven disclosed holders held 92,414,593 shares = 43.43% of 212,803,389 issued shares at 2025-12-31 (derived: 22,802,737 + 20,379,023 + 10,731,743 + 10,870,862 + 10,647,332 + 10,550,158 + 6,432,738 = 92,414,593; inputs stated in Annual Report 2025; stated percentage sum 10.72% + 9.58% + 5.04% + 5.11% + 5.00% + 4.96% + 3.02% = 43.43%). By 10 March 2026 Cobas disclosed 14,454,764 shares (7.14%, stated).",
+      "magnitude_pct": 43.43,
+      "magnitude_basis": "issued shares (derived: disclosed holdings / shares in issue)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Annual Report 2025 PDF p.126 (printed p.125) substantial shareholdings table at 2025-12-31 and 2026-03-10; p.125 shares in issue; p.12 buyback. Share-count sum 92,414,593 is 43.43% of 212,803,389, matching the stated percentages. Only notified holdings above 3% are disclosed; free float not checked.",
+      "thesis_effect": "watch",
+      "source_url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+      "source_type": "Company annual report"
+    },
+    {
+      "id": "E44",
+      "company_id": "forterra",
+      "event_type": "H1 2026 results: profit down but margin up; £8.5m buyback completed",
+      "category": "Operating results",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2026-07-28",
+      "date_as_of": "Interim results dated 2026-07-28; six months ended 2026-06-30",
+      "title_original": "Forterra Interim Statement - Half Year to 30 June 2026",
+      "summary_en": "Forterra reported H1 2026 revenue of £168.8m (H1 2025: £195.1m), down 13.5% (like-for-like down 9.3%), adjusted EBITDA of £27.0m (£29.9m) with margin 16.0% (15.3%), adjusted PBT of £14.5m (£16.6m) and statutory PBT of £11.5m (£8.4m). Statutory EPS was 4.1p (2.9p) and adjusted EPS 5.1p (5.8p). Net debt before leases was £74.5m (£69.4m) and leverage 1.47x (1.05x at 31 December 2025). The interim dividend was cut to 1.7p from 1.9p. The £20m buyback had repurchased and cancelled 5.6m shares for £8.5m by the half year; a restructuring was expected to cut costs by £2m a year.",
+      "magnitude_text": "Buyback of 5.6m shares for £8.5m = 2.63% of 212,803,389 shares in issue at 2025-12-31 (derived: 5.6m / 212,803,389; inputs stated in Interim Results 2026 and Annual Report 2025), and £8.5m = 2.15% of £394.54m year-end market capitalisation (derived: £8.5m / (212,803,389 × £1.854); inputs stated in Annual Report 2025 and Interim Results 2026). Revenue £168.8m vs £195.1m; adjusted EBITDA £27.0m vs £29.9m; adjusted PBT £14.5m vs £16.6m; statutory PBT £11.5m vs £8.4m; net debt £74.5m vs £69.4m; leverage 1.47x vs 1.05x at year-end; interim dividend 1.7p vs 1.9p (stated).",
+      "magnitude_pct": 2.63,
+      "magnitude_basis": "shares in issue (derived: shares repurchased / shares in issue)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Interim results PDF fetched from forterraplc.com and checked; highlights PDF p.1, trading review PDF p.2, share buyback PDF p.11, borrowings PDF p.12; shares in issue and closing price from Annual Report 2025 pp.178 and 116. The coverage doc lists no ticker trap for Forterra.",
+      "thesis_effect": "confirms",
+      "source_url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/07/28061453/Forterra-Statement-Interim-Results-2026-Final.pdf",
+      "source_type": "Company interim results"
     }
   ]
 }
