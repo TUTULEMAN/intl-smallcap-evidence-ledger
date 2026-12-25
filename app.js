@@ -14,6 +14,8 @@
     view: "changed",
     ledger: { decision: "All", country: "All", text: "", sort: "date", dir: -1 },
     triage: {},
+    zoom: 1,
+    expanded: "__first__",
     unknownHash: ""
   };
 
@@ -75,7 +77,7 @@
     h += `<span class="chip ${r.thesis_effect}">THESIS: ${esc(r.thesis_effect.toUpperCase())}</span>`;
     h += `<span class="chip ${r.confidence === "High" ? "high" : r.confidence === "Medium" ? "med" : "low"}">CONFIDENCE: ${esc(r.confidence.toUpperCase())}</span>`;
     h += `<span class="chip ${r.materiality === "high" ? "high" : r.materiality === "medium" ? "med" : "low"}">MATERIALITY: ${esc(r.materiality.toUpperCase())}</span>`;
-    (r.decisions || []).forEach((d) => { h += `<span class="chip dec">${esc(d)}</span>`; });
+    (r.decisions || []).forEach((d) => { h += `<button type="button" class="chip dec" data-goto="dec-${esc(d)}" title="Traverse to the ${esc(d)} decision view">${esc(d)}</button>`; });
     return h;
   }
 
@@ -87,28 +89,42 @@
     return `<a href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "source_type"))}">${esc(r.source_type)} ↗</a>${extraLinks(r)}`;
   }
 
+  const GLYPH = { confirms: "◎", breaks: "◇", watch: "△", neutral: "∞" };
+  function signalBars(score) {
+    const lit = Math.max(1, Math.min(5, Math.round(score * 5)));
+    let h = '<span class="bars" aria-hidden="true">';
+    for (let i = 1; i <= 5; i++) h += `<i class="${i <= lit ? "on" : ""}" style="height:${3 + i * 2}px"></i>`;
+    return h + "</span>";
+  }
+
   function rankCard(r, idx) {
     const c = company(r.company_id);
-    return `<div class="rank-card">
+    const expanded = STATE.expanded === r.id || (STATE.expanded === "__first__" && idx === 0 && STATE.zoom > 0);
+    return `<article class="rank-card ${esc(r.thesis_effect)}${expanded ? " expanded" : ""}" draggable="true" data-row="${esc(r.id)}" tabindex="0" aria-expanded="${expanded ? "true" : "false"}" title="Click to expand. Drag to re-sort.">
       <div class="rank-num">${idx != null ? String(idx + 1).padStart(2, "0") : "+"}</div>
-      <div>
+      <div class="rank-main">
         <div class="rank-head">
+          <span class="glyph" aria-hidden="true">${GLYPH[r.thesis_effect] || "◇"}</span>
+          <span class="tick" data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.ticker)}</span>
           <span class="co">${esc(c.name)}</span>
-          <span class="tick" data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.ticker)} · ${esc(c.exchange)} · ${esc(c.country)}</span>
-          <span class="chip" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "event_type"))}">${esc(r.event_type)}</span>
-          <span class="chip">${esc(r.category)}</span>
+          <span class="ev-inline" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "event_type"))}">${esc(r.event_type)}</span>
+          <span class="score" data-pf="data/evidence.json" data-pd="${esc(evRowPath(r))}" title="Composite rank score: recency 45%, materiality 35%, confidence 10%, thesis effect 10%">σ ${r._score.toFixed(2)}</span>
+          ${signalBars(r._score)}
         </div>
-        <div class="ev-title" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "title_original"))}">${esc(r.title_original)}</div>
-        <div class="ev-sum" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "summary_en"))}">${esc(r.summary_en)}</div>
-        <div class="ev-mag" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "magnitude_text"))}">MAGNITUDE: ${esc(r.magnitude_text)}</div>
-        <div class="ev-foot">
-          <span class="mono"><span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "date"))}">${esc(r.date)}</span> · as-of: <span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "date_as_of"))}">${esc(r.date_as_of)}</span></span>
-          ${chipsForRow(r)}
-          ${sourceLink(r)}
-          <span data-pf="data/evidence.json" data-pd="${esc(evRowPath(r))}" title="Composite rank score: recency 45%, materiality 35%, confidence 10%, thesis effect 10%">rank ${r._score.toFixed(2)}</span>
+        <div class="rank-body">
+          <div class="rank-meta"><span data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.exchange)} / ${esc(c.country)}</span><span class="chip">${esc(r.category)}</span></div>
+          <div class="ev-title" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "title_original"))}">${esc(r.title_original)}</div>
+          <div class="ev-sum" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "summary_en"))}">${esc(r.summary_en)}</div>
+          <div class="ev-mag" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "magnitude_text"))}">MAGNITUDE: ${esc(r.magnitude_text)}</div>
+          <div class="ev-foot">
+            <span class="mono"><span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "date"))}">${esc(r.date)}</span> · as-of: <span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "date_as_of"))}">${esc(r.date_as_of)}</span></span>
+            ${chipsForRow(r)}
+            ${sourceLink(r)}
+            <span data-pf="data/evidence.json" data-pd="${esc(evRowPath(r))}" title="Composite rank score: recency 45%, materiality 35%, confidence 10%, thesis effect 10%">rank ${r._score.toFixed(2)}</span>
+          </div>
         </div>
       </div>
-    </div>`;
+    </article>`;
   }
 
   /* ---------- views ---------- */
@@ -418,7 +434,7 @@
       const c = company(r.company_id);
       const cur = STATE.triage[r.id];
       const btn = (k) => `<button data-triage="${r.id}" data-val="${k}" class="${cur === k ? "on" : ""}">${k}</button>`;
-      return `<div class="rank-card">
+      return `<div class="rank-card expanded" draggable="true" data-row="${esc(r.id)}">
         <div class="rank-num">${String(i + 1).padStart(2, "0")}</div>
         <div>
           <div class="rank-head">
@@ -618,6 +634,16 @@
     return h;
   }
 
+  const ZOOM_TEXT = ["OVERVIEW · ranked signal only", "READ · evidence in context", "INSPECT · full filing detail"];
+  function setZoom(z, rerender) {
+    STATE.zoom = Math.max(0, Math.min(2, Number(z) || 0));
+    document.body.dataset.zoom = String(STATE.zoom);
+    $$("[data-zoom]").forEach((b) => b.classList.toggle("on", Number(b.getAttribute("data-zoom")) === STATE.zoom));
+    const range = $("#zoom-range"); if (range) range.value = String(STATE.zoom);
+    const read = $("#zoom-read"); if (read) read.textContent = ZOOM_TEXT[STATE.zoom];
+    if (rerender !== false && D) render();
+  }
+
   function render() {
     $("#tabs").innerHTML = tabsHtml();
     const v = STATE.view;
@@ -632,6 +658,7 @@
     else html = viewChanged();
     if (STATE.unknownHash) html = `<div class="panel"><div class="note">Unknown link. Showing What changed instead.</div></div>` + html;
     $("#view").innerHTML = html;
+    const sv = $("#status-view"); if (sv) sv.textContent = v.replace("dec-", "DECISION / ").replace(/-/g, " ").toUpperCase();
     bindView();
     stampViewProvenance();
     window.scrollTo(0, 0);
@@ -659,6 +686,33 @@
         };
       });
     }
+    $$("[data-goto]").forEach((b) => {
+      b.onclick = (e) => { e.stopPropagation(); setView(b.getAttribute("data-goto")); };
+    });
+    let dragEl = null;
+    $$(".rank-card[data-row]").forEach((card) => {
+      card.addEventListener("click", (e) => {
+        if (e.target.closest("a,button,select,input")) return;
+        const id = card.getAttribute("data-row");
+        STATE.expanded = card.classList.contains("expanded") ? "" : id;
+        if (STATE.zoom === 0 && STATE.expanded) setZoom(new URLSearchParams(location.search).get("zoom") || 1, false);
+        render();
+      });
+      card.addEventListener("keydown", (e) => {
+        if (e.key !== "Enter" && e.key !== " ") return;
+        if (e.target.closest("a,button,select,input")) return;
+        e.preventDefault(); card.click();
+      });
+      card.addEventListener("dragstart", () => { dragEl = card; card.classList.add("dragging"); });
+      card.addEventListener("dragend", () => { card.classList.remove("dragging"); dragEl = null; });
+      card.addEventListener("dragover", (e) => {
+        if (!dragEl || dragEl === card || dragEl.parentNode !== card.parentNode) return;
+        e.preventDefault();
+        const box = card.getBoundingClientRect();
+        const after = e.clientY > box.top + box.height / 2;
+        card.parentNode.insertBefore(dragEl, after ? card.nextSibling : card);
+      });
+    });
     $$("[data-triage]").forEach((b) => {
       b.onclick = () => { STATE.triage[b.getAttribute("data-triage")] = b.getAttribute("data-val"); render(); };
     });
@@ -695,6 +749,9 @@
       const valid = ["changed", "ledger", "contracts", "monday", "exceptions", "physical"].concat(DECISIONS.map((d) => "dec-" + d.key));
       STATE.unknownHash = hash && !valid.includes(hash) ? hash : "";
       STATE.view = valid.includes(hash) ? hash : "changed";
+      $$("[data-zoom]").forEach((b) => { b.onclick = () => setZoom(b.getAttribute("data-zoom")); });
+      const zr = $("#zoom-range"); if (zr) zr.oninput = () => setZoom(zr.value);
+      setZoom(new URLSearchParams(location.search).get("zoom") || 1, false);
       $("#tabs").addEventListener("click", (e) => {
         const b = e.target.closest("button[data-view]");
         if (b) setView(b.getAttribute("data-view"));
