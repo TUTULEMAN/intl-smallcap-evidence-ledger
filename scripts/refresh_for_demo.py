@@ -8,7 +8,8 @@ Order in the default mode:
   2. Rebuild the derived data the site reads (data/site.json as_of from the fresh check).
   3. Run every check: build the single-file offline copy (make_offline_bundle.py),
      then validate_data.py, check_site.py, check_doc_numbers.py, check_live_figures.py,
-     check_live_figures.py --offline, check_links.py, node --check app.js, smoke_dom.js.
+     check_live_figures.py --offline, check_links.py, node --check app.js,
+     check_capped_rule.py, smoke_dom.js, check_ui_states.py (Playwright states).
   4. Compare every figure in docs/JON_DEMO.md with the fresh data.
 
 If a doc figure no longer matches, the script prints the doc line, the old value
@@ -67,6 +68,10 @@ def summary_line(out, fallback="ok"):
     for line in out.splitlines():
         s = line.strip()
         if re.match(r"^check_live_figures\.py: (?:PASS|FAIL) \(", s):
+            return s
+        if re.match(r"^check_capped_rule\.py: (?:PASS|FAIL) \(", s):
+            return s
+        if re.match(r"^check_ui_states\.py: (?:PASS|FAIL) \(", s):
             return s
         if re.match(r"^(validate_data|check_site|check_doc_numbers|check_links|make_offline_bundle)\.py:", s):
             return s
@@ -223,6 +228,12 @@ def run_all_checks(node_path):
     code, out = run_cmd(["node", "--check", str(ROOT / "app.js")], timeout=60)
     add("node --check app.js", code, out)
 
+    node_env = os.environ.copy()
+    if node_path:
+        node_env["NODE_PATH"] = node_path
+    code, out = run_cmd([sys.executable, "scripts/check_capped_rule.py"], timeout=120, env=node_env)
+    add("check_capped_rule.py", code, out)
+
     if node_path:
         code, out = run_smoke(node_path)
         add("smoke_dom.js (local)", code, out)
@@ -232,6 +243,9 @@ def run_all_checks(node_path):
             "ok": False, "note": "",
         })
         print("  smoke_dom.js (local): exit 1 FAIL | jsdom not available; set NODE_PATH")
+
+    code, out = run_cmd([sys.executable, "scripts/check_ui_states.py"], timeout=300)
+    add("check_ui_states.py", code, out)
     return results
 
 
