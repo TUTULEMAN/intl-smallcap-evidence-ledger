@@ -434,9 +434,9 @@ function resolveMarker(entry, actualText) {
   // A render expression must read at least one data-backed name. A literal or
   // non-data expression (for example __fig((5), "5", ...)) is a hard-coded number.
   (function () {
-    const stripped = expr.replace(/"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|`(?:\\.|[^`\\])*`/g, " ");
+    const stripped = expr.replace(/"(?:\\\\.|[^"\\\\])*"|'(?:\\\\.|[^'\\\\])*'|`(?:\\\\.|[^`\\\\])*`/g, " ");
     const ids = [];
-    const rx = /(^|[^.\w$])([A-Za-z_$][\w$]*)/g;
+    const rx = /(^|[^.\\w$])([A-Za-z_$][\\w$]*)/g;
     let m;
     while ((m = rx.exec(stripped))) ids.push(m[2]);
     const allowed = new Set(Object.keys(raw).concat(["D", "company", "asset", "check"]));
@@ -505,6 +505,9 @@ function methodNumber(re) {
   const m = String(DATA.checks.method || "").match(re);
   return m ? Number(m[1]) : null;
 }
+function escapeRegExp(s) {
+  return String(s).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
 
 /* ---------- render in Chromium and resolve ---------- */
 (async () => {
@@ -533,12 +536,121 @@ function methodNumber(re) {
   await page.waitForSelector("#tabs button");
   const allTokens = [];
   const viewsSeen = [];
+  const sentenceCandidates = [];
+  let sentencesChecked = 0;
+  const contactSamples = [];
+  let contractCards = [];
+  let assetSceneLines = {};
   for (const v of VIEWS) {
     await page.click(`#tabs button[data-view="${v}"]`);
     await page.waitForTimeout(60);
     const tokens = await extractView(page, v);
     allTokens.push(...tokens);
     viewsSeen.push(v);
+    const sentenceScan = await page.evaluate(() => {
+      const clean = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
+      let total = 0;
+      const out = [];
+      const seen = new Set();
+      const scanned = new Set();
+      const root = document.querySelector("#view");
+      if (!root) return { total: 0, candidates: out };
+      const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+      let node;
+      while ((node = walker.nextNode())) {
+        const el = node.parentElement;
+        if (!el || el.closest("script,style") || el.getClientRects().length === 0) continue;
+        const cs = getComputedStyle(el);
+        if (cs.display === "none" || cs.visibility === "hidden") continue;
+        if (!/[0-9]/.test(node.nodeValue || "")) continue;
+        const evLink = el.closest(".ev-link");
+        let block = el;
+        let label = "Text";
+        if (evLink) {
+          block = Array.from(evLink.children).find((x) => x.tagName === "SPAN" && !x.classList.contains("d") && !x.classList.contains("chip")) || evLink;
+          const contract = evLink.closest(".contract");
+          const h3 = contract ? contract.querySelector("h3") : null;
+          label = "Thesis contracts / " + (h3 ? clean(h3.textContent) : "contract") + " / Evidence link text";
+        } else if (el.closest(".ev-mag")) {
+          block = el.closest(".ev-mag");
+          const rc = block.closest(".rank-card");
+          const co = rc ? rc.querySelector(".co") : null;
+          label = (co ? "Rank card " + clean(co.textContent) : "Rank card") + " / MAGNITUDE";
+        } else if (el.closest(".obs > div")) {
+          block = el.closest(".obs > div");
+          const asset = block.closest(".asset");
+          const nm = asset ? asset.querySelector(".name") : null;
+          label = "Physical Reality / " + (nm ? clean(nm.textContent) : "asset") + " / Observation";
+        } else if (el.closest(".kv")) {
+          block = el.closest(".kv");
+          const contract = block.closest(".contract");
+          const h3 = contract ? contract.querySelector("h3") : null;
+          label = "Thesis contracts / " + (h3 ? clean(h3.textContent) : "contract") + " / Key value";
+        } else if (el.closest("td")) {
+          block = el.closest("td");
+        } else if (el.closest("li")) {
+          block = el.closest("li");
+        } else if (el.closest(".note")) {
+          block = el.closest(".note");
+        } else if (el.closest(".stat")) {
+          block = el.closest(".stat");
+        } else if (el.closest(".small")) {
+          block = el.closest(".small");
+        }
+        if (scanned.has(block)) continue;
+        scanned.add(block);
+        const raw = clean(block.textContent);
+        if (!raw || raw.length > 800) continue;
+        for (const piece of raw.split(/(?<![Nn]o\.)(?<=[.!?])\s+/)) {
+          const s = piece.trim();
+          if (!s || !/[0-9]/.test(s)) continue;
+          total++;
+          const endsDigitPeriod = /[\d,]\.$/.test(s);
+          const danglingOp = /[=+\-*/×÷<>~≈(]\s*\.?$/.test(s);
+          if (!endsDigitPeriod && !danglingOp) continue;
+          const key = label + " :: " + s;
+          if (seen.has(key)) continue;
+          seen.add(key);
+          out.push({ text: s.slice(0, 320), label, kind: endsDigitPeriod ? "decimal" : "operator" });
+        }
+      }
+      return { total, candidates: out };
+    });
+    sentencesChecked += sentenceScan.total;
+    for (const s of sentenceScan.candidates) sentenceCandidates.push(Object.assign({ view: v }, s));
+    const contact = await page.evaluate(() => {
+      const text = document.body ? document.body.innerText : "";
+      const links = Array.from(document.querySelectorAll("a[href]")).map((a) => a.getAttribute("href") || "").filter((h) => /^(?:tel|mailto):/i.test(h));
+      return { text, links };
+    });
+    contactSamples.push({ view: v, text: contact.text, links: contact.links });
+    if (v === "contracts") {
+      contractCards = await page.evaluate(() => {
+        const clean = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
+        return Array.from(document.querySelectorAll("#view .contract")).map((card) => {
+          const h3 = card.querySelector("h3");
+          const kv = Array.from(card.querySelectorAll(".kv span")).map((x) => clean(x.textContent));
+          return {
+            name: h3 ? clean(h3.textContent) : "",
+            marketCap: kv.find((t) => /^Market cap:/.test(t)) || "",
+            freeFloat: kv.find((t) => /^Free float:/.test(t)) || "",
+            physicalAssets: kv.find((t) => /^Physical assets:/.test(t)) || "",
+          };
+        });
+      });
+    }
+    if (v === "physical") {
+      assetSceneLines = await page.evaluate(() => {
+        const clean = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
+        const out = {};
+        document.querySelectorAll("#view .asset").forEach((card) => {
+          const nm = card.querySelector(".name");
+          const line = Array.from(card.querySelectorAll(".obs > div")).map((d) => clean(d.textContent)).find((t) => /^SCENES IN 90-DAY WINDOW:/.test(t)) || "";
+          if (nm) out[clean(nm.textContent)] = line;
+        });
+        return out;
+      });
+    }
   }
   const registry = await page.evaluate(() => window.__figs || []);
   const rules = await page.evaluate(() => {
@@ -590,14 +702,11 @@ function methodNumber(re) {
     if (t.isSectionNo) {
       ignored.push({ rule: "Section numbers", reason: "Monday pack section number 01 to 09, not a figure", where, view: t.view }); continue;
     }
-    if (t.token === "0" && /Physical changes claimed/.test(context)) {
-      ignored.push({ rule: "Zero physical changes statement", reason: "scope statement that change detection was not run, not a measured value (needs Max decision if a data field is wanted)", where, view: t.view }); continue;
-    }
     if (/^30%?$/.test(t.token) && /under\s+30%/.test(context)) {
       ignored.push({ rule: "Cloud cover threshold", reason: "30 is the threshold in the data field name scenes_under_30pct_cloud, not a stored data value", where, view: t.view }); continue;
     }
     if (/^5$/.test(t.token) && /about\s+5\s+days/.test(context)) {
-      ignored.push({ rule: "Revisit note", reason: "explanatory note on satellite revisit (about 5 days); no such value is stored in data/", where, view: t.view }); continue;
+      ignored.push({ rule: "Revisit note", reason: "nominal Sentinel-2 revisit note (about 5 days), stated as nominal; no measured value is stored in data/", where, view: t.view }); continue;
     }
     // sourced constants
     if (/650\s*m\b/.test(context) && t.token === "650") {
@@ -615,6 +724,84 @@ function methodNumber(re) {
       continue;
     }
     failures.push({ kind: "unsourced", view: t.view, viewName: VIEW_NAMES[t.view], label: t.label, expected: "a value from data/*.json", actual: t.token, why: "visible number has no data source (hard-coded text in app.js or index.html)", token: t.token, context });
+  }
+  /* figure sentences: no cut decimal and no dangling operator */
+  for (const c of sentenceCandidates) {
+    let bad = null;
+    if (c.kind === "decimal") {
+      const stem = c.text.slice(0, -1);
+      const rx = new RegExp(escapeRegExp(stem) + "\\.\\d");
+      if (stringLeaves.some((s) => rx.test(s))) {
+        bad = { expected: "complete sentence; no cut decimal", why: "figure sentence ends in a partial decimal (matches a stored value that continues with a digit)" };
+      }
+    }
+    if (!bad && c.kind === "operator") {
+      bad = { expected: "complete sentence; no dangling operator", why: "figure sentence ends in a dangling operator" };
+    }
+    if (bad) {
+      failures.push({ kind: "sentence", view: c.view, viewName: VIEW_NAMES[c.view] || c.view, label: c.label, expected: bad.expected, actual: c.text, why: bad.why });
+    }
+  }
+  /* third-party quote-page figures must carry the third-party label on the page */
+  let thirdPartyChecked = 0;
+  for (const c of DATA.companies) {
+    for (const [field, fieldLabel, cardField] of [["market_cap", "Market cap", "marketCap"], ["free_float", "Free float", "freeFloat"]]) {
+      const f = c[field] || {};
+      if (!/third-party|quote\s*page/i.test(String(f.note || ""))) continue;
+      thirdPartyChecked++;
+      const card = contractCards.find((x) => x.name === c.name);
+      const row = card ? card[cardField] : "";
+      const hasLabel = /third-party/i.test(row);
+      const hasValue = !f.value || row.includes(String(f.value));
+      if (!card || !hasLabel || !hasValue) {
+        failures.push({
+          kind: "third-party", view: "contracts", viewName: VIEW_NAMES.contracts,
+          label: `Contract ${c.name} / ${fieldLabel}`,
+          expected: `third-party label on the figure (data note: ${f.note})`,
+          actual: row || "not rendered",
+          why: "figure from a third-party quote page is not labelled as third-party on the page",
+        });
+      }
+    }
+  }
+  /* capped scene counts must never render as exact */
+  let sceneCountChecked = 0;
+  let cappedSceneCounts = 0;
+  for (const [aid, ch] of Object.entries(DATA.checks.assets || {})) {
+    if (!ch || ch.status !== "checked" || !ch.stac) continue;
+    sceneCountChecked++;
+    const s = ch.stac;
+    if (s.count_capped !== true) continue;
+    cappedSceneCounts++;
+    const a = DATA.assets.assets.find((x) => x.id === aid);
+    const nm = a ? a.name : aid;
+    const need = `at least ${s.scenes_in_window}`;
+    const needClear = `at least ${s.scenes_under_30pct_cloud}`;
+    const line = assetSceneLines[nm] || "";
+    if (!line.includes(need) || !line.includes(needClear)) {
+      const actual = line ? line.replace(/^SCENES IN 90-DAY WINDOW:\s*/, "") : "not rendered";
+      failures.push({
+        kind: "capped", view: "physical", viewName: VIEW_NAMES.physical,
+        label: `Asset ${nm} / SCENES IN 90-DAY WINDOW`,
+        expected: `${need} scenes (${needClear} with cloud cover under 30%) - count is capped`,
+        actual,
+        why: "capped scene count is rendered as exact",
+      });
+    }
+    const comp = a ? DATA.companies.find((c) => c.id === a.company_id) : null;
+    if (comp) {
+      const card = contractCards.find((x) => x.name === comp.name);
+      const row = card ? card.physicalAssets : "";
+      if (!row.includes(need)) {
+        failures.push({
+          kind: "capped", view: "contracts", viewName: VIEW_NAMES.contracts,
+          label: `Contract ${comp.name} / Physical assets / ${nm} scenes in window`,
+          expected: `${need} in 90 days - count is capped`,
+          actual: row || "not rendered",
+          why: "capped scene count is rendered as exact",
+        });
+      }
+    }
   }
   if (OFFLINE_PATH) {
     const diffs = [];
@@ -650,13 +837,19 @@ function methodNumber(re) {
   const PHONE_JPKR = /(?<!\d)(?:\+?81[\s-]?\d{1,4}[\s-]\d{1,4}[\s-]\d{3,4}|0\d{1,4}-\d{1,4}-\d{3,4}|0\d{1,4}\(\d{1,4}\)\d{3,4}|\+?82[\s-]?(?:0)?\d{1,2}[\s-]\d{3,4}[\s-]\d{4}|0\d{1,2}-\d{3,4}-\d{4})(?!\d)/g;
   const emailHits = [];
   const phoneHits = [];
-  const bm = rules.bodyText.match(EMAIL);
-  if (bm) emailHits.push(...bm);
-  const hm = rules.html.match(/mailto:[^"'\s<]+/g);
-  if (hm) emailHits.push(...hm);
-  let pm;
-  while ((pm = PHONE.exec(rules.bodyText))) phoneHits.push(pm[0]);
-  while ((pm = PHONE_JPKR.exec(rules.bodyText))) phoneHits.push(pm[0]);
+  for (const sample of contactSamples) {
+    const vn = VIEW_NAMES[sample.view] || sample.view;
+    const eAll = sample.text.match(new RegExp(EMAIL.source, "g"));
+    if (eAll) for (const x of eAll) emailHits.push(vn + ": " + x);
+    for (const h of sample.links || []) {
+      if (/^tel:/i.test(h)) phoneHits.push(vn + ": " + h);
+      else if (/^mailto:/i.test(h)) emailHits.push(vn + ": " + h);
+    }
+    const pAll = sample.text.match(PHONE);
+    if (pAll) for (const x of pAll) phoneHits.push(vn + ": " + x);
+    const pJk = sample.text.match(PHONE_JPKR);
+    if (pJk) for (const x of pJk) phoneHits.push(vn + ": " + x);
+  }
   const out = {
     viewsSeen,
     expectedViews: VIEWS,
@@ -668,6 +861,11 @@ function methodNumber(re) {
     ownerLine,
     phoneHits,
     emailHits,
+    contactViews: contactSamples.length,
+    sentencesChecked,
+    thirdPartyChecked,
+    sceneCountChecked,
+    cappedSceneCounts,
     pageErrors,
     registryCount: registry.length,
     mode: OFFLINE_PATH ? "offline" : "http",
