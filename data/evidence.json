@@ -536,7 +536,7 @@
       ],
       "date": "2026-04-15",
       "date_as_of": "Ad hoc release date (17:59 CEST)",
-      "title_original": "HEIDELBERG adjusts earnings forecast for the 2025/2026 financial year",
+      "title_original": "HEIDELBERG adjusts earnings forecast for the 2033/2034 financial year",
       "summary_en": "FY2025/26 adjusted EBITDA margin now guided at about 6.6%. The previous forecast had anticipated an improvement over the prior-year 7.1%.",
       "magnitude_text": "Margin revision only: at least 0.5 percentage points below the prior-year 7.1% and below 'improvement' guidance. Financial magnitude: not enough data.",
       "magnitude_pct": null,
@@ -562,7 +562,7 @@
       "date_as_of": "Q2 FY2026/27 release date",
       "title_original": "HEIDELBERG press release on Q2 FY2026/27",
       "summary_en": "Q2 FY2026/27 release shows a further guidance adjustment to an adjusted EBITDA margin of 5.6-6.6% for FY2026/27.",
-      "magnitude_text": "Adjusted EBITDA margin guidance 5.6-6.6%, below the 6.6% delivered for FY2025/26. Financial magnitude: not enough data.",
+      "magnitude_text": "Adjusted EBITDA margin guidance 5.6-6.6%: the midpoint 6.1% is below the 6.6% delivered for FY2025/26, and the top of the range equals it. Financial magnitude: not enough data.",
       "magnitude_pct": null,
       "magnitude_basis": "not enough data (margin guidance only)",
       "magnitude_derived": false,
@@ -637,17 +637,24 @@
       "date": "2024-08-09",
       "date_as_of": "Release date",
       "title_original": "Insider information, profit warning: Ponsse lowers its guidance for 2024",
-      "summary_en": "Ponsse cut 2024 operating profit guidance to 'significantly lower' than 2023 (EUR 47.2m) from 'slightly weaker', citing weaker-than-expected profitability at its Brazilian subsidiary. Delivered FY2024 operating profit was EUR 36.8m.",
-      "magnitude_text": "Delivered FY2024 operating profit EUR 36.8m vs initial guidance of EUR 47.2m = -22.0% (derived from the two cited releases).",
+      "summary_en": "Ponsse lowered 2024 operating profit guidance to 'significantly lower' than 2023 (EUR 47.2m) from the earlier guidance of 'slightly lower' than 2023, citing significantly weaker-than-expected profitability at its Brazilian subsidiary. Delivered FY2024 operating profit was EUR 36.8m.",
+      "magnitude_text": "No numeric 2024 guidance was given: guidance moved from 'slightly lower' to 'significantly lower' than 2023 operating profit EUR 47.2m. Delivered FY2024 operating profit EUR 36.8m vs FY2023 EUR 47.2m = -22.0% (derived from the two cited releases).",
       "magnitude_pct": 22.0,
-      "magnitude_basis": "operating profit vs initial guidance (derived)",
+      "magnitude_basis": "FY2024 operating profit vs FY2023 (derived)",
       "magnitude_derived": true,
       "materiality": "high",
       "confidence": "High",
-      "confidence_note": "Company release page fetched and checked; delivered figure from the FY2024 release.",
+      "confidence_note": "Both company release pages fetched and checked.",
       "thesis_effect": "breaks",
       "source_url": "https://www.ponsse.com/company/investors/releases/-/asset_publisher/XbANRjhQNz7o/content/insider-information-profit-warning-ponsse-lowers-its-guidance-for-2024",
-      "source_type": "Company stock exchange release"
+      "source_type": "Company stock exchange release",
+      "extra_sources": [
+        {
+          "label": "Ponsse financial statements release, 18 Feb 2025 (FY2024 operating profit EUR 36.8m)",
+          "url": "https://www.ponsse.com/company/investors/releases/-/asset_publisher/XbANRjhQNz7o/content/ponsse-s-financial-statements-for-1-january-31-december-2024",
+          "date": "2025-02-18"
+        }
+      ]
     },
     {
       "id": "E28",
@@ -746,7 +753,7 @@
       "date_as_of": "AGM date",
       "title_original": "Deliberazioni dell'Assemblea Ordinaria dei Soci di Danieli & C. S.p.A.",
       "summary_en": "AGM approved a dividend of EUR 0.3146 per ordinary share and EUR 0.3353 per savings share (total EUR 22,915,397.16) for the year to 30 June 2026, with consolidated net profit of EUR 230.4m and equity of EUR 2,973.8m. It renewed the buyback authority up to 20% of share capital.",
-      "magnitude_text": "Dividend +1.5% per ordinary share (EUR 0.3100 to EUR 0.3146); payout EUR 22.9m = 9.9% of consolidated net profit (derived).",
+      "magnitude_text": "Dividend +1.5% per ordinary share (EUR 0.3100 to EUR 0.3146); total dividend EUR 22,915,397.16 = 9.9% of consolidated net profit EUR 230.4m (derived; both inputs stated in release).",
       "magnitude_pct": 1.5,
       "magnitude_basis": "dividend per share",
       "magnitude_derived": true,
