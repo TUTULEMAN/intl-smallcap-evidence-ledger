@@ -351,3 +351,6 @@ tr:hover td{background:#1a110c}
 
 .tabs .grp-label{padding-left:10px}
 .tabs{gap:2px}
+
+#sound-toggle{margin-left:auto;letter-spacing:.08em}
+@media(max-width:900px){#sound-toggle{margin-left:0}}

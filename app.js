@@ -21,6 +21,98 @@
 
   let D = null; // loaded data
 
+  /* ---------- haptic sound layer ----------
+     Continuous-UI reference: navigation should feel physical. Every sound is
+     synthesized with WebAudio (no audio files, no network), starts only after
+     a user gesture, stays quiet, and can be muted with the SOUND toggle in
+     the altitude bar (persisted in localStorage). navigator.vibrate mirrors
+     the same events on devices that support it. */
+  const HAPTIC = (() => {
+    let ctx = null, master = null, noiseBuf = null;
+    let enabled = true;
+    try { enabled = localStorage.getItem("smallcap-codex-sound") !== "off"; } catch (e) { /* private mode */ }
+    function ensure() {
+      if (!enabled) return null;
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return null;
+      if (!ctx) {
+        ctx = new AC();
+        master = ctx.createGain();
+        master.gain.value = 0.5;
+        const comp = ctx.createDynamicsCompressor();
+        master.connect(comp); comp.connect(ctx.destination);
+        noiseBuf = ctx.createBuffer(1, ctx.sampleRate * 0.25, ctx.sampleRate);
+        const ch = noiseBuf.getChannelData(0);
+        for (let i = 0; i < ch.length; i++) ch[i] = (Math.random() * 2 - 1) * (1 - i / ch.length);
+      }
+      if (ctx.state === "suspended") ctx.resume();
+      return ctx;
+    }
+    function env(gain, t, peak, dur) {
+      gain.gain.setValueAtTime(0.0001, t);
+      gain.gain.exponentialRampToValueAtTime(peak, t + 0.004);
+      gain.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    }
+    function tone(freq, dur, peak, type, glideTo, delay) {
+      const c = ensure(); if (!c) return;
+      const t = c.currentTime + (delay || 0);
+      const o = c.createOscillator(), g = c.createGain();
+      o.type = type || "sine"; o.frequency.setValueAtTime(freq, t);
+      if (glideTo) o.frequency.exponentialRampToValueAtTime(glideTo, t + dur);
+      env(g, t, peak, dur); o.connect(g); g.connect(master);
+      o.start(t); o.stop(t + dur + 0.02);
+    }
+    function click(freq, dur, peak, delay) {
+      const c = ensure(); if (!c) return;
+      const t = c.currentTime + (delay || 0);
+      const src = c.createBufferSource(); src.buffer = noiseBuf;
+      const f = c.createBiquadFilter(); f.type = "bandpass"; f.frequency.value = freq; f.Q.value = 7;
+      const g = c.createGain(); env(g, t, peak, dur);
+      src.connect(f); f.connect(g); g.connect(master);
+      src.start(t); src.stop(t + dur + 0.02);
+    }
+    function buzz(pattern) {
+      if (enabled && navigator.vibrate) { try { navigator.vibrate(pattern); } catch (e) { /* unsupported */ } }
+    }
+    const sounds = {
+      tick() { click(3200, 0.035, 0.10); buzz(4); },
+      detent(level) { /* altitude notch: pitch rises as you zoom in */
+        const base = [520, 760, 1080][level] || 760;
+        click(2400 + level * 700, 0.04, 0.12);
+        tone(base, 0.09, 0.05, "triangle", base * 1.5);
+        buzz(8);
+      },
+      expand() { click(2100, 0.04, 0.10); tone(440, 0.11, 0.045, "sine", 880); buzz(10); },
+      collapse() { click(1700, 0.04, 0.09); tone(760, 0.10, 0.04, "sine", 380); buzz(6); },
+      traverse() { click(2800, 0.035, 0.10); tone(660, 0.08, 0.04, "triangle", 990, 0.03); buzz([6, 24, 6]); },
+      grab() { tone(180, 0.07, 0.07, "sine", 120); click(1200, 0.05, 0.08); buzz(12); },
+      drop() { tone(140, 0.10, 0.09, "sine", 70); click(900, 0.05, 0.10, 0.01); buzz([14, 30, 8]); },
+      resort() { click(3600, 0.025, 0.05); },
+      triage() { click(3000, 0.035, 0.10); tone(880, 0.07, 0.04, "triangle"); buzz(8); },
+      sort() { click(2600, 0.03, 0.08); click(3400, 0.03, 0.08, 0.045); buzz(5); },
+      open() { tone(523, 0.09, 0.04, "sine", 784); buzz(8); },
+      close() { tone(784, 0.09, 0.035, "sine", 523); buzz(5); }
+    };
+    return {
+      play(name, arg) { if (enabled && sounds[name]) sounds[name](arg); },
+      get enabled() { return enabled; },
+      toggle() {
+        enabled = !enabled;
+        try { localStorage.setItem("smallcap-codex-sound", enabled ? "on" : "off"); } catch (e) { /* ignore */ }
+        if (enabled) sounds.detent(1); else if (navigator.vibrate) navigator.vibrate(0);
+        return enabled;
+      }
+    };
+  })();
+  function syncSoundToggle() {
+    const b = $("#sound-toggle");
+    if (!b) return;
+    b.textContent = HAPTIC.enabled ? "SOUND ON" : "SOUND OFF";
+    b.classList.toggle("on", HAPTIC.enabled);
+    b.setAttribute("aria-pressed", HAPTIC.enabled ? "true" : "false");
+  }
+
+
   const $ = (sel, root) => (root || document).querySelector(sel);
   const $$ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -620,6 +712,7 @@
     const id = pv.getAttribute("data-prov") || "";
     body.innerHTML = `<div class="prov-note"><strong>${esc(value)}</strong> · source <span class="mono">${esc(file)}</span> · field <span class="mono">${esc(field)}</span> · fetched <span class="mono">${esc(fetched)}</span> · sha256 <span class="mono">${esc(sha)}</span> · id <span class="mono">${esc(id)}</span></div>`;
     modal.hidden = false;
+    HAPTIC.play("open");
   }
 
   function tabsHtml() {
@@ -635,12 +728,14 @@
   }
 
   const ZOOM_TEXT = ["OVERVIEW · ranked signal only", "READ · evidence in context", "INSPECT · full filing detail"];
-  function setZoom(z, rerender) {
+  function setZoom(z, rerender, silent) {
+    const prevZoom = STATE.zoom;
     STATE.zoom = Math.max(0, Math.min(2, Number(z) || 0));
     document.body.dataset.zoom = String(STATE.zoom);
     $$("[data-zoom]").forEach((b) => b.classList.toggle("on", Number(b.getAttribute("data-zoom")) === STATE.zoom));
     const range = $("#zoom-range"); if (range) range.value = String(STATE.zoom);
     const read = $("#zoom-read"); if (read) read.textContent = ZOOM_TEXT[STATE.zoom];
+    if (!silent && STATE.zoom !== prevZoom) HAPTIC.play("detent", STATE.zoom);
     if (rerender !== false && D) render();
   }
 
@@ -682,20 +777,22 @@
           const k = th.getAttribute("data-sort");
           if (STATE.ledger.sort === k) STATE.ledger.dir *= -1;
           else { STATE.ledger.sort = k; STATE.ledger.dir = k === "date" ? -1 : 1; }
-          render();
+          HAPTIC.play("sort"); render();
         };
       });
     }
     $$("[data-goto]").forEach((b) => {
-      b.onclick = (e) => { e.stopPropagation(); setView(b.getAttribute("data-goto")); };
+      b.onclick = (e) => { e.stopPropagation(); HAPTIC.play("traverse"); setView(b.getAttribute("data-goto")); };
     });
     let dragEl = null;
     $$(".rank-card[data-row]").forEach((card) => {
       card.addEventListener("click", (e) => {
         if (e.target.closest("a,button,select,input")) return;
         const id = card.getAttribute("data-row");
-        STATE.expanded = card.classList.contains("expanded") ? "" : id;
-        if (STATE.zoom === 0 && STATE.expanded) setZoom(new URLSearchParams(location.search).get("zoom") || 1, false);
+        const wasExpanded = card.classList.contains("expanded");
+        STATE.expanded = wasExpanded ? "" : id;
+        HAPTIC.play(wasExpanded ? "collapse" : "expand");
+        if (STATE.zoom === 0 && STATE.expanded) setZoom(new URLSearchParams(location.search).get("zoom") || 1, false, true);
         render();
       });
       card.addEventListener("keydown", (e) => {
@@ -703,18 +800,20 @@
         if (e.target.closest("a,button,select,input")) return;
         e.preventDefault(); card.click();
       });
-      card.addEventListener("dragstart", () => { dragEl = card; card.classList.add("dragging"); });
-      card.addEventListener("dragend", () => { card.classList.remove("dragging"); dragEl = null; });
+      card.addEventListener("dragstart", () => { dragEl = card; card.classList.add("dragging"); HAPTIC.play("grab"); });
+      card.addEventListener("dragend", () => { card.classList.remove("dragging"); dragEl = null; HAPTIC.play("drop"); });
       card.addEventListener("dragover", (e) => {
         if (!dragEl || dragEl === card || dragEl.parentNode !== card.parentNode) return;
         e.preventDefault();
         const box = card.getBoundingClientRect();
         const after = e.clientY > box.top + box.height / 2;
+        const before = dragEl.nextSibling;
         card.parentNode.insertBefore(dragEl, after ? card.nextSibling : card);
+        if (dragEl.nextSibling !== before) HAPTIC.play("resort");
       });
     });
     $$("[data-triage]").forEach((b) => {
-      b.onclick = () => { STATE.triage[b.getAttribute("data-triage")] = b.getAttribute("data-val"); render(); };
+      b.onclick = () => { STATE.triage[b.getAttribute("data-triage")] = b.getAttribute("data-val"); HAPTIC.play("triage"); render(); };
     });
   }
 
@@ -751,17 +850,19 @@
       STATE.view = valid.includes(hash) ? hash : "changed";
       $$("[data-zoom]").forEach((b) => { b.onclick = () => setZoom(b.getAttribute("data-zoom")); });
       const zr = $("#zoom-range"); if (zr) zr.oninput = () => setZoom(zr.value);
-      setZoom(new URLSearchParams(location.search).get("zoom") || 1, false);
+      setZoom(new URLSearchParams(location.search).get("zoom") || 1, false, true);
+      syncSoundToggle();
+      const st = $("#sound-toggle"); if (st) st.onclick = () => { HAPTIC.toggle(); syncSoundToggle(); };
       $("#tabs").addEventListener("click", (e) => {
         const b = e.target.closest("button[data-view]");
-        if (b) setView(b.getAttribute("data-view"));
+        if (b && b.getAttribute("data-view") !== STATE.view) { HAPTIC.play("traverse"); setView(b.getAttribute("data-view")); }
       });
       render();
       stampChromeProvenance();
       const mclose = $("#modal-close");
-      if (mclose) mclose.onclick = () => { $("#modal").hidden = true; };
+      if (mclose) mclose.onclick = () => { $("#modal").hidden = true; HAPTIC.play("close"); };
       const modalEl = $("#modal");
-      if (modalEl) modalEl.addEventListener("click", (e) => { if (e.target === modalEl) modalEl.hidden = true; });
+      if (modalEl) modalEl.addEventListener("click", (e) => { if (e.target === modalEl) { modalEl.hidden = true; HAPTIC.play("close"); } });
     }).catch(() => {
       $("#view").innerHTML = `<div class="empty">Could not load data files. Check your connection, or open dist/smallcap-codex-offline.html from the project folder.</div>`;
     });
@@ -795,7 +896,7 @@
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
       const m = $("#modal");
-      if (m) m.hidden = true;
+      if (m && !m.hidden) { m.hidden = true; HAPTIC.play("close"); }
     }
   });
 
