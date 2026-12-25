@@ -542,7 +542,7 @@
         if ((a.lat == null || a.lon == null) && ch && ch.lat != null) { a.lat = ch.lat; a.lon = ch.lon; }
       });
       $("#asof-date").textContent = D.site.as_of;
-      $("#owner-line").textContent = `Prepared by ${D.site.owner} · ${D.site.owner_mailing_address}`;
+      $("#owner-line").textContent = `${D.site.owner} · ${D.site.owner_mailing_address}`;
       $("#foot-meta").textContent = `Evidence rows: ${D.evidence.rows.length} · Companies: ${D.companies.length} · Physical checks: ${D.checks.as_of}`;
       const hash = location.hash.replace("#", "");
       const valid = ["changed", "ledger", "contracts", "monday", "exceptions", "physical"].concat(DECISIONS.map((d) => "dec-" + d.key));
