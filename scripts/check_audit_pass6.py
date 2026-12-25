@@ -630,6 +630,39 @@ def proof_12():
     return out
 
 
+def proof_13():
+    """Physical constants check reads the fetch filter and scans method and app wording."""
+    out = []
+
+    dst, _td = copy_repo()
+    mutate(
+        dst / "scripts" / "fetch_physical_checks.py",
+        's["cloud_cover"] < CLOUD_COVER_THRESHOLD_PCT',
+        's["cloud_cover"] < 20',
+    )
+    code, text = run([sys.executable, "scripts/check_physical_constants.py"], dst, timeout=30)
+    out.append(record("fetch filter uses literal 20 while constant is 30", "check_physical_constants.py with fetch filter cloud_cover < 20 and constant 30", code, text, "fetch filter comparison value"))
+
+    dst2, _td2 = copy_repo()
+    pp = dst2 / "data" / "physical_checks.json"
+    checks = load_json(pp)
+    checks["method"] = str(checks.get("method") or "") + " Cloud cover under 20% counts as clear; nominal revisit every 10 days."
+    save_json(pp, checks)
+    code, text = run([sys.executable, "scripts/check_physical_constants.py"], dst2, timeout=30)
+    out.append(record("method text names contradictory 20% cloud and 10 day revisit", "check_physical_constants.py with method text cloud cover under 20% and revisit every 10 days", code, text, "data/physical_checks.json method"))
+
+    dst3, _td3 = copy_repo()
+    app = dst3 / "app.js"
+    mutate(
+        app,
+        "Commercial imagery (Planet, SkySat, SAR) was not bought or used.",
+        "Any scene with 20% cloud is treated as clear and revisit is every 10 days. Commercial imagery (Planet, SkySat, SAR) was not bought or used.",
+    )
+    code, text = run([sys.executable, "scripts/check_physical_constants.py"], dst3, timeout=30)
+    out.append(record("app.js wording names contradictory cloud and revisit numbers", "check_physical_constants.py with app.js wording 20% cloud and revisit every 10 days", code, text, "app.js wording"))
+    return out
+
+
 PROOFS = {
     1: (proof_1_browser, proof_1_static),
     2: (proof_2, None),
@@ -643,6 +676,7 @@ PROOFS = {
     10: (proof_10, None),
     11: (proof_11, None),
     12: (proof_12, None),
+    13: (proof_13, None),
 }
 
 
