@@ -46,77 +46,103 @@
     {
       "view": "changed",
       "file": "data/evidence.json",
+      "field": "rows[37].event_type",
+      "tokens": [
+        "1",
+        "2027",
+        "20%",
+        "629"
+      ]
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[37].title_original",
+      "tokens": [
+        "26",
+        "2026"
+      ]
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[37].summary_en",
+      "tokens": [
+        "1",
+        "2027",
+        "239.1",
+        "1",
+        "2026",
+        "199.3",
+        "7.0",
+        "1.8",
+        "2.1",
+        "6.3",
+        "16",
+        "44.8",
+        "21.7",
+        "629",
+        "1",
+        "2026",
+        "85",
+        "48",
+        "2027",
+        "200",
+        "6",
+        "2",
+        "80",
+        "190",
+        "400"
+      ]
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[37].magnitude_text",
+      "tokens": [
+        "7.0",
+        "2.36",
+        "7.0",
+        "296,181,987",
+        "2026-03-28",
+        "2026",
+        "2026",
+        "239.1",
+        "199.3",
+        "20%",
+        "7.0",
+        "1.8",
+        "289%",
+        "2.1",
+        "6.3",
+        "44.8",
+        "21.7"
+      ]
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[37].date",
+      "tokens": [
+        "2026-11-24"
+      ]
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[37].date_as_of",
+      "tokens": [
+        "2026-11-24",
+        "2026-09-26"
+      ]
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
       "field": "rows[23].event_type",
       "tokens": [
         "2026",
         "27"
-      ]
-    },
-    {
-      "view": "changed",
-      "file": "data/evidence.json",
-      "field": "rows[23].title_original",
-      "tokens": [
-        "2",
-        "2026",
-        "27"
-      ]
-    },
-    {
-      "view": "changed",
-      "file": "data/evidence.json",
-      "field": "rows[23].summary_en",
-      "tokens": [
-        "2",
-        "2026",
-        "27",
-        "5.6",
-        "6.6%",
-        "2026",
-        "27"
-      ]
-    },
-    {
-      "view": "changed",
-      "file": "data/evidence.json",
-      "field": "rows[23].magnitude_text",
-      "tokens": [
-        "5.6",
-        "6.6%",
-        "6.1%",
-        "6.6%",
-        "2025",
-        "26,"
-      ]
-    },
-    {
-      "view": "changed",
-      "file": "data/evidence.json",
-      "field": "rows[23].date",
-      "tokens": [
-        "2026-11-12"
-      ]
-    },
-    {
-      "view": "changed",
-      "file": "data/evidence.json",
-      "field": "rows[23].date_as_of",
-      "tokens": [
-        "2",
-        "2026",
-        "27"
-      ]
-    },
-    {
-      "view": "changed",
-      "file": "data/evidence.json",
-      "field": "rows[23].extra_sources[0].label",
-      "tokens": [
-        "2025",
-        "2026,",
-        "10",
-        "2026",
-        "6.6%"
       ]
     },
     {
@@ -170,6 +196,25 @@
       ]
     },
     {
+      "view": "changed",
+      "file": "data/physical_checks.json",
+      "field": "method",
+      "tokens": [
+        "2",
+        "2",
+        "650",
+        "90"
+      ]
+    },
+    {
+      "view": "changed",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
+      ]
+    },
+    {
       "view": "dec-Enter",
       "file": "data/site.json",
       "field": "as_of",
@@ -200,6 +245,14 @@
       "field": "companies[1].ticker",
       "tokens": [
         "4041"
+      ]
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[35].event_type",
+      "tokens": [
+        "2026"
       ]
     },
     {
@@ -283,11 +336,30 @@
       ]
     },
     {
+      "view": "dec-Enter",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
+      ]
+    },
+    {
       "view": "dec-Hold",
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
         "2026-12-25"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[37].event_type",
+      "tokens": [
+        "1",
+        "2027",
+        "20%",
+        "629"
       ]
     },
     {
@@ -323,6 +395,23 @@
         "1",
         "2026",
         "27"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[36].event_type",
+      "tokens": [
+        "43.78%",
+        "2026"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[35].event_type",
+      "tokens": [
+        "2026"
       ]
     },
     {
@@ -462,11 +551,30 @@
       ]
     },
     {
+      "view": "dec-Hold",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
+      ]
+    },
+    {
       "view": "dec-Add",
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
         "2026-12-25"
+      ]
+    },
+    {
+      "view": "dec-Add",
+      "file": "data/evidence.json",
+      "field": "rows[37].event_type",
+      "tokens": [
+        "1",
+        "2027",
+        "20%",
+        "629"
       ]
     },
     {
@@ -568,6 +676,14 @@
       ]
     },
     {
+      "view": "dec-Add",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
+      ]
+    },
+    {
       "view": "dec-Trim",
       "file": "data/site.json",
       "field": "as_of",
@@ -598,6 +714,14 @@
       "field": "companies[6].ticker",
       "tokens": [
         "460860"
+      ]
+    },
+    {
+      "view": "dec-Trim",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
       ]
     },
     {
@@ -623,6 +747,15 @@
       "tokens": [
         "2026",
         "27"
+      ]
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/evidence.json",
+      "field": "rows[36].event_type",
+      "tokens": [
+        "43.78%",
+        "2026"
       ]
     },
     {
@@ -739,6 +872,14 @@
       ]
     },
     {
+      "view": "dec-Exit",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
+      ]
+    },
+    {
       "view": "ledger",
       "file": "data/site.json",
       "field": "as_of",
@@ -820,6 +961,111 @@
         "3",
         "291477",
         "00"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[37].date",
+      "tokens": [
+        "2026-11-24"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[37].event_type",
+      "tokens": [
+        "1",
+        "2027",
+        "20%",
+        "629"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[37].title_original",
+      "tokens": [
+        "26",
+        "2026"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[37].summary_en",
+      "tokens": [
+        "1",
+        "2027",
+        "239.1",
+        "1",
+        "2026",
+        "199.3",
+        "7.0",
+        "1.8",
+        "2.1",
+        "6.3",
+        "16",
+        "44.8",
+        "21.7",
+        "629",
+        "1",
+        "2026",
+        "85",
+        "48",
+        "2027",
+        "200",
+        "6",
+        "2",
+        "80",
+        "190",
+        "400"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[37].magnitude_text",
+      "tokens": [
+        "7.0",
+        "2.36",
+        "7.0",
+        "296,181,987",
+        "2026-03-28",
+        "2026",
+        "2026",
+        "239.1",
+        "199.3",
+        "20%",
+        "7.0",
+        "1.8",
+        "289%",
+        "2.1",
+        "6.3",
+        "44.8",
+        "21.7"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[37].confidence_note",
+      "tokens": [
+        "2,",
+        "7",
+        "8",
+        "2026",
+        "121"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[37].source_url",
+      "tokens": [
+        "27",
+        "1795525553"
       ]
     },
     {
@@ -1558,6 +1804,214 @@
         "3",
         "2",
         "2026"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[36].date",
+      "tokens": [
+        "2026-07-01"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[36].event_type",
+      "tokens": [
+        "43.78%",
+        "2026"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[36].title_original",
+      "tokens": [
+        "28",
+        "2026"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[36].summary_en",
+      "tokens": [
+        "39,767,398",
+        "13.43%",
+        "28,233,497",
+        "9.53%",
+        "23,107,972",
+        "7.80%",
+        "20,170,004",
+        "6.81%",
+        "18,400,000",
+        "6.21%",
+        "28",
+        "2026",
+        "296,181,987",
+        "2026"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[36].magnitude_text",
+      "tokens": [
+        "129,678,871",
+        "43.78%",
+        "296,181,987",
+        "39,767,398",
+        "28,233,497",
+        "23,107,972",
+        "20,170,004",
+        "18,400,000",
+        "129,678,871",
+        "2026",
+        "13.43%",
+        "9.53%",
+        "7.80%",
+        "6.81%",
+        "6.21%",
+        "43.78%",
+        "2026",
+        "2025",
+        "1.4"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[36].confidence_note",
+      "tokens": [
+        "2026",
+        "121",
+        "122",
+        "119",
+        "120",
+        "207",
+        "3%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[36].source_url",
+      "tokens": [
+        "32828",
+        "2026",
+        "010726",
+        "1",
+        "1783323781"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[35].date",
+      "tokens": [
+        "2026-07-01"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[35].event_type",
+      "tokens": [
+        "2026"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[35].title_original",
+      "tokens": [
+        "28",
+        "2026"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[35].summary_en",
+      "tokens": [
+        "2026",
+        "454.3",
+        "2025",
+        "450.9",
+        "10.5",
+        "18.1",
+        "39.9",
+        "17.5",
+        "50.3",
+        "22.2",
+        "12.6",
+        "16",
+        "28.2",
+        "43.1",
+        "507",
+        "1",
+        "2026",
+        "344",
+        "2026"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[35].magnitude_text",
+      "tokens": [
+        "50.3",
+        "17.0",
+        "50.3",
+        "296,181,987",
+        "2026-03-28",
+        "2026",
+        "39.9",
+        "13.5",
+        "39.9",
+        "296,181,987",
+        "454.3",
+        "450.9",
+        "10.5",
+        "18.1",
+        "28.2",
+        "43.1",
+        "507",
+        "344"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[35].confidence_note",
+      "tokens": [
+        "2026",
+        "4",
+        "5,",
+        "50",
+        "51,",
+        "207,",
+        "208",
+        "2",
+        "3,",
+        "48",
+        "49,",
+        "205,",
+        "206",
+        "114"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[35].source_url",
+      "tokens": [
+        "32828",
+        "2026",
+        "010726",
+        "1",
+        "1783323781"
       ]
     },
     {
@@ -2869,6 +3323,14 @@
         "11",
         "20231124",
         "0307"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
       ]
     },
     {
@@ -4491,6 +4953,205 @@
       ]
     },
     {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[15].thesis",
+      "tokens": [
+        "2026"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[15].kill_criteria[0]",
+      "tokens": [
+        "12",
+        "15",
+        "2027",
+        "28"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[15].kill_criteria[1]",
+      "tokens": [
+        "6"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[37].date",
+      "tokens": [
+        "2026-11-24"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[37].event_type",
+      "tokens": [
+        "1",
+        "2027",
+        "20%",
+        "629"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[37].magnitude_text",
+      "tokens": [
+        "7.0",
+        "2.36",
+        "7.0",
+        "296,181,987",
+        "2026-03-28",
+        "2026",
+        "2026",
+        "239.1",
+        "199.3",
+        "20%",
+        "7.0",
+        "1.8",
+        "289%",
+        "2.1",
+        "6.3",
+        "44.8",
+        "21.7"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[36].date",
+      "tokens": [
+        "2026-07-01"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[36].event_type",
+      "tokens": [
+        "43.78%",
+        "2026"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[36].magnitude_text",
+      "tokens": [
+        "129,678,871",
+        "43.78%",
+        "296,181,987",
+        "39,767,398",
+        "28,233,497",
+        "23,107,972",
+        "20,170,004",
+        "18,400,000",
+        "129,678,871",
+        "2026",
+        "13.43%",
+        "9.53%",
+        "7.80%",
+        "6.81%",
+        "6.21%",
+        "43.78%",
+        "2026",
+        "2025",
+        "1.4"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[35].date",
+      "tokens": [
+        "2026-07-01"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[35].event_type",
+      "tokens": [
+        "2026"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[35].magnitude_text",
+      "tokens": [
+        "50.3",
+        "17.0",
+        "50.3",
+        "296,181,987",
+        "2026-03-28",
+        "2026",
+        "39.9",
+        "13.5",
+        "39.9",
+        "296,181,987",
+        "454.3",
+        "450.9",
+        "10.5",
+        "18.1",
+        "28.2",
+        "43.1",
+        "507",
+        "344"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[15].market_cap.value",
+      "tokens": [
+        "155.2"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[15].market_cap.as_of",
+      "tokens": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[15].market_cap.note",
+      "tokens": [
+        "52.40",
+        "2026-12-24",
+        "296,181,987",
+        "2026",
+        "121"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
+      ]
+    },
+    {
       "view": "monday",
       "file": "data/site.json",
       "field": "as_of",
@@ -4534,77 +5195,103 @@
     {
       "view": "monday",
       "file": "data/evidence.json",
+      "field": "rows[37].event_type",
+      "tokens": [
+        "1",
+        "2027",
+        "20%",
+        "629"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[37].title_original",
+      "tokens": [
+        "26",
+        "2026"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[37].summary_en",
+      "tokens": [
+        "1",
+        "2027",
+        "239.1",
+        "1",
+        "2026",
+        "199.3",
+        "7.0",
+        "1.8",
+        "2.1",
+        "6.3",
+        "16",
+        "44.8",
+        "21.7",
+        "629",
+        "1",
+        "2026",
+        "85",
+        "48",
+        "2027",
+        "200",
+        "6",
+        "2",
+        "80",
+        "190",
+        "400"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[37].magnitude_text",
+      "tokens": [
+        "7.0",
+        "2.36",
+        "7.0",
+        "296,181,987",
+        "2026-03-28",
+        "2026",
+        "2026",
+        "239.1",
+        "199.3",
+        "20%",
+        "7.0",
+        "1.8",
+        "289%",
+        "2.1",
+        "6.3",
+        "44.8",
+        "21.7"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[37].date",
+      "tokens": [
+        "2026-11-24"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[37].date_as_of",
+      "tokens": [
+        "2026-11-24",
+        "2026-09-26"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
       "field": "rows[23].event_type",
       "tokens": [
         "2026",
         "27"
-      ]
-    },
-    {
-      "view": "monday",
-      "file": "data/evidence.json",
-      "field": "rows[23].title_original",
-      "tokens": [
-        "2",
-        "2026",
-        "27"
-      ]
-    },
-    {
-      "view": "monday",
-      "file": "data/evidence.json",
-      "field": "rows[23].summary_en",
-      "tokens": [
-        "2",
-        "2026",
-        "27",
-        "5.6",
-        "6.6%",
-        "2026",
-        "27"
-      ]
-    },
-    {
-      "view": "monday",
-      "file": "data/evidence.json",
-      "field": "rows[23].magnitude_text",
-      "tokens": [
-        "5.6",
-        "6.6%",
-        "6.1%",
-        "6.6%",
-        "2025",
-        "26,"
-      ]
-    },
-    {
-      "view": "monday",
-      "file": "data/evidence.json",
-      "field": "rows[23].date",
-      "tokens": [
-        "2026-11-12"
-      ]
-    },
-    {
-      "view": "monday",
-      "file": "data/evidence.json",
-      "field": "rows[23].date_as_of",
-      "tokens": [
-        "2",
-        "2026",
-        "27"
-      ]
-    },
-    {
-      "view": "monday",
-      "file": "data/evidence.json",
-      "field": "rows[23].extra_sources[0].label",
-      "tokens": [
-        "2025",
-        "2026,",
-        "10",
-        "2026",
-        "6.6%"
       ]
     },
     {
@@ -4688,6 +5375,22 @@
       "field": "rows[2].date",
       "tokens": [
         "2026-11-12"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[35].event_type",
+      "tokens": [
+        "2026"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[35].date",
+      "tokens": [
+        "2026-07-01"
       ]
     },
     {
@@ -4798,6 +5501,70 @@
     },
     {
       "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.toho-onahama.stac.window_start",
+      "tokens": [
+        "2026-09-26"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.toho-onahama.stac.window_end",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.toho-onahama.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.toho-onahama.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "54",
+        "20261224",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.toho-onahama.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-11-27"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.toho-onahama.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "54",
+        "20261127",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
+      ]
+    },
+    {
+      "view": "monday",
       "file": "data/assets.geo.json",
       "field": "assets[4].source_note",
       "tokens": [
@@ -4815,6 +5582,78 @@
     },
     {
       "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.heidelberg-wiesloch.stac.window_start",
+      "tokens": [
+        "2026-09-26"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.heidelberg-wiesloch.stac.window_end",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.heidelberg-wiesloch.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.heidelberg-wiesloch.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "32",
+        "20261224",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.heidelberg-wiesloch.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-11-14"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.heidelberg-wiesloch.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "32",
+        "20261114",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.heidelberg-wiesloch.geocoded.matched",
+      "tokens": [
+        "69168,"
+      ]
+    },
+    {
+      "view": "monday",
       "file": "data/assets.geo.json",
       "field": "assets[12].location",
       "tokens": [
@@ -4824,11 +5663,83 @@
     },
     {
       "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.ponsse-vierema.stac.window_start",
+      "tokens": [
+        "2026-09-26"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.ponsse-vierema.stac.window_end",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.ponsse-vierema.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-11-26"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.ponsse-vierema.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "35",
+        "20261126",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.ponsse-vierema.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-11-06"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.ponsse-vierema.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "35",
+        "20261106",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
+      ]
+    },
+    {
+      "view": "monday",
       "file": "data/assets.geo.json",
       "field": "assets[12].source_note",
       "tokens": [
         "63.7483",
         "27.0085"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
       ]
     },
     {
@@ -4845,6 +5756,90 @@
       "field": "last_review_date",
       "tokens": [
         "2026-11-01"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[37].event_type",
+      "tokens": [
+        "1",
+        "2027",
+        "20%",
+        "629"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[37].summary_en",
+      "tokens": [
+        "1",
+        "2027",
+        "239.1",
+        "1",
+        "2026",
+        "199.3",
+        "7.0",
+        "1.8",
+        "2.1",
+        "6.3",
+        "16",
+        "44.8",
+        "21.7",
+        "629",
+        "1",
+        "2026",
+        "85",
+        "48",
+        "2027",
+        "200",
+        "6",
+        "2",
+        "80",
+        "190",
+        "400"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[37].magnitude_text",
+      "tokens": [
+        "7.0",
+        "2.36",
+        "7.0",
+        "296,181,987",
+        "2026-03-28",
+        "2026",
+        "2026",
+        "239.1",
+        "199.3",
+        "20%",
+        "7.0",
+        "1.8",
+        "289%",
+        "2.1",
+        "6.3",
+        "44.8",
+        "21.7"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[37].date",
+      "tokens": [
+        "2026-11-24"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[37].date_as_of",
+      "tokens": [
+        "2026-11-24",
+        "2026-09-26"
       ]
     },
     {
@@ -5081,49 +6076,10 @@
     },
     {
       "view": "exceptions",
-      "file": "data/companies.json",
-      "field": "companies[1].ticker",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
       "tokens": [
-        "4041"
-      ]
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[3].summary_en",
-      "tokens": [
-        "90,600",
-        "344,585,500",
-        "2026-11-13",
-        "2026-11-30"
-      ]
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[3].magnitude_text",
-      "tokens": [
-        "90,600",
-        "0.16%",
-        "12.94%",
-        "17.23%"
-      ]
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[3].date",
-      "tokens": [
-        "2026-12-11"
-      ]
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[3].date_as_of",
-      "tokens": [
-        "2026-11-13",
-        "2026-11-30"
+        "2026-12-25T22:04:57Z"
       ]
     },
     {
@@ -5132,6 +6088,25 @@
       "field": "as_of",
       "tokens": [
         "2026-12-25"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "method",
+      "tokens": [
+        "2",
+        "2",
+        "650",
+        "90"
       ]
     },
     {
@@ -5178,6 +6153,70 @@
     },
     {
       "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.nippon-soda-takaoka.stac.window_start",
+      "tokens": [
+        "2026-09-26"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.nippon-soda-takaoka.stac.window_end",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.nippon-soda-takaoka.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.nippon-soda-takaoka.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "53",
+        "20261225",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.nippon-soda-takaoka.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-10-11"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.nippon-soda-takaoka.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "53",
+        "20261011",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
+      ]
+    },
+    {
+      "view": "physical",
       "file": "data/assets.geo.json",
       "field": "assets[2].source_note",
       "tokens": [
@@ -5205,6 +6244,70 @@
     },
     {
       "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.yamamura-harima.stac.window_start",
+      "tokens": [
+        "2026-09-26"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.yamamura-harima.stac.window_end",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.yamamura-harima.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.yamamura-harima.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "53",
+        "20261223",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.yamamura-harima.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-10-09"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.yamamura-harima.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "53",
+        "20261009",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
+      ]
+    },
+    {
+      "view": "physical",
       "file": "data/companies.json",
       "field": "companies[3].ticker",
       "tokens": [
@@ -5219,6 +6322,70 @@
         "10",
         "971",
         "8101,"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.toho-onahama.stac.window_start",
+      "tokens": [
+        "2026-09-26"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.toho-onahama.stac.window_end",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.toho-onahama.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.toho-onahama.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "54",
+        "20261224",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.toho-onahama.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-11-27"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.toho-onahama.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "54",
+        "20261127",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
       ]
     },
     {
@@ -5248,6 +6415,70 @@
     },
     {
       "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.youngpoong-seokpo.stac.window_start",
+      "tokens": [
+        "2026-09-26"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.youngpoong-seokpo.stac.window_end",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.youngpoong-seokpo.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.youngpoong-seokpo.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "52",
+        "20261224",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.youngpoong-seokpo.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-10-10"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.youngpoong-seokpo.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "52",
+        "20261010",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
+      ]
+    },
+    {
+      "view": "physical",
       "file": "data/assets.geo.json",
       "field": "assets[5].source_note",
       "tokens": [
@@ -5272,6 +6503,78 @@
     },
     {
       "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.taekwang-ulsan.stac.window_start",
+      "tokens": [
+        "2026-09-26"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.taekwang-ulsan.stac.window_end",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.taekwang-ulsan.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.taekwang-ulsan.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "52",
+        "20261224",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.taekwang-ulsan.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-10-15"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.taekwang-ulsan.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "52",
+        "20261015",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.taekwang-ulsan.geocoded.matched",
+      "tokens": [
+        "44766,"
+      ]
+    },
+    {
+      "view": "physical",
       "file": "data/companies.json",
       "field": "companies[6].ticker",
       "tokens": [
@@ -5289,11 +6592,147 @@
     },
     {
       "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.dongkuk-dangjin.stac.window_start",
+      "tokens": [
+        "2026-09-26"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.dongkuk-dangjin.stac.window_end",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.dongkuk-dangjin.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-22"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.dongkuk-dangjin.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "52",
+        "20261222",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.dongkuk-dangjin.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-10-08"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.dongkuk-dangjin.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "52",
+        "20261008",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.dongkuk-dangjin.geocoded.matched",
+      "tokens": [
+        "31746,"
+      ]
+    },
+    {
+      "view": "physical",
       "file": "data/assets.geo.json",
       "field": "assets[8].location",
       "tokens": [
         "99,",
         "38239"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.salzgitter-flachstahl.stac.window_start",
+      "tokens": [
+        "2026-09-26"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.salzgitter-flachstahl.stac.window_end",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.salzgitter-flachstahl.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.salzgitter-flachstahl.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "32",
+        "20261224",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.salzgitter-flachstahl.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-10-07"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.salzgitter-flachstahl.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "32",
+        "20261007",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
       ]
     },
     {
@@ -5316,6 +6755,79 @@
     },
     {
       "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.bekaert-zwevegem.stac.window_start",
+      "tokens": [
+        "2026-09-26"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.bekaert-zwevegem.stac.window_end",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.bekaert-zwevegem.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.bekaert-zwevegem.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "31",
+        "20261225",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.bekaert-zwevegem.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-10-04"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.bekaert-zwevegem.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "31",
+        "20261004",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.bekaert-zwevegem.geocoded.matched",
+      "tokens": [
+        "2,",
+        "8550,"
+      ]
+    },
+    {
+      "view": "physical",
       "file": "data/assets.geo.json",
       "field": "assets[9].source_note",
       "tokens": [
@@ -5332,11 +6844,156 @@
     },
     {
       "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.heidelberg-wiesloch.stac.window_start",
+      "tokens": [
+        "2026-09-26"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.heidelberg-wiesloch.stac.window_end",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.heidelberg-wiesloch.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.heidelberg-wiesloch.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "32",
+        "20261224",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.heidelberg-wiesloch.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-11-14"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.heidelberg-wiesloch.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "32",
+        "20261114",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.heidelberg-wiesloch.geocoded.matched",
+      "tokens": [
+        "69168,"
+      ]
+    },
+    {
+      "view": "physical",
       "file": "data/assets.geo.json",
       "field": "assets[11].location",
       "tokens": [
         "6,",
         "85084"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.wackerneuson-reichertshofen.stac.window_start",
+      "tokens": [
+        "2026-09-26"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.wackerneuson-reichertshofen.stac.window_end",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.wackerneuson-reichertshofen.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.wackerneuson-reichertshofen.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "32",
+        "20261225",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.wackerneuson-reichertshofen.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-09-29"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.wackerneuson-reichertshofen.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "32",
+        "20260929",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.wackerneuson-reichertshofen.geocoded.matched",
+      "tokens": [
+        "6,",
+        "85084,"
       ]
     },
     {
@@ -5354,6 +7011,70 @@
       "tokens": [
         "22,",
         "74200"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ponsse-vierema.stac.window_start",
+      "tokens": [
+        "2026-09-26"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ponsse-vierema.stac.window_end",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ponsse-vierema.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-11-26"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ponsse-vierema.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "35",
+        "20261126",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ponsse-vierema.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-11-06"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ponsse-vierema.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "35",
+        "20261106",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
       ]
     },
     {
@@ -5382,6 +7103,79 @@
       "tokens": [
         "41,",
         "33042"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.danieli-buttrio.stac.window_start",
+      "tokens": [
+        "2026-09-26"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.danieli-buttrio.stac.window_end",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.danieli-buttrio.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.danieli-buttrio.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "33",
+        "20261225",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.danieli-buttrio.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-09-26"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.danieli-buttrio.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "33",
+        "20260926",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.danieli-buttrio.geocoded.matched",
+      "tokens": [
+        "41,",
+        "33042,"
       ]
     },
     {
@@ -5437,6 +7231,60 @@
         "1,500",
         "37",
         "505"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[17].location",
+      "tokens": [
+        "7",
+        "3"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[17].source_note",
+      "tokens": [
+        "2026,",
+        "20",
+        "18",
+        "208",
+        "206"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[18].source_note",
+      "tokens": [
+        "2026,",
+        "20",
+        "18"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[19].source_note",
+      "tokens": [
+        "2026,",
+        "21",
+        "29",
+        "19",
+        "27",
+        "50",
+        "50",
+        "114,000"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
       ]
     },
     {
@@ -5671,6 +7519,115 @@
         "1",
         "2025",
         "26"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[35].date",
+      "tokens": [
+        "2026-07-01"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[35].event_type",
+      "tokens": [
+        "2026"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[35].title_original",
+      "tokens": [
+        "28",
+        "2026"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[35].summary_en",
+      "tokens": [
+        "2026",
+        "454.3",
+        "2025",
+        "450.9",
+        "10.5",
+        "18.1",
+        "39.9",
+        "17.5",
+        "50.3",
+        "22.2",
+        "12.6",
+        "16",
+        "28.2",
+        "43.1",
+        "507",
+        "1",
+        "2026",
+        "344",
+        "2026"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[35].magnitude_text",
+      "tokens": [
+        "50.3",
+        "17.0",
+        "50.3",
+        "296,181,987",
+        "2026-03-28",
+        "2026",
+        "39.9",
+        "13.5",
+        "39.9",
+        "296,181,987",
+        "454.3",
+        "450.9",
+        "10.5",
+        "18.1",
+        "28.2",
+        "43.1",
+        "507",
+        "344"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[35].confidence_note",
+      "tokens": [
+        "2026",
+        "4",
+        "5,",
+        "50",
+        "51,",
+        "207,",
+        "208",
+        "2",
+        "3,",
+        "48",
+        "49,",
+        "205,",
+        "206",
+        "114"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[35].source_url",
+      "tokens": [
+        "32828",
+        "2026",
+        "010726",
+        "1",
+        "1783323781"
       ]
     },
     {
@@ -5924,6 +7881,14 @@
         "11",
         "20231124",
         "0307"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
       ]
     },
     {
@@ -6227,6 +8192,14 @@
       ]
     },
     {
+      "view": "ledger-filtered-country",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
+      ]
+    },
+    {
       "view": "ledger-filtered-text",
       "file": "data/site.json",
       "field": "as_of",
@@ -6398,6 +8371,14 @@
       "field": "rows[21].source_url",
       "tokens": [
         "232640"
+      ]
+    },
+    {
+      "view": "ledger-filtered-text",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
       ]
     },
     {
@@ -6634,6 +8615,14 @@
       ]
     },
     {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
+      ]
+    },
+    {
       "view": "ledger-filtered-decision-text",
       "file": "data/site.json",
       "field": "as_of",
@@ -6786,6 +8775,14 @@
       "tokens": [
         "2024",
         "25"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-text",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
       ]
     },
     {
@@ -6960,6 +8957,14 @@
       ]
     },
     {
+      "view": "ledger-filtered-country-text",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
+      ]
+    },
+    {
       "view": "ledger-filtered-combined",
       "file": "data/site.json",
       "field": "as_of",
@@ -7067,6 +9072,14 @@
         "807",
         "9"
       ]
+    },
+    {
+      "view": "ledger-filtered-combined",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25T22:04:57Z"
+      ]
     }
   ],
   "filteredStates": [
@@ -7079,8 +9092,8 @@
         "country": "All",
         "text": ""
       },
-      "shown": "8",
-      "rowCount": 8,
+      "shown": "9",
+      "rowCount": 9,
       "visibleRowIds": [
         "E01",
         "E03",
@@ -7089,12 +9102,13 @@
         "E13",
         "E19",
         "E20",
-        "E33"
+        "E33",
+        "E36"
       ],
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
-      "provId": "fig-647a7355ffce5997",
-      "modalText": "8 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 2a6c2e41b2935af33be6dd2ab1c1089016c1e3fdf5354d5bdd5a0869fb58bbf7 · id fig-647a7355ffce5997"
+      "provId": "fig-647a7255ffce57e4",
+      "modalText": "9 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 b29b1b27d7215055c84948f94416cd025fe50005ef4aa5ba211992f15ef4d24f · id fig-647a7255ffce57e4"
     },
     {
       "name": "country",
@@ -7115,7 +9129,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20636200a21a1",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 2a6c2e41b2935af33be6dd2ab1c1089016c1e3fdf5354d5bdd5a0869fb58bbf7 · id fig-d9d20636200a21a1"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 b29b1b27d7215055c84948f94416cd025fe50005ef4aa5ba211992f15ef4d24f · id fig-d9d20636200a21a1"
     },
     {
       "name": "text",
@@ -7136,7 +9150,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 2a6c2e41b2935af33be6dd2ab1c1089016c1e3fdf5354d5bdd5a0869fb58bbf7 · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 b29b1b27d7215055c84948f94416cd025fe50005ef4aa5ba211992f15ef4d24f · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -7158,7 +9172,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 2a6c2e41b2935af33be6dd2ab1c1089016c1e3fdf5354d5bdd5a0869fb58bbf7 · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 b29b1b27d7215055c84948f94416cd025fe50005ef4aa5ba211992f15ef4d24f · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -7179,7 +9193,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20.length",
       "provId": "fig-a4a3f8ace70555c2",
-      "modalText": "3 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 · fetched 2026-12-24 · sha256 2a6c2e41b2935af33be6dd2ab1c1089016c1e3fdf5354d5bdd5a0869fb58bbf7 · id fig-a4a3f8ace70555c2"
+      "modalText": "3 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 · fetched 2026-12-24 · sha256 b29b1b27d7215055c84948f94416cd025fe50005ef4aa5ba211992f15ef4d24f · id fig-a4a3f8ace70555c2"
     },
     {
       "name": "country-text",
@@ -7200,7 +9214,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 2a6c2e41b2935af33be6dd2ab1c1089016c1e3fdf5354d5bdd5a0869fb58bbf7 · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 b29b1b27d7215055c84948f94416cd025fe50005ef4aa5ba211992f15ef4d24f · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -7219,7 +9233,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 2a6c2e41b2935af33be6dd2ab1c1089016c1e3fdf5354d5bdd5a0869fb58bbf7 · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 b29b1b27d7215055c84948f94416cd025fe50005ef4aa5ba211992f15ef4d24f · id fig-0dcc81f203ea3d98"
     }
   ]
 }

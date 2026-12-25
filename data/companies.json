@@ -1,5 +1,5 @@
 {
-  "note": "Starter universe for the open-source research tool. 15 international small-cap asset-heavy / orphan names. Every figure states its source and as-of date, or is marked missing as 'not checked' or 'not enough data'.",
+  "note": "Starter universe for the open-source research tool. 16 international small-cap asset-heavy / orphan names. Every figure states its source and as-of date, or is marked missing as 'not checked' or 'not enough data'.",
   "companies": [
     {
       "id": "nittetsu-mining",
@@ -301,6 +301,26 @@
         "A state-directed capital-allocation, joint-venture or related-party decision transfers value away from minority shareholders."
       ],
       "assets": ["moil-balaghat", "moil-dongri-buzurg"]
+    },
+    {
+      "id": "severfield",
+      "name": "Severfield plc",
+      "local_name": "Severfield plc",
+      "ticker": "SFR",
+      "exchange": "London Stock Exchange Main Market",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "sector": "Structural steel fabrication and construction",
+      "lifecycle": "Mature / restructuring",
+      "market_cap": {"value": "155.2", "unit": "GBP m", "as_of": "2026-12-24", "source": "https://stockanalysis.com/quote/lon/SFR/market-cap/", "note": "third-party quote page (S&P Global Market Intelligence data), not a filing; price 52.40p at 2026-12-24 close; 296,181,987 shares in issue per Annual Report 2026 p.121"},
+      "free_float": {"value": null, "note": "not checked"},
+      "thesis": "UK structural steel market leader with fabrication sites in the UK, the Netherlands and an Indian joint venture with JSW Steel. The case depends on whether a refreshed strategy and cost reductions rebuild margins after FY2026 non-underlying charges and a suspended dividend.",
+      "kill_criteria": [
+        "Underlying profit before tax fails to recover towards the £12m to £15m FY2027 guidance or net debt moves away from the c.£28m year-end target without a credible funding explanation.",
+        "Bridge remedial costs, insurance recoveries, impairments or restructuring charges worsen again and erase the benefit of the c.£6m annualised cost savings.",
+        "JSSL capacity work at Gujarat or Odisha slips, or Indian order intake weakens, without a disclosed schedule or funding update."
+      ],
+      "assets": ["severfield-dalton", "severfield-lostock", "severfield-bellary"]
     }
   ]
 }

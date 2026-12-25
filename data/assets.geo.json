@@ -181,6 +181,36 @@
       "source": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
       "source_note": "Annual Report 2025-26, pp.14 and 81 (address list; also lists a 1,500 TPY EMD plant at Dongri Buzurg); p.37: planned 505 m production shaft and two ventilation shafts, tendering in progress. Postal address published; no verified mine coordinate.",
       "geocode_query": null
+    },
+    {
+      "id": "severfield-dalton",
+      "company_id": "severfield",
+      "name": "Dalton Fabrication Site",
+      "location": "Dalton Airfield Industrial Estate, Dalton, Thirsk, North Yorkshire YO7 3JN, United Kingdom",
+      "asset_type": "Structural steel fabrication site",
+      "source": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+      "source_note": "Annual Report 2026, PDF p.20 (printed p.18): Commercial and Industrial manufacturing site at Dalton; PDF p.208 (printed p.206): registered office at Severs House, Dalton Airfield Industrial Estate. Postal address published; no verified site coordinate.",
+      "geocode_query": null
+    },
+    {
+      "id": "severfield-lostock",
+      "company_id": "severfield",
+      "name": "Lostock Fabrication Site",
+      "location": "Lostock, United Kingdom",
+      "asset_type": "Structural steel fabrication site",
+      "source": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+      "source_note": "Annual Report 2026, PDF p.20 (printed p.18): Commercial and Industrial manufacturing location at Lostock. No verified address or coordinate.",
+      "geocode_query": null
+    },
+    {
+      "id": "severfield-bellary",
+      "company_id": "severfield",
+      "name": "Bellary Fabrication Facility (JSSL)",
+      "location": "Bellary, Karnataka, India",
+      "asset_type": "Structural steel fabrication facility (JV)",
+      "source": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+      "source_note": "Annual Report 2026, PDF pp.21 and 29 (printed pp.19 and 27): JSW Severfield Structures Limited (50:50 joint venture) fabrication facility at Bellary, Karnataka; approximately 114,000 tonnes annual in-house capacity. No verified coordinate.",
+      "geocode_query": null
     }
   ]
 }
