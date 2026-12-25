@@ -16,7 +16,7 @@ Live site (GitHub Pages, `main` branch, root): https://tutuleman.github.io/lizar
 - **Thesis contracts**: one card per company with the thesis, kill criteria, and the rows that confirm, break or watch it.
 - **Monday review pack**: dated `2026-12-28`, drafted in the Lizard Monday sequence.
 - **Daily exception list**: maximum five rows filed since the last review, ranked; demo-only triage buttons.
-- **Physical Reality**: 15 registered assets. 12 have a free Sentinel-2 L2A availability check (scenes in the last 90 days within about 650 m of a geocoded point; the point is not the plant polygon for every asset). 3 are marked "asset registered, no free image check yet". **No change detection was run and no physical change is claimed.**
+- **Physical Reality**: 15 registered assets. 12 have a free Sentinel-2 L2A availability check (scenes in the last 90 days within about 650 m of a recorded point; the point is not the plant polygon for every asset). 3 are marked "asset registered, no free image check yet". **No change detection was run and no physical change is claimed.**
 
 ## Spec corrections
 
@@ -37,19 +37,28 @@ Some lines in the research spec were wrong against primary sources (mandate and 
 - `data/evidence.json` - 32 evidence rows with primary source links and as-of dates.
 - `data/assets.geo.json` - registered physical assets with address / coordinates source.
 - `data/physical_checks.json` - output of the free Sentinel-2 STAC availability check (as-of timestamp inside).
-- `scripts/fetch_physical_checks.py` - re-runs the free check: OpenStreetMap Nominatim geocoding + Element 84 Earth Search STAC (Sentinel-2 L2A). Rewrites `data/physical_checks.json`.
+- `scripts/fetch_physical_checks.py` - re-runs the free check: uses recorded coordinates where present (point source named per asset) or OpenStreetMap Nominatim geocoding where not, then Element 84 Earth Search STAC (Sentinel-2 L2A) with next-link pagination so scene counts are complete. Rewrites `data/physical_checks.json`.
 - `scripts/validate_data.py` - offline schema, coverage, missing-data and privacy checks (no email, no phone, no placeholders, no superseded spec lines).
 - `scripts/check_site.py` - local checks: references, JS syntax, walkthrough figures (`check_doc_numbers.py`), served smoke test.
-- `scripts/check_links.py` - online check that every cited URL still returns HTTP 200 (one host, emarketstorage.it, blocks command-line clients with 403 and was opened in a browser), and that the linked document date and title match the row date and cited title (URL file name date, PDF metadata date, HTML date and title words). Fetches URLs concurrently, keeping the same output order.
+- `scripts/check_links.py` - online check that every cited URL still returns HTTP 200 (four hosts that block command-line clients with 403 are allowlisted and reported as blocked: emarketstorage.it for E31, E32 and the Danieli free float; ft.com for the Yamamura free float; fisco.jp for the Toho market cap; marketscreener.com for the Dongkuk free float, six links in total, all opened in a browser during research), and that the linked document date and title match the row date and cited title (URL file name date, PDF metadata date, HTML date and title words). Fetches URLs concurrently, keeping the same output order.
 - `scripts/smoke_dom.js` - jsdom smoke test that renders every view (needs `jsdom` and a local server).
 - `scripts/check_doc_numbers.py` - checks every figure in `docs/JON_DEMO.md` against the data files (exit 0 = one PASS line; exit 1 names the doc line, expected value and actual value).
-- `scripts/check_live_figures.py` - starts the site locally in headless Chromium, clicks all 11 views, traces every visible number to `data/*.json` through the rendering code in `app.js`, and fails on any number with no data source or a wrong value. Also checks the exact owner line and that no phone number or email address is on the page. Ignored non-data elements are listed in the script with reasons and counted in the output. With `--offline dist/lizard-demo-offline.html` it runs the same audit over `file://`, using the bundled data and requiring it to match `data/*.json`, with zero failed or external requests. Needs Node with Playwright (Chromium) and acorn; installs the npm packages once into `~/.cache/lizard-live-node` if missing.
+- `scripts/check_live_figures.py` - starts the site locally in headless Chromium, clicks all 11 views, traces every visible number to `data/*.json` through the rendering code in `app.js`, and fails on any number with no data source or a wrong value. It also fails on a rendered figure sentence cut at a partial decimal or ending in a dangling operator, an unlabelled third-party quote-page figure, a capped scene count rendered as exact, and any phone or email (including `tel:` and `mailto:` links); it checks all 11 views for that contact rule and checks the exact owner line. Ignored non-data elements are listed in the script with reasons and counted in the output. With `--offline dist/lizard-demo-offline.html` it runs the same audit over `file://`, using the bundled data and requiring it to match `data/*.json`, with zero failed or external requests. Needs Node with Playwright (Chromium) and acorn; installs the npm packages once into `~/.cache/lizard-live-node` if missing. The Chromium and system libraries must be installed once on a clean machine (see "Re-run the checks").
 - `scripts/make_offline_bundle.py` - builds `dist/lizard-demo-offline.html`, a single file with `styles.css`, `app.js` and all five `data/*.json` files inlined. Works from `file://` with no network. `dist/` is gitignored; run this command on meeting day or use the copy built by `refresh_for_demo.py`.
-- `scripts/refresh_for_demo.py` - meeting-day one command: fetch physical checks, rebuild derived `data/site.json` as_of, build the offline bundle, run every check including the offline `file://` audit, compare doc figures; exits 1 on stale figures without rewriting the doc; `--update-doc` rewrites only the changed figures and re-runs the checks.
-- `docs/JON_DEMO.md` - five-minute walkthrough for Max before a demo for Jon: what to open first, the five decision views, the Monday pack, Physical Reality, the three spoken limits, the offline fallback section and the four-line meeting-day steps.
+- `scripts/refresh_for_demo.py` - meeting-day one command: fetch physical checks, rebuild derived `data/site.json` as_of, build the offline bundle, run every check including the offline `file://` audit, compare doc figures; exits 1 on stale figures without rewriting the doc; `--update-doc` rewrites only the changed figures and re-runs the checks. It writes local files only: it does not commit or push, so the live site shows the last published commit until you publish, and `dist/lizard-demo-offline.html` is the fresh copy.
+- `docs/JON_DEMO.md` - five-minute walkthrough for Max before a demo for Jon: what to open first, the five decision views, the Monday pack, Physical Reality, the three spoken limits, the offline fallback section and the meeting-day steps.
 - `CORRECTIONS.md` - copy corrections record: corrected wording and primary sources for the audit items.
 
 ## Re-run the checks
+
+On a clean machine, install Playwright's Chromium and its Linux system libraries once. The headless figure check uses the Playwright and acorn packages installed into `~/.cache/lizard-live-node`:
+
+```bash
+npm install --prefix ~/.cache/lizard-live-node --no-audit --no-fund playwright acorn
+~/.cache/lizard-live-node/node_modules/.bin/playwright install --with-deps chromium
+```
+
+`--with-deps` needs root for the system libraries (`sudo` the second command if needed). To use a different Chromium, set `LIZARD_CHROMIUM` to its path; to use another module folder, set `NODE_PATH`. Without Chromium and its system libraries, `check_live_figures.py` fails with "Chromium libraries missing".
 
 ```bash
 python3 scripts/refresh_for_demo.py   # meeting day: fetch, rebuild, every check, compare doc figures
