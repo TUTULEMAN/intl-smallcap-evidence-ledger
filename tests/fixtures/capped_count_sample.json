@@ -1,0 +1,17 @@
+{
+  "note": "Stored test sample for the capped-count checks. Values are test inputs only, not published data.",
+  "display": {
+    "asset_id": "wackerneuson-reichertshofen",
+    "scenes_in_window": 100,
+    "scenes_under_30pct_cloud": 22,
+    "count_capped": true,
+    "expected_asset_line": "SCENES IN 90-DAY WINDOW: at least 100 (at least 22 with cloud cover under 30%)",
+    "expected_contract_line": "free Sentinel-2 scenes available (at least 100 in 90 days)"
+  },
+  "fetch_guard": {
+    "page_limit": 100,
+    "features_returned": 100,
+    "next_link": null,
+    "number_matched": null
+  }
+}
