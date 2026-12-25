@@ -6,7 +6,7 @@ For Max. Open the live site: https://tutuleman.github.io/lizard-evidence-ledger/
 
 ## Minute 0: What changed (opens first)
 
-The site opens on **What changed**. The data as-of date is **2026-12-25**, the last review date is **2026-11-01**, and the next Monday pack date is **2026-12-28**.
+The site opens on **What changed**. The data as-of date is **2026-12-25**, the last review date is **2026-11-01**, and the next Monday pack date is **2026-12-28**. Click any figure to open its provenance note: source file, field, file hash, fetched date and stable id. The same stamps are in `data/provenance.json`.
 
 Read the stat cards across the top:
 - **5** new evidence rows since the last review.
@@ -66,6 +66,6 @@ open dist/lizard-demo-offline.html
 On Linux use `xdg-open dist/lizard-demo-offline.html`; on Windows use `start dist\lizard-demo-offline.html`. The file works from `file://` and makes no network requests.
 
 ## Meeting day
-Run `python3 scripts/refresh_for_demo.py` and read the PASS line. This fetches fresh physical checks, rebuilds `dist/lizard-demo-offline.html` and checks everything.
+Run `python3 scripts/refresh_for_demo.py` and read the PASS line. This fetches fresh physical checks, rebuilds `data/provenance.json` and `dist/lizard-demo-offline.html`, and checks everything.
 If a figure moved, run `python3 scripts/refresh_for_demo.py --update-doc`, then read the PASS line again.
 The refresh writes local files only. It does not commit or push. The live URL shows the last published commit; the fresh copy is `dist/lizard-demo-offline.html` until you publish. To publish, commit the changed files under `data/` and `docs/JON_DEMO.md`, push them to `main`, wait for GitHub Pages, and check that the live `data/physical_checks.json` as-of timestamp matches the local one.

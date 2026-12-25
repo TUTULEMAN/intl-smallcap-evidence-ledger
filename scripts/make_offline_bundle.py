@@ -23,6 +23,7 @@ DATA_FILES = [
     "data/evidence.json",
     "data/assets.geo.json",
     "data/physical_checks.json",
+    "data/provenance.json",
 ]
 
 FETCH_SHIM = r"""(function () {

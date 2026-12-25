@@ -30,6 +30,32 @@
   function asset(id) { return D.assets.assets.find((a) => a.id === id); }
   function check(id) { return (D.checks.assets || {})[id] || null; }
 
+  /* JSON field paths for the provenance stamp. These name the field inside the
+     source data file that holds each rendered value. */
+  function evRowPath(r) {
+    let i = D.evidence.rows.indexOf(r);
+    if (i < 0 && r && r.id != null) i = D.evidence.rows.findIndex((x) => x.id === r.id);
+    return i < 0 ? "rows" : "rows[" + i + "]";
+  }
+  function evPath(r, suffix) {
+    const base = evRowPath(r);
+    return suffix ? base + "." + suffix : base;
+  }
+  function coPath(c, suffix) {
+    const i = D.companies.indexOf(c);
+    const base = i < 0 ? "companies" : "companies[" + i + "]";
+    return suffix ? base + "." + suffix : base;
+  }
+  function asPath(a, suffix) {
+    const i = D.assets.assets.indexOf(a);
+    const base = i < 0 ? "assets" : "assets[" + i + "]";
+    return suffix ? base + "." + suffix : base;
+  }
+  function ckPath(aid, suffix) {
+    const base = "assets." + aid;
+    return suffix ? base + "." + suffix : base;
+  }
+
   /* Deterministic ranking used for exception list and "what changed".
      score = 0.45 * recency + 0.35 * materiality + 0.10 * confidence + 0.10 * thesis effect */
   function rankScore(row) {
@@ -54,11 +80,11 @@
   }
 
   function extraLinks(r) {
-    return (r.extra_sources || []).map((s) => ` <a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)} ↗</a>`).join("");
+    return (r.extra_sources || []).map((s, j) => ` <a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "extra_sources[" + j + "].label"))}">${esc(s.label)} ↗</a>`).join("");
   }
 
   function sourceLink(r) {
-    return `<a href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer">${esc(r.source_type)} ↗</a>${extraLinks(r)}`;
+    return `<a href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "source_type"))}">${esc(r.source_type)} ↗</a>${extraLinks(r)}`;
   }
 
   function rankCard(r, idx) {
@@ -68,18 +94,18 @@
       <div>
         <div class="rank-head">
           <span class="co">${esc(c.name)}</span>
-          <span class="tick">${esc(c.ticker)} · ${esc(c.exchange)} · ${esc(c.country)}</span>
-          <span class="chip">${esc(r.event_type)}</span>
+          <span class="tick" data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.ticker)} · ${esc(c.exchange)} · ${esc(c.country)}</span>
+          <span class="chip" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "event_type"))}">${esc(r.event_type)}</span>
           <span class="chip">${esc(r.category)}</span>
         </div>
-        <div class="ev-title">${esc(r.title_original)}</div>
-        <div class="ev-sum">${esc(r.summary_en)}</div>
-        <div class="ev-mag">MAGNITUDE: ${esc(r.magnitude_text)}</div>
+        <div class="ev-title" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "title_original"))}">${esc(r.title_original)}</div>
+        <div class="ev-sum" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "summary_en"))}">${esc(r.summary_en)}</div>
+        <div class="ev-mag" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "magnitude_text"))}">MAGNITUDE: ${esc(r.magnitude_text)}</div>
         <div class="ev-foot">
-          <span class="mono">${esc(r.date)} · as-of: ${esc(r.date_as_of)}</span>
+          <span class="mono"><span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "date"))}">${esc(r.date)}</span> · as-of: <span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "date_as_of"))}">${esc(r.date_as_of)}</span></span>
           ${chipsForRow(r)}
           ${sourceLink(r)}
-          <span title="Composite rank score: recency 45%, materiality 35%, confidence 10%, thesis effect 10%">rank ${r._score.toFixed(2)}</span>
+          <span data-pf="data/evidence.json" data-pd="${esc(evRowPath(r))}" title="Composite rank score: recency 45%, materiality 35%, confidence 10%, thesis effect 10%">rank ${r._score.toFixed(2)}</span>
         </div>
       </div>
     </div>`;
@@ -96,30 +122,30 @@
     const totalRows = rows.length;
 
     let h = `<h1>What changed since the last review</h1>
-    <p class="sub">Review window: <strong>${esc(D.evidence.last_review_date)}</strong> to <strong>${esc(D.site.as_of)}</strong>.
-    Next Monday review pack: <strong>${esc(D.site.next_review_label)}</strong>.
+    <p class="sub">Review window: <strong data-pf="data/evidence.json" data-pd="last_review_date">${esc(D.evidence.last_review_date)}</strong> to <strong data-pf="data/site.json" data-pd="as_of">${esc(D.site.as_of)}</strong>.
+    Next Monday review pack: <strong data-pf="data/site.json" data-pd="next_review_label">${esc(D.site.next_review_label)}</strong>.
     This screen ranks the evidence rows filed after the last review and the physical-reality checks run today.</p>`;
 
     h += `<div class="stat-strip">
-      <div class="stat"><div class="v">${news.length}</div><div class="l">New evidence rows since ${esc(D.evidence.last_review_date)}</div></div>
-      <div class="stat"><div class="v">${D.companies.length}</div><div class="l">Companies in starter universe</div></div>
-      <div class="stat"><div class="v">${countries.length}</div><div class="l">Countries covered</div></div>
-      <div class="stat"><div class="v">${totalRows}</div><div class="l">Cited evidence rows in total</div></div>
-      <div class="stat good"><div class="v">${physChecked}/${D.assets.assets.length}</div><div class="l">Registered assets with free Sentinel-2 scenes within about 650 m of a recorded point (last 90 days)</div></div>
-      <div class="stat warn"><div class="v">${D.checks.physical_changes_claimed}</div><div class="l">Physical changes claimed (change analysis not run)</div></div>
+      <div class="stat"><div class="v"><span data-pf="data/evidence.json" data-pd="rows">${news.length}</span></div><div class="l">New evidence rows since <span data-pf="data/evidence.json" data-pd="last_review_date">${esc(D.evidence.last_review_date)}</span></div></div>
+      <div class="stat"><div class="v"><span data-pf="data/companies.json" data-pd="companies">${D.companies.length}</span></div><div class="l">Companies in starter universe</div></div>
+      <div class="stat"><div class="v"><span data-pf="data/companies.json" data-pd="companies">${countries.length}</span></div><div class="l">Countries covered</div></div>
+      <div class="stat"><div class="v"><span data-pf="data/evidence.json" data-pd="rows">${totalRows}</span></div><div class="l">Cited evidence rows in total</div></div>
+      <div class="stat good"><div class="v"><span data-pf="data/physical_checks.json" data-pd="assets">${physChecked}</span>/<span data-pf="data/assets.geo.json" data-pd="assets">${D.assets.assets.length}</span></div><div class="l">Registered assets with free Sentinel-2 scenes within about 650 m of a recorded point (last 90 days)</div></div>
+      <div class="stat warn"><div class="v"><span data-pf="data/physical_checks.json" data-pd="physical_changes_claimed">${D.checks.physical_changes_claimed}</span></div><div class="l">Physical changes claimed (change analysis not run)</div></div>
     </div>`;
 
-    h += `<h2>New evidence rows ranked <span class="count">${news.length} rows · ${esc(decNew.join(" / "))}</span></h2>`;
+    h += `<h2>New evidence rows ranked <span class="count"><span data-pf="data/evidence.json" data-pd="rows">${news.length}</span> rows · ${esc(decNew.join(" / "))}</span></h2>`;
     if (!news.length) {
       h += `<div class="empty">No new evidence rows since ${esc(D.evidence.last_review_date)}.</div>`;
     } else {
       h += `<div class="rank-list">${news.map((r, i) => rankCard(r, i)).join("")}</div>`;
     }
 
-    h += `<h2>Physical reality checks run on ${esc(D.site.as_of)}</h2>
+    h += `<h2>Physical reality checks run on <span data-pf="data/site.json" data-pd="as_of">${esc(D.site.as_of)}</span></h2>
     <div class="panel">
-      <div class="note">${esc(D.checks.method)}</div>
-      <div class="note" style="margin-top:6px">Result: <strong>${physChecked} of ${D.assets.assets.length}</strong> registered assets have free Sentinel-2 L2A scenes within about 650 m of a recorded point in the last 90 days. The point source is named on each card: OpenStreetMap Nominatim, or an official site map, public map place data, Global Energy Monitor wiki or GLEIF. It is not the plant polygon for every asset.
+      <div class="note" data-pf="data/physical_checks.json" data-pd="method">${esc(D.checks.method)}</div>
+      <div class="note" style="margin-top:6px">Result: <strong><span data-pf="data/physical_checks.json" data-pd="assets">${physChecked}</span> of <span data-pf="data/assets.geo.json" data-pd="assets">${D.assets.assets.length}</span></strong> registered assets have free Sentinel-2 L2A scenes within about 650 m of a recorded point in the last 90 days. The point source is named on each card: OpenStreetMap Nominatim, or an official site map, public map place data, Global Energy Monitor wiki or GLEIF. It is not the plant polygon for every asset.
       <strong>No change detection was run. No physical change is claimed on this screen.</strong> See the Physical Reality view for each asset.</div>
     </div>`;
 
@@ -144,10 +170,10 @@
     <p class="sub"><strong>Question the system answers:</strong> ${esc(def.q)}</p>`;
 
     h += `<div class="stat-strip">
-      <div class="stat"><div class="v">${rows.length}</div><div class="l">Evidence rows touching ${esc(key)}</div></div>
-      <div class="stat"><div class="v">${cos.length}</div><div class="l">Companies touched</div></div>
-      <div class="stat"><div class="v">${rows.filter((r) => r.date > D.evidence.last_review_date).length}</div><div class="l">Rows new since last review</div></div>
-      <div class="stat ${rows.filter((r) => r.thesis_effect === "breaks").length ? "bad" : ""}"><div class="v">${rows.filter((r) => r.thesis_effect === "breaks").length}</div><div class="l">Rows that break a thesis line</div></div>
+      <div class="stat"><div class="v"><span data-pf="data/evidence.json" data-pd="rows">${rows.length}</span></div><div class="l">Evidence rows touching ${esc(key)}</div></div>
+      <div class="stat"><div class="v"><span data-pf="data/evidence.json" data-pd="rows">${cos.length}</span></div><div class="l">Companies touched</div></div>
+      <div class="stat"><div class="v"><span data-pf="data/evidence.json" data-pd="rows">${rows.filter((r) => r.date > D.evidence.last_review_date).length}</span></div><div class="l">Rows new since last review</div></div>
+      <div class="stat ${rows.filter((r) => r.thesis_effect === "breaks").length ? "bad" : ""}"><div class="v"><span data-pf="data/evidence.json" data-pd="rows">${rows.filter((r) => r.thesis_effect === "breaks").length}</span></div><div class="l">Rows that break a thesis line</div></div>
     </div>`;
 
     if (key === "Trim") {
@@ -160,7 +186,7 @@
       h += `<div class="panel"><div class="note">Hold combines quality persistence, reinvention, capital allocation and minority treatment. Quality scores are <em>not computed</em> in this demo; each row below is filed evidence a reviewer can read at the source.</div></div>`;
     }
 
-    h += `<h2>Evidence rows touching ${esc(key)} <span class="count">${rows.length}</span></h2>`;
+    h += `<h2>Evidence rows touching ${esc(key)} <span class="count" data-pf="data/evidence.json" data-pd="rows">${rows.length}</span></h2>`;
     if (!rows.length) {
       h += `<div class="empty">No cited evidence rows touch ${esc(key)} in this starter set.</div>`;
     } else {
@@ -175,8 +201,8 @@
         const cf = cr.filter((r) => r.thesis_effect === "confirms").length;
         const br = cr.filter((r) => r.thesis_effect === "breaks").length;
         const wa = cr.filter((r) => r.thesis_effect === "watch").length;
-        h += `<tr><td><span class="co">${esc(c.name)}</span></td><td class="num">${esc(c.ticker)}</td><td>${esc(c.country)}</td><td>${esc(c.sector)}</td><td class="num">${cr.length}</td>
-          <td class="num"><span class="chip confirms">${cf} confirm</span> <span class="chip breaks">${br} break</span> <span class="chip watch">${wa} watch</span></td></tr>`;
+        h += `<tr><td><span class="co">${esc(c.name)}</span></td><td class="num" data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.ticker)}</td><td>${esc(c.country)}</td><td>${esc(c.sector)}</td><td class="num" data-pf="data/evidence.json" data-pd="rows">${cr.length}</td>
+          <td class="num"><span class="chip confirms" data-pf="data/evidence.json" data-pd="rows">${cf} confirm</span> <span class="chip breaks" data-pf="data/evidence.json" data-pd="rows">${br} break</span> <span class="chip watch" data-pf="data/evidence.json" data-pd="rows">${wa} watch</span></td></tr>`;
       });
       h += `</tbody></table></div>`;
     }
@@ -214,7 +240,7 @@
     const rows = ledgerRows();
     const countries = Array.from(new Set(D.companies.map((c) => c.country))).sort();
     let h = `<h1>Evidence Ledger</h1>
-    <p class="sub">Starter set of ${D.evidence.rows.length} cited rows across ${D.companies.length} international small-cap companies.
+    <p class="sub">Starter set of <span data-pf="data/evidence.json" data-pd="rows">${D.evidence.rows.length}</span> cited rows across <span data-pf="data/companies.json" data-pd="companies">${D.companies.length}</span> international small-cap companies.
     Each row: company, country, event, date, magnitude versus shares outstanding / free float / market cap, source link to the primary filing or notice, confidence, and the decision it touches.
     Magnitudes marked <em>derived</em> use only numbers stated in the cited sources; the inputs are in the magnitude text.
     Rows with no traceable magnitude say <em>not enough data</em>.</p>`;
@@ -223,7 +249,7 @@
       <label>Decision <select id="f-dec"><option value="All">All decisions</option>${DECISIONS.map((d) => `<option ${L.decision === d.key ? "selected" : ""}>${d.key}</option>`).join("")}</select></label>
       <label>Country <select id="f-country"><option value="All">All countries</option>${countries.map((c) => `<option ${L.country === c ? "selected" : ""}>${esc(c)}</option>`).join("")}</select></label>
       <label>Search <input id="f-text" type="search" placeholder="company, sector, event, text…" value="${esc(L.text)}"></label>
-      <span class="small">Showing <strong>${rows.length}</strong> of ${D.evidence.rows.length} rows. Click a column header to sort.</span>
+      <span class="small">Showing <strong data-pf="data/evidence.json" data-pd="rows">${rows.length}</strong> of <span data-pf="data/evidence.json" data-pd="rows">${D.evidence.rows.length}</span> rows. Click a column header to sort.</span>
     </div>`;
 
     h += `<div class="table-wrap"><table><thead><tr>
@@ -232,15 +258,15 @@
     rows.forEach((r) => {
       const c = company(r.company_id);
       h += `<tr>
-        <td class="date">${esc(r.date)}${r.date > D.evidence.last_review_date ? '<br><span class="chip new">NEW</span>' : ""}</td>
-        <td><span class="co">${esc(c.name)}</span><br><span class="loc">${esc(c.ticker)} · ${esc(c.exchange)}</span></td>
+        <td class="date" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "date"))}">${esc(r.date)}${r.date > D.evidence.last_review_date ? '<br><span class="chip new">NEW</span>' : ""}</td>
+        <td><span class="co">${esc(c.name)}</span><br><span class="loc" data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.ticker)} · ${esc(c.exchange)}</span></td>
         <td>${esc(c.country)}</td>
-        <td class="sum"><strong>${esc(r.event_type)}</strong><br><span class="small">${esc(r.title_original)}</span><br>${esc(r.summary_en)}</td>
-        <td class="num" style="white-space:normal;min-width:220px;max-width:330px">${esc(r.magnitude_text)}</td>
+        <td class="sum"><strong data-pf="data/evidence.json" data-pd="${esc(evPath(r, "event_type"))}">${esc(r.event_type)}</strong><br><span class="small" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "title_original"))}">${esc(r.title_original)}</span><br><span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "summary_en"))}">${esc(r.summary_en)}</span></td>
+        <td class="num" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "magnitude_text"))}" style="white-space:normal;min-width:220px;max-width:330px">${esc(r.magnitude_text)}</td>
         <td class="num">${(r.decisions || []).map((d) => `<span class="chip dec">${esc(d)}</span>`).join(" ")}</td>
-        <td class="num"><span class="chip ${r.confidence === "High" ? "high" : r.confidence === "Medium" ? "med" : "low"}">${esc(r.confidence)}</span><br><span class="small">${esc(r.confidence_note)}</span></td>
+        <td class="num"><span class="chip ${r.confidence === "High" ? "high" : r.confidence === "Medium" ? "med" : "low"}">${esc(r.confidence)}</span><br><span class="small" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "confidence_note"))}">${esc(r.confidence_note)}</span></td>
         <td class="num"><span class="chip ${r.thesis_effect}">${esc(r.thesis_effect)}</span></td>
-        <td class="src">${sourceLink(r)}<br><span class="small">${esc(r.source_url).slice(0, 58)}…</span></td>
+        <td class="src">${sourceLink(r)}<br><span class="small" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "source_url"))}">${esc(r.source_url).slice(0, 58)}…</span></td>
       </tr>`;
     });
     h += `</tbody></table></div>`;
@@ -261,31 +287,31 @@
       const hasCheckedPhysical = c.assets.some((aid) => (check(aid) || {}).status === "checked");
       const assetBits = c.assets.map((aid) => {
         const a = asset(aid), ch = check(aid) || {};
-        const st = ch.status === "checked" ? `free Sentinel-2 scenes available (${ch.stac.count_capped === true ? "at least " : ""}${ch.stac.scenes_in_window} in 90 days)` : "asset registered, no free image check yet";
-        return `${esc(a.name)}: ${st}`;
+        const st = ch.status === "checked" ? `free Sentinel-2 scenes available (${ch.stac.count_capped === true ? "at least " : ""}<span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(aid, "stac.scenes_in_window"))}">${ch.stac.scenes_in_window}</span> in 90 days)` : "asset registered, no free image check yet";
+        return `<span data-pf="data/assets.geo.json" data-pd="${esc(asPath(a, "name"))}">${esc(a.name)}</span>: ${st}`;
       });
-      const linkRow = (r) => `<div class="ev-link"><span class="d">${esc(r.date)}</span><span class="chip ${r.thesis_effect}">${esc(r.thesis_effect)}</span><span>${esc(r.event_type)}. ${esc(r.magnitude_text)} <a href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer">source ↗</a>${extraLinks(r)}</span></div>`;
+      const linkRow = (r) => `<div class="ev-link"><span class="d" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "date"))}">${esc(r.date)}</span><span class="chip ${r.thesis_effect}">${esc(r.thesis_effect)}</span><span><span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "event_type"))}">${esc(r.event_type)}</span>. <span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "magnitude_text"))}">${esc(r.magnitude_text)}</span> <a href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer">source ↗</a>${extraLinks(r)}</span></div>`;
       h += `<div class="contract">
         <div class="contract-top">
-          <div><h3>${esc(c.name)}</h3><div class="meta">${esc(c.ticker)} · ${esc(c.exchange)} · ${esc(c.country)} · ${esc(c.sector)} · lifecycle: ${esc(c.lifecycle)}</div></div>
+          <div><h3>${esc(c.name)}</h3><div class="meta"><span data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.ticker)}</span> · ${esc(c.exchange)} · ${esc(c.country)} · ${esc(c.sector)} · lifecycle: ${esc(c.lifecycle)}</div></div>
           <div>${rows.map((r) => `<span class="chip ${r.thesis_effect}">${esc(r.thesis_effect)}</span>`).slice(0, 4).join(" ")}</div>
         </div>
-        <div class="thesis"><strong>Thesis:</strong> ${esc(c.thesis)}</div>
+        <div class="thesis" data-pf="data/companies.json" data-pd="${esc(coPath(c, "thesis"))}"><strong>Thesis:</strong> ${esc(c.thesis)}</div>
         <h3 style="margin-top:8px">Kill criteria</h3>
-        <ul>${c.kill_criteria.map((k) => `<li>${esc(k)}</li>`).join("")}</ul>
-        <h3>Evidence that confirms (${cf.length})</h3>
+        <ul>${c.kill_criteria.map((k, ki) => `<li data-pf="data/companies.json" data-pd="${esc(coPath(c, "kill_criteria[" + ki + "]"))}">${esc(k)}</li>`).join("")}</ul>
+        <h3>Evidence that confirms (<span data-pf="data/evidence.json" data-pd="rows">${cf.length}</span>)</h3>
         ${cf.length ? cf.map(linkRow).join("") : '<div class="small">None in the starter set.</div>'}
-        <h3>Evidence that breaks or challenges (${br.length})</h3>
+        <h3>Evidence that breaks or challenges (<span data-pf="data/evidence.json" data-pd="rows">${br.length}</span>)</h3>
         ${br.length ? br.map(linkRow).join("") : '<div class="small">None in the starter set.</div>'}
-        <h3>Watch items (${wa.length})</h3>
+        <h3>Watch items (<span data-pf="data/evidence.json" data-pd="rows">${wa.length}</span>)</h3>
         ${wa.length ? wa.map(linkRow).join("") : '<div class="small">None in the starter set.</div>'}
         <div class="kv">
-          <span>Market cap: <b>${c.market_cap.value ? esc(c.market_cap.value + " " + c.market_cap.unit) + " at " + esc(c.market_cap.as_of) : "not verified"}</b>${/third-party|quote page/i.test(c.market_cap.note || "") ? " (" + esc(c.market_cap.note) + ")" : ""}</span>
-          <span>Free float: <b>${esc(c.free_float.value || "not checked")}</b>${/third-party|quote page/i.test(c.free_float.note || "") ? " (" + esc(c.free_float.note) + ")" : ""}</span>
+          <span>Market cap: <b>${c.market_cap.value ? `<span data-pf="data/companies.json" data-pd="${esc(coPath(c, "market_cap.value"))}">${esc(c.market_cap.value)}</span> <span data-pf="data/companies.json" data-pd="${esc(coPath(c, "market_cap.unit"))}">${esc(c.market_cap.unit)}</span> at <span data-pf="data/companies.json" data-pd="${esc(coPath(c, "market_cap.as_of"))}">${esc(c.market_cap.as_of)}</span>` : "not verified"}</b>${/third-party|quote page/i.test(c.market_cap.note || "") ? ` (<span data-pf="data/companies.json" data-pd="${esc(coPath(c, "market_cap.note"))}">${esc(c.market_cap.note)}</span>)` : ""}</span>
+          <span>Free float: <b>${c.free_float.value ? `<span data-pf="data/companies.json" data-pd="${esc(coPath(c, "free_float.value"))}">${esc(c.free_float.value)}</span>` : "not checked"}</b>${/third-party|quote page/i.test(c.free_float.note || "") ? ` (<span data-pf="data/companies.json" data-pd="${esc(coPath(c, "free_float.note"))}">${esc(c.free_float.note)}</span>)` : ""}</span>
         </div>
         <div class="kv"><span>Physical assets: <b>${assetBits.join("; ")}</b></span></div>
         ${hasCheckedPhysical ? "" : '<div class="note">No physical check for this name yet. This view covers registered assets only.</div>'}
-        <div class="kv"><span>Next review: <b>${esc(D.site.next_review_label)}</b></span></div>
+        <div class="kv"><span>Next review: <b><span data-pf="data/site.json" data-pd="next_review_label">${esc(D.site.next_review_label)}</span></b></span></div>
       </div>`;
     });
     h += `</div>`;
@@ -304,7 +330,7 @@
       const s = c.sector.split(/[,(]/)[0].trim();
       bySector[s] = (bySector[s] || 0) + 1;
     });
-    const kv = (obj) => Object.keys(obj).sort((a, b) => obj[b] - obj[a]).map((k) => `<tr><td>${esc(k)}</td><td class="num">${obj[k]}</td></tr>`).join("");
+    const kv = (obj) => Object.keys(obj).sort((a, b) => obj[b] - obj[a]).map((k) => `<tr><td>${esc(k)}</td><td class="num" data-pf="data/companies.json" data-pd="companies">${obj[k]}</td></tr>`).join("");
     const physChecked = D.assets.assets.filter((a) => (check(a.id) || {}).status === "checked");
     const top3 = physChecked.slice().sort((a, b) => {
       const sa = check(a.id).stac, sb = check(b.id).stac;
@@ -318,14 +344,14 @@
     let h = `<div class="pack">
       <div class="pack-head">
         <div><h1>Monday review pack</h1>
-        <div class="small">Review date: <strong>${esc(D.site.next_review_label)}</strong> · auto-drafted from the Evidence Ledger · window since <strong>${esc(D.evidence.last_review_date)}</strong></div></div>
+        <div class="small">Review date: <strong data-pf="data/site.json" data-pd="next_review_label">${esc(D.site.next_review_label)}</strong> · auto-drafted from the Evidence Ledger · window since <strong data-pf="data/evidence.json" data-pd="last_review_date">${esc(D.evidence.last_review_date)}</strong></div></div>
         <div><span class="pill warn">RESEARCH DEMO · NOT INVESTMENT ADVICE</span> <span class="pill">NO CUSTOMER COMMITMENT</span></div>
       </div>
 
       <div class="pack-sec"><h2><span class="no">01</span>Review window and coverage</h2>
-        <div class="note">${D.companies.length} companies across ${Object.keys(byCountry).length} countries (${Object.keys(byCountry).sort().join(", ")}).
-        ${rows.length} cited evidence rows. <strong>${news.length}</strong> new evidence rows since ${esc(D.evidence.last_review_date)}, touching <strong>${newCos.size}</strong> companies
-        (${Array.from(newCos).map((id) => esc(company(id).name)).join(", ")}) and ${newCountries.size} countries (${Array.from(newCountries).join(", ")}).</div>
+        <div class="note"><span data-pf="data/companies.json" data-pd="companies">${D.companies.length}</span> companies across <span data-pf="data/companies.json" data-pd="companies">${Object.keys(byCountry).length}</span> countries (${Object.keys(byCountry).sort().join(", ")}).
+        <span data-pf="data/evidence.json" data-pd="rows">${rows.length}</span> cited evidence rows. <strong data-pf="data/evidence.json" data-pd="rows">${news.length}</strong> new evidence rows since <span data-pf="data/evidence.json" data-pd="last_review_date">${esc(D.evidence.last_review_date)}</span>, touching <strong data-pf="data/evidence.json" data-pd="rows">${newCos.size}</strong> companies
+        (${Array.from(newCos).map((id) => esc(company(id).name)).join(", ")}) and <span data-pf="data/evidence.json" data-pd="rows">${newCountries.size}</span> countries (${Array.from(newCountries).join(", ")}).</div>
       </div>
 
       <div class="pack-sec"><h2><span class="no">02</span>Exposures (starter universe, not a portfolio)</h2>
@@ -336,12 +362,12 @@
         <div class="small" style="margin-top:6px">No portfolio weights, position sizes or prices are shown: this demo has <em>no position data and no price feed</em>. Exposures are counts of the starter universe only.</div>
       </div>
 
-      <div class="pack-sec"><h2><span class="no">03</span>Holdings evidence changes (new since ${esc(D.evidence.last_review_date)})</h2>
+      <div class="pack-sec"><h2><span class="no">03</span>Holdings evidence changes (new since <span data-pf="data/evidence.json" data-pd="last_review_date">${esc(D.evidence.last_review_date)}</span>)</h2>
         ${news.length ? `<div class="rank-list">${news.map((r, i) => rankCard(r, i)).join("")}</div>` : '<div class="empty">No new evidence rows in this window.</div>'}
       </div>
 
       <div class="pack-sec"><h2><span class="no">04</span>Trends versus noise</h2>
-        <div class="note">Trends that repeat across names: <strong>guidance credibility risk</strong> (${breaks.filter((r) => r.category === "Guidance credibility").length} break rows: Heidelberg, Wacker Neuson, Ponsse),
+        <div class="note">Trends that repeat across names: <strong>guidance credibility risk</strong> (<span data-pf="data/evidence.json" data-pd="rows">${breaks.filter((r) => r.category === "Guidance credibility").length}</span> break rows: Heidelberg, Wacker Neuson, Ponsse),
         <strong>buyback execution and cancellation</strong> (Nittetsu, Nippon Soda, Bekaert, Young Poong), and
         <strong>controlling-holder and treasury-share treatment</strong> (Taekwang, Dongkuk, Danieli).
         Single-name noise, not treated as a trend: the Nippon Soda contractor accident (no quantified financial impact reported) is a watch item only.
@@ -357,7 +383,7 @@
         <table class="mini-table"><thead><tr><th>Company</th><th>Country</th><th>Evidence touching Enter</th><th>Date</th><th>Thesis</th></tr></thead><tbody>
         ${Array.from(new Set(enterIdea.map((r) => r.company_id))).map((id) => {
           const c = company(id); const rs = enterIdea.filter((r) => r.company_id === id);
-          return `<tr><td><strong>${esc(c.name)}</strong> <span class="loc">(${esc(c.ticker)})</span></td><td>${esc(c.country)}</td><td>${rs.map((r) => esc(r.event_type)).join("; ")}</td><td class="num">${rs.map((r) => esc(r.date)).join(", ")}</td><td><span class="chip ${rs[0].thesis_effect}">${esc(rs[0].thesis_effect)}</span></td></tr>`;
+          return `<tr><td><strong>${esc(c.name)}</strong> <span class="loc" data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">(${esc(c.ticker)})</span></td><td>${esc(c.country)}</td><td>${rs.map((r) => `<span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "event_type"))}">${esc(r.event_type)}</span>`).join("; ")}</td><td class="num">${rs.map((r) => `<span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "date"))}">${esc(r.date)}</span>`).join(", ")}</td><td><span class="chip ${rs[0].thesis_effect}">${esc(rs[0].thesis_effect)}</span></td></tr>`;
         }).join("")}
         </tbody></table>
       </div>
@@ -382,7 +408,7 @@
   function viewExceptions() {
     const items = withScore(newRows()).slice(0, 5);
     let h = `<h1>Daily exception list</h1>
-    <p class="sub">Maximum five items. Only rows filed after the last review (${esc(D.evidence.last_review_date)}) are eligible, ranked by recency, materiality, confidence and thesis effect.
+    <p class="sub">Maximum five items. Only rows filed after the last review (<span data-pf="data/evidence.json" data-pd="last_review_date">${esc(D.evidence.last_review_date)}</span>) are eligible, ranked by recency, materiality, confidence and thesis effect.
     Silence is a feature for a patient holder: if nothing new is filed, the list stays empty.</p>`;
     if (!items.length) {
       h += `<div class="empty">No exceptions today. No evidence row is newer than the last review.</div>`;
@@ -396,14 +422,14 @@
         <div class="rank-num">${String(i + 1).padStart(2, "0")}</div>
         <div>
           <div class="rank-head">
-            <span class="co">${esc(c.name)}</span><span class="tick">${esc(c.ticker)} · ${esc(c.country)}</span>
-            <span class="chip">${esc(r.event_type)}</span>
+            <span class="co">${esc(c.name)}</span><span class="tick" data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.ticker)} · ${esc(c.country)}</span>
+            <span class="chip" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "event_type"))}">${esc(r.event_type)}</span>
             ${(r.decisions || []).map((d) => `<span class="chip dec">${esc(d)}</span>`).join(" ")}
           </div>
-          <div class="ev-sum">${esc(r.summary_en)}</div>
-          <div class="ev-mag">MAGNITUDE: ${esc(r.magnitude_text)}</div>
+          <div class="ev-sum" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "summary_en"))}">${esc(r.summary_en)}</div>
+          <div class="ev-mag" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "magnitude_text"))}">MAGNITUDE: ${esc(r.magnitude_text)}</div>
           <div class="ev-foot">
-            <span class="mono">${esc(r.date)} · ${esc(r.date_as_of)}</span>
+            <span class="mono"><span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "date"))}">${esc(r.date)}</span> · <span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "date_as_of"))}">${esc(r.date_as_of)}</span></span>
             ${chipsForRow(r)}
             ${sourceLink(r)}
           </div>
@@ -427,29 +453,32 @@
       const s = ch.stac;
       const latest = s.latest_scene || {};
       const low = s.lowest_cloud_scene;
-      const coords = `${ch.lat.toFixed(4)}, ${ch.lon.toFixed(4)}`;
+      const coords = `<span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "lat"))}">${ch.lat.toFixed(4)}</span>, <span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "lon"))}">${ch.lon.toFixed(4)}</span>`;
       const pointSrc = ch.point_source || (ch.geocoded ? ch.geocoded.source : "source noted in the registry");
-      const geoNote = ch.geocoded ? `Point source: ${esc(pointSrc)} (town or street centroid, not the plant polygon): ${esc(ch.geocoded.matched)}.` : `Point source: ${esc(pointSrc)} (not the plant polygon for every asset).`;
+      const pointField = ch.point_source ? "point_source" : (ch.geocoded && ch.geocoded.source ? "geocoded.source" : "");
+      const pointHtml = pointField ? `<span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, pointField))}">${esc(pointSrc)}</span>` : esc(pointSrc);
+      const matchedHtml = ch.geocoded && ch.geocoded.matched ? `<span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "geocoded.matched"))}">${esc(ch.geocoded.matched)}</span>` : "";
+      const geoNote = ch.geocoded ? `Point source: ${pointHtml} (town or street centroid, not the plant polygon): ${matchedHtml}.` : `Point source: ${pointHtml} (not the plant polygon for every asset).`;
       obs = `<div class="obs">
         <div><span class="k">STATUS:</span> free Sentinel-2 L2A scenes exist over the registered point</div>
-        <div><span class="k">SCENES IN 90-DAY WINDOW:</span> ${s.count_capped === true ? "at least " + s.scenes_in_window : s.scenes_in_window} (${s.count_capped === true ? "at least " + s.scenes_under_30pct_cloud : s.scenes_under_30pct_cloud} with cloud cover under 30%)</div>
-        <div><span class="k">WINDOW:</span> ${esc(s.window_start)} to ${esc(s.window_end)}</div>
-        <div><span class="k">LATEST SCENE:</span> ${esc((latest.datetime || "").slice(0, 10))} · cloud ${latest.cloud_cover != null ? latest.cloud_cover.toFixed(1) + "%" : "n/a"} · ${esc(latest.id || "")}</div>
-        ${low ? `<div><span class="k">CLEAREST SCENE:</span> ${esc((low.datetime || "").slice(0, 10))} · cloud ${low.cloud_cover.toFixed(1)}% · ${esc(low.id)}</div>` : `<div><span class="k">CLEAREST SCENE:</span> none under 30% cloud in window</div>`}
+        <div><span class="k">SCENES IN 90-DAY WINDOW:</span> ${s.count_capped === true ? "at least " : ""}<span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.scenes_in_window"))}">${s.scenes_in_window}</span> (${s.count_capped === true ? "at least " : ""}<span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.scenes_under_30pct_cloud"))}">${s.scenes_under_30pct_cloud}</span> with cloud cover under 30%)</div>
+        <div><span class="k">WINDOW:</span> <span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.window_start"))}">${esc(s.window_start)}</span> to <span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.window_end"))}">${esc(s.window_end)}</span></div>
+        <div><span class="k">LATEST SCENE:</span> <span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.latest_scene.datetime"))}">${esc((latest.datetime || "").slice(0, 10))}</span> · cloud <span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.latest_scene.cloud_cover"))}">${latest.cloud_cover != null ? latest.cloud_cover.toFixed(1) + "%" : "n/a"}</span> · <span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.latest_scene.id"))}">${esc(latest.id || "")}</span></div>
+        ${low ? `<div><span class="k">CLEAREST SCENE:</span> <span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.lowest_cloud_scene.datetime"))}">${esc((low.datetime || "").slice(0, 10))}</span> · cloud <span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.lowest_cloud_scene.cloud_cover"))}">${low.cloud_cover.toFixed(1)}%</span> · <span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.lowest_cloud_scene.id"))}">${esc(low.id)}</span></div>` : `<div><span class="k">CLEAREST SCENE:</span> none under 30% cloud in window</div>`}
         <div><span class="k">POINT:</span> ${coords}</div>
-        <div><span class="k">CHECK AS-OF:</span> ${esc(D.checks.as_of)}</div>
+        <div><span class="k">CHECK AS-OF:</span> <span data-pf="data/physical_checks.json" data-pd="as_of">${esc(D.checks.as_of)}</span></div>
       </div>
       <div class="small">${geoNote} Scenes are counted within about 650 m of this point.</div>
       <div class="claim"><b>No physical change claimed.</b> Change detection (footprint, yard, stockpile, construction stage) was not run. A free image being available is not evidence of activity or idleness.</div>`;
     } else {
-      obs = `<div class="obs"><div><span class="k">STATUS:</span> asset registered, no free image check yet</div><div><span class="k">REASON:</span> ${esc(ch.note || "no verified address or coordinates")}</div></div>
+      obs = `<div class="obs"><div><span class="k">STATUS:</span> asset registered, no free image check yet</div><div><span class="k">REASON:</span> <span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "note"))}">${esc(ch.note || "no verified address or coordinates")}</span></div></div>
       <div class="claim"><b>No physical observation.</b> The asset is registered from the cited source only. No image was checked, so nothing is claimed about the site.</div>`;
     }
     return `<div class="asset ${cls}">
-      <div class="name">${esc(a.name)}</div>
-      <div class="where">${esc(c.name)} (${esc(c.ticker)}, ${esc(c.country)}) · ${esc(a.asset_type)} · ${esc(a.location)}</div>
+      <div class="name"><span data-pf="data/assets.geo.json" data-pd="${esc(asPath(a, "name"))}">${esc(a.name)}</span></div>
+      <div class="where"><span data-pf="data/companies.json" data-pd="${esc(coPath(c, "name"))}">${esc(c.name)}</span> (<span data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.ticker)}</span>, <span data-pf="data/companies.json" data-pd="${esc(coPath(c, "country"))}">${esc(c.country)}</span>) · <span data-pf="data/assets.geo.json" data-pd="${esc(asPath(a, "asset_type"))}">${esc(a.asset_type)}</span> · <span data-pf="data/assets.geo.json" data-pd="${esc(asPath(a, "location"))}">${esc(a.location)}</span></div>
       ${obs}
-      <div class="small">Asset source: <a href="${esc(a.source)}" target="_blank" rel="noopener noreferrer">${esc(a.source_note)} ↗</a></div>
+      <div class="small">Asset source: <a href="${esc(a.source)}" target="_blank" rel="noopener noreferrer" data-pf="data/assets.geo.json" data-pd="${esc(asPath(a, "source_note"))}">${esc(a.source_note)} ↗</a></div>
     </div>`;
   }
 
@@ -459,16 +488,123 @@
     <p class="sub">Asset-heavy names only. This view does one thing with free data: it asks the open Sentinel-2 archive whether scenes exist within about 650 m of the recorded point for each registered asset.
     The point comes from OpenStreetMap Nominatim or from another published source named on the card (official site map, public map place data, Global Energy Monitor wiki or GLEIF). It is not the plant polygon for every asset. That is an <strong>availability check</strong>, not change detection. <strong>No physical change is claimed anywhere on this page.</strong></p>
     <div class="panel">
-      <div class="note"><strong>Method (as of ${esc(D.checks.as_of)}):</strong> ${esc(D.checks.method)}</div>
-      <div class="note" style="margin-top:6px"><strong>Result:</strong> ${checked} of ${D.assets.assets.length} registered assets have free Sentinel-2 scenes within about 650 m of the recorded point in the last 90 days; the rest are marked <em>asset registered, no free image check yet</em>. The point is not the plant polygon for every asset; each card names the point source and shows the matched place name where OpenStreetMap Nominatim was used.</div>
+      <div class="note"><strong>Method (as of <span data-pf="data/physical_checks.json" data-pd="as_of">${esc(D.checks.as_of)}</span>):</strong> <span data-pf="data/physical_checks.json" data-pd="method">${esc(D.checks.method)}</span></div>
+      <div class="note" style="margin-top:6px"><strong>Result:</strong> <span data-pf="data/physical_checks.json" data-pd="assets">${checked}</span> of <span data-pf="data/assets.geo.json" data-pd="assets">${D.assets.assets.length}</span> registered assets have free Sentinel-2 scenes within about 650 m of the recorded point in the last 90 days; the rest are marked <em>asset registered, no free image check yet</em>. The point is not the plant polygon for every asset; each card names the point source and shows the matched place name where OpenStreetMap Nominatim was used.</div>
       <div class="note warn" style="margin-top:6px"><strong>What this is not:</strong> no footprint, yard, stockpile, ship or construction measurement was run. No claim is made that a plant is busy, idle, expanding or damaged. Free optical scenes are cloud dependent; the Sentinel-2 revisit is nominal at about 5 days, and cloud cover and high-latitude winter light can leave gaps. Commercial imagery (Planet, SkySat, SAR) was not bought or used.</div>
     </div>
-    <h2>Registered assets <span class="count">${D.assets.assets.length} assets · ${D.companies.length} companies</span></h2>
+    <h2>Registered assets <span class="count"><span data-pf="data/assets.geo.json" data-pd="assets">${D.assets.assets.length}</span> assets · <span data-pf="data/companies.json" data-pd="companies">${D.companies.length}</span> companies</span></h2>
     <div class="asset-grid">${D.assets.assets.map((a) => assetCard(a)).join("")}</div>`;
     return h;
   }
 
   /* ---------- shell ---------- */
+
+  /* ---------- provenance stamps ---------- */
+
+  const TOKEN_RE = /(?:\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}Z)?)|(?:\+?\d[\d,]*(?:\.\d+)?%?)/g;
+
+  function fnv1a64(str) {
+    let h = 0xcbf29ce484222325n;
+    const bytes = new TextEncoder().encode(str);
+    for (let i = 0; i < bytes.length; i++) {
+      h ^= BigInt(bytes[i]);
+      h = (h * 0x100000001b3n) & 0xffffffffffffffffn;
+    }
+    return h.toString(16).padStart(16, "0");
+  }
+
+  function figureId(file, field, value) {
+    return "fig-" + fnv1a64(file + "\n" + field + "\n" + value);
+  }
+
+  function provFileMeta(file) {
+    const files = D && D.provenance && D.provenance.files;
+    return files && files[file] ? files[file] : null;
+  }
+
+  function sourceOf(el) {
+    const s = el && el.closest ? el.closest("[data-pf][data-pd]") : null;
+    if (!s) return null;
+    return { file: s.getAttribute("data-pf"), field: s.getAttribute("data-pd") };
+  }
+
+  function stampTextNodes(root, skipView) {
+    if (!D) return;
+    const nodes = [];
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    let node;
+    while ((node = walker.nextNode())) {
+      const el = node.parentElement;
+      if (!el) continue;
+      if (el.closest("script,style,#modal,.pv")) continue;
+      if (skipView && el.closest("#view")) continue;
+      if (!skipView && !el.closest("#view")) continue;
+      if (!/[0-9]/.test(node.nodeValue || "")) continue;
+      if (el.getClientRects().length === 0) continue;
+      const cs = getComputedStyle(el);
+      if (cs.display === "none" || cs.visibility === "hidden") continue;
+      nodes.push(node);
+    }
+    for (const txtNode of nodes) {
+      const txt = txtNode.nodeValue || "";
+      const parent = txtNode.parentElement;
+      let last = 0;
+      let frag = null;
+      TOKEN_RE.lastIndex = 0;
+      let m;
+      while ((m = TOKEN_RE.exec(txt))) {
+        const token = m[0];
+        let src = sourceOf(parent);
+        if (!src) {
+          if (token === "650" && /650\s*m\b/.test(txt)) src = { file: "data/physical_checks.json", field: "method" };
+          else if (token === "90" && /90[\s-]*(?:day|DAYS)|last\s+90\s+days/i.test(txt)) src = { file: "data/physical_checks.json", field: "method" };
+          else continue;
+        }
+        const meta = provFileMeta(src.file);
+        if (!meta) continue;
+        if (!frag) frag = document.createDocumentFragment();
+        if (m.index > last) frag.appendChild(document.createTextNode(txt.slice(last, m.index)));
+        const id = figureId(src.file, src.field, token);
+        const span = document.createElement("span");
+        span.className = "pv";
+        span.setAttribute("data-prov", id);
+        span.setAttribute("data-file", src.file);
+        span.setAttribute("data-sha256", meta.sha256 || "");
+        span.setAttribute("data-field", src.field);
+        span.setAttribute("data-fetched", meta.fetched || "");
+        span.textContent = token;
+        frag.appendChild(span);
+        last = m.index + token.length;
+      }
+      if (frag) {
+        if (last < txt.length) frag.appendChild(document.createTextNode(txt.slice(last)));
+        txtNode.parentNode.replaceChild(frag, txtNode);
+      }
+    }
+  }
+
+  function stampViewProvenance() {
+    const view = $("#view");
+    if (view) stampTextNodes(view, false);
+  }
+
+  function stampChromeProvenance() {
+    const app = $("#app");
+    if (app) stampTextNodes(app, true);
+  }
+
+  function openProvNote(pv) {
+    const modal = $("#modal"), body = $("#modal-body");
+    if (!modal || !body) return;
+    const value = pv.textContent || "";
+    const file = pv.getAttribute("data-file") || "";
+    const field = pv.getAttribute("data-field") || "";
+    const fetched = pv.getAttribute("data-fetched") || "";
+    const sha = pv.getAttribute("data-sha256") || "";
+    const id = pv.getAttribute("data-prov") || "";
+    body.innerHTML = `<div class="prov-note"><strong>${esc(value)}</strong> · source <span class="mono">${esc(file)}</span> · field <span class="mono">${esc(field)}</span> · fetched <span class="mono">${esc(fetched)}</span> · sha256 <span class="mono">${esc(sha)}</span> · id <span class="mono">${esc(id)}</span></div>`;
+    modal.hidden = false;
+  }
 
   function tabsHtml() {
     let h = `<button data-view="changed" class="${STATE.view === "changed" ? "active" : ""}">What changed</button>`;
@@ -497,6 +633,7 @@
     if (STATE.unknownHash) html = `<div class="panel"><div class="note">Unknown link. Showing What changed instead.</div></div>` + html;
     $("#view").innerHTML = html;
     bindView();
+    stampViewProvenance();
     window.scrollTo(0, 0);
   }
 
@@ -540,16 +677,20 @@
       fetch("data/companies.json").then((r) => r.json()),
       fetch("data/evidence.json").then((r) => r.json()),
       fetch("data/assets.geo.json").then((r) => r.json()),
-      fetch("data/physical_checks.json").then((r) => r.json())
-    ]).then(([site, comp, ev, assets, checks]) => {
-      D = { site, companies: comp.companies, evidence: ev, assets, checks };
+      fetch("data/physical_checks.json").then((r) => r.json()),
+      fetch("data/provenance.json").then((r) => (r && r.ok !== false ? r.json() : null)).catch(() => null)
+    ]).then(([site, comp, ev, assets, checks, prov]) => {
+      D = { site, companies: comp.companies, evidence: ev, assets, checks, provenance: prov || null };
       D.assets.assets.forEach((a) => {
         const ch = (checks.assets || {})[a.id];
         if ((a.lat == null || a.lon == null) && ch && ch.lat != null) { a.lat = ch.lat; a.lon = ch.lon; }
       });
+      const asofEl = $("#asof-date");
+      asofEl.setAttribute("data-pf", "data/site.json");
+      asofEl.setAttribute("data-pd", "as_of");
       $("#asof-date").textContent = D.site.as_of;
       $("#owner-line").textContent = `${D.site.owner} · ${D.site.owner_mailing_address}`;
-      $("#foot-meta").textContent = `Evidence rows: ${D.evidence.rows.length} · Companies: ${D.companies.length} · Physical checks: ${D.checks.as_of}`;
+      $("#foot-meta").innerHTML = `Evidence rows: <span data-pf="data/evidence.json" data-pd="rows">${D.evidence.rows.length}</span> · Companies: <span data-pf="data/companies.json" data-pd="companies">${D.companies.length}</span> · Physical checks: <span data-pf="data/physical_checks.json" data-pd="as_of">${esc(D.checks.as_of)}</span>`;
       const hash = location.hash.replace("#", "");
       const valid = ["changed", "ledger", "contracts", "monday", "exceptions", "physical"].concat(DECISIONS.map((d) => "dec-" + d.key));
       STATE.unknownHash = hash && !valid.includes(hash) ? hash : "";
@@ -559,6 +700,11 @@
         if (b) setView(b.getAttribute("data-view"));
       });
       render();
+      stampChromeProvenance();
+      const mclose = $("#modal-close");
+      if (mclose) mclose.onclick = () => { $("#modal").hidden = true; };
+      const modalEl = $("#modal");
+      if (modalEl) modalEl.addEventListener("click", (e) => { if (e.target === modalEl) modalEl.hidden = true; });
     }).catch(() => {
       $("#view").innerHTML = `<div class="empty">Could not load data files. Check your connection, or open dist/lizard-demo-offline.html from the project folder.</div>`;
     });
@@ -577,6 +723,22 @@
       STATE.unknownHash = hash;
       STATE.view = "changed";
       render();
+    }
+  });
+
+  document.addEventListener("click", (e) => {
+    const t = e.target;
+    const pv = t && t.closest ? t.closest(".pv[data-prov]") : null;
+    if (!pv) return;
+    e.preventDefault();
+    e.stopPropagation();
+    openProvNote(pv);
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      const m = $("#modal");
+      if (m) m.hidden = true;
     }
   });
 

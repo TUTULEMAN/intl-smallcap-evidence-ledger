@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25T17:07:25Z",
+  "as_of": "2026-12-25T18:05:57Z",
   "physical_changes_claimed": 0,
   "method": "Use recorded coordinates where present (from an official site map, public map place data, Global Energy Monitor wiki or GLEIF, named per asset); otherwise geocode the published address once with OpenStreetMap Nominatim (ODbL). Then query Earth Search STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last 90 days; follow STAC next links so counts are complete. Records availability only. No change detection was run and no physical change is claimed.",
   "assets": {
@@ -132,13 +132,13 @@
     "taekwang-ulsan": {
       "status": "checked",
       "geocoded": {
-        "lat": 35.515582,
-        "lon": 129.3404634,
+        "lat": 35.5239808,
+        "lon": 129.3439916,
         "matched": "산업로, 야음동, 야음장생포동, 남구, 울산광역시, 44766, 대한민국",
         "source": "OpenStreetMap Nominatim (ODbL)"
       },
-      "lat": 35.515582,
-      "lon": 129.3404634,
+      "lat": 35.5239808,
+      "lon": 129.3439916,
       "point_source": "OpenStreetMap Nominatim (ODbL)",
       "stac": {
         "collection": "sentinel-2-l2a",
@@ -262,13 +262,13 @@
     "heidelberg-wiesloch": {
       "status": "checked",
       "geocoded": {
-        "lat": 49.2920226,
-        "lon": 8.6602803,
-        "matched": "Gutenbergring, Wiesloch, Frauenweiler, Walldorf, VVG der Stadt Wiesloch, Rhein-Neckar-Kreis, Baden-Württemberg, 69168, Deutschland",
+        "lat": 49.2896418,
+        "lon": 8.658901,
+        "matched": "Gutenbergring, Wiesloch, Frauenweiler, Wiesloch, VVG der Stadt Wiesloch, Rhein-Neckar-Kreis, Baden-Württemberg, 69168, Deutschland",
         "source": "OpenStreetMap Nominatim (ODbL)"
       },
-      "lat": 49.2920226,
-      "lon": 8.6602803,
+      "lat": 49.2896418,
+      "lon": 8.658901,
       "point_source": "OpenStreetMap Nominatim (ODbL)",
       "stac": {
         "collection": "sentinel-2-l2a",

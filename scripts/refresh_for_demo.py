@@ -5,11 +5,13 @@ One command that cannot silently publish stale numbers.
 
 Order in the default mode:
   1. Fetch fresh free Sentinel-2 availability checks (scripts/fetch_physical_checks.py).
-  2. Rebuild the derived data the site reads (data/site.json as_of from the fresh check).
+  2. Rebuild the derived data the site reads (data/site.json as_of from the fresh check)
+     and build data/provenance.json from the rendered figures (build_provenance.py).
   3. Run every check: build the single-file offline copy (make_offline_bundle.py),
      then validate_data.py, check_site.py, check_doc_numbers.py, check_live_figures.py,
-     check_live_figures.py --offline, check_links.py, node --check app.js,
-     check_capped_rule.py, smoke_dom.js, check_ui_states.py (Playwright states).
+     check_provenance.py, check_live_figures.py --offline, check_links.py,
+     node --check app.js, check_capped_rule.py, smoke_dom.js, check_ui_states.py
+     (Playwright states).
   4. Compare every figure in docs/JON_DEMO.md with the fresh data.
 
 If a doc figure no longer matches, the script prints the doc line, the old value
@@ -70,6 +72,8 @@ def summary_line(out, fallback="ok"):
         if re.match(r"^check_live_figures\.py: (?:PASS|FAIL) \(", s):
             return s
         if re.match(r"^check_capped_rule\.py: (?:PASS|FAIL) \(", s):
+            return s
+        if re.match(r"^check_provenance\.py: (?:PASS|FAIL) \(", s):
             return s
         if re.match(r"^check_ui_states\.py: (?:PASS|FAIL) \(", s):
             return s
@@ -140,6 +144,16 @@ def rebuild_derived():
     return as_of
 
 
+def build_provenance():
+    print("refresh_for_demo.py: 2b/4 build provenance stamps", flush=True)
+    code, out = run_cmd([sys.executable, "scripts/build_provenance.py"], timeout=300)
+    print(out.rstrip())
+    if code != 0:
+        print(f"refresh_for_demo.py: FAIL build_provenance.py exit {code}")
+        return False
+    return True
+
+
 def link_check_status(code, out):
     """Return (ok, tolerated_count, message). Only the six known DART/KRX failures are tolerated."""
     if code == 0:
@@ -199,6 +213,7 @@ def run_all_checks(node_path):
         ("check_site.py", [sys.executable, "scripts/check_site.py"]),
         ("check_doc_numbers.py", [sys.executable, "scripts/check_doc_numbers.py"]),
         ("check_live_figures.py", [sys.executable, "scripts/check_live_figures.py"]),
+        ("check_provenance.py", [sys.executable, "scripts/check_provenance.py"]),
     ]:
         code, out = run_cmd(cmd, timeout=300)
         add(name, code, out)
@@ -310,6 +325,8 @@ def main():
     if not fetch_checks():
         return 1
     as_of = rebuild_derived()
+    if not build_provenance():
+        return 1
 
     if args.update_doc:
         # Rewrite only changed figures first, then run the whole check set once.

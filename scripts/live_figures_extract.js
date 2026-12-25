@@ -184,7 +184,10 @@ module.exports = async function extractView(page, view) {
           else field = "Asset note / " + (expr || "text");
         } else if (el.closest(".claim")) field = "Asset claim";
         else field = clean(el.textContent);
-        return { label: "Asset " + assetName + " / " + field, assetName, around: clean((el.closest(".ob") || el.closest("div") || el).textContent).slice(0, 240) };
+                  const smallEl = el.closest(".small");
+          const before = smallEl ? clean(textBeforeIn(smallEl, node, matchStart)).slice(-120) : "";
+          const after = smallEl ? clean(textAfterIn(smallEl, node, matchStart + token.length)).slice(0, 120) : "";
+          return { label: "Asset " + assetName + " / " + field, assetName, around: clean((el.closest(".ob") || el.closest("div") || el).textContent).slice(0, 240), before, after };
       }
       const h = el.closest("h1,h2,h3,h4");
       if (h && !el.closest("tr")) {
@@ -215,7 +218,8 @@ module.exports = async function extractView(page, view) {
       if (subEl) {
         const h1 = el.closest("#view").querySelector("h1");
         const before = clean(textBeforeIn(subEl, node, matchStart));
-        return { label: (h1 ? clean(h1.textContent) + " / " : "") + "Subtitle / " + before.slice(-70), assetName: "", around: clean(fullText), before };
+        const after = clean(textAfterIn(subEl, node, matchStart + token.length));
+        return { label: (h1 ? clean(h1.textContent) + " / " : "") + "Subtitle / " + before.slice(-70), assetName: "", around: clean(fullText), before, after };
       }
       const note = el.closest(".note, .panel, .small, p, li");
       if (note) {
@@ -249,6 +253,7 @@ module.exports = async function extractView(page, view) {
         const fi = marker ? Number(marker.getAttribute("data-fi")) : null;
         const info = labelFor(el, token, txt, m.index, node);
         const aroundRaw = txt.slice(Math.max(0, m.index - 14), Math.min(txt.length, m.index + token.length + 14));
+        const pvEl = el.closest("[data-prov]");
         out.push({
           view,
           token,
@@ -259,6 +264,12 @@ module.exports = async function extractView(page, view) {
           expr: fi != null ? (reg[fi] || {}).expr || "" : "",
           markerValue: fi != null ? (reg[fi] || {}).value || "" : "",
           markerActual: fi != null && marker ? String(marker.textContent || "") : "",
+          zone: el.closest("#view") ? "view" : "chrome",
+          provId: pvEl ? pvEl.getAttribute("data-prov") || "" : "",
+          provFile: pvEl ? pvEl.getAttribute("data-file") || "" : "",
+          provField: pvEl ? pvEl.getAttribute("data-field") || "" : "",
+          provSha: pvEl ? pvEl.getAttribute("data-sha256") || "" : "",
+          provFetched: pvEl ? pvEl.getAttribute("data-fetched") || "" : "",
           text: clean(txt).slice(0, 240),
           around: clean(aroundRaw),
           pageAround: clean((info.around || "").slice(0, 260)),

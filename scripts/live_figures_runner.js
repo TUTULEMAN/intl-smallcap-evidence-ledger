@@ -121,7 +121,7 @@ function collectNames(ast, src) {
     iifeBody.body.forEach((st) => walk(st, true));
     if (iifeBody.params) iifeBody.params.forEach((p) => addPat(p, { top: true }));
   } else walk(ast, true);
-  const excludeExtra = new Set(["h", "html", "obs", "assetBits", "linkRow", "st", "coords", "geoNote", "btn", "tabsHtml", "rest", "kv", "hash", "one"]);
+  const excludeExtra = new Set(["h", "html", "obs", "assetBits", "linkRow", "st", "coords", "geoNote", "pointHtml", "matchedHtml", "btn", "tabsHtml", "rest", "kv", "hash", "one"]);
   const names = [];
   for (const [name, opts] of declared) {
     if (excludeExtra.has(name)) continue;
@@ -187,7 +187,7 @@ function instrument(src, ast) {
   let out = src;
   for (const ed of edits) out = out.slice(0, ed.start) + ed.repl + out.slice(ed.end);
   out = out.replace(/\.textContent =/g, ".innerHTML =");
-  const bootNeedle = "D = { site, companies: comp.companies, evidence: ev, assets, checks };";
+  const bootNeedle = "D = { site, companies: comp.companies, evidence: ev, assets, checks, provenance: prov || null };";
   if (!out.includes(bootNeedle)) throw new Error("boot data assignment not found in app.js");
   out = out.replace(bootNeedle, bootNeedle + " window.__lizardData = D; window.__pathIndex = null; window.__idmap = null;");
   const helper = `
@@ -681,49 +681,63 @@ function escapeRegExp(s) {
   }
   const failures = [];
   const ignored = [];
+  const tokenResults = [];
   let matched = 0;
+  function tokenBase(t, figure, ignoredRule, liveOk, why) {
+    return {
+      view: t.view, token: t.token, label: t.label || "", fi: t.fi, expr: t.expr || "",
+      zone: t.zone || "", figure: !!figure, ignoredRule: ignoredRule || "", liveOk: !!liveOk, why: why || "",
+      provId: t.provId || "", provFile: t.provFile || "", provField: t.provField || "",
+      provSha: t.provSha || "", provFetched: t.provFetched || "",
+    };
+  }
   for (const t of allTokens) {
     const where = `${VIEW_NAMES[t.view] || t.view} :: ${t.label}`;
     if (t.fi != null) {
       const r = markerResult(t.fi);
-      if (r.ignored) { ignored.push({ rule: "List rank numbers", reason: r.reason, where, view: t.view }); continue; }
-      if (r.ok) { matched++; continue; }
+      if (r.ignored) { ignored.push({ rule: "List rank numbers", reason: r.reason, where, view: t.view }); tokenResults.push(tokenBase(t, false, "List rank numbers", true, r.reason)); continue; }
+      if (r.ok) { matched++; tokenResults.push(tokenBase(t, true, "", true, "")); continue; }
       failures.push({ kind: "figure", view: t.view, viewName: VIEW_NAMES[t.view] || t.view, label: t.label, expected: r.expected, actual: r.actual, why: r.why, expr: r.expr, loc: r.loc, token: t.token });
+      tokenResults.push(tokenBase(t, true, "", false, r.why || "marker resolution failed"));
       continue;
     }
     // unmarked visible number: static text from app.js / index.html
     const around = t.around || "";
     const pageAround = t.pageAround || "";
-    const context = [around, t.text, pageAround, t.before, t.after].join(" | ");
+    const localContext = [t.before, t.token, t.after].filter(Boolean).join(" ");
+    const context = [around, t.text, pageAround, t.before, t.after, localContext].join(" | ");
     // ignored list (short, explicit, printed as a count on success)
     if ((t.token === "2" && /(?:Sentinel-2|L2A)/.test(around + " " + t.text)) || (t.token === "28" && /P28/.test(around))) {
-      ignored.push({ rule: "Name digits", reason: "digits inside a product or programme name (Sentinel-2, L2A, P28), not a figure", where, view: t.view }); continue;
+      ignored.push({ rule: "Name digits", reason: "digits inside a product or programme name (Sentinel-2, L2A, P28), not a figure", where, view: t.view }); tokenResults.push(tokenBase(t, false, "Name digits", true, "product or programme name")); continue;
     }
     if (t.isSectionNo) {
-      ignored.push({ rule: "Section numbers", reason: "Monday pack section number 01 to 09, not a figure", where, view: t.view }); continue;
+      ignored.push({ rule: "Section numbers", reason: "Monday pack section number 01 to 09, not a figure", where, view: t.view }); tokenResults.push(tokenBase(t, false, "Section numbers", true, "section number")); continue;
     }
     if (/^30%?$/.test(t.token) && /under\s+30%/.test(context)) {
-      ignored.push({ rule: "Cloud cover threshold", reason: "30 is the threshold in the data field name scenes_under_30pct_cloud, not a stored data value", where, view: t.view }); continue;
+      ignored.push({ rule: "Cloud cover threshold", reason: "30 is the threshold in the data field name scenes_under_30pct_cloud, not a stored data value", where, view: t.view }); tokenResults.push(tokenBase(t, false, "Cloud cover threshold", true, "threshold in field name")); continue;
     }
     if (/^5$/.test(t.token) && /about\s+5\s+days/.test(context)) {
-      ignored.push({ rule: "Revisit note", reason: "nominal Sentinel-2 revisit note (about 5 days), stated as nominal; no measured value is stored in data/", where, view: t.view }); continue;
+      ignored.push({ rule: "Revisit note", reason: "nominal Sentinel-2 revisit note (about 5 days), stated as nominal; no measured value is stored in data/", where, view: t.view }); tokenResults.push(tokenBase(t, false, "Revisit note", true, "nominal revisit note")); continue;
     }
     // sourced constants
     if (/650\s*m\b/.test(context) && t.token === "650") {
       const exp = methodNumber(/~?(\d+)\s*m\b/);
-      if (exp != null && String(exp) === t.token) { matched++; continue; }
+      if (exp != null && String(exp) === t.token) { matched++; tokenResults.push(tokenBase(t, true, "", true, "")); continue; }
       failures.push({ kind: "constant", view: t.view, viewName: VIEW_NAMES[t.view], label: t.label, expected: exp == null ? "a radius in data/physical_checks.json method" : String(exp), actual: t.token, why: "method radius differs from data method text", token: t.token });
+      tokenResults.push(tokenBase(t, true, "", false, "method radius differs from data method text"));
       continue;
     }
     if (/^90$/.test(t.token) && /90[\s-]*(?:day|DAYS)|last\s+90\s+days/i.test(context)) {
       let exp = null, src = "";
       if (t.assetName) { exp = dateSpanDays(t.assetName); src = "window dates for " + t.assetName; }
       if (exp == null) { exp = methodNumber(/last\s+(\d+)\s+days/i); src = "data/physical_checks.json method"; }
-      if (exp != null && String(exp) === t.token) { matched++; continue; }
+      if (exp != null && String(exp) === t.token) { matched++; tokenResults.push(tokenBase(t, true, "", true, "")); continue; }
       failures.push({ kind: "constant", view: t.view, viewName: VIEW_NAMES[t.view], label: t.label, expected: exp == null ? "a window length from data/physical_checks.json" : String(exp), actual: t.token, why: "window length in app.js text differs from " + (src || "data"), token: t.token });
+      tokenResults.push(tokenBase(t, true, "", false, "window length differs from data"));
       continue;
     }
     failures.push({ kind: "unsourced", view: t.view, viewName: VIEW_NAMES[t.view], label: t.label, expected: "a value from data/*.json", actual: t.token, why: "visible number has no data source (hard-coded text in app.js or index.html)", token: t.token, context });
+    tokenResults.push(tokenBase(t, true, "", false, "visible number has no data source"));
   }
   /* figure sentences: no cut decimal and no dangling operator */
   for (const c of sentenceCandidates) {
@@ -855,6 +869,7 @@ function escapeRegExp(s) {
     expectedViews: VIEWS,
     totalTokens: allTokens.length,
     matched,
+    tokenResults,
     ignoredCount: ignored.length,
     ignoredRules: ignored.reduce((acc, x) => { const k = x.rule + " :: " + x.reason; acc[k] = (acc[k] || 0) + 1; return acc; }, {}),
     failures,
