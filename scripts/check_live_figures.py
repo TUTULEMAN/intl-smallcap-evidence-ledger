@@ -13,6 +13,10 @@ The check fails when:
   * a hard-coded number in app.js or index.html appears on screen with no data.
 
 It also checks these standing rules:
+  * every stamped string field renders the exact full ordered set of numbers in
+    the stored string (one matching member is not enough),
+  * the Enter-filtered ledger count is driven in the browser, clicked, and must
+    open a note naming a provenance record that exists and holds the shown value,
   * no rendered figure sentence ends in a cut decimal or a dangling operator,
   * every market cap or free float whose data note names a third-party quote page
     carries the third-party label on the page,
@@ -219,6 +223,10 @@ def main():
     sent_fails = sum(1 for f in failures if f.get("kind") == "sentence")
     tp_fails = sum(1 for f in failures if f.get("kind") == "third-party")
     cap_fails = sum(1 for f in failures if f.get("kind") == "capped")
+    bind_fails = sum(1 for f in failures if f.get("kind") == "binding")
+    fl_fails = sum(1 for f in failures if f.get("kind") == "filtered ledger")
+    print(f"check_live_figures.py: string field bindings: {'FAIL' if bind_fails else 'PASS'} ({data.get('stringBindingsChecked', 0)} stamped string field elements checked as full ordered number lists)")
+    print(f"check_live_figures.py: filtered ledger count: {'FAIL' if fl_fails else 'PASS'} (Enter-filtered count clicked; note must name an existing record holding the shown value)")
     print(f"check_live_figures.py: figure sentences: {'FAIL' if sent_fails else 'PASS'} ({data.get('sentencesChecked', 0)} sentences checked; no cut decimal or dangling operator)")
     print(f"check_live_figures.py: third-party labels: {'FAIL' if tp_fails else 'PASS'} ({data.get('thirdPartyChecked', 0)} quote-page figures checked in Thesis contracts)")
     print(f"check_live_figures.py: capped scene counts: {'FAIL' if cap_fails else 'PASS'} ({data.get('sceneCountChecked', 0)} checked assets; {data.get('cappedSceneCounts', 0)} capped count(s) must read 'at least N')")

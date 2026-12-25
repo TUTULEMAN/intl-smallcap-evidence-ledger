@@ -16,16 +16,25 @@ This check fails when:
     field or a declared derived value,
   * a stored value and the rendered token disagree beyond an explicit rounding
     rule (latitude and longitude rounded to 4 decimals; cloud_cover rounded to
-    1 decimal with an optional % sign; rank scores declared rounded to 2 decimals),
+    1 decimal with an optional % sign; rank scores declared rounded to 2 decimals;
+    scene datetimes truncated to the date (YYYY-MM-DD) from the stored ISO
+    timestamp, with the count of records using that rule reported on PASS),
+  * a string field renders a different ordered set of numbers than the stored
+    string value (all numbers in order must match; one matching member is not enough),
   * a declared derived value does not match the committed data recomputed from
-    its formula spec,
+    provenance_derived.py (the stored spec and formula must equal the generator;
+    the generator is the only source of specs),
   * a figure id does not equal the content-derived id
     (FNV-1a 64 over file + newline + field + newline + rendered token),
   * a stamp's fetched date differs from the fetched date recorded in
     data/provenance.json, which is kept separate from the build time in
     data/provenance_build.json,
   * data/provenance.json has no figures object, or figures is empty,
-  * data/provenance.json does not contain the matching record for a rendered figure.
+  * data/provenance.json does not contain the matching record for a rendered figure,
+  * the filtered ledger count cannot be clicked to a note naming an existing
+    derived record that holds the shown value,
+  * the scene datetime date-only rule or string-binding rule is not declared in
+    this docstring or README.md.
 
 Run:  python3 scripts/check_provenance.py
 Requires Node with Playwright and acorn (the same dependencies as
@@ -57,6 +66,34 @@ ALLOWED_FILES = [
 MISSING = object()
 BUILD_FILE = "data/provenance_build.json"
 TOKEN_RE = re.compile(r"(?:\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}Z)?)|(?:\+?\d[\d,]*(?:\.\d+)?%?)")
+DATETIME_DATE_ONLY_RULE = "scene datetimes truncated to the date (YYYY-MM-DD) from the stored ISO timestamp"
+
+
+def precision_declaration_issues():
+    """Return problems with the declared date-only scene datetime rule."""
+    issues = []
+    sources = []
+    try:
+        sources.append(("README.md", (ROOT / "README.md").read_text(encoding="utf-8")))
+    except Exception as e:  # noqa: BLE001
+        issues.append(f"cannot read README.md: {e}")
+    sources.append(("scripts/check_provenance.py docstring", __doc__ or ""))
+    for name, text in sources:
+        low = text.lower()
+        if "scene datetime" not in low:
+            issues.append(f'{name} does not declare the scene datetime date-only rule')
+        if "yyyy-mm-dd" not in low:
+            issues.append(f'{name} does not state the date-only format YYYY-MM-DD')
+        if "count of records" not in low and name != "scripts/check_provenance.py docstring":
+            issues.append(f'{name} does not say the count of records using the rule is reported')
+    return issues
+
+
+def expected_string_tokens(field, value):
+    """Full ordered numeric token list for a rendered string field."""
+    if isinstance(field, str) and field.endswith(".datetime") and re.match(r"^\d{4}-\d{2}-\d{2}", str(value)):
+        return [str(value)[:10]]
+    return TOKEN_RE.findall(str(value))
 
 
 def sha256_file(rel):
@@ -174,11 +211,11 @@ def check_scalar_value(field, value, token):
         if (field.endswith(".datetime") and re.fullmatch(r"\d{4}-\d{2}-\d{2}", token)
                 and value[:10] == token):
             return True, value[:10], ""
-        found = TOKEN_RE.findall(value)
+        found = expected_string_tokens(field, value)
         if token in found:
             return True, value, ""
         expected = value if len(found) <= 1 else " / ".join(dict.fromkeys(found[:8]))
-        return False, expected, "rendered token is not a token of the stored string value"
+        return False, expected, "rendered token is not an ordered number token of the stored string value"
     if isinstance(value, bool) or value is None:
         return False, describe_value(value), "field is not a scalar number or string"
     if isinstance(value, (int, float)):
@@ -218,14 +255,42 @@ def check_derived_value(entry, token):
 
 
 def validate_derived(prov, docs):
-    """Validate declared derived values and return (derived_map, failures)."""
+    """Validate declared derived values against the generator, not the stored spec.
+
+    scripts/provenance_derived.py is the only source of specs and formulas. The
+    stored spec must equal the generated spec, the stored formula must equal the
+    generated formula and name its spec inputs, and the stored value must equal
+    the value computed by the generator from the committed data.
+    """
     failures = []
     derived = prov.get("derived")
     if not isinstance(derived, dict):
         failures.append(("schema", 'data/provenance.json has no derived object (counts and rank scores must be declared derived values)'))
         return {}, failures
+    try:
+        generated = pder.build_derived(docs)
+    except Exception as e:  # noqa: BLE001
+        failures.append(("bad derived", f'provenance_derived.py generator failed: {q(e)}'))
+        return {}, failures
+    extra = sorted(set(derived) - set(generated))
+    missing = sorted(set(generated) - set(derived))
+    for key in extra:
+        failures.append((
+            "derived spec",
+            f'field="{q(key)}" expected="a derived value generated by scripts/provenance_derived.py" '
+            'actual="extra stored derived entry; specs cannot come from data/provenance.json"',
+        ))
+    for key in missing:
+        failures.append((
+            "bad derived",
+            f'field="{q(key)}" expected="the generated derived value declared in data/provenance.json" actual="missing"',
+        ))
     out = {}
-    for key, entry in sorted(derived.items()):
+    for key in sorted(generated):
+        if key not in derived:
+            continue
+        entry = derived.get(key)
+        gen = generated[key]
         if not isinstance(entry, dict):
             failures.append(("bad derived", f'field="{q(key)}" expected="a derived value object" actual="not an object"'))
             continue
@@ -243,24 +308,38 @@ def validate_derived(prov, docs):
         if rounding not in ("exact", "2dp"):
             failures.append(("bad derived", f'field="{q(key)}" expected="rounding exact or 2dp" actual="{q(rounding)}"'))
             continue
-        try:
-            raw = pder.compute(spec, docs)
-            computed = pder.format_value(raw, rounding)
-        except Exception as e:  # noqa: BLE001
-            failures.append(("bad derived", f'field="{q(key)}" expected="a valid derived spec" actual="{q(e)}"'))
-            continue
-        if spec.get("file") != file:
+        stored_inputs = pder.formula_input_errors(spec, formula) if isinstance(spec, dict) else []
+        if stored_inputs:
             failures.append((
-                "bad derived",
-                f'field="{q(key)}" file="{q(file)}" expected="primary file matches derived spec file {q(spec.get("file"))}" actual="{q(file)}"',
+                "derived formula",
+                f'field="{q(key)}" expected="plain-word formula names every input of its spec" '
+                f'actual="formula {q(formula)} does not name spec input(s): {q(", ".join(stored_inputs))}"',
             ))
-            continue
-        if str(value) != computed:
+        if formula != gen.get("formula"):
+            failures.append((
+                "derived formula",
+                f'field="{q(key)}" expected="{q(gen.get("formula"))}" actual="{q(formula)}" '
+                '- formula must match scripts/provenance_derived.py',
+            ))
+        if spec != gen.get("spec"):
+            failures.append((
+                "derived spec",
+                f'field="{q(key)}" expected="spec generated by scripts/provenance_derived.py: '
+                f'{q(json.dumps(gen.get("spec"), sort_keys=True, ensure_ascii=False))}" '
+                f'actual="{q(json.dumps(spec, sort_keys=True, ensure_ascii=False))}" '
+                '- stored spec is not trusted; provenance_derived.py is the only source',
+            ))
+        if entry.get("file") != gen.get("file"):
+            failures.append(("bad derived", f'field="{q(key)}" file="{q(file)}" expected="primary file matches generated file {q(gen.get("file"))}" actual="{q(file)}"'))
+        if rounding != gen.get("rounding"):
+            failures.append(("bad derived", f'field="{q(key)}" rounding="{q(rounding)}" expected="matches generated rounding {q(gen.get("rounding"))}" actual="{q(rounding)}"'))
+        if str(value) != str(gen.get("value")):
             failures.append((
                 "derived mismatch",
-                f'field="{q(key)}" expected="{q(computed)}" actual="{q(value)}" - declared derived value disagrees with the committed data',
+                f'field="{q(key)}" expected="{q(gen.get("value"))}" actual="{q(value)}" '
+                '- declared derived value disagrees with the committed data recomputed from the generator',
             ))
-        out[key] = entry
+        out[key] = gen
     return out, failures
 
 
@@ -355,11 +434,13 @@ def field_problem(file, field, docs, derived):
 def validate(prov, runner_data):
     """Return (failures, summary_counts). Each failure is (class, line)."""
     failures = []
-    counts = {"figures": 0, "stamped": 0, "records": 0, "derived": 0}
+    counts = {"figures": 0, "stamped": 0, "records": 0, "derived": 0, "date_only_datetimes": 0, "string_bindings": 0}
 
     def fail(cls, msg):
         failures.append((cls, msg))
 
+    for issue in precision_declaration_issues():
+        fail("precision declaration", issue)
     if not isinstance(prov, dict):
         fail("schema", "data/provenance.json is not a JSON object")
         return failures, counts
@@ -410,7 +491,7 @@ def validate(prov, runner_data):
 
     derived, derived_failures = validate_derived(prov, docs)
     failures.extend(derived_failures)
-    counts["derived"] = len(prov.get("derived") or {}) if isinstance(prov.get("derived"), dict) else 0
+    counts["derived"] = len(derived)
 
     figures = prov.get("figures", MISSING)
     if figures is MISSING:
@@ -474,6 +555,10 @@ def validate(prov, runner_data):
                     "value mismatch",
                     f'figure="{q(fid)}" file="{file}" field="{q(field)}" value="{q(value)}" expected="{q(exp)}" actual="{q(value)}" - {why}',
                 )
+        if str(field).endswith(".datetime") and file in docs and re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
+            raw_dt = resolve_path(docs[file], str(field))
+            if isinstance(raw_dt, str) and len(raw_dt) > 10 and raw_dt[:10] == value:
+                counts["date_only_datetimes"] += 1
         expected_id = figure_id(file, str(field), str(value))
         if fid != expected_id:
             fail(
@@ -487,7 +572,8 @@ def validate(prov, runner_data):
     view_names = {
         "changed": "What changed", "dec-Enter": "Decision view: Enter", "dec-Hold": "Decision view: Hold",
         "dec-Add": "Decision view: Add", "dec-Trim": "Decision view: Trim", "dec-Exit": "Decision view: Exit",
-        "ledger": "Evidence Ledger", "contracts": "Thesis contracts", "monday": "Monday pack",
+        "ledger": "Evidence Ledger", "ledger-filtered-Enter": "Evidence Ledger (filtered Enter)",
+        "contracts": "Thesis contracts", "monday": "Monday pack",
         "exceptions": "Daily exceptions", "physical": "Physical Reality",
     }
     stamped = 0
@@ -586,15 +672,109 @@ def validate(prov, runner_data):
         if not stamp_ok:
             pass
     counts["stamped"] = stamped
+
+    # Full ordered numeric token binding for every stamped string field.
+    bindings = runner_data.get("stringBindings")
+    if not isinstance(bindings, list):
+        fail("string binding", 'runner output has no stringBindings array; every stamped string field must be checked as a full ordered number list')
+        bindings = []
+    valid_bindings = []
+    covered_string_tokens = set()
+    for i, b in enumerate(bindings):
+        if not isinstance(b, dict):
+            fail("string binding", f'binding[{i}] expected="a binding object" actual="{q(type(b).__name__)}"')
+            continue
+        vw = b.get("view")
+        file = b.get("file")
+        field = b.get("field")
+        tokens = b.get("tokens")
+        if file not in docs:
+            fail("string binding", f'view="{q(view_names.get(vw, vw))}" file="{q(file)}" field="{q(field)}" expected="an allowed data file" actual="not allowed"')
+            continue
+        if field in derived:
+            continue
+        val = resolve_path(docs[file], str(field))
+        if val is MISSING:
+            fail("string binding", f'view="{q(view_names.get(vw, vw))}" file="{q(file)}" field="{q(field)}" expected="field present in data" actual="not found"')
+            continue
+        if not isinstance(val, str):
+            continue
+        expected_tokens = expected_string_tokens(str(field), val)
+        actual_tokens = tokens if isinstance(tokens, list) else []
+        if actual_tokens != expected_tokens:
+            fail(
+                "string binding",
+                f'view="{q(view_names.get(vw, vw))}" file="{q(file)}" field="{q(field)}" '
+                f'expected="full ordered number tokens {" ".join(expected_tokens)}" '
+                f'actual="{" ".join(str(x) for x in actual_tokens)}" '
+                '- rendered numbers differ from the stored string value',
+            )
+            continue
+        valid_bindings.append((vw, file, str(field), actual_tokens))
+        for tok in actual_tokens:
+            covered_string_tokens.add((vw, file, str(field), str(tok)))
+    counts["string_bindings"] = len(valid_bindings)
+    seen_missing_bindings = set()
+    for t in figure_tokens:
+        vw = t.get("view")
+        pf = t.get("provFile")
+        pfd = t.get("provField")
+        tok = str(t.get("token") or "")
+        if pf not in docs or pfd in derived or not pfd:
+            continue
+        if str(pfd) == "method":
+            # method prose is validated as a full ordered binding where it is stamped as a field;
+            # standalone radius/window constants in other prose are validated as numeric constants.
+            continue
+        val = resolve_path(docs[pf], str(pfd))
+        if not isinstance(val, str):
+            continue
+        key = (vw, pf, str(pfd), tok)
+        if key not in covered_string_tokens and key not in seen_missing_bindings:
+            seen_missing_bindings.add(key)
+            fail(
+                "string binding",
+                f'view="{q(view_names.get(vw, vw))}" file="{q(pf)}" field="{q(pfd)}" token="{q(tok)}" '
+                'expected="a validated full ordered binding for this string field in this view" actual="no validated binding"',
+            )
+
+    # Filtered ledger state: the count must be a real derived record for the shown state.
+    fl = runner_data.get("filteredLedger")
+    expected_fl_field = "rows.decisions.Enter.length"
+    expected_fl_value = str((derived.get(expected_fl_field) or {}).get("value", ""))
+    if not isinstance(fl, dict):
+        fail("filtered ledger", 'runner did not drive a filtered ledger state; expected the Enter-filtered ledger count check')
+    else:
+        shown = str(fl.get("shown") or "")
+        if not fl.get("hasStamp"):
+            fail("filtered ledger", f'count="{q(shown)}" expected="a provenance stamp on the filtered ledger count" actual="no stamp"')
+        if shown != expected_fl_value:
+            fail("filtered ledger", f'filtered Enter count expected="{q(expected_fl_value)}" actual="{q(shown)}"')
+        if fl.get("field") != expected_fl_field:
+            fail("filtered ledger", f'count="{q(shown)}" field="{q(fl.get("field"))}" expected="{expected_fl_field}" actual="{q(fl.get("field"))}" - filtered count must use the derived record matching the filter state')
+        if fl.get("modalHidden") is not False or not str(fl.get("modalText") or "").strip():
+            fail("filtered ledger", f'count="{q(shown)}" expected="clicking the filtered count opens a provenance note" actual="modal hidden or empty"')
+        else:
+            modal_text = str(fl.get("modalText") or "")
+            pid = str(fl.get("provId") or "")
+            for need, label in [(expected_fl_field, "derived field"), (pid, "record id")]:
+                if need and need not in modal_text:
+                    fail("filtered ledger", f'count="{q(shown)}" expected="modal note names {label} {q(need)}" actual="{q(modal_text, 220)}"')
+            rec = figures.get(pid) if pid else None
+            if not isinstance(rec, dict):
+                fail("filtered ledger", f'count="{q(shown)}" id="{q(pid)}" expected="a matching record in data/provenance.json figures" actual="not found"')
+            elif rec.get("field") != expected_fl_field or str(rec.get("value")) != shown:
+                fail("filtered ledger", f'count="{q(shown)}" id="{q(pid)}" expected="record field={expected_fl_field} value={shown}" actual="field={q(rec.get("field"))} value={q(rec.get("value"))}"')
     return failures, counts
 
 
 def print_failures(failures, counts):
     order = [
-        "missing figures", "empty figures",
+        "missing figures", "empty figures", "precision declaration",
         "missing stamp", "wrong hash", "missing field", "container field", "not scalar",
-        "value mismatch", "derived mismatch", "bad derived", "wrong id",
-        "missing provenance record", "stamp mismatch",
+        "string binding", "value mismatch", "derived spec", "derived formula",
+        "derived mismatch", "bad derived", "wrong id", "missing provenance record",
+        "stamp mismatch", "filtered ledger",
     ]
     for cls in order:
         for fcls, line in failures:
@@ -611,6 +791,27 @@ def print_failures(failures, counts):
 
 def main():
     prov_path = ROOT / "data" / "provenance.json"
+    if "--derived-only" in sys.argv[1:]:
+        if not prov_path.is_file():
+            print("check_provenance.py: FAIL (data/provenance.json not found; run scripts/build_provenance.py)")
+            return 1
+        try:
+            prov = json.loads(prov_path.read_text(encoding="utf-8"))
+            docs = {rel: load_data(rel) for rel in ALLOWED_FILES}
+        except Exception as e:  # noqa: BLE001
+            print(f"check_provenance.py: FAIL ({e})")
+            return 1
+        derived, failures = validate_derived(prov, docs)
+        if failures:
+            for cls, line in failures:
+                print(f"check_provenance.py: FAIL [{cls}] {line}")
+            print(f"check_provenance.py: FAIL derived-only ({len(failures)} derived failure(s))")
+            return 1
+        print(
+            f"check_provenance.py: PASS derived-only ({len(derived)} derived values match "
+            "scripts/provenance_derived.py specs, formulas and committed data)"
+        )
+        return 0
     if not prov_path.is_file():
         print("check_provenance.py: FAIL (data/provenance.json not found; run scripts/build_provenance.py)")
         return 1
@@ -640,7 +841,9 @@ def main():
         f"{counts['stamped']} stamped, {counts['records']} figure records, "
         f"{counts['derived']} declared derived values, "
         f"{len(ALLOWED_FILES)} files sha256-matched; {build_note}; "
-        f"fetched dates recorded per file, separate from build time)"
+        f"fetched dates recorded per file, separate from build time; "
+        f"{counts['date_only_datetimes']} figure record(s) use the declared date-only rule "
+        f"{DATETIME_DATE_ONLY_RULE}; {counts['string_bindings']} string-field ordered bindings checked)"
     )
     return 0
 

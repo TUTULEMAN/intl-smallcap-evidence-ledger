@@ -134,6 +134,70 @@ def format_value(raw, rounding):
     raise ValueError(f"unsupported rounding rule {rounding!r}")
 
 
+def _name_variants(term):
+    t = str(term or "").strip().lower()
+    if not t:
+        return set()
+    out = {t}
+    if t.endswith("y"):
+        out.add(t[:-1] + "ies")
+    if t.endswith("ies"):
+        out.add(t[:-3] + "y")
+    if t.endswith("s") and len(t) > 1:
+        out.add(t[:-1])
+    out.add(t + "s")
+    return out
+
+
+def formula_inputs(spec):
+    """Return the data inputs that a derived spec reads."""
+    req = []
+    if not isinstance(spec, dict):
+        return req
+    kind = spec.get("kind")
+    path = spec.get("path")
+    if isinstance(path, str) and path:
+        req.append(path.split(".")[-1])
+    if kind == "count":
+        for cond in spec.get("where") or []:
+            if not isinstance(cond, dict):
+                continue
+            req.append(cond.get("field"))
+            if cond.get("op") in ("eq", "contains"):
+                req.append(cond.get("value"))
+            elif cond.get("op") == "gt_ref":
+                req.append(cond.get("ref"))
+        if spec.get("distinct"):
+            req.append(spec.get("distinct"))
+        via = spec.get("distinct_via")
+        if isinstance(via, dict):
+            req.append(via.get("value_field"))
+            vp = via.get("path")
+            if isinstance(vp, str) and vp:
+                req.append(vp.split(".")[-1])
+            vf = via.get("file")
+            if isinstance(vf, str) and vf:
+                req.append(vf.rsplit("/", 1)[-1].split(".")[0])
+    elif kind == "rank_score":
+        as_of = spec.get("as_of")
+        if isinstance(as_of, dict):
+            req.append(as_of.get("field"))
+            af = as_of.get("file")
+            if isinstance(af, str) and af:
+                req.append(af.rsplit("/", 1)[-1].split(".")[0])
+    return [x for x in req if isinstance(x, str) and x.strip()]
+
+
+def formula_input_errors(spec, formula):
+    """Return spec inputs that the plain-word formula does not name."""
+    text = str(formula or "").lower()
+    missing = []
+    for term in formula_inputs(spec):
+        if not any(v in text for v in _name_variants(term)):
+            missing.append(term)
+    return missing
+
+
 def build_derived(docs):
     """Return every derived value used by the rendered views, keyed by field path."""
     out = {}
@@ -141,6 +205,9 @@ def build_derived(docs):
     def add(key, file, spec, formula, rounding="exact"):
         if spec.get("file") != file:
             raise ValueError(f"derived {key}: primary file {file} differs from spec file {spec.get('file')}")
+        missing = formula_input_errors(spec, formula)
+        if missing:
+            raise ValueError(f"derived {key}: formula does not name spec input(s) {', '.join(missing)}: {formula!r}")
         raw = compute(spec, docs)
         out[key] = {
             "file": file,

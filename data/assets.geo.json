@@ -50,7 +50,7 @@
       "location": "10 Aza Yoshihama, Onahama, Iwaki, Fukushima 971-8101, Japan",
       "asset_type": "Zinc refinery / recycling",
       "source": "http://www.toho-zinc.co.jp/company/map/onahama.html",
-      "source_note": "Official plant page. Map on the official page is centred on the plant at 36.9483958 N, 140.8738402 E. The earlier Nominatim town query matched the Onahama expressway interchange and was replaced by that point. Zinc roaster and sulfuric acid line stopped under the Dec 2024 plan.",
+      "source_note": "Official plant page. Map on the official page is centred on the plant at 36.9483958 N, 140.8738402 E. The earlier Nominatim town query matched the Onahama expressway interchange and was replaced by that point.",
       "coord_source": "Official Toho Zinc Onahama plant page map point",
       "geocode_query": null,
       "lat": 36.9483958,

@@ -10,7 +10,7 @@ const OFFLINE_PATH = process.argv[3] || "";
 const PROVENANCE_BOOTSTRAP = process.env.LIVE_PROVENANCE_BOOTSTRAP || "";
 const DATA_FILES = ["data/site.json", "data/companies.json", "data/evidence.json", "data/assets.geo.json", "data/physical_checks.json"];
 const VIEWS = ["changed", "dec-Enter", "dec-Hold", "dec-Add", "dec-Trim", "dec-Exit", "ledger", "contracts", "monday", "exceptions", "physical"];
-const VIEW_NAMES = { changed: "What changed", "dec-Enter": "Decision view: Enter", "dec-Hold": "Decision view: Hold", "dec-Add": "Decision view: Add", "dec-Trim": "Decision view: Trim", "dec-Exit": "Decision view: Exit", ledger: "Evidence Ledger", contracts: "Thesis contracts", monday: "Monday pack", exceptions: "Daily exceptions", physical: "Physical Reality" };
+const VIEW_NAMES = { changed: "What changed", "dec-Enter": "Decision view: Enter", "dec-Hold": "Decision view: Hold", "dec-Add": "Decision view: Add", "dec-Trim": "Decision view: Trim", "dec-Exit": "Decision view: Exit", ledger: "Evidence Ledger", "ledger-filtered-Enter": "Evidence Ledger (filtered Enter)", contracts: "Thesis contracts", monday: "Monday pack", exceptions: "Daily exceptions", physical: "Physical Reality" };
 
 function readJson(p) { return JSON.parse(fs.readFileSync(path.join(ROOT, p), "utf8")); }
 function extractTagged(html, id, tag) {
@@ -497,6 +497,57 @@ function resolveMarker(entry, actualText) {
   return { ok: true, expected };
 }
 
+/* ---------- ordered string-field bindings ---------- */
+function resolveFieldPath(doc, fieldPath) {
+  if (!fieldPath || typeof fieldPath !== "string") return undefined;
+  let cur = doc;
+  for (const seg of fieldPath.split(".")) {
+    const m = seg.match(/^([^\[\]]+)((?:\[\d+\])*)$/);
+    if (!m) return undefined;
+    if (cur === null || typeof cur !== "object" || !(m[1] in cur)) return undefined;
+    cur = cur[m[1]];
+    for (const mm of m[2].matchAll(/\[(\d+)\]/g)) {
+      const idx = Number(mm[1]);
+      if (!Array.isArray(cur) || idx < 0 || idx >= cur.length) return undefined;
+      cur = cur[idx];
+    }
+  }
+  return cur;
+}
+function tokenizeText(text) {
+  const rx = /(?:\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}Z)?)|(?:\+?\d[\d,]*(?:\.\d+)?%?)/g;
+  const out = [];
+  let m;
+  while ((m = rx.exec(String(text == null ? "" : text)))) out.push(m[0]);
+  return out;
+}
+async function collectStringBindings(page, viewName) {
+  return await page.evaluate((viewName) => {
+    const clean = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
+    const tokenize = (text) => {
+      const rx = /(?:\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}Z)?)|(?:\+?\d[\d,]*(?:\.\d+)?%?)/g;
+      const out = [];
+      let m;
+      const s = String(text == null ? "" : text);
+      while ((m = rx.exec(s))) out.push(m[0]);
+      return out;
+    };
+    const out = [];
+    document.querySelectorAll("#app [data-pf][data-pd]").forEach((el) => {
+      if (el.closest("#modal,script,style,.pv")) return;
+      if (el.getClientRects().length === 0) return;
+      const cs = getComputedStyle(el);
+      if (cs.display === "none" || cs.visibility === "hidden") return;
+      const nested = Array.from(el.querySelectorAll("[data-pf][data-pd]")).some((d) => !d.classList.contains("pv"));
+      if (nested) return;
+      const tokens = tokenize(clean(el.textContent));
+      if (!tokens.length) return;
+      out.push({ view: viewName, file: el.getAttribute("data-pf") || "", field: el.getAttribute("data-pd") || "", tokens });
+    });
+    return out;
+  }, viewName);
+}
+
 /* ---------- constants that are in app.js prose but tied to data/fields ---------- */
 function dateSpanDays(assetName) {
   const a = DATA.assets.assets.find((x) => x.name === assetName);
@@ -541,6 +592,7 @@ function escapeRegExp(s) {
   await page.goto(base, { waitUntil: "networkidle" });
   await page.waitForSelector("#tabs button");
   const allTokens = [];
+  const allBindings = [];
   const viewsSeen = [];
   const sentenceCandidates = [];
   let sentencesChecked = 0;
@@ -552,6 +604,7 @@ function escapeRegExp(s) {
     await page.waitForTimeout(60);
     const tokens = await extractView(page, v);
     allTokens.push(...tokens);
+    allBindings.push(...(await collectStringBindings(page, v)));
     viewsSeen.push(v);
     const sentenceScan = await page.evaluate(() => {
       const clean = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
@@ -658,6 +711,53 @@ function escapeRegExp(s) {
       });
     }
   }
+  /* ---------- drive a filtered ledger state (Enter) and click its count ---------- */
+  await page.click(`#tabs button[data-view="ledger"]`);
+  await page.waitForTimeout(60);
+  await page.selectOption("#f-dec", "Enter");
+  await page.waitForTimeout(100);
+  const filteredTokens = await extractView(page, "ledger-filtered-Enter");
+  allTokens.push(...filteredTokens);
+  allBindings.push(...(await collectStringBindings(page, "ledger-filtered-Enter")));
+  const filteredLedger = await page.evaluate(() => {
+    const clean = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
+    const strong = document.querySelector("#view .filters .small strong");
+    const out = {
+      shown: strong ? clean(strong.textContent) : "",
+      rowCount: document.querySelectorAll("#view tbody tr").length,
+      hasStamp: false, field: "", provId: "", modalHidden: true, modalText: "",
+      recordFound: false, recordValue: "", recordField: "",
+    };
+    if (!strong) return out;
+    const pv = strong.querySelector(".pv[data-prov]");
+    if (!pv) return out;
+    out.hasStamp = true;
+    out.field = pv.getAttribute("data-field") || "";
+    out.provId = pv.getAttribute("data-prov") || "";
+    const Dx = window.__smallcapData;
+    const rec = (Dx && Dx.provenance && Dx.provenance.figures) ? Dx.provenance.figures[out.provId] : null;
+    if (rec && typeof rec === "object") {
+      out.recordFound = rec.id === out.provId;
+      out.recordValue = String(rec.value == null ? "" : rec.value);
+      out.recordField = String(rec.field || "");
+    }
+    return out;
+  });
+  if (filteredLedger.hasStamp) {
+    await page.click("#view .filters .small strong .pv");
+    await page.waitForTimeout(60);
+    const modal = await page.evaluate(() => {
+      const m = document.querySelector("#modal");
+      const body = document.querySelector("#modal-body");
+      return {
+        hidden: m ? m.hidden : true,
+        text: body ? String(body.innerText || body.textContent || "").replace(/\s+/g, " ").trim() : "",
+      };
+    });
+    filteredLedger.modalHidden = modal.hidden;
+    filteredLedger.modalText = modal.text;
+    await page.evaluate(() => { const m = document.querySelector("#modal"); if (m) m.hidden = true; });
+  }
   const registry = await page.evaluate(() => window.__figs || []);
   const rules = await page.evaluate(() => {
     const bodyText = document.body.innerText;
@@ -688,6 +788,25 @@ function escapeRegExp(s) {
   const failures = [];
   const ignored = [];
   const tokenResults = [];
+  /* filtered ledger count must open a note naming an existing record that holds the shown value */
+  const fl = filteredLedger || {};
+  const flBase = { kind: "filtered ledger", view: "ledger-filtered-Enter", viewName: VIEW_NAMES["ledger-filtered-Enter"] };
+  if (!fl.hasStamp) {
+    failures.push({ ...flBase, label: "Filtered ledger count", expected: "a provenance stamp on the filtered ledger count", actual: `count='${fl.shown || ""}' hasStamp=false`, why: "filtered ledger count has no provenance stamp" });
+  } else {
+    const shown = String(fl.shown || "");
+    const rowCount = String(fl.rowCount);
+    const modal = String(fl.modalText || "");
+    if (shown !== rowCount) {
+      failures.push({ ...flBase, label: "Filtered ledger count", expected: `shown count equals visible table rows (${rowCount})`, actual: shown, why: "filtered ledger count differs from the visible rows" });
+    }
+    if (fl.modalHidden !== false || !modal.includes(String(fl.field || "\u0000")) || !modal.includes(String(fl.provId || "\u0000")) || !/derived value/i.test(modal)) {
+      failures.push({ ...flBase, label: "Filtered ledger provenance note", expected: "clicked count opens a note naming the derived field and record id", actual: modal || "modal did not open", why: "filtered ledger count note is missing or lacks the field/id" });
+    }
+    if (!fl.recordFound || fl.recordField !== fl.field || fl.recordValue !== shown) {
+      failures.push({ ...flBase, label: "Filtered ledger provenance record", expected: `data/provenance.json record for file ${fl.field} holds the shown value ${shown}`, actual: `recordFound=${!!fl.recordFound} field='${fl.recordField || ""}' value='${fl.recordValue || ""}'`, why: "filtered ledger note names a record that is missing or holds a different value" });
+    }
+  }
   let matched = 0;
   function tokenBase(t, figure, ignoredRule, liveOk, why) {
     return {
@@ -727,12 +846,6 @@ function escapeRegExp(s) {
     if (t.isSectionNo) {
       ignored.push({ rule: "Section numbers", reason: "Monday pack section number 01 to 09, not a figure", where, view: t.view }); tokenResults.push(tokenBase(t, false, "Section numbers", true, "section number")); continue;
     }
-    if (/^30%?$/.test(t.token) && /under\s+30%/.test(context)) {
-      ignored.push({ rule: "Cloud cover threshold", reason: "30 is the threshold in the data field name scenes_under_30pct_cloud, not a stored data value", where, view: t.view }); tokenResults.push(tokenBase(t, false, "Cloud cover threshold", true, "threshold in field name")); continue;
-    }
-    if (/^5$/.test(t.token) && /about\s+5\s+days/.test(context)) {
-      ignored.push({ rule: "Revisit note", reason: "nominal Sentinel-2 revisit note (about 5 days), stated as nominal; no measured value is stored in data/", where, view: t.view }); tokenResults.push(tokenBase(t, false, "Revisit note", true, "nominal revisit note")); continue;
-    }
     // sourced constants
     if (/650\s*m\b/.test(context) && t.token === "650") {
       const exp = methodNumber(/~?(\d+)\s*m\b/);
@@ -752,6 +865,38 @@ function escapeRegExp(s) {
     }
     failures.push({ kind: "unsourced", view: t.view, viewName: VIEW_NAMES[t.view], label: t.label, expected: "a value from data/*.json", actual: t.token, why: "visible number has no data source (hard-coded text in app.js or index.html)", token: t.token, context });
     tokenResults.push(tokenBase(t, true, "", false, "visible number has no data source"));
+  }
+  /* ordered token binding for every stamped string field */
+  const bindDocs = {
+    "data/site.json": DATA.site,
+    "data/companies.json": { companies: DATA.companies },
+    "data/evidence.json": DATA.evidence,
+    "data/assets.geo.json": DATA.assets,
+    "data/physical_checks.json": DATA.checks,
+  };
+  const stringBindings = [];
+  let stringBindingsChecked = 0;
+  for (const b of allBindings) {
+    const doc = bindDocs[b.file];
+    if (!doc) continue;
+    const val = resolveFieldPath(doc, b.field);
+    if (typeof val !== "string") continue;
+    stringBindingsChecked++;
+    stringBindings.push(b);
+    const expected = (b.field.endsWith(".datetime") && /^\d{4}-\d{2}-\d{2}/.test(val)) ? [val.slice(0, 10)] : tokenizeText(val);
+    if (JSON.stringify(b.tokens) !== JSON.stringify(expected)) {
+      failures.push({
+        kind: "binding",
+        view: b.view,
+        viewName: VIEW_NAMES[b.view] || b.view,
+        label: `String field ${b.file} :: ${b.field}`,
+        expected: expected.join(" "),
+        actual: b.tokens.join(" "),
+        why: "rendered numbers differ from the stored string value (all numbers in order must match)",
+        field: b.field,
+        file: b.file,
+      });
+    }
   }
   /* figure sentences: no cut decimal and no dangling operator */
   for (const c of sentenceCandidates) {
@@ -888,6 +1033,9 @@ function escapeRegExp(s) {
     ignoredRules: ignored.reduce((acc, x) => { const k = x.rule + " :: " + x.reason; acc[k] = (acc[k] || 0) + 1; return acc; }, {}),
     failures,
     ownerLine,
+    filteredLedger,
+    stringBindings,
+    stringBindingsChecked,
     phoneHits,
     emailHits,
     contactViews: contactSamples.length,

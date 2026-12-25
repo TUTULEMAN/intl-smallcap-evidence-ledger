@@ -21,8 +21,10 @@ With --update-doc, it rewrites only the figure substrings that changed in
 docs/WALKTHROUGH.md (all other text stays byte-identical) and then runs the checks.
 
 The six DART and KRX links that block automated clients stay failures in
-check_links.py. This script reports them and does not allowlist them; it tolerates
-only those known external failures so the rest of the refresh can finish.
+check_links.py. They are listed by exact URL with a reason and hand-checked date in
+data/link_allowlist.json, together with expected counts for that group and the
+bot-blocked group. This script tolerates only failures whose exact URL set and count
+match the allowlist; any unlisted failure or count difference fails the refresh.
 
 Run:  python3 scripts/refresh.py [--update-doc]
 """
@@ -37,14 +39,13 @@ import threading
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 import check_doc_numbers as docnums  # noqa: E402
+import check_links as linkcheck  # noqa: E402
 
 DOC = ROOT / "docs" / "WALKTHROUGH.md"
-EXTERNAL_LINK_HOSTS = {"dart.fss.or.kr", "kind.krx.co.kr"}
 CHECK_LINK_RE = re.compile(r"check_links\.py: (\d+) OK, (\d+) known bot-blocked, (\d+) FAILED, (\d+) DOC MISMATCH, total (\d+)")
 
 
@@ -68,6 +69,9 @@ def run_cmd(cmd, env=None, timeout=900):
 
 def summary_line(out, fallback="ok"):
     for line in out.splitlines():
+        if line.startswith("check_audit_pass6.py: PASS") or line.startswith("check_audit_pass6.py: FAIL"):
+            return line.strip()
+    for line in out.splitlines():
         s = line.strip()
         if re.match(r"^check_live_figures\.py: (?:PASS|FAIL) \(", s):
             return s
@@ -77,7 +81,7 @@ def summary_line(out, fallback="ok"):
             return s
         if re.match(r"^check_ui_states\.py: (?:PASS|FAIL) \(", s):
             return s
-        if re.match(r"^(validate_data|check_site|check_doc_numbers|check_links|make_offline_bundle)\.py:", s):
+        if re.match(r"^(validate_data|check_site|check_doc_numbers|check_links|make_offline_bundle|check_physical_constants|check_audit_pass6)\.py:", s):
             return s
         if s.startswith("smoke_dom:"):
             return s
@@ -161,9 +165,10 @@ def build_provenance():
 
 
 def link_check_status(code, out):
-    """Return (ok, tolerated_count, message). Only the six known DART/KRX failures are tolerated."""
-    if code == 0:
-        return True, 0, ""
+    """Return (ok, tolerated_count, message). Only exact URLs in data/link_allowlist.json are tolerated."""
+    allow, allow_errors = linkcheck.load_allowlist()
+    if allow_errors:
+        return False, 0, f"link allowlist invalid: {allow_errors[0]}"
     m = CHECK_LINK_RE.search(out)
     fails = re.findall(r"^\s+FAIL: .+? -> (\S+) \[(\d+)\]", out, re.M)
     if not m:
@@ -171,10 +176,28 @@ def link_check_status(code, out):
     failed, mism = int(m.group(3)), int(m.group(4))
     if mism:
         return False, 0, f"{mism} document mismatches"
-    hosts = {urlparse(u).netloc for u, _ in fails}
-    if failed and len(fails) == failed and hosts and hosts.issubset(EXTERNAL_LINK_HOSTS):
-        return True, failed, f"{failed} known external Korea link failures ({', '.join(sorted(hosts))}); reported, not allowlisted"
-    return False, 0, f"{failed} failed, {mism} document mismatches"
+    if failed != len(fails):
+        return False, 0, f"check_links.py summary says {failed} failed but {len(fails)} FAIL lines were parsed"
+    tol = allow.get("tolerated_failures") or {}
+    expected = tol.get("expected_count")
+    listed = [e["url"] for e in (tol.get("links") or []) if isinstance(e, dict) and e.get("url")]
+    observed = [u for u, _code in fails]
+    if not isinstance(expected, int) or expected != len(listed):
+        return False, 0, "tolerated_failures expected_count differs from the listed URLs"
+    if len(observed) != expected:
+        return False, 0, f"tolerated failure count {len(observed)} differs from allowlist expected {expected}"
+    if sorted(observed) != sorted(listed):
+        extra = sorted(set(observed) - set(listed))
+        missing = sorted(set(listed) - set(observed))
+        bits = []
+        if extra:
+            bits.append("unlisted failed URL(s): " + ", ".join(extra))
+        if missing:
+            bits.append("listed failed URL(s) that did not fail: " + ", ".join(missing))
+        return False, 0, "tolerated failures differ from allowlist (" + "; ".join(bits or ["multiset differs"]) + ")"
+    if code == 0:
+        return True, 0, ""
+    return True, failed, f"{failed} allowlisted external link failures (data/link_allowlist.json)"
 
 
 def run_smoke(node_path):
@@ -218,6 +241,7 @@ def run_all_checks(node_path):
         ("validate_data.py", [sys.executable, "scripts/validate_data.py"]),
         ("check_site.py", [sys.executable, "scripts/check_site.py"]),
         ("check_doc_numbers.py", [sys.executable, "scripts/check_doc_numbers.py"]),
+        ("check_physical_constants.py", [sys.executable, "scripts/check_physical_constants.py"]),
         ("check_live_figures.py", [sys.executable, "scripts/check_live_figures.py"]),
         ("check_provenance.py", [sys.executable, "scripts/check_provenance.py"]),
     ]:
@@ -267,6 +291,9 @@ def run_all_checks(node_path):
 
     code, out = run_cmd([sys.executable, "scripts/check_ui_states.py"], timeout=300)
     add("check_ui_states.py", code, out)
+
+    code, out = run_cmd([sys.executable, "scripts/check_audit_pass6.py"], timeout=600)
+    add("check_audit_pass6.py", code, out)
     return results
 
 

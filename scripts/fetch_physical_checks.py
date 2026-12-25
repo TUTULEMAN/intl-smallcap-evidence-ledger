@@ -28,6 +28,8 @@ STAC = "https://earth-search.aws.element84.com/v1/search"
 NOMINATIM = "https://nominatim.openstreetmap.org/search"
 UA = "smallcap-codex/1.0 (open-source international small-cap research tool)"
 WINDOW_DAYS = 90
+CLOUD_COVER_THRESHOLD_PCT = 30
+NOMINAL_REVISIT_DAYS = 5
 STAC_PAGE_LIMIT = 100
 
 
@@ -114,7 +116,7 @@ def stac_check(lat, lon, start, end):
         body = nxt
     if matched is not None and len(scenes) < matched:
         capped = True
-    clear = [s for s in scenes if s["cloud_cover"] is not None and s["cloud_cover"] < 30]
+    clear = [s for s in scenes if s["cloud_cover"] is not None and s["cloud_cover"] < CLOUD_COVER_THRESHOLD_PCT]
     return {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
@@ -143,6 +145,10 @@ def main():
     out = {
         "as_of": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "physical_changes_claimed": 0,
+        "constants": {
+            "cloud_cover_threshold_pct": CLOUD_COVER_THRESHOLD_PCT,
+            "nominal_revisit_days": NOMINAL_REVISIT_DAYS,
+        },
         "method": (
             "Use recorded coordinates where present (from an official site map, public map place "
             "data, Global Energy Monitor wiki or GLEIF, named per asset); otherwise geocode the "

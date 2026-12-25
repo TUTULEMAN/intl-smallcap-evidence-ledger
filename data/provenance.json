@@ -10,12 +10,12 @@
       "fetched": "2026-12-24"
     },
     "data/assets.geo.json": {
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "data/physical_checks.json": {
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "data/site.json": {
       "sha256": "afbf511a083ea18e4d54204306be42b13d657721b5eefc18b94f8ecb3cdbbe43",
@@ -10490,16 +10490,16 @@
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "assets.yamamura-harima.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-00dd2ce7dac2f809": {
       "id": "fig-00dd2ce7dac2f809",
       "value": "0",
       "file": "data/physical_checks.json",
       "field": "assets.yamamura-harima.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-00e502333298e734": {
       "id": "fig-00e502333298e734",
@@ -10554,16 +10554,16 @@
       "value": "32",
       "file": "data/physical_checks.json",
       "field": "assets.heidelberg-wiesloch.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-018288228517b0a8": {
       "id": "fig-018288228517b0a8",
       "value": "20261222",
       "file": "data/physical_checks.json",
       "field": "assets.dongkuk-dangjin.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-0184a022bd082b46": {
       "id": "fig-0184a022bd082b46",
@@ -10602,8 +10602,8 @@
       "value": "32",
       "file": "data/physical_checks.json",
       "field": "assets.wackerneuson-reichertshofen.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-02c62b5013a5a2bf": {
       "id": "fig-02c62b5013a5a2bf",
@@ -10618,8 +10618,8 @@
       "value": "88",
       "file": "data/physical_checks.json",
       "field": "assets.youngpoong-seokpo.stac.scenes_in_window",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-02e0d46903cf8a63": {
       "id": "fig-02e0d46903cf8a63",
@@ -10634,7 +10634,7 @@
       "value": "300",
       "file": "data/assets.geo.json",
       "field": "assets[2].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-030bd751dc7c474a": {
@@ -10650,8 +10650,8 @@
       "value": "2026-10-11",
       "file": "data/physical_checks.json",
       "field": "assets.nippon-soda-takaoka.stac.lowest_cloud_scene.datetime",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-03e30af0cc082eab": {
       "id": "fig-03e30af0cc082eab",
@@ -10666,16 +10666,16 @@
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "assets.bekaert-zwevegem.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-041c101cc2cac7f2": {
       "id": "fig-041c101cc2cac7f2",
       "value": "0",
       "file": "data/physical_checks.json",
       "field": "assets.bekaert-zwevegem.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-045204139469a613": {
       "id": "fig-045204139469a613",
@@ -10730,7 +10730,7 @@
       "value": "26,",
       "file": "data/assets.geo.json",
       "field": "assets[16].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-06723e4f67a10867": {
@@ -10810,7 +10810,7 @@
       "value": "5",
       "file": "data/assets.geo.json",
       "field": "assets[3].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-0857e72ba2110cf3": {
@@ -10826,8 +10826,8 @@
       "value": "2026-12-25",
       "file": "data/physical_checks.json",
       "field": "assets.nippon-soda-takaoka.stac.latest_scene.datetime",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-08aa3e0eb5bd1a16": {
       "id": "fig-08aa3e0eb5bd1a16",
@@ -10842,8 +10842,8 @@
       "value": "10.4094",
       "file": "data/physical_checks.json",
       "field": "assets.salzgitter-flachstahl.lon",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-090304ef2f2f6ba7": {
       "id": "fig-090304ef2f2f6ba7",
@@ -10922,7 +10922,7 @@
       "value": "660",
       "file": "data/assets.geo.json",
       "field": "assets[15].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-0b5bbfa5156d5927": {
@@ -10962,8 +10962,8 @@
       "value": "20260929",
       "file": "data/physical_checks.json",
       "field": "assets.wackerneuson-reichertshofen.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-0c3d43dc3fabb0c5": {
       "id": "fig-0c3d43dc3fabb0c5",
@@ -11018,8 +11018,8 @@
       "value": "9",
       "file": "data/physical_checks.json",
       "field": "assets.salzgitter-flachstahl.stac.scenes_under_30pct_cloud",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-0e338c04085041b4": {
       "id": "fig-0e338c04085041b4",
@@ -11028,6 +11028,14 @@
       "field": "rows[13].magnitude_text",
       "sha256": "2a6c2e41b2935af33be6dd2ab1c1089016c1e3fdf5354d5bdd5a0869fb58bbf7",
       "fetched": "2026-12-24"
+    },
+    "fig-0e4260ece661ff81": {
+      "id": "fig-0e4260ece661ff81",
+      "value": "2026-12-25T20:30:32Z",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-0e7bc4e0c8a027b5": {
       "id": "fig-0e7bc4e0c8a027b5",
@@ -11066,8 +11074,8 @@
       "value": "2026-10-10",
       "file": "data/physical_checks.json",
       "field": "assets.youngpoong-seokpo.stac.lowest_cloud_scene.datetime",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-0f2e4d009f4486ee": {
       "id": "fig-0f2e4d009f4486ee",
@@ -11090,8 +11098,8 @@
       "value": "98.2%",
       "file": "data/physical_checks.json",
       "field": "assets.danieli-buttrio.stac.latest_scene.cloud_cover",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-0fe539845bba801e": {
       "id": "fig-0fe539845bba801e",
@@ -11162,16 +11170,16 @@
       "value": "20261114",
       "file": "data/physical_checks.json",
       "field": "assets.heidelberg-wiesloch.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-116ac692df73237a": {
       "id": "fig-116ac692df73237a",
       "value": "2026-12-23",
       "file": "data/physical_checks.json",
       "field": "assets.yamamura-harima.stac.latest_scene.datetime",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-11d4e8ea5ecc8a97": {
       "id": "fig-11d4e8ea5ecc8a97",
@@ -11186,8 +11194,8 @@
       "value": "2026-12-25",
       "file": "data/physical_checks.json",
       "field": "assets.heidelberg-wiesloch.stac.window_end",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-12070d25668fe84d": {
       "id": "fig-12070d25668fe84d",
@@ -11234,8 +11242,8 @@
       "value": "45",
       "file": "data/physical_checks.json",
       "field": "assets.toho-onahama.stac.scenes_in_window",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-12ea40fb667c3388": {
       "id": "fig-12ea40fb667c3388",
@@ -11250,16 +11258,16 @@
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "assets.nippon-soda-takaoka.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-132b8aff5c5df622": {
       "id": "fig-132b8aff5c5df622",
       "value": "0",
       "file": "data/physical_checks.json",
       "field": "assets.nippon-soda-takaoka.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-135a8578b0032643": {
       "id": "fig-135a8578b0032643",
@@ -11306,8 +11314,8 @@
       "value": "37.0432",
       "file": "data/physical_checks.json",
       "field": "assets.youngpoong-seokpo.lat",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-147782156ca288d5": {
       "id": "fig-147782156ca288d5",
@@ -11322,8 +11330,8 @@
       "value": "129.0581",
       "file": "data/physical_checks.json",
       "field": "assets.youngpoong-seokpo.lon",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-147ad37f43fd9dbf": {
       "id": "fig-147ad37f43fd9dbf",
@@ -11354,16 +11362,16 @@
       "value": "2026-12-22",
       "file": "data/physical_checks.json",
       "field": "assets.dongkuk-dangjin.stac.latest_scene.datetime",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-1507474fc43fdaf6": {
       "id": "fig-1507474fc43fdaf6",
       "value": "2026-12-25",
       "file": "data/physical_checks.json",
       "field": "assets.dongkuk-dangjin.stac.window_end",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-15612c208e6ce8e6": {
       "id": "fig-15612c208e6ce8e6",
@@ -11410,8 +11418,8 @@
       "value": "2026-10-08",
       "file": "data/physical_checks.json",
       "field": "assets.dongkuk-dangjin.stac.lowest_cloud_scene.datetime",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-176d15fcacd34e62": {
       "id": "fig-176d15fcacd34e62",
@@ -11426,7 +11434,7 @@
       "value": "52.161794",
       "file": "data/assets.geo.json",
       "field": "assets[8].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-182cbdc8b87a26c9": {
@@ -11474,8 +11482,8 @@
       "value": "12",
       "file": "data/physical_checks.json",
       "field": "assets.ponsse-vierema.stac.scenes_under_30pct_cloud",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-1908acd33395a3b7": {
       "id": "fig-1908acd33395a3b7",
@@ -11650,16 +11658,16 @@
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "assets.wackerneuson-reichertshofen.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-1cffa9e7540490bd": {
       "id": "fig-1cffa9e7540490bd",
       "value": "0",
       "file": "data/physical_checks.json",
       "field": "assets.wackerneuson-reichertshofen.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-1d49d268e621dc79": {
       "id": "fig-1d49d268e621dc79",
@@ -11714,8 +11722,8 @@
       "value": "46.0046",
       "file": "data/physical_checks.json",
       "field": "assets.danieli-buttrio.lat",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-1ec584b6ec408b74": {
       "id": "fig-1ec584b6ec408b74",
@@ -11748,6 +11756,14 @@
       "field": "rows.decisions.Exit.companies.moil.confirms.length",
       "sha256": "2a6c2e41b2935af33be6dd2ab1c1089016c1e3fdf5354d5bdd5a0869fb58bbf7",
       "fetched": "2026-12-24"
+    },
+    "fig-1faf0adc88e6e384": {
+      "id": "fig-1faf0adc88e6e384",
+      "value": "30",
+      "file": "data/physical_checks.json",
+      "field": "constants.cloud_cover_threshold_pct",
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-1fba5d5b5ebd8616": {
       "id": "fig-1fba5d5b5ebd8616",
@@ -11826,24 +11842,24 @@
       "value": "52",
       "file": "data/physical_checks.json",
       "field": "assets.youngpoong-seokpo.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-20e5d11194e88dd4": {
       "id": "fig-20e5d11194e88dd4",
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "assets.ponsse-vierema.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-20e5d31194e8913a": {
       "id": "fig-20e5d31194e8913a",
       "value": "0",
       "file": "data/physical_checks.json",
       "field": "assets.ponsse-vierema.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-20fdfbfeb0b41f1b": {
       "id": "fig-20fdfbfeb0b41f1b",
@@ -11898,16 +11914,16 @@
       "value": "2026-12-25",
       "file": "data/physical_checks.json",
       "field": "assets.youngpoong-seokpo.stac.window_end",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-22169e89c1bc21ba": {
       "id": "fig-22169e89c1bc21ba",
       "value": "2026-12-25",
       "file": "data/physical_checks.json",
       "field": "assets.bekaert-zwevegem.stac.window_end",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-2263b9e312dc8299": {
       "id": "fig-2263b9e312dc8299",
@@ -11946,8 +11962,8 @@
       "value": "20260926",
       "file": "data/physical_checks.json",
       "field": "assets.danieli-buttrio.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-22f79de78db084e9": {
       "id": "fig-22f79de78db084e9",
@@ -11986,24 +12002,24 @@
       "value": "0",
       "file": "data/physical_checks.json",
       "field": "assets.wackerneuson-reichertshofen.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-2372287ff0c78406": {
       "id": "fig-2372287ff0c78406",
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "assets.wackerneuson-reichertshofen.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-242304b55d08ab67": {
       "id": "fig-242304b55d08ab67",
       "value": "2026-12-25",
       "file": "data/physical_checks.json",
       "field": "assets.toho-onahama.stac.window_end",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-24376c1436f91001": {
       "id": "fig-24376c1436f91001",
@@ -12042,8 +12058,8 @@
       "value": "126.7365",
       "file": "data/physical_checks.json",
       "field": "assets.dongkuk-dangjin.lon",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-251d6bc3e9fb24c4": {
       "id": "fig-251d6bc3e9fb24c4",
@@ -12106,8 +12122,8 @@
       "value": "32",
       "file": "data/physical_checks.json",
       "field": "assets.salzgitter-flachstahl.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-27563b37f43b47d2": {
       "id": "fig-27563b37f43b47d2",
@@ -12122,8 +12138,8 @@
       "value": "20261127",
       "file": "data/physical_checks.json",
       "field": "assets.toho-onahama.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-285df54fe3ace8ca": {
       "id": "fig-285df54fe3ace8ca",
@@ -12186,7 +12202,7 @@
       "value": "2025",
       "file": "data/assets.geo.json",
       "field": "assets[5].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-29053dc255a646aa": {
@@ -12194,8 +12210,8 @@
       "value": "20261126",
       "file": "data/physical_checks.json",
       "field": "assets.ponsse-vierema.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-29467e2f501ecd0d": {
       "id": "fig-29467e2f501ecd0d",
@@ -12218,8 +12234,8 @@
       "value": "20261224",
       "file": "data/physical_checks.json",
       "field": "assets.salzgitter-flachstahl.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-2a0425303cfbee0e": {
       "id": "fig-2a0425303cfbee0e",
@@ -12250,16 +12266,16 @@
       "value": "52",
       "file": "data/physical_checks.json",
       "field": "assets.taekwang-ulsan.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-2ae09c62d34ce9ad": {
       "id": "fig-2ae09c62d34ce9ad",
       "value": "137.0169",
       "file": "data/physical_checks.json",
       "field": "assets.nippon-soda-takaoka.lon",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-2b0b37240a9bf002": {
       "id": "fig-2b0b37240a9bf002",
@@ -12346,7 +12362,7 @@
       "value": "26,",
       "file": "data/assets.geo.json",
       "field": "assets[15].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-2e57d6b2cc7ffc82": {
@@ -12354,7 +12370,7 @@
       "value": "74200",
       "file": "data/assets.geo.json",
       "field": "assets[12].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-2e69ac1a66a68f1d": {
@@ -12362,8 +12378,8 @@
       "value": "44766,",
       "file": "data/physical_checks.json",
       "field": "assets.taekwang-ulsan.geocoded.matched",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-2ec82fde7d6470b7": {
       "id": "fig-2ec82fde7d6470b7",
@@ -12378,8 +12394,8 @@
       "value": "41,",
       "file": "data/physical_checks.json",
       "field": "assets.danieli-buttrio.geocoded.matched",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-2fd90cc396b5b3db": {
       "id": "fig-2fd90cc396b5b3db",
@@ -12418,8 +12434,8 @@
       "value": "8.6589",
       "file": "data/physical_checks.json",
       "field": "assets.heidelberg-wiesloch.lon",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-312ff65d3a3dacfd": {
       "id": "fig-312ff65d3a3dacfd",
@@ -12458,8 +12474,8 @@
       "value": "20261225",
       "file": "data/physical_checks.json",
       "field": "assets.bekaert-zwevegem.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-31e38b0634509145": {
       "id": "fig-31e38b0634509145",
@@ -12474,8 +12490,8 @@
       "value": "3.3396",
       "file": "data/physical_checks.json",
       "field": "assets.bekaert-zwevegem.lon",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-32906d056919f6bb": {
       "id": "fig-32906d056919f6bb",
@@ -12506,8 +12522,8 @@
       "value": "650",
       "file": "data/physical_checks.json",
       "field": "method",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-336c9bc3da810bf5": {
       "id": "fig-336c9bc3da810bf5",
@@ -12562,15 +12578,15 @@
       "value": "34.7153",
       "file": "data/physical_checks.json",
       "field": "assets.yamamura-harima.lat",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-359cf52fb3265afe": {
       "id": "fig-359cf52fb3265afe",
       "value": "41,",
       "file": "data/assets.geo.json",
       "field": "assets[14].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-35abad038db1a611": {
@@ -12578,7 +12594,7 @@
       "value": "933",
       "file": "data/assets.geo.json",
       "field": "assets[2].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-35b41213e87a5f13": {
@@ -12602,7 +12618,7 @@
       "value": "1,500",
       "file": "data/assets.geo.json",
       "field": "assets[16].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-368a8ee98bc09ffb": {
@@ -12610,8 +12626,8 @@
       "value": "20261106",
       "file": "data/physical_checks.json",
       "field": "assets.ponsse-vierema.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-36a41a6e8d4e3a4f": {
       "id": "fig-36a41a6e8d4e3a4f",
@@ -12626,8 +12642,8 @@
       "value": "90",
       "file": "data/physical_checks.json",
       "field": "method",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-37588288d638505f": {
       "id": "fig-37588288d638505f",
@@ -12666,8 +12682,8 @@
       "value": "140.8738",
       "file": "data/physical_checks.json",
       "field": "assets.toho-onahama.lon",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-3864a090b2d57710": {
       "id": "fig-3864a090b2d57710",
@@ -12682,8 +12698,8 @@
       "value": "0.0",
       "file": "data/physical_checks.json",
       "field": "assets.bekaert-zwevegem.stac.lowest_cloud_scene.cloud_cover",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-390c13b0316eaba6": {
       "id": "fig-390c13b0316eaba6",
@@ -12738,16 +12754,16 @@
       "value": "53",
       "file": "data/physical_checks.json",
       "field": "assets.bekaert-zwevegem.stac.scenes_in_window",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-39c85dd4894c6d70": {
       "id": "fig-39c85dd4894c6d70",
       "value": "24",
       "file": "data/physical_checks.json",
       "field": "assets.nippon-soda-takaoka.stac.scenes_in_window",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-3a16b795a97b602c": {
       "id": "fig-3a16b795a97b602c",
@@ -12794,7 +12810,7 @@
       "value": "2026",
       "file": "data/assets.geo.json",
       "field": "assets[13].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-3aa138ba0db7e1c2": {
@@ -12802,24 +12818,24 @@
       "value": "0.4",
       "file": "data/physical_checks.json",
       "field": "assets.nippon-soda-takaoka.stac.lowest_cloud_scene.cloud_cover",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-3ac1a483bf1fbea2": {
       "id": "fig-3ac1a483bf1fbea2",
       "value": "44",
       "file": "data/physical_checks.json",
       "field": "assets.danieli-buttrio.stac.scenes_under_30pct_cloud",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-3ad577f8b95403e3": {
       "id": "fig-3ad577f8b95403e3",
       "value": "53",
       "file": "data/physical_checks.json",
       "field": "assets.yamamura-harima.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-3b5572e7a560ca34": {
       "id": "fig-3b5572e7a560ca34",
@@ -12834,16 +12850,16 @@
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "assets.toho-onahama.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-3b643ebce868d16a": {
       "id": "fig-3b643ebce868d16a",
       "value": "0",
       "file": "data/physical_checks.json",
       "field": "assets.toho-onahama.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-3b83bf819712d826": {
       "id": "fig-3b83bf819712d826",
@@ -12930,16 +12946,16 @@
       "value": "20261223",
       "file": "data/physical_checks.json",
       "field": "assets.yamamura-harima.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-3d527fff75432246": {
       "id": "fig-3d527fff75432246",
       "value": "2026-09-26",
       "file": "data/physical_checks.json",
       "field": "assets.wackerneuson-reichertshofen.stac.window_start",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-3d59f03f4c7b0231": {
       "id": "fig-3d59f03f4c7b0231",
@@ -12994,7 +13010,7 @@
       "value": "10",
       "file": "data/assets.geo.json",
       "field": "assets[4].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-3ed93e64b30514dd": {
@@ -13002,23 +13018,23 @@
       "value": "0.0",
       "file": "data/physical_checks.json",
       "field": "assets.toho-onahama.stac.lowest_cloud_scene.cloud_cover",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-3efc7eacd1a0423f": {
       "id": "fig-3efc7eacd1a0423f",
       "value": "100.0%",
       "file": "data/physical_checks.json",
       "field": "assets.wackerneuson-reichertshofen.stac.latest_scene.cloud_cover",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-3f9688fb0cb94e11": {
       "id": "fig-3f9688fb0cb94e11",
       "value": "2,",
       "file": "data/assets.geo.json",
       "field": "assets[9].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-3fdd91e343506c94": {
@@ -13058,8 +13074,8 @@
       "value": "36.9484",
       "file": "data/physical_checks.json",
       "field": "assets.toho-onahama.lat",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-40a5477064a0547e": {
       "id": "fig-40a5477064a0547e",
@@ -13210,8 +13226,8 @@
       "value": "31",
       "file": "data/physical_checks.json",
       "field": "assets.bekaert-zwevegem.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-44d7f96c6b39df07": {
       "id": "fig-44d7f96c6b39df07",
@@ -13266,7 +13282,7 @@
       "value": "81",
       "file": "data/assets.geo.json",
       "field": "assets[16].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-46abc524ebe72349": {
@@ -13274,7 +13290,7 @@
       "value": "14",
       "file": "data/assets.geo.json",
       "field": "assets[16].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-46b2d224ebed580e": {
@@ -13282,7 +13298,7 @@
       "value": "37",
       "file": "data/assets.geo.json",
       "field": "assets[16].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-472c610f111e3761": {
@@ -13346,8 +13362,8 @@
       "value": "2026-12-25",
       "file": "data/physical_checks.json",
       "field": "assets.bekaert-zwevegem.stac.latest_scene.datetime",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-48c3a64a783ddf63": {
       "id": "fig-48c3a64a783ddf63",
@@ -13402,8 +13418,8 @@
       "value": "2026-09-26",
       "file": "data/physical_checks.json",
       "field": "assets.toho-onahama.stac.window_start",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-49b5fc8547f3af16": {
       "id": "fig-49b5fc8547f3af16",
@@ -13426,7 +13442,7 @@
       "value": "99,",
       "file": "data/assets.geo.json",
       "field": "assets[8].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-4a1e94425682280b": {
@@ -13458,8 +13474,8 @@
       "value": "32",
       "file": "data/physical_checks.json",
       "field": "assets.wackerneuson-reichertshofen.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-4b06cddff2e20cd3": {
       "id": "fig-4b06cddff2e20cd3",
@@ -13490,8 +13506,8 @@
       "value": "2026-10-15",
       "file": "data/physical_checks.json",
       "field": "assets.taekwang-ulsan.stac.lowest_cloud_scene.datetime",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-4cae4d7e215f01cd": {
       "id": "fig-4cae4d7e215f01cd",
@@ -13522,8 +13538,8 @@
       "value": "70.0%",
       "file": "data/physical_checks.json",
       "field": "assets.salzgitter-flachstahl.stac.latest_scene.cloud_cover",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-4d271464d272cd69": {
       "id": "fig-4d271464d272cd69",
@@ -13650,15 +13666,15 @@
       "value": "33",
       "file": "data/physical_checks.json",
       "field": "assets.danieli-buttrio.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-4fda77e76f467602": {
       "id": "fig-4fda77e76f467602",
       "value": "8101,",
       "file": "data/assets.geo.json",
       "field": "assets[4].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-500010f3a664e98a": {
@@ -13746,8 +13762,8 @@
       "value": "0.0",
       "file": "data/physical_checks.json",
       "field": "assets.dongkuk-dangjin.stac.lowest_cloud_scene.cloud_cover",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-515415f4737f8ce3": {
       "id": "fig-515415f4737f8ce3",
@@ -13770,16 +13786,16 @@
       "value": "31746,",
       "file": "data/physical_checks.json",
       "field": "assets.dongkuk-dangjin.geocoded.matched",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-51c76c2fd42b82f3": {
       "id": "fig-51c76c2fd42b82f3",
       "value": "87.5%",
       "file": "data/physical_checks.json",
       "field": "assets.taekwang-ulsan.stac.latest_scene.cloud_cover",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-5233ea7e21252aa5": {
       "id": "fig-5233ea7e21252aa5",
@@ -13858,16 +13874,16 @@
       "value": "14",
       "file": "data/physical_checks.json",
       "field": "assets.taekwang-ulsan.stac.scenes_under_30pct_cloud",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-528a8c3ed6c15d55": {
       "id": "fig-528a8c3ed6c15d55",
       "value": "52",
       "file": "data/physical_checks.json",
       "field": "assets.dongkuk-dangjin.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-52bb3ede70681331": {
       "id": "fig-52bb3ede70681331",
@@ -13906,7 +13922,7 @@
       "value": "2026",
       "file": "data/assets.geo.json",
       "field": "assets[0].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-541c0aa74bf67f81": {
@@ -13922,8 +13938,8 @@
       "value": "54",
       "file": "data/physical_checks.json",
       "field": "assets.toho-onahama.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-5470056650055a67": {
       "id": "fig-5470056650055a67",
@@ -13946,8 +13962,8 @@
       "value": "2026-12-25",
       "file": "data/physical_checks.json",
       "field": "assets.wackerneuson-reichertshofen.stac.latest_scene.datetime",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-56111485a846169b": {
       "id": "fig-56111485a846169b",
@@ -13962,8 +13978,8 @@
       "value": "99.5%",
       "file": "data/physical_checks.json",
       "field": "assets.bekaert-zwevegem.stac.latest_scene.cloud_cover",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-56829c16e8ddf724": {
       "id": "fig-56829c16e8ddf724",
@@ -13978,8 +13994,8 @@
       "value": "100.0%",
       "file": "data/physical_checks.json",
       "field": "assets.heidelberg-wiesloch.stac.latest_scene.cloud_cover",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-573bee0991094b66": {
       "id": "fig-573bee0991094b66",
@@ -14018,7 +14034,7 @@
       "value": "85084",
       "file": "data/assets.geo.json",
       "field": "assets[11].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-58e7031903516098": {
@@ -14050,8 +14066,8 @@
       "value": "49.2896",
       "file": "data/physical_checks.json",
       "field": "assets.heidelberg-wiesloch.lat",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-59b471a69d0da4c2": {
       "id": "fig-59b471a69d0da4c2",
@@ -14122,7 +14138,7 @@
       "value": "36.7659",
       "file": "data/assets.geo.json",
       "field": "assets[2].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-5ae8f6fc57dd3084": {
@@ -14130,7 +14146,7 @@
       "value": "481102,",
       "file": "data/assets.geo.json",
       "field": "assets[15].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-5aedded8d460b662": {
@@ -14178,16 +14194,16 @@
       "value": "0",
       "file": "data/physical_checks.json",
       "field": "assets.bekaert-zwevegem.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-5bf8ea3130fcde01": {
       "id": "fig-5bf8ea3130fcde01",
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "assets.bekaert-zwevegem.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-5c1f3d0839e10ce8": {
       "id": "fig-5c1f3d0839e10ce8",
@@ -14218,24 +14234,24 @@
       "value": "29",
       "file": "data/physical_checks.json",
       "field": "assets.wackerneuson-reichertshofen.stac.scenes_under_30pct_cloud",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-5cc1e211628d6d54": {
       "id": "fig-5cc1e211628d6d54",
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "assets.taekwang-ulsan.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-5cc1e411628d70ba": {
       "id": "fig-5cc1e411628d70ba",
       "value": "0",
       "file": "data/physical_checks.json",
       "field": "assets.taekwang-ulsan.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-5cc6a3dffd0ea5a9": {
       "id": "fig-5cc6a3dffd0ea5a9",
@@ -14442,7 +14458,7 @@
       "value": "63.7483",
       "file": "data/assets.geo.json",
       "field": "assets[12].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-606971dab9feeee9": {
@@ -14490,7 +14506,7 @@
       "value": "304",
       "file": "data/assets.geo.json",
       "field": "assets[6].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-60c9a7531fb00250": {
@@ -14498,16 +14514,16 @@
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "assets.salzgitter-flachstahl.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-60c9a9531fb005b6": {
       "id": "fig-60c9a9531fb005b6",
       "value": "0",
       "file": "data/physical_checks.json",
       "field": "assets.salzgitter-flachstahl.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-60e40fd6ac7a7625": {
       "id": "fig-60e40fd6ac7a7625",
@@ -14538,7 +14554,7 @@
       "value": "2025",
       "file": "data/assets.geo.json",
       "field": "assets[9].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-6155a6514931d42a": {
@@ -14570,8 +14586,8 @@
       "value": "1.6%",
       "file": "data/physical_checks.json",
       "field": "assets.toho-onahama.stac.latest_scene.cloud_cover",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-61c7dd953b345c1c": {
       "id": "fig-61c7dd953b345c1c",
@@ -14618,7 +14634,7 @@
       "value": "69168",
       "file": "data/assets.geo.json",
       "field": "assets[10].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-62879f11c382827b": {
@@ -14674,8 +14690,8 @@
       "value": "2026-12-25",
       "file": "data/physical_checks.json",
       "field": "assets.danieli-buttrio.stac.window_end",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-633d29a41dcb4538": {
       "id": "fig-633d29a41dcb4538",
@@ -14738,8 +14754,8 @@
       "value": "35.5240",
       "file": "data/physical_checks.json",
       "field": "assets.taekwang-ulsan.lat",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-647a7355ffce5997": {
       "id": "fig-647a7355ffce5997",
@@ -14810,7 +14826,7 @@
       "value": "36.9483958",
       "file": "data/assets.geo.json",
       "field": "assets[4].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-66a6904bc332e963": {
@@ -14829,21 +14845,13 @@
       "sha256": "2a6c2e41b2935af33be6dd2ab1c1089016c1e3fdf5354d5bdd5a0869fb58bbf7",
       "fetched": "2026-12-24"
     },
-    "fig-66c18510cc884560": {
-      "id": "fig-66c18510cc884560",
-      "value": "2026-12-25T19:51:43Z",
-      "file": "data/physical_checks.json",
-      "field": "as_of",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
-    },
     "fig-66c6315b646a0d5b": {
       "id": "fig-66c6315b646a0d5b",
       "value": "2026-12-24",
       "file": "data/physical_checks.json",
       "field": "assets.heidelberg-wiesloch.stac.latest_scene.datetime",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-67915469175d0862": {
       "id": "fig-67915469175d0862",
@@ -14859,14 +14867,6 @@
       "file": "data/evidence.json",
       "field": "rows[33].magnitude_text",
       "sha256": "2a6c2e41b2935af33be6dd2ab1c1089016c1e3fdf5354d5bdd5a0869fb58bbf7",
-      "fetched": "2026-12-24"
-    },
-    "fig-683536d14ce0c7cf": {
-      "id": "fig-683536d14ce0c7cf",
-      "value": "2024",
-      "file": "data/assets.geo.json",
-      "field": "assets[4].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
       "fetched": "2026-12-24"
     },
     "fig-68b4cf58c18b009b": {
@@ -14922,8 +14922,8 @@
       "value": "2026-10-09",
       "file": "data/physical_checks.json",
       "field": "assets.yamamura-harima.stac.lowest_cloud_scene.datetime",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-69e88cc81d3dc2a3": {
       "id": "fig-69e88cc81d3dc2a3",
@@ -14970,7 +14970,7 @@
       "value": "27.0085",
       "file": "data/assets.geo.json",
       "field": "assets[12].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-6add24f481d5a4d0": {
@@ -15090,8 +15090,8 @@
       "value": "2026-09-26",
       "file": "data/physical_checks.json",
       "field": "assets.heidelberg-wiesloch.stac.window_start",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-6ec042d119a7d34d": {
       "id": "fig-6ec042d119a7d34d",
@@ -15106,8 +15106,8 @@
       "value": "0",
       "file": "data/physical_checks.json",
       "field": "physical_changes_claimed",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-6f6109313fa2249f": {
       "id": "fig-6f6109313fa2249f",
@@ -15146,16 +15146,16 @@
       "value": "0",
       "file": "data/physical_checks.json",
       "field": "assets.taekwang-ulsan.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-6fc105eaebe46b25": {
       "id": "fig-6fc105eaebe46b25",
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "assets.taekwang-ulsan.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-6fc223c294576a4e": {
       "id": "fig-6fc223c294576a4e",
@@ -15178,8 +15178,8 @@
       "value": "36.7659",
       "file": "data/physical_checks.json",
       "field": "assets.nippon-soda-takaoka.lat",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-71526ba352c72297": {
       "id": "fig-71526ba352c72297",
@@ -15210,8 +15210,8 @@
       "value": "53",
       "file": "data/physical_checks.json",
       "field": "assets.yamamura-harima.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-71d632ec27b7e77b": {
       "id": "fig-71d632ec27b7e77b",
@@ -15242,8 +15242,8 @@
       "value": "100.0%",
       "file": "data/physical_checks.json",
       "field": "assets.yamamura-harima.stac.latest_scene.cloud_cover",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-72acc7ae9322c88c": {
       "id": "fig-72acc7ae9322c88c",
@@ -15290,7 +15290,7 @@
       "value": "1",
       "file": "data/assets.geo.json",
       "field": "assets[7].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-734a9e919c6cc087": {
@@ -15354,15 +15354,15 @@
       "value": "48.6518",
       "file": "data/physical_checks.json",
       "field": "assets.wackerneuson-reichertshofen.lat",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-742d435c4ebc8872": {
       "id": "fig-742d435c4ebc8872",
       "value": "6,",
       "file": "data/assets.geo.json",
       "field": "assets[11].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-745a946e363139e2": {
@@ -15386,7 +15386,7 @@
       "value": "2026-10-07",
       "file": "data/assets.geo.json",
       "field": "assets[14].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-75ba7f6088122b3e": {
@@ -15458,24 +15458,24 @@
       "value": "20261007",
       "file": "data/physical_checks.json",
       "field": "assets.salzgitter-flachstahl.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-772ef4e148e56770": {
       "id": "fig-772ef4e148e56770",
       "value": "20261010",
       "file": "data/physical_checks.json",
       "field": "assets.youngpoong-seokpo.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-7755f53e1e771b8c": {
       "id": "fig-7755f53e1e771b8c",
       "value": "9",
       "file": "data/physical_checks.json",
       "field": "assets.bekaert-zwevegem.stac.scenes_under_30pct_cloud",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-77907990d8e389c2": {
       "id": "fig-77907990d8e389c2",
@@ -15514,8 +15514,8 @@
       "value": "19",
       "file": "data/physical_checks.json",
       "field": "assets.toho-onahama.stac.scenes_under_30pct_cloud",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-781a60f9b4bc4724": {
       "id": "fig-781a60f9b4bc4724",
@@ -15562,8 +15562,8 @@
       "value": "6,",
       "file": "data/physical_checks.json",
       "field": "assets.wackerneuson-reichertshofen.geocoded.matched",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-794f68f6f483f6df": {
       "id": "fig-794f68f6f483f6df",
@@ -15602,15 +15602,15 @@
       "value": "2026-09-26",
       "file": "data/physical_checks.json",
       "field": "assets.danieli-buttrio.stac.window_start",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-7acd291ab0d2ccc3": {
       "id": "fig-7acd291ab0d2ccc3",
       "value": "17",
       "file": "data/assets.geo.json",
       "field": "assets.length",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-7afe06414924f209": {
@@ -15642,16 +15642,16 @@
       "value": "20261224",
       "file": "data/physical_checks.json",
       "field": "assets.toho-onahama.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-7b539e5b528f3314": {
       "id": "fig-7b539e5b528f3314",
       "value": "36.9161",
       "file": "data/physical_checks.json",
       "field": "assets.dongkuk-dangjin.lat",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-7b56f64660d3a196": {
       "id": "fig-7b56f64660d3a196",
@@ -15666,8 +15666,8 @@
       "value": "69168,",
       "file": "data/physical_checks.json",
       "field": "assets.heidelberg-wiesloch.geocoded.matched",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-7b70367ba5d04267": {
       "id": "fig-7b70367ba5d04267",
@@ -15778,8 +15778,8 @@
       "value": "0.6%",
       "file": "data/physical_checks.json",
       "field": "assets.ponsse-vierema.stac.latest_scene.cloud_cover",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-7d502770d4815ae6": {
       "id": "fig-7d502770d4815ae6",
@@ -15818,8 +15818,8 @@
       "value": "8550,",
       "file": "data/physical_checks.json",
       "field": "assets.bekaert-zwevegem.geocoded.matched",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-7e50b058ed4f48d4": {
       "id": "fig-7e50b058ed4f48d4",
@@ -15842,8 +15842,8 @@
       "value": "52",
       "file": "data/physical_checks.json",
       "field": "assets.youngpoong-seokpo.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-7f70addd46c1621b": {
       "id": "fig-7f70addd46c1621b",
@@ -15874,16 +15874,16 @@
       "value": "2026-12-25",
       "file": "data/physical_checks.json",
       "field": "assets.salzgitter-flachstahl.stac.window_end",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-803637a088b7afdb": {
       "id": "fig-803637a088b7afdb",
       "value": "112",
       "file": "data/physical_checks.json",
       "field": "assets.danieli-buttrio.stac.scenes_in_window",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-803eab81f4006c92": {
       "id": "fig-803eab81f4006c92",
@@ -15898,16 +15898,16 @@
       "value": "2026-12-25",
       "file": "data/physical_checks.json",
       "field": "assets.nippon-soda-takaoka.stac.window_end",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-806f7365c820582b": {
       "id": "fig-806f7365c820582b",
       "value": "2026-09-26",
       "file": "data/physical_checks.json",
       "field": "assets.yamamura-harima.stac.window_start",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-8168838bfd8b369e": {
       "id": "fig-8168838bfd8b369e",
@@ -15922,16 +15922,16 @@
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "assets.youngpoong-seokpo.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-819cfb11c74190ee": {
       "id": "fig-819cfb11c74190ee",
       "value": "0",
       "file": "data/physical_checks.json",
       "field": "assets.youngpoong-seokpo.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-81eb5704d5f493d7": {
       "id": "fig-81eb5704d5f493d7",
@@ -16074,16 +16074,16 @@
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "assets.dongkuk-dangjin.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-8411c4af84e84866": {
       "id": "fig-8411c4af84e84866",
       "value": "0",
       "file": "data/physical_checks.json",
       "field": "assets.dongkuk-dangjin.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-843f4176263d7db9": {
       "id": "fig-843f4176263d7db9",
@@ -16106,24 +16106,24 @@
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "assets.heidelberg-wiesloch.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-845ac10922d522a9": {
       "id": "fig-845ac10922d522a9",
       "value": "0",
       "file": "data/physical_checks.json",
       "field": "assets.heidelberg-wiesloch.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-846d44c4cc2a5834": {
       "id": "fig-846d44c4cc2a5834",
       "value": "2026-09-26",
       "file": "data/physical_checks.json",
       "field": "assets.nippon-soda-takaoka.stac.window_start",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-84d32182f682b127": {
       "id": "fig-84d32182f682b127",
@@ -16162,7 +16162,7 @@
       "value": "2025",
       "file": "data/assets.geo.json",
       "field": "assets[16].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-85cdd3b637852a13": {
@@ -16202,7 +16202,7 @@
       "value": "10.409371",
       "file": "data/assets.geo.json",
       "field": "assets[8].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-86fb24aa668aa1cb": {
@@ -16306,16 +16306,16 @@
       "value": "0",
       "file": "data/physical_checks.json",
       "field": "assets.nippon-soda-takaoka.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-8975b7c1963c81f1": {
       "id": "fig-8975b7c1963c81f1",
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "assets.nippon-soda-takaoka.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-8982caad749be0b0": {
       "id": "fig-8982caad749be0b0",
@@ -16330,8 +16330,8 @@
       "value": "50.8149",
       "file": "data/physical_checks.json",
       "field": "assets.bekaert-zwevegem.lat",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-8a44551140cf9cc9": {
       "id": "fig-8a44551140cf9cc9",
@@ -16362,7 +16362,7 @@
       "value": "2025",
       "file": "data/assets.geo.json",
       "field": "assets[15].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-8b1d97eb880d3cd1": {
@@ -16370,8 +16370,8 @@
       "value": "20261004",
       "file": "data/physical_checks.json",
       "field": "assets.bekaert-zwevegem.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-8b1f57d3c80620c5": {
       "id": "fig-8b1f57d3c80620c5",
@@ -16386,8 +16386,8 @@
       "value": "2026-12-24",
       "file": "data/physical_checks.json",
       "field": "assets.toho-onahama.stac.latest_scene.datetime",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-8b2eb6873404a0f9": {
       "id": "fig-8b2eb6873404a0f9",
@@ -16434,8 +16434,8 @@
       "value": "33042,",
       "file": "data/physical_checks.json",
       "field": "assets.danieli-buttrio.geocoded.matched",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-8cad576bc9186dd0": {
       "id": "fig-8cad576bc9186dd0",
@@ -16474,24 +16474,24 @@
       "value": "2026-11-27",
       "file": "data/physical_checks.json",
       "field": "assets.toho-onahama.stac.lowest_cloud_scene.datetime",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-8de77fc8b5d1a43f": {
       "id": "fig-8de77fc8b5d1a43f",
       "value": "0",
       "file": "data/physical_checks.json",
       "field": "assets.ponsse-vierema.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-8de781c8b5d1a7a5": {
       "id": "fig-8de781c8b5d1a7a5",
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "assets.ponsse-vierema.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-8dff4706c26f6b8b": {
       "id": "fig-8dff4706c26f6b8b",
@@ -16530,8 +16530,8 @@
       "value": "11.4779",
       "file": "data/physical_checks.json",
       "field": "assets.wackerneuson-reichertshofen.lon",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-8f0af88e5380eace": {
       "id": "fig-8f0af88e5380eace",
@@ -16546,8 +16546,8 @@
       "value": "20261225",
       "file": "data/physical_checks.json",
       "field": "assets.wackerneuson-reichertshofen.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-8fe540345e48470a": {
       "id": "fig-8fe540345e48470a",
@@ -16578,7 +16578,7 @@
       "value": "0155,",
       "file": "data/assets.geo.json",
       "field": "assets[3].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-9084ff6931a48e54": {
@@ -16629,6 +16629,14 @@
       "sha256": "2a6c2e41b2935af33be6dd2ab1c1089016c1e3fdf5354d5bdd5a0869fb58bbf7",
       "fetched": "2026-12-24"
     },
+    "fig-93bcc713a9572c64": {
+      "id": "fig-93bcc713a9572c64",
+      "value": "5",
+      "file": "data/physical_checks.json",
+      "field": "constants.nominal_revisit_days",
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
+    },
     "fig-93c186b78e02e624": {
       "id": "fig-93c186b78e02e624",
       "value": "0",
@@ -16650,8 +16658,8 @@
       "value": "20261225",
       "file": "data/physical_checks.json",
       "field": "assets.nippon-soda-takaoka.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-940378fda80e95f1": {
       "id": "fig-940378fda80e95f1",
@@ -16666,8 +16674,8 @@
       "value": "22",
       "file": "data/physical_checks.json",
       "field": "assets.taekwang-ulsan.stac.scenes_in_window",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-946309629fce1f04": {
       "id": "fig-946309629fce1f04",
@@ -16682,15 +16690,15 @@
       "value": "2026-10-07",
       "file": "data/physical_checks.json",
       "field": "assets.salzgitter-flachstahl.stac.lowest_cloud_scene.datetime",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-94829a97831e8d6c": {
       "id": "fig-94829a97831e8d6c",
       "value": "3",
       "file": "data/assets.geo.json",
       "field": "assets[13].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-949aa224859741c8": {
@@ -16730,16 +16738,16 @@
       "value": "0",
       "file": "data/physical_checks.json",
       "field": "assets.yamamura-harima.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-95f1307814a899b6": {
       "id": "fig-95f1307814a899b6",
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "assets.yamamura-harima.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-96022a468b42024a": {
       "id": "fig-96022a468b42024a",
@@ -16802,8 +16810,8 @@
       "value": "52",
       "file": "data/physical_checks.json",
       "field": "assets.dongkuk-dangjin.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-96f2e5c892c106a2": {
       "id": "fig-96f2e5c892c106a2",
@@ -16826,8 +16834,8 @@
       "value": "1.2",
       "file": "data/physical_checks.json",
       "field": "assets.salzgitter-flachstahl.stac.lowest_cloud_scene.cloud_cover",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-97a613f2229ed517": {
       "id": "fig-97a613f2229ed517",
@@ -16858,8 +16866,8 @@
       "value": "85084,",
       "file": "data/physical_checks.json",
       "field": "assets.wackerneuson-reichertshofen.geocoded.matched",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-98037a0452ffc025": {
       "id": "fig-98037a0452ffc025",
@@ -16922,8 +16930,8 @@
       "value": "20261011",
       "file": "data/physical_checks.json",
       "field": "assets.nippon-soda-takaoka.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-992eaf243d6653fb": {
       "id": "fig-992eaf243d6653fb",
@@ -16970,7 +16978,7 @@
       "value": "33042",
       "file": "data/assets.geo.json",
       "field": "assets[14].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-99c1c59b4aa33099": {
@@ -16978,7 +16986,7 @@
       "value": "22,",
       "file": "data/assets.geo.json",
       "field": "assets[12].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-9a16074470d2b7f1": {
@@ -17050,8 +17058,8 @@
       "value": "12",
       "file": "data/physical_checks.json",
       "field": "assets.checked_count",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-9b71071abc5b9492": {
       "id": "fig-9b71071abc5b9492",
@@ -17066,8 +17074,8 @@
       "value": "0.0",
       "file": "data/physical_checks.json",
       "field": "assets.heidelberg-wiesloch.stac.lowest_cloud_scene.cloud_cover",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-9bebc1771daddd3c": {
       "id": "fig-9bebc1771daddd3c",
@@ -17082,8 +17090,8 @@
       "value": "22",
       "file": "data/physical_checks.json",
       "field": "assets.dongkuk-dangjin.stac.scenes_in_window",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-9c276b9ab86a8f12": {
       "id": "fig-9c276b9ab86a8f12",
@@ -17162,8 +17170,8 @@
       "value": "2026-12-25",
       "file": "data/physical_checks.json",
       "field": "assets.danieli-buttrio.stac.latest_scene.datetime",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-9dbd1e3fb1ae1a89": {
       "id": "fig-9dbd1e3fb1ae1a89",
@@ -17194,8 +17202,8 @@
       "value": "109",
       "file": "data/physical_checks.json",
       "field": "assets.wackerneuson-reichertshofen.stac.scenes_in_window",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-9eb8591007fc3181": {
       "id": "fig-9eb8591007fc3181",
@@ -17226,8 +17234,8 @@
       "value": "2026-11-14",
       "file": "data/physical_checks.json",
       "field": "assets.heidelberg-wiesloch.stac.lowest_cloud_scene.datetime",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-9f12763fe9e6f71c": {
       "id": "fig-9f12763fe9e6f71c",
@@ -17354,8 +17362,8 @@
       "value": "7",
       "file": "data/physical_checks.json",
       "field": "assets.dongkuk-dangjin.stac.scenes_under_30pct_cloud",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-a289e2885da314b9": {
       "id": "fig-a289e2885da314b9",
@@ -17410,8 +17418,8 @@
       "value": "0.0",
       "file": "data/physical_checks.json",
       "field": "assets.taekwang-ulsan.stac.lowest_cloud_scene.cloud_cover",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-a3c2e89809cdce2c": {
       "id": "fig-a3c2e89809cdce2c",
@@ -17426,8 +17434,8 @@
       "value": "2026-12-24",
       "file": "data/physical_checks.json",
       "field": "assets.salzgitter-flachstahl.stac.latest_scene.datetime",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-a40497e76202bbf3": {
       "id": "fig-a40497e76202bbf3",
@@ -17466,8 +17474,8 @@
       "value": "20261008",
       "file": "data/physical_checks.json",
       "field": "assets.dongkuk-dangjin.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-a55505c830fa857d": {
       "id": "fig-a55505c830fa857d",
@@ -17490,16 +17498,16 @@
       "value": "0",
       "file": "data/physical_checks.json",
       "field": "assets.youngpoong-seokpo.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-a58b05c674d59efd": {
       "id": "fig-a58b05c674d59efd",
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "assets.youngpoong-seokpo.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-a67dde1b41d62a05": {
       "id": "fig-a67dde1b41d62a05",
@@ -17546,8 +17554,8 @@
       "value": "2026-09-29",
       "file": "data/physical_checks.json",
       "field": "assets.wackerneuson-reichertshofen.stac.lowest_cloud_scene.datetime",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-a744e925b8e4f545": {
       "id": "fig-a744e925b8e4f545",
@@ -17562,8 +17570,8 @@
       "value": "63.7483",
       "file": "data/physical_checks.json",
       "field": "assets.ponsse-vierema.lat",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-a78f3806d0cb6f2c": {
       "id": "fig-a78f3806d0cb6f2c",
@@ -17618,7 +17626,7 @@
       "value": "8,00,000",
       "file": "data/assets.geo.json",
       "field": "assets[15].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-a91ba0a1e7417be3": {
@@ -17642,7 +17650,7 @@
       "value": "8507,",
       "file": "data/assets.geo.json",
       "field": "assets[2].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-a99b6795723630b6": {
@@ -17658,8 +17666,8 @@
       "value": "20261224",
       "file": "data/physical_checks.json",
       "field": "assets.heidelberg-wiesloch.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-aa15efd90e0d5eac": {
       "id": "fig-aa15efd90e0d5eac",
@@ -17674,8 +17682,8 @@
       "value": "100",
       "file": "data/physical_checks.json",
       "field": "assets.ponsse-vierema.stac.scenes_in_window",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-aa68e4eef45029ef": {
       "id": "fig-aa68e4eef45029ef",
@@ -17722,8 +17730,8 @@
       "value": "54",
       "file": "data/physical_checks.json",
       "field": "assets.toho-onahama.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-acefe93d664c7c0c": {
       "id": "fig-acefe93d664c7c0c",
@@ -17762,15 +17770,15 @@
       "value": "27.0085",
       "file": "data/physical_checks.json",
       "field": "assets.ponsse-vierema.lon",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-ade8d27c5f548b1a": {
       "id": "fig-ade8d27c5f548b1a",
       "value": "81",
       "file": "data/assets.geo.json",
       "field": "assets[15].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-adfd615e1904f916": {
@@ -17786,7 +17794,7 @@
       "value": "14",
       "file": "data/assets.geo.json",
       "field": "assets[15].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-ae07417c5f6e4546": {
@@ -17794,7 +17802,7 @@
       "value": "38",
       "file": "data/assets.geo.json",
       "field": "assets[15].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-ae074c7c5f6e57f7": {
@@ -17802,7 +17810,7 @@
       "value": "37",
       "file": "data/assets.geo.json",
       "field": "assets[15].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-ae4f2a4c40decf66": {
@@ -17826,16 +17834,16 @@
       "value": "1",
       "file": "data/physical_checks.json",
       "field": "assets.danieli-buttrio.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-aec1294aa7c246aa": {
       "id": "fig-aec1294aa7c246aa",
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "assets.danieli-buttrio.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-aecd93ab46df9292": {
       "id": "fig-aecd93ab46df9292",
@@ -17850,16 +17858,16 @@
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "assets.danieli-buttrio.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-af06c1759be7660d": {
       "id": "fig-af06c1759be7660d",
       "value": "0",
       "file": "data/physical_checks.json",
       "field": "assets.danieli-buttrio.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-af1c835fe625d484": {
       "id": "fig-af1c835fe625d484",
@@ -17930,8 +17938,8 @@
       "value": "2026-09-26",
       "file": "data/physical_checks.json",
       "field": "assets.danieli-buttrio.stac.lowest_cloud_scene.datetime",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-b1ce88ae8db74755": {
       "id": "fig-b1ce88ae8db74755",
@@ -18018,16 +18026,16 @@
       "value": "0.0",
       "file": "data/physical_checks.json",
       "field": "assets.youngpoong-seokpo.stac.lowest_cloud_scene.cloud_cover",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-b4834adb0f2112ea": {
       "id": "fig-b4834adb0f2112ea",
       "value": "33",
       "file": "data/physical_checks.json",
       "field": "assets.danieli-buttrio.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-b4c5b422aef203ad": {
       "id": "fig-b4c5b422aef203ad",
@@ -18042,8 +18050,8 @@
       "value": "20261009",
       "file": "data/physical_checks.json",
       "field": "assets.yamamura-harima.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-b4ebe3b9b7f74f4a": {
       "id": "fig-b4ebe3b9b7f74f4a",
@@ -18130,8 +18138,8 @@
       "value": "53",
       "file": "data/physical_checks.json",
       "field": "assets.salzgitter-flachstahl.stac.scenes_in_window",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-b6aab69d0969a9f6": {
       "id": "fig-b6aab69d0969a9f6",
@@ -18210,8 +18218,8 @@
       "value": "2,",
       "file": "data/physical_checks.json",
       "field": "assets.bekaert-zwevegem.geocoded.matched",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-b7b7392dcf07e11e": {
       "id": "fig-b7b7392dcf07e11e",
@@ -18362,15 +18370,15 @@
       "value": "32",
       "file": "data/physical_checks.json",
       "field": "assets.heidelberg-wiesloch.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-bb63639b65f7ba51": {
       "id": "fig-bb63639b65f7ba51",
       "value": "971",
       "file": "data/assets.geo.json",
       "field": "assets[4].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-bbb4f97fd5de47bd": {
@@ -18394,8 +18402,8 @@
       "value": "52.1618",
       "file": "data/physical_checks.json",
       "field": "assets.salzgitter-flachstahl.lat",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-bc0a091c2747c223": {
       "id": "fig-bc0a091c2747c223",
@@ -18426,8 +18434,8 @@
       "value": "2026-11-26",
       "file": "data/physical_checks.json",
       "field": "assets.ponsse-vierema.stac.latest_scene.datetime",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-bd92766adcc62814": {
       "id": "fig-bd92766adcc62814",
@@ -18490,8 +18498,8 @@
       "value": "20261225",
       "file": "data/physical_checks.json",
       "field": "assets.danieli-buttrio.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-c046079c3aec6777": {
       "id": "fig-c046079c3aec6777",
@@ -18658,8 +18666,8 @@
       "value": "31",
       "file": "data/physical_checks.json",
       "field": "assets.bekaert-zwevegem.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-c67d3adcb9612d77": {
       "id": "fig-c67d3adcb9612d77",
@@ -18698,8 +18706,8 @@
       "value": "20261224",
       "file": "data/physical_checks.json",
       "field": "assets.youngpoong-seokpo.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-c77853b782933f4d": {
       "id": "fig-c77853b782933f4d",
@@ -18746,8 +18754,8 @@
       "value": "2026-09-26",
       "file": "data/physical_checks.json",
       "field": "assets.youngpoong-seokpo.stac.window_start",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-c914f84c88eecb14": {
       "id": "fig-c914f84c88eecb14",
@@ -18762,8 +18770,8 @@
       "value": "52",
       "file": "data/physical_checks.json",
       "field": "assets.taekwang-ulsan.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-c959cdb49bfa0682": {
       "id": "fig-c959cdb49bfa0682",
@@ -18850,8 +18858,8 @@
       "value": "98.3%",
       "file": "data/physical_checks.json",
       "field": "assets.dongkuk-dangjin.stac.latest_scene.cloud_cover",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-cb82a0958533d231": {
       "id": "fig-cb82a0958533d231",
@@ -18914,23 +18922,23 @@
       "value": "2026-11-06",
       "file": "data/physical_checks.json",
       "field": "assets.ponsse-vierema.stac.lowest_cloud_scene.datetime",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-ce0bc79ee3fb7987": {
       "id": "fig-ce0bc79ee3fb7987",
       "value": "0.0",
       "file": "data/physical_checks.json",
       "field": "assets.danieli-buttrio.stac.lowest_cloud_scene.cloud_cover",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-ce15b03f79bd95f4": {
       "id": "fig-ce15b03f79bd95f4",
       "value": "441907,",
       "file": "data/assets.geo.json",
       "field": "assets[16].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-ce7ef082a376cada": {
@@ -18938,8 +18946,8 @@
       "value": "2026-12-24",
       "file": "data/physical_checks.json",
       "field": "assets.youngpoong-seokpo.stac.latest_scene.datetime",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-ce835fb8dcec1fa9": {
       "id": "fig-ce835fb8dcec1fa9",
@@ -18970,8 +18978,8 @@
       "value": "0.5",
       "file": "data/physical_checks.json",
       "field": "assets.yamamura-harima.stac.lowest_cloud_scene.cloud_cover",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-cec75a281fb81822": {
       "id": "fig-cec75a281fb81822",
@@ -18994,16 +19002,16 @@
       "value": "35",
       "file": "data/physical_checks.json",
       "field": "assets.ponsse-vierema.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-cf8c87f248d39995": {
       "id": "fig-cf8c87f248d39995",
       "value": "53",
       "file": "data/physical_checks.json",
       "field": "assets.nippon-soda-takaoka.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-cf924bca119b9822": {
       "id": "fig-cf924bca119b9822",
@@ -19042,8 +19050,8 @@
       "value": "2026-10-04",
       "file": "data/physical_checks.json",
       "field": "assets.bekaert-zwevegem.stac.lowest_cloud_scene.datetime",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-d04054d3e0542da2": {
       "id": "fig-d04054d3e0542da2",
@@ -19082,8 +19090,8 @@
       "value": "2026-09-26",
       "file": "data/physical_checks.json",
       "field": "assets.taekwang-ulsan.stac.window_start",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-d16819cee84efa14": {
       "id": "fig-d16819cee84efa14",
@@ -19106,16 +19114,16 @@
       "value": "0",
       "file": "data/physical_checks.json",
       "field": "assets.dongkuk-dangjin.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-d1ea3e4a40e5e755": {
       "id": "fig-d1ea3e4a40e5e755",
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "assets.dongkuk-dangjin.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-d23d7fcc295308c2": {
       "id": "fig-d23d7fcc295308c2",
@@ -19130,8 +19138,8 @@
       "value": "0.0",
       "file": "data/physical_checks.json",
       "field": "assets.wackerneuson-reichertshofen.stac.lowest_cloud_scene.cloud_cover",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-d297651d1ad85070": {
       "id": "fig-d297651d1ad85070",
@@ -19146,8 +19154,8 @@
       "value": "98.8%",
       "file": "data/physical_checks.json",
       "field": "assets.youngpoong-seokpo.stac.latest_scene.cloud_cover",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-d2ca25d0f81928c9": {
       "id": "fig-d2ca25d0f81928c9",
@@ -19202,8 +19210,8 @@
       "value": "2026-12-25",
       "file": "data/physical_checks.json",
       "field": "assets.wackerneuson-reichertshofen.stac.window_end",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-d49625a62d323bf7": {
       "id": "fig-d49625a62d323bf7",
@@ -19226,8 +19234,8 @@
       "value": "20261015",
       "file": "data/physical_checks.json",
       "field": "assets.taekwang-ulsan.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-d5bdae8d3bf23492": {
       "id": "fig-d5bdae8d3bf23492",
@@ -19362,8 +19370,8 @@
       "value": "134.8679",
       "file": "data/physical_checks.json",
       "field": "assets.yamamura-harima.lon",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-d96fcd6b57ee13c7": {
       "id": "fig-d96fcd6b57ee13c7",
@@ -19378,8 +19386,8 @@
       "value": "2026-12-24",
       "file": "data/physical_checks.json",
       "field": "assets.taekwang-ulsan.stac.latest_scene.datetime",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-d98febd77f9f72ae": {
       "id": "fig-d98febd77f9f72ae",
@@ -19426,8 +19434,8 @@
       "value": "2026-12-25",
       "file": "data/physical_checks.json",
       "field": "assets.yamamura-harima.stac.window_end",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-da15e10e66d2b16e": {
       "id": "fig-da15e10e66d2b16e",
@@ -19442,7 +19450,7 @@
       "value": "675",
       "file": "data/assets.geo.json",
       "field": "assets[3].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-da346f7f743c7361": {
@@ -19466,8 +19474,8 @@
       "value": "5",
       "file": "data/physical_checks.json",
       "field": "assets.yamamura-harima.stac.scenes_under_30pct_cloud",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-da9455e32f44a81b": {
       "id": "fig-da9455e32f44a81b",
@@ -19506,7 +19514,7 @@
       "value": "505",
       "file": "data/assets.geo.json",
       "field": "assets[16].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-db96989099597245": {
@@ -19546,16 +19554,16 @@
       "value": "99.1%",
       "file": "data/physical_checks.json",
       "field": "assets.nippon-soda-takaoka.stac.latest_scene.cloud_cover",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-dd19991c0f6f66e4": {
       "id": "fig-dd19991c0f6f66e4",
       "value": "129.3440",
       "file": "data/physical_checks.json",
       "field": "assets.taekwang-ulsan.lon",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-dd27af3747ca37d1": {
       "id": "fig-dd27af3747ca37d1",
@@ -19602,8 +19610,8 @@
       "value": "2026-09-26",
       "file": "data/physical_checks.json",
       "field": "assets.dongkuk-dangjin.stac.window_start",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-dfd93edb624c54b5": {
       "id": "fig-dfd93edb624c54b5",
@@ -19618,7 +19626,7 @@
       "value": "102,000",
       "file": "data/assets.geo.json",
       "field": "assets[11].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-e099e7ac23469a48": {
@@ -19642,8 +19650,8 @@
       "value": "2026-12-25",
       "file": "data/physical_checks.json",
       "field": "assets.taekwang-ulsan.stac.window_end",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-e0c37398ecb78200": {
       "id": "fig-e0c37398ecb78200",
@@ -19666,7 +19674,7 @@
       "value": "38239",
       "file": "data/assets.geo.json",
       "field": "assets[8].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-e189a91cadd3f437": {
@@ -19706,7 +19714,7 @@
       "value": "3,00,000",
       "file": "data/assets.geo.json",
       "field": "assets[15].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-e27852e2fc7c5737": {
@@ -19746,7 +19754,7 @@
       "value": "8550",
       "file": "data/assets.geo.json",
       "field": "assets[9].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-e357800cf499add9": {
@@ -19866,8 +19874,8 @@
       "value": "32",
       "file": "data/physical_checks.json",
       "field": "assets.salzgitter-flachstahl.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-e6313885ab29ae2e": {
       "id": "fig-e6313885ab29ae2e",
@@ -19898,8 +19906,8 @@
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "method",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-e76d896847931317": {
       "id": "fig-e76d896847931317",
@@ -20002,8 +20010,8 @@
       "value": "8",
       "file": "data/physical_checks.json",
       "field": "assets.nippon-soda-takaoka.stac.scenes_under_30pct_cloud",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-e96b8aaef7976e76": {
       "id": "fig-e96b8aaef7976e76",
@@ -20018,15 +20026,15 @@
       "value": "13",
       "file": "data/physical_checks.json",
       "field": "assets.heidelberg-wiesloch.stac.scenes_under_30pct_cloud",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-e9a849f78cfbe906": {
       "id": "fig-e9a849f78cfbe906",
       "value": "137.0169",
       "file": "data/assets.geo.json",
       "field": "assets[2].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-e9a9910efaee3641": {
@@ -20162,8 +20170,8 @@
       "value": "13.3386",
       "file": "data/physical_checks.json",
       "field": "assets.danieli-buttrio.lon",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-eca136a06b97f194": {
       "id": "fig-eca136a06b97f194",
@@ -20178,7 +20186,7 @@
       "value": "140.8738402",
       "file": "data/assets.geo.json",
       "field": "assets[4].source_note",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-ed3a290bd2758ba4": {
@@ -20266,8 +20274,8 @@
       "value": "2026-09-26",
       "file": "data/physical_checks.json",
       "field": "assets.ponsse-vierema.stac.window_start",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-ef3918da8d1250de": {
       "id": "fig-ef3918da8d1250de",
@@ -20282,24 +20290,24 @@
       "value": "49",
       "file": "data/physical_checks.json",
       "field": "assets.youngpoong-seokpo.stac.scenes_under_30pct_cloud",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-efec0e66a6fee3af": {
       "id": "fig-efec0e66a6fee3af",
       "value": "0",
       "file": "data/physical_checks.json",
       "field": "assets.toho-onahama.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-efec1066a6fee715": {
       "id": "fig-efec1066a6fee715",
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "assets.toho-onahama.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-efeec39d642afba2": {
       "id": "fig-efeec39d642afba2",
@@ -20330,8 +20338,8 @@
       "value": "53",
       "file": "data/physical_checks.json",
       "field": "assets.nippon-soda-takaoka.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-f102f884a2486045": {
       "id": "fig-f102f884a2486045",
@@ -20362,8 +20370,8 @@
       "value": "35",
       "file": "data/physical_checks.json",
       "field": "assets.ponsse-vierema.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-f220b3bdb9119194": {
       "id": "fig-f220b3bdb9119194",
@@ -20378,16 +20386,16 @@
       "value": "2026-09-26",
       "file": "data/physical_checks.json",
       "field": "assets.bekaert-zwevegem.stac.window_start",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-f23eb2a85ebfe597": {
       "id": "fig-f23eb2a85ebfe597",
       "value": "2026-12-25",
       "file": "data/physical_checks.json",
       "field": "assets.ponsse-vierema.stac.window_end",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-f2b42419f6753a87": {
       "id": "fig-f2b42419f6753a87",
@@ -20434,16 +20442,16 @@
       "value": "23",
       "file": "data/physical_checks.json",
       "field": "assets.yamamura-harima.stac.scenes_in_window",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-f348f15c71649009": {
       "id": "fig-f348f15c71649009",
       "value": "2026-09-26",
       "file": "data/physical_checks.json",
       "field": "assets.salzgitter-flachstahl.stac.window_start",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-f3650c2215a6def3": {
       "id": "fig-f3650c2215a6def3",
@@ -20642,8 +20650,8 @@
       "value": "20261224",
       "file": "data/physical_checks.json",
       "field": "assets.taekwang-ulsan.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-f90ddbb7d5458f9e": {
       "id": "fig-f90ddbb7d5458f9e",
@@ -20674,16 +20682,16 @@
       "value": "0",
       "file": "data/physical_checks.json",
       "field": "assets.salzgitter-flachstahl.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-f9635618622268d1": {
       "id": "fig-f9635618622268d1",
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "assets.salzgitter-flachstahl.stac.lowest_cloud_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-f97d0a71ec27db5d": {
       "id": "fig-f97d0a71ec27db5d",
@@ -20714,8 +20722,8 @@
       "value": "50",
       "file": "data/physical_checks.json",
       "field": "assets.heidelberg-wiesloch.stac.scenes_in_window",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-f9b238c8a86ac5b1": {
       "id": "fig-f9b238c8a86ac5b1",
@@ -20786,7 +20794,7 @@
       "value": "25",
       "file": "data/assets.geo.json",
       "field": "assets[7].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-fc1d63c573a39938": {
@@ -20866,7 +20874,7 @@
       "value": "16",
       "file": "data/assets.geo.json",
       "field": "assets[5].location",
-      "sha256": "871d4356328dc2db9e2ee9bc2e17fb07e636e1d47ed5c0826ce8dbf692891bc7",
+      "sha256": "27a2b875da260034e726803edc2bcba8daf041ca0bdf5ce4531cd667b1377266",
       "fetched": "2026-12-24"
     },
     "fig-fe033066561f5180": {
@@ -20890,24 +20898,24 @@
       "value": "0",
       "file": "data/physical_checks.json",
       "field": "assets.heidelberg-wiesloch.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-fed0ee7d27041f16": {
       "id": "fig-fed0ee7d27041f16",
       "value": "2",
       "file": "data/physical_checks.json",
       "field": "assets.heidelberg-wiesloch.stac.latest_scene.id",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-fefea7bd9722fbba": {
       "id": "fig-fefea7bd9722fbba",
       "value": "0.1",
       "file": "data/physical_checks.json",
       "field": "assets.ponsse-vierema.stac.lowest_cloud_scene.cloud_cover",
-      "sha256": "8b3668d785c553999387b78620c8d2ad25ebbae69f7e161d05b354a282604352",
-      "fetched": "2026-12-25T19:51:43Z"
+      "sha256": "8545bbbe2d8bda49967ee96570bf6384fdbcfed357ac3e75a01b2849f5e61b8e",
+      "fetched": "2026-12-25T20:30:32Z"
     },
     "fig-ff1e9c0064052c5b": {
       "id": "fig-ff1e9c0064052c5b",

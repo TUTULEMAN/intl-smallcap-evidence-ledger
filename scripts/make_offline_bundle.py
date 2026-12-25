@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Build a single-file offline copy of Smallcap Codex.
 
-Writes dist/smallcap-codex-offline.html with styles.css, app.js and every data/*.json
-file inlined (including provenance.json and provenance_build.json). Opened
+Writes dist/smallcap-codex-offline.html with styles.css, app.js and all seven site
+data files inlined (including provenance.json and provenance_build.json;
+data/link_allowlist.json is check configuration and is not bundled). Opened
 through file://, the page makes zero network requests.
 The generated file stays out of git (dist/ is ignored).
 

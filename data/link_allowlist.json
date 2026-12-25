@@ -1,0 +1,97 @@
+{
+  "note": "URL-level link check allowlist. Every listed URL must be hand-checked and dated. A URL that fails and is not listed here fails the link check. A listed URL with no date fails. A count that differs from the list fails.",
+  "bot_blocked": {
+    "expected_count": 6,
+    "links": [
+      {
+        "label": "E31 danieli",
+        "url": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-10/20261028_191096.pdf",
+        "host": "www.emarketstorage.it",
+        "reason": "emarketstorage returns 403 to command-line clients; the PDF is linked from the Borsa Italiana notice and was opened in a browser during research.",
+        "last_hand_checked": "2026-12-24"
+      },
+      {
+        "label": "E32 danieli",
+        "url": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-10/20261007_190283.pdf",
+        "host": "www.emarketstorage.it",
+        "reason": "emarketstorage returns 403 to command-line clients; the governance report is linked from the Borsa Italiana notice and was opened in a browser during research.",
+        "last_hand_checked": "2026-12-24"
+      },
+      {
+        "label": "nihon-yamamura-glass free_float",
+        "url": "https://www.ft.com/quote/equity/5210:TYO",
+        "host": "www.ft.com",
+        "reason": "FT quote page returns 403 to command-line clients; opened in a browser during research.",
+        "last_hand_checked": "2026-12-24"
+      },
+      {
+        "label": "toho-zinc market_cap",
+        "url": "https://web.fisco.jp/platform/companies/0570700",
+        "host": "web.fisco.jp",
+        "reason": "Fisco quote page returns 403 to command-line clients; opened in a browser during research.",
+        "last_hand_checked": "2026-12-24"
+      },
+      {
+        "label": "dongkuk-steel free_float",
+        "url": "https://www.marketscreener.com/quote/stock/DONGKUK-STEEL-MILL-CO-LTD-6496689/",
+        "host": "www.marketscreener.com",
+        "reason": "MarketScreener quote page returns 403 to command-line clients; opened in a browser during research.",
+        "last_hand_checked": "2026-12-24"
+      },
+      {
+        "label": "danieli free_float",
+        "url": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-10/20261007_190283.pdf",
+        "host": "www.emarketstorage.it",
+        "reason": "Same emarketstorage governance report as E32; returns 403 to command-line clients and was opened in a browser during research.",
+        "last_hand_checked": "2026-12-24"
+      }
+    ]
+  },
+  "tolerated_failures": {
+    "expected_count": 6,
+    "links": [
+      {
+        "label": "E13 young-poong",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251218800677",
+        "host": "dart.fss.or.kr",
+        "reason": "DART filing viewer blocks automated clients (403 or timeout); opened in a browser during research.",
+        "last_hand_checked": "2026-12-24"
+      },
+      {
+        "label": "E14 young-poong",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260325801490",
+        "host": "dart.fss.or.kr",
+        "reason": "DART filing viewer blocks automated clients (403 or timeout); opened in a browser during research.",
+        "last_hand_checked": "2026-12-24"
+      },
+      {
+        "label": "E15 taekwang-industrial",
+        "url": "https://kind.krx.co.kr/external/2025/10/31/000835/20251031001727/11326.htm",
+        "host": "kind.krx.co.kr",
+        "reason": "KRX KIND filing viewer blocks automated clients (403 or timeout); opened in a browser during research.",
+        "last_hand_checked": "2026-12-24"
+      },
+      {
+        "label": "E16 dongkuk-steel",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260409001881",
+        "host": "dart.fss.or.kr",
+        "reason": "DART filing viewer blocks automated clients (403 or timeout); opened in a browser during research.",
+        "last_hand_checked": "2026-12-24"
+      },
+      {
+        "label": "E17 dongkuk-steel",
+        "url": "https://kind.krx.co.kr/external/2026/03/13/000713/20260313002050/11011.htm",
+        "host": "kind.krx.co.kr",
+        "reason": "KRX KIND filing viewer blocks automated clients (403 or timeout); opened in a browser during research.",
+        "last_hand_checked": "2026-12-24"
+      },
+      {
+        "label": "youngpoong-seokpo asset",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000753",
+        "host": "dart.fss.or.kr",
+        "reason": "DART filing viewer blocks automated clients (403 or timeout); opened in a browser during research.",
+        "last_hand_checked": "2026-12-24"
+      }
+    ]
+  }
+}

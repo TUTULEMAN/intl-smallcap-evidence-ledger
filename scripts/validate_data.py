@@ -35,6 +35,7 @@ PHONE_JPKR = re.compile(
     r")(?!\d)"
 )
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+PLANT_STATE_RE = re.compile(r"\b(stopped|idle|running|closed|damaged|expanded)\b", re.I)
 SOURCE_COUNT_RE = re.compile(
     r"\b(one|two|three|four|five|six|seven|eight|nine|ten|both|[1-9]|10)\s+"
     r"(?:(?:cited|linked|separate|company|primary|annual|press|stock\s+exchange)\s+)*"
@@ -107,6 +108,10 @@ def load(name):
     return json.loads((ROOT / "data" / name).read_text(encoding="utf-8"))
 
 
+def plant_state_claims(text):
+    return [m.group(1).lower() for m in PLANT_STATE_RE.finditer(str(text or ""))]
+
+
 def main():
     site = load("site.json")
     comp = load("companies.json")["companies"]
@@ -148,6 +153,21 @@ def main():
             ok(f"{n} companies from {region}")
 
     aids = set()
+    state_claims_checked = 0
+
+    def check_plant_state(label, text, ch):
+        nonlocal state_claims_checked
+        claims = plant_state_claims(text)
+        if not claims:
+            return
+        state_claims_checked += 1
+        backed = int(checks.get("physical_changes_claimed") or 0) > 0 and ch.get("status") == "checked"
+        if not backed:
+            err(
+                f"{label}: physical state claim {claims} is not backed by a physical check "
+                f"(physical_changes_claimed={checks.get('physical_changes_claimed')}, status={ch.get('status')})"
+            )
+
     for a in assets:
         for f in ["id", "company_id", "name", "location", "asset_type", "source", "source_note"]:
             if f not in a:
@@ -157,6 +177,9 @@ def main():
         if a["id"] in aids:
             err(f"duplicate asset id {a['id']}")
         aids.add(a["id"])
+        ach = (checks.get("assets") or {}).get(a["id"]) or {}
+        for field in ("name", "location", "asset_type", "source_note"):
+            check_plant_state(f"asset {a['id']} {field}", a.get(field), ach)
     for c in comp:
         for aid in c["assets"]:
             if aid not in aids:
@@ -180,7 +203,9 @@ def main():
         elif ch["status"] == "not_geocoded":
             if not ch.get("note"):
                 err(f"asset {aid} not checked but has no explanation note")
+        check_plant_state(f"asset {aid} physical check note", ch.get("note"), ch)
     ok(f"physical checks cover {len(aids)} registered assets (as_of {checks.get('as_of')})")
+    ok(f"plant state claims checked on asset notes and physical cards ({state_claims_checked} claim(s); all must be backed by a physical check)")
 
     ids = set()
     source_count_checks = 0

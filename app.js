@@ -346,6 +346,12 @@
   function viewLedger() {
     const L = STATE.ledger;
     const rows = ledgerRows();
+    const hasText = Boolean(L.text.trim());
+    const visibleField = hasText ? "" : (
+      L.decision === "All" && L.country === "All" ? "rows.visible.length" :
+      (L.decision !== "All" && L.country === "All" ? `rows.decisions.${L.decision}.length` : "")
+    );
+    const countStamp = visibleField ? ` data-pf="data/evidence.json" data-pd="${esc(visibleField)}"` : "";
     const countries = Array.from(new Set(D.companies.map((c) => c.country))).sort();
     let h = `<h1>Evidence Ledger</h1>
     <p class="sub">Starter set of <span data-pf="data/evidence.json" data-pd="rows.length">${D.evidence.rows.length}</span> cited rows across <span data-pf="data/companies.json" data-pd="companies.length">${D.companies.length}</span> international small-cap companies.
@@ -357,7 +363,7 @@
       <label>Decision <select id="f-dec"><option value="All">All decisions</option>${DECISIONS.map((d) => `<option ${L.decision === d.key ? "selected" : ""}>${d.key}</option>`).join("")}</select></label>
       <label>Country <select id="f-country"><option value="All">All countries</option>${countries.map((c) => `<option ${L.country === c ? "selected" : ""}>${esc(c)}</option>`).join("")}</select></label>
       <label>Search <input id="f-text" type="search" placeholder="company, sector, event, text…" value="${esc(L.text)}"></label>
-      <span class="small">Showing <strong data-pf="data/evidence.json" data-pd="rows.visible.length">${rows.length}</strong> of <span data-pf="data/evidence.json" data-pd="rows.length">${D.evidence.rows.length}</span> rows. Click a column header to sort.</span>
+      <span class="small">Showing <strong${countStamp}>${rows.length}</strong> of <span data-pf="data/evidence.json" data-pd="rows.length">${D.evidence.rows.length}</span> rows. Click a column header to sort.</span>
     </div>`;
 
     h += `<div class="table-wrap"><table><thead><tr>
@@ -569,10 +575,10 @@
       const geoNote = ch.geocoded ? `Point source: ${pointHtml} (town or street centroid, not the plant polygon): ${matchedHtml}.` : `Point source: ${pointHtml} (not the plant polygon for every asset).`;
       obs = `<div class="obs">
         <div><span class="k">STATUS:</span> free Sentinel-2 L2A scenes exist over the registered point</div>
-        <div><span class="k">SCENES IN 90-DAY WINDOW:</span> ${s.count_capped === true ? "at least " : ""}<span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.scenes_in_window"))}">${s.scenes_in_window}</span> (${s.count_capped === true ? "at least " : ""}<span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.scenes_under_30pct_cloud"))}">${s.scenes_under_30pct_cloud}</span> with cloud cover under 30%)</div>
+        <div><span class="k">SCENES IN 90-DAY WINDOW:</span> ${s.count_capped === true ? "at least " : ""}<span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.scenes_in_window"))}">${s.scenes_in_window}</span> (${s.count_capped === true ? "at least " : ""}<span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.scenes_under_30pct_cloud"))}">${s.scenes_under_30pct_cloud}</span> with cloud cover under <span data-pf="data/physical_checks.json" data-pd="constants.cloud_cover_threshold_pct">${esc(D.checks.constants.cloud_cover_threshold_pct)}</span>%)</div>
         <div><span class="k">WINDOW:</span> <span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.window_start"))}">${esc(s.window_start)}</span> to <span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.window_end"))}">${esc(s.window_end)}</span></div>
         <div><span class="k">LATEST SCENE:</span> <span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.latest_scene.datetime"))}">${esc((latest.datetime || "").slice(0, 10))}</span> · cloud <span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.latest_scene.cloud_cover"))}">${latest.cloud_cover != null ? latest.cloud_cover.toFixed(1) + "%" : "n/a"}</span> · <span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.latest_scene.id"))}">${esc(latest.id || "")}</span></div>
-        ${low ? `<div><span class="k">CLEAREST SCENE:</span> <span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.lowest_cloud_scene.datetime"))}">${esc((low.datetime || "").slice(0, 10))}</span> · cloud <span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.lowest_cloud_scene.cloud_cover"))}">${low.cloud_cover.toFixed(1)}%</span> · <span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.lowest_cloud_scene.id"))}">${esc(low.id)}</span></div>` : `<div><span class="k">CLEAREST SCENE:</span> none under 30% cloud in window</div>`}
+        ${low ? `<div><span class="k">CLEAREST SCENE:</span> <span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.lowest_cloud_scene.datetime"))}">${esc((low.datetime || "").slice(0, 10))}</span> · cloud <span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.lowest_cloud_scene.cloud_cover"))}">${low.cloud_cover.toFixed(1)}%</span> · <span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.lowest_cloud_scene.id"))}">${esc(low.id)}</span></div>` : `<div><span class="k">CLEAREST SCENE:</span> none under <span data-pf="data/physical_checks.json" data-pd="constants.cloud_cover_threshold_pct">${esc(D.checks.constants.cloud_cover_threshold_pct)}</span>% cloud in window</div>`}
         <div><span class="k">POINT:</span> ${coords}</div>
         <div><span class="k">CHECK AS-OF:</span> <span data-pf="data/physical_checks.json" data-pd="as_of">${esc(D.checks.as_of)}</span></div>
       </div>
@@ -598,7 +604,7 @@
     <div class="panel">
       <div class="note"><strong>Method (as of <span data-pf="data/physical_checks.json" data-pd="as_of">${esc(D.checks.as_of)}</span>):</strong> <span data-pf="data/physical_checks.json" data-pd="method">${esc(D.checks.method)}</span></div>
       <div class="note" style="margin-top:6px"><strong>Result:</strong> <span data-pf="data/physical_checks.json" data-pd="assets.checked_count">${checked}</span> of <span data-pf="data/assets.geo.json" data-pd="assets.length">${D.assets.assets.length}</span> registered assets have free Sentinel-2 scenes within about 650 m of the recorded point in the last 90 days; the rest are marked <em>asset registered, no free image check yet</em>. The point is not the plant polygon for every asset; each card names the point source and shows the matched place name where OpenStreetMap Nominatim was used.</div>
-      <div class="note warn" style="margin-top:6px"><strong>What this is not:</strong> no footprint, yard, stockpile, ship or construction measurement was run. No claim is made that a plant is busy, idle, expanding or damaged. Free optical scenes are cloud dependent; the Sentinel-2 revisit is nominal at about 5 days, and cloud cover and high-latitude winter light can leave gaps. Commercial imagery (Planet, SkySat, SAR) was not bought or used.</div>
+      <div class="note warn" style="margin-top:6px"><strong>What this is not:</strong> no footprint, yard, stockpile, ship or construction measurement was run. No claim is made that a plant is busy, idle, expanding or damaged. Free optical scenes are cloud dependent; the Sentinel-2 revisit is nominal at about <span data-pf="data/physical_checks.json" data-pd="constants.nominal_revisit_days">${esc(D.checks.constants.nominal_revisit_days)}</span> days, and cloud cover and high-latitude winter light can leave gaps. Commercial imagery (Planet, SkySat, SAR) was not bought or used.</div>
     </div>
     <h2>Registered assets <span class="count"><span data-pf="data/assets.geo.json" data-pd="assets.length">${D.assets.assets.length}</span> assets · <span data-pf="data/companies.json" data-pd="companies.length">${D.companies.length}</span> companies</span></h2>
     <div class="asset-grid">${D.assets.assets.map((a) => assetCard(a)).join("")}</div>`;

@@ -141,10 +141,11 @@ def main():
     failures, counts = cp.validate(final, runner_data)
     if failures:
         order = [
-            "missing figures", "empty figures",
+            "missing figures", "empty figures", "precision declaration",
             "missing stamp", "wrong hash", "missing field", "container field", "not scalar",
-            "value mismatch", "derived mismatch", "bad derived", "wrong id",
-            "missing provenance record", "stamp mismatch",
+            "string binding", "value mismatch", "derived spec", "derived formula",
+            "derived mismatch", "bad derived", "wrong id", "missing provenance record",
+            "stamp mismatch", "filtered ledger",
         ]
         rows = [(c, line) for c in order for fcls, line in failures if fcls == c]
         rows += [(fcls, line) for fcls, line in failures if fcls not in order]
