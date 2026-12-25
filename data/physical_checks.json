@@ -1,6 +1,7 @@
 {
-  "as_of": "2026-12-25T13:38:24Z",
-  "method": "Geocode the published address (Nominatim) where coordinates are not already verified, then query Earth Search STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last 90 days. Records availability only. No change detection was run and no physical change is claimed.",
+  "as_of": "2026-12-25T15:22:36Z",
+  "physical_changes_claimed": 0,
+  "method": "Use recorded coordinates where present (from an official site map, public map place data, Global Energy Monitor wiki or GLEIF, named per asset); otherwise geocode the published address once with OpenStreetMap Nominatim (ODbL). Then query Earth Search STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last 90 days; follow STAC next links so counts are complete. Records availability only. No change detection was run and no physical change is claimed.",
   "assets": {
     "nittetsu-torigatayama": {
       "status": "not_geocoded",
@@ -14,6 +15,7 @@
       "status": "checked",
       "lat": 36.7659,
       "lon": 137.0169,
+      "point_source": "Official Nippon Soda domestic sites page map link (approximate coordinates)",
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
@@ -21,6 +23,8 @@
         "window_end": "2026-12-25",
         "scenes_in_window": 24,
         "scenes_under_30pct_cloud": 8,
+        "count_capped": false,
+        "pages_fetched": 1,
         "latest_scene": {
           "id": "S2B_53SPA_20261225_0_L2A",
           "datetime": "2026-12-25T01:47:14.466000Z",
@@ -45,6 +49,7 @@
       },
       "lat": 34.7152522,
       "lon": 134.8678549,
+      "point_source": "OpenStreetMap Nominatim (ODbL)",
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
@@ -52,6 +57,8 @@
         "window_end": "2026-12-25",
         "scenes_in_window": 23,
         "scenes_under_30pct_cloud": 5,
+        "count_capped": false,
+        "pages_fetched": 1,
         "latest_scene": {
           "id": "S2C_53SMU_20261223_0_L2A",
           "datetime": "2026-12-23T01:57:45.330000Z",
@@ -70,6 +77,7 @@
       "status": "checked",
       "lat": 36.9483958,
       "lon": 140.8738402,
+      "point_source": "Official Toho Zinc Onahama plant page map point",
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
@@ -77,6 +85,8 @@
         "window_end": "2026-12-25",
         "scenes_in_window": 45,
         "scenes_under_30pct_cloud": 19,
+        "count_capped": false,
+        "pages_fetched": 1,
         "latest_scene": {
           "id": "S2C_54SVF_20261224_0_L2A",
           "datetime": "2026-12-24T01:27:08.333000Z",
@@ -95,6 +105,7 @@
       "status": "checked",
       "lat": 37.0432031,
       "lon": 129.0580563,
+      "point_source": "Public map place data",
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
@@ -102,6 +113,8 @@
         "window_end": "2026-12-25",
         "scenes_in_window": 88,
         "scenes_under_30pct_cloud": 49,
+        "count_capped": false,
+        "pages_fetched": 1,
         "latest_scene": {
           "id": "S2B_52SDF_20261224_0_L2A",
           "datetime": "2026-12-24T02:17:28.817000Z",
@@ -126,6 +139,7 @@
       },
       "lat": 35.5182595,
       "lon": 129.342359,
+      "point_source": "OpenStreetMap Nominatim (ODbL)",
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
@@ -133,6 +147,8 @@
         "window_end": "2026-12-25",
         "scenes_in_window": 22,
         "scenes_under_30pct_cloud": 14,
+        "count_capped": false,
+        "pages_fetched": 1,
         "latest_scene": {
           "id": "S2B_52SEE_20261224_0_L2A",
           "datetime": "2026-12-24T02:17:39.812000Z",
@@ -157,6 +173,7 @@
       },
       "lat": 36.91614,
       "lon": 126.73652,
+      "point_source": "OpenStreetMap Nominatim (ODbL)",
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
@@ -164,6 +181,8 @@
         "window_end": "2026-12-25",
         "scenes_in_window": 22,
         "scenes_under_30pct_cloud": 7,
+        "count_capped": false,
+        "pages_fetched": 1,
         "latest_scene": {
           "id": "S2C_52SBF_20261222_0_L2A",
           "datetime": "2026-12-22T02:27:28.657000Z",
@@ -182,6 +201,7 @@
       "status": "checked",
       "lat": 52.161794,
       "lon": 10.409371,
+      "point_source": "Global Energy Monitor wiki",
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
@@ -189,6 +209,8 @@
         "window_end": "2026-12-25",
         "scenes_in_window": 53,
         "scenes_under_30pct_cloud": 9,
+        "count_capped": false,
+        "pages_fetched": 1,
         "latest_scene": {
           "id": "S2B_32UNC_20261224_0_L2A",
           "datetime": "2026-12-24T10:36:32.011000Z",
@@ -213,18 +235,21 @@
       },
       "lat": 50.8149082,
       "lon": 3.3396114,
+      "point_source": "OpenStreetMap Nominatim (ODbL)",
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
         "window_start": "2026-09-26",
         "window_end": "2026-12-25",
-        "scenes_in_window": 52,
+        "scenes_in_window": 53,
         "scenes_under_30pct_cloud": 9,
+        "count_capped": false,
+        "pages_fetched": 1,
         "latest_scene": {
-          "id": "S2B_31UES_20261223_0_L2A",
-          "datetime": "2026-12-23T11:06:53.749000Z",
-          "cloud_cover": 94.369662,
-          "platform": "sentinel-2b"
+          "id": "S2C_31UES_20261225_0_L2A",
+          "datetime": "2026-12-25T10:56:56.832000Z",
+          "cloud_cover": 99.530578,
+          "platform": "sentinel-2c"
         },
         "lowest_cloud_scene": {
           "id": "S2B_31UES_20261004_0_L2A",
@@ -244,6 +269,7 @@
       },
       "lat": 49.2920226,
       "lon": 8.6602803,
+      "point_source": "OpenStreetMap Nominatim (ODbL)",
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
@@ -251,6 +277,8 @@
         "window_end": "2026-12-25",
         "scenes_in_window": 50,
         "scenes_under_30pct_cloud": 13,
+        "count_capped": false,
+        "pages_fetched": 1,
         "latest_scene": {
           "id": "S2B_32UMV_20261224_0_L2A",
           "datetime": "2026-12-24T10:37:19.215000Z",
@@ -275,13 +303,16 @@
       },
       "lat": 48.6518202,
       "lon": 11.4779145,
+      "point_source": "OpenStreetMap Nominatim (ODbL)",
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
         "window_start": "2026-09-26",
         "window_end": "2026-12-25",
-        "scenes_in_window": 100,
-        "scenes_under_30pct_cloud": 22,
+        "scenes_in_window": 107,
+        "scenes_under_30pct_cloud": 29,
+        "count_capped": false,
+        "pages_fetched": 2,
         "latest_scene": {
           "id": "S2C_32UPU_20261223_0_L2A",
           "datetime": "2026-12-23T10:17:31.039000Z",
@@ -289,10 +320,10 @@
           "platform": "sentinel-2c"
         },
         "lowest_cloud_scene": {
-          "id": "S2A_32UPU_20261006_0_L2A",
-          "datetime": "2026-10-06T10:17:42.903000Z",
-          "cloud_cover": 0.005307,
-          "platform": "sentinel-2a"
+          "id": "S2B_32UPV_20260929_0_L2A",
+          "datetime": "2026-09-29T10:17:14.817000Z",
+          "cloud_cover": 0.003393,
+          "platform": "sentinel-2b"
         }
       }
     },
@@ -300,6 +331,7 @@
       "status": "checked",
       "lat": 63.7483,
       "lon": 27.0085,
+      "point_source": "GLEIF geocode",
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
@@ -307,6 +339,8 @@
         "window_end": "2026-12-25",
         "scenes_in_window": 100,
         "scenes_under_30pct_cloud": 12,
+        "count_capped": false,
+        "pages_fetched": 1,
         "latest_scene": {
           "id": "S2A_35VML_20261126_0_L2A",
           "datetime": "2026-11-26T09:42:58.376000Z",
@@ -335,24 +369,27 @@
       },
       "lat": 46.0046039,
       "lon": 13.338555,
+      "point_source": "OpenStreetMap Nominatim (ODbL)",
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
         "window_start": "2026-09-26",
         "window_end": "2026-12-25",
-        "scenes_in_window": 100,
-        "scenes_under_30pct_cloud": 37,
+        "scenes_in_window": 110,
+        "scenes_under_30pct_cloud": 44,
+        "count_capped": false,
+        "pages_fetched": 2,
         "latest_scene": {
-          "id": "S2C_33TUL_20261223_0_L2A",
-          "datetime": "2026-12-23T10:18:07.702000Z",
-          "cloud_cover": 55.100209,
-          "platform": "sentinel-2c"
+          "id": "S2B_33TUL_20261225_0_L2A",
+          "datetime": "2026-12-25T10:08:12.547000Z",
+          "cloud_cover": 97.655833,
+          "platform": "sentinel-2b"
         },
         "lowest_cloud_scene": {
-          "id": "S2C_33TUL_20261031_0_L2A",
-          "datetime": "2026-10-31T10:08:07.614000Z",
-          "cloud_cover": 0.00586,
-          "platform": "sentinel-2c"
+          "id": "S2B_33TUM_20260926_0_L2A",
+          "datetime": "2026-09-26T10:07:55.771000Z",
+          "cloud_cover": 0.002798,
+          "platform": "sentinel-2b"
         }
       }
     }
