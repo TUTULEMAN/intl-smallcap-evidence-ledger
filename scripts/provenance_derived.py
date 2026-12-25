@@ -7,6 +7,7 @@ data/provenance.json under "derived", and recomputed from the committed data
 when provenance is checked. Each declaration has a plain-word formula for the
 click note and a small machine-readable spec for the check.
 """
+import re
 from datetime import date
 
 EVID = "data/evidence.json"
@@ -38,6 +39,134 @@ def resolve_path(doc, path):
         else:
             raise ValueError(f"path {path!r} is not present in the data file")
     return cur
+
+
+def slug(value):
+    s = str(value or "").lower().replace("&", " and ")
+    s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+    return s
+
+
+def id_code(ids):
+    vals = sorted(str(x).lower() for x in (ids or []))
+    return "-".join(vals) if vals else "none"
+
+
+def filter_field_path(decision, country, text, visible_ids):
+    """Field path for a ledger filter state. Text state code is its visible row ids."""
+    decision = decision or "All"
+    country = country or "All"
+    has_text = bool(str(text or "").strip())
+    if decision == "All" and country == "All" and not has_text:
+        return "rows.visible.length"
+    if decision != "All" and country == "All" and not has_text:
+        return f"rows.decisions.{decision}.length"
+    parts = ["rows", "filters"]
+    if decision != "All":
+        parts += ["decision", decision]
+    if country != "All":
+        parts += ["country", slug(country)]
+    if has_text:
+        parts += ["text", id_code(visible_ids)]
+    parts.append("length")
+    return ".".join(parts)
+
+
+def filter_state_formula(decision, country, text_ids):
+    parts = []
+    if decision not in (None, "All"):
+        parts.append(f'decision is "{decision}"')
+    if country not in (None, "All"):
+        parts.append(f'country is "{country}"')
+    if text_ids is not None:
+        if text_ids:
+            parts.append("text filter matched row ids " + " ".join(text_ids))
+        else:
+            parts.append("text filter matched no rows")
+    if not parts:
+        return "count of evidence rows"
+    return "count of evidence rows where " + " and ".join(parts)
+
+
+def _company_maps(docs):
+    companies = docs[COMP]["companies"]
+    return {c["id"]: c for c in companies}, {c["id"]: c.get("country") for c in companies}
+
+
+def ledger_rows(docs, decision="All", country="All", text=""):
+    """Rows selected by the app's ledger filters (decision, country, text)."""
+    rows = docs[EVID]["rows"]
+    by_id, _country_of = _company_maps(docs)
+    q = str(text or "").strip().lower()
+    out = []
+    for r in rows:
+        if decision not in (None, "All") and decision not in (r.get("decisions") or []):
+            continue
+        c = by_id.get(r.get("company_id"), {})
+        if country not in (None, "All") and c.get("country") != country:
+            continue
+        if q:
+            hay = " ".join([
+                str(c.get("name") or ""), str(c.get("ticker") or ""), str(c.get("sector") or ""),
+                str(r.get("event_type") or ""), str(r.get("category") or ""),
+                str(r.get("summary_en") or ""), str(r.get("magnitude_text") or ""),
+            ]).lower()
+            if q not in hay:
+                continue
+        out.append(r)
+    return out
+
+
+def _text_match_masks(texts):
+    """Return all row bitmasks that a nonempty text query can match (plus 0).
+
+    A suffix automaton over the 35 searchable strings has O(total chars) states.
+    Every substring maps to a state whose row bitset is the set of rows that
+    contain that substring. This closes the text filter over every possible query.
+    """
+    nexts = []
+    link = []
+    length = []
+    bits = []
+
+    def new_state(l=0, lk=-1):
+        nexts.append({})
+        link.append(lk)
+        length.append(l)
+        bits.append(0)
+        return len(nexts) - 1
+
+    root = new_state()
+    last = root
+    seps = [chr(0xE000 + i) for i in range(len(texts))]
+    for ri, s in enumerate(texts):
+        sep = seps[ri]
+        for ch in s + sep:
+            cur = new_state(length[last] + 1, 0)
+            if ch != sep:
+                bits[cur] |= 1 << ri
+            p = last
+            while p != -1 and ch not in nexts[p]:
+                nexts[p][ch] = cur
+                p = link[p]
+            if p == -1:
+                link[cur] = root
+            else:
+                q = nexts[p][ch]
+                if length[p] + 1 == length[q]:
+                    link[cur] = q
+                else:
+                    clone = new_state(length[p] + 1, link[q])
+                    nexts[clone] = dict(nexts[q])
+                    while p != -1 and nexts[p].get(ch) == q:
+                        nexts[p][ch] = clone
+                        p = link[p]
+                    link[q] = link[cur] = clone
+            last = cur
+    for v in sorted(range(len(nexts)), key=lambda i: length[i], reverse=True):
+        if link[v] >= 0:
+            bits[link[v]] |= bits[v]
+    return set(bits) | {0}
 
 
 def _get_field(item, name):
@@ -103,6 +232,15 @@ def compute(spec, docs):
         if distinct:
             return len({_get_field(it, distinct) for it in items})
         return len(items)
+    if kind == "filter_state":
+        decision = spec.get("decision") or "All"
+        country = spec.get("country") or "All"
+        selected = ledger_rows(docs, decision, country, "")
+        text_ids = spec.get("text_ids")
+        if text_ids is not None:
+            allowed = set(text_ids)
+            selected = [r for r in selected if r.get("id") in allowed]
+        return len(selected)
     if kind == "rank_score":
         rows = resolve_path(doc, spec["path"])
         idx = spec.get("index")
@@ -178,6 +316,14 @@ def formula_inputs(spec):
             vf = via.get("file")
             if isinstance(vf, str) and vf:
                 req.append(vf.rsplit("/", 1)[-1].split(".")[0])
+    elif kind == "filter_state":
+        if spec.get("decision") not in (None, "All"):
+            req.extend(["decision", spec.get("decision")])
+        if spec.get("country") not in (None, "All"):
+            req.extend(["country", spec.get("country")])
+        if spec.get("text_ids") is not None:
+            req.append("text")
+            req.extend(spec.get("text_ids") or [])
     elif kind == "rank_score":
         as_of = spec.get("as_of")
         if isinstance(as_of, dict):
@@ -313,6 +459,51 @@ def build_derived(docs):
             {"kind": "count", "file": COMP, "path": "companies",
              "where": [{"field": "lifecycle", "op": "eq", "value": lifecycle}]},
             f'count of companies whose lifecycle is "{lifecycle}"')
+
+    # Ledger filter states: country-only, text, and combined filter paths.
+    # The text state code is the sorted visible row ids, so every query maps to
+    # a finite state that has its own derived record.
+    row_ids = [r["id"] for r in rows]
+    by_id, country_of = _company_maps(docs)
+    search_texts = []
+    for r in rows:
+        c = by_id.get(r.get("company_id"), {})
+        search_texts.append(" ".join([
+            str(c.get("name") or ""), str(c.get("ticker") or ""), str(c.get("sector") or ""),
+            str(r.get("event_type") or ""), str(r.get("category") or ""),
+            str(r.get("summary_en") or ""), str(r.get("magnitude_text") or ""),
+        ]).lower())
+    text_masks = _text_match_masks(search_texts)
+    decisions = [None] + DECISIONS
+    countries = [None] + sorted({c["country"] for c in companies})
+    for decision in decisions:
+        for country in countries:
+            base_mask = 0
+            for i, r in enumerate(rows):
+                if decision is not None and decision not in (r.get("decisions") or []):
+                    continue
+                if country is not None and country_of.get(r.get("company_id")) != country:
+                    continue
+                base_mask |= 1 << i
+            if decision is None and country is None:
+                pass
+            elif decision is not None and country is None:
+                pass
+            else:
+                base_ids = [row_ids[i] for i in range(len(rows)) if (base_mask >> i) & 1]
+                path = filter_field_path(decision or "All", country or "All", "", base_ids)
+                add(path, EVID,
+                    {"kind": "filter_state", "file": EVID, "path": "rows",
+                     "decision": decision, "country": country, "text_ids": None},
+                    filter_state_formula(decision, country, None))
+            visible_masks = {m & base_mask for m in text_masks}
+            for vm in sorted(visible_masks):
+                visible_ids = [row_ids[i] for i in range(len(rows)) if (vm >> i) & 1]
+                path = filter_field_path(decision or "All", country or "All", "x", visible_ids)
+                add(path, EVID,
+                    {"kind": "filter_state", "file": EVID, "path": "rows",
+                     "decision": decision, "country": country, "text_ids": visible_ids},
+                    filter_state_formula(decision, country, visible_ids))
 
     for i in range(len(rows)):
         add(f"rows[{i}].rank_score", EVID,

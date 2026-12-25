@@ -164,8 +164,8 @@ def main():
         backed = int(checks.get("physical_changes_claimed") or 0) > 0 and ch.get("status") == "checked"
         if not backed:
             err(
-                f"{label}: physical state claim {claims} is not backed by a physical check "
-                f"(physical_changes_claimed={checks.get('physical_changes_claimed')}, status={ch.get('status')})"
+                f"{label}: physical state claim expected=\"a physical check that backs state claims\" "
+                f"actual=\"claims {claims}, physical_changes_claimed={checks.get('physical_changes_claimed')}, status={ch.get('status')}\""
             )
 
     for a in assets:

@@ -1,20 +1,24 @@
 #!/usr/bin/env python3
 """Online link check for every cited source in the published data.
 
-For each URL in data/evidence.json (row source and extra sources), data/companies.json
-and data/assets.geo.json:
-  * fetch it with a browser-like user agent and require HTTP 200;
+For each unique cited URL in data/evidence.json (row source and extra sources),
+data/companies.json and data/assets.geo.json:
+  * fetch it once with a browser-like user agent and require HTTP 200;
   * a 403/429 response is treated as a blocked link only when the exact URL is
-    listed in data/link_allowlist.json under bot_blocked with host, reason and a
-    hand-checked date. Any other URL that fails is a failure, even on a listed host;
+    listed in data/link_allowlist.json under bot_blocked with host, records,
+    reason and a hand-checked date. Any other URL that fails is a failure, even
+    on a listed host;
   * check that the linked document matches the row: the document date must be within
     7 days of the row date (or the extra source date) where a date is readable from
     the URL file name, PDF metadata, or an HTML page;
   * for HTML pages, at least one significant word of the cited title must appear;
   * for URL file names, a date in the file name must match the row date.
 
-The allowlist carries expected counts for both groups. A listed link with no valid
-hand-checked date fails, and a count that differs from the list fails.
+The allowlist has one entry per exact URL. Each entry names every record that
+cites the URL in records. expected_count counts URLs, not citations. A listed
+URL with no valid hand-checked date fails, a duplicate URL entry fails, a
+records list that differs from the actual citing records fails, and a count that
+differs from the listed URLs fails.
 
 Run:  python3 scripts/check_links.py
 Exit code 0 = every non-allowlisted URL returned HTTP 200, no document mismatch,
@@ -52,57 +56,68 @@ def load_allowlist(path=None):
     if not isinstance(data, dict):
         return {}, ["allowlist root must be a JSON object"]
     today = datetime.date.today()
+    citations = url_citations()
+    seen_urls = {}
     for group in ("bot_blocked", "tolerated_failures"):
         block = data.get(group)
         if not isinstance(block, dict):
-            errors.append(f"{group}: missing object")
+            errors.append(f"{group}: expected=\"an object\" actual=\"missing\"")
             continue
         expected = block.get("expected_count")
         links = block.get("links")
         if not isinstance(expected, int) or isinstance(expected, bool) or expected < 0:
-            errors.append(f"{group}.expected_count: expected a non-negative integer, actual {expected!r}")
+            errors.append(f"{group}.expected_count: expected=\"a non-negative integer\" actual={expected!r}")
         if not isinstance(links, list):
-            errors.append(f"{group}.links: expected an array")
+            errors.append(f"{group}.links: expected=\"an array\" actual=\"missing or not an array\"")
             links = []
         if isinstance(expected, int) and not isinstance(expected, bool) and len(links) != expected:
-            errors.append(f"{group}: expected_count={expected} differs from listed links={len(links)}")
-        seen = set()
+            errors.append(f"{group}: expected=\"expected_count matches listed URLs (listed={len(links)})\" actual=\"expected_count={expected}\"")
         for i, entry in enumerate(links):
             where = f"{group}.links[{i}]"
             if not isinstance(entry, dict):
-                errors.append(f"{where}: expected an object")
+                errors.append(f"{where}: expected=\"an object\" actual={type(entry).__name__!r}")
                 continue
             url = entry.get("url")
             if not isinstance(url, str) or not url.startswith("https://"):
-                errors.append(f"{where}.url: expected an https URL, actual {url!r}")
+                errors.append(f"{where}.url: expected=\"an https URL\" actual={url!r}")
                 continue
+            if url in seen_urls:
+                errors.append(f"{where}.url: expected=\"one entry per exact URL\" actual=\"duplicate URL {url} (first listed at {seen_urls[url]})\"")
+            else:
+                seen_urls[url] = where
             host = entry.get("host")
             actual_host = urlparse(url).netloc
             if not isinstance(host, str) or not host:
-                errors.append(f"{where}.host: missing host")
+                errors.append(f"{where}.host: expected=\"host {actual_host!r} from URL\" actual=\"missing\"")
             elif host != actual_host:
-                errors.append(f"{where}.host: expected {actual_host!r} from URL, actual {host!r}")
+                errors.append(f"{where}.host: expected={actual_host!r} actual={host!r}")
             reason = entry.get("reason")
             if not isinstance(reason, str) or len(reason.strip()) < 8:
-                errors.append(f"{where}.reason: expected a reason, actual {reason!r}")
+                errors.append(f"{where}.reason: expected=\"a reason string of at least 8 chars\" actual={reason!r}")
+            records = entry.get("records")
+            actual_records = sorted(citations.get(url, []))
+            if not isinstance(records, list) or not records or not all(isinstance(x, str) and x for x in records):
+                errors.append(f"{where}.records: expected=\"a nonempty list of citing record names\" actual={records!r}")
+            else:
+                expected_records = sorted(set(records))
+                if len(expected_records) != len(records):
+                    errors.append(f"{where}.records: expected=\"one entry per citing record\" actual={records!r}")
+                if sorted(set(records)) != actual_records:
+                    errors.append(f"{where}.records: expected=\"{actual_records!r}\" actual=\"{sorted(set(records))!r}\"")
             checked = entry.get("last_hand_checked")
             if not isinstance(checked, str) or not DATE_RE.fullmatch(checked):
-                errors.append(f"{where}.last_hand_checked: listed link has no valid YYYY-MM-DD date, actual {checked!r}")
+                errors.append(f"{where}.last_hand_checked: expected=\"a valid YYYY-MM-DD date\" actual={checked!r}")
             else:
                 try:
                     d = datetime.date.fromisoformat(checked)
                     if d > today:
-                        errors.append(f"{where}.last_hand_checked: date {checked} is in the future")
+                        errors.append(f"{where}.last_hand_checked: expected=\"date not in the future\" actual={checked!r}")
                 except ValueError:
-                    errors.append(f"{where}.last_hand_checked: invalid date {checked!r}")
-            key = (group, url, str(entry.get("label") or ""))
-            if key in seen:
-                errors.append(f"{where}: duplicate entry {url} label={entry.get('label')!r}")
-            seen.add(key)
+                    errors.append(f"{where}.last_hand_checked: expected=\"a valid YYYY-MM-DD date\" actual={checked!r}")
     return data, errors
 
 
-def urls():
+def _all_citations():
     out = []
     ev = json.loads((ROOT / "data" / "evidence.json").read_text(encoding="utf-8"))
     for r in ev["rows"]:
@@ -120,9 +135,22 @@ def urls():
     assets = json.loads((ROOT / "data" / "assets.geo.json").read_text(encoding="utf-8"))
     for a in assets["assets"]:
         out.append({"label": a["id"] + " asset", "url": a["source"], "row": None})
+    return out
+
+
+def url_citations():
+    """Map each exact URL to every record name that cites it."""
+    out = {}
+    for item in _all_citations():
+        out.setdefault(item["url"], set()).add(item["label"])
+    return {u: sorted(v) for u, v in out.items()}
+
+
+def urls():
+    """Unique URL items to fetch; one item per exact URL, not per citation."""
     seen, uniq = set(), []
-    for item in out:
-        key = (item["url"], item.get("date"), item.get("title"))
+    for item in _all_citations():
+        key = item["url"]
         if key not in seen:
             seen.add(key)
             uniq.append(item)
@@ -265,17 +293,17 @@ def evaluate(items, fetched, allow):
     expected_blocked = (allow.get("bot_blocked") or {}).get("expected_count")
     if isinstance(expected_blocked, int) and len(blocked) != expected_blocked:
         allow_fails.append(
-            f"bot_blocked count mismatch: observed {len(blocked)} blocked link(s), allowlist expected {expected_blocked}"
+            f"bot_blocked count mismatch: expected=\"expected_count {expected_blocked} matching unique blocked URLs\" actual=\"observed {len(blocked)} unique blocked URL(s)\""
         )
     tolerated_list = (allow.get("tolerated_failures") or {}).get("links") or []
-    listed_tolerated = [e["url"] for e in tolerated_list if isinstance(e, dict) and e.get("url")]
+    listed_tolerated = sorted({e["url"] for e in tolerated_list if isinstance(e, dict) and e.get("url")})
     expected_tolerated = (allow.get("tolerated_failures") or {}).get("expected_count")
-    observed_tolerated = [u for _, u, _ in fails]
+    observed_tolerated = sorted({u for _, u, _ in fails})
     if isinstance(expected_tolerated, int) and len(observed_tolerated) != expected_tolerated:
         allow_fails.append(
-            f"tolerated_failures count mismatch: observed {len(observed_tolerated)} failed link(s), allowlist expected {expected_tolerated}"
+            f"tolerated_failures count mismatch: expected=\"expected_count {expected_tolerated} matching unique failed URLs\" actual=\"observed {len(observed_tolerated)} unique failed URL(s)\""
         )
-    if sorted(observed_tolerated) != sorted(listed_tolerated):
+    if observed_tolerated != listed_tolerated:
         extra = sorted(set(observed_tolerated) - set(listed_tolerated))
         missing = sorted(set(listed_tolerated) - set(observed_tolerated))
         detail = []
@@ -284,7 +312,7 @@ def evaluate(items, fetched, allow):
         if missing:
             detail.append("listed failed URL(s) that did not fail: " + ", ".join(missing))
         allow_fails.append(
-            "tolerated_failures URL set differs from allowlist (" + ("; ".join(detail) or "multiset differs") + ")"
+            "tolerated_failures URL set differs from allowlist: expected=\"URL set " + str(listed_tolerated) + "\" actual=\"URL set " + str(observed_tolerated) + "\" (" + ("; ".join(detail) or "multiset differs") + ")"
         )
     return {
         "good": good, "blocked": blocked, "fails": fails, "docfails": docfails,
@@ -297,7 +325,7 @@ def print_report(report):
         meta = report["blocked_meta"].get(u) or {}
         print(f"  BLOCKED (listed in data/link_allowlist.json; hand-checked {meta.get('last_hand_checked', 'missing')}): {label} -> {u} [{code}]")
     for label, u, fail_code in report["fails"]:
-        print(f"  FAIL: {label} -> {u} [{fail_code}]")
+        print(f"  FAIL: {label} -> {u} [{fail_code}] expected=\"HTTP 200 or an allowlisted blocked URL\" actual=\"HTTP {fail_code} for an unlisted URL\"")
     for label, u, msg in report["docfails"]:
         print(f"  DOC MISMATCH: {label} -> {u} [{msg}]")
     for label, u, msg in report["infos"]:

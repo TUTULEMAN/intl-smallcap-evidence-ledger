@@ -10,7 +10,35 @@ const OFFLINE_PATH = process.argv[3] || "";
 const PROVENANCE_BOOTSTRAP = process.env.LIVE_PROVENANCE_BOOTSTRAP || "";
 const DATA_FILES = ["data/site.json", "data/companies.json", "data/evidence.json", "data/assets.geo.json", "data/physical_checks.json"];
 const VIEWS = ["changed", "dec-Enter", "dec-Hold", "dec-Add", "dec-Trim", "dec-Exit", "ledger", "contracts", "monday", "exceptions", "physical"];
-const VIEW_NAMES = { changed: "What changed", "dec-Enter": "Decision view: Enter", "dec-Hold": "Decision view: Hold", "dec-Add": "Decision view: Add", "dec-Trim": "Decision view: Trim", "dec-Exit": "Decision view: Exit", ledger: "Evidence Ledger", "ledger-filtered-Enter": "Evidence Ledger (filtered Enter)", contracts: "Thesis contracts", monday: "Monday pack", exceptions: "Daily exceptions", physical: "Physical Reality" };
+const VIEW_NAMES = { changed: "What changed", "dec-Enter": "Decision view: Enter", "dec-Hold": "Decision view: Hold", "dec-Add": "Decision view: Add", "dec-Trim": "Decision view: Trim", "dec-Exit": "Decision view: Exit", ledger: "Evidence Ledger", "ledger-filtered-Enter": "Evidence Ledger (filtered Enter)", "ledger-filtered-country": "Evidence Ledger (filtered country)", "ledger-filtered-text": "Evidence Ledger (filtered text)", "ledger-filtered-decision-country": "Evidence Ledger (filtered decision and country)", "ledger-filtered-decision-text": "Evidence Ledger (filtered decision and text)", "ledger-filtered-country-text": "Evidence Ledger (filtered country and text)", "ledger-filtered-combined": "Evidence Ledger (filtered decision, country and text)", contracts: "Thesis contracts", monday: "Monday pack", exceptions: "Daily exceptions", physical: "Physical Reality" };
+const FILTER_STATES = [
+  { name: "Enter", view: "ledger-filtered-Enter", decision: "Enter", country: "All", text: "" },
+  { name: "country", view: "ledger-filtered-country", decision: "All", country: "India", text: "" },
+  { name: "text", view: "ledger-filtered-text", decision: "All", country: "All", text: "Heidelberg" },
+  { name: "decision-country", view: "ledger-filtered-decision-country", decision: "Enter", country: "Japan", text: "" },
+  { name: "decision-text", view: "ledger-filtered-decision-text", decision: "Enter", country: "All", text: "buyback" },
+  { name: "country-text", view: "ledger-filtered-country-text", decision: "All", country: "Japan", text: "zinc" },
+  { name: "combined", view: "ledger-filtered-combined", decision: "Add", country: "India", text: "MOIL" },
+];
+function filterSlug(value) {
+  return String(value == null ? "" : value).toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+}
+function expectedFilterField(filters, visibleRowIds) {
+  const d = (filters && filters.decision) || "All";
+  const c = (filters && filters.country) || "All";
+  const hasText = Boolean(String((filters && filters.text) || "").trim());
+  if (d === "All" && c === "All" && !hasText) return "rows.visible.length";
+  if (d !== "All" && c === "All" && !hasText) return `rows.decisions.${d}.length`;
+  const parts = ["rows", "filters"];
+  if (d !== "All") parts.push("decision", d);
+  if (c !== "All") parts.push("country", filterSlug(c));
+  if (hasText) {
+    const ids = Array.from(new Set(visibleRowIds || [])).sort().map((id) => String(id).toLowerCase());
+    parts.push("text", ids.length ? ids.join("-") : "none");
+  }
+  parts.push("length");
+  return parts.join(".");
+}
 
 function readJson(p) { return JSON.parse(fs.readFileSync(path.join(ROOT, p), "utf8")); }
 function extractTagged(html, id, tag) {
@@ -711,53 +739,66 @@ function escapeRegExp(s) {
       });
     }
   }
-  /* ---------- drive a filtered ledger state (Enter) and click its count ---------- */
-  await page.click(`#tabs button[data-view="ledger"]`);
-  await page.waitForTimeout(60);
-  await page.selectOption("#f-dec", "Enter");
-  await page.waitForTimeout(100);
-  const filteredTokens = await extractView(page, "ledger-filtered-Enter");
-  allTokens.push(...filteredTokens);
-  allBindings.push(...(await collectStringBindings(page, "ledger-filtered-Enter")));
-  const filteredLedger = await page.evaluate(() => {
-    const clean = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
-    const strong = document.querySelector("#view .filters .small strong");
-    const out = {
-      shown: strong ? clean(strong.textContent) : "",
-      rowCount: document.querySelectorAll("#view tbody tr").length,
-      hasStamp: false, field: "", provId: "", modalHidden: true, modalText: "",
-      recordFound: false, recordValue: "", recordField: "",
-    };
-    if (!strong) return out;
-    const pv = strong.querySelector(".pv[data-prov]");
-    if (!pv) return out;
-    out.hasStamp = true;
-    out.field = pv.getAttribute("data-field") || "";
-    out.provId = pv.getAttribute("data-prov") || "";
-    const Dx = window.__smallcapData;
-    const rec = (Dx && Dx.provenance && Dx.provenance.figures) ? Dx.provenance.figures[out.provId] : null;
-    if (rec && typeof rec === "object") {
-      out.recordFound = rec.id === out.provId;
-      out.recordValue = String(rec.value == null ? "" : rec.value);
-      out.recordField = String(rec.field || "");
-    }
-    return out;
-  });
-  if (filteredLedger.hasStamp) {
-    await page.click("#view .filters .small strong .pv");
-    await page.waitForTimeout(60);
-    const modal = await page.evaluate(() => {
-      const m = document.querySelector("#modal");
-      const body = document.querySelector("#modal-body");
-      return {
-        hidden: m ? m.hidden : true,
-        text: body ? String(body.innerText || body.textContent || "").replace(/\s+/g, " ").trim() : "",
+  /* ---------- drive every ledger filter state and click its count ---------- */
+  const filteredStates = [];
+  for (const st of FILTER_STATES) {
+    await page.click(`#tabs button[data-view="ledger"]`);
+    await page.waitForTimeout(40);
+    await page.fill("#f-text", "");
+    await page.selectOption("#f-dec", st.decision);
+    await page.selectOption("#f-country", st.country);
+    if (st.text) await page.fill("#f-text", st.text);
+    await page.waitForTimeout(100);
+    const stateTokens = await extractView(page, st.view);
+    allTokens.push(...stateTokens);
+    allBindings.push(...(await collectStringBindings(page, st.view)));
+    const fs = await page.evaluate(({ st }) => {
+      const clean = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
+      const strong = document.querySelector("#view .filters .small strong");
+      const ids = Array.from(document.querySelectorAll("#view tbody tr[data-row]")).map((tr) => tr.getAttribute("data-row")).filter(Boolean).sort();
+      const out = {
+        name: st.name, filters: { decision: st.decision, country: st.country, text: st.text },
+        shown: strong ? clean(strong.textContent) : "",
+        rowCount: document.querySelectorAll("#view tbody tr").length,
+        visibleRowIds: ids,
+        hasStamp: false, field: "", provId: "", modalHidden: true, modalText: "",
+        recordFound: false, recordValue: "", recordField: "",
       };
-    });
-    filteredLedger.modalHidden = modal.hidden;
-    filteredLedger.modalText = modal.text;
-    await page.evaluate(() => { const m = document.querySelector("#modal"); if (m) m.hidden = true; });
+      if (!strong) return out;
+      const pv = strong.querySelector(".pv[data-prov]");
+      if (!pv) return out;
+      out.hasStamp = true;
+      out.field = pv.getAttribute("data-field") || "";
+      out.provId = pv.getAttribute("data-prov") || "";
+      const Dx = window.__smallcapData;
+      const rec = (Dx && Dx.provenance && Dx.provenance.figures) ? Dx.provenance.figures[out.provId] : null;
+      if (rec && typeof rec === "object") {
+        out.recordFound = rec.id === out.provId;
+        out.recordValue = String(rec.value == null ? "" : rec.value);
+        out.recordField = String(rec.field || "");
+      }
+      return out;
+    }, { st });
+    if (fs.hasStamp) {
+      await page.click("#view .filters .small strong .pv");
+      await page.waitForTimeout(60);
+      const modal = await page.evaluate(() => {
+        const m = document.querySelector("#modal");
+        const body = document.querySelector("#modal-body");
+        return {
+          hidden: m ? m.hidden : true,
+          text: body ? String(body.innerText || body.textContent || "").replace(/\s+/g, " ").trim() : "",
+        };
+      });
+      fs.modalHidden = modal.hidden;
+      fs.modalText = modal.text;
+      await page.evaluate(() => { const m = document.querySelector("#modal"); if (m) m.hidden = true; });
+    }
+    fs.view = st.view;
+    fs.viewName = VIEW_NAMES[st.view] || st.view;
+    filteredStates.push(fs);
   }
+  const filteredLedger = filteredStates[0] || null;
   const registry = await page.evaluate(() => window.__figs || []);
   const rules = await page.evaluate(() => {
     const bodyText = document.body.innerText;
@@ -788,23 +829,30 @@ function escapeRegExp(s) {
   const failures = [];
   const ignored = [];
   const tokenResults = [];
-  /* filtered ledger count must open a note naming an existing record that holds the shown value */
-  const fl = filteredLedger || {};
-  const flBase = { kind: "filtered ledger", view: "ledger-filtered-Enter", viewName: VIEW_NAMES["ledger-filtered-Enter"] };
-  if (!fl.hasStamp) {
-    failures.push({ ...flBase, label: "Filtered ledger count", expected: "a provenance stamp on the filtered ledger count", actual: `count='${fl.shown || ""}' hasStamp=false`, why: "filtered ledger count has no provenance stamp" });
-  } else {
+  /* every filtered ledger count must be stamped and open a note naming an existing record that holds the shown value */
+  for (const fl of filteredStates) {
+    const flBase = { kind: "filtered ledger", view: fl.view, viewName: fl.viewName || fl.view };
     const shown = String(fl.shown || "");
     const rowCount = String(fl.rowCount);
+    const visibleIds = Array.isArray(fl.visibleRowIds) ? fl.visibleRowIds : [];
+    const expectedField = expectedFilterField(fl.filters, visibleIds);
+    const stateLabel = `state="${fl.name || fl.view}" filters=${JSON.stringify(fl.filters || {})}`;
+    if (!fl.hasStamp) {
+      failures.push({ ...flBase, label: `Filtered ledger count (${fl.name || fl.view})`, expected: `a provenance stamp on the filtered ledger count ${stateLabel}`, actual: `count='${shown}' hasStamp=false`, why: "filtered ledger count has no provenance stamp" });
+      continue;
+    }
+    if (shown !== rowCount || rowCount !== String(visibleIds.length)) {
+      failures.push({ ...flBase, label: `Filtered ledger count (${fl.name || fl.view})`, expected: `shown count equals visible table rows and row ids (${visibleIds.length})`, actual: `shown='${shown}' rowCount='${rowCount}' visibleIds='${visibleIds.length}'`, why: "filtered ledger count differs from the visible rows" });
+    }
+    if (fl.field !== expectedField) {
+      failures.push({ ...flBase, label: `Filtered ledger field path (${fl.name || fl.view})`, expected: `${expectedField} for ${stateLabel}`, actual: String(fl.field || ""), why: "filtered ledger count field path does not match the filter state" });
+    }
     const modal = String(fl.modalText || "");
-    if (shown !== rowCount) {
-      failures.push({ ...flBase, label: "Filtered ledger count", expected: `shown count equals visible table rows (${rowCount})`, actual: shown, why: "filtered ledger count differs from the visible rows" });
-    }
     if (fl.modalHidden !== false || !modal.includes(String(fl.field || "\u0000")) || !modal.includes(String(fl.provId || "\u0000")) || !/derived value/i.test(modal)) {
-      failures.push({ ...flBase, label: "Filtered ledger provenance note", expected: "clicked count opens a note naming the derived field and record id", actual: modal || "modal did not open", why: "filtered ledger count note is missing or lacks the field/id" });
+      failures.push({ ...flBase, label: `Filtered ledger provenance note (${fl.name || fl.view})`, expected: `clicked count opens a note naming the derived field ${fl.field} and record id ${fl.provId}`, actual: modal || "modal did not open", why: "filtered ledger count note is missing or lacks the field/id" });
     }
-    if (!fl.recordFound || fl.recordField !== fl.field || fl.recordValue !== shown) {
-      failures.push({ ...flBase, label: "Filtered ledger provenance record", expected: `data/provenance.json record for file ${fl.field} holds the shown value ${shown}`, actual: `recordFound=${!!fl.recordFound} field='${fl.recordField || ""}' value='${fl.recordValue || ""}'`, why: "filtered ledger note names a record that is missing or holds a different value" });
+    if (!fl.recordFound || fl.recordField !== expectedField || fl.recordValue !== shown) {
+      failures.push({ ...flBase, label: `Filtered ledger provenance record (${fl.name || fl.view})`, expected: `data/provenance.json record for field ${expectedField} holds the shown value ${shown}`, actual: `recordFound=${!!fl.recordFound} field='${fl.recordField || ""}' value='${fl.recordValue || ""}'`, why: "filtered ledger note names a record that is missing or holds a different value" });
     }
   }
   let matched = 0;
@@ -1034,6 +1082,7 @@ function escapeRegExp(s) {
     failures,
     ownerLine,
     filteredLedger,
+    filteredStates,
     stringBindings,
     stringBindingsChecked,
     phoneHits,

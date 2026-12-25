@@ -31,14 +31,23 @@ This check fails when:
     data/provenance_build.json,
   * data/provenance.json has no figures object, or figures is empty,
   * data/provenance.json does not contain the matching record for a rendered figure,
-  * the filtered ledger count cannot be clicked to a note naming an existing
-    derived record that holds the shown value,
+  * any filtered ledger count (decision only, country only, text, and combined
+    decision/country/text) cannot be clicked to a note naming an existing
+    derived record that holds the shown value and whose field path names that
+    filter state,
   * the scene datetime date-only rule or string-binding rule is not declared in
     this docstring or README.md.
 
+Static mode reads the committed data/*.json and the saved DOM snapshot fixture
+tests/fixtures/dom_snapshot.json instead of launching Chromium. It validates
+the derived records, precision declaration, saved string bindings and saved
+filtered ledger states, including expected and actual values in each failure.
+
 Run:  python3 scripts/check_provenance.py
-Requires Node with Playwright and acorn (the same dependencies as
-scripts/check_live_figures.py).
+       python3 scripts/check_provenance.py --static
+Requires Node with Playwright and acorn for browser mode (the same dependencies
+as scripts/check_live_figures.py). Static mode needs no browser and no Node
+packages.
 """
 import hashlib
 import json
@@ -81,11 +90,11 @@ def precision_declaration_issues():
     for name, text in sources:
         low = text.lower()
         if "scene datetime" not in low:
-            issues.append(f'{name} does not declare the scene datetime date-only rule')
+            issues.append(f'{name} expected="declares the scene datetime date-only rule" actual="missing scene datetime declaration"')
         if "yyyy-mm-dd" not in low:
-            issues.append(f'{name} does not state the date-only format YYYY-MM-DD')
+            issues.append(f'{name} expected="states the date-only format YYYY-MM-DD" actual="missing YYYY-MM-DD"')
         if "count of records" not in low and name != "scripts/check_provenance.py docstring":
-            issues.append(f'{name} does not say the count of records using the rule is reported')
+            issues.append(f'{name} expected="says the count of records using the rule is reported" actual="missing count of records statement"')
     return issues
 
 
@@ -738,33 +747,171 @@ def validate(prov, runner_data):
                 'expected="a validated full ordered binding for this string field in this view" actual="no validated binding"',
             )
 
-    # Filtered ledger state: the count must be a real derived record for the shown state.
-    fl = runner_data.get("filteredLedger")
-    expected_fl_field = "rows.decisions.Enter.length"
-    expected_fl_value = str((derived.get(expected_fl_field) or {}).get("value", ""))
-    if not isinstance(fl, dict):
-        fail("filtered ledger", 'runner did not drive a filtered ledger state; expected the Enter-filtered ledger count check')
-    else:
-        shown = str(fl.get("shown") or "")
-        if not fl.get("hasStamp"):
-            fail("filtered ledger", f'count="{q(shown)}" expected="a provenance stamp on the filtered ledger count" actual="no stamp"')
-        if shown != expected_fl_value:
-            fail("filtered ledger", f'filtered Enter count expected="{q(expected_fl_value)}" actual="{q(shown)}"')
-        if fl.get("field") != expected_fl_field:
-            fail("filtered ledger", f'count="{q(shown)}" field="{q(fl.get("field"))}" expected="{expected_fl_field}" actual="{q(fl.get("field"))}" - filtered count must use the derived record matching the filter state')
-        if fl.get("modalHidden") is not False or not str(fl.get("modalText") or "").strip():
-            fail("filtered ledger", f'count="{q(shown)}" expected="clicking the filtered count opens a provenance note" actual="modal hidden or empty"')
+    # Every filtered ledger state: the count must be a real derived record for the shown state.
+    filter_states = runner_data.get("filteredStates")
+    if not isinstance(filter_states, list) or not filter_states:
+        fail("filtered ledger", 'runner did not drive filtered ledger states; expected decision-only, country-only, text and combined counts')
+        filter_states = []
+    checked_states = 0
+    for st in filter_states:
+        if not isinstance(st, dict):
+            fail("filtered ledger", f'expected="a filtered state object" actual="{q(type(st).__name__)}"')
+            continue
+        checked_states += 1
+        filters = st.get("filters") if isinstance(st.get("filters"), dict) else {}
+        decision = filters.get("decision") or "All"
+        country = filters.get("country") or "All"
+        text = filters.get("text") or ""
+        label = st.get("name") or st.get("view") or f"state-{checked_states}"
+        expected_rows = pder.ledger_rows(docs, decision, country, text)
+        expected_ids = sorted(str(r.get("id")) for r in expected_rows)
+        expected_val = str(len(expected_ids))
+        expected_field = pder.filter_field_path(decision, country, text, expected_ids)
+        shown = str(st.get("shown") or "")
+        actual_ids = st.get("visibleRowIds") if isinstance(st.get("visibleRowIds"), list) else []
+        if sorted(str(x) for x in actual_ids) != expected_ids:
+            fail("filtered ledger", f'state="{q(label)}" visible row ids expected="{" ".join(expected_ids)}" actual="{" ".join(str(x) for x in actual_ids)}" - rendered rows differ from the committed data filter state')
+        if not st.get("hasStamp"):
+            fail("filtered ledger", f'state="{q(label)}" count="{q(shown)}" expected="a provenance stamp on the filtered ledger count" actual="no stamp"')
+        if shown != expected_val:
+            fail("filtered ledger", f'state="{q(label)}" filtered count expected="{expected_val}" actual="{q(shown)}" - shown count differs from the committed data filter state')
+        actual_field = str(st.get("field") or "")
+        if actual_field != expected_field:
+            fail("filtered ledger", f'state="{q(label)}" count="{q(shown)}" expected="{expected_field}" actual="{q(actual_field)}" - filtered count field path does not name the filter state')
+        der = derived.get(expected_field)
+        if not isinstance(der, dict):
+            fail("filtered ledger", f'state="{q(label)}" field="{expected_field}" expected="a derived record in data/provenance.json" actual="not found"')
+        elif str(der.get("value")) != expected_val:
+            fail("filtered ledger", f'state="{q(label)}" field="{expected_field}" expected="{expected_val}" actual="{q(der.get("value"))}" - derived record value differs from the committed data filter state')
+        if st.get("modalHidden") is not False or not str(st.get("modalText") or "").strip():
+            fail("filtered ledger", f'state="{q(label)}" count="{q(shown)}" expected="clicking the filtered count opens a provenance note" actual="modal hidden or empty"')
         else:
-            modal_text = str(fl.get("modalText") or "")
-            pid = str(fl.get("provId") or "")
-            for need, label in [(expected_fl_field, "derived field"), (pid, "record id")]:
+            modal_text = str(st.get("modalText") or "")
+            pid = str(st.get("provId") or "")
+            for need, what in [(expected_field, "derived field"), (pid, "record id")]:
                 if need and need not in modal_text:
-                    fail("filtered ledger", f'count="{q(shown)}" expected="modal note names {label} {q(need)}" actual="{q(modal_text, 220)}"')
+                    fail("filtered ledger", f'state="{q(label)}" count="{q(shown)}" expected="modal note names {what} {q(need)}" actual="{q(modal_text, 220)}"')
             rec = figures.get(pid) if pid else None
             if not isinstance(rec, dict):
-                fail("filtered ledger", f'count="{q(shown)}" id="{q(pid)}" expected="a matching record in data/provenance.json figures" actual="not found"')
-            elif rec.get("field") != expected_fl_field or str(rec.get("value")) != shown:
-                fail("filtered ledger", f'count="{q(shown)}" id="{q(pid)}" expected="record field={expected_fl_field} value={shown}" actual="field={q(rec.get("field"))} value={q(rec.get("value"))}"')
+                fail("filtered ledger", f'state="{q(label)}" count="{q(shown)}" id="{q(pid)}" expected="a matching record in data/provenance.json figures" actual="not found"')
+            elif rec.get("field") != expected_field or str(rec.get("value")) != shown:
+                fail("filtered ledger", f'state="{q(label)}" count="{q(shown)}" id="{q(pid)}" expected="record field={expected_field} value={shown}" actual="field={q(rec.get("field"))} value={q(rec.get("value"))}"')
+    counts["filtered_states"] = checked_states
+    return failures, counts
+
+
+STATIC_FIXTURE = "tests/fixtures/dom_snapshot.json"
+
+
+def validate_static(prov, docs, fixture):
+    """Browser-free check using committed data/*.json and the saved DOM snapshot fixture."""
+    failures = []
+
+    def fail(cls, line):
+        failures.append((cls, line))
+
+    derived, derived_failures = validate_derived(prov, docs)
+    failures.extend(derived_failures)
+    for issue in precision_declaration_issues():
+        fail("precision declaration", issue)
+    counts = {"figures": 0, "stamped": 0, "derived": len(derived), "string_bindings": 0, "filtered_states": 0}
+    figures = prov.get("figures") if isinstance(prov.get("figures"), dict) else {}
+    counts["figures"] = len(figures)
+    counts["stamped"] = len(figures)
+    if not isinstance(fixture, dict):
+        fail("static fixture", 'expected="a saved DOM snapshot object in tests/fixtures/dom_snapshot.json" actual="not an object"')
+        return failures, counts
+    fixture_app = fixture.get("app_sha256")
+    actual_app = sha256_file("app.js")
+    if fixture_app != actual_app:
+        fail("static fixture", f'app.js snapshot hash expected="sha256 {fixture_app}" actual="sha256 {actual_app}" - saved DOM snapshot is stale; regenerate it in browser mode')
+
+    bindings = fixture.get("stringBindings")
+    if not isinstance(bindings, list) or not bindings:
+        fail("string binding", 'saved DOM snapshot expected="a nonempty stringBindings array" actual="missing or empty"')
+        bindings = []
+    valid_bindings = 0
+    for i, b in enumerate(bindings):
+        if not isinstance(b, dict):
+            fail("string binding", f'binding[{i}] expected="a binding object" actual="{q(type(b).__name__)}"')
+            continue
+        vw = b.get("view")
+        file = b.get("file")
+        field = b.get("field")
+        tokens = b.get("tokens")
+        if file not in docs:
+            fail("string binding", f'snapshot view="{q(vw)}" file="{q(file)}" field="{q(field)}" expected="an allowed data file" actual="not allowed"')
+            continue
+        if field in derived:
+            continue
+        val = resolve_path(docs[file], str(field))
+        if val is MISSING:
+            fail("string binding", f'snapshot view="{q(vw)}" file="{q(file)}" field="{q(field)}" expected="field present in data" actual="not found"')
+            continue
+        if not isinstance(val, str):
+            continue
+        expected_tokens = expected_string_tokens(str(field), val)
+        actual_tokens = tokens if isinstance(tokens, list) else []
+        if actual_tokens != expected_tokens:
+            fail(
+                "string binding",
+                f'snapshot view="{q(vw)}" file="{q(file)}" field="{q(field)}" '
+                f'expected="full ordered number tokens {" ".join(expected_tokens)}" '
+                f'actual="{" ".join(str(x) for x in actual_tokens)}" '
+                '- rendered numbers differ from the stored string value',
+            )
+            continue
+        valid_bindings += 1
+    counts["string_bindings"] = valid_bindings
+
+    states = fixture.get("filteredStates")
+    if not isinstance(states, list) or not states:
+        fail("filtered ledger", 'saved DOM snapshot expected="a nonempty filteredStates array" actual="missing or empty"')
+        states = []
+    checked = 0
+    for st in states:
+        if not isinstance(st, dict):
+            fail("filtered ledger", f'snapshot expected="a filtered state object" actual="{q(type(st).__name__)}"')
+            continue
+        checked += 1
+        filters = st.get("filters") if isinstance(st.get("filters"), dict) else {}
+        decision = filters.get("decision") or "All"
+        country = filters.get("country") or "All"
+        text = filters.get("text") or ""
+        label = st.get("name") or st.get("view") or f"state-{checked}"
+        expected_rows = pder.ledger_rows(docs, decision, country, text)
+        expected_ids = sorted(str(r.get("id")) for r in expected_rows)
+        expected_val = str(len(expected_ids))
+        expected_field = pder.filter_field_path(decision, country, text, expected_ids)
+        expected_pid = figure_id("data/evidence.json", expected_field, expected_val)
+        shown = str(st.get("shown") or "")
+        actual_ids = st.get("visibleRowIds") if isinstance(st.get("visibleRowIds"), list) else []
+        if sorted(str(x) for x in actual_ids) != expected_ids:
+            fail("filtered ledger", f'snapshot state="{q(label)}" visible row ids expected="{" ".join(expected_ids)}" actual="{" ".join(str(x) for x in actual_ids)}" - saved rows differ from the committed data filter state')
+        if st.get("hasStamp") is False or not str(st.get("field") or "") or not str(st.get("provId") or ""):
+            fail("filtered ledger", f'snapshot state="{q(label)}" count="{q(shown)}" expected="a provenance stamp on the filtered ledger count" actual="no stamp"')
+        if shown != expected_val:
+            fail("filtered ledger", f'snapshot state="{q(label)}" filtered count expected="{expected_val}" actual="{q(shown)}" - shown count differs from the committed data filter state')
+        actual_field = str(st.get("field") or "")
+        if actual_field != expected_field:
+            fail("filtered ledger", f'snapshot state="{q(label)}" count="{q(shown)}" expected="{expected_field}" actual="{q(actual_field)}" - filtered count field path does not name the filter state')
+        der = derived.get(expected_field)
+        if not isinstance(der, dict):
+            fail("filtered ledger", f'snapshot state="{q(label)}" field="{expected_field}" expected="a derived record in data/provenance.json" actual="not found"')
+        elif str(der.get("value")) != expected_val:
+            fail("filtered ledger", f'snapshot state="{q(label)}" field="{expected_field}" expected="{expected_val}" actual="{q(der.get("value"))}" - derived record value differs from the committed data filter state')
+        actual_pid = str(st.get("provId") or "")
+        if actual_pid != expected_pid:
+            fail("filtered ledger", f'snapshot state="{q(label)}" count="{q(shown)}" expected="record id {expected_pid}" actual="{q(actual_pid)}" - filtered count stamp names a different record')
+        modal = str(st.get("modalText") or "")
+        if not modal.strip() or expected_field not in modal or (actual_pid and actual_pid not in modal) or not re.search(r"derived value", modal, re.I):
+            fail("filtered ledger", f'snapshot state="{q(label)}" count="{q(shown)}" expected="modal note names derived field {expected_field} and record id {expected_pid}" actual="{q(modal, 220) or "modal missing"}"')
+        rec = figures.get(expected_pid)
+        if not isinstance(rec, dict):
+            fail("filtered ledger", f'snapshot state="{q(label)}" id="{expected_pid}" expected="a matching record in data/provenance.json figures" actual="not found"')
+        elif rec.get("field") != expected_field or str(rec.get("value")) != expected_val:
+            fail("filtered ledger", f'snapshot state="{q(label)}" id="{expected_pid}" expected="record field={expected_field} value={expected_val}" actual="field={q(rec.get("field"))} value={q(rec.get("value"))}"')
+    counts["filtered_states"] = checked
     return failures, counts
 
 
@@ -774,7 +921,7 @@ def print_failures(failures, counts):
         "missing stamp", "wrong hash", "missing field", "container field", "not scalar",
         "string binding", "value mismatch", "derived spec", "derived formula",
         "derived mismatch", "bad derived", "wrong id", "missing provenance record",
-        "stamp mismatch", "filtered ledger",
+        "stamp mismatch", "filtered ledger", "static fixture",
     ]
     for cls in order:
         for fcls, line in failures:
@@ -820,6 +967,39 @@ def main():
     except json.JSONDecodeError as e:
         print(f"check_provenance.py: FAIL (cannot parse data/provenance.json: {e})")
         return 1
+    if "--static" in sys.argv[1:]:
+        fixture_path = ROOT / STATIC_FIXTURE
+        try:
+            docs = {rel: load_data(rel) for rel in ALLOWED_FILES}
+            fixture = json.loads(fixture_path.read_text(encoding="utf-8"))
+        except Exception as e:  # noqa: BLE001
+            print(f"check_provenance.py: FAIL [static fixture] expected=\"{STATIC_FIXTURE}\" actual=\"{e}\"")
+            return 1
+        failures, counts = validate_static(prov, docs, fixture)
+        if failures:
+            order = [
+                "precision declaration", "missing figures", "empty figures", "derived spec", "derived formula",
+                "derived mismatch", "bad derived", "string binding", "filtered ledger", "static fixture",
+            ]
+            for cls in order:
+                for fcls, line in failures:
+                    if fcls == cls:
+                        print(f"check_provenance.py: FAIL [{cls}] {line}")
+            for fcls, line in failures:
+                if fcls not in order:
+                    print(f"check_provenance.py: FAIL [{fcls}] {line}")
+            print(
+                f"check_provenance.py: FAIL static ({counts['string_bindings']} saved string bindings, "
+                f"{counts['filtered_states']} saved filtered states, {len(failures)} failure(s)); "
+                "no browser launched"
+            )
+            return 1
+        print(
+            f"check_provenance.py: PASS static ({counts['derived']} derived values, "
+            f"{counts['string_bindings']} saved string bindings, {counts['filtered_states']} saved filtered states; "
+            "saved DOM snapshot tests/fixtures/dom_snapshot.json; no browser launched)"
+        )
+        return 0
     try:
         runner_data = run_runner()
     except Exception as e:  # noqa: BLE001
@@ -843,7 +1023,8 @@ def main():
         f"{len(ALLOWED_FILES)} files sha256-matched; {build_note}; "
         f"fetched dates recorded per file, separate from build time; "
         f"{counts['date_only_datetimes']} figure record(s) use the declared date-only rule "
-        f"{DATETIME_DATE_ONLY_RULE}; {counts['string_bindings']} string-field ordered bindings checked)"
+        f"{DATETIME_DATE_ONLY_RULE}; {counts['string_bindings']} string-field ordered bindings checked; "
+        f"{counts.get('filtered_states', 0)} filtered ledger states checked)"
     )
     return 0
 

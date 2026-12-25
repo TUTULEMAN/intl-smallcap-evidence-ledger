@@ -9,9 +9,9 @@ Order in the default mode:
      and build data/provenance.json from the rendered figures (build_provenance.py).
   3. Run every check: build the single-file offline copy (make_offline_bundle.py),
      then validate_data.py, check_site.py, check_doc_numbers.py, check_live_figures.py,
-     check_provenance.py, check_live_figures.py --offline, check_links.py,
-     node --check app.js, check_capped_rule.py, smoke_dom.js, check_ui_states.py
-     (Playwright states).
+     check_provenance.py, check_provenance.py --static, check_live_figures.py --offline,
+     check_links.py, node --check app.js, check_capped_rule.py, smoke_dom.js,
+     check_ui_states.py (Playwright states).
   4. Compare every figure in docs/WALKTHROUGH.md with the fresh data.
 
 If a doc figure no longer matches, the script prints the doc line, the old value
@@ -20,11 +20,12 @@ and the new value, does not rewrite the doc, and exits 1.
 With --update-doc, it rewrites only the figure substrings that changed in
 docs/WALKTHROUGH.md (all other text stays byte-identical) and then runs the checks.
 
-The six DART and KRX links that block automated clients stay failures in
-check_links.py. They are listed by exact URL with a reason and hand-checked date in
-data/link_allowlist.json, together with expected counts for that group and the
-bot-blocked group. This script tolerates only failures whose exact URL set and count
-match the allowlist; any unlisted failure or count difference fails the refresh.
+The six DART and KRX URLs that block automated clients stay failures in
+check_links.py. They are listed once per exact URL in data/link_allowlist.json with
+reason, hand-checked date and every citing record, together with URL counts for
+the tolerated and bot-blocked groups. This script tolerates only failures whose
+exact URL set and count match the allowlist; any unlisted failure, duplicate URL,
+wrong citing records or count difference fails the refresh.
 
 Run:  python3 scripts/refresh.py [--update-doc]
 """
@@ -77,7 +78,7 @@ def summary_line(out, fallback="ok"):
             return s
         if re.match(r"^check_capped_rule\.py: (?:PASS|FAIL) \(", s):
             return s
-        if re.match(r"^check_provenance\.py: (?:PASS|FAIL) \(", s):
+        if re.match(r"^check_provenance\.py: (?:PASS|FAIL) (?:\(|static \()", s):
             return s
         if re.match(r"^check_ui_states\.py: (?:PASS|FAIL) \(", s):
             return s
@@ -183,9 +184,9 @@ def link_check_status(code, out):
     listed = [e["url"] for e in (tol.get("links") or []) if isinstance(e, dict) and e.get("url")]
     observed = [u for u, _code in fails]
     if not isinstance(expected, int) or expected != len(listed):
-        return False, 0, "tolerated_failures expected_count differs from the listed URLs"
+        return False, 0, f"tolerated_failures expected_count expected=\"matches {len(listed)} listed URLs\" actual=\"{expected}\""
     if len(observed) != expected:
-        return False, 0, f"tolerated failure count {len(observed)} differs from allowlist expected {expected}"
+        return False, 0, f"tolerated failure count expected=\"{expected} allowlisted failed URLs\" actual=\"{len(observed)} failed URLs\""
     if sorted(observed) != sorted(listed):
         extra = sorted(set(observed) - set(listed))
         missing = sorted(set(listed) - set(observed))
@@ -194,7 +195,7 @@ def link_check_status(code, out):
             bits.append("unlisted failed URL(s): " + ", ".join(extra))
         if missing:
             bits.append("listed failed URL(s) that did not fail: " + ", ".join(missing))
-        return False, 0, "tolerated failures differ from allowlist (" + "; ".join(bits or ["multiset differs"]) + ")"
+        return False, 0, "tolerated failures differ from allowlist expected=\"listed URL set\" actual=\"" + ("; ".join(bits) or "multiset differs") + "\""
     if code == 0:
         return True, 0, ""
     return True, failed, f"{failed} allowlisted external link failures (data/link_allowlist.json)"
@@ -244,6 +245,7 @@ def run_all_checks(node_path):
         ("check_physical_constants.py", [sys.executable, "scripts/check_physical_constants.py"]),
         ("check_live_figures.py", [sys.executable, "scripts/check_live_figures.py"]),
         ("check_provenance.py", [sys.executable, "scripts/check_provenance.py"]),
+        ("check_provenance.py --static", [sys.executable, "scripts/check_provenance.py", "--static"]),
     ]:
         code, out = run_cmd(cmd, timeout=300)
         add(name, code, out)

@@ -317,6 +317,27 @@
     return h;
   }
 
+  function filterSlug(value) {
+    return String(value == null ? "" : value).toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  }
+
+  function ledgerFilterField(decision, country, text, rows) {
+    const hasText = Boolean(String(text == null ? "" : text).trim());
+    const d = decision || "All";
+    const c = country || "All";
+    if (d === "All" && c === "All" && !hasText) return "rows.visible.length";
+    if (d !== "All" && c === "All" && !hasText) return "rows.decisions." + d + ".length";
+    const parts = ["rows", "filters"];
+    if (d !== "All") parts.push("decision", d);
+    if (c !== "All") parts.push("country", filterSlug(c));
+    if (hasText) {
+      const ids = Array.from(new Set(rows.map((r) => r.id))).sort().map((id) => String(id).toLowerCase());
+      parts.push("text", ids.length ? ids.join("-") : "none");
+    }
+    parts.push("length");
+    return parts.join(".");
+  }
+
   function ledgerRows() {
     const L = STATE.ledger;
     let rows = withScore(D.evidence.rows);
@@ -346,12 +367,7 @@
   function viewLedger() {
     const L = STATE.ledger;
     const rows = ledgerRows();
-    const hasText = Boolean(L.text.trim());
-    const visibleField = hasText ? "" : (
-      L.decision === "All" && L.country === "All" ? "rows.visible.length" :
-      (L.decision !== "All" && L.country === "All" ? `rows.decisions.${L.decision}.length` : "")
-    );
-    const countStamp = visibleField ? ` data-pf="data/evidence.json" data-pd="${esc(visibleField)}"` : "";
+    const countMeta = { field: ledgerFilterField(L.decision, L.country, L.text, rows) };
     const countries = Array.from(new Set(D.companies.map((c) => c.country))).sort();
     let h = `<h1>Evidence Ledger</h1>
     <p class="sub">Starter set of <span data-pf="data/evidence.json" data-pd="rows.length">${D.evidence.rows.length}</span> cited rows across <span data-pf="data/companies.json" data-pd="companies.length">${D.companies.length}</span> international small-cap companies.
@@ -363,7 +379,7 @@
       <label>Decision <select id="f-dec"><option value="All">All decisions</option>${DECISIONS.map((d) => `<option ${L.decision === d.key ? "selected" : ""}>${d.key}</option>`).join("")}</select></label>
       <label>Country <select id="f-country"><option value="All">All countries</option>${countries.map((c) => `<option ${L.country === c ? "selected" : ""}>${esc(c)}</option>`).join("")}</select></label>
       <label>Search <input id="f-text" type="search" placeholder="company, sector, event, text…" value="${esc(L.text)}"></label>
-      <span class="small">Showing <strong${countStamp}>${rows.length}</strong> of <span data-pf="data/evidence.json" data-pd="rows.length">${D.evidence.rows.length}</span> rows. Click a column header to sort.</span>
+      <span class="small">Showing <strong data-pf="data/evidence.json" data-pd="${esc(countMeta.field)}">${rows.length}</strong> of <span data-pf="data/evidence.json" data-pd="rows.length">${D.evidence.rows.length}</span> rows. Click a column header to sort.</span>
     </div>`;
 
     h += `<div class="table-wrap"><table><thead><tr>
@@ -371,7 +387,7 @@
       <th>Magnitude vs float / market cap</th><th data-sort="decision">Decision</th><th data-sort="confidence">Confidence</th><th>Thesis</th><th>Primary source</th></tr></thead><tbody>`;
     rows.forEach((r) => {
       const c = company(r.company_id);
-      h += `<tr>
+      h += `<tr data-row="${esc(r.id)}">
         <td class="date" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "date"))}">${esc(r.date)}${r.date > D.evidence.last_review_date ? '<br><span class="chip new">NEW</span>' : ""}</td>
         <td><span class="co">${esc(c.name)}</span><br><span class="loc" data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.ticker)} · ${esc(c.exchange)}</span></td>
         <td>${esc(c.country)}</td>

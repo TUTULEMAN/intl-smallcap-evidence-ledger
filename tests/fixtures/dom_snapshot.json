@@ -1,0 +1,7225 @@
+{
+  "note": "Saved DOM snapshot fixture for browser-free static provenance checks. Captured from the app.js render in the browser runner; regenerate after an intentional app.js or data change.",
+  "app_sha256": "1e17bc5fb4b2ea505a13d56ed90549c744f97e5bf15d35f3583b69136c931de4",
+  "stringBindings": [
+    {
+      "view": "changed",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "last_review_date",
+      "tokens": [
+        "2026-11-01"
+      ]
+    },
+    {
+      "view": "changed",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "changed",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ]
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "last_review_date",
+      "tokens": [
+        "2026-11-01"
+      ]
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[23].event_type",
+      "tokens": [
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[23].title_original",
+      "tokens": [
+        "2",
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[23].summary_en",
+      "tokens": [
+        "2",
+        "2026",
+        "27",
+        "5.6",
+        "6.6%",
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[23].magnitude_text",
+      "tokens": [
+        "5.6",
+        "6.6%",
+        "6.1%",
+        "6.6%",
+        "2025",
+        "26,"
+      ]
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[23].date",
+      "tokens": [
+        "2026-11-12"
+      ]
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[23].date_as_of",
+      "tokens": [
+        "2",
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[23].extra_sources[0].label",
+      "tokens": [
+        "2025",
+        "2026,",
+        "10",
+        "2026",
+        "6.6%"
+      ]
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[34].event_type",
+      "tokens": [
+        "1",
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "changed",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[32].event_type",
+      "tokens": [
+        "2025",
+        "26"
+      ]
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
+      "field": "companies[0].ticker",
+      "tokens": [
+        "1515"
+      ]
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
+      "field": "companies[4].ticker",
+      "tokens": [
+        "000670"
+      ]
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[18].event_type",
+      "tokens": [
+        "28"
+      ]
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[19].event_type",
+      "tokens": [
+        "200"
+      ]
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
+      "field": "companies[2].ticker",
+      "tokens": [
+        "5210"
+      ]
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[8].event_type",
+      "tokens": [
+        "69%"
+      ]
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
+      "field": "companies[0].ticker",
+      "tokens": [
+        "1515"
+      ]
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
+      "field": "companies[4].ticker",
+      "tokens": [
+        "000670"
+      ]
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
+      "field": "companies[2].ticker",
+      "tokens": [
+        "5210"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[32].event_type",
+      "tokens": [
+        "2025",
+        "26"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[33].event_type",
+      "tokens": [
+        "64.69%"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[34].event_type",
+      "tokens": [
+        "1",
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[4].ticker",
+      "tokens": [
+        "000670"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[18].event_type",
+      "tokens": [
+        "28"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[27].event_type",
+      "tokens": [
+        "2025"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[6].ticker",
+      "tokens": [
+        "460860"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[25].event_type",
+      "tokens": [
+        "2025"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[3].ticker",
+      "tokens": [
+        "5707"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[10].event_type",
+      "tokens": [
+        "7.5"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[21].event_type",
+      "tokens": [
+        "450"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[2].ticker",
+      "tokens": [
+        "5210"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[8].event_type",
+      "tokens": [
+        "69%"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[4].ticker",
+      "tokens": [
+        "000670"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[4].ticker",
+      "tokens": [
+        "000670"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[6].ticker",
+      "tokens": [
+        "460860"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[3].ticker",
+      "tokens": [
+        "5707"
+      ]
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[2].ticker",
+      "tokens": [
+        "5210"
+      ]
+    },
+    {
+      "view": "dec-Add",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "dec-Add",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "dec-Add",
+      "file": "data/evidence.json",
+      "field": "rows[34].event_type",
+      "tokens": [
+        "1",
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "dec-Add",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "dec-Add",
+      "file": "data/companies.json",
+      "field": "companies[0].ticker",
+      "tokens": [
+        "1515"
+      ]
+    },
+    {
+      "view": "dec-Add",
+      "file": "data/companies.json",
+      "field": "companies[6].ticker",
+      "tokens": [
+        "460860"
+      ]
+    },
+    {
+      "view": "dec-Add",
+      "file": "data/companies.json",
+      "field": "companies[0].ticker",
+      "tokens": [
+        "1515"
+      ]
+    },
+    {
+      "view": "dec-Add",
+      "file": "data/evidence.json",
+      "field": "rows[19].event_type",
+      "tokens": [
+        "200"
+      ]
+    },
+    {
+      "view": "dec-Add",
+      "file": "data/evidence.json",
+      "field": "rows[27].event_type",
+      "tokens": [
+        "2025"
+      ]
+    },
+    {
+      "view": "dec-Add",
+      "file": "data/evidence.json",
+      "field": "rows[20].event_type",
+      "tokens": [
+        "2025"
+      ]
+    },
+    {
+      "view": "dec-Add",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "dec-Add",
+      "file": "data/companies.json",
+      "field": "companies[0].ticker",
+      "tokens": [
+        "1515"
+      ]
+    },
+    {
+      "view": "dec-Add",
+      "file": "data/companies.json",
+      "field": "companies[6].ticker",
+      "tokens": [
+        "460860"
+      ]
+    },
+    {
+      "view": "dec-Trim",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "dec-Trim",
+      "file": "data/evidence.json",
+      "field": "rows[23].event_type",
+      "tokens": [
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "dec-Trim",
+      "file": "data/companies.json",
+      "field": "companies[6].ticker",
+      "tokens": [
+        "460860"
+      ]
+    },
+    {
+      "view": "dec-Trim",
+      "file": "data/companies.json",
+      "field": "companies[6].ticker",
+      "tokens": [
+        "460860"
+      ]
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/evidence.json",
+      "field": "rows[33].event_type",
+      "tokens": [
+        "64.69%"
+      ]
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/evidence.json",
+      "field": "rows[23].event_type",
+      "tokens": [
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/companies.json",
+      "field": "companies[2].ticker",
+      "tokens": [
+        "5210"
+      ]
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/evidence.json",
+      "field": "rows[7].event_type",
+      "tokens": [
+        "11",
+        "5%"
+      ]
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/companies.json",
+      "field": "companies[3].ticker",
+      "tokens": [
+        "5707"
+      ]
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/companies.json",
+      "field": "companies[5].ticker",
+      "tokens": [
+        "003240"
+      ]
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/companies.json",
+      "field": "companies[3].ticker",
+      "tokens": [
+        "5707"
+      ]
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/evidence.json",
+      "field": "rows[26].event_type",
+      "tokens": [
+        "2024"
+      ]
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/evidence.json",
+      "field": "rows[24].event_type",
+      "tokens": [
+        "2024"
+      ]
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/companies.json",
+      "field": "companies[2].ticker",
+      "tokens": [
+        "5210"
+      ]
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/evidence.json",
+      "field": "rows[6].event_type",
+      "tokens": [
+        "10"
+      ]
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/companies.json",
+      "field": "companies[3].ticker",
+      "tokens": [
+        "5707"
+      ]
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/evidence.json",
+      "field": "rows[10].event_type",
+      "tokens": [
+        "7.5"
+      ]
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/companies.json",
+      "field": "companies[2].ticker",
+      "tokens": [
+        "5210"
+      ]
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/companies.json",
+      "field": "companies[3].ticker",
+      "tokens": [
+        "5707"
+      ]
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/companies.json",
+      "field": "companies[5].ticker",
+      "tokens": [
+        "003240"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[3].date",
+      "tokens": [
+        "2026-12-11"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[3].summary_en",
+      "tokens": [
+        "90,600",
+        "344,585,500",
+        "2026-11-13",
+        "2026-11-30"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[3].magnitude_text",
+      "tokens": [
+        "90,600",
+        "0.16%",
+        "12.94%",
+        "17.23%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[3].source_url",
+      "tokens": [
+        "2",
+        "100",
+        "6"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[5].date",
+      "tokens": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[5].source_url",
+      "tokens": [
+        "4",
+        "4041",
+        "3",
+        "291477",
+        "00"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[23].date",
+      "tokens": [
+        "2026-11-12"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[23].event_type",
+      "tokens": [
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[23].title_original",
+      "tokens": [
+        "2",
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[23].summary_en",
+      "tokens": [
+        "2",
+        "2026",
+        "27",
+        "5.6",
+        "6.6%",
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[23].magnitude_text",
+      "tokens": [
+        "5.6",
+        "6.6%",
+        "6.1%",
+        "6.6%",
+        "2025",
+        "26,"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[23].extra_sources[0].label",
+      "tokens": [
+        "2025",
+        "2026,",
+        "10",
+        "2026",
+        "6.6%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[23].source_url",
+      "tokens": [
+        "279680"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[4].date",
+      "tokens": [
+        "2026-11-12"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[4].title_original",
+      "tokens": [
+        "2027",
+        "3",
+        "2"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[4].summary_en",
+      "tokens": [
+        "1",
+        "170",
+        "85,",
+        "85"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[4].magnitude_text",
+      "tokens": [
+        "10",
+        "+6.25%",
+        "160",
+        "170",
+        "14,200",
+        "16,300",
+        "+14.8%",
+        "15,800",
+        "17,300",
+        "+9.5%",
+        "1",
+        "6,873",
+        "4,800",
+        "+43.2%",
+        "50%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[4].source_url",
+      "tokens": [
+        "4",
+        "4041",
+        "2912902",
+        "00"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[2].date",
+      "tokens": [
+        "2026-11-12"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[2].summary_en",
+      "tokens": [
+        "700,000",
+        "2,000,000,000",
+        "2026-11-13",
+        "2027-02-28"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[2].magnitude_text",
+      "tokens": [
+        "700,000",
+        "1.30%",
+        "53,820,840",
+        "2026-09-30",
+        "2.0",
+        "1,473,694"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[2].source_url",
+      "tokens": [
+        "4",
+        "4041",
+        "2912904",
+        "00"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[34].date",
+      "tokens": [
+        "2026-11-03"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[34].event_type",
+      "tokens": [
+        "1",
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[34].title_original",
+      "tokens": [
+        "1",
+        "27",
+        "22.5%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[34].summary_en",
+      "tokens": [
+        "1",
+        "2026",
+        "27",
+        "740.01",
+        "1",
+        "2025",
+        "26",
+        "680.8",
+        "149.39",
+        "121.94",
+        "9.61",
+        "9.44",
+        "7.78",
+        "7.10",
+        "2.20",
+        "10"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[34].magnitude_text",
+      "tokens": [
+        "1",
+        "2026",
+        "27",
+        "740.01",
+        "680.8",
+        "149.39",
+        "121.94",
+        "22.5%",
+        "9.61",
+        "9.44",
+        "7.78",
+        "7.10",
+        "2",
+        "2026",
+        "27",
+        "369.13",
+        "332.74",
+        "61.78",
+        "70.44",
+        "2.20"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[34].source_url",
+      "tokens": [
+        "162",
+        "7",
+        "6",
+        "9",
+        "57",
+        "2",
+        "7319",
+        "7372368",
+        "63",
+        "7822308179",
+        "98",
+        "34",
+        "6",
+        "4708",
+        "807",
+        "9"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[30].date",
+      "tokens": [
+        "2026-10-28"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[30].summary_en",
+      "tokens": [
+        "0.3146",
+        "0.3353",
+        "22,915,397.16",
+        "30",
+        "2026,",
+        "230.4",
+        "2,973.8",
+        "20%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[30].magnitude_text",
+      "tokens": [
+        "+1.5%",
+        "0.3100",
+        "0.3146",
+        "22,915,397.16",
+        "9.9%",
+        "230.4"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[30].confidence_note",
+      "tokens": [
+        "28",
+        "2026",
+        "403,"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[30].source_url",
+      "tokens": [
+        "2026",
+        "10",
+        "20261028",
+        "191096"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[32].date",
+      "tokens": [
+        "2026-10-15"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[32].event_type",
+      "tokens": [
+        "2025",
+        "26"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[32].title_original",
+      "tokens": [
+        "64",
+        "2025",
+        "26"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[32].summary_en",
+      "tokens": [
+        "2025",
+        "26",
+        "1,472.84",
+        "2024",
+        "25",
+        "1,584.94",
+        "267.48",
+        "381.64",
+        "19.07",
+        "+5.77%",
+        "15.89",
+        "5.66%",
+        "8,645",
+        "2026",
+        "27",
+        "800",
+        "505",
+        "425",
+        "408"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[32].magnitude_text",
+      "tokens": [
+        "19.07",
+        "5.77%",
+        "15.89",
+        "0.13%",
+        "8,645",
+        "5.66%",
+        "9,164",
+        "1,472.84",
+        "1,584.94",
+        "267.48",
+        "381.64",
+        "2026",
+        "27",
+        "800",
+        "2025",
+        "26",
+        "325.79",
+        "321.95"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[32].confidence_note",
+      "tokens": [
+        "2025",
+        "26",
+        "35",
+        "38",
+        "81",
+        "33",
+        "36",
+        "79"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[32].source_url",
+      "tokens": [
+        "6",
+        "4353",
+        "1",
+        "2025",
+        "26"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[31].date",
+      "tokens": [
+        "2026-10-07"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[31].title_original",
+      "tokens": [
+        "2026"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[31].summary_en",
+      "tokens": [
+        "68.216%",
+        "81.35%",
+        "4,511,571",
+        "11.03%",
+        "5,220,254",
+        "12.91%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[31].magnitude_text",
+      "tokens": [
+        "20.75%",
+        "100",
+        "68.216",
+        "11.03",
+        "81.35%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[31].confidence_note",
+      "tokens": [
+        "403"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[31].source_url",
+      "tokens": [
+        "2026",
+        "10",
+        "20261007",
+        "190283"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[1].date",
+      "tokens": [
+        "2026-09-02"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[0].ticker",
+      "tokens": [
+        "1515"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[1].summary_en",
+      "tokens": [
+        "2026",
+        "2026-02-27",
+        "1,955,400",
+        "5,231,379,600",
+        "2026-08-31"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[1].magnitude_text",
+      "tokens": [
+        "1,955,400",
+        "2.44%",
+        "80,000,000",
+        "39.1%",
+        "52.3%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[1].source_url",
+      "tokens": [
+        "2",
+        "2026",
+        "1515",
+        "20260902530637"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[33].date",
+      "tokens": [
+        "2026-08-24"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[33].event_type",
+      "tokens": [
+        "64.69%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[33].title_original",
+      "tokens": [
+        "7",
+        "2025",
+        "26"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[33].summary_en",
+      "tokens": [
+        "2025",
+        "26",
+        "131,624,088",
+        "64.69%",
+        "108,552,846",
+        "53.35%",
+        "23,071,242",
+        "11.34%",
+        "71,861,123",
+        "35.31%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[33].magnitude_text",
+      "tokens": [
+        "64.69%",
+        "53.35%",
+        "11.34%",
+        "71,861,123",
+        "35.31%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[33].confidence_note",
+      "tokens": [
+        "7",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[33].source_type",
+      "tokens": [
+        "7"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[33].source_url",
+      "tokens": [
+        "69",
+        "3",
+        "544",
+        "0",
+        "2025",
+        "26"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[28].date",
+      "tokens": [
+        "2026-07-09"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[28].summary_en",
+      "tokens": [
+        "2026-10-01",
+        "2",
+        "2026",
+        "1,060"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[28].magnitude_text",
+      "tokens": [
+        "484",
+        "44.5",
+        "53.3%",
+        "907.7",
+        "2026-06-30",
+        "1,060",
+        "116.8%",
+        "2025",
+        "1,900",
+        "1,000"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[28].confidence_note",
+      "tokens": [
+        "2",
+        "2026",
+        "3",
+        "2026"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[28].extra_sources[0].label",
+      "tokens": [
+        "9",
+        "2026",
+        "484",
+        "44.5",
+        "1,900",
+        "1,000"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[28].source_url",
+      "tokens": [
+        "364",
+        "95",
+        "2",
+        "4",
+        "8",
+        "4",
+        "7",
+        "8",
+        "23",
+        "7",
+        "1",
+        "9",
+        "4",
+        "3",
+        "2",
+        "2026"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[7].date",
+      "tokens": [
+        "2026-05-01"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[2].ticker",
+      "tokens": [
+        "5210"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[7].event_type",
+      "tokens": [
+        "11",
+        "5%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[7].title_original",
+      "tokens": [
+        "11",
+        "2"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[7].summary_en",
+      "tokens": [
+        "3.77%",
+        "5.27%",
+        "5%",
+        "463,200",
+        "2026-02-24",
+        "2026-04-23"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[7].magnitude_text",
+      "tokens": [
+        "1.50",
+        "463,200",
+        "4.16%",
+        "11,145,249"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[7].source_url",
+      "tokens": [
+        "2",
+        "100",
+        "0"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[29].date",
+      "tokens": [
+        "2026-04-23"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[29].title_original",
+      "tokens": [
+        "23,",
+        "2026"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[29].summary_en",
+      "tokens": [
+        "2025",
+        "2024",
+        "2.75",
+        "10%",
+        "10%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[29].magnitude_text",
+      "tokens": [
+        "2025",
+        "0,",
+        "2.75",
+        "2024",
+        "28",
+        "2025,",
+        "100%",
+        "10%",
+        "2,104,020"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[29].extra_sources[0].label",
+      "tokens": [
+        "28",
+        "2025",
+        "2024",
+        "2.75"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[29].source_url",
+      "tokens": [
+        "23",
+        "2026"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[22].date",
+      "tokens": [
+        "2026-04-15"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[22].title_original",
+      "tokens": [
+        "2025",
+        "2026"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[22].summary_en",
+      "tokens": [
+        "2025",
+        "26",
+        "6.6%",
+        "7.1%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[22].magnitude_text",
+      "tokens": [
+        "0.5",
+        "7.1%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[22].source_url",
+      "tokens": [
+        "260415"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[15].date",
+      "tokens": [
+        "2026-04-09"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[6].ticker",
+      "tokens": [
+        "460860"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[15].summary_en",
+      "tokens": [
+        "1,839,008",
+        "9,030,",
+        "16,614,545,360",
+        "33.71%",
+        "37.41%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[15].magnitude_text",
+      "tokens": [
+        "1,839,008",
+        "3.70%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[15].source_url",
+      "tokens": [
+        "001",
+        "20260409001881"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[13].date",
+      "tokens": [
+        "2026-03-25"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[4].ticker",
+      "tokens": [
+        "000670"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[13].summary_en",
+      "tokens": [
+        "203,500",
+        "2026-04-15",
+        "18,410,683"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[13].magnitude_text",
+      "tokens": [
+        "203,500",
+        "1.13%",
+        "18,614,183",
+        "3",
+        "2026",
+        "3.0"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[13].confidence_note",
+      "tokens": [
+        "203,500",
+        "2026-04-15",
+        "2026",
+        "3"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[13].source_url",
+      "tokens": [
+        "001",
+        "20260325801490"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[16].date",
+      "tokens": [
+        "2026-03-13"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[6].ticker",
+      "tokens": [
+        "460860"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[16].title_original",
+      "tokens": [
+        "2025.12"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[16].summary_en",
+      "tokens": [
+        "700",
+        "2023",
+        "600",
+        "2024",
+        "400",
+        "2025",
+        "2025",
+        "19.82",
+        "29.73",
+        "2024"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[16].magnitude_text",
+      "tokens": [
+        "33.3%",
+        "600",
+        "400",
+        "33.3%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[16].source_url",
+      "tokens": [
+        "2026",
+        "03",
+        "13",
+        "000713",
+        "20260313002050",
+        "11011"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[6].date",
+      "tokens": [
+        "2026-03-10"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[2].ticker",
+      "tokens": [
+        "5210"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[6].event_type",
+      "tokens": [
+        "10"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[6].title_original",
+      "tokens": [
+        "10",
+        "2"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[6].summary_en",
+      "tokens": [
+        "2",
+        "5.27%",
+        "6.97%",
+        "2026-01-06",
+        "2026-03-03"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[6].magnitude_text",
+      "tokens": [
+        "1.70",
+        "587,700",
+        "11,145,249"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[6].source_url",
+      "tokens": [
+        "2",
+        "100",
+        "4"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[11].date",
+      "tokens": [
+        "2026-02-27"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[3].ticker",
+      "tokens": [
+        "5707"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[11].title_original",
+      "tokens": [
+        "1"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[11].summary_en",
+      "tokens": [
+        "35,000",
+        "100"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[11].magnitude_text",
+      "tokens": [
+        "3,500,000",
+        "25.76%",
+        "13,585,521",
+        "6,136,760,000",
+        "1,736",
+        "2026-03-17",
+        "2028-03-17"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[11].source_url",
+      "tokens": [
+        "20260227"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[0].date",
+      "tokens": [
+        "2026-02-27"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[0].ticker",
+      "tokens": [
+        "1515"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[0].summary_en",
+      "tokens": [
+        "5,000,000",
+        "10,000",
+        "2026-04-01",
+        "2027-01-29",
+        "2027-03-31"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[0].magnitude_text",
+      "tokens": [
+        "5,000,000",
+        "6.3%",
+        "10.0"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[0].source_url",
+      "tokens": [
+        "2",
+        "15150",
+        "140120260227571640"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[27].date",
+      "tokens": [
+        "2026-02-17"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[27].event_type",
+      "tokens": [
+        "2025"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[27].title_original",
+      "tokens": [
+        "1",
+        "31",
+        "2025"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[27].summary_en",
+      "tokens": [
+        "749.9",
+        "41.6",
+        "2024",
+        "36.8",
+        "5.6%",
+        "0.55",
+        "2024",
+        "0.50",
+        "250,000",
+        "0.89%",
+        "2026",
+        "41.6"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[27].magnitude_text",
+      "tokens": [
+        "+10%",
+        "0.50",
+        "0.55",
+        "250,000",
+        "0.89%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[27].source_url",
+      "tokens": [
+        "7",
+        "1",
+        "31",
+        "2025"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[12].date",
+      "tokens": [
+        "2025-12-18"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[4].ticker",
+      "tokens": [
+        "000670"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[12].summary_en",
+      "tokens": [
+        "1,030,500",
+        "2025-12-26",
+        "18,077,950"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[12].magnitude_text",
+      "tokens": [
+        "1,030,500",
+        "5.40%",
+        "19,108,450",
+        "15,191,373,114"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[12].confidence_note",
+      "tokens": [
+        "2025"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[12].source_url",
+      "tokens": [
+        "001",
+        "20251218800677"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[25].date",
+      "tokens": [
+        "2025-11-13"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[25].event_type",
+      "tokens": [
+        "2025"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[25].title_original",
+      "tokens": [
+        "2025"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[25].summary_en",
+      "tokens": [
+        "2,150",
+        "2,250",
+        "2,100",
+        "2,300",
+        "6.5",
+        "6.8%",
+        "6.5",
+        "7.5%",
+        "80"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[25].magnitude_text",
+      "tokens": [
+        "0.7",
+        "7.5%",
+        "6.8%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[25].source_url",
+      "tokens": [
+        "2025"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[14].date",
+      "tokens": [
+        "2025-10-31"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[5].ticker",
+      "tokens": [
+        "003240"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[14].summary_en",
+      "tokens": [
+        "318,581,482,019",
+        "271,769",
+        "2025-10-31",
+        "2025"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[14].magnitude_text",
+      "tokens": [
+        "271,769",
+        "24.41%",
+        "21.07%",
+        "1,113,400",
+        "271,769",
+        "607,102",
+        "1,172,251"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[14].source_url",
+      "tokens": [
+        "2025",
+        "10",
+        "31",
+        "000835",
+        "20251031001727",
+        "11326"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[18].date",
+      "tokens": [
+        "2025-04-11"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[18].event_type",
+      "tokens": [
+        "28"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[18].summary_en",
+      "tokens": [
+        "28",
+        "500",
+        "130",
+        "2024"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[18].magnitude_text",
+      "tokens": [
+        "500",
+        "250",
+        "58.3%",
+        "856.9",
+        "2024-12-31"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[18].source_url",
+      "tokens": [
+        "23791"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[10].date",
+      "tokens": [
+        "2025-03-13"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[3].ticker",
+      "tokens": [
+        "5707"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[10].event_type",
+      "tokens": [
+        "7.5"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[10].summary_en",
+      "tokens": [
+        "2025-02-27"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[10].magnitude_text",
+      "tokens": [
+        "3,000,000",
+        "1,000",
+        "3,000,000,000",
+        "17,537,026",
+        "256.60",
+        "4,500,000,875",
+        "13,585,521"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[10].source_url",
+      "tokens": [
+        "2",
+        "57070",
+        "140120250313593548"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[20].date",
+      "tokens": [
+        "2025-02-28"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[20].event_type",
+      "tokens": [
+        "2025"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[20].summary_en",
+      "tokens": [
+        "750,093",
+        "25",
+        "2025",
+        "2,707,682",
+        "2,917,118",
+        "2025"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[20].magnitude_text",
+      "tokens": [
+        "750,093",
+        "1.38%",
+        "54,286,986",
+        "2024-12-31",
+        "2025",
+        "2,707,682",
+        "4.99%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[20].confidence_note",
+      "tokens": [
+        "2025",
+        "2025"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[20].source_url",
+      "tokens": [
+        "2025",
+        "77"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[9].date",
+      "tokens": [
+        "2024-12-18"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[3].ticker",
+      "tokens": [
+        "5707"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[9].summary_en",
+      "tokens": [
+        "7.5",
+        "160"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[9].magnitude_text",
+      "tokens": [
+        "7.5",
+        "3.0",
+        "4.5",
+        "129.5%",
+        "27.0%",
+        "3",
+        "2024",
+        "3",
+        "2024",
+        "46",
+        "2.5%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[9].source_url",
+      "tokens": [
+        "20241218",
+        "1"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[21].date",
+      "tokens": [
+        "2024-12-09"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[21].event_type",
+      "tokens": [
+        "450"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[21].summary_en",
+      "tokens": [
+        "450",
+        "100",
+        "3,500",
+        "2028"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[21].magnitude_text",
+      "tokens": [
+        "100",
+        "24.5%",
+        "408",
+        "2024",
+        "25"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[21].source_url",
+      "tokens": [
+        "232640"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[19].date",
+      "tokens": [
+        "2024-11-22"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[19].event_type",
+      "tokens": [
+        "200"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[19].summary_en",
+      "tokens": [
+        "200",
+        "24",
+        "25",
+        "2025-02-21"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[19].magnitude_text",
+      "tokens": [
+        "200",
+        "10.5%",
+        "1.9",
+        "2025-12-31",
+        "20%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[19].source_url",
+      "tokens": [
+        "2024",
+        "25"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[17].date",
+      "tokens": [
+        "2024-11-04"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[17].title_original",
+      "tokens": [
+        "17"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[17].summary_en",
+      "tokens": [
+        "45%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[17].magnitude_text",
+      "tokens": [
+        "2024-11-04",
+        "18.50",
+        "2025-01-23"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[17].extra_sources[0].label",
+      "tokens": [
+        "23",
+        "2025",
+        "18.50"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[17].source_url",
+      "tokens": [
+        "2024",
+        "20241104",
+        "17"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[26].date",
+      "tokens": [
+        "2024-08-09"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[26].event_type",
+      "tokens": [
+        "2024"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[26].title_original",
+      "tokens": [
+        "2024"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[26].summary_en",
+      "tokens": [
+        "2024",
+        "2023",
+        "47.2",
+        "2023,",
+        "2024",
+        "36.8"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[26].magnitude_text",
+      "tokens": [
+        "2024",
+        "2023",
+        "47.2",
+        "2024",
+        "36.8",
+        "2023",
+        "47.2",
+        "22.0%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[26].extra_sources[0].label",
+      "tokens": [
+        "18",
+        "2025",
+        "2024",
+        "36.8"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[26].source_url",
+      "tokens": [
+        "7",
+        "2024"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[24].date",
+      "tokens": [
+        "2024-07-17"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[24].event_type",
+      "tokens": [
+        "2024"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[24].title_original",
+      "tokens": [
+        "2024",
+        "2024"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[24].summary_en",
+      "tokens": [
+        "2,300",
+        "2,400",
+        "2,400",
+        "2,600",
+        "6.0",
+        "7.0%",
+        "8.0",
+        "9.0%",
+        "100",
+        "120",
+        "1",
+        "2024",
+        "11.8%",
+        "52.6%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[24].magnitude_text",
+      "tokens": [
+        "6.0%",
+        "2,500",
+        "2,350",
+        "2.0",
+        "8.5%",
+        "6.5%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[24].source_url",
+      "tokens": [
+        "2024",
+        "2024"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[8].date",
+      "tokens": [
+        "2023-11-24"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[2].ticker",
+      "tokens": [
+        "5210"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[8].event_type",
+      "tokens": [
+        "69%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[8].summary_en",
+      "tokens": [
+        "69%",
+        "50%",
+        "15",
+        "2.1",
+        "2019"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[8].magnitude_text",
+      "tokens": [
+        "2.1",
+        "69%"
+      ]
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[8].source_url",
+      "tokens": [
+        "2023",
+        "11",
+        "20231124",
+        "0307"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[0].ticker",
+      "tokens": [
+        "1515"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[0].kill_criteria[0]",
+      "tokens": [
+        "3",
+        "2027"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[1].date",
+      "tokens": [
+        "2026-09-02"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[1].magnitude_text",
+      "tokens": [
+        "1,955,400",
+        "2.44%",
+        "80,000,000",
+        "39.1%",
+        "52.3%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[0].date",
+      "tokens": [
+        "2026-02-27"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[0].magnitude_text",
+      "tokens": [
+        "5,000,000",
+        "6.3%",
+        "10.0"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[0].market_cap.value",
+      "tokens": [
+        "196.7"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[0].market_cap.as_of",
+      "tokens": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[1].thesis",
+      "tokens": [
+        "50"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[3].date",
+      "tokens": [
+        "2026-12-11"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[3].magnitude_text",
+      "tokens": [
+        "90,600",
+        "0.16%",
+        "12.94%",
+        "17.23%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[4].date",
+      "tokens": [
+        "2026-11-12"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[4].magnitude_text",
+      "tokens": [
+        "10",
+        "+6.25%",
+        "160",
+        "170",
+        "14,200",
+        "16,300",
+        "+14.8%",
+        "15,800",
+        "17,300",
+        "+9.5%",
+        "1",
+        "6,873",
+        "4,800",
+        "+43.2%",
+        "50%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[2].date",
+      "tokens": [
+        "2026-11-12"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[2].magnitude_text",
+      "tokens": [
+        "700,000",
+        "1.30%",
+        "53,820,840",
+        "2026-09-30",
+        "2.0",
+        "1,473,694"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[5].date",
+      "tokens": [
+        "2026-11-30"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[1].market_cap.value",
+      "tokens": [
+        "221.7"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[1].market_cap.as_of",
+      "tokens": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[1].market_cap.note",
+      "tokens": [
+        "55,294,534",
+        "2026-11-30"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[2].ticker",
+      "tokens": [
+        "5210"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[2].thesis",
+      "tokens": [
+        "5"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[2].kill_criteria[0]",
+      "tokens": [
+        "52"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[2].kill_criteria[2]",
+      "tokens": [
+        "50"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[8].date",
+      "tokens": [
+        "2023-11-24"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[8].event_type",
+      "tokens": [
+        "69%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[8].magnitude_text",
+      "tokens": [
+        "2.1",
+        "69%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[7].date",
+      "tokens": [
+        "2026-05-01"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[7].event_type",
+      "tokens": [
+        "11",
+        "5%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[7].magnitude_text",
+      "tokens": [
+        "1.50",
+        "463,200",
+        "4.16%",
+        "11,145,249"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[6].date",
+      "tokens": [
+        "2026-03-10"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[6].event_type",
+      "tokens": [
+        "10"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[6].magnitude_text",
+      "tokens": [
+        "1.70",
+        "587,700",
+        "11,145,249"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[2].market_cap.value",
+      "tokens": [
+        "31.73"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[2].market_cap.as_of",
+      "tokens": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[2].market_cap.note",
+      "tokens": [
+        "28.78",
+        "2026-12-21"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[2].free_float.value",
+      "tokens": [
+        "8.99"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[3].ticker",
+      "tokens": [
+        "5707"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[11].date",
+      "tokens": [
+        "2026-02-27"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[11].magnitude_text",
+      "tokens": [
+        "3,500,000",
+        "25.76%",
+        "13,585,521",
+        "6,136,760,000",
+        "1,736",
+        "2026-03-17",
+        "2028-03-17"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[9].date",
+      "tokens": [
+        "2024-12-18"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[9].magnitude_text",
+      "tokens": [
+        "7.5",
+        "3.0",
+        "4.5",
+        "129.5%",
+        "27.0%",
+        "3",
+        "2024",
+        "3",
+        "2024",
+        "46",
+        "2.5%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[10].date",
+      "tokens": [
+        "2025-03-13"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[10].event_type",
+      "tokens": [
+        "7.5"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[10].magnitude_text",
+      "tokens": [
+        "3,000,000",
+        "1,000",
+        "3,000,000,000",
+        "17,537,026",
+        "256.60",
+        "4,500,000,875",
+        "13,585,521"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[3].market_cap.value",
+      "tokens": [
+        "10.66"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[3].market_cap.as_of",
+      "tokens": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[4].ticker",
+      "tokens": [
+        "000670"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[13].date",
+      "tokens": [
+        "2026-03-25"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[13].magnitude_text",
+      "tokens": [
+        "203,500",
+        "1.13%",
+        "18,614,183",
+        "3",
+        "2026",
+        "3.0"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[12].date",
+      "tokens": [
+        "2025-12-18"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[12].magnitude_text",
+      "tokens": [
+        "1,030,500",
+        "5.40%",
+        "19,108,450",
+        "15,191,373,114"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[4].market_cap.value",
+      "tokens": [
+        "534.75"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[4].market_cap.as_of",
+      "tokens": [
+        "2026-12-18"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[5].ticker",
+      "tokens": [
+        "003240"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[14].date",
+      "tokens": [
+        "2025-10-31"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[14].magnitude_text",
+      "tokens": [
+        "271,769",
+        "24.41%",
+        "21.07%",
+        "1,113,400",
+        "271,769",
+        "607,102",
+        "1,172,251"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[5].market_cap.value",
+      "tokens": [
+        "831.53"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[5].market_cap.as_of",
+      "tokens": [
+        "2026-12-22"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[5].free_float.value",
+      "tokens": [
+        "21.07%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[6].ticker",
+      "tokens": [
+        "460860"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[6].thesis",
+      "tokens": [
+        "2023"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[15].date",
+      "tokens": [
+        "2026-04-09"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[15].magnitude_text",
+      "tokens": [
+        "1,839,008",
+        "3.70%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[16].date",
+      "tokens": [
+        "2026-03-13"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[16].magnitude_text",
+      "tokens": [
+        "33.3%",
+        "600",
+        "400",
+        "33.3%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[6].market_cap.value",
+      "tokens": [
+        "465.82"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[6].market_cap.as_of",
+      "tokens": [
+        "2026-12-21"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[6].free_float.value",
+      "tokens": [
+        "57.46%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[7].thesis",
+      "tokens": [
+        "28"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[7].kill_criteria[0]",
+      "tokens": [
+        "28",
+        "500"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[7].kill_criteria[1]",
+      "tokens": [
+        "1"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[18].date",
+      "tokens": [
+        "2025-04-11"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[18].event_type",
+      "tokens": [
+        "28"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[18].magnitude_text",
+      "tokens": [
+        "500",
+        "250",
+        "58.3%",
+        "856.9",
+        "2024-12-31"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[17].date",
+      "tokens": [
+        "2024-11-04"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[17].magnitude_text",
+      "tokens": [
+        "2024-11-04",
+        "18.50",
+        "2025-01-23"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[17].extra_sources[0].label",
+      "tokens": [
+        "23",
+        "2025",
+        "18.50"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[7].market_cap.value",
+      "tokens": [
+        "2,171.6"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[7].market_cap.as_of",
+      "tokens": [
+        "2025-12-31"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[8].thesis",
+      "tokens": [
+        "200"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[8].kill_criteria[0]",
+      "tokens": [
+        "200"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[8].kill_criteria[1]",
+      "tokens": [
+        "1.5"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[20].date",
+      "tokens": [
+        "2025-02-28"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[20].event_type",
+      "tokens": [
+        "2025"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[20].magnitude_text",
+      "tokens": [
+        "750,093",
+        "1.38%",
+        "54,286,986",
+        "2024-12-31",
+        "2025",
+        "2,707,682",
+        "4.99%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[19].date",
+      "tokens": [
+        "2024-11-22"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[19].event_type",
+      "tokens": [
+        "200"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[19].magnitude_text",
+      "tokens": [
+        "200",
+        "10.5%",
+        "1.9",
+        "2025-12-31",
+        "20%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[8].market_cap.value",
+      "tokens": [
+        "1.9"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[8].market_cap.as_of",
+      "tokens": [
+        "2025-12-31"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[8].free_float.value",
+      "tokens": [
+        "58.7%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[9].thesis",
+      "tokens": [
+        "175",
+        "100",
+        "338"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[9].kill_criteria[0]",
+      "tokens": [
+        "2025",
+        "26"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[9].kill_criteria[2]",
+      "tokens": [
+        "100"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[21].date",
+      "tokens": [
+        "2024-12-09"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[21].event_type",
+      "tokens": [
+        "450"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[21].magnitude_text",
+      "tokens": [
+        "100",
+        "24.5%",
+        "408",
+        "2024",
+        "25"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[23].date",
+      "tokens": [
+        "2026-11-12"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[23].event_type",
+      "tokens": [
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[23].magnitude_text",
+      "tokens": [
+        "5.6",
+        "6.6%",
+        "6.1%",
+        "6.6%",
+        "2025",
+        "26,"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[23].extra_sources[0].label",
+      "tokens": [
+        "2025",
+        "2026,",
+        "10",
+        "2026",
+        "6.6%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[22].date",
+      "tokens": [
+        "2026-04-15"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[22].magnitude_text",
+      "tokens": [
+        "0.5",
+        "7.1%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[9].market_cap.value",
+      "tokens": [
+        "338"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[9].market_cap.as_of",
+      "tokens": [
+        "2026-03-31"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[10].thesis",
+      "tokens": [
+        "1.7",
+        "2024",
+        "25"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[10].kill_criteria[0]",
+      "tokens": [
+        "6.5%",
+        "2026"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[24].date",
+      "tokens": [
+        "2024-07-17"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[24].event_type",
+      "tokens": [
+        "2024"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[24].magnitude_text",
+      "tokens": [
+        "6.0%",
+        "2,500",
+        "2,350",
+        "2.0",
+        "8.5%",
+        "6.5%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[25].date",
+      "tokens": [
+        "2025-11-13"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[25].event_type",
+      "tokens": [
+        "2025"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[25].magnitude_text",
+      "tokens": [
+        "0.7",
+        "7.5%",
+        "6.8%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[10].market_cap.value",
+      "tokens": [
+        "1,721.9"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[10].market_cap.as_of",
+      "tokens": [
+        "2025-12-31"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[11].thesis",
+      "tokens": [
+        "12",
+        "5.6",
+        "2025"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[11].kill_criteria[0]",
+      "tokens": [
+        "2026"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[11].kill_criteria[1]",
+      "tokens": [
+        "120"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[27].date",
+      "tokens": [
+        "2026-02-17"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[27].event_type",
+      "tokens": [
+        "2025"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[27].magnitude_text",
+      "tokens": [
+        "+10%",
+        "0.50",
+        "0.55",
+        "250,000",
+        "0.89%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[26].date",
+      "tokens": [
+        "2024-08-09"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[26].event_type",
+      "tokens": [
+        "2024"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[26].magnitude_text",
+      "tokens": [
+        "2024",
+        "2023",
+        "47.2",
+        "2024",
+        "36.8",
+        "2023",
+        "47.2",
+        "22.0%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[26].extra_sources[0].label",
+      "tokens": [
+        "18",
+        "2025",
+        "2024",
+        "36.8"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[12].thesis",
+      "tokens": [
+        "1.06"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[12].kill_criteria[0]",
+      "tokens": [
+        "6"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[28].date",
+      "tokens": [
+        "2026-07-09"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[28].magnitude_text",
+      "tokens": [
+        "484",
+        "44.5",
+        "53.3%",
+        "907.7",
+        "2026-06-30",
+        "1,060",
+        "116.8%",
+        "2025",
+        "1,900",
+        "1,000"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[28].extra_sources[0].label",
+      "tokens": [
+        "9",
+        "2026",
+        "484",
+        "44.5",
+        "1,900",
+        "1,000"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[29].date",
+      "tokens": [
+        "2026-04-23"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[29].magnitude_text",
+      "tokens": [
+        "2025",
+        "0,",
+        "2.75",
+        "2024",
+        "28",
+        "2025,",
+        "100%",
+        "10%",
+        "2,104,020"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[29].extra_sources[0].label",
+      "tokens": [
+        "28",
+        "2025",
+        "2024",
+        "2.75"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[12].market_cap.value",
+      "tokens": [
+        "907.7"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[12].market_cap.as_of",
+      "tokens": [
+        "2026-06-30"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[13].thesis",
+      "tokens": [
+        "2.97"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[30].date",
+      "tokens": [
+        "2026-10-28"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[30].magnitude_text",
+      "tokens": [
+        "+1.5%",
+        "0.3100",
+        "0.3146",
+        "22,915,397.16",
+        "9.9%",
+        "230.4"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[31].date",
+      "tokens": [
+        "2026-10-07"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[31].magnitude_text",
+      "tokens": [
+        "20.75%",
+        "100",
+        "68.216",
+        "11.03",
+        "81.35%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[13].free_float.value",
+      "tokens": [
+        "20.75%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[14].kill_criteria[0]",
+      "tokens": [
+        "3.50",
+        "2030"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[14].kill_criteria[1]",
+      "tokens": [
+        "2025",
+        "26"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[34].date",
+      "tokens": [
+        "2026-11-03"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[34].event_type",
+      "tokens": [
+        "1",
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[34].magnitude_text",
+      "tokens": [
+        "1",
+        "2026",
+        "27",
+        "740.01",
+        "680.8",
+        "149.39",
+        "121.94",
+        "22.5%",
+        "9.61",
+        "9.44",
+        "7.78",
+        "7.10",
+        "2",
+        "2026",
+        "27",
+        "369.13",
+        "332.74",
+        "61.78",
+        "70.44",
+        "2.20"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[32].date",
+      "tokens": [
+        "2026-10-15"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[32].event_type",
+      "tokens": [
+        "2025",
+        "26"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[32].magnitude_text",
+      "tokens": [
+        "19.07",
+        "5.77%",
+        "15.89",
+        "0.13%",
+        "8,645",
+        "5.66%",
+        "9,164",
+        "1,472.84",
+        "1,584.94",
+        "267.48",
+        "381.64",
+        "2026",
+        "27",
+        "800",
+        "2025",
+        "26",
+        "325.79",
+        "321.95"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[33].date",
+      "tokens": [
+        "2026-08-24"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[33].event_type",
+      "tokens": [
+        "64.69%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[33].magnitude_text",
+      "tokens": [
+        "64.69%",
+        "53.35%",
+        "11.34%",
+        "71,861,123",
+        "35.31%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[14].market_cap.value",
+      "tokens": [
+        "48.42"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[14].market_cap.as_of",
+      "tokens": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[14].market_cap.note",
+      "tokens": [
+        "533286"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[14].free_float.value",
+      "tokens": [
+        "35.31%"
+      ]
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "last_review_date",
+      "tokens": [
+        "2026-11-01"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "last_review_date",
+      "tokens": [
+        "2026-11-01"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "last_review_date",
+      "tokens": [
+        "2026-11-01"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[23].event_type",
+      "tokens": [
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[23].title_original",
+      "tokens": [
+        "2",
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[23].summary_en",
+      "tokens": [
+        "2",
+        "2026",
+        "27",
+        "5.6",
+        "6.6%",
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[23].magnitude_text",
+      "tokens": [
+        "5.6",
+        "6.6%",
+        "6.1%",
+        "6.6%",
+        "2025",
+        "26,"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[23].date",
+      "tokens": [
+        "2026-11-12"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[23].date_as_of",
+      "tokens": [
+        "2",
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[23].extra_sources[0].label",
+      "tokens": [
+        "2025",
+        "2026,",
+        "10",
+        "2026",
+        "6.6%"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[34].event_type",
+      "tokens": [
+        "1",
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[32].event_type",
+      "tokens": [
+        "2025",
+        "26"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[32].date",
+      "tokens": [
+        "2026-10-15"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[4].date",
+      "tokens": [
+        "2026-11-12"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[2].date",
+      "tokens": [
+        "2026-11-12"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[0].ticker",
+      "tokens": [
+        "1515"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[0].date",
+      "tokens": [
+        "2026-02-27"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[4].ticker",
+      "tokens": [
+        "000670"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[12].date",
+      "tokens": [
+        "2025-12-18"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[18].event_type",
+      "tokens": [
+        "28"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[18].date",
+      "tokens": [
+        "2025-04-11"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[19].event_type",
+      "tokens": [
+        "200"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[19].date",
+      "tokens": [
+        "2024-11-22"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[2].ticker",
+      "tokens": [
+        "5210"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[8].event_type",
+      "tokens": [
+        "69%"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[8].date",
+      "tokens": [
+        "2023-11-24"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[3].ticker",
+      "tokens": [
+        "5707"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/assets.geo.json",
+      "field": "assets[4].location",
+      "tokens": [
+        "10",
+        "971",
+        "8101,"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/assets.geo.json",
+      "field": "assets[4].source_note",
+      "tokens": [
+        "36.9483958",
+        "140.8738402"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/assets.geo.json",
+      "field": "assets[10].location",
+      "tokens": [
+        "69168"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/assets.geo.json",
+      "field": "assets[12].location",
+      "tokens": [
+        "22,",
+        "74200"
+      ]
+    },
+    {
+      "view": "monday",
+      "file": "data/assets.geo.json",
+      "field": "assets[12].source_note",
+      "tokens": [
+        "63.7483",
+        "27.0085"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "last_review_date",
+      "tokens": [
+        "2026-11-01"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[23].event_type",
+      "tokens": [
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[23].summary_en",
+      "tokens": [
+        "2",
+        "2026",
+        "27",
+        "5.6",
+        "6.6%",
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[23].magnitude_text",
+      "tokens": [
+        "5.6",
+        "6.6%",
+        "6.1%",
+        "6.6%",
+        "2025",
+        "26,"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[23].date",
+      "tokens": [
+        "2026-11-12"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[23].date_as_of",
+      "tokens": [
+        "2",
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[23].extra_sources[0].label",
+      "tokens": [
+        "2025",
+        "2026,",
+        "10",
+        "2026",
+        "6.6%"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[4].summary_en",
+      "tokens": [
+        "1",
+        "170",
+        "85,",
+        "85"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[4].magnitude_text",
+      "tokens": [
+        "10",
+        "+6.25%",
+        "160",
+        "170",
+        "14,200",
+        "16,300",
+        "+14.8%",
+        "15,800",
+        "17,300",
+        "+9.5%",
+        "1",
+        "6,873",
+        "4,800",
+        "+43.2%",
+        "50%"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[4].date",
+      "tokens": [
+        "2026-11-12"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[2].summary_en",
+      "tokens": [
+        "700,000",
+        "2,000,000,000",
+        "2026-11-13",
+        "2027-02-28"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[2].magnitude_text",
+      "tokens": [
+        "700,000",
+        "1.30%",
+        "53,820,840",
+        "2026-09-30",
+        "2.0",
+        "1,473,694"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[2].date",
+      "tokens": [
+        "2026-11-12"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[34].event_type",
+      "tokens": [
+        "1",
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[34].summary_en",
+      "tokens": [
+        "1",
+        "2026",
+        "27",
+        "740.01",
+        "1",
+        "2025",
+        "26",
+        "680.8",
+        "149.39",
+        "121.94",
+        "9.61",
+        "9.44",
+        "7.78",
+        "7.10",
+        "2.20",
+        "10"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[34].magnitude_text",
+      "tokens": [
+        "1",
+        "2026",
+        "27",
+        "740.01",
+        "680.8",
+        "149.39",
+        "121.94",
+        "22.5%",
+        "9.61",
+        "9.44",
+        "7.78",
+        "7.10",
+        "2",
+        "2026",
+        "27",
+        "369.13",
+        "332.74",
+        "61.78",
+        "70.44",
+        "2.20"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[34].date",
+      "tokens": [
+        "2026-11-03"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[34].date_as_of",
+      "tokens": [
+        "2026-11-03",
+        "2026-09-30"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[3].summary_en",
+      "tokens": [
+        "90,600",
+        "344,585,500",
+        "2026-11-13",
+        "2026-11-30"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[3].magnitude_text",
+      "tokens": [
+        "90,600",
+        "0.16%",
+        "12.94%",
+        "17.23%"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[3].date",
+      "tokens": [
+        "2026-12-11"
+      ]
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[3].date_as_of",
+      "tokens": [
+        "2026-11-13",
+        "2026-11-30"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[0].ticker",
+      "tokens": [
+        "1515"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[0].source_note",
+      "tokens": [
+        "2026"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[0].ticker",
+      "tokens": [
+        "1515"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[2].location",
+      "tokens": [
+        "300",
+        "933",
+        "8507,"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[2].source_note",
+      "tokens": [
+        "36.7659",
+        "137.0169"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[2].ticker",
+      "tokens": [
+        "5210"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[3].location",
+      "tokens": [
+        "5",
+        "675",
+        "0155,"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[3].ticker",
+      "tokens": [
+        "5707"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[4].location",
+      "tokens": [
+        "10",
+        "971",
+        "8101,"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[4].source_note",
+      "tokens": [
+        "36.9483958",
+        "140.8738402"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[4].ticker",
+      "tokens": [
+        "000670"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[5].location",
+      "tokens": [
+        "16"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[5].source_note",
+      "tokens": [
+        "2025"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[5].ticker",
+      "tokens": [
+        "003240"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[6].location",
+      "tokens": [
+        "304"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[6].ticker",
+      "tokens": [
+        "460860"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[7].location",
+      "tokens": [
+        "25",
+        "1"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[8].location",
+      "tokens": [
+        "99,",
+        "38239"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[8].source_note",
+      "tokens": [
+        "52.161794",
+        "10.409371"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[9].location",
+      "tokens": [
+        "2,",
+        "8550"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[9].source_note",
+      "tokens": [
+        "2025"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[10].location",
+      "tokens": [
+        "69168"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[11].location",
+      "tokens": [
+        "6,",
+        "85084"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[11].source_note",
+      "tokens": [
+        "102,000"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[12].location",
+      "tokens": [
+        "22,",
+        "74200"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[12].source_note",
+      "tokens": [
+        "63.7483",
+        "27.0085"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[13].source_note",
+      "tokens": [
+        "3",
+        "2026",
+        "2026"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[14].location",
+      "tokens": [
+        "41,",
+        "33042"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[14].source_note",
+      "tokens": [
+        "2026-10-07"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[15].location",
+      "tokens": [
+        "481102,"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[15].source_note",
+      "tokens": [
+        "2025",
+        "26,",
+        "14",
+        "81",
+        "37",
+        "38",
+        "660",
+        "3,00,000",
+        "8,00,000",
+        "3,00,000"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[16].location",
+      "tokens": [
+        "441907,"
+      ]
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[16].source_note",
+      "tokens": [
+        "2025",
+        "26,",
+        "14",
+        "81",
+        "1,500",
+        "37",
+        "505"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[4].date",
+      "tokens": [
+        "2026-11-12"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[4].title_original",
+      "tokens": [
+        "2027",
+        "3",
+        "2"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[4].summary_en",
+      "tokens": [
+        "1",
+        "170",
+        "85,",
+        "85"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[4].magnitude_text",
+      "tokens": [
+        "10",
+        "+6.25%",
+        "160",
+        "170",
+        "14,200",
+        "16,300",
+        "+14.8%",
+        "15,800",
+        "17,300",
+        "+9.5%",
+        "1",
+        "6,873",
+        "4,800",
+        "+43.2%",
+        "50%"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[4].source_url",
+      "tokens": [
+        "4",
+        "4041",
+        "2912902",
+        "00"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[2].date",
+      "tokens": [
+        "2026-11-12"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[2].summary_en",
+      "tokens": [
+        "700,000",
+        "2,000,000,000",
+        "2026-11-13",
+        "2027-02-28"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[2].magnitude_text",
+      "tokens": [
+        "700,000",
+        "1.30%",
+        "53,820,840",
+        "2026-09-30",
+        "2.0",
+        "1,473,694"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[2].source_url",
+      "tokens": [
+        "4",
+        "4041",
+        "2912904",
+        "00"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[32].date",
+      "tokens": [
+        "2026-10-15"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[32].event_type",
+      "tokens": [
+        "2025",
+        "26"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[32].title_original",
+      "tokens": [
+        "64",
+        "2025",
+        "26"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[32].summary_en",
+      "tokens": [
+        "2025",
+        "26",
+        "1,472.84",
+        "2024",
+        "25",
+        "1,584.94",
+        "267.48",
+        "381.64",
+        "19.07",
+        "+5.77%",
+        "15.89",
+        "5.66%",
+        "8,645",
+        "2026",
+        "27",
+        "800",
+        "505",
+        "425",
+        "408"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[32].magnitude_text",
+      "tokens": [
+        "19.07",
+        "5.77%",
+        "15.89",
+        "0.13%",
+        "8,645",
+        "5.66%",
+        "9,164",
+        "1,472.84",
+        "1,584.94",
+        "267.48",
+        "381.64",
+        "2026",
+        "27",
+        "800",
+        "2025",
+        "26",
+        "325.79",
+        "321.95"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[32].confidence_note",
+      "tokens": [
+        "2025",
+        "26",
+        "35",
+        "38",
+        "81",
+        "33",
+        "36",
+        "79"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[32].source_url",
+      "tokens": [
+        "6",
+        "4353",
+        "1",
+        "2025",
+        "26"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[0].date",
+      "tokens": [
+        "2026-02-27"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[0].ticker",
+      "tokens": [
+        "1515"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[0].summary_en",
+      "tokens": [
+        "5,000,000",
+        "10,000",
+        "2026-04-01",
+        "2027-01-29",
+        "2027-03-31"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[0].magnitude_text",
+      "tokens": [
+        "5,000,000",
+        "6.3%",
+        "10.0"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[0].source_url",
+      "tokens": [
+        "2",
+        "15150",
+        "140120260227571640"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[12].date",
+      "tokens": [
+        "2025-12-18"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[4].ticker",
+      "tokens": [
+        "000670"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[12].summary_en",
+      "tokens": [
+        "1,030,500",
+        "2025-12-26",
+        "18,077,950"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[12].magnitude_text",
+      "tokens": [
+        "1,030,500",
+        "5.40%",
+        "19,108,450",
+        "15,191,373,114"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[12].confidence_note",
+      "tokens": [
+        "2025"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[12].source_url",
+      "tokens": [
+        "001",
+        "20251218800677"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[18].date",
+      "tokens": [
+        "2025-04-11"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[18].event_type",
+      "tokens": [
+        "28"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[18].summary_en",
+      "tokens": [
+        "28",
+        "500",
+        "130",
+        "2024"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[18].magnitude_text",
+      "tokens": [
+        "500",
+        "250",
+        "58.3%",
+        "856.9",
+        "2024-12-31"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[18].source_url",
+      "tokens": [
+        "23791"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[19].date",
+      "tokens": [
+        "2024-11-22"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[19].event_type",
+      "tokens": [
+        "200"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[19].summary_en",
+      "tokens": [
+        "200",
+        "24",
+        "25",
+        "2025-02-21"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[19].magnitude_text",
+      "tokens": [
+        "200",
+        "10.5%",
+        "1.9",
+        "2025-12-31",
+        "20%"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[19].source_url",
+      "tokens": [
+        "2024",
+        "25"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[8].date",
+      "tokens": [
+        "2023-11-24"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[2].ticker",
+      "tokens": [
+        "5210"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[8].event_type",
+      "tokens": [
+        "69%"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[8].summary_en",
+      "tokens": [
+        "69%",
+        "50%",
+        "15",
+        "2.1",
+        "2019"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[8].magnitude_text",
+      "tokens": [
+        "2.1",
+        "69%"
+      ]
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[8].source_url",
+      "tokens": [
+        "2023",
+        "11",
+        "20231124",
+        "0307"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[34].date",
+      "tokens": [
+        "2026-11-03"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[34].event_type",
+      "tokens": [
+        "1",
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[34].title_original",
+      "tokens": [
+        "1",
+        "27",
+        "22.5%"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[34].summary_en",
+      "tokens": [
+        "1",
+        "2026",
+        "27",
+        "740.01",
+        "1",
+        "2025",
+        "26",
+        "680.8",
+        "149.39",
+        "121.94",
+        "9.61",
+        "9.44",
+        "7.78",
+        "7.10",
+        "2.20",
+        "10"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[34].magnitude_text",
+      "tokens": [
+        "1",
+        "2026",
+        "27",
+        "740.01",
+        "680.8",
+        "149.39",
+        "121.94",
+        "22.5%",
+        "9.61",
+        "9.44",
+        "7.78",
+        "7.10",
+        "2",
+        "2026",
+        "27",
+        "369.13",
+        "332.74",
+        "61.78",
+        "70.44",
+        "2.20"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[34].source_url",
+      "tokens": [
+        "162",
+        "7",
+        "6",
+        "9",
+        "57",
+        "2",
+        "7319",
+        "7372368",
+        "63",
+        "7822308179",
+        "98",
+        "34",
+        "6",
+        "4708",
+        "807",
+        "9"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[32].date",
+      "tokens": [
+        "2026-10-15"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[32].event_type",
+      "tokens": [
+        "2025",
+        "26"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[32].title_original",
+      "tokens": [
+        "64",
+        "2025",
+        "26"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[32].summary_en",
+      "tokens": [
+        "2025",
+        "26",
+        "1,472.84",
+        "2024",
+        "25",
+        "1,584.94",
+        "267.48",
+        "381.64",
+        "19.07",
+        "+5.77%",
+        "15.89",
+        "5.66%",
+        "8,645",
+        "2026",
+        "27",
+        "800",
+        "505",
+        "425",
+        "408"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[32].magnitude_text",
+      "tokens": [
+        "19.07",
+        "5.77%",
+        "15.89",
+        "0.13%",
+        "8,645",
+        "5.66%",
+        "9,164",
+        "1,472.84",
+        "1,584.94",
+        "267.48",
+        "381.64",
+        "2026",
+        "27",
+        "800",
+        "2025",
+        "26",
+        "325.79",
+        "321.95"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[32].confidence_note",
+      "tokens": [
+        "2025",
+        "26",
+        "35",
+        "38",
+        "81",
+        "33",
+        "36",
+        "79"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[32].source_url",
+      "tokens": [
+        "6",
+        "4353",
+        "1",
+        "2025",
+        "26"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[33].date",
+      "tokens": [
+        "2026-08-24"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[33].event_type",
+      "tokens": [
+        "64.69%"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[33].title_original",
+      "tokens": [
+        "7",
+        "2025",
+        "26"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[33].summary_en",
+      "tokens": [
+        "2025",
+        "26",
+        "131,624,088",
+        "64.69%",
+        "108,552,846",
+        "53.35%",
+        "23,071,242",
+        "11.34%",
+        "71,861,123",
+        "35.31%"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[33].magnitude_text",
+      "tokens": [
+        "64.69%",
+        "53.35%",
+        "11.34%",
+        "71,861,123",
+        "35.31%"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[33].confidence_note",
+      "tokens": [
+        "7",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[33].source_type",
+      "tokens": [
+        "7"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[33].source_url",
+      "tokens": [
+        "69",
+        "3",
+        "544",
+        "0",
+        "2025",
+        "26"
+      ]
+    },
+    {
+      "view": "ledger-filtered-text",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "ledger-filtered-text",
+      "file": "data/evidence.json",
+      "field": "rows[23].date",
+      "tokens": [
+        "2026-11-12"
+      ]
+    },
+    {
+      "view": "ledger-filtered-text",
+      "file": "data/evidence.json",
+      "field": "rows[23].event_type",
+      "tokens": [
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "ledger-filtered-text",
+      "file": "data/evidence.json",
+      "field": "rows[23].title_original",
+      "tokens": [
+        "2",
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "ledger-filtered-text",
+      "file": "data/evidence.json",
+      "field": "rows[23].summary_en",
+      "tokens": [
+        "2",
+        "2026",
+        "27",
+        "5.6",
+        "6.6%",
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "ledger-filtered-text",
+      "file": "data/evidence.json",
+      "field": "rows[23].magnitude_text",
+      "tokens": [
+        "5.6",
+        "6.6%",
+        "6.1%",
+        "6.6%",
+        "2025",
+        "26,"
+      ]
+    },
+    {
+      "view": "ledger-filtered-text",
+      "file": "data/evidence.json",
+      "field": "rows[23].extra_sources[0].label",
+      "tokens": [
+        "2025",
+        "2026,",
+        "10",
+        "2026",
+        "6.6%"
+      ]
+    },
+    {
+      "view": "ledger-filtered-text",
+      "file": "data/evidence.json",
+      "field": "rows[23].source_url",
+      "tokens": [
+        "279680"
+      ]
+    },
+    {
+      "view": "ledger-filtered-text",
+      "file": "data/evidence.json",
+      "field": "rows[22].date",
+      "tokens": [
+        "2026-04-15"
+      ]
+    },
+    {
+      "view": "ledger-filtered-text",
+      "file": "data/evidence.json",
+      "field": "rows[22].title_original",
+      "tokens": [
+        "2025",
+        "2026"
+      ]
+    },
+    {
+      "view": "ledger-filtered-text",
+      "file": "data/evidence.json",
+      "field": "rows[22].summary_en",
+      "tokens": [
+        "2025",
+        "26",
+        "6.6%",
+        "7.1%"
+      ]
+    },
+    {
+      "view": "ledger-filtered-text",
+      "file": "data/evidence.json",
+      "field": "rows[22].magnitude_text",
+      "tokens": [
+        "0.5",
+        "7.1%"
+      ]
+    },
+    {
+      "view": "ledger-filtered-text",
+      "file": "data/evidence.json",
+      "field": "rows[22].source_url",
+      "tokens": [
+        "260415"
+      ]
+    },
+    {
+      "view": "ledger-filtered-text",
+      "file": "data/evidence.json",
+      "field": "rows[21].date",
+      "tokens": [
+        "2024-12-09"
+      ]
+    },
+    {
+      "view": "ledger-filtered-text",
+      "file": "data/evidence.json",
+      "field": "rows[21].event_type",
+      "tokens": [
+        "450"
+      ]
+    },
+    {
+      "view": "ledger-filtered-text",
+      "file": "data/evidence.json",
+      "field": "rows[21].summary_en",
+      "tokens": [
+        "450",
+        "100",
+        "3,500",
+        "2028"
+      ]
+    },
+    {
+      "view": "ledger-filtered-text",
+      "file": "data/evidence.json",
+      "field": "rows[21].magnitude_text",
+      "tokens": [
+        "100",
+        "24.5%",
+        "408",
+        "2024",
+        "25"
+      ]
+    },
+    {
+      "view": "ledger-filtered-text",
+      "file": "data/evidence.json",
+      "field": "rows[21].source_url",
+      "tokens": [
+        "232640"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/evidence.json",
+      "field": "rows[4].date",
+      "tokens": [
+        "2026-11-12"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/evidence.json",
+      "field": "rows[4].title_original",
+      "tokens": [
+        "2027",
+        "3",
+        "2"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/evidence.json",
+      "field": "rows[4].summary_en",
+      "tokens": [
+        "1",
+        "170",
+        "85,",
+        "85"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/evidence.json",
+      "field": "rows[4].magnitude_text",
+      "tokens": [
+        "10",
+        "+6.25%",
+        "160",
+        "170",
+        "14,200",
+        "16,300",
+        "+14.8%",
+        "15,800",
+        "17,300",
+        "+9.5%",
+        "1",
+        "6,873",
+        "4,800",
+        "+43.2%",
+        "50%"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/evidence.json",
+      "field": "rows[4].source_url",
+      "tokens": [
+        "4",
+        "4041",
+        "2912902",
+        "00"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/evidence.json",
+      "field": "rows[2].date",
+      "tokens": [
+        "2026-11-12"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/evidence.json",
+      "field": "rows[2].summary_en",
+      "tokens": [
+        "700,000",
+        "2,000,000,000",
+        "2026-11-13",
+        "2027-02-28"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/evidence.json",
+      "field": "rows[2].magnitude_text",
+      "tokens": [
+        "700,000",
+        "1.30%",
+        "53,820,840",
+        "2026-09-30",
+        "2.0",
+        "1,473,694"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/evidence.json",
+      "field": "rows[2].source_url",
+      "tokens": [
+        "4",
+        "4041",
+        "2912904",
+        "00"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/evidence.json",
+      "field": "rows[0].date",
+      "tokens": [
+        "2026-02-27"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/companies.json",
+      "field": "companies[0].ticker",
+      "tokens": [
+        "1515"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/evidence.json",
+      "field": "rows[0].summary_en",
+      "tokens": [
+        "5,000,000",
+        "10,000",
+        "2026-04-01",
+        "2027-01-29",
+        "2027-03-31"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/evidence.json",
+      "field": "rows[0].magnitude_text",
+      "tokens": [
+        "5,000,000",
+        "6.3%",
+        "10.0"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/evidence.json",
+      "field": "rows[0].source_url",
+      "tokens": [
+        "2",
+        "15150",
+        "140120260227571640"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/evidence.json",
+      "field": "rows[8].date",
+      "tokens": [
+        "2023-11-24"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/companies.json",
+      "field": "companies[2].ticker",
+      "tokens": [
+        "5210"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/evidence.json",
+      "field": "rows[8].event_type",
+      "tokens": [
+        "69%"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/evidence.json",
+      "field": "rows[8].summary_en",
+      "tokens": [
+        "69%",
+        "50%",
+        "15",
+        "2.1",
+        "2019"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/evidence.json",
+      "field": "rows[8].magnitude_text",
+      "tokens": [
+        "2.1",
+        "69%"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/evidence.json",
+      "field": "rows[8].source_url",
+      "tokens": [
+        "2023",
+        "11",
+        "20231124",
+        "0307"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-text",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-text",
+      "file": "data/evidence.json",
+      "field": "rows[2].date",
+      "tokens": [
+        "2026-11-12"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-text",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-text",
+      "file": "data/evidence.json",
+      "field": "rows[2].summary_en",
+      "tokens": [
+        "700,000",
+        "2,000,000,000",
+        "2026-11-13",
+        "2027-02-28"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-text",
+      "file": "data/evidence.json",
+      "field": "rows[2].magnitude_text",
+      "tokens": [
+        "700,000",
+        "1.30%",
+        "53,820,840",
+        "2026-09-30",
+        "2.0",
+        "1,473,694"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-text",
+      "file": "data/evidence.json",
+      "field": "rows[2].source_url",
+      "tokens": [
+        "4",
+        "4041",
+        "2912904",
+        "00"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-text",
+      "file": "data/evidence.json",
+      "field": "rows[0].date",
+      "tokens": [
+        "2026-02-27"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-text",
+      "file": "data/companies.json",
+      "field": "companies[0].ticker",
+      "tokens": [
+        "1515"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-text",
+      "file": "data/evidence.json",
+      "field": "rows[0].summary_en",
+      "tokens": [
+        "5,000,000",
+        "10,000",
+        "2026-04-01",
+        "2027-01-29",
+        "2027-03-31"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-text",
+      "file": "data/evidence.json",
+      "field": "rows[0].magnitude_text",
+      "tokens": [
+        "5,000,000",
+        "6.3%",
+        "10.0"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-text",
+      "file": "data/evidence.json",
+      "field": "rows[0].source_url",
+      "tokens": [
+        "2",
+        "15150",
+        "140120260227571640"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-text",
+      "file": "data/evidence.json",
+      "field": "rows[19].date",
+      "tokens": [
+        "2024-11-22"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-text",
+      "file": "data/evidence.json",
+      "field": "rows[19].event_type",
+      "tokens": [
+        "200"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-text",
+      "file": "data/evidence.json",
+      "field": "rows[19].summary_en",
+      "tokens": [
+        "200",
+        "24",
+        "25",
+        "2025-02-21"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-text",
+      "file": "data/evidence.json",
+      "field": "rows[19].magnitude_text",
+      "tokens": [
+        "200",
+        "10.5%",
+        "1.9",
+        "2025-12-31",
+        "20%"
+      ]
+    },
+    {
+      "view": "ledger-filtered-decision-text",
+      "file": "data/evidence.json",
+      "field": "rows[19].source_url",
+      "tokens": [
+        "2024",
+        "25"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country-text",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country-text",
+      "file": "data/evidence.json",
+      "field": "rows[11].date",
+      "tokens": [
+        "2026-02-27"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country-text",
+      "file": "data/companies.json",
+      "field": "companies[3].ticker",
+      "tokens": [
+        "5707"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country-text",
+      "file": "data/evidence.json",
+      "field": "rows[11].title_original",
+      "tokens": [
+        "1"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country-text",
+      "file": "data/evidence.json",
+      "field": "rows[11].summary_en",
+      "tokens": [
+        "35,000",
+        "100"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country-text",
+      "file": "data/evidence.json",
+      "field": "rows[11].magnitude_text",
+      "tokens": [
+        "3,500,000",
+        "25.76%",
+        "13,585,521",
+        "6,136,760,000",
+        "1,736",
+        "2026-03-17",
+        "2028-03-17"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country-text",
+      "file": "data/evidence.json",
+      "field": "rows[11].source_url",
+      "tokens": [
+        "20260227"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country-text",
+      "file": "data/evidence.json",
+      "field": "rows[10].date",
+      "tokens": [
+        "2025-03-13"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country-text",
+      "file": "data/companies.json",
+      "field": "companies[3].ticker",
+      "tokens": [
+        "5707"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country-text",
+      "file": "data/evidence.json",
+      "field": "rows[10].event_type",
+      "tokens": [
+        "7.5"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country-text",
+      "file": "data/evidence.json",
+      "field": "rows[10].summary_en",
+      "tokens": [
+        "2025-02-27"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country-text",
+      "file": "data/evidence.json",
+      "field": "rows[10].magnitude_text",
+      "tokens": [
+        "3,000,000",
+        "1,000",
+        "3,000,000,000",
+        "17,537,026",
+        "256.60",
+        "4,500,000,875",
+        "13,585,521"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country-text",
+      "file": "data/evidence.json",
+      "field": "rows[10].source_url",
+      "tokens": [
+        "2",
+        "57070",
+        "140120250313593548"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country-text",
+      "file": "data/evidence.json",
+      "field": "rows[9].date",
+      "tokens": [
+        "2024-12-18"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country-text",
+      "file": "data/companies.json",
+      "field": "companies[3].ticker",
+      "tokens": [
+        "5707"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country-text",
+      "file": "data/evidence.json",
+      "field": "rows[9].summary_en",
+      "tokens": [
+        "7.5",
+        "160"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country-text",
+      "file": "data/evidence.json",
+      "field": "rows[9].magnitude_text",
+      "tokens": [
+        "7.5",
+        "3.0",
+        "4.5",
+        "129.5%",
+        "27.0%",
+        "3",
+        "2024",
+        "3",
+        "2024",
+        "46",
+        "2.5%"
+      ]
+    },
+    {
+      "view": "ledger-filtered-country-text",
+      "file": "data/evidence.json",
+      "field": "rows[9].source_url",
+      "tokens": [
+        "20241218",
+        "1"
+      ]
+    },
+    {
+      "view": "ledger-filtered-combined",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-25"
+      ]
+    },
+    {
+      "view": "ledger-filtered-combined",
+      "file": "data/evidence.json",
+      "field": "rows[34].date",
+      "tokens": [
+        "2026-11-03"
+      ]
+    },
+    {
+      "view": "ledger-filtered-combined",
+      "file": "data/evidence.json",
+      "field": "rows[34].event_type",
+      "tokens": [
+        "1",
+        "2026",
+        "27"
+      ]
+    },
+    {
+      "view": "ledger-filtered-combined",
+      "file": "data/evidence.json",
+      "field": "rows[34].title_original",
+      "tokens": [
+        "1",
+        "27",
+        "22.5%"
+      ]
+    },
+    {
+      "view": "ledger-filtered-combined",
+      "file": "data/evidence.json",
+      "field": "rows[34].summary_en",
+      "tokens": [
+        "1",
+        "2026",
+        "27",
+        "740.01",
+        "1",
+        "2025",
+        "26",
+        "680.8",
+        "149.39",
+        "121.94",
+        "9.61",
+        "9.44",
+        "7.78",
+        "7.10",
+        "2.20",
+        "10"
+      ]
+    },
+    {
+      "view": "ledger-filtered-combined",
+      "file": "data/evidence.json",
+      "field": "rows[34].magnitude_text",
+      "tokens": [
+        "1",
+        "2026",
+        "27",
+        "740.01",
+        "680.8",
+        "149.39",
+        "121.94",
+        "22.5%",
+        "9.61",
+        "9.44",
+        "7.78",
+        "7.10",
+        "2",
+        "2026",
+        "27",
+        "369.13",
+        "332.74",
+        "61.78",
+        "70.44",
+        "2.20"
+      ]
+    },
+    {
+      "view": "ledger-filtered-combined",
+      "file": "data/evidence.json",
+      "field": "rows[34].source_url",
+      "tokens": [
+        "162",
+        "7",
+        "6",
+        "9",
+        "57",
+        "2",
+        "7319",
+        "7372368",
+        "63",
+        "7822308179",
+        "98",
+        "34",
+        "6",
+        "4708",
+        "807",
+        "9"
+      ]
+    }
+  ],
+  "filteredStates": [
+    {
+      "name": "Enter",
+      "view": "ledger-filtered-Enter",
+      "viewName": "Evidence Ledger (filtered Enter)",
+      "filters": {
+        "decision": "Enter",
+        "country": "All",
+        "text": ""
+      },
+      "shown": "8",
+      "rowCount": 8,
+      "visibleRowIds": [
+        "E01",
+        "E03",
+        "E05",
+        "E09",
+        "E13",
+        "E19",
+        "E20",
+        "E33"
+      ],
+      "hasStamp": true,
+      "field": "rows.decisions.Enter.length",
+      "provId": "fig-647a7355ffce5997",
+      "modalText": "8 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 2a6c2e41b2935af33be6dd2ab1c1089016c1e3fdf5354d5bdd5a0869fb58bbf7 · id fig-647a7355ffce5997"
+    },
+    {
+      "name": "country",
+      "view": "ledger-filtered-country",
+      "viewName": "Evidence Ledger (filtered country)",
+      "filters": {
+        "decision": "All",
+        "country": "India",
+        "text": ""
+      },
+      "shown": "3",
+      "rowCount": 3,
+      "visibleRowIds": [
+        "E33",
+        "E34",
+        "E35"
+      ],
+      "hasStamp": true,
+      "field": "rows.filters.country.india.length",
+      "provId": "fig-d9d20636200a21a1",
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 2a6c2e41b2935af33be6dd2ab1c1089016c1e3fdf5354d5bdd5a0869fb58bbf7 · id fig-d9d20636200a21a1"
+    },
+    {
+      "name": "text",
+      "view": "ledger-filtered-text",
+      "viewName": "Evidence Ledger (filtered text)",
+      "filters": {
+        "decision": "All",
+        "country": "All",
+        "text": "Heidelberg"
+      },
+      "shown": "3",
+      "rowCount": 3,
+      "visibleRowIds": [
+        "E22",
+        "E23",
+        "E24"
+      ],
+      "hasStamp": true,
+      "field": "rows.filters.text.e22-e23-e24.length",
+      "provId": "fig-bab51b928a62325f",
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 2a6c2e41b2935af33be6dd2ab1c1089016c1e3fdf5354d5bdd5a0869fb58bbf7 · id fig-bab51b928a62325f"
+    },
+    {
+      "name": "decision-country",
+      "view": "ledger-filtered-decision-country",
+      "viewName": "Evidence Ledger (filtered decision and country)",
+      "filters": {
+        "decision": "Enter",
+        "country": "Japan",
+        "text": ""
+      },
+      "shown": "4",
+      "rowCount": 4,
+      "visibleRowIds": [
+        "E01",
+        "E03",
+        "E05",
+        "E09"
+      ],
+      "hasStamp": true,
+      "field": "rows.filters.decision.Enter.country.japan.length",
+      "provId": "fig-8032ce757aa59ecf",
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 2a6c2e41b2935af33be6dd2ab1c1089016c1e3fdf5354d5bdd5a0869fb58bbf7 · id fig-8032ce757aa59ecf"
+    },
+    {
+      "name": "decision-text",
+      "view": "ledger-filtered-decision-text",
+      "viewName": "Evidence Ledger (filtered decision and text)",
+      "filters": {
+        "decision": "Enter",
+        "country": "All",
+        "text": "buyback"
+      },
+      "shown": "3",
+      "rowCount": 3,
+      "visibleRowIds": [
+        "E01",
+        "E03",
+        "E20"
+      ],
+      "hasStamp": true,
+      "field": "rows.filters.decision.Enter.text.e01-e03-e20.length",
+      "provId": "fig-a4a3f8ace70555c2",
+      "modalText": "3 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 · fetched 2026-12-24 · sha256 2a6c2e41b2935af33be6dd2ab1c1089016c1e3fdf5354d5bdd5a0869fb58bbf7 · id fig-a4a3f8ace70555c2"
+    },
+    {
+      "name": "country-text",
+      "view": "ledger-filtered-country-text",
+      "viewName": "Evidence Ledger (filtered country and text)",
+      "filters": {
+        "decision": "All",
+        "country": "Japan",
+        "text": "zinc"
+      },
+      "shown": "3",
+      "rowCount": 3,
+      "visibleRowIds": [
+        "E10",
+        "E11",
+        "E12"
+      ],
+      "hasStamp": true,
+      "field": "rows.filters.country.japan.text.e10-e11-e12.length",
+      "provId": "fig-423b4904d903ce1e",
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 2a6c2e41b2935af33be6dd2ab1c1089016c1e3fdf5354d5bdd5a0869fb58bbf7 · id fig-423b4904d903ce1e"
+    },
+    {
+      "name": "combined",
+      "view": "ledger-filtered-combined",
+      "viewName": "Evidence Ledger (filtered decision, country and text)",
+      "filters": {
+        "decision": "Add",
+        "country": "India",
+        "text": "MOIL"
+      },
+      "shown": "1",
+      "rowCount": 1,
+      "visibleRowIds": [
+        "E35"
+      ],
+      "hasStamp": true,
+      "field": "rows.filters.decision.Add.country.india.text.e35.length",
+      "provId": "fig-0dcc81f203ea3d98",
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 2a6c2e41b2935af33be6dd2ab1c1089016c1e3fdf5354d5bdd5a0869fb58bbf7 · id fig-0dcc81f203ea3d98"
+    }
+  ]
+}

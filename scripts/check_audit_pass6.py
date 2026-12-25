@@ -1,20 +1,29 @@
 #!/usr/bin/env python3
-"""Regression harness for the eight audit pass 6 defect classes.
+"""Regression harness for the audit defect classes and the next-slice decisions.
 
-Each class injects its defect into a temporary copy of this repository and runs
+Each proof injects its defect into a temporary copy of this repository and runs
 the relevant check. A red proof is good when the target check fails (non-zero
-exit). Run with no arguments to verify all eight classes are caught (exit 0
-when every injected defect is caught, 1 otherwise). Run --red N to execute one
-proof and exit with the target check's failing code (expected 1); exit 2 means
-the injected defect was not caught.
+exit) with a one-line reason that names the planted value, expected and actual.
+Run with no arguments to verify every proof is caught (exit 0 when every
+injected defect is caught, 1 otherwise). Run --red N to execute one proof and
+exit with the target check's failing code (expected 1); exit 2 means the
+injected defect was not caught.
+
+Classes 1, 6 and 7 have a browser mode and a static mode. Static mode runs
+scripts/check_provenance.py --static with PATH empty, reads committed
+data/*.json and tests/fixtures/dom_snapshot.json, and launches no browser.
+Browser mode runs the live browser checks and is the stronger check. The default
+auto mode uses browser mode when Chromium is available and falls back to static
+mode when it is not. All other proofs need no browser.
 
 Run:  python3 scripts/check_audit_pass6.py
-      python3 scripts/check_audit_pass6.py --red 1
+      python3 scripts/check_audit_pass6.py --mode static
+      python3 scripts/check_audit_pass6.py --red 1 --mode static
+      python3 scripts/check_audit_pass6.py --red 1 --mode browser
 """
 import argparse
 import json
 import os
-import shutil
 import stat
 import subprocess
 import sys
@@ -22,21 +31,24 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-IGNORE = shutil.ignore_patterns(".git", "dist", "__pycache__", "node_modules", "*.pyc")
+SCRIPTS_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPTS_DIR))
+IGNORE = __import__("shutil").ignore_patterns(".git", "dist", "__pycache__", "node_modules", "*.pyc")
 CREATED_TMP = []
+NO_BROWSER_ENV = {"PATH": ""}
 
 
 def copy_repo():
     td = Path(tempfile.mkdtemp(prefix="audit-pass6-"))
     CREATED_TMP.append(td)
     dst = td / "repo"
-    shutil.copytree(ROOT, dst, ignore=IGNORE)
+    __import__("shutil").copytree(ROOT, dst, ignore=IGNORE)
     return dst, td
 
 
 def cleanup_tmp():
     for td in CREATED_TMP:
-        shutil.rmtree(td, ignore_errors=True)
+        __import__("shutil").rmtree(td, ignore_errors=True)
     CREATED_TMP.clear()
 
 
@@ -57,7 +69,7 @@ def save_json(path, data):
 
 def run(cmd, cwd, env=None, timeout=240):
     e = os.environ.copy()
-    if env:
+    if env is not None:
         e.update(env)
     try:
         p = subprocess.run(cmd, cwd=str(cwd), capture_output=True, text=True, env=e, timeout=timeout)
@@ -82,7 +94,37 @@ def record(label, cmd_display, code, out):
     return {"label": label, "cmd": cmd_display, "code": code, "ok": code != 0, "out": out}
 
 
-def proof_1():
+def run_static_check(dst):
+    return run([sys.executable, "scripts/check_provenance.py", "--static"], dst, env=NO_BROWSER_ENV, timeout=60)
+
+
+def browser_ready():
+    """Check for existing Playwright, acorn and a launchable Chromium without installing."""
+    try:
+        import check_live_figures as clf
+    except Exception:  # noqa: BLE001
+        return False
+    dirs = clf.module_dirs()
+    pw = clf.find_module(dirs, "playwright")
+    acorn = clf.find_module(dirs, "acorn")
+    chrome = clf.find_chromium()
+    if not pw or not acorn or not chrome:
+        return False
+    env = clf.build_env(pw, acorn)
+    env["LIVE_CHROMIUM"] = chrome
+    js = (
+        "const {chromium}=require(process.env.LIVE_PLAYWRIGHT);"
+        "(async()=>{const b=await chromium.launch({headless:true,executablePath:process.env.LIVE_CHROMIUM,args:['--no-sandbox','--disable-dev-shm-usage']});await b.close();})()"
+        ".catch(e=>{process.stderr.write(String(e));process.exit(1);});"
+    )
+    try:
+        p = subprocess.run(["node", "-e", js], capture_output=True, text=True, env=env, timeout=25)
+        return p.returncode == 0
+    except Exception:  # noqa: BLE001
+        return False
+
+
+def proof_1_browser():
     """String field binding: replace 6.3% in E01 prose while stamp stays magnitude_text."""
     dst, _td = copy_repo()
     app = dst / "app.js"
@@ -92,8 +134,26 @@ def proof_1():
     out = []
     for script in ("scripts/check_provenance.py", "scripts/check_live_figures.py"):
         code, text = run([sys.executable, script], dst, timeout=240)
-        out.append(record(script, f"python3 {script}", code, text))
+        out.append(record(f"browser {script}", f"python3 {script}", code, text))
     return out
+
+
+def proof_1_static():
+    """Saved DOM snapshot: replace 6.3% with planted 5,000,000 in E01 magnitude tokens."""
+    dst, _td = copy_repo()
+    fp = dst / "tests" / "fixtures" / "dom_snapshot.json"
+    fixture = load_json(fp)
+    hit = False
+    for b in fixture.get("stringBindings", []):
+        if b.get("view") == "ledger" and b.get("field") == "rows[0].magnitude_text":
+            b["tokens"] = ["5,000,000" if str(x) == "6.3%" else x for x in b.get("tokens", [])]
+            hit = True
+            break
+    if not hit:
+        raise RuntimeError("fixture binding ledger rows[0].magnitude_text not found")
+    save_json(fp, fixture)
+    code, text = run_static_check(dst)
+    return [record("static check_provenance.py --static (no browser)", "PATH='' python3 scripts/check_provenance.py --static", code, text)]
 
 
 def proof_2():
@@ -163,7 +223,7 @@ def proof_3():
         "urls = [e['url'] for e in allow['tolerated_failures']['links']]\n"
         "fake = 'https://dart.fss.or.kr/dsaf001/main.do?rcpNo=99999999999999'\n"
         "fails = urls + [fake]\n"
-        "out = f\"check_links.py: 60 OK, 6 known bot-blocked, {len(fails)} FAILED, 0 DOC MISMATCH, total 79\\n\"\n"
+        "out = f\"check_links.py: 57 OK, 5 known bot-blocked, {len(fails)} FAILED, 0 DOC MISMATCH, total 79\\n\"\n"
         "out += ''.join(f\"  FAIL: fake {i} -> {u} [403]\\n\" for i, u in enumerate(fails))\n"
         "ok, n, msg = refresh.link_check_status(1, out)\n"
         "print('link_check_status ok=', ok, 'n=', n, 'msg=', msg)\n"
@@ -181,14 +241,14 @@ def proof_3():
     code, text = run([sys.executable, "scripts/check_links.py"], dst3, timeout=30)
     out.append(record("allowlist entry with no date", "check_links.py with first listed URL date removed", code, text))
 
-    # D. expected_count differs from the list must fail before any fetch.
+    # D. expected_count differs from the listed URLs must fail before any fetch.
     dst4, _td4 = copy_repo()
     ap = dst4 / "data" / "link_allowlist.json"
     allow = load_json(ap)
-    allow["bot_blocked"]["expected_count"] = 5
+    allow["bot_blocked"]["expected_count"] = 6
     save_json(ap, allow)
     code, text = run([sys.executable, "scripts/check_links.py"], dst4, timeout=30)
-    out.append(record("allowlist expected_count mismatch", "check_links.py with bot_blocked expected_count=5 and 6 listed URLs", code, text))
+    out.append(record("allowlist expected_count mismatch", "check_links.py with bot_blocked expected_count=6 and 5 listed URLs", code, text))
     return out
 
 
@@ -196,8 +256,15 @@ def proof_4():
     """FAIL detail line must print the link's own code: inject stale loop-code behaviour."""
     dst, _td = copy_repo()
     path = dst / "scripts" / "check_links.py"
-    old = "    for label, u, fail_code in report[\"fails\"]:\n        print(f\"  FAIL: {label} -> {u} [{fail_code}]\")"
-    new = "    last_code = \"200\"\n    for label, u, fail_code in report[\"fails\"]:\n        print(f\"  FAIL: {label} -> {u} [{last_code}]\")"
+    old = (
+        '    for label, u, fail_code in report["fails"]:\n'
+        '        print(f"  FAIL: {label} -> {u} [{fail_code}] expected=\\"HTTP 200 or an allowlisted blocked URL\\" actual=\\"HTTP {fail_code} for an unlisted URL\\"")'
+    )
+    new = (
+        '    last_code = "200"\n'
+        '    for label, u, fail_code in report["fails"]:\n'
+        '        print(f"  FAIL: {label} -> {u} [{last_code}] expected=\\"HTTP 200 or an allowlisted blocked URL\\" actual=\\"HTTP {last_code} for an unlisted URL\\"")'
+    )
     mutate(path, old, new)
     code, text = run([sys.executable, "scripts/check_links.py", "--self-test"], dst, timeout=30)
     return [record("stale loop code on FAIL line", "python3 scripts/check_links.py --self-test on injected stale-code bug", code, text)]
@@ -217,21 +284,39 @@ def proof_5():
     return [record("asset note plant-state claim", "validate_data.py with 'stopped' appended to Toho Onahama note", code, text)]
 
 
-def proof_6():
+def proof_6_browser():
     """Filtered ledger count stamped with rows.visible.length (wrong record for Enter)."""
     dst, _td = copy_repo()
     app = dst / "app.js"
-    old = '(L.decision !== "All" && L.country === "All" ? `rows.decisions.${L.decision}.length` : "")'
-    new = '(L.decision !== "All" && L.country === "All" ? "rows.visible.length" : "")'
+    old = 'if (d !== "All" && c === "All" && !hasText) return "rows.decisions." + d + ".length";'
+    new = 'if (d !== "All" && c === "All" && !hasText) return "rows.visible.length";'
     mutate(app, old, new)
     out = []
     for script in ("scripts/check_provenance.py", "scripts/check_live_figures.py"):
         code, text = run([sys.executable, script], dst, timeout=240)
-        out.append(record(script, f"python3 {script} with Enter filter stamped rows.visible.length", code, text))
+        out.append(record(f"browser {script}", f"python3 {script} with Enter filter stamped rows.visible.length", code, text))
     return out
 
 
-def proof_7():
+def proof_6_static():
+    """Saved DOM snapshot: Enter state points at rows.visible.length instead of its own record."""
+    dst, _td = copy_repo()
+    fp = dst / "tests" / "fixtures" / "dom_snapshot.json"
+    fixture = load_json(fp)
+    hit = False
+    for st in fixture.get("filteredStates", []):
+        if st.get("name") == "Enter":
+            st["field"] = "rows.visible.length"
+            hit = True
+            break
+    if not hit:
+        raise RuntimeError("fixture filtered state Enter not found")
+    save_json(fp, fixture)
+    code, text = run_static_check(dst)
+    return [record("static check_provenance.py --static (no browser)", "PATH='' python3 scripts/check_provenance.py --static", code, text)]
+
+
+def proof_7_browser():
     """Scene datetime date-only rule missing from README must fail check_provenance."""
     dst, _td = copy_repo()
     readme = dst / "README.md"
@@ -241,7 +326,20 @@ def proof_7():
         "scene timestamps shown as before",
     )
     code, text = run([sys.executable, "scripts/check_provenance.py"], dst, timeout=240)
-    return [record("README date-only rule declaration", "check_provenance.py with README scene datetime declaration removed", code, text)]
+    return [record("browser README date-only rule declaration", "check_provenance.py with README scene datetime declaration removed", code, text)]
+
+
+def proof_7_static():
+    """Static mode: README date-only declaration removed, no browser needed."""
+    dst, _td = copy_repo()
+    readme = dst / "README.md"
+    mutate(
+        readme,
+        "scene datetimes truncated to the date (YYYY-MM-DD) from the stored ISO timestamp, with the count of records that use that rule reported on PASS",
+        "scene timestamps shown as before",
+    )
+    code, text = run_static_check(dst)
+    return [record("static check_provenance.py --static (no browser)", "PATH='' python3 scripts/check_provenance.py --static", code, text)]
 
 
 def proof_8():
@@ -270,16 +368,122 @@ def proof_8():
     return out
 
 
+def proof_9():
+    """Decision 1: country-only, text and combined filtered counts need their own records."""
+    out = []
+
+    # A. Country-only count points at rows.visible.length.
+    dst, _td = copy_repo()
+    fp = dst / "tests" / "fixtures" / "dom_snapshot.json"
+    fixture = load_json(fp)
+    hit = False
+    for st in fixture.get("filteredStates", []):
+        if st.get("name") == "country":
+            st["field"] = "rows.visible.length"
+            hit = True
+            break
+    if not hit:
+        raise RuntimeError("fixture country state not found")
+    save_json(fp, fixture)
+    code, text = run_static_check(dst)
+    out.append(record("country-only filtered count stamped rows.visible.length", "PATH='' python3 scripts/check_provenance.py --static", code, text))
+
+    # B. Text filtered derived record removed from data/provenance.json.
+    dst2, _td2 = copy_repo()
+    prov_path = dst2 / "data" / "provenance.json"
+    prov = load_json(prov_path)
+    field = "rows.filters.text.e22-e23-e24.length"
+    if field not in prov.get("derived", {}):
+        raise RuntimeError(f"provenance derived field {field} not found")
+    del prov["derived"][field]
+    save_json(prov_path, prov)
+    code, text = run_static_check(dst2)
+    out.append(record("text filtered derived record missing", "PATH='' python3 scripts/check_provenance.py --static", code, text))
+
+    # C. Combined count forgets the text part of the field path.
+    dst3, _td3 = copy_repo()
+    fp = dst3 / "tests" / "fixtures" / "dom_snapshot.json"
+    fixture = load_json(fp)
+    hit = False
+    for st in fixture.get("filteredStates", []):
+        if st.get("name") == "combined":
+            st["field"] = "rows.filters.decision.Add.country.india.length"
+            hit = True
+            break
+    if not hit:
+        raise RuntimeError("fixture combined state not found")
+    save_json(fp, fixture)
+    code, text = run_static_check(dst3)
+    out.append(record("combined filtered count path omits text state", "PATH='' python3 scripts/check_provenance.py --static", code, text))
+    return out
+
+
+def proof_10():
+    """Decision 2: allowlist deduplicates exact URLs and counts URLs, not citations."""
+    out = []
+
+    # A. Duplicate exact URL entry fails.
+    dst, _td = copy_repo()
+    ap = dst / "data" / "link_allowlist.json"
+    allow = load_json(ap)
+    dup = json.loads(json.dumps(allow["bot_blocked"]["links"][1]))
+    allow["bot_blocked"]["links"].append(dup)
+    allow["bot_blocked"]["expected_count"] = len(allow["bot_blocked"]["links"])
+    save_json(ap, allow)
+    code, text = run([sys.executable, "scripts/check_links.py"], dst, timeout=30)
+    out.append(record("duplicate exact URL in allowlist", "check_links.py with shared emarketstorage URL listed twice", code, text))
+
+    # B. Citing records list must name every record, including Danieli free_float.
+    dst2, _td2 = copy_repo()
+    ap = dst2 / "data" / "link_allowlist.json"
+    allow = load_json(ap)
+    for e in allow["bot_blocked"]["links"]:
+        if e.get("url", "").endswith("20261007_190283.pdf"):
+            e["records"] = [x for x in e["records"] if x != "danieli free_float"]
+            break
+    save_json(ap, allow)
+    code, text = run([sys.executable, "scripts/check_links.py"], dst2, timeout=30)
+    out.append(record("allowlist records missing danieli free_float", "check_links.py with danieli free_float removed from shared URL records", code, text))
+
+    # C. expected_count must count URLs, not citations (old 6 citations vs 5 URLs).
+    dst3, _td3 = copy_repo()
+    ap = dst3 / "data" / "link_allowlist.json"
+    allow = load_json(ap)
+    allow["bot_blocked"]["expected_count"] = 6
+    save_json(ap, allow)
+    code, text = run([sys.executable, "scripts/check_links.py"], dst3, timeout=30)
+    out.append(record("allowlist expected_count counts citations", "check_links.py with bot_blocked expected_count=6 and 5 listed URLs", code, text))
+    return out
+
+
 PROOFS = {
-    1: proof_1,
-    2: proof_2,
-    3: proof_3,
-    4: proof_4,
-    5: proof_5,
-    6: proof_6,
-    7: proof_7,
-    8: proof_8,
+    1: (proof_1_browser, proof_1_static),
+    2: (proof_2, None),
+    3: (proof_3, None),
+    4: (proof_4, None),
+    5: (proof_5, None),
+    6: (proof_6_browser, proof_6_static),
+    7: (proof_7_browser, proof_7_static),
+    8: (proof_8, None),
+    9: (proof_9, None),
+    10: (proof_10, None),
 }
+
+
+def records_for(n, mode):
+    browser_fn, static_fn = PROOFS[n]
+    records = []
+    if mode == "browser":
+        if browser_fn is not None:
+            records.extend(browser_fn())
+        if static_fn is not None:
+            records.extend(static_fn())
+    elif mode == "static":
+        if static_fn is not None:
+            records.extend(static_fn())
+        elif browser_fn is not None:
+            records.extend(browser_fn())
+    return records
 
 
 def show_proof(n, records):
@@ -293,34 +497,46 @@ def show_proof(n, records):
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--red", type=int, choices=sorted(PROOFS), help="run one red proof and exit with the target check's code")
+    ap.add_argument("--mode", choices=["auto", "browser", "static"], default="auto", help="proof mode for classes 1, 6 and 7 (default auto)")
+    ap.add_argument("--static", action="store_true", help="alias for --mode static")
     args = ap.parse_args()
+    if args.static:
+        args.mode = "static"
+    if args.mode == "auto":
+        mode = "browser" if browser_ready() else "static"
+    else:
+        mode = args.mode
+    if mode == "browser" and not browser_ready():
+        print("check_audit_pass6.py: SETUP ERROR (browser mode requested but Chromium or Node packages are not launchable; use --mode static)")
+        return 2
+    static_note = "no browser" if mode == "static" else "browser mode, plus static proofs for classes 1, 6 and 7"
     try:
         if args.red:
             n = args.red
-            records = PROOFS[n]()
+            records = records_for(n, mode)
             show_proof(n, records)
-            if all(r["ok"] for r in records):
+            if records and all(r["ok"] for r in records):
                 code = records[0]["code"]
-                print(f"check_audit_pass6.py: RED PROOF {n} OK (target check failed with exit {code}, as expected)")
+                print(f"check_audit_pass6.py: RED PROOF {n} OK (target check failed with exit {code}, as expected; mode={mode}, {static_note})")
                 return code if code != 0 else 1
-            print(f"check_audit_pass6.py: RED PROOF {n} FAILED (at least one target check passed on injected defect)")
+            print(f"check_audit_pass6.py: RED PROOF {n} FAILED (at least one target check passed on injected defect; mode={mode})")
             return 2
 
         all_ok = True
         for n in sorted(PROOFS):
             try:
-                records = PROOFS[n]()
+                records = records_for(n, mode)
             except Exception as e:  # noqa: BLE001
                 print(f"  [{n}] harness error: {e}")
                 all_ok = False
                 continue
             show_proof(n, records)
-            if not all(r["ok"] for r in records):
+            if not records or not all(r["ok"] for r in records):
                 all_ok = False
         if not all_ok:
             print("check_audit_pass6.py: FAIL (one or more injected defects were not caught)")
             return 1
-        print("check_audit_pass6.py: PASS (8 red proofs caught: all injected defects made their target checks fail)")
+        print(f"check_audit_pass6.py: PASS (10 red proofs caught; all injected defects made their target checks fail; mode={mode}, {static_note})")
         return 0
     finally:
         cleanup_tmp()

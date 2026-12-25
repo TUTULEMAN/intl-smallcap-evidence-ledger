@@ -37,18 +37,22 @@ def main():
         failures.append(f"data/physical_checks.json constants expected={expected} actual={actual}")
     fetch_src = (ROOT / "scripts" / "fetch_physical_checks.py").read_text(encoding="utf-8")
     if re.search(r"<\s*30\b", fetch_src):
-        failures.append("fetch_physical_checks.py still compares cloud_cover with a literal 30 instead of CLOUD_COVER_THRESHOLD_PCT")
+        failures.append('fetch_physical_checks.py expected="reads CLOUD_COVER_THRESHOLD_PCT, no literal 30 comparison" actual="literal 30 comparison present"')
     if "CLOUD_COVER_THRESHOLD_PCT" not in fetch_src:
-        failures.append("fetch_physical_checks.py does not use CLOUD_COVER_THRESHOLD_PCT")
+        failures.append('fetch_physical_checks.py expected="uses CLOUD_COVER_THRESHOLD_PCT" actual="constant name missing"')
     app_src = (ROOT / "app.js").read_text(encoding="utf-8")
     if "D.checks.constants.cloud_cover_threshold_pct" not in app_src:
-        failures.append("app.js page text does not read D.checks.constants.cloud_cover_threshold_pct")
+        failures.append('app.js expected="reads D.checks.constants.cloud_cover_threshold_pct" actual="constant read missing"')
     if "D.checks.constants.nominal_revisit_days" not in app_src:
-        failures.append("app.js page text does not read D.checks.constants.nominal_revisit_days")
-    if re.search(r"cloud\s+cover\s+under\s+\d+\s*%", app_src, re.I):
-        failures.append("app.js has a hard-coded cloud cover percentage in page text")
-    if re.search(r"about\s+\d+\s+days", app_src, re.I):
-        failures.append("app.js has a hard-coded nominal revisit day count in page text")
+        failures.append('app.js expected="reads D.checks.constants.nominal_revisit_days" actual="constant read missing"')
+    m = re.search(r"cloud\s+cover\s+under\s+(\d+\s*%)", app_src, re.I)
+    if m:
+        lit = m.group(1) if m else "cloud cover %"
+        failures.append(f'app.js expected="renders cloud cover threshold from constants" actual="hard-coded literal {lit}"')
+    m = re.search(r"about\s+(\d+\s+days)", app_src, re.I)
+    if m:
+        lit = m.group(1) if m else "day count"
+        failures.append(f'app.js expected="renders nominal revisit days from constants" actual="hard-coded literal {lit}"')
     if failures:
         for f in failures:
             print(f"check_physical_constants.py: FAIL {f}")
