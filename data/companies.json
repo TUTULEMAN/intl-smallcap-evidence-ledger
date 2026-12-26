@@ -1,5 +1,5 @@
 {
-  "note": "Starter universe for the open-source research tool. 25 international small-cap asset-heavy / orphan names. Every figure states its source and as-of date, or is marked missing as 'not checked' or 'not enough data'.",
+  "note": "Starter universe for the open-source research tool. 26 international small-cap asset-heavy / orphan names. Every figure states its source and as-of date, or is marked missing as 'not checked' or 'not enough data'.",
   "companies": [
     {
       "id": "nittetsu-mining",
@@ -1073,6 +1073,74 @@
         "px-silangan-project"
       ],
       "not_verified": "The sources give no asset coordinates; both assets are recorded without coordinates and not geocoded. Whether Silangan reached its March 2026 initial-production target, the current 2026 mine life, and the current PXP Energy stake are not verified. The 0.18 percentage-point gap between named principal holders (63.44%) and the reported non-public block (63.61%) is not individually reconciled. Current December 2026 free float and any post-September 2026 share count change are not verified."
+    },
+    {
+      "id": "atlas",
+      "name": "Atlas Consolidated Mining and Development Corporation",
+      "local_name": "Atlas Consolidated Mining and Development Corporation",
+      "ticker": "AT",
+      "exchange": "Philippine Stock Exchange",
+      "country": "Philippines",
+      "region": "Philippines",
+      "sector": "Copper mining and mineral development",
+      "lifecycle": "Mature / cyclical",
+      "market_cap": {
+        "value": "46,772.26",
+        "unit": "PHP m",
+        "as_of": "2026-12-23",
+        "source": "https://edge.pse.com.ph/companyPage/stockData.do?cmpy_id=34",
+        "note": "PSE EDGE stock data page as of 2026-12-23 02:50 PM: stated market capitalization PHP 46,772,260,650.36, which equals 3,559,532,774 outstanding shares x previous close PHP 13.14 (the page states the market cap; the multiplication is a check). Last traded price at that time was PHP 13.40, which gives 3,559,532,774 x 13.40 = PHP 47,697,739,171.60 (difference PHP 925,478,521.24). The stated market cap uses the previous close; both prices are shown and the stated value is recorded.",
+        "value_check": {
+          "price_local": 13.14,
+          "price_as_of": "2026-12-23",
+          "share_count": 3559532774,
+          "rounding_m": 0.01
+        }
+      },
+      "share_count": {
+        "value": 3559532774,
+        "unit": "shares",
+        "as_of": "2026-09-30",
+        "source": "https://edge.pse.com.ph/downloadHtml.do?file_id=1980001",
+        "note": "PSE Public Ownership Report (POR-1) at 30 September 2026: number of issued common shares 3,559,532,774, treasury shares 0, number of outstanding common shares 3,559,532,774, number of listed common shares 2,087,032,774, which leaves 1,472,500,000 outstanding shares not listed (difference derived; the reason is not stated in the filing and is not verified). PSE stock data page as of 2026-12-23 02:50 PM also lists outstanding and issued shares each 3,559,532,774 and listed shares 2,087,032,774."
+      },
+      "controlling_holder": {
+        "name": "Sy family group (SM Investments Corporation and Dominion Holdings, Inc.); no single holder above 50%",
+        "stake_pct": "73.97 (non-public block; SM Investments 34.05, Dominion Holdings 28.64 per POR, Alakor 8.29; combined SMIC and DHI 54.48 on DHI's filed 20.43% or 62.69 on the POR DHI figure, not reconciled)",
+        "as_of": "2026-09-30",
+        "source": "https://edge.pse.com.ph/downloadHtml.do?file_id=1980001",
+        "note": "POR-1 at 30 September 2026, section C: SM Investments Corporation 1,212,028,143 shares (34.05%); Dominion Holdings, Incorporated 1,019,570,792 shares (28.64%); Alakor Corporation 295,215,100 shares (8.29%); principal holders total 2,526,814,035 shares (70.98%). Directors hold 106,303,317 shares (2.98%). Total non-public shares are 2,633,117,352 (73.97%) and public shares 926,415,422 (26.03%). SMIC is the largest holder and no single holder is above 50%. DHI's 7 August 2026 Form 4-2 and Atlas's 10 August 2026 reply refer to DHI acquiring subscription rights to 727,200,292 shares (20.43%), which puts SMIC and DHI together at 54.48% (derived); the 30 September 2026 POR instead reports DHI at 1,019,570,792 shares, 292,370,500 more, which puts the two together at 62.69% (derived). The filing does not reconcile the DHI figures (not verified). SMIC's 12 August 2026 clarification says SMIC's president and CEO also heads DHI and that SMIC plans to move its roughly 34% Atlas stake to DHI in 2027; the PSE filings read here do not state that DHI is a subsidiary of SMIC, so the Sy-family group label relies on that clarification and press reports (not verified)."
+      },
+      "free_float": {
+        "value": "26.03%",
+        "as_of": "2026-09-30",
+        "source": "https://edge.pse.com.ph/downloadHtml.do?file_id=1980001",
+        "note": "POR-1 at 30 September 2026: public ownership percentage 26.03%, total number of shares owned by the public 926,415,422, total number of non-public shares 2,633,117,352, total outstanding shares 3,559,532,774 (treasury 0). PSE stock data page as of 2026-12-23 02:50 PM also lists free float level 26.03%. Check: 926,415,422 + 2,633,117,352 = 3,559,532,774; 26.03% + 73.97% = 100.00% within 0.02pp (share-derived percentages rounded to two decimals)."
+      },
+      "ownership_check": {
+        "free_float_shares": 926415422,
+        "non_public_shares": 2633117352,
+        "total_shares": 3559532774,
+        "rounding_pp": 0.02
+      },
+      "listing_check": {
+        "status": "Listed on the Philippine Stock Exchange; status Open as of 2026-12-23; no suspension or delisting notice found; acquisition did not trigger mandatory tender offer",
+        "as_of": "2026-12-26",
+        "source": "https://edge.pse.com.ph/companyPage/stockData.do?cmpy_id=34",
+        "note": "PSE EDGE stock data page as of 2026-12-23 02:50 PM shows status Open, issue type Common, listing date 17 November 1970, outstanding shares 3,559,532,774 and listed shares 2,087,032,774. PSE EDGE company disclosures, halts and suspensions, exchange notices and listing notices for AT checked on 2026-12-26; no suspension or delisting notice found. DHI's acquisition of subscription rights to 727,200,292 shares (20.43%) was confirmed by Atlas on 10 August 2026 as not triggering the mandatory tender offer requirement because it did not breach the 35% threshold."
+      },
+      "thesis": "Atlas Consolidated Mining owns the Toledo copper mine and Carmen concentrator in Cebu through Carmen Copper Corporation; DHI's August 2026 acquisition of subscription rights to a 20.43% stake from Anglo and SMIC's stated plan to move its Atlas stake to DHI make control a live question while the FY2025 accounts show a loss.",
+      "kill_criteria": [
+        "Copper or gold prices fall far enough to push the Toledo mine and Carmen concentrator back into losses.",
+        "Ore grades, throughput or recovery at Toledo or Carmen deteriorate, or site costs rise faster than metal prices.",
+        "The 2027 plan to move SMIC's Atlas stake to DHI, or the unreconciled DHI share count, creates governance or minority-shareholder risk.",
+        "Environmental, regulatory or tailings problems at Toledo or Carmen require heavy spending or stop output."
+      ],
+      "assets": [
+        "at-toledo-mine",
+        "at-carmen-concentrator"
+      ],
+      "not_verified": "The sources give no asset coordinates; both assets are recorded without coordinates and not geocoded. The reason 1,472,500,000 outstanding shares are not listed in the 30 September 2026 report is not stated (not verified). DHI's 30 September 2026 POR holding of 1,019,570,792 shares is 292,370,500 shares above the 727,200,292 shares in its 7 August 2026 filing and is not reconciled (not verified). Whether DHI is a subsidiary of SMIC and the reported Sy-family group stake (54.48% on the filed DHI stake or 62.69% on the POR DHI figure) are not verified from the PSE filings read here. Current December 2026 free float and any post-September 2026 share count change are not verified."
     }
   ]
 }

@@ -2360,6 +2360,144 @@
         "current_liabilities_fy2025_php_thousand": 7461263,
         "net_margin_pct": 10.5
       }
+    },
+    {
+      "id": "E59",
+      "company_id": "atlas",
+      "event_type": "Sep 30 2026 public ownership report: public 26.03%, SM Investments largest holder at 34.05%",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-10-15",
+      "date_as_of": "Report date 2026-09-30; PSE EDGE filing date 2026-10-15",
+      "report_date": "2026-09-30",
+      "filed_date": "2026-10-15",
+      "title_original": "Atlas Consolidated Mining and Development Corporation PSE Disclosure Form POR-1 - Public Ownership Report",
+      "summary_en": "At the 30 September 2026 report date, Atlas had 3,559,532,774 issued and outstanding common shares and 0 treasury shares; the report lists 2,087,032,774 listed common shares, so 1,472,500,000 outstanding shares are not listed (difference derived; reason not stated, not verified). Principal stockholders were SM Investments Corporation with 1,212,028,143 shares (34.05%), Dominion Holdings, Inc. with 1,019,570,792 shares (28.64%) and Alakor Corporation with 295,215,100 shares (8.29%), together 2,526,814,035 shares (70.98%). The report states public ownership of 26.03% (926,415,422 shares) and 2,633,117,352 non-public shares (73.97%).",
+      "magnitude_text": "Public ownership 26.03% (926,415,422 shares) and non-public 73.97% (2,633,117,352 shares) of 3,559,532,774 outstanding shares; SM Investments Corporation is the largest holder at 34.05% and no single holder is above 50%.",
+      "magnitude_pct": 26.03,
+      "magnitude_basis": "public ownership percentage (POR stated)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English PSE EDGE POR-1 HTML page read directly from the filing; no PDF page reference.",
+      "thesis_effect": "watch",
+      "source_url": "https://edge.pse.com.ph/downloadHtml.do?file_id=1980001",
+      "source_type": "PSE EDGE disclosure form POR-1 (Public Ownership Report)",
+      "structured_fields": {
+        "issued_shares": 3559532774,
+        "treasury_shares": 0,
+        "outstanding_shares": 3559532774,
+        "listed_shares": 2087032774,
+        "unlisted_outstanding_shares": 1472500000,
+        "smic_shares": 1212028143,
+        "smic_pct": 34.05,
+        "dhi_shares": 1019570792,
+        "dhi_pct": 28.64,
+        "alakor_shares": 295215100,
+        "alakor_pct": 8.29,
+        "principal_holders_shares": 2526814035,
+        "principal_holders_pct": 70.98,
+        "public_shares": 926415422,
+        "public_pct": 26.03,
+        "non_public_shares": 2633117352,
+        "non_public_pct": 73.97,
+        "single_holder_control_threshold_pct": 50
+      }
+    },
+    {
+      "id": "E60",
+      "company_id": "atlas",
+      "event_type": "FY2025 annual results: gross revenue PHP 17,192,348k, net loss PHP 246,218k, loss per share PHP 0.06",
+      "category": "Operating results",
+      "decisions": [
+        "Hold",
+        "Exit"
+      ],
+      "date": "2026-05-25",
+      "date_as_of": "Fiscal year ended 2025-12-31; annual financial statements filed 2026-05-25",
+      "fiscal_year_end": "2025-12-31",
+      "filed_date": "2026-05-25",
+      "title_original": "Atlas Consolidated Mining and Development Corporation Annual Financial Statements for the fiscal year ended December 31, 2025",
+      "summary_en": "For FY2025 Atlas reported gross revenue of PHP 17,192,348 thousand (FY2024: PHP 18,634,220 thousand) and gross expense of PHP 16,496,255 thousand (FY2024: PHP 18,508,243 thousand). Loss before tax was PHP 76,410 thousand, net loss after tax PHP 246,218 thousand and net loss attributable to parent PHP 248,150 thousand. Basic and diluted loss per share were PHP 0.06 (FY2024: PHP 0.06). Total assets were PHP 68,372,825 thousand, total liabilities PHP 21,846,066 thousand and current liabilities PHP 19,318,409 thousand (FY2024: PHP 5,112,311 thousand).",
+      "magnitude_text": "Gross revenue PHP 17,192,348 thousand; net loss after tax PHP 246,218 thousand; net loss margin 1.43% (derived: 246,218 / 17,192,348). Loss per share PHP 0.06; total assets PHP 68,372,825 thousand and total liabilities PHP 21,846,066 thousand.",
+      "magnitude_pct": 1.43,
+      "magnitude_basis": "net loss after tax / gross revenue (derived)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English PSE EDGE financial reports HTML page read directly; currency and units stated as in thousands, Php; no PDF page reference.",
+      "thesis_effect": "watch",
+      "source_url": "https://edge.pse.com.ph/companyPage/financial_reports_view.do?cmpy_id=34",
+      "source_type": "PSE EDGE financial reports page (annual statements)",
+      "structured_fields": {
+        "fiscal_year": 2025,
+        "prior_fiscal_year": 2024,
+        "gross_revenue_fy2025_php_thousand": 17192348,
+        "gross_revenue_fy2024_php_thousand": 18634220,
+        "gross_expense_fy2025_php_thousand": 16496255,
+        "gross_expense_fy2024_php_thousand": 18508243,
+        "loss_before_tax_fy2025_php_thousand": 76410,
+        "net_loss_fy2025_php_thousand": 246218,
+        "net_loss_parent_fy2025_php_thousand": 248150,
+        "loss_per_share_basic_fy2025_php": 0.06,
+        "loss_per_share_basic_fy2024_php": 0.06,
+        "loss_per_share_diluted_fy2025_php": 0.06,
+        "total_assets_fy2025_php_thousand": 68372825,
+        "total_liabilities_fy2025_php_thousand": 21846066,
+        "current_liabilities_fy2025_php_thousand": 19318409,
+        "current_liabilities_fy2024_php_thousand": 5112311,
+        "net_loss_margin_pct": 1.43
+      }
+    },
+    {
+      "id": "E61",
+      "company_id": "atlas",
+      "event_type": "DHI acquisition of Atlas subscription rights: 727,200,292 shares (20.43%), PHP 857m cash plus assumed subscription payable; tender offer not triggered",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-08-07",
+      "date_as_of": "DHI deed and Form 4-2 dated 2026-08-07; Atlas reply dated 2026-08-10; POR holding at 2026-09-30",
+      "filing_date": "2026-08-07",
+      "reply_date": "2026-08-10",
+      "por_date": "2026-09-30",
+      "title_original": "Dominion Holdings, Inc. PSE Disclosure Form 4-2 - Acquisition/Disposition of Shares of Another Corporation",
+      "summary_en": "Dominion Holdings, Inc. (DHI) disclosed on 7 August 2026 a deed of assignment to acquire subscription rights to 727,200,292 Atlas common shares, approximately 20.43% of Atlas, from Anglo Philippine Holdings Corporation. DHI is to pay PHP 857 million in cash and assume the remaining subscription payable of PHP 2,391,143,640.14. Atlas replied to the PSE on 10 August 2026 that the transaction does not trigger the mandatory tender offer requirement under the SRC Rules because the approximately 20.43% acquisition did not breach the 35% threshold, and that management and the board did not change. Atlas's 30 September 2026 POR later lists DHI at 1,019,570,792 shares (28.64%), which is 292,370,500 shares more than the 727,200,292 shares in the DHI filing and is not reconciled here (not verified).",
+      "magnitude_text": "Subscription rights to 727,200,292 Atlas shares (approximately 20.43%) for PHP 857 million cash plus PHP 2,391,143,640.14 of assumed subscription payable; Atlas said the acquisition did not breach the 35% mandatory-tender-offer threshold. The 30 September 2026 POR later shows DHI at 1,019,570,792 shares (28.64%), 292,370,500 more than filed (not reconciled).",
+      "magnitude_pct": 20.43,
+      "magnitude_basis": "shares to be acquired / total outstanding shares (as stated in DHI filing)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English DHI PSE Form 4-2, Atlas reply HTML and Atlas letter attachment read directly; no PDF page reference.",
+      "thesis_effect": "watch",
+      "source_url": "https://edge.pse.com.ph/downloadHtml.do?file_id=1953881",
+      "source_type": "PSE EDGE disclosure form 4-2 (Dominion Holdings) with Atlas reply and attachment",
+      "extra_sources": [
+        {
+          "label": "Atlas reply to PSE query, 10 Aug 2026",
+          "url": "https://edge.pse.com.ph/downloadHtml.do?file_id=1954822",
+          "date": "2026-08-10"
+        },
+        {
+          "label": "Atlas letter attachment to PSE reply, 10 Aug 2026",
+          "url": "https://edge.pse.com.ph/downloadFile.do?file_id=1954823",
+          "date": "2026-08-10"
+        }
+      ],
+      "structured_fields": {
+        "shares_acquired": 727200292,
+        "acquired_pct": 20.43,
+        "cash_consideration_php_million": 857,
+        "assumed_subscription_payable_php": 2391143640.14,
+        "mandatory_tender_threshold_pct": 35,
+        "por_dhi_shares": 1019570792,
+        "por_dhi_pct": 28.64,
+        "dhi_share_difference": 292370500
+      }
     }
   ]
 }

@@ -504,6 +504,14 @@
     "px-silangan-project": {
       "status": "not_geocoded",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    "at-toledo-mine": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    "at-carmen-concentrator": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     }
   }
 }

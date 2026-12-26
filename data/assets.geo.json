@@ -721,6 +721,26 @@
       "source": "https://www.philexmining.com.ph/2025_SEC_Form_17A_with_ACP_consent_forms.pdf",
       "source_note": "Philex Mining SEC Form 17-A for fiscal year 2025, Business section, Silangan Project: the project is \"situated in Surigao del Norte\" and its tenements consist of two main ore deposits, Sta. Barbara I (formerly Boyongan) and Sta. Barbara II (Bayugo). PSE company information page (Source: SEC Form 17-A (2025)) says SMECI, through SMMCI, owns the Silangan Project covering the Boyongan and Bayugo deposits in Surigao del Norte and states the project is slated for initial production in March 2026; whether that target was met is not verified. The sources give no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified.",
       "geocode_query": null
+    },
+    {
+      "id": "at-toledo-mine",
+      "company_id": "atlas",
+      "name": "Toledo copper mine (Carmen Copper Corporation)",
+      "location": "City of Toledo, Cebu, Philippines",
+      "asset_type": "Copper mine with mining claims under Mineral Production Sharing Agreements; produces copper metal in concentrate with gold and silver by-products",
+      "source": "https://edge.pse.com.ph/companyInformation/form.do?cmpy_id=34",
+      "source_note": "PSE company information page (Source: SEC Form 17-A (2024)): significant subsidiary Carmen Copper Corporation (CCC) is the operator of the Company's copper mines in Toledo, Cebu, primarily produces and exports copper metal in concentrate with gold and silver as the principal by-products, and Atlas currently has three approved MPSAs in Cebu and one in South Cotabato and Sultan Kudarat. DHI PSE Form 4-2 dated 7 August 2026 also describes CCC as the operator of Atlas' copper mines in the City of Toledo, Province of Cebu. The sources give no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified.",
+      "geocode_query": null
+    },
+    {
+      "id": "at-carmen-concentrator",
+      "company_id": "atlas",
+      "name": "Carmen Copper concentrator (Toledo, Cebu)",
+      "location": "City of Toledo, Cebu, Philippines",
+      "asset_type": "Copper concentrator producing copper metal in concentrate with gold and silver by-products",
+      "source": "https://edge.pse.com.ph/companyInformation/form.do?cmpy_id=34",
+      "source_note": "PSE company information page (Source: SEC Form 17-A (2024)): Carmen Copper Corporation is the operator of Atlas' copper mines in Toledo, Cebu and produces copper metal in concentrate with gold and silver as the principal by-products; the profile states CCC exports 100% of its copper production and is pursuing pyrite, magnetite and molybdenum as marketable by-products. The page does not separately describe the concentrator circuit and gives no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified.",
+      "geocode_query": null
     }
   ]
 }

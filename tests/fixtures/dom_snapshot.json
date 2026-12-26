@@ -800,6 +800,25 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[25].ticker",
+      "tokens": [],
+      "text": "AT"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[58].event_type",
+      "tokens": [
+        "30",
+        "2026",
+        "26.03%",
+        "34.05%"
+      ],
+      "text": "Sep 30 2026 public ownership report: public 26.03%, SM Investments largest holder at 34.05%"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[24].ticker",
       "tokens": [],
       "text": "PX"
@@ -861,6 +880,24 @@
         "64.69%"
       ],
       "text": "Annual return: Government promoter shareholding 64.69%"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[25].ticker",
+      "tokens": [],
+      "text": "AT"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[60].event_type",
+      "tokens": [
+        "727,200,292",
+        "20.43%",
+        "857"
+      ],
+      "text": "DHI acquisition of Atlas subscription rights: 727,200,292 shares (20.43%), PHP 857m cash plus assumed subscription payable; tender offer not triggered"
     },
     {
       "view": "dec-Hold",
@@ -1040,6 +1077,25 @@
         "26.14%"
       ],
       "text": "FY2026 annual report: Tata Steel via T S Global holds 67.90%; free float 26.14%"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[25].ticker",
+      "tokens": [],
+      "text": "AT"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[59].event_type",
+      "tokens": [
+        "2025",
+        "17,192,348",
+        "246,218",
+        "0.06"
+      ],
+      "text": "FY2025 annual results: gross revenue PHP 17,192,348k, net loss PHP 246,218k, loss per share PHP 0.06"
     },
     {
       "view": "dec-Hold",
@@ -1465,6 +1521,13 @@
       "field": "companies[15].ticker",
       "tokens": [],
       "text": "SFR"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[25].ticker",
+      "tokens": [],
+      "text": "AT"
     },
     {
       "view": "dec-Hold",
@@ -2129,6 +2192,25 @@
     {
       "view": "dec-Exit",
       "file": "data/companies.json",
+      "field": "companies[25].ticker",
+      "tokens": [],
+      "text": "AT"
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/evidence.json",
+      "field": "rows[59].event_type",
+      "tokens": [
+        "2025",
+        "17,192,348",
+        "246,218",
+        "0.06"
+      ],
+      "text": "FY2025 annual results: gross revenue PHP 17,192,348k, net loss PHP 246,218k, loss per share PHP 0.06"
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/companies.json",
       "field": "companies[2].ticker",
       "tokens": [
         "5210"
@@ -2377,6 +2459,13 @@
       "field": "companies[15].ticker",
       "tokens": [],
       "text": "SFR"
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/companies.json",
+      "field": "companies[25].ticker",
+      "tokens": [],
+      "text": "AT"
     },
     {
       "view": "dec-Exit",
@@ -3291,6 +3380,118 @@
     {
       "view": "ledger",
       "file": "data/evidence.json",
+      "field": "rows[58].date",
+      "tokens": [
+        "2026-10-15"
+      ],
+      "text": "2026-10-15"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[25].ticker",
+      "tokens": [],
+      "text": "AT"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[25].exchange",
+      "tokens": [],
+      "text": "Philippine Stock Exchange"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[58].event_type",
+      "tokens": [
+        "30",
+        "2026",
+        "26.03%",
+        "34.05%"
+      ],
+      "text": "Sep 30 2026 public ownership report: public 26.03%, SM Investments largest holder at 34.05%"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[58].title_original",
+      "tokens": [
+        "1"
+      ],
+      "text": "Atlas Consolidated Mining and Development Corporation PSE Disclosure Form POR-1 - Public Ownership Report"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[58].summary_en",
+      "tokens": [
+        "30",
+        "2026",
+        "3,559,532,774",
+        "0",
+        "2,087,032,774",
+        "1,472,500,000",
+        "1,212,028,143",
+        "34.05%",
+        "1,019,570,792",
+        "28.64%",
+        "295,215,100",
+        "8.29%",
+        "2,526,814,035",
+        "70.98%",
+        "26.03%",
+        "926,415,422",
+        "2,633,117,352",
+        "73.97%"
+      ],
+      "text": "At the 30 September 2026 report date, Atlas had 3,559,532,774 issued and outstanding common shares and 0 treasury shares; the report lists 2,087,032,774 listed common shares, so 1,472,500,000 outstanding shares are not listed (difference derived; reason not stated, not verified). Principal stockholders were SM Investments Corporation with 1,212,028,143 shares (34.05%), Dominion Holdings, Inc. with 1,019,570,792 shares (28.64%) and Alakor Corporation with 295,215,100 shares (8.29%), together 2,526,814,035 shares (70.98%). The report states public ownership of 26.03% (926,415,422 shares) and 2,633,117,352 non-public shares (73.97%)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[58].magnitude_text",
+      "tokens": [
+        "26.03%",
+        "926,415,422",
+        "73.97%",
+        "2,633,117,352",
+        "3,559,532,774",
+        "34.05%",
+        "50%"
+      ],
+      "text": "Public ownership 26.03% (926,415,422 shares) and non-public 73.97% (2,633,117,352 shares) of 3,559,532,774 outstanding shares; SM Investments Corporation is the largest holder at 34.05% and no single holder is above 50%."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[58].confidence_note",
+      "tokens": [
+        "1"
+      ],
+      "text": "English PSE EDGE POR-1 HTML page read directly from the filing; no PDF page reference."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[58].source_type",
+      "tokens": [
+        "1"
+      ],
+      "text": "PSE EDGE disclosure form POR-1 (Public Ownership Report)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[58].source_url",
+      "tokens": [
+        "1980001"
+      ],
+      "text": "https://edge.pse.com.ph/downloadHtml.do?file_id=1980001"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
       "field": "rows[56].date",
       "tokens": [
         "2026-10-15"
@@ -3823,6 +4024,141 @@
         "26"
       ],
       "text": "https://backend.moil.nic.in/getFiles/public/document/69c3c544f0-annual-return-2025-26.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[60].date",
+      "tokens": [
+        "2026-08-07"
+      ],
+      "text": "2026-08-07"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[25].ticker",
+      "tokens": [],
+      "text": "AT"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[25].exchange",
+      "tokens": [],
+      "text": "Philippine Stock Exchange"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[60].event_type",
+      "tokens": [
+        "727,200,292",
+        "20.43%",
+        "857"
+      ],
+      "text": "DHI acquisition of Atlas subscription rights: 727,200,292 shares (20.43%), PHP 857m cash plus assumed subscription payable; tender offer not triggered"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[60].title_original",
+      "tokens": [
+        "4",
+        "2"
+      ],
+      "text": "Dominion Holdings, Inc. PSE Disclosure Form 4-2 - Acquisition/Disposition of Shares of Another Corporation"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[60].summary_en",
+      "tokens": [
+        "7",
+        "2026",
+        "727,200,292",
+        "20.43%",
+        "857",
+        "2,391,143,640.14",
+        "10",
+        "2026",
+        "20.43%",
+        "35%",
+        "30",
+        "2026",
+        "1,019,570,792",
+        "28.64%",
+        "292,370,500",
+        "727,200,292"
+      ],
+      "text": "Dominion Holdings, Inc. (DHI) disclosed on 7 August 2026 a deed of assignment to acquire subscription rights to 727,200,292 Atlas common shares, approximately 20.43% of Atlas, from Anglo Philippine Holdings Corporation. DHI is to pay PHP 857 million in cash and assume the remaining subscription payable of PHP 2,391,143,640.14. Atlas replied to the PSE on 10 August 2026 that the transaction does not trigger the mandatory tender offer requirement under the SRC Rules because the approximately 20.43% acquisition did not breach the 35% threshold, and that management and the board did not change. Atlas's 30 September 2026 POR later lists DHI at 1,019,570,792 shares (28.64%), which is 292,370,500 shares more than the 727,200,292 shares in the DHI filing and is not reconciled here (not verified)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[60].magnitude_text",
+      "tokens": [
+        "727,200,292",
+        "20.43%",
+        "857",
+        "2,391,143,640.14",
+        "35%",
+        "30",
+        "2026",
+        "1,019,570,792",
+        "28.64%",
+        "292,370,500"
+      ],
+      "text": "Subscription rights to 727,200,292 Atlas shares (approximately 20.43%) for PHP 857 million cash plus PHP 2,391,143,640.14 of assumed subscription payable; Atlas said the acquisition did not breach the 35% mandatory-tender-offer threshold. The 30 September 2026 POR later shows DHI at 1,019,570,792 shares (28.64%), 292,370,500 more than filed (not reconciled)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[60].confidence_note",
+      "tokens": [
+        "4",
+        "2,"
+      ],
+      "text": "English DHI PSE Form 4-2, Atlas reply HTML and Atlas letter attachment read directly; no PDF page reference."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[60].source_type",
+      "tokens": [
+        "4",
+        "2"
+      ],
+      "text": "PSE EDGE disclosure form 4-2 (Dominion Holdings) with Atlas reply and attachment"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[60].extra_sources[0].label",
+      "tokens": [
+        "10",
+        "2026"
+      ],
+      "text": "Atlas reply to PSE query, 10 Aug 2026"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[60].extra_sources[1].label",
+      "tokens": [
+        "10",
+        "2026"
+      ],
+      "text": "Atlas letter attachment to PSE reply, 10 Aug 2026"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[60].source_url",
+      "tokens": [
+        "1953881"
+      ],
+      "text": "https://edge.pse.com.ph/downloadHtml.do?file_id=1953881"
     },
     {
       "view": "ledger",
@@ -5178,6 +5514,116 @@
         "1"
       ],
       "text": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[59].date",
+      "tokens": [
+        "2026-05-25"
+      ],
+      "text": "2026-05-25"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[25].ticker",
+      "tokens": [],
+      "text": "AT"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[25].exchange",
+      "tokens": [],
+      "text": "Philippine Stock Exchange"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[59].event_type",
+      "tokens": [
+        "2025",
+        "17,192,348",
+        "246,218",
+        "0.06"
+      ],
+      "text": "FY2025 annual results: gross revenue PHP 17,192,348k, net loss PHP 246,218k, loss per share PHP 0.06"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[59].title_original",
+      "tokens": [
+        "31,",
+        "2025"
+      ],
+      "text": "Atlas Consolidated Mining and Development Corporation Annual Financial Statements for the fiscal year ended December 31, 2025"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[59].summary_en",
+      "tokens": [
+        "2025",
+        "17,192,348",
+        "2024",
+        "18,634,220",
+        "16,496,255",
+        "2024",
+        "18,508,243",
+        "76,410",
+        "246,218",
+        "248,150",
+        "0.06",
+        "2024",
+        "0.06",
+        "68,372,825",
+        "21,846,066",
+        "19,318,409",
+        "2024",
+        "5,112,311"
+      ],
+      "text": "For FY2025 Atlas reported gross revenue of PHP 17,192,348 thousand (FY2024: PHP 18,634,220 thousand) and gross expense of PHP 16,496,255 thousand (FY2024: PHP 18,508,243 thousand). Loss before tax was PHP 76,410 thousand, net loss after tax PHP 246,218 thousand and net loss attributable to parent PHP 248,150 thousand. Basic and diluted loss per share were PHP 0.06 (FY2024: PHP 0.06). Total assets were PHP 68,372,825 thousand, total liabilities PHP 21,846,066 thousand and current liabilities PHP 19,318,409 thousand (FY2024: PHP 5,112,311 thousand)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[59].magnitude_text",
+      "tokens": [
+        "17,192,348",
+        "246,218",
+        "1.43%",
+        "246,218",
+        "17,192,348",
+        "0.06",
+        "68,372,825",
+        "21,846,066"
+      ],
+      "text": "Gross revenue PHP 17,192,348 thousand; net loss after tax PHP 246,218 thousand; net loss margin 1.43% (derived: 246,218 / 17,192,348). Loss per share PHP 0.06; total assets PHP 68,372,825 thousand and total liabilities PHP 21,846,066 thousand."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[59].confidence_note",
+      "tokens": [],
+      "text": "English PSE EDGE financial reports HTML page read directly; currency and units stated as in thousands, Php; no PDF page reference."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[59].source_type",
+      "tokens": [],
+      "text": "PSE EDGE financial reports page (annual statements)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[59].source_url",
+      "tokens": [
+        "34"
+      ],
+      "text": "https://edge.pse.com.ph/companyPage/financial_reports_view.do?cmpy_id=34"
     },
     {
       "view": "ledger",
@@ -13686,6 +14132,289 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[25].ticker",
+      "tokens": [],
+      "text": "AT"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[25].thesis",
+      "tokens": [
+        "2026",
+        "20.43%",
+        "2025"
+      ],
+      "text": "Atlas Consolidated Mining owns the Toledo copper mine and Carmen concentrator in Cebu through Carmen Copper Corporation; DHI's August 2026 acquisition of subscription rights to a 20.43% stake from Anglo and SMIC's stated plan to move its Atlas stake to DHI make control a live question while the FY2025 accounts show a loss."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[25].kill_criteria[0]",
+      "tokens": [],
+      "text": "Copper or gold prices fall far enough to push the Toledo mine and Carmen concentrator back into losses."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[25].kill_criteria[1]",
+      "tokens": [],
+      "text": "Ore grades, throughput or recovery at Toledo or Carmen deteriorate, or site costs rise faster than metal prices."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[25].kill_criteria[2]",
+      "tokens": [
+        "2027"
+      ],
+      "text": "The 2027 plan to move SMIC's Atlas stake to DHI, or the unreconciled DHI share count, creates governance or minority-shareholder risk."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[25].kill_criteria[3]",
+      "tokens": [],
+      "text": "Environmental, regulatory or tailings problems at Toledo or Carmen require heavy spending or stop output."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[58].date",
+      "tokens": [
+        "2026-10-15"
+      ],
+      "text": "2026-10-15"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[58].event_type",
+      "tokens": [
+        "30",
+        "2026",
+        "26.03%",
+        "34.05%"
+      ],
+      "text": "Sep 30 2026 public ownership report: public 26.03%, SM Investments largest holder at 34.05%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[58].magnitude_text",
+      "tokens": [
+        "26.03%",
+        "926,415,422",
+        "73.97%",
+        "2,633,117,352",
+        "3,559,532,774",
+        "34.05%",
+        "50%"
+      ],
+      "text": "Public ownership 26.03% (926,415,422 shares) and non-public 73.97% (2,633,117,352 shares) of 3,559,532,774 outstanding shares; SM Investments Corporation is the largest holder at 34.05% and no single holder is above 50%."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[60].date",
+      "tokens": [
+        "2026-08-07"
+      ],
+      "text": "2026-08-07"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[60].event_type",
+      "tokens": [
+        "727,200,292",
+        "20.43%",
+        "857"
+      ],
+      "text": "DHI acquisition of Atlas subscription rights: 727,200,292 shares (20.43%), PHP 857m cash plus assumed subscription payable; tender offer not triggered"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[60].magnitude_text",
+      "tokens": [
+        "727,200,292",
+        "20.43%",
+        "857",
+        "2,391,143,640.14",
+        "35%",
+        "30",
+        "2026",
+        "1,019,570,792",
+        "28.64%",
+        "292,370,500"
+      ],
+      "text": "Subscription rights to 727,200,292 Atlas shares (approximately 20.43%) for PHP 857 million cash plus PHP 2,391,143,640.14 of assumed subscription payable; Atlas said the acquisition did not breach the 35% mandatory-tender-offer threshold. The 30 September 2026 POR later shows DHI at 1,019,570,792 shares (28.64%), 292,370,500 more than filed (not reconciled)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[60].extra_sources[0].label",
+      "tokens": [
+        "10",
+        "2026"
+      ],
+      "text": "Atlas reply to PSE query, 10 Aug 2026"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[60].extra_sources[1].label",
+      "tokens": [
+        "10",
+        "2026"
+      ],
+      "text": "Atlas letter attachment to PSE reply, 10 Aug 2026"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[59].date",
+      "tokens": [
+        "2026-05-25"
+      ],
+      "text": "2026-05-25"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[59].event_type",
+      "tokens": [
+        "2025",
+        "17,192,348",
+        "246,218",
+        "0.06"
+      ],
+      "text": "FY2025 annual results: gross revenue PHP 17,192,348k, net loss PHP 246,218k, loss per share PHP 0.06"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[59].magnitude_text",
+      "tokens": [
+        "17,192,348",
+        "246,218",
+        "1.43%",
+        "246,218",
+        "17,192,348",
+        "0.06",
+        "68,372,825",
+        "21,846,066"
+      ],
+      "text": "Gross revenue PHP 17,192,348 thousand; net loss after tax PHP 246,218 thousand; net loss margin 1.43% (derived: 246,218 / 17,192,348). Loss per share PHP 0.06; total assets PHP 68,372,825 thousand and total liabilities PHP 21,846,066 thousand."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[25].market_cap.value",
+      "tokens": [
+        "46,772.26"
+      ],
+      "text": "46,772.26"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[25].market_cap.unit",
+      "tokens": [],
+      "text": "PHP m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[25].market_cap.as_of",
+      "tokens": [
+        "2026-12-23"
+      ],
+      "text": "2026-12-23"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[25].market_cap.note",
+      "tokens": [
+        "2026-12-23",
+        "02",
+        "50",
+        "46,772,260,650.36",
+        "3,559,532,774",
+        "13.14",
+        "13.40",
+        "3,559,532,774",
+        "13.40",
+        "47,697,739,171.60",
+        "925,478,521.24"
+      ],
+      "text": "PSE EDGE stock data page as of 2026-12-23 02:50 PM: stated market capitalization PHP 46,772,260,650.36, which equals 3,559,532,774 outstanding shares x previous close PHP 13.14 (the page states the market cap; the multiplication is a check). Last traded price at that time was PHP 13.40, which gives 3,559,532,774 x 13.40 = PHP 47,697,739,171.60 (difference PHP 925,478,521.24). The stated market cap uses the previous close; both prices are shown and the stated value is recorded."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[25].free_float.value",
+      "tokens": [
+        "26.03%"
+      ],
+      "text": "26.03%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[25].free_float.note",
+      "tokens": [
+        "1",
+        "30",
+        "2026",
+        "26.03%",
+        "926,415,422,",
+        "2,633,117,352,",
+        "3,559,532,774",
+        "0",
+        "2026-12-23",
+        "02",
+        "50",
+        "26.03%",
+        "926,415,422",
+        "2,633,117,352",
+        "3,559,532,774",
+        "26.03%",
+        "73.97%",
+        "100.00%",
+        "0.02"
+      ],
+      "text": "POR-1 at 30 September 2026: public ownership percentage 26.03%, total number of shares owned by the public 926,415,422, total number of non-public shares 2,633,117,352, total outstanding shares 3,559,532,774 (treasury 0). PSE stock data page as of 2026-12-23 02:50 PM also lists free float level 26.03%. Check: 926,415,422 + 2,633,117,352 = 3,559,532,774; 26.03% + 73.97% = 100.00% within 0.02pp (share-derived percentages rounded to two decimals)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[42].name",
+      "tokens": [],
+      "text": "Toledo copper mine (Carmen Copper Corporation)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[43].name",
+      "tokens": [],
+      "text": "Carmen Copper concentrator (Toledo, Cebu)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -18915,6 +19644,129 @@
     },
     {
       "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[42].name",
+      "tokens": [],
+      "text": "Toledo copper mine (Carmen Copper Corporation)"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[25].name",
+      "tokens": [],
+      "text": "Atlas Consolidated Mining and Development Corporation"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[25].ticker",
+      "tokens": [],
+      "text": "AT"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[25].country",
+      "tokens": [],
+      "text": "Philippines"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[42].asset_type",
+      "tokens": [],
+      "text": "Copper mine with mining claims under Mineral Production Sharing Agreements; produces copper metal in concentrate with gold and silver by-products"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[42].location",
+      "tokens": [],
+      "text": "City of Toledo, Cebu, Philippines"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.at-toledo-mine.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[42].source_note",
+      "tokens": [
+        "17",
+        "2024",
+        "4",
+        "2",
+        "7",
+        "2026"
+      ],
+      "text": "PSE company information page (Source: SEC Form 17-A (2024)): significant subsidiary Carmen Copper Corporation (CCC) is the operator of the Company's copper mines in Toledo, Cebu, primarily produces and exports copper metal in concentrate with gold and silver as the principal by-products, and Atlas currently has three approved MPSAs in Cebu and one in South Cotabato and Sultan Kudarat. DHI PSE Form 4-2 dated 7 August 2026 also describes CCC as the operator of Atlas' copper mines in the City of Toledo, Province of Cebu. The sources give no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[43].name",
+      "tokens": [],
+      "text": "Carmen Copper concentrator (Toledo, Cebu)"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[25].name",
+      "tokens": [],
+      "text": "Atlas Consolidated Mining and Development Corporation"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[25].ticker",
+      "tokens": [],
+      "text": "AT"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[25].country",
+      "tokens": [],
+      "text": "Philippines"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[43].asset_type",
+      "tokens": [],
+      "text": "Copper concentrator producing copper metal in concentrate with gold and silver by-products"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[43].location",
+      "tokens": [],
+      "text": "City of Toledo, Cebu, Philippines"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.at-carmen-concentrator.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[43].source_note",
+      "tokens": [
+        "17",
+        "2024",
+        "100%"
+      ],
+      "text": "PSE company information page (Source: SEC Form 17-A (2024)): Carmen Copper Corporation is the operator of Atlas' copper mines in Toledo, Cebu and produces copper metal in concentrate with gold and silver as the principal by-products; the profile states CCC exports 100% of its copper production and is pursuing pyrite, magnetite and molybdenum as marketable by-products. The page does not separately describe the concentrator circuit and gives no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified."
+    },
+    {
+      "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -23201,7 +24053,7 @@
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
       "provId": "fig-8a4d2421ab88831c",
-      "modalText": "18 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 43471e8437333ca9d8c0aa97bd7d39628cb52700734581488f91bb7aef304a5d · id fig-8a4d2421ab88831c"
+      "modalText": "18 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 f95c6b12bb881fe1be505e2041a4cb53badb27218b60e48a0f373515194a2215 · id fig-8a4d2421ab88831c"
     },
     {
       "name": "country",
@@ -23224,7 +24076,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 43471e8437333ca9d8c0aa97bd7d39628cb52700734581488f91bb7aef304a5d · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 f95c6b12bb881fe1be505e2041a4cb53badb27218b60e48a0f373515194a2215 · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -23245,7 +24097,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 43471e8437333ca9d8c0aa97bd7d39628cb52700734581488f91bb7aef304a5d · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 f95c6b12bb881fe1be505e2041a4cb53badb27218b60e48a0f373515194a2215 · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -23267,7 +24119,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 43471e8437333ca9d8c0aa97bd7d39628cb52700734581488f91bb7aef304a5d · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 f95c6b12bb881fe1be505e2041a4cb53badb27218b60e48a0f373515194a2215 · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -23289,7 +24141,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 43471e8437333ca9d8c0aa97bd7d39628cb52700734581488f91bb7aef304a5d · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 f95c6b12bb881fe1be505e2041a4cb53badb27218b60e48a0f373515194a2215 · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -23310,7 +24162,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 43471e8437333ca9d8c0aa97bd7d39628cb52700734581488f91bb7aef304a5d · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 f95c6b12bb881fe1be505e2041a4cb53badb27218b60e48a0f373515194a2215 · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -23329,7 +24181,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 43471e8437333ca9d8c0aa97bd7d39628cb52700734581488f91bb7aef304a5d · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 f95c6b12bb881fe1be505e2041a4cb53badb27218b60e48a0f373515194a2215 · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -23514,6 +24366,13 @@
       "marketCap": "Market cap: 51,752.47 PHP m at 2026-12-23 (PSE EDGE stock data page as of 2026-12-23 02:50 PM: stated market capitalization PHP 51,752,471,658.60, which equals 5,782,399,068 outstanding shares x previous close PHP 8.95 (the page states the market cap; the multiplication is a check). Last traded price at that time was PHP 8.80, which gives 5,782,399,068 x 8.80 = PHP 50,885,111,798.40 (difference PHP 867,359,860.20). The stated market cap uses the previous close; both prices are shown and the stated value is recorded.)",
       "freeFloat": "Free float: 36.39% (POR-1 at 30 September 2026: public ownership percentage 36.39%, total number of shares owned by the public 2,103,927,252, total number of non-public shares 3,678,471,816, total outstanding shares 5,782,399,068 (treasury 0). PSE stock data page as of 2026-12-23 02:50 PM also lists free float level 36.39%. Check: 2,103,927,252 + 3,678,471,816 = 5,782,399,068; 36.39% + 63.61% = 100.00% within 0.02pp (share-derived percentages rounded to two decimals).)",
       "physicalAssets": "Physical assets: Padcal copper-gold-silver mine (Sto. Tomas II deposit): asset registered, no free image check yet; Silangan copper-gold project (Sta. Barbara I and Sta. Barbara II deposits): asset registered, no free image check yet",
+      "derivedLabels": []
+    },
+    {
+      "name": "Atlas Consolidated Mining and Development Corporation",
+      "marketCap": "Market cap: 46,772.26 PHP m at 2026-12-23 (PSE EDGE stock data page as of 2026-12-23 02:50 PM: stated market capitalization PHP 46,772,260,650.36, which equals 3,559,532,774 outstanding shares x previous close PHP 13.14 (the page states the market cap; the multiplication is a check). Last traded price at that time was PHP 13.40, which gives 3,559,532,774 x 13.40 = PHP 47,697,739,171.60 (difference PHP 925,478,521.24). The stated market cap uses the previous close; both prices are shown and the stated value is recorded.)",
+      "freeFloat": "Free float: 26.03% (POR-1 at 30 September 2026: public ownership percentage 26.03%, total number of shares owned by the public 926,415,422, total number of non-public shares 2,633,117,352, total outstanding shares 3,559,532,774 (treasury 0). PSE stock data page as of 2026-12-23 02:50 PM also lists free float level 26.03%. Check: 926,415,422 + 2,633,117,352 = 3,559,532,774; 26.03% + 73.97% = 100.00% within 0.02pp (share-derived percentages rounded to two decimals).)",
+      "physicalAssets": "Physical assets: Toledo copper mine (Carmen Copper Corporation): asset registered, no free image check yet; Carmen Copper concentrator (Toledo, Cebu): asset registered, no free image check yet",
       "derivedLabels": []
     }
   ]
