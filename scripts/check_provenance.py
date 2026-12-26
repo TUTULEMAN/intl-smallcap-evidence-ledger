@@ -522,7 +522,7 @@ def field_problem(file, field, docs, derived):
     return "ok", "", None, None
 
 
-def validate(prov, runner_data):
+def validate(prov, runner_data, require_expected_bindings=True):
     """Return (failures, summary_counts). Each failure is (class, line)."""
     failures = []
     counts = {"figures": 0, "stamped": 0, "records": 0, "derived": 0, "date_only_datetimes": 0, "string_bindings": 0}
@@ -769,6 +769,9 @@ def validate(prov, runner_data):
     if not isinstance(bindings, list):
         fail("string binding", 'runner output has no stringBindings array; every stamped string field must be checked as a full ordered number list')
         bindings = []
+    if require_expected_bindings:
+        for issue in expected_binding_issues(bindings, "browser runner"):
+            fail("string binding", issue)
     valid_bindings = []
     covered_string_tokens = set()
     for i, b in enumerate(bindings):
@@ -892,6 +895,46 @@ def validate(prov, runner_data):
 
 
 STATIC_FIXTURE = "tests/fixtures/dom_snapshot.json"
+EXPECTED_BINDINGS = "tests/fixtures/dom_snapshot_expected.json"
+
+
+def expected_binding_issues(bindings, label):
+    """Compare a binding list with the stored expected per-view key set."""
+    issues = []
+    path = ROOT / EXPECTED_BINDINGS
+    try:
+        manifest = json.loads(path.read_text(encoding="utf-8"))
+    except Exception as e:  # noqa: BLE001
+        return [f'{label} expected="stored expected binding set {EXPECTED_BINDINGS}" actual="cannot read: {e}" - required to catch deleted bindings']
+    if not isinstance(manifest, dict) or not isinstance(manifest.get("views"), dict):
+        return [f'{label} expected="expected binding manifest with views" actual="malformed {EXPECTED_BINDINGS}"']
+    actual_views = {}
+    for b in bindings if isinstance(bindings, list) else []:
+        if not isinstance(b, dict):
+            continue
+        vw = str(b.get("view") or "")
+        actual_views.setdefault(vw, []).append(f"{b.get('file', '')}::{b.get('field', '')}")
+    expected_views = manifest.get("views") or {}
+    expected_total = manifest.get("total_bindings")
+    actual_total = sum(len(v) for v in actual_views.values())
+    if expected_total != actual_total:
+        issues.append(
+            f'{label} expected="expected binding count {expected_total} from {EXPECTED_BINDINGS}" '
+            f'actual="{actual_total}" - saved bindings differ from the stored expected set'
+        )
+    for vw in sorted(set(actual_views) | set(expected_views)):
+        exp_entry = expected_views.get(vw)
+        exp_keys = list(exp_entry.get("keys") or []) if isinstance(exp_entry, dict) else []
+        act_keys = sorted(actual_views.get(vw) or [])
+        if act_keys != sorted(exp_keys):
+            missing = sorted(set(exp_keys) - set(act_keys))
+            extra = sorted(set(act_keys) - set(exp_keys))
+            issues.append(
+                f'{label} view="{q(vw)}" expected="binding set and count {len(exp_keys)} from {EXPECTED_BINDINGS}" '
+                f'actual="count {len(act_keys)}" missing="{" | ".join(missing[:8]) or "none"}" '
+                f'extra="{" | ".join(extra[:8]) or "none"}" - saved bindings differ from the stored expected set'
+            )
+    return issues
 
 
 def validate_static(prov, docs, fixture):
@@ -921,6 +964,8 @@ def validate_static(prov, docs, fixture):
     if not isinstance(bindings, list) or not bindings:
         fail("string binding", 'saved DOM snapshot expected="a nonempty stringBindings array" actual="missing or empty"')
         bindings = []
+    for issue in expected_binding_issues(bindings, "saved DOM snapshot"):
+        fail("string binding", issue)
     valid_bindings = 0
     for i, b in enumerate(bindings):
         if not isinstance(b, dict):
