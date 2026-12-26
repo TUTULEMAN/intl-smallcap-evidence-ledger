@@ -104,6 +104,269 @@ def cloud_cover_filters(fetch_src, module):
     return _cloud_comparisons([tree], module)
 
 
+def module_constant_analysis(fetch_src, name="CLOUD_COVER_THRESHOLD_PCT"):
+    """Return (value, problems) for exactly one module-level numeric constant.
+
+    A module-level assignment is an Assign or AnnAssign directly in Module.body.
+    Any other binding of the same name (local assignment, parameter, loop target,
+    walrus, augmented assignment or import alias) is a rebind and fails.
+    """
+    tree = ast.parse(fetch_src)
+    problems = []
+    module_nodes = []
+    for stmt in tree.body:
+        if isinstance(stmt, ast.Assign):
+            for target in stmt.targets:
+                if isinstance(target, ast.Name) and target.id == name:
+                    module_nodes.append(stmt)
+        elif isinstance(stmt, ast.AnnAssign):
+            if isinstance(stmt.target, ast.Name) and stmt.target.id == name and stmt.value is not None:
+                module_nodes.append(stmt)
+    if len(module_nodes) == 0:
+        problems.append(f'module-level {name} expected="exactly one module-level constant" actual="missing"')
+    elif len(module_nodes) > 1:
+        problems.append(
+            f'module-level {name} expected="exactly one module-level constant" actual="{len(module_nodes)} assignments"'
+        )
+    value = None
+    if module_nodes:
+        stmt = module_nodes[0]
+        try:
+            value = ast_value(stmt.value, None)
+        except Exception as e:  # noqa: BLE001
+            problems.append(f'module-level {name} expected="a literal numeric constant" actual="cannot resolve {ast.unparse(stmt.value)!r}: {e}"')
+    module_ids = {id(node) for node in module_nodes}
+
+    def names_in_target(target):
+        if isinstance(target, ast.Name):
+            return [target.id]
+        if isinstance(target, (ast.Tuple, ast.List)):
+            out = []
+            for elt in target.elts:
+                out.extend(names_in_target(elt))
+            return out
+        if isinstance(target, ast.Starred):
+            return names_in_target(target.value)
+        return []
+
+    for node in ast.walk(tree):
+        if isinstance(node, (ast.Assign, ast.AnnAssign)):
+            if id(node) in module_ids:
+                continue
+            targets = node.targets if isinstance(node, ast.Assign) else [node.target]
+            for target in targets:
+                if name in names_in_target(target):
+                    problems.append(
+                        f'shadowed threshold {name} expected="no local rebinding of the module constant" '
+                        f'actual="local {name} at line {getattr(node, "lineno", "?")}"'
+                    )
+        elif isinstance(node, ast.AugAssign):
+            if name in names_in_target(node.target):
+                problems.append(
+                    f'shadowed threshold {name} expected="no augmented rebinding of the module constant" '
+                    f'actual="augmented {name} at line {getattr(node, "lineno", "?")}"'
+                )
+        elif isinstance(node, ast.NamedExpr):
+            if isinstance(node.target, ast.Name) and node.target.id == name:
+                problems.append(
+                    f'shadowed threshold {name} expected="no walrus rebinding of the module constant" '
+                    f'actual="walrus {name} at line {getattr(node, "lineno", "?")}"'
+                )
+        elif isinstance(node, (ast.For, ast.AsyncFor, ast.comprehension)):
+            if name in names_in_target(node.target):
+                problems.append(
+                    f'shadowed threshold {name} expected="no loop target rebinding of the module constant" '
+                    f'actual="loop target {name} at line {getattr(node, "lineno", "?")}"'
+                )
+        elif isinstance(node, ast.withitem) and node.optional_vars is not None:
+            if name in names_in_target(node.optional_vars):
+                problems.append(
+                    f'shadowed threshold {name} expected="no with-target rebinding of the module constant" '
+                    f'actual="with target {name} at line {getattr(node, "lineno", "?")}"'
+                )
+        elif isinstance(node, ast.arg) and node.arg == name:
+            problems.append(
+                f'shadowed threshold {name} expected="no parameter rebinding of the module constant" '
+                f'actual="parameter {name} at line {getattr(node, "lineno", "?")}"'
+            )
+        elif isinstance(node, (ast.Import, ast.ImportFrom)):
+            for alias in node.names:
+                bound = alias.asname or alias.name.split(".")[0]
+                if bound == name:
+                    problems.append(
+                        f'shadowed threshold {name} expected="no import rebinding of the module constant" '
+                        f'actual="import binds {name} at line {getattr(node, "lineno", "?")}"'
+                    )
+    return value, problems
+
+
+def strict_expression_value(node, module_values):
+    """Resolve a comparison expression using only declared module-level constants."""
+    if isinstance(node, ast.Constant):
+        return node.value
+    if isinstance(node, ast.Name):
+        if node.id in module_values:
+            return module_values[node.id]
+        raise ValueError(f"name {node.id!r} is not a module-level constant")
+    if isinstance(node, ast.UnaryOp):
+        val = strict_expression_value(node.operand, module_values)
+        if isinstance(node.op, ast.USub):
+            return -val
+        if isinstance(node.op, ast.UAdd):
+            return +val
+        raise ValueError("unsupported unary operator")
+    if isinstance(node, ast.BinOp):
+        left = strict_expression_value(node.left, module_values)
+        right = strict_expression_value(node.right, module_values)
+        if isinstance(node.op, ast.Add):
+            return left + right
+        if isinstance(node.op, ast.Sub):
+            return left - right
+        if isinstance(node.op, ast.Mult):
+            return left * right
+        if isinstance(node.op, ast.Div):
+            return left / right
+        if isinstance(node.op, ast.FloorDiv):
+            return left // right
+        if isinstance(node.op, ast.Mod):
+            return left % right
+        raise ValueError("unsupported binary operator")
+    raise ValueError(f"unsupported expression {type(node).__name__}")
+
+
+def local_comparison_failures(fetch_src, name="CLOUD_COVER_THRESHOLD_PCT"):
+    """Fail any local name that feeds a cloud_cover comparison.
+
+    This catches an alias such as key = 20; cap = key; ... s['cloud_cover'] < cap,
+    including when a module-level decoy with the same name exists so the old
+    getattr(module, name) lookup returned the decoy value.
+    """
+    tree = ast.parse(fetch_src)
+    failures = []
+    module_values = {}
+    for stmt in tree.body:
+        if isinstance(stmt, ast.Assign) and len(stmt.targets) == 1 and isinstance(stmt.targets[0], ast.Name):
+            try:
+                module_values[stmt.targets[0].id] = ast_value(stmt.value, None)
+            except Exception:  # noqa: BLE001
+                pass
+        elif isinstance(stmt, ast.AnnAssign) and isinstance(stmt.target, ast.Name) and stmt.value is not None:
+            try:
+                module_values[stmt.target.id] = ast_value(stmt.value, None)
+            except Exception:  # noqa: BLE001
+                pass
+    for fn in [n for n in ast.walk(tree) if isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef))]:
+        params = {a.arg for a in fn.args.args + fn.args.kwonlyargs}
+        if fn.args.vararg:
+            params.add(fn.args.vararg.arg)
+        if fn.args.kwarg:
+            params.add(fn.args.kwarg.arg)
+        local_nodes = {}
+        for node in ast.walk(fn):
+            if isinstance(node, (ast.Assign, ast.AnnAssign)):
+                targets = node.targets if isinstance(node, ast.Assign) else [node.target]
+                val = node.value
+                for target in targets:
+                    if isinstance(target, ast.Name):
+                        local_nodes[target.id] = val
+            elif isinstance(node, (ast.For, ast.AsyncFor)):
+                if isinstance(node.target, ast.Name):
+                    local_nodes[node.target.id] = None
+            elif isinstance(node, ast.NamedExpr) and isinstance(node.target, ast.Name):
+                local_nodes[node.target.id] = node.value
+        local_values = {}
+
+        def resolve_local(key, seen=None):
+            seen = seen or set()
+            if key in seen:
+                return None
+            if key in local_values:
+                return local_values[key]
+            seen.add(key)
+            val_node = local_nodes.get(key)
+            val = None
+            if val_node is not None:
+                try:
+                    val = ast_value(val_node, None)
+                except Exception:  # noqa: BLE001
+                    try:
+                        if isinstance(val_node, ast.Name) and val_node.id in local_nodes:
+                            val = resolve_local(val_node.id, seen)
+                        elif isinstance(val_node, ast.BinOp):
+                            left = resolve_local(val_node.left.id, seen) if isinstance(val_node.left, ast.Name) else ast_value(val_node.left, None)
+                            right = resolve_local(val_node.right.id, seen) if isinstance(val_node.right, ast.Name) else ast_value(val_node.right, None)
+                            if left is not None and right is not None:
+                                if isinstance(val_node.op, ast.Add):
+                                    val = left + right
+                                elif isinstance(val_node.op, ast.Sub):
+                                    val = left - right
+                                elif isinstance(val_node.op, ast.Mult):
+                                    val = left * right
+                                elif isinstance(val_node.op, ast.Div):
+                                    val = left / right
+                    except Exception:  # noqa: BLE001
+                        val = None
+            local_values[key] = val
+            return val
+
+        for key in local_nodes:
+            resolve_local(key)
+        for node in ast.walk(fn):
+            if not isinstance(node, ast.Compare):
+                continue
+            texts = [ast.unparse(node.left)] + [ast.unparse(c) for c in node.comparators]
+            if not any("cloud_cover" in t for t in texts):
+                continue
+            for expr_node in [node.left] + list(node.comparators):
+                if "cloud_cover" in ast.unparse(expr_node):
+                    continue
+                for nm in [x for x in ast.walk(expr_node) if isinstance(x, ast.Name)]:
+                    if nm.id in local_nodes or nm.id in params:
+                        val = local_values.get(nm.id)
+                        how = ast.unparse(local_nodes.get(nm.id)) if local_nodes.get(nm.id) is not None else ("parameter" if nm.id in params else "local")
+                        failures.append(
+                            f'aliased threshold local {nm.id}={fmt_num(val) if val is not None else "unknown"} '
+                            f'feeds comparator {ast.unparse(expr_node)!r} (from {how}) at line {getattr(node, "lineno", "?")} '
+                            f'in {fn.name}; expected="only module-level {name}"'
+                        )
+    return failures
+
+
+def probe_live_filter(module):
+    """Run the live stac_check filter on one 25 percent cloud probe scene."""
+    original = module.http_json
+    calls = []
+    probe = {
+        "features": [{
+            "id": "probe-cloud-25",
+            "properties": {"datetime": "2026-01-01T00:00:00Z", "eo:cloud_cover": 25, "platform": "probe"},
+        }],
+        "numberMatched": 1,
+        "links": [],
+    }
+
+    def fake_http_json(url, body=None):
+        calls.append(url)
+        return probe
+
+    module.http_json = fake_http_json
+    try:
+        result = module.stac_check(0.0, 0.0, "2026-01-01", "2026-01-31")
+    finally:
+        module.http_json = original
+    total = result.get("scenes_in_window") if isinstance(result, dict) else None
+    clear = result.get("scenes_under_30pct_cloud") if isinstance(result, dict) else None
+    lowest = result.get("lowest_cloud_scene") if isinstance(result, dict) else None
+    if total != 1 or clear != 1 or not isinstance(lowest, dict) or lowest.get("id") != "probe-cloud-25":
+        return (
+            f'live filter probe expected="one 25 percent cloud probe scene accepted under the 30 percent threshold with 1 clear scene; '
+            f'a shadowed 20 percent filter rejects it" '
+            f'actual="scenes_in_window={total}, scenes_under_30pct_cloud={clear}, lowest_cloud_scene={lowest!r}" '
+            f'probe scenes=1'
+        )
+    return None
+
+
 def live_cloud_count_filter(fetch_src, module):
     """Return (found, unresolved, where) for the cloud filter in stac_check's clear list."""
     tree = ast.parse(fetch_src)
@@ -202,6 +465,29 @@ def main():
     fetch_src = (ROOT / "scripts" / "fetch_physical_checks.py").read_text(encoding="utf-8")
     if "CLOUD_COVER_THRESHOLD_PCT" not in fetch_src:
         failures.append('fetch_physical_checks.py expected="uses CLOUD_COVER_THRESHOLD_PCT" actual="constant name missing"')
+    try:
+        mod_value, mod_problems = module_constant_analysis(fetch_src)
+    except SyntaxError as e:
+        mod_value, mod_problems = None, [f'fetch script expected="valid Python" actual="syntax error: {e}"']
+    failures.extend(f"fetch filter threshold {p}" for p in mod_problems)
+    if mod_value is not None and isinstance(mod_value, (int, float)) and not isinstance(mod_value, bool):
+        if mod_value != fpc.CLOUD_COVER_THRESHOLD_PCT:
+            failures.append(
+                f'fetch filter threshold expected="module-level CLOUD_COVER_THRESHOLD_PCT={fmt_num(fpc.CLOUD_COVER_THRESHOLD_PCT)}" '
+                f'actual="module-level constant {fmt_num(mod_value)}"'
+            )
+        if mod_value != expected["cloud_cover_threshold_pct"]:
+            failures.append(
+                f'fetch filter threshold expected="data/physical_checks.json cloud_cover_threshold_pct={fmt_num(expected["cloud_cover_threshold_pct"])}" '
+                f'actual="module-level constant {fmt_num(mod_value)}"'
+            )
+    try:
+        failures.extend(local_comparison_failures(fetch_src))
+    except SyntaxError as e:
+        failures.append(f'fetch filter local analysis expected="valid Python" actual="syntax error: {e}"')
+    probe_fail = probe_live_filter(fpc)
+    if probe_fail:
+        failures.append(probe_fail)
     filters, unresolved = cloud_cover_filters(fetch_src, fpc)
     if not filters and not unresolved:
         failures.append(
@@ -276,7 +562,7 @@ def main():
     print(
         f"check_physical_constants.py: PASS (cloud_cover_threshold_pct={expected['cloud_cover_threshold_pct']}, "
         f"nominal_revisit_days={expected['nominal_revisit_days']}; fetch filter {filter_desc}; "
-        "fetch script, data/physical_checks.json method and app.js wording agree)"
+        "fetch script, data/physical_checks.json method and app.js wording agree; live filter probe scenes=1 (25% cloud accepted at 30%, rejected at shadowed 20%))"
     )
     return 0
 
