@@ -216260,7 +216260,11 @@
       "spec": {
         "kind": "length",
         "file": "data/evidence.json",
-        "path": "rows"
+        "path": "rows",
+        "conditions": [
+          "visible",
+          "active_filters"
+        ]
       }
     },
     "rows[0].rank_score": {

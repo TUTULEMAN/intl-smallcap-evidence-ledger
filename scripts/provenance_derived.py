@@ -311,16 +311,92 @@ KNOWN_INPUT_WORDS = {
     "decisions", "category", "country", "lifecycle", "status", "decision", "text",
     "event_type", "title_original", "summary_en", "magnitude_text", "id",
 }
-# Words that describe structure only. Condition words (after, before, since,
-# excludes, only, less, more, than) and date numbers are added only when the
-# derived spec actually contains a matching operator or value.
+# Words that describe structure only. Condition words are derived from the
+# spec condition list (where, filter_state, rank_score or explicit conditions)
+# and never from a shared base vocabulary.
 FORMULA_BASE_WORDS = {
-    "across", "active", "among", "and", "check", "count", "distinct", "entries",
-    "equals", "evidence", "filter", "filters", "first", "for", "ids", "in",
-    "include", "includes", "is", "ledger", "matched", "matches", "no", "of", "on",
-    "physical", "registered", "render", "rows", "shown", "the", "values", "where",
-    "whose", "with", "asset", "assets", "companies", "row",
+    "across", "among", "and", "check", "count", "distinct", "entries",
+    "evidence", "for", "ids", "of", "physical", "registered", "rows", "the",
+    "values", "asset", "assets", "companies", "row",
 }
+# Words that read like a condition. They are allowed only when the spec declares
+# the matching condition (or, for 'in', when it introduces a data container).
+FORMULA_CONDITION_WORDS = {
+    "shown", "filters", "filter", "active", "excludes", "exclude", "after",
+    "before", "in", "with", "ledger", "where", "whose", "include", "includes",
+    "is", "matched", "matches", "no", "on", "first", "render", "equals",
+    "only", "less", "more", "than", "since", "until", "without",
+}
+CONTAINER_WORDS = {"evidence", "registered", "rows", "companies", "assets"}
+EXPLICIT_CONDITION_VOCAB = {
+    "visible": {"shown", "in", "ledger", "with", "no", "filter", "filters", "active", "on", "first", "render", "equals"},
+    "active_filters": {"active", "filter", "filters", "with", "in"},
+}
+
+
+def declared_conditions(spec):
+    """Return the declared condition vocabulary for one derived spec.
+
+    A spec declares conditions with an explicit conditions list, a where list, a
+    filter_state decision/country/text declaration, or the rank_score formula.
+    A formula with none of these has no condition vocabulary.
+    """
+    vocab = set()
+    declared = False
+    if not isinstance(spec, dict):
+        return declared, vocab
+    conds = spec.get("conditions")
+    if isinstance(conds, list) and conds:
+        declared = True
+        for cond in conds:
+            name = str(cond).lower()
+            vocab.update(WORD_RE.findall(name))
+            vocab.update(EXPLICIT_CONDITION_VOCAB.get(name, set()))
+    where = spec.get("where")
+    if isinstance(where, list) and where:
+        declared = True
+        vocab.update({"with", "whose", "where", "is", "matches", "matched", "include", "includes", "for", "among"})
+        for cond in where:
+            if not isinstance(cond, dict):
+                continue
+            op = cond.get("op")
+            if op == "gt_ref":
+                vocab.add("after")
+            elif op == "lt_ref":
+                vocab.add("before")
+            elif op == "contains":
+                vocab.update({"include", "includes"})
+            elif op == "eq":
+                vocab.add("is")
+    kind = spec.get("kind")
+    if kind == "filter_state":
+        declared = True
+        vocab.update({"where", "is", "and", "or", "decision", "country", "text", "filter", "matched", "row", "rows", "ids", "no"})
+    if kind == "rank_score":
+        declared = True
+        vocab.update(RANK_FORMULA_WORDS)
+    return declared, vocab
+
+
+def condition_word_errors(spec, formula):
+    """Return condition words used without a matching declaration."""
+    declared, cond_vocab = declared_conditions(spec)
+    text = str(formula or "").lower()
+    words = [(m.group(0), m.start(), m.end()) for m in WORD_RE.finditer(text)]
+    bad = []
+    for i, (tok, _start, _end) in enumerate(words):
+        if tok not in FORMULA_CONDITION_WORDS:
+            continue
+        if tok in cond_vocab:
+            continue
+        if tok == "in":
+            nxt = words[i + 1][0] if i + 1 < len(words) else ""
+            if nxt in CONTAINER_WORDS:
+                continue
+        if tok == "with" and declared:
+            continue
+        bad.append(tok)
+    return sorted(set(bad))
 RANK_FORMULA_WORDS = {
     "rank", "score", "x", "recency", "materiality", "confidence", "thesis_effect",
     "max", "days", "where", "site", "as_of", "minus", "row", "date", "high",
@@ -443,17 +519,20 @@ def formula_unexpected_terms(spec, formula):
             unexpected.append(word)
     kind = spec.get("kind") if isinstance(spec, dict) else None
     values_words, values_nums = _collect_spec_tokens(spec)
+    declared, cond_vocab = declared_conditions(spec)
     if kind == "rank_score":
-        vocab = set(RANK_FORMULA_WORDS) | set(FORMULA_BASE_WORDS) | variants | values_words
+        vocab = set(RANK_FORMULA_WORDS) | set(FORMULA_BASE_WORDS) | cond_vocab | variants | values_words
         allowed_num_values = {float(x) for x in RANK_FORMULA_NUMBERS}
     else:
-        vocab = set(FORMULA_BASE_WORDS) | variants | values_words
-        ops = {c.get("op") for c in (spec.get("where") or []) if isinstance(c, dict)} if isinstance(spec, dict) else set()
-        if "gt_ref" in ops:
-            vocab.add("after")
+        vocab = set(FORMULA_BASE_WORDS) | cond_vocab | variants | values_words
         allowed_num_values = {float(x) for x in values_nums}
+    # Condition words are reported separately with the declared-condition rule.
     for m in WORD_RE.finditer(text):
         tok = m.group(0)
+        if tok in FORMULA_CONDITION_WORDS and tok not in cond_vocab and tok != "in":
+            continue
+        if tok == "in":
+            continue
         if tok not in vocab and tok not in variants:
             unexpected.append(tok)
     for m in NUMBER_RE.finditer(text):
@@ -487,6 +566,9 @@ def formula_errors(spec, formula):
     unexpected = formula_unexpected_terms(spec, formula)
     if unexpected:
         problems.append("names input or condition(s) not in spec: " + ", ".join(unexpected))
+    bad_conditions = condition_word_errors(spec, formula)
+    if bad_conditions:
+        problems.append("names condition word(s) not in the declared condition list: " + ", ".join(bad_conditions))
     if isinstance(spec, dict) and spec.get("kind") == "rank_score":
         coeffs = rank_formula_coefficient_errors(formula)
         if coeffs:
@@ -518,7 +600,8 @@ def build_derived(docs):
 
     add("rows.length", EVID, {"kind": "length", "file": EVID, "path": "rows"},
         "count of entries in evidence rows")
-    add("rows.visible.length", EVID, {"kind": "length", "file": EVID, "path": "rows"},
+    add("rows.visible.length", EVID, {"kind": "length", "file": EVID, "path": "rows",
+                                     "conditions": ["visible", "active_filters"]},
         "count of evidence rows shown in the Evidence Ledger with the active filters "
         "(no filter active on first render; equals the count of entries in rows)")
     add("rows.new_since_last_review.length", EVID,
