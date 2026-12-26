@@ -170,11 +170,80 @@ def field_strings(obj, path):
     yield from rec(obj, 0)
 
 
+SELF_ASSERTED_SOURCE_RE = re.compile(
+    r"self[\s_-]*asserted|self[\s_-]*reported|\btest\s+record\b|\btest\s+only\b|\bdummy\b|\bplaceholder\b|"
+    r"\bsynthetic\b|\bmanual(?:ly)?\s+(?:asserted|entered|set|record)\b|\bhand[\s_-]*set\b|\bunsourced\b|"
+    r"\bno\s+source\b|\bn/?a\b|\bunknown\s+source\b",
+    re.I,
+)
+VERIFIABLE_SOURCE_KIND_RE = re.compile(
+    r"\b(?:document|filing|annual\s+report|report|prospectus|accounts|statement|10-[kq]|8-k|20-f|6-k|pdf)\b",
+    re.I,
+)
+SOURCE_LOCATOR_RE = re.compile(
+    r"https?://\S+|\b(?:p\.?|page)\s*\d+\b|\baccession\b|\bfiling\s+(?:no\.?|number)\b|\b\d{4}-\d{2}-\d{2}\b",
+    re.I,
+)
+ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}")
+
+
+def observation_source_text(rec):
+    bits = []
+    for key in ("source", "source_url", "url", "document", "filing", "report", "source_note"):
+        val = rec.get(key)
+        if isinstance(val, str) and val.strip():
+            bits.append(val.strip())
+    page = rec.get("page")
+    if isinstance(page, (int, str)) and str(page).strip():
+        bits.append("page " + str(page).strip())
+    return " | ".join(bits)
+
+
+def observation_source_issues(rec):
+    """Return problems with an observation source; empty means verifiable."""
+    if not isinstance(rec, dict):
+        return ["observation record missing"]
+    issues = []
+    observed_at = rec.get("observed_at") or rec.get("date")
+    has_valid_date = isinstance(observed_at, str) and bool(ISO_DATE_RE.match(observed_at.strip()))
+    if not has_valid_date:
+        issues.append("observed date missing (expected YYYY-MM-DD)")
+    text = observation_source_text(rec)
+    if not text:
+        issues.append(
+            "source missing; expected a verifiable source (document, filing, report page, or dated observation with a link)"
+        )
+        return issues
+    if SELF_ASSERTED_SOURCE_RE.search(text):
+        issues.append(
+            "self-asserted source rejected: expected a verifiable source (document, filing, report page, "
+            f"or dated observation with a link); actual={text!r}"
+        )
+    has_link = bool(re.search(r"https?://\S+", text, re.I))
+    if has_link:
+        if not has_valid_date:
+            issues.append("dated observation with a link needs an observed_at/date")
+    else:
+        if not VERIFIABLE_SOURCE_KIND_RE.search(text):
+            issues.append(
+                "source is not a document, filing, report page, or dated observation with a link; "
+                f"actual={text!r}"
+            )
+        elif not SOURCE_LOCATOR_RE.search(text):
+            issues.append(
+                "source names no report page, filing identifier, date, or link; "
+                f"actual={text!r}"
+            )
+    return issues
+
+
 def observation_state_claims(ch):
     """Return (set of observed state words, record) for a real observation record.
 
     Availability (status checked) is not an observation of plant state. Backing
-    must come from a recorded observation with observed states, a source and a date.
+    must come from a recorded observation with observed states, a verifiable
+    source (document, filing, report page, or dated observation with a link)
+    and a date. A self-asserted source is rejected.
     """
     if not isinstance(ch, dict) or ch.get("status") != "checked":
         return None
@@ -182,9 +251,9 @@ def observation_state_claims(ch):
     if not isinstance(rec, dict):
         return None
     states = rec.get("states") if isinstance(rec.get("states"), list) else rec.get("state_claims")
-    source = rec.get("source") or rec.get("source_url")
-    observed_at = rec.get("observed_at") or rec.get("date")
-    if not isinstance(states, list) or not states or not source or not observed_at:
+    if not isinstance(states, list) or not states:
+        return None
+    if observation_source_issues(rec):
         return None
     return {str(x).lower() for x in states}, rec
 
@@ -812,12 +881,19 @@ def main():
         for aid in tied:
             ch = (checks.get("assets") or {}).get(aid) or {}
             obs = observation_state_claims(ch)
+            raw_rec = ch.get("observation") if isinstance(ch.get("observation"), dict) else ch.get("state_observation")
+            obs_issue = ""
+            if isinstance(raw_rec, dict):
+                src_issues = observation_source_issues(raw_rec)
+                if src_issues:
+                    obs_issue = "source rejected: " + "; ".join(src_issues)
+            obs_state = "present" if obs else ("invalid: " + obs_issue if obs_issue else "missing")
             derived_backing = bool(obs) and all(c in obs[0] for c in claims)
             if not derived_backing:
                 unbacked.append(
                     f"{aid}(status={ch.get('status')}, derived_state_claims_backed={derived_backing}, "
                     f"recorded_state_claims_backed={ch.get('state_claims_backed')}, "
-                    f"observation_record={'present' if obs else 'missing'})"
+                    f"observation_record={obs_state})"
                 )
         if unbacked:
             err(
