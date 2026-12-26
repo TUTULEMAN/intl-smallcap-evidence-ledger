@@ -2109,6 +2109,168 @@
           "snippet": "As of March 31, 2026, the Company’s registered share capital was of Baht 8,421,540,848 comprising of 8,421,540,848 ordinary shares at a par value of Baht 1.00 per share."
         }
       ]
+    },
+    {
+      "id": "E55",
+      "company_id": "cmsb",
+      "event_type": "FY2025 annual report: revenue RM1,109,418k, profit RM39,716k, attributable profit RM65,688k",
+      "category": "Operating results",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2026-04-24",
+      "date_as_of": "Annual report published 2026-04-24; financial year ended 2025-12-31",
+      "title_original": "Cahya Mata Sarawak Berhad Integrated Annual Report 2025",
+      "summary_en": "Cahya Mata Sarawak reported FY2025 revenue of RM 1,109,418 thousand (FY2024: RM 1,196,254 thousand), profit before taxation of RM 108,801 thousand, profit after taxation of RM 39,716 thousand and profit attributable to owners of RM 65,688 thousand. EBITDA was RM 192,477 thousand and basic earnings per share 6.11 sen (FY2024: 11.93 sen).",
+      "magnitude_text": "Revenue RM 1,109,418 thousand, profit before tax RM 108,801 thousand and profit attributable to owners RM 65,688 thousand; attributable margin 5.92% (derived: 65,688 / 1,109,418).",
+      "magnitude_pct": 5.92,
+      "magnitude_basis": "profit attributable to owners / revenue (derived)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English Integrated Annual Report 2025 PDF p.23 checked; page reference is the PDF page.",
+      "thesis_effect": "watch",
+      "source_url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+      "source_type": "Bursa Malaysia annual report (Integrated Annual Report 2025)",
+      "structured_fields": {
+        "fiscal_year": 2025,
+        "prior_fiscal_year": 2024,
+        "fiscal_year_end": "2025-12-31",
+        "revenue_fy2025_rm_thousand": 1109418,
+        "revenue_fy2024_rm_thousand": 1196254,
+        "profit_before_tax_fy2025_rm_thousand": 108801,
+        "profit_after_tax_fy2025_rm_thousand": 39716,
+        "profit_attributable_fy2025_rm_thousand": 65688,
+        "ebitda_fy2025_rm_thousand": 192477,
+        "eps_fy2025_sen": 6.11,
+        "eps_fy2024_sen": 11.93,
+        "attributable_margin_pct": 5.92
+      },
+      "pdf_citations": [
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 23,
+          "snippet": "Revenue (RM’000) 1,109,418 1,196,254 1,200,897 1,010,570 814,550"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 23,
+          "snippet": "Profit before taxation (RM’000) 108,801 190,100 128,241 397,997 234,607"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 23,
+          "snippet": "Profit after tax (RM’000) 39,716 124,923 81,639 289,926 204,748"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 23,
+          "snippet": "EBITDA (RM’000) 192,477 296,268 241,352 494,861 334,332"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 23,
+          "snippet": "Profit attributable to owners of the Company (RM’000) 65,688 128,192 114,443 287,134 204,218"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 23,
+          "snippet": "Basic earnings per share (sen) 6.11 11.93 10.65 26.73 19.06"
+        }
+      ]
+    },
+    {
+      "id": "E56",
+      "company_id": "cmsb",
+      "event_type": "FY2025 annual report: public spread 75.76%; Taib-family linked holdings 24.12%; LPD price RM1.120",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-04-24",
+      "date_as_of": "Annual report published 2026-04-24; Share Buy-Back Statement dated 2026-04-24; shareholdings, public spread and price as of LPD 2026-03-24",
+      "title_original": "Cahya Mata Sarawak Berhad Integrated Annual Report 2025 (including Share Buy-Back Statement dated 24 April 2026)",
+      "summary_en": "At the 24 March 2026 LPD, Cahya Mata had 1,075,544,720 issued ordinary shares excluding 200,000 treasury shares. The register lists Hanifah Hajar Taib-Alsree at 12.74% (including deemed interest in Majaharta Sdn Bhd's 134,775,306 shares), Majaharta at 12.53%, Jamilah Hamidah Taib at 12.53% (deemed interest in the same Majaharta shares), Lejla Taib at 10.32% and Lembaga Tabung Haji at 6.66%. The share buy-back statement reports public shareholding spread of 75.76% and last transacted price RM 1.120 at the LPD, implying a non-public block of 24.24%; named Taib-family and director holdings sum to 24.12%, leaving 0.12 percentage points unidentified in the filing (not verified).",
+      "magnitude_text": "Public shareholding spread 75.76% and last transacted price RM 1.120 at 24 March 2026 (both stated). Non-public block 24.24% is the complement; named Taib-family and director holdings total 24.12% and leave a 0.12 percentage-point gap not identified in the filing (not verified). Lembaga Tabung Haji holds 6.66% as a substantial shareholder; the filing does not reconcile that holding with the 75.76% public spread (not verified).",
+      "magnitude_pct": 75.76,
+      "magnitude_basis": "public shareholding spread (stated free-float proxy)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English Integrated Annual Report 2025 PDF pp.193-194 and 204-205 checked; page references are PDF pages.",
+      "thesis_effect": "watch",
+      "source_url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+      "source_type": "Bursa Malaysia annual report (Integrated Annual Report 2025 including Share Buy-Back Statement)",
+      "structured_fields": {
+        "shareholder_date": "2026-03-24",
+        "statement_date": "2026-04-24",
+        "issued_shares_ex_treasury": 1075544720,
+        "treasury_shares": 200000,
+        "hanifah_pct": 12.74,
+        "majaharta_shares": 134775306,
+        "majaharta_pct": 12.53,
+        "jamilah_pct": 12.53,
+        "lejla_pct": 10.32,
+        "tabung_haji_pct": 6.66,
+        "public_spread_pct": 75.76,
+        "non_public_block_pct": 24.24,
+        "named_connected_pct": 24.12,
+        "unreconciled_pp": 0.12,
+        "lpd_price_rm": 1.12
+      },
+      "pdf_citations": [
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 193,
+          "snippet": "Total number of issued shares 1,075,744,720 ordinary shares (including 200,000 Treasury Shares)"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 193,
+          "snippet": "Total 11,074 100.00 1,075,544,720 100.00"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 194,
+          "snippet": "YB Dato Hajjah Hanifah Hajar Taib-Alsree 2,230,500 134,775,306 2 12.74"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 194,
+          "snippet": "Majaharta Sdn Bhd 134,775,306 - 12.53"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 194,
+          "snippet": "Jamilah Hamidah Taib - 134,775,306 2 12.53"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 194,
+          "snippet": "Lejla Taib @ Datuk Patinggi Dr. Hajjah Lejla Taib (deceased) 111,000,000 - 10.32"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 194,
+          "snippet": "Lembaga Tabung Haji 71,680,000 - 6.66"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 204,
+          "snippet": "(i) Based on the existing number of issued shares of 1,075,544,720 shares (excluding 200,000 Treasury Shares held by the Company as at LPD)."
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 205,
+          "snippet": "As at LPD the public shareholding spread of the Company was 75.76%."
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 205,
+          "snippet": "The last transacted market price of the Company’s Shares on Bursa Securities as at LPD was RM 1.120 per share/unit."
+        }
+      ]
     }
   ]
 }

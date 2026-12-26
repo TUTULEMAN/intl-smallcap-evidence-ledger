@@ -627,6 +627,80 @@
           "snippet": "Rolling Capacity : 400,000 tons/year"
         }
       ]
+    },
+    {
+      "id": "cmsb-mambong-cement",
+      "company_id": "cmsb",
+      "name": "Mambong integrated cement and clinker plant and limestone quarry",
+      "location": "Mambong, Sarawak, Malaysia",
+      "asset_type": "Integrated limestone quarry, clinker and cement plant; Clinker Line 2 (6,000 tonnes/day) under construction for 2027 completion, raising clinker capacity to 1.9 million tonnes/year",
+      "source": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+      "source_note": "Integrated Annual Report 2025, PDF pp.16, 38, 40 and 166: new 6,000 MT/day Mambong Clinker Line 2 targeted for completion in 2027; integrated clinker and cement production at Mambong with high-quality limestone reserves; Mambong clinker plant commissioned in 1996 and partially upgraded in 2012; groundbreaking ceremony on 18 December 2025; completion expected to more than double annual clinker capacity from 900,000 to 1.9 million metric tonnes. The filing gives no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 16,
+          "snippet": "the new 6,000 MT/day Mambong Clinker Line 2 (“Clinker Line 2”) targeted for completion in 2027"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 38,
+          "snippet": "integrated clinker and cement production at Mambong"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 38,
+          "snippet": "scheduled for completion in 2027, will be more than double clinker capacity to 1.9 million metric tonnes annually"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 40,
+          "snippet": "Proximity to high-quality limestone reserves at Mambong"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 40,
+          "snippet": "The Mambong clinker plant, commissioned in 1996 and partially upgraded in 2012, continues to face bottlenecks, low reliability and productivity issues stemming from legacy concerns."
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 166,
+          "snippet": "marked by the groundbreaking ceremony on 18 December 2025"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 166,
+          "snippet": "more than double the SBU’s annual clinker production capacity from 900,000 metric tonnes to 1.9 million metric tonnes"
+        }
+      ]
+    },
+    {
+      "id": "cmsb-samalaju-phosphate",
+      "company_id": "cmsb",
+      "name": "Samalaju integrated phosphate complex",
+      "location": "Samalaju Industrial Park, Bintulu, Sarawak, Malaysia",
+      "asset_type": "Integrated phosphate complex (yellow phosphorus plant) on 141.64 hectares of leasehold industrial land",
+      "source": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+      "source_note": "Integrated Annual Report 2025, PDF pp.17 and 195: p.17 describes the Phosphates plant as Malaysia's sole manufacturer of Yellow Phosphorus; p.195 lists the integrated phosphate complex on 141.64 hectares of leasehold land in Samalaju Industrial Park, Bintulu, with net book value RM667,970 thousand. The filing gives no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 17,
+          "snippet": "Malaysia’s sole manufacturer of Yellow Phosphorus"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 195,
+          "snippet": "Samalaju Industrial Park, Lot 148, Block 1, Kemena Land District, Bintulu."
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 195,
+          "snippet": "Integrated Phosphate Complex Leasehold 48 years (2073) 141.64/ N/A 3 years 667,970"
+        }
+      ]
     }
   ]
 }

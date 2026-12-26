@@ -1,10 +1,10 @@
 # Coverage expansion: the missing international small-cap firms
 
 Open-source research tool, not investment advice. As of 26 December 2026 the
-ledger covers 23 companies: Japan 4 (Nittetsu Mining, Nippon Soda, Nihon
+ledger covers 24 companies: Japan 4 (Nittetsu Mining, Nippon Soda, Nihon
 Yamamura Glass, Toho Zinc), Korea 3 (Young Poong, Taekwang Industrial,
 Dongkuk Steel), Europe 10 (Salzgitter, Bekaert, Heidelberger Druckmaschinen,
-Wacker Neuson, Ponsse, Bulten, Danieli, Severfield, Ibstock, Forterra), India 2 (MOIL, Sandur Manganese & Iron Ores), Taiwan 2 (Feng Hsin Steel, Tung Ho Steel Enterprise), Thailand 2 (TPI Polene, Tata Steel (Thailand)). That is a starter universe, not
+Wacker Neuson, Ponsse, Bulten, Danieli, Severfield, Ibstock, Forterra), India 2 (MOIL, Sandur Manganese & Iron Ores), Taiwan 2 (Feng Hsin Steel, Tung Ho Steel Enterprise), Thailand 2 (TPI Polene, Tata Steel (Thailand)), Malaysia 1 (Cahya Mata Sarawak). That is a starter universe, not
 coverage. The full international small-cap pond is roughly 2,007 MSCI EAFE
 Small Cap constituents plus 1,742 MSCI Emerging Markets Small Cap
 constituents at 30 November 2026, before Canada, frontier markets and the
@@ -21,9 +21,9 @@ first because the ledger can check them; that bias is deliberate and should
 be corrected over time with consumer, healthcare and services names. Rumored
 deals are labelled rumored and are not facts.
 
-## Developed markets ex-US: 47 missing firms
+## Developed markets ex-US: 46 missing firms
 
-As of 26 December 2026 the ledger covers 23 companies (Japan 4, Korea 3, Europe 10, India 2, Taiwan 2, Thailand 2). The geographic holes are France, the Nordics beyond Finland and Sweden, the Netherlands, Switzerland, Spain, Ireland, Australia, New Zealand, Canada, Israel, Singapore and Hong Kong. The 47 firms below are expansion candidates, not covered companies: identity, ticker, exchange and broad business fit were checked in December 2026 research, but market cap, free float, liquidity, controlling holders, debt and filing evidence still need company-level checks before any name enters `data/companies.json`.
+As of 26 December 2026 the ledger covers 24 companies (Japan 4, Korea 3, Europe 10, India 2, Taiwan 2, Thailand 2, Malaysia 1). The geographic holes are France, the Nordics beyond Finland and Sweden, the Netherlands, Switzerland, Spain, Ireland, Australia, New Zealand, Canada, Israel, Singapore and Hong Kong. The 46 firms below are expansion candidates, not covered companies: identity, ticker, exchange and broad business fit were checked in December 2026 research, but market cap, free float, liquidity, controlling holders, debt and filing evidence still need company-level checks before any name enters `data/companies.json`.
 
 Classification rule: developed status depends on the provider. Korea is Developed under FTSE Russell and Emerging under MSCI; Taiwan is Emerging (MSCI) / Advanced Emerging (FTSE), so Taiwan names sit in the EM section as an adjacent watchlist. Greece became FTSE Developed on 21 September 2026 with MSCI Developed scheduled at the May 2027 review; Poland is FTSE Developed and MSCI Emerging. The ledger tags classification-sensitive countries instead of hiding the choice. [FTSE vs MSCI classification](https://vwrp.co.uk/ftse-vs-msci-country-classification/)
 
@@ -107,7 +107,7 @@ Primary filing map, developed: UK FCA NSM + LSE RNS + Companies House (AIM needs
 
 ## Emerging, frontier and the 2027 listing pipeline
 
-*As of 25 December 2026. Screening list for research prioritisation, not investment advice. Ticker/exchange existence was checked against the web sources cited; market capitalisation, free float, liquidity, analyst coverage, foreign-ownership limits and investability were **not** re-verified name-by-name and must be checked in primary filings before adding any name to `companies.json`. Several names are borderline small/mid-cap by index-provider definitions. Current ledger coverage is 23 names: Japan 4, Korea 3, Europe 10, India 2, Taiwan 2, Thailand 2.*
+*As of 25 December 2026. Screening list for research prioritisation, not investment advice. Ticker/exchange existence was checked against the web sources cited; market capitalisation, free float, liquidity, analyst coverage, foreign-ownership limits and investability were **not** re-verified name-by-name and must be checked in primary filings before adding any name to `companies.json`. Several names are borderline small/mid-cap by index-provider definitions. Current ledger coverage is 24 names: Japan 4, Korea 3, Europe 10, India 2, Taiwan 2, Thailand 2, Malaysia 1.*
 
 ## Universe context: how big is the pond?
 
@@ -119,7 +119,7 @@ Primary filing map, developed: UK FCA NSM + LSE RNS + Companies House (AIM needs
 
 Implication for the ledger: a 50-name expansion is still only about 2-3% of the index-provider EM small-cap universe. Prioritise by (1) a named physical asset that can be checked (kiln, mine, smelter, mill, plant, port, quarry), (2) a primary filing source with English or machine-translatable disclosure, (3) state/family control or a thin float that explains orphan status, and (4) a governance or capital-allocation hinge. Cement, steel, mining and glass dominate below because they score highest on physical checkability; that is a deliberate bias to correct later with consumer, healthcare and industrial-services names.
 
-## Task A: 44 candidate additions
+## Task A: 43 candidate additions
 
 Citation keys refer to the verification sources listed after the table. “Primary filing source” is where the ledger should pull financials and announcements, not the verification source.
 
@@ -146,7 +146,6 @@ Citation keys refer to the verification sources listed after the table. “Prima
 | VICEM Ha Tien Cement | HT1 | HOSE | Vietnam | Cement | State cement leader in the south; plants, terminals and clinker lines are mappable [C5] | HOSE / SSC disclosure |
 | Pomina Steel | POM | UPCoM | Vietnam | Steel | Distressed steelmaker; restricted/alert trading status and negative equity reported in Dec 2026, so treat as special-situation only and verify tradability first [C5] | HNX UPCoM / SSC disclosure |
 | Lam Thao Fertilizers & Chemicals | LAS | HNX | Vietnam | Fertilizers, chemicals | Vinachem-controlled superphosphate/NPK plant dating to 1962; single-site asset, thin liquidity [C5] | HNX / SSC disclosure |
-| Cahya Mata Sarawak | 2852 (CMSB) | Bursa Malaysia Main | Malaysia | Cement, construction materials | Sarawak cement monopoly-type asset plus associates; state-linked, low coverage [C10] | Bursa Malaysia announcements |
 | Ann Joo Resources | 6556 | Bursa Malaysia Main | Malaysia | Steel | Integrated long-steel producer; blast furnace / EAF utilisation is the physical hinge [C10] | Bursa Malaysia announcements |
 | Philex Mining | PX | PSE | Philippines | Copper-gold mining | Padcal mine life, tailings and Silangan project are classic physical-reality items [C7] | PSE EDGE |
 | Atlas Consolidated Mining | AT | PSE | Philippines | Copper mining | Carmen Copper / Toledo mine and concentrator; throughput and grade are disclosed operating evidence [C7] | PSE EDGE |
@@ -190,7 +189,7 @@ Citation keys refer to the verification sources listed after the table. “Prima
 | East African Portland Cement | PORT | Nairobi SE | Kenya | Cement | Athi River plant; state stakes, land value and plant reliability are the ledger story [C19] | NSE Kenya / CMA |
 | Crown Paints Kenya | CRWN | Nairobi SE | Kenya | Paints, coatings | Paint factories in Kenya/Tanzania/Uganda/Rwanda; frontier consumer-industrial orphan [C19] | NSE Kenya / CMA |
 
-Count check: 10 + 8 + 10 + 19 = 47 rows, of which Pomina, Vitro and National Cement are flagged event/status-risk, leaving 44 clean candidates. MOIL (India) was added to the ledger on 25 December 2026, Sandur Manganese & Iron Ores (India) on 26 December 2026, Feng Hsin Steel (Taiwan) on 26 December 2026, Tung Ho Steel Enterprise (Taiwan) on 26 December 2026, TPI Polene (Thailand) on 26 December 2026 and Tata Steel (Thailand) on 26 December 2026; none is a candidate.
+Count check: 10 + 7 + 10 + 19 = 46 rows, of which Pomina, Vitro and National Cement are flagged event/status-risk, leaving 43 clean candidates. MOIL (India) was added to the ledger on 25 December 2026, Sandur Manganese & Iron Ores (India) on 26 December 2026, Feng Hsin Steel (Taiwan) on 26 December 2026, Tung Ho Steel Enterprise (Taiwan) on 26 December 2026, TPI Polene (Thailand) on 26 December 2026, Tata Steel (Thailand) on 26 December 2026 and Cahya Mata Sarawak (Malaysia) on 26 December 2026; none is a candidate.
 
 ### Excluded or deferred, with reasons
 
@@ -291,7 +290,7 @@ HKEX context: 130 listings and HKD 410.3bn IPO fundraising in the first 11 month
 
 ## Suggested sequencing for the ledger
 
-1. **First wave (English filings, physical assets, clean tickers):** Cahya Mata Sarawak, Philex, Atlas, Ferbasa, Kepler Weber, Cementos Pacasmayo, PPC, Afrimat, Kardemir, Cognor, ElvalHalcor, Najran Cement, Sinai Cement, Beta Glass. MOIL is already covered (added 25 December 2026), Sandur Manganese & Iron Ores is covered (added 26 December 2026), Feng Hsin Steel is covered (added 26 December 2026) Tung Ho Steel Enterprise is covered (added 26 December 2026), TPI Polene is covered (added 26 December 2026) and Tata Steel (Thailand) is covered (added 26 December 2026).
+1. **First wave (English filings, physical assets, clean tickers):** Philex, Atlas, Ferbasa, Kepler Weber, Cementos Pacasmayo, PPC, Afrimat, Kardemir, Cognor, ElvalHalcor, Najran Cement, Sinai Cement, Beta Glass. MOIL is already covered (added 25 December 2026), Sandur Manganese & Iron Ores is covered (added 26 December 2026), Feng Hsin Steel is covered (added 26 December 2026) Tung Ho Steel Enterprise is covered (added 26 December 2026), TPI Polene is covered (added 26 December 2026), Tata Steel (Thailand) is covered (added 26 December 2026) and Cahya Mata Sarawak is covered (added 26 December 2026).
 2. **Second wave (language/state-control work):** BBMG, West China Cement, Maanshan, Chongqing Iron & Steel, Liuzhou Steel, KIOCL, GMDC, Semen Baturaja, Timah, Krakatau Steel, Ha Tien Cement, Lam Thao, Ann Joo, Tupy, Schulz, Grupo Simec, CAP, Molymet, Cementos Argos, Sephaku, Borusan, Nuh Çimento, Stalprodukt, Alumil, Tabuk Cement, Gulf Cement, Misr Cement Qena, East African Portland, Crown Paints Kenya.
 3. **Event/status bucket, verify before any thesis:** Pomina (restricted/alert), Vitro (reported delisting seek), National Cement UAE (live conditional offer closing 9 Jan 2027 unless extended).
 4. **Pipeline watch:** Bumhan Mecatec, Chandan Steel, Saffron Speciality Papers, Inox Air Products, South Eastern Coalfields, Kingsgate Nueva Esperanza spin-out, BK Holding admission status, and the HKEX 29-30 Dec 2026 listings once trading.

@@ -477,6 +477,25 @@
     {
       "view": "dec-Enter",
       "file": "data/companies.json",
+      "field": "companies[23].ticker",
+      "tokens": [],
+      "text": "CMSB"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[54].event_type",
+      "tokens": [
+        "2025",
+        "1,109,418",
+        "39,716",
+        "65,688"
+      ],
+      "text": "FY2025 annual report: revenue RM1,109,418k, profit RM39,716k, attributable profit RM65,688k"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
       "field": "companies[21].ticker",
       "tokens": [],
       "text": "TPIPL"
@@ -652,6 +671,13 @@
         "2015"
       ],
       "text": "2015"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
+      "field": "companies[23].ticker",
+      "tokens": [],
+      "text": "CMSB"
     },
     {
       "view": "dec-Enter",
@@ -1005,6 +1031,44 @@
       "field": "rows[5].event_type",
       "tokens": [],
       "text": "Plant accident notice"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[23].ticker",
+      "tokens": [],
+      "text": "CMSB"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[55].event_type",
+      "tokens": [
+        "2025",
+        "75.76%",
+        "24.12%",
+        "1.120"
+      ],
+      "text": "FY2025 annual report: public spread 75.76%; Taib-family linked holdings 24.12%; LPD price RM1.120"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[23].ticker",
+      "tokens": [],
+      "text": "CMSB"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[54].event_type",
+      "tokens": [
+        "2025",
+        "1,109,418",
+        "39,716",
+        "65,688"
+      ],
+      "text": "FY2025 annual report: revenue RM1,109,418k, profit RM39,716k, attributable profit RM65,688k"
     },
     {
       "view": "dec-Hold",
@@ -1407,6 +1471,13 @@
         "2015"
       ],
       "text": "2015"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[23].ticker",
+      "tokens": [],
+      "text": "CMSB"
     },
     {
       "view": "dec-Hold",
@@ -5339,6 +5410,228 @@
         "0"
       ],
       "text": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y0LN.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[55].date",
+      "tokens": [
+        "2026-04-24"
+      ],
+      "text": "2026-04-24"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[23].ticker",
+      "tokens": [],
+      "text": "CMSB"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[23].exchange",
+      "tokens": [],
+      "text": "Bursa Malaysia Main Market"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[55].event_type",
+      "tokens": [
+        "2025",
+        "75.76%",
+        "24.12%",
+        "1.120"
+      ],
+      "text": "FY2025 annual report: public spread 75.76%; Taib-family linked holdings 24.12%; LPD price RM1.120"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[55].title_original",
+      "tokens": [
+        "2025",
+        "24",
+        "2026"
+      ],
+      "text": "Cahya Mata Sarawak Berhad Integrated Annual Report 2025 (including Share Buy-Back Statement dated 24 April 2026)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[55].summary_en",
+      "tokens": [
+        "24",
+        "2026",
+        "1,075,544,720",
+        "200,000",
+        "12.74%",
+        "134,775,306",
+        "12.53%",
+        "12.53%",
+        "10.32%",
+        "6.66%",
+        "75.76%",
+        "1.120",
+        "24.24%",
+        "24.12%",
+        "0.12"
+      ],
+      "text": "At the 24 March 2026 LPD, Cahya Mata had 1,075,544,720 issued ordinary shares excluding 200,000 treasury shares. The register lists Hanifah Hajar Taib-Alsree at 12.74% (including deemed interest in Majaharta Sdn Bhd's 134,775,306 shares), Majaharta at 12.53%, Jamilah Hamidah Taib at 12.53% (deemed interest in the same Majaharta shares), Lejla Taib at 10.32% and Lembaga Tabung Haji at 6.66%. The share buy-back statement reports public shareholding spread of 75.76% and last transacted price RM 1.120 at the LPD, implying a non-public block of 24.24%; named Taib-family and director holdings sum to 24.12%, leaving 0.12 percentage points unidentified in the filing (not verified)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[55].magnitude_text",
+      "tokens": [
+        "75.76%",
+        "1.120",
+        "24",
+        "2026",
+        "24.24%",
+        "24.12%",
+        "0.12",
+        "6.66%",
+        "75.76%"
+      ],
+      "text": "Public shareholding spread 75.76% and last transacted price RM 1.120 at 24 March 2026 (both stated). Non-public block 24.24% is the complement; named Taib-family and director holdings total 24.12% and leave a 0.12 percentage-point gap not identified in the filing (not verified). Lembaga Tabung Haji holds 6.66% as a substantial shareholder; the filing does not reconcile that holding with the 75.76% public spread (not verified)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[55].confidence_note",
+      "tokens": [
+        "2025",
+        "193",
+        "194",
+        "204",
+        "205"
+      ],
+      "text": "English Integrated Annual Report 2025 PDF pp.193-194 and 204-205 checked; page references are PDF pages."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[55].source_type",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Bursa Malaysia annual report (Integrated Annual Report 2025 including Share Buy-Back Statement)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[55].source_url",
+      "tokens": [
+        "2025"
+      ],
+      "text": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[54].date",
+      "tokens": [
+        "2026-04-24"
+      ],
+      "text": "2026-04-24"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[23].ticker",
+      "tokens": [],
+      "text": "CMSB"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[23].exchange",
+      "tokens": [],
+      "text": "Bursa Malaysia Main Market"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[54].event_type",
+      "tokens": [
+        "2025",
+        "1,109,418",
+        "39,716",
+        "65,688"
+      ],
+      "text": "FY2025 annual report: revenue RM1,109,418k, profit RM39,716k, attributable profit RM65,688k"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[54].title_original",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Cahya Mata Sarawak Berhad Integrated Annual Report 2025"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[54].summary_en",
+      "tokens": [
+        "2025",
+        "1,109,418",
+        "2024",
+        "1,196,254",
+        "108,801",
+        "39,716",
+        "65,688",
+        "192,477",
+        "6.11",
+        "2024",
+        "11.93"
+      ],
+      "text": "Cahya Mata Sarawak reported FY2025 revenue of RM 1,109,418 thousand (FY2024: RM 1,196,254 thousand), profit before taxation of RM 108,801 thousand, profit after taxation of RM 39,716 thousand and profit attributable to owners of RM 65,688 thousand. EBITDA was RM 192,477 thousand and basic earnings per share 6.11 sen (FY2024: 11.93 sen)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[54].magnitude_text",
+      "tokens": [
+        "1,109,418",
+        "108,801",
+        "65,688",
+        "5.92%",
+        "65,688",
+        "1,109,418"
+      ],
+      "text": "Revenue RM 1,109,418 thousand, profit before tax RM 108,801 thousand and profit attributable to owners RM 65,688 thousand; attributable margin 5.92% (derived: 65,688 / 1,109,418)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[54].confidence_note",
+      "tokens": [
+        "2025",
+        "23"
+      ],
+      "text": "English Integrated Annual Report 2025 PDF p.23 checked; page reference is the PDF page."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[54].source_type",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Bursa Malaysia annual report (Integrated Annual Report 2025)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[54].source_url",
+      "tokens": [
+        "2025"
+      ],
+      "text": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf"
     },
     {
       "view": "ledger",
@@ -12662,6 +12955,229 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[23].ticker",
+      "tokens": [],
+      "text": "CMSB"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[23].thesis",
+      "tokens": [
+        "25%",
+        "2022,"
+      ],
+      "text": "Cahya Mata Sarawak is Sarawak's sole cement producer with integrated limestone quarrying and clinker/cement at Mambong, plus a phosphate complex at Samalaju; the 25% interests in OM Materials (Sarawak) and OM Materials (Samalaju) were disposed of in December 2022, so the ferroalloy and silicon plants are no longer group assets."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[23].kill_criteria[0]",
+      "tokens": [
+        "2"
+      ],
+      "text": "Sarawak construction demand softens or imported clinker and coal costs rise before Mambong Clinker Line 2 finishes."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[23].kill_criteria[1]",
+      "tokens": [
+        "2"
+      ],
+      "text": "Mambong plant reliability problems, quarry constraints or delays and cost overruns on Clinker Line 2 raise cement costs."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[23].kill_criteria[2]",
+      "tokens": [],
+      "text": "The Samalaju phosphate complex fails to reach commercial production or stays loss-making."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[23].kill_criteria[3]",
+      "tokens": [
+        "2"
+      ],
+      "text": "Cement cash flow weakens enough to pressure the dividend, borrowings or Clinker Line 2 funding."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[55].date",
+      "tokens": [
+        "2026-04-24"
+      ],
+      "text": "2026-04-24"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[55].event_type",
+      "tokens": [
+        "2025",
+        "75.76%",
+        "24.12%",
+        "1.120"
+      ],
+      "text": "FY2025 annual report: public spread 75.76%; Taib-family linked holdings 24.12%; LPD price RM1.120"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[55].magnitude_text",
+      "tokens": [
+        "75.76%",
+        "1.120",
+        "24",
+        "2026",
+        "24.24%",
+        "24.12%",
+        "0.12",
+        "6.66%",
+        "75.76%"
+      ],
+      "text": "Public shareholding spread 75.76% and last transacted price RM 1.120 at 24 March 2026 (both stated). Non-public block 24.24% is the complement; named Taib-family and director holdings total 24.12% and leave a 0.12 percentage-point gap not identified in the filing (not verified). Lembaga Tabung Haji holds 6.66% as a substantial shareholder; the filing does not reconcile that holding with the 75.76% public spread (not verified)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[54].date",
+      "tokens": [
+        "2026-04-24"
+      ],
+      "text": "2026-04-24"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[54].event_type",
+      "tokens": [
+        "2025",
+        "1,109,418",
+        "39,716",
+        "65,688"
+      ],
+      "text": "FY2025 annual report: revenue RM1,109,418k, profit RM39,716k, attributable profit RM65,688k"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[54].magnitude_text",
+      "tokens": [
+        "1,109,418",
+        "108,801",
+        "65,688",
+        "5.92%",
+        "65,688",
+        "1,109,418"
+      ],
+      "text": "Revenue RM 1,109,418 thousand, profit before tax RM 108,801 thousand and profit attributable to owners RM 65,688 thousand; attributable margin 5.92% (derived: 65,688 / 1,109,418)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[23].market_cap.value",
+      "tokens": [
+        "1,204.61"
+      ],
+      "text": "1,204.61"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[23].market_cap.unit",
+      "tokens": [],
+      "text": "RM m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[23].market_cap.as_of",
+      "tokens": [
+        "2026-03-24"
+      ],
+      "text": "2026-03-24"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[23].market_cap.note",
+      "tokens": [
+        "2026-04-24",
+        "2025,",
+        "2026-03-24",
+        "204",
+        "205",
+        "1.120",
+        "1,075,544,720",
+        "200,000",
+        "1,075,544,720",
+        "1.120",
+        "1,204,610,086.40",
+        "1,204.61"
+      ],
+      "text": "derived: Share Buy-Back Statement dated 2026-04-24 in the Integrated Annual Report 2025, LPD 2026-03-24, PDF pp.204-205: last transacted price RM1.120 and 1,075,544,720 issued shares excluding 200,000 treasury shares. 1,075,544,720 x RM1.120 = RM1,204,610,086.40 = RM1,204.61m (derived; the filing does not state a market cap)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[23].free_float.value",
+      "tokens": [
+        "75.76%"
+      ],
+      "text": "75.76%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[23].free_float.note",
+      "tokens": [
+        "205",
+        "75.76%",
+        "24",
+        "2026",
+        "24.12%",
+        "194",
+        "24.24%",
+        "0.12",
+        "6.66%",
+        "75.76%",
+        "75.76%",
+        "24.24%",
+        "100.00%"
+      ],
+      "text": "Share Buy-Back Statement p.205: public shareholding spread 75.76% at LPD 24 March 2026. This is the filing's public-spread figure used as the free-float proxy; it is not an independently calculated free float and the filing states no exact public share count. Named Taib-family and director holdings sum to 24.12% (PDF p.194) against the 24.24% complement, a 0.12 percentage-point gap not identified in the filing; Lembaga Tabung Haji's 6.66% substantial holding is also not reconciled with the 75.76% spread (not verified). Check: 75.76% + 24.24% = 100.00%."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[38].name",
+      "tokens": [],
+      "text": "Mambong integrated cement and clinker plant and limestone quarry"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[39].name",
+      "tokens": [],
+      "text": "Samalaju integrated phosphate complex"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -13172,6 +13688,34 @@
         "2026-05-08"
       ],
       "text": "2026-05-08"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[23].ticker",
+      "tokens": [],
+      "text": "CMSB"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[54].event_type",
+      "tokens": [
+        "2025",
+        "1,109,418",
+        "39,716",
+        "65,688"
+      ],
+      "text": "FY2025 annual report: revenue RM1,109,418k, profit RM39,716k, attributable profit RM65,688k"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[54].date",
+      "tokens": [
+        "2026-04-24"
+      ],
+      "text": "2026-04-24"
     },
     {
       "view": "monday",
@@ -17559,6 +18103,148 @@
     },
     {
       "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[38].name",
+      "tokens": [],
+      "text": "Mambong integrated cement and clinker plant and limestone quarry"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[23].name",
+      "tokens": [],
+      "text": "Cahya Mata Sarawak Berhad"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[23].ticker",
+      "tokens": [],
+      "text": "CMSB"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[23].country",
+      "tokens": [],
+      "text": "Malaysia"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[38].asset_type",
+      "tokens": [
+        "2",
+        "6,000",
+        "2027",
+        "1.9"
+      ],
+      "text": "Integrated limestone quarry, clinker and cement plant; Clinker Line 2 (6,000 tonnes/day) under construction for 2027 completion, raising clinker capacity to 1.9 million tonnes/year"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[38].location",
+      "tokens": [],
+      "text": "Mambong, Sarawak, Malaysia"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cmsb-mambong-cement.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[38].source_note",
+      "tokens": [
+        "2025,",
+        "16,",
+        "38,",
+        "40",
+        "166",
+        "6,000",
+        "2",
+        "2027",
+        "1996",
+        "2012",
+        "18",
+        "2025",
+        "900,000",
+        "1.9"
+      ],
+      "text": "Integrated Annual Report 2025, PDF pp.16, 38, 40 and 166: new 6,000 MT/day Mambong Clinker Line 2 targeted for completion in 2027; integrated clinker and cement production at Mambong with high-quality limestone reserves; Mambong clinker plant commissioned in 1996 and partially upgraded in 2012; groundbreaking ceremony on 18 December 2025; completion expected to more than double annual clinker capacity from 900,000 to 1.9 million metric tonnes. The filing gives no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[39].name",
+      "tokens": [],
+      "text": "Samalaju integrated phosphate complex"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[23].name",
+      "tokens": [],
+      "text": "Cahya Mata Sarawak Berhad"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[23].ticker",
+      "tokens": [],
+      "text": "CMSB"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[23].country",
+      "tokens": [],
+      "text": "Malaysia"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[39].asset_type",
+      "tokens": [
+        "141.64"
+      ],
+      "text": "Integrated phosphate complex (yellow phosphorus plant) on 141.64 hectares of leasehold industrial land"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[39].location",
+      "tokens": [],
+      "text": "Samalaju Industrial Park, Bintulu, Sarawak, Malaysia"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cmsb-samalaju-phosphate.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[39].source_note",
+      "tokens": [
+        "2025,",
+        "17",
+        "195",
+        "17",
+        "195",
+        "141.64",
+        "667,970"
+      ],
+      "text": "Integrated Annual Report 2025, PDF pp.17 and 195: p.17 describes the Phosphates plant as Malaysia's sole manufacturer of Yellow Phosphorus; p.195 lists the integrated phosphate complex on 141.64 hectares of leasehold land in Samalaju Industrial Park, Bintulu, with net book value RM667,970 thousand. The filing gives no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified."
+    },
+    {
+      "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -18679,6 +19365,111 @@
         "114"
       ],
       "text": "https://www.fenghsin.com.tw/Stocks/Annals/FH_Annals114_ENG.pdf"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[54].date",
+      "tokens": [
+        "2026-04-24"
+      ],
+      "text": "2026-04-24"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[23].ticker",
+      "tokens": [],
+      "text": "CMSB"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[23].exchange",
+      "tokens": [],
+      "text": "Bursa Malaysia Main Market"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[54].event_type",
+      "tokens": [
+        "2025",
+        "1,109,418",
+        "39,716",
+        "65,688"
+      ],
+      "text": "FY2025 annual report: revenue RM1,109,418k, profit RM39,716k, attributable profit RM65,688k"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[54].title_original",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Cahya Mata Sarawak Berhad Integrated Annual Report 2025"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[54].summary_en",
+      "tokens": [
+        "2025",
+        "1,109,418",
+        "2024",
+        "1,196,254",
+        "108,801",
+        "39,716",
+        "65,688",
+        "192,477",
+        "6.11",
+        "2024",
+        "11.93"
+      ],
+      "text": "Cahya Mata Sarawak reported FY2025 revenue of RM 1,109,418 thousand (FY2024: RM 1,196,254 thousand), profit before taxation of RM 108,801 thousand, profit after taxation of RM 39,716 thousand and profit attributable to owners of RM 65,688 thousand. EBITDA was RM 192,477 thousand and basic earnings per share 6.11 sen (FY2024: 11.93 sen)."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[54].magnitude_text",
+      "tokens": [
+        "1,109,418",
+        "108,801",
+        "65,688",
+        "5.92%",
+        "65,688",
+        "1,109,418"
+      ],
+      "text": "Revenue RM 1,109,418 thousand, profit before tax RM 108,801 thousand and profit attributable to owners RM 65,688 thousand; attributable margin 5.92% (derived: 65,688 / 1,109,418)."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[54].confidence_note",
+      "tokens": [
+        "2025",
+        "23"
+      ],
+      "text": "English Integrated Annual Report 2025 PDF p.23 checked; page reference is the PDF page."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[54].source_type",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Bursa Malaysia annual report (Integrated Annual Report 2025)"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[54].source_url",
+      "tokens": [
+        "2025"
+      ],
+      "text": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -21609,8 +22400,8 @@
         "country": "All",
         "text": ""
       },
-      "shown": "16",
-      "rowCount": 16,
+      "shown": "17",
+      "rowCount": 17,
       "visibleRowIds": [
         "E01",
         "E03",
@@ -21627,12 +22418,13 @@
         "E47",
         "E49",
         "E51",
-        "E53"
+        "E53",
+        "E55"
       ],
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
-      "provId": "fig-8a4d2a21ab888d4e",
-      "modalText": "16 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 dedae3ed5e17740d8373cd456fe6a0c5d73f79acd67361025c639fb71b15073d · id fig-8a4d2a21ab888d4e"
+      "provId": "fig-8a4d2b21ab888f01",
+      "modalText": "17 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 e358e9cd4bc4f8649e191fd261cc1531f6edfa5b9d93da9be184989be42fb550 · id fig-8a4d2b21ab888f01"
     },
     {
       "name": "country",
@@ -21655,7 +22447,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 dedae3ed5e17740d8373cd456fe6a0c5d73f79acd67361025c639fb71b15073d · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 e358e9cd4bc4f8649e191fd261cc1531f6edfa5b9d93da9be184989be42fb550 · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -21676,7 +22468,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 dedae3ed5e17740d8373cd456fe6a0c5d73f79acd67361025c639fb71b15073d · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 e358e9cd4bc4f8649e191fd261cc1531f6edfa5b9d93da9be184989be42fb550 · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -21698,7 +22490,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 dedae3ed5e17740d8373cd456fe6a0c5d73f79acd67361025c639fb71b15073d · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 e358e9cd4bc4f8649e191fd261cc1531f6edfa5b9d93da9be184989be42fb550 · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -21720,7 +22512,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 dedae3ed5e17740d8373cd456fe6a0c5d73f79acd67361025c639fb71b15073d · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 e358e9cd4bc4f8649e191fd261cc1531f6edfa5b9d93da9be184989be42fb550 · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -21741,7 +22533,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 dedae3ed5e17740d8373cd456fe6a0c5d73f79acd67361025c639fb71b15073d · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 e358e9cd4bc4f8649e191fd261cc1531f6edfa5b9d93da9be184989be42fb550 · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -21760,7 +22552,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 dedae3ed5e17740d8373cd456fe6a0c5d73f79acd67361025c639fb71b15073d · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 e358e9cd4bc4f8649e191fd261cc1531f6edfa5b9d93da9be184989be42fb550 · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -21930,6 +22722,15 @@
       "freeFloat": "Free float: 26.14% (56-1 One Report 2025-26 PDF p.37: 11,391 non-strategic shareholders (free float) held 2,201,751,065 ordinary shares, 26.14% of 8,421,540,848 paid-up shares at 22 May 2026. SET factsheet (2026-12-25) shows the same 26.14% but 11,127 holders at 22 May 2026; the holder count differs and is not reconciled. Check: 2,201,751,065 + 5,718,472,083 + 501,317,700 = 8,421,540,848 shares; 26.14% + 73.86% = 100.00%.)",
       "physicalAssets": "Physical assets: NTS long-steel plant (Bowin): asset registered, no free image check yet; SCSC long-steel plant (Map Ta Phut): asset registered, no free image check yet; SISCO long-steel plant (Bang Khamode): asset registered, no free image check yet",
       "derivedLabels": []
+    },
+    {
+      "name": "Cahya Mata Sarawak Berhad",
+      "marketCap": "Market cap: 1,204.61 RM m at 2026-03-24 derived (derived: Share Buy-Back Statement dated 2026-04-24 in the Integrated Annual Report 2025, LPD 2026-03-24, PDF pp.204-205: last transacted price RM1.120 and 1,075,544,720 issued shares excluding 200,000 treasury shares. 1,075,544,720 x RM1.120 = RM1,204,610,086.40 = RM1,204.61m (derived; the filing does not state a market cap).)",
+      "freeFloat": "Free float: 75.76% (Share Buy-Back Statement p.205: public shareholding spread 75.76% at LPD 24 March 2026. This is the filing's public-spread figure used as the free-float proxy; it is not an independently calculated free float and the filing states no exact public share count. Named Taib-family and director holdings sum to 24.12% (PDF p.194) against the 24.24% complement, a 0.12 percentage-point gap not identified in the filing; Lembaga Tabung Haji's 6.66% substantial holding is also not reconciled with the 75.76% spread (not verified). Check: 75.76% + 24.24% = 100.00%.)",
+      "physicalAssets": "Physical assets: Mambong integrated cement and clinker plant and limestone quarry: asset registered, no free image check yet; Samalaju integrated phosphate complex: asset registered, no free image check yet",
+      "derivedLabels": [
+        "derived"
+      ]
     }
   ]
 }

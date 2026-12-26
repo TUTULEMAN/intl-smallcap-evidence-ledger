@@ -68,7 +68,7 @@
     ]
   },
   "tolerated_failures": {
-    "expected_count": 8,
+    "expected_count": 9,
     "links": [
       {
         "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251218800677",
@@ -177,6 +177,24 @@
         "reason": "Company-hosted annual-report PDF returns HTTP 000/timeout to curl from this VM; the same 56-1 One Report was read from the SET dissemination archive and checked on the cited pages, so only code 000 is tolerated.",
         "last_hand_checked": "2026-12-26",
         "expected_codes": [
+          "000"
+        ]
+      },
+      {
+        "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+        "host": "cmsb.irplc.com",
+        "records": [
+          "E55 cmsb",
+          "E56 cmsb",
+          "cmsb free_float",
+          "cmsb market_cap",
+          "cmsb-mambong-cement asset",
+          "cmsb-samalaju-phosphate asset"
+        ],
+        "reason": "Company-hosted annual-report PDF answered 403 to curl from this VM after an earlier 200; the report was opened and read with pypdf during research, so only bot-block 403 and timeout 000 are tolerated.",
+        "last_hand_checked": "2026-12-26",
+        "expected_codes": [
+          "403",
           "000"
         ]
       }
