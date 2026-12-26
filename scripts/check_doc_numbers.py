@@ -123,8 +123,8 @@ def build_facts():
         data_fails.append("data/physical_checks.json: expected physical_changes_claimed field, actual missing")
     if not (len(mc_unverified) == 2 and all(n in " ".join(mc_unverified) for n in ("Ponsse", "Danieli"))):
         data_fails.append(f"data/companies.json: expected market cap not verified for Ponsse and Danieli (2 names), actual {mc_unverified}")
-    if new_countries != ["Germany", "India", "Japan", "Peru", "South Africa", "Turkey", "United Kingdom"]:
-        data_fails.append(f"data/evidence.json: expected new rows in Germany, India, Japan, Peru, South Africa, Turkey and United Kingdom, actual {new_countries}")
+    if new_countries != ["Germany", "India", "Japan", "Peru", "Poland", "South Africa", "Turkey", "United Kingdom"]:
+        data_fails.append(f"data/evidence.json: expected new rows in Germany, India, Japan, Peru, Poland, South Africa, Turkey and United Kingdom, actual {new_countries}")
     if onahama is None or onahama.get("lat") is None:
         data_fails.append("data/assets.geo.json: expected toho-onahama coordinates, actual missing")
     if on_scenes is None:

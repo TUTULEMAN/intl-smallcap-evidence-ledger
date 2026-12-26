@@ -1663,6 +1663,109 @@
       ],
       "not_verified": "No coordinates for any plant: KAP gives the factory address in Karabük but no coordinates, so all four assets are recorded without coordinates and not geocoded. The 9M 2026 financial statements note 13 states capital of 114,000,000,000 shares with 0.01 TL nominal value per share, conflicting with the weighted-average 1,131,335,705 shares used in EPS and with KAP's 1,140,000,000 total shares; the ledger uses KAP's 1,140,000,000 shares and flags the nominal-value conflict as not reconciled. KAP also lists 0.01 TL nominal value per share while each class total nominal value equals its class share count in TL, a second presentation inconsistency. Subsidiary facilities of Karçel, Kardökmak, Kardemir Enerji and Karlimtaş are not recorded as separate assets, nor are individual sinter, blast furnace, continuous casting, continuous and bar/wire-rod mill lines beyond the named mills. Shareholding and free float after the 25 December 2026 MKK snapshot and any treasury share changes are not verified.",
       "pdf_citations": []
+    },
+    {
+      "id": "cognor",
+      "name": "Cognor Holding S.A.",
+      "local_name": "Cognor Holding S.A.",
+      "ticker": "COG",
+      "exchange": "Warsaw Stock Exchange (GPW)",
+      "country": "Poland",
+      "region": "Europe",
+      "sector": "Scrap-based electric-arc steelmaking and long steel products, with scrap processing, non-ferrous metals and graphite-electrode operations",
+      "lifecycle": "Cyclical / turnaround",
+      "market_cap": {
+        "value": "1,240.82",
+        "unit": "PLN m",
+        "as_of": "2026-12-23",
+        "source": "https://www.gpw.pl/archiwum-notowan?date=2026-12-23&fetch=1&instrument=COGNOR&show_x=Poka%C5%BC+wyniki&type=10",
+        "note": "Warsaw Stock Exchange (GPW) official Archiwum notowań archived quote table for 23 December 2026, ISIN PLCNTSL00014, instrument COGNOR: opening 4.672 PLN, high 4.82 PLN, low 4.62 PLN, closing 4.786 PLN, change +2.92%, volume 1,290,448 shares, 2,185 transactions and turnover PLN 6,132.9 thousand. Official exchange archive, no third-party page. GPW was not open for trading on 24 December 2026, so 23 December 2026 is the last session and the price date is 3 days before 2026-12-26. Market cap uses 259,260,663 shares after the December 2026 series 16 issue x 4.7860 PLN = PLN 1,240.82m (1,240.8215m before rounding).",
+        "value_check": {
+          "price_as_of": "2026-12-23",
+          "price_local": 4.786,
+          "share_count": 259260663,
+          "rounding_m": 0.01
+        }
+      },
+      "share_count": {
+        "value": 259260663,
+        "unit": "shares",
+        "as_of": "2026-12-18",
+        "source": "https://www.gpw.pl/komunikat?geru_id=502916&title=Podsumowanie+subskrypcji+akcji+emisji+nr+16",
+        "note": "Post-offering share count derived from the 231,420,663 shares shown at 31 December 2025 in the Cognor Group 2025 Annual Report p.17 plus 27,840,000 series 16 new shares subscribed and allotted under the ESPI 24/2026 subscription summary dated 2026-12-18: 231,420,663 + 27,840,000 = 259,260,663. The 2025 annual report p.17 also notes 20,000,000 conditionally issuable shares under PLN 100,000,000 convertible notes, not included unless issued. Admission of the series 16 shares to trading is not verified."
+      },
+      "controlling_holder": {
+        "name": "PS Holdco Sp. z o.o. (100% owned by Przemysław Sztuczkowski, President of the Management Board)",
+        "stake_pct": "50.31%",
+        "as_of": "2026-12-18",
+        "source": "https://bonnier.pl/static/att/emitent/2026-12/20261210_223127_0643922611_FormularzA.pdf",
+        "note": "PS Holdco Form A notification dated 2026-12-10 reports PS Holdco sold 13,920,000 shares on 2026-12-09 (settled 2026-12-10), reducing its holding from 130,435,462 shares (56.36%) to 116,515,462 shares (50.35%). PS Holdco MAR notification dated 2026-12-10 reports subscription of 13,920,000 series 16 shares at PLN 4.00 per share, taking its holding to 130,435,462 shares. With 259,260,663 total shares after the 27,840,000-share series 16 issue, the stake is 130,435,462 / 259,260,663 = 50.31%. Cognor 2025 consolidated FS PDF p.88 states \"100% udziałów w podmiocie PS HoldCo Sp. z o.o. posiada Przemysław Sztuczkowski\" (translation: Przemysław Sztuczkowski holds 100% of PS HoldCo Sp. z o.o.). No other holder above 5% was found in the Form A or 2025 annual report shareholding table."
+      },
+      "free_float": {
+        "value": "49.69%",
+        "as_of": "2026-12-18",
+        "source": "https://bonnier.pl/static/att/emitent/2026-12/20261210_223127_0643922611_FormularzA.pdf",
+        "note": "(derived) Free float is derived, not published as a percentage: post-offering total 259,260,663 shares minus PS Holdco 130,435,462 shares = 128,825,201 shares = 49.69%; PS Holdco block 130,435,462 shares = 50.31%; 49.69% + 50.31% = 100.00%. PS Holdco sold 13,920,000 shares on 9 December 2026 (holding shown as 116,515,462 or 50.35% after the sale) and subscribed 13,920,000 new series 16 shares at PLN 4.00 on 10 December 2026, restoring its holding to 130,435,462 shares; 27,840,000 new series 16 shares were subscribed in total. PS Holdco held 129,463,583 shares (55.94%) at 31 December 2025; the 971,879-share increase to 130,435,462 before the December 2026 sale is not reconciled. Free float is calculated from filed holdings and the offering result; no independent free-float publication was found."
+      },
+      "ownership_check": {
+        "free_float_shares": 128825201,
+        "non_public_shares": 130435462,
+        "total_shares": 259260663,
+        "non_public_pct": 50.31,
+        "controlling_holder_shares": 130435462,
+        "controlling_holder_pct": 50.31,
+        "rounding_pp": 0.01
+      },
+      "listing_check": {
+        "status": "Listed and trading on the GPW main market (COG); no suspension, delisting notice or active takeover offer found",
+        "as_of": "2026-12-26",
+        "source": "https://www.gpw.pl/archiwum-notowan?date=2026-12-23&fetch=1&instrument=COGNOR&show_x=Poka%C5%BC+wyniki&type=10",
+        "note": "GPW official archived quote table shows COGNOR (ISIN PLCNTSL00014) trading on 23 December 2026: close PLN 4.786, volume 1,290,448 shares, 2,185 transactions; GPW was not open for trading on 24 December 2026. Latest ESPI disclosures checked 2026-12-26 include 18 December 2026 report 24/2026 (series 16 subscription summary), 10 December 2026 reports 22/2026 and 23/2026 (shareholding and MAR notifications) and 13 November 2026 9M 2026 results. No suspension, delisting notice or takeover offer found; admission to trading of the new series 16 shares is not verified."
+      },
+      "thesis": "Cognor is a scrap-based electric-arc steel group in southern Poland with two melting shops (Gliwice and Stalowa Wola), three rolling mills including the 450,000 t light-sections mill at Siemianowice Śląskie, scrap processing through Złomrex and a Czech graphite-electrode subsidiary; first nine months of 2026 revenue rose 13.75% to PLN 1,859.2m and operating profit turned positive at PLN 50.5m while net loss narrowed to PLN 3.4m, and PS Holdco remains in control with 50.31% after the December 2026 equity raise and sell-down.",
+      "kill_criteria": [
+        "European long-steel demand and rebar or merchant-bar spreads stay weak, or Chinese imports and EU energy costs keep margins below the cost of capital.",
+        "Ramp-up of the Siemianowice Śląskie light-sections mill or reliability at Gliwice and Kraków disappoints, leaving fixed costs underabsorbed.",
+        "Debt covenant breaches recur or liquidity tightens, forcing further equity issuance or asset sales.",
+        "PS Holdco sells more shares or a related-party or governance conflict hurts minorities, or the 9M 2026 profit recovery turns back to losses."
+      ],
+      "assets": [
+        "cognor-stalowa-wola-steelworks",
+        "cognor-gliwice-steelworks",
+        "cognor-krakow-rolling-mill",
+        "cognor-siemianowice-rolling-mill",
+        "cognor-katowice-om-szopienice-nonferrous-plant",
+        "cognor-wroclaw-zlomrex-scrap-yard",
+        "cognor-jap-bystrice-graphite-plant",
+        "cognor-jap-trinec-graphite-plant"
+      ],
+      "not_verified": "No coordinates for the six Polish assets: the filings give street addresses but no coordinates, so they are recorded without coordinates and not geocoded. Coordinates for the two JAP Industries Czech plants come from the official JAP contact page GPS addresses and passed a Sentinel-2 availability check. Admission to trading, lock-up arrangements and any standstill for the 27,840,000 series 16 shares, and the final post-offering register after settlement, are not verified. The reason for the 971,879-share increase in PS Holdco's holding between 31 December 2025 (129,463,583 shares) and the 9 December 2026 Form A pre-sale holding (130,435,462 shares) is not reconciled. The 20,000,000 conditionally issuable shares under convertible notes are excluded from the share count. Service branches PTS Kraków (transport) and BSS Poraj (shared services/headquarters) are not recorded as plants, and the Zawiercie mill replaced in 2024 is not recorded as an operating asset. No independent published free-float percentage was found; the 49.69% free float is derived from filed holdings and the offering result.",
+      "pdf_citations": [
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+          "page": 17,
+          "pdf_page": 17,
+          "snippet": "PS Holdco Sp. z o.o. (formerly 4 Workers Sp. z o.o.) 129 463 583 55.94 Others 101 957 080 44.06 Total 231 420 663 100.00"
+        },
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+          "page": 88,
+          "pdf_page": 88,
+          "snippet": "100% udziałów w podmiocie PS HoldCo Sp. z o.o. posiada Przemysław Sztuczkowski"
+        },
+        {
+          "url": "https://bonnier.pl/static/att/emitent/2026-12/20261210_223127_0643922611_FormularzA.pdf",
+          "page": 2,
+          "pdf_page": 2,
+          "snippet": "Zbycie przez PS Holdco Spółka z o.o. 13 920 000 akcji Cognor Holding SA"
+        },
+        {
+          "url": "https://money2.wpcdn.pl/gielda/gpw/espi/65/7360268882068033_1.pdf",
+          "page": 1,
+          "pdf_page": 1,
+          "snippet": "Zawarcie umowy objęcia Akcji oznaczonych jako akcje emisji nr 16"
+        }
+      ]
     }
   ]
 }

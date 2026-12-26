@@ -163,6 +163,31 @@
     {
       "view": "changed",
       "file": "data/companies.json",
+      "field": "companies[32].ticker",
+      "tokens": [],
+      "text": "COG"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[78].event_type",
+      "tokens": [
+        "2026",
+        "27,840,000",
+        "16",
+        "4.00",
+        "111.36",
+        "259,260,663",
+        "130,435,462",
+        "50.31%",
+        "128,825,201",
+        "49.69%"
+      ],
+      "text": "December 2026 equity offering and PS Holdco stake: 27,840,000 new series 16 shares at PLN 4.00 (PLN 111.36m); post-offering 259,260,663 shares, PS Holdco 130,435,462 (50.31%), free float 128,825,201 (49.69%)"
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
       "field": "companies[28].ticker",
       "tokens": [
         "1"
@@ -218,6 +243,27 @@
         "32"
       ],
       "text": "H1 FY2027 results: revenue R5,473m, EBITDA R1,216m (+23.7%), EPS/HEPS 32 cents"
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
+      "field": "companies[32].ticker",
+      "tokens": [],
+      "text": "COG"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[76].event_type",
+      "tokens": [
+        "2026",
+        "1,859,206",
+        "149,758",
+        "50,494",
+        "3,842",
+        "3,416"
+      ],
+      "text": "First nine months 2026 results: revenue PLN 1,859,206k, gross profit PLN 149,758k, operating profit PLN 50,494k, net loss PLN 3,842k, attributable net loss PLN 3,416k"
     },
     {
       "view": "changed",
@@ -379,9 +425,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "dec-Enter",
@@ -903,9 +949,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "dec-Hold",
@@ -935,6 +981,31 @@
         "6.95%"
       ],
       "text": "KAP shareholding and free-float snapshot: 1,140,000,000 total shares, free float 1,060,772,292 (93.05%), non-public 79,227,708 (6.95%)"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[32].ticker",
+      "tokens": [],
+      "text": "COG"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[78].event_type",
+      "tokens": [
+        "2026",
+        "27,840,000",
+        "16",
+        "4.00",
+        "111.36",
+        "259,260,663",
+        "130,435,462",
+        "50.31%",
+        "128,825,201",
+        "49.69%"
+      ],
+      "text": "December 2026 equity offering and PS Holdco stake: 27,840,000 new series 16 shares at PLN 4.00 (PLN 111.36m); post-offering 259,260,663 shares, PS Holdco 130,435,462 (50.31%), free float 128,825,201 (49.69%)"
     },
     {
       "view": "dec-Hold",
@@ -994,6 +1065,27 @@
         "32"
       ],
       "text": "H1 FY2027 results: revenue R5,473m, EBITDA R1,216m (+23.7%), EPS/HEPS 32 cents"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[32].ticker",
+      "tokens": [],
+      "text": "COG"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[76].event_type",
+      "tokens": [
+        "2026",
+        "1,859,206",
+        "149,758",
+        "50,494",
+        "3,842",
+        "3,416"
+      ],
+      "text": "First nine months 2026 results: revenue PLN 1,859,206k, gross profit PLN 149,758k, operating profit PLN 50,494k, net loss PLN 3,842k, attributable net loss PLN 3,416k"
     },
     {
       "view": "dec-Hold",
@@ -1446,6 +1538,28 @@
       "field": "rows[5].event_type",
       "tokens": [],
       "text": "Plant accident notice"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[32].ticker",
+      "tokens": [],
+      "text": "COG"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[77].event_type",
+      "tokens": [
+        "2025",
+        "536,215",
+        "31",
+        "2025",
+        "231,420,663",
+        "129,463,583,",
+        "55.94%"
+      ],
+      "text": "FY2025 operations and capacities: 536,215 t crude steel, two melting shops, three rolling mills; 31 Dec 2025 share capital 231,420,663 shares (PS Holdco 129,463,583, 55.94%)"
     },
     {
       "view": "dec-Hold",
@@ -1962,6 +2076,13 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[32].ticker",
+      "tokens": [],
+      "text": "COG"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[28].ticker",
       "tokens": [
         "1"
@@ -2173,9 +2294,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "dec-Add",
@@ -2463,9 +2584,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "dec-Trim",
@@ -2565,9 +2686,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "dec-Exit",
@@ -3012,9 +3133,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "ledger",
@@ -3143,6 +3264,194 @@
         "0707"
       ],
       "text": "https://kap.org.tr/tr/sirket-bilgileri/genel/4028e4a140f2ed7201412ace3ada0707"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[78].date",
+      "tokens": [
+        "2026-12-18"
+      ],
+      "text": "2026-12-18NEW"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[32].ticker",
+      "tokens": [],
+      "text": "COG"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[32].exchange",
+      "tokens": [],
+      "text": "Warsaw Stock Exchange (GPW)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[78].event_type",
+      "tokens": [
+        "2026",
+        "27,840,000",
+        "16",
+        "4.00",
+        "111.36",
+        "259,260,663",
+        "130,435,462",
+        "50.31%",
+        "128,825,201",
+        "49.69%"
+      ],
+      "text": "December 2026 equity offering and PS Holdco stake: 27,840,000 new series 16 shares at PLN 4.00 (PLN 111.36m); post-offering 259,260,663 shares, PS Holdco 130,435,462 (50.31%), free float 128,825,201 (49.69%)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[78].title_original",
+      "tokens": [
+        "24",
+        "2026",
+        "16",
+        "16"
+      ],
+      "text": "GPW ESPI 24/2026 – Podsumowanie subskrypcji akcji emisji nr 16; Formularz A – Zawiadomienie o zmianie stanu posiadania (PS Holdco); Notyfikacja MAR – objęcie akcji emisji nr 16"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[78].summary_en",
+      "tokens": [
+        "24",
+        "2026",
+        "27,840,000",
+        "16",
+        "4.00",
+        "111,360,000,",
+        "10",
+        "12",
+        "2026",
+        "14",
+        "2026",
+        "27.840",
+        "000",
+        "27,840,000",
+        "4,00",
+        "111.360",
+        "000",
+        "4.00",
+        "111,360,000",
+        "13",
+        "920",
+        "000",
+        "13,920,000",
+        "130,435,462",
+        "56.36%",
+        "116,515,462",
+        "50.35%",
+        "16",
+        "16",
+        "4",
+        "13920000",
+        "4,",
+        "13,920,000",
+        "130,435,462",
+        "31",
+        "2025",
+        "231,420,663",
+        "27,840,000",
+        "259,260,663",
+        "130,435,462",
+        "50.31%",
+        "128,825,201",
+        "49.69%"
+      ],
+      "text": "Cognor's ESPI 24/2026 subscription summary reports that under the private subscription 27,840,000 series 16 new shares were subscribed at an issue price of PLN 4.00 each, for a total issue value of PLN 111,360,000, with subscription agreements signed on 10-12 December 2026 and a share-capital update statement filed on 14 December 2026. The Polish wording is \"W ramach subskrypcji prywatnej zostało objętych 27.840.000 Akcji Nowej Emisji\" (translation: under the private subscription, 27,840,000 New Issue Shares were subscribed) and \"Cena emisyjna jednej Akcji Nowej Emisji wynosiła 4,00 PLN, a zatem łączna cena emisyjna wszystkich Akcji Nowej Emisji objętych przez inwestorów wyniosła 111.360.000 PLN\" (translation: the issue price of one New Issue Share was PLN 4.00, so the total issue price of all New Issue Shares subscribed by investors was PLN 111,360,000). PS Holdco's Form A notification reports \"Zbycie przez PS Holdco Spółka z o.o. 13 920 000 akcji Cognor Holding SA\" (translation: sale by PS Holdco Sp. z o.o. of 13,920,000 Cognor Holding S.A. shares), reducing its holding from 130,435,462 shares (56.36%) to 116,515,462 shares (50.35%). PS Holdco's MAR notification reports \"Zawarcie umowy objęcia Akcji oznaczonych jako akcje emisji nr 16\" (translation: conclusion of an agreement to subscribe for shares designated as series 16 shares) at \"Cena Wolumen 4 PLN 13920000\" (price PLN 4, volume 13,920,000), restoring PS Holdco's holding to 130,435,462 shares. With the 31 December 2025 total of 231,420,663 shares plus 27,840,000 new shares, post-offering total shares are 259,260,663; PS Holdco holds 130,435,462 (50.31%) and free float is 128,825,201 shares (49.69%)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[78].magnitude_text",
+      "tokens": [
+        "16",
+        "27,840,000",
+        "4.00",
+        "111,360,000",
+        "259,260,663",
+        "130,435,462",
+        "50.31%",
+        "128,825,201",
+        "49.69%"
+      ],
+      "text": "New series 16 shares 27,840,000 at PLN 4.00 (PLN 111,360,000); post-offering total 259,260,663 shares; PS Holdco 130,435,462 (50.31%); free float 128,825,201 (49.69%)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[78].confidence_note",
+      "tokens": [
+        "24",
+        "2026",
+        "2026-12-26",
+        "2",
+        "1",
+        "100%",
+        "2025",
+        "88",
+        "2025",
+        "17"
+      ],
+      "text": "GPW ESPI 24/2026 HTML read 2026-12-26; Form A PDF p.2 and MAR notification PDF p.1 read; PS Holdco 100% owner confirmed in 2025 consolidated financial statements PDF p.88; PS pre-offering total from 2025 annual report p.17."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[78].source_type",
+      "tokens": [
+        "24",
+        "2026"
+      ],
+      "text": "GPW ESPI 24/2026 subscription summary (Polish, HTML) with Form A and MAR notification PDFs"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[78].extra_sources[0].label",
+      "tokens": [
+        "10",
+        "2026"
+      ],
+      "text": "PS Holdco Form A shareholding notification, 10 December 2026 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[78].extra_sources[1].label",
+      "tokens": [
+        "10",
+        "2026"
+      ],
+      "text": "PS Holdco MAR management transaction notification, 10 December 2026 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[78].extra_sources[2].label",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Cognor Group 2025 Annual Report share capital table (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[78].source_url",
+      "tokens": [
+        "502916",
+        "+16"
+      ],
+      "text": "https://www.gpw.pl/komunikat?geru_id=502916&title=Podsumowanie+subskrypcji+akcji+emisji+nr+16"
     },
     {
       "view": "ledger",
@@ -3662,6 +3971,121 @@
         "202611160009"
       ],
       "text": "https://sharenet.co.za/sens/202611160009A"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[76].date",
+      "tokens": [
+        "2026-11-13"
+      ],
+      "text": "2026-11-13NEW"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[32].ticker",
+      "tokens": [],
+      "text": "COG"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[32].exchange",
+      "tokens": [],
+      "text": "Warsaw Stock Exchange (GPW)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[76].event_type",
+      "tokens": [
+        "2026",
+        "1,859,206",
+        "149,758",
+        "50,494",
+        "3,842",
+        "3,416"
+      ],
+      "text": "First nine months 2026 results: revenue PLN 1,859,206k, gross profit PLN 149,758k, operating profit PLN 50,494k, net loss PLN 3,842k, attributable net loss PLN 3,416k"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[76].title_original",
+      "tokens": [
+        "30",
+        "2026"
+      ],
+      "text": "Cognor Holding S.A. Skrócone śródroczne skonsolidowane sprawozdanie finansowe na dzień 30 września 2026 r."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[76].summary_en",
+      "tokens": [
+        "2026",
+        "1,859,206",
+        "1,634,534",
+        "149,758",
+        "69,964",
+        "50,494",
+        "19,675",
+        "3,842",
+        "52,860",
+        "3,416",
+        "49,970"
+      ],
+      "text": "Cognor's unaudited condensed consolidated interim financial statements for the first nine months of 2026 report \"Przychody\" (revenue) of PLN 1,859,206 thousand (prior-year period: PLN 1,634,534 thousand), \"Zysk brutto ze sprzedaży\" (gross profit on sales) of PLN 149,758 thousand (prior: PLN 69,964 thousand), \"Zysk na działalności operacyjnej\" (operating profit) of PLN 50,494 thousand (prior: operating loss PLN 19,675 thousand) and \"(Strata)/zysk netto za okres sprawozdawczy\" (net loss for the reporting period) of PLN 3,842 thousand (prior: net loss PLN 52,860 thousand). \"Zysk/(strata) netto przypadający na: Właścicieli jednostki dominującej\" (net loss attributable to owners of the parent) was PLN 3,416 thousand (prior: PLN 49,970 thousand)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[76].magnitude_text",
+      "tokens": [
+        "9",
+        "2026",
+        "1,859,206",
+        "13.75%",
+        "50,494",
+        "3,842",
+        "3,416",
+        "9",
+        "2025",
+        "52,860",
+        "92.73%"
+      ],
+      "text": "9M 2026 revenue PLN 1,859,206 thousand (up 13.75%), operating profit PLN 50,494 thousand and net loss PLN 3,842 thousand (attributable PLN 3,416 thousand; prior 9M 2025 net loss PLN 52,860 thousand, reduced 92.73%)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[76].confidence_note",
+      "tokens": [
+        "4",
+        "2026-11-13",
+        "2026-11-12"
+      ],
+      "text": "Polish consolidated interim financial statements PDF p.4 checked; title date 2026-11-13, PDF metadata date 2026-11-12."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[76].source_type",
+      "tokens": [],
+      "text": "Consolidated interim financial statements (Polish, PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[76].source_url",
+      "tokens": [
+        "2",
+        "65",
+        "7350640030908993",
+        "1"
+      ],
+      "text": "https://money2.wpcdn.pl/gielda/gpw/espi/65/7350640030908993_1.pdf"
     },
     {
       "view": "ledger",
@@ -7662,6 +8086,133 @@
     {
       "view": "ledger",
       "file": "data/evidence.json",
+      "field": "rows[77].date",
+      "tokens": [
+        "2026-04-30"
+      ],
+      "text": "2026-04-30"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[32].ticker",
+      "tokens": [],
+      "text": "COG"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[32].exchange",
+      "tokens": [],
+      "text": "Warsaw Stock Exchange (GPW)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[77].event_type",
+      "tokens": [
+        "2025",
+        "536,215",
+        "31",
+        "2025",
+        "231,420,663",
+        "129,463,583,",
+        "55.94%"
+      ],
+      "text": "FY2025 operations and capacities: 536,215 t crude steel, two melting shops, three rolling mills; 31 Dec 2025 share capital 231,420,663 shares (PS Holdco 129,463,583, 55.94%)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[77].title_original",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Cognor Group 2025 Annual Report and Management Discussion and Analysis: Share Capital, Semi-Finished Steel Products Segment and Finished Steel Products Segment"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[77].summary_en",
+      "tokens": [
+        "2025",
+        "536,215",
+        "2025",
+        "530,000",
+        "300,000",
+        "64.6%",
+        "400,000",
+        "450,000",
+        "178,000",
+        "2",
+        "2024",
+        "31",
+        "2025",
+        "231,420,663",
+        "129,463,583",
+        "55.94%",
+        "101,957,080",
+        "44.06%",
+        "20,000,000",
+        "100,000,000"
+      ],
+      "text": "Cognor's 2025 annual report states that the Group produced 536,215 tonnes of crude steel in 2025 and owns two steel melting shops in Poland, in Gliwice (Ferrostal) and Stalowa Wola (HSJ), with capacities of 530,000 and 300,000 tonnes (64.6% combined utilisation). It operates three rolling mills in Poland: Cracow (Ferrostal) rebars capacity 400,000 tonnes, Siemianowice Śląskie (Ferrostal) light sections capacity 450,000 tonnes and Stalowa Wola (HSJ) bars capacity 178,000 tonnes; the Zawiercie mill was replaced in Q2 2024. The share capital table at 31 December 2025 shows 231,420,663 shares, of which PS Holdco Sp. z o.o. held 129,463,583 (55.94%) and others 101,957,080 (44.06%); the company also issued 20,000,000 conditionally issuable shares under PLN 100,000,000 convertible notes."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[77].magnitude_text",
+      "tokens": [
+        "2025",
+        "536,215",
+        "530,000",
+        "300,000",
+        "64.6%",
+        "400,000",
+        "450,000",
+        "178,000",
+        "231,420,663",
+        "31",
+        "2025",
+        "129,463,583",
+        "55.94%"
+      ],
+      "text": "2025 crude steel production 536,215 tonnes; two melting shops (Gliwice 530,000 t, Stalowa Wola 300,000 t; 64.6% combined utilisation); rolling mills Kraków 400,000 t, Siemianowice 450,000 t and Stalowa Wola 178,000 t; 231,420,663 shares at 31 December 2025 with PS Holdco 129,463,583 (55.94%)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[77].confidence_note",
+      "tokens": [
+        "2025",
+        "17,",
+        "20",
+        "21",
+        "2026-05-04"
+      ],
+      "text": "English 2025 annual report PDF pp.17, 20 and 21 checked; PDF metadata date 2026-05-04."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[77].source_type",
+      "tokens": [],
+      "text": "Annual report and management discussion and analysis (English, PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[77].source_url",
+      "tokens": [
+        "2026",
+        "05",
+        "2025"
+      ],
+      "text": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
       "field": "rows[55].date",
       "tokens": [
         "2026-04-24"
@@ -11541,9 +12092,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "contracts",
@@ -18477,12 +19028,401 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[32].ticker",
+      "tokens": [],
+      "text": "COG"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[32].exchange",
+      "tokens": [],
+      "text": "Warsaw Stock Exchange (GPW)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[32].thesis",
+      "tokens": [
+        "450,000",
+        "2026",
+        "13.75%",
+        "1,859.2",
+        "50.5",
+        "3.4",
+        "50.31%",
+        "2026"
+      ],
+      "text": "Cognor is a scrap-based electric-arc steel group in southern Poland with two melting shops (Gliwice and Stalowa Wola), three rolling mills including the 450,000 t light-sections mill at Siemianowice Śląskie, scrap processing through Złomrex and a Czech graphite-electrode subsidiary; first nine months of 2026 revenue rose 13.75% to PLN 1,859.2m and operating profit turned positive at PLN 50.5m while net loss narrowed to PLN 3.4m, and PS Holdco remains in control with 50.31% after the December 2026 equity raise and sell-down."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[32].kill_criteria[0]",
+      "tokens": [],
+      "text": "European long-steel demand and rebar or merchant-bar spreads stay weak, or Chinese imports and EU energy costs keep margins below the cost of capital."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[32].kill_criteria[1]",
+      "tokens": [],
+      "text": "Ramp-up of the Siemianowice Śląskie light-sections mill or reliability at Gliwice and Kraków disappoints, leaving fixed costs underabsorbed."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[32].kill_criteria[2]",
+      "tokens": [],
+      "text": "Debt covenant breaches recur or liquidity tightens, forcing further equity issuance or asset sales."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[32].kill_criteria[3]",
+      "tokens": [
+        "9",
+        "2026"
+      ],
+      "text": "PS Holdco sells more shares or a related-party or governance conflict hurts minorities, or the 9M 2026 profit recovery turns back to losses."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[78].date",
+      "tokens": [
+        "2026-12-18"
+      ],
+      "text": "2026-12-18"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[78].event_type",
+      "tokens": [
+        "2026",
+        "27,840,000",
+        "16",
+        "4.00",
+        "111.36",
+        "259,260,663",
+        "130,435,462",
+        "50.31%",
+        "128,825,201",
+        "49.69%"
+      ],
+      "text": "December 2026 equity offering and PS Holdco stake: 27,840,000 new series 16 shares at PLN 4.00 (PLN 111.36m); post-offering 259,260,663 shares, PS Holdco 130,435,462 (50.31%), free float 128,825,201 (49.69%)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[78].magnitude_text",
+      "tokens": [
+        "16",
+        "27,840,000",
+        "4.00",
+        "111,360,000",
+        "259,260,663",
+        "130,435,462",
+        "50.31%",
+        "128,825,201",
+        "49.69%"
+      ],
+      "text": "New series 16 shares 27,840,000 at PLN 4.00 (PLN 111,360,000); post-offering total 259,260,663 shares; PS Holdco 130,435,462 (50.31%); free float 128,825,201 (49.69%)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[78].extra_sources[0].label",
+      "tokens": [
+        "10",
+        "2026"
+      ],
+      "text": "PS Holdco Form A shareholding notification, 10 December 2026 (PDF)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[78].extra_sources[1].label",
+      "tokens": [
+        "10",
+        "2026"
+      ],
+      "text": "PS Holdco MAR management transaction notification, 10 December 2026 (PDF)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[78].extra_sources[2].label",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Cognor Group 2025 Annual Report share capital table (PDF)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[76].date",
+      "tokens": [
+        "2026-11-13"
+      ],
+      "text": "2026-11-13"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[76].event_type",
+      "tokens": [
+        "2026",
+        "1,859,206",
+        "149,758",
+        "50,494",
+        "3,842",
+        "3,416"
+      ],
+      "text": "First nine months 2026 results: revenue PLN 1,859,206k, gross profit PLN 149,758k, operating profit PLN 50,494k, net loss PLN 3,842k, attributable net loss PLN 3,416k"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[76].magnitude_text",
+      "tokens": [
+        "9",
+        "2026",
+        "1,859,206",
+        "13.75%",
+        "50,494",
+        "3,842",
+        "3,416",
+        "9",
+        "2025",
+        "52,860",
+        "92.73%"
+      ],
+      "text": "9M 2026 revenue PLN 1,859,206 thousand (up 13.75%), operating profit PLN 50,494 thousand and net loss PLN 3,842 thousand (attributable PLN 3,416 thousand; prior 9M 2025 net loss PLN 52,860 thousand, reduced 92.73%)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[77].date",
+      "tokens": [
+        "2026-04-30"
+      ],
+      "text": "2026-04-30"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[77].event_type",
+      "tokens": [
+        "2025",
+        "536,215",
+        "31",
+        "2025",
+        "231,420,663",
+        "129,463,583,",
+        "55.94%"
+      ],
+      "text": "FY2025 operations and capacities: 536,215 t crude steel, two melting shops, three rolling mills; 31 Dec 2025 share capital 231,420,663 shares (PS Holdco 129,463,583, 55.94%)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[77].magnitude_text",
+      "tokens": [
+        "2025",
+        "536,215",
+        "530,000",
+        "300,000",
+        "64.6%",
+        "400,000",
+        "450,000",
+        "178,000",
+        "231,420,663",
+        "31",
+        "2025",
+        "129,463,583",
+        "55.94%"
+      ],
+      "text": "2025 crude steel production 536,215 tonnes; two melting shops (Gliwice 530,000 t, Stalowa Wola 300,000 t; 64.6% combined utilisation); rolling mills Kraków 400,000 t, Siemianowice 450,000 t and Stalowa Wola 178,000 t; 231,420,663 shares at 31 December 2025 with PS Holdco 129,463,583 (55.94%)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[32].market_cap.value",
+      "tokens": [
+        "1,240.82"
+      ],
+      "text": "1,240.82"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[32].market_cap.unit",
+      "tokens": [],
+      "text": "PLN m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[32].market_cap.as_of",
+      "tokens": [
+        "2026-12-23"
+      ],
+      "text": "2026-12-23"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[32].market_cap.note",
+      "tokens": [
+        "23",
+        "2026,",
+        "00014,",
+        "4.672",
+        "4.82",
+        "4.62",
+        "4.786",
+        "+2.92%",
+        "1,290,448",
+        "2,185",
+        "6,132.9",
+        "24",
+        "2026,",
+        "23",
+        "2026",
+        "3",
+        "2026-12-26",
+        "259,260,663",
+        "2026",
+        "16",
+        "4.7860",
+        "1,240.82",
+        "1,240.8215"
+      ],
+      "text": "Warsaw Stock Exchange (GPW) official Archiwum notowań archived quote table for 23 December 2026, ISIN PLCNTSL00014, instrument COGNOR: opening 4.672 PLN, high 4.82 PLN, low 4.62 PLN, closing 4.786 PLN, change +2.92%, volume 1,290,448 shares, 2,185 transactions and turnover PLN 6,132.9 thousand. Official exchange archive, no third-party page. GPW was not open for trading on 24 December 2026, so 23 December 2026 is the last session and the price date is 3 days before 2026-12-26. Market cap uses 259,260,663 shares after the December 2026 series 16 issue x 4.7860 PLN = PLN 1,240.82m (1,240.8215m before rounding)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[32].free_float.value",
+      "tokens": [
+        "49.69%"
+      ],
+      "text": "49.69%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[32].free_float.note",
+      "tokens": [
+        "259,260,663",
+        "130,435,462",
+        "128,825,201",
+        "49.69%",
+        "130,435,462",
+        "50.31%",
+        "49.69%",
+        "50.31%",
+        "100.00%",
+        "13,920,000",
+        "9",
+        "2026",
+        "116,515,462",
+        "50.35%",
+        "13,920,000",
+        "16",
+        "4.00",
+        "10",
+        "2026,",
+        "130,435,462",
+        "27,840,000",
+        "16",
+        "129,463,583",
+        "55.94%",
+        "31",
+        "2025",
+        "971,879",
+        "130,435,462",
+        "2026"
+      ],
+      "text": "(derived) Free float is derived, not published as a percentage: post-offering total 259,260,663 shares minus PS Holdco 130,435,462 shares = 128,825,201 shares = 49.69%; PS Holdco block 130,435,462 shares = 50.31%; 49.69% + 50.31% = 100.00%. PS Holdco sold 13,920,000 shares on 9 December 2026 (holding shown as 116,515,462 or 50.35% after the sale) and subscribed 13,920,000 new series 16 shares at PLN 4.00 on 10 December 2026, restoring its holding to 130,435,462 shares; 27,840,000 new series 16 shares were subscribed in total. PS Holdco held 129,463,583 shares (55.94%) at 31 December 2025; the 971,879-share increase to 130,435,462 before the December 2026 sale is not reconciled. Free float is calculated from filed holdings and the offering result; no independent free-float publication was found."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[66].name",
+      "tokens": [],
+      "text": "Cognor HSJ Stalowa Wola steelworks and rolling mill (Huta Stalowa Wola)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[67].name",
+      "tokens": [],
+      "text": "Cognor Ferrostal Gliwice steelworks (Ferrostal Łabędy)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[68].name",
+      "tokens": [],
+      "text": "Cognor Ferrostal Kraków rebar rolling mill (PROFIL)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[69].name",
+      "tokens": [],
+      "text": "Cognor Ferrostal Siemianowice Śląskie light-sections mill"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[70].name",
+      "tokens": [],
+      "text": "Cognor OM Szopienice non-ferrous metals plant (Katowice)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[71].name",
+      "tokens": [],
+      "text": "Cognor Złomrex Wrocław scrap processing and trading yard"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[72].name",
+      "tokens": [],
+      "text": "JAP Industries Bystřice graphite products and refractories plant"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[73].name",
+      "tokens": [],
+      "text": "JAP Industries Třinec-Konská graphite electrode plant"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "monday",
@@ -18644,6 +19584,31 @@
     {
       "view": "monday",
       "file": "data/companies.json",
+      "field": "companies[32].ticker",
+      "tokens": [],
+      "text": "COG"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[78].event_type",
+      "tokens": [
+        "2026",
+        "27,840,000",
+        "16",
+        "4.00",
+        "111.36",
+        "259,260,663",
+        "130,435,462",
+        "50.31%",
+        "128,825,201",
+        "49.69%"
+      ],
+      "text": "December 2026 equity offering and PS Holdco stake: 27,840,000 new series 16 shares at PLN 4.00 (PLN 111.36m); post-offering 259,260,663 shares, PS Holdco 130,435,462 (50.31%), free float 128,825,201 (49.69%)"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
       "field": "companies[28].ticker",
       "tokens": [
         "1"
@@ -18699,6 +19664,27 @@
         "32"
       ],
       "text": "H1 FY2027 results: revenue R5,473m, EBITDA R1,216m (+23.7%), EPS/HEPS 32 cents"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[32].ticker",
+      "tokens": [],
+      "text": "COG"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[76].event_type",
+      "tokens": [
+        "2026",
+        "1,859,206",
+        "149,758",
+        "50,494",
+        "3,842",
+        "3,416"
+      ],
+      "text": "First nine months 2026 results: revenue PLN 1,859,206k, gross profit PLN 149,758k, operating profit PLN 50,494k, net loss PLN 3,842k, attributable net loss PLN 3,416k"
     },
     {
       "view": "monday",
@@ -19477,9 +20463,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "monday",
@@ -19609,9 +20595,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "monday",
@@ -19748,9 +20734,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "monday",
@@ -19774,9 +20760,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "exceptions",
@@ -19892,6 +20878,168 @@
       "field": "rows[75].source_type",
       "tokens": [],
       "text": "KAP public disclosure platform company general information page (HTML)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
+      "field": "companies[32].ticker",
+      "tokens": [],
+      "text": "COG"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
+      "field": "companies[32].country",
+      "tokens": [],
+      "text": "Poland"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[78].event_type",
+      "tokens": [
+        "2026",
+        "27,840,000",
+        "16",
+        "4.00",
+        "111.36",
+        "259,260,663",
+        "130,435,462",
+        "50.31%",
+        "128,825,201",
+        "49.69%"
+      ],
+      "text": "December 2026 equity offering and PS Holdco stake: 27,840,000 new series 16 shares at PLN 4.00 (PLN 111.36m); post-offering 259,260,663 shares, PS Holdco 130,435,462 (50.31%), free float 128,825,201 (49.69%)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[78].summary_en",
+      "tokens": [
+        "24",
+        "2026",
+        "27,840,000",
+        "16",
+        "4.00",
+        "111,360,000,",
+        "10",
+        "12",
+        "2026",
+        "14",
+        "2026",
+        "27.840",
+        "000",
+        "27,840,000",
+        "4,00",
+        "111.360",
+        "000",
+        "4.00",
+        "111,360,000",
+        "13",
+        "920",
+        "000",
+        "13,920,000",
+        "130,435,462",
+        "56.36%",
+        "116,515,462",
+        "50.35%",
+        "16",
+        "16",
+        "4",
+        "13920000",
+        "4,",
+        "13,920,000",
+        "130,435,462",
+        "31",
+        "2025",
+        "231,420,663",
+        "27,840,000",
+        "259,260,663",
+        "130,435,462",
+        "50.31%",
+        "128,825,201",
+        "49.69%"
+      ],
+      "text": "Cognor's ESPI 24/2026 subscription summary reports that under the private subscription 27,840,000 series 16 new shares were subscribed at an issue price of PLN 4.00 each, for a total issue value of PLN 111,360,000, with subscription agreements signed on 10-12 December 2026 and a share-capital update statement filed on 14 December 2026. The Polish wording is \"W ramach subskrypcji prywatnej zostało objętych 27.840.000 Akcji Nowej Emisji\" (translation: under the private subscription, 27,840,000 New Issue Shares were subscribed) and \"Cena emisyjna jednej Akcji Nowej Emisji wynosiła 4,00 PLN, a zatem łączna cena emisyjna wszystkich Akcji Nowej Emisji objętych przez inwestorów wyniosła 111.360.000 PLN\" (translation: the issue price of one New Issue Share was PLN 4.00, so the total issue price of all New Issue Shares subscribed by investors was PLN 111,360,000). PS Holdco's Form A notification reports \"Zbycie przez PS Holdco Spółka z o.o. 13 920 000 akcji Cognor Holding SA\" (translation: sale by PS Holdco Sp. z o.o. of 13,920,000 Cognor Holding S.A. shares), reducing its holding from 130,435,462 shares (56.36%) to 116,515,462 shares (50.35%). PS Holdco's MAR notification reports \"Zawarcie umowy objęcia Akcji oznaczonych jako akcje emisji nr 16\" (translation: conclusion of an agreement to subscribe for shares designated as series 16 shares) at \"Cena Wolumen 4 PLN 13920000\" (price PLN 4, volume 13,920,000), restoring PS Holdco's holding to 130,435,462 shares. With the 31 December 2025 total of 231,420,663 shares plus 27,840,000 new shares, post-offering total shares are 259,260,663; PS Holdco holds 130,435,462 (50.31%) and free float is 128,825,201 shares (49.69%)."
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[78].magnitude_text",
+      "tokens": [
+        "16",
+        "27,840,000",
+        "4.00",
+        "111,360,000",
+        "259,260,663",
+        "130,435,462",
+        "50.31%",
+        "128,825,201",
+        "49.69%"
+      ],
+      "text": "New series 16 shares 27,840,000 at PLN 4.00 (PLN 111,360,000); post-offering total 259,260,663 shares; PS Holdco 130,435,462 (50.31%); free float 128,825,201 (49.69%)."
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[78].date",
+      "tokens": [
+        "2026-12-18"
+      ],
+      "text": "2026-12-18"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[78].date_as_of",
+      "tokens": [
+        "24",
+        "2026",
+        "2026-12-18",
+        "2026-12-10",
+        "2025",
+        "17"
+      ],
+      "text": "ESPI 24/2026 subscription summary dated 2026-12-18; Form A and MAR notification dated 2026-12-10; PS Holdco pre-offering total from 2025 annual report p.17"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[78].source_type",
+      "tokens": [
+        "24",
+        "2026"
+      ],
+      "text": "GPW ESPI 24/2026 subscription summary (Polish, HTML) with Form A and MAR notification PDFs"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[78].extra_sources[0].label",
+      "tokens": [
+        "10",
+        "2026"
+      ],
+      "text": "PS Holdco Form A shareholding notification, 10 December 2026 (PDF)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[78].extra_sources[1].label",
+      "tokens": [
+        "10",
+        "2026"
+      ],
+      "text": "PS Holdco MAR management transaction notification, 10 December 2026 (PDF)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[78].extra_sources[2].label",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Cognor Group 2025 Annual Report share capital table (PDF)"
     },
     {
       "view": "exceptions",
@@ -20184,94 +21332,12 @@
     },
     {
       "view": "exceptions",
-      "file": "data/companies.json",
-      "field": "companies[31].ticker",
-      "tokens": [],
-      "text": "KRDMD"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/companies.json",
-      "field": "companies[31].country",
-      "tokens": [],
-      "text": "Turkey"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[73].event_type",
-      "tokens": [
-        "2026",
-        "60,569,912,207",
-        "6,577,765,143",
-        "5.8142"
-      ],
-      "text": "First nine months 2026 results: revenue 60,569,912,207 TL, net profit 6,577,765,143 TL, EPS 5.8142 TL"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[73].summary_en",
-      "tokens": [
-        "2026",
-        "60,569,912,207",
-        "62,529,748,050",
-        "6,577,765,143",
-        "1,239,048,792",
-        "1,131,335,705",
-        "5.8142",
-        "1.0952"
-      ],
-      "text": "Kardemir's unaudited condensed consolidated interim financial statements for the first nine months of 2026 report \"Hasılat\" (revenue) of 60,569,912,207 TL (prior period: 62,529,748,050 TL) and \"Net dönem karı / (zararı)\" (net profit / (loss) for the period) of 6,577,765,143 TL (prior period loss: 1,239,048,792 TL). The earnings note reports \"Dönem boyunca mevcut olan hisselerin ortalama sayısı\" (weighted average number of shares in issue during the period) of 1,131,335,705 and \"Hisse başına kazanç / (kayıp)\" (earnings / (loss) per share) of 5.8142 TL (prior period loss per share: 1.0952 TL)."
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[73].magnitude_text",
-      "tokens": [
-        "60,569,912,207",
-        "3.13%",
-        "6,577,765,143",
-        "5.8142",
-        "1,131,335,705"
-      ],
-      "text": "Revenue 60,569,912,207 TL (declined 3.13%); net profit 6,577,765,143 TL; EPS 5.8142 TL; weighted average shares 1,131,335,705."
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[73].date",
-      "tokens": [
-        "2026-11-04"
-      ],
-      "text": "2026-11-04"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[73].date_as_of",
-      "tokens": [
-        "2026-11-04",
-        "2026-11-04",
-        "2026-09-30"
-      ],
-      "text": "KAP filing date 2026-11-04; PDF metadata date 2026-11-04; period ended 2026-09-30"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[73].source_type",
-      "tokens": [],
-      "text": "KAP consolidated interim financial statements (Turkish, PDF)"
-    },
-    {
-      "view": "exceptions",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "physical",
@@ -20287,9 +21353,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "physical",
@@ -20536,9 +21602,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "physical",
@@ -20672,9 +21738,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "physical",
@@ -20812,9 +21878,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "physical",
@@ -20946,9 +22012,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "physical",
@@ -21079,9 +22145,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "physical",
@@ -21220,9 +22286,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "physical",
@@ -21359,9 +22425,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "physical",
@@ -21492,9 +22558,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "physical",
@@ -21633,9 +22699,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "physical",
@@ -21772,9 +22838,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "physical",
@@ -21914,9 +22980,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "physical",
@@ -22107,9 +23173,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "physical",
@@ -25349,12 +26415,738 @@
     },
     {
       "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[66].name",
+      "tokens": [],
+      "text": "Cognor HSJ Stalowa Wola steelworks and rolling mill (Huta Stalowa Wola)"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[32].name",
+      "tokens": [],
+      "text": "Cognor Holding S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[32].ticker",
+      "tokens": [],
+      "text": "COG"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[32].country",
+      "tokens": [],
+      "text": "Poland"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[66].asset_type",
+      "tokens": [],
+      "text": "Electric-arc steelworks and bar/special-plate rolling mill"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[66].location",
+      "tokens": [
+        "1,",
+        "37",
+        "450"
+      ],
+      "text": "ul. Eugeniusza Kwiatkowskiego 1, 37-450 Stalowa Wola, Poland"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-stalowa-wola-steelworks.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the street address but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[66].source_note",
+      "tokens": [
+        "2025",
+        "10",
+        "1,",
+        "37",
+        "450",
+        "2025",
+        "20",
+        "300,000",
+        "21",
+        "178,000",
+        "2025",
+        "145,575",
+        "81.8%"
+      ],
+      "text": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział HSJ w Stalowej Woli, ul. Eugeniusza Kwiatkowskiego 1, 37-450 Stalowa Wola\" (HSJ branch in Stalowa Wola). The 2025 annual report PDF p.20 gives the Stalowa Wola melting shop 300,000 t billet capacity and p.21 gives the Stalowa Wola bars mill 178,000 t capacity (2025 production 145,575 t, 81.8% utilisation). No coordinates are given; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[67].name",
+      "tokens": [],
+      "text": "Cognor Ferrostal Gliwice steelworks (Ferrostal Łabędy)"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[32].name",
+      "tokens": [],
+      "text": "Cognor Holding S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[32].ticker",
+      "tokens": [],
+      "text": "COG"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[32].country",
+      "tokens": [],
+      "text": "Poland"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[67].asset_type",
+      "tokens": [],
+      "text": "Electric-arc steel melting shop (billets)"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[67].location",
+      "tokens": [
+        "47,",
+        "44",
+        "109"
+      ],
+      "text": "ul. Anny Jagielonki 47, 44-109 Gliwice, Poland"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-gliwice-steelworks.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the street address but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[67].source_note",
+      "tokens": [
+        "2025",
+        "10",
+        "47,",
+        "44",
+        "109",
+        "2025",
+        "20",
+        "530,000",
+        "2025",
+        "348,036",
+        "65.7%"
+      ],
+      "text": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Ferrostal Łabędy w Gliwicach, ul. Anny Jagielonki 47, 44-109 Gliwice\". The 2025 annual report PDF p.20 gives the Gliwice melting shop 530,000 t billet capacity and 2025 production of 348,036 t (65.7% utilisation). No coordinates are given; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[68].name",
+      "tokens": [],
+      "text": "Cognor Ferrostal Kraków rebar rolling mill (PROFIL)"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[32].name",
+      "tokens": [],
+      "text": "Cognor Holding S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[32].ticker",
+      "tokens": [],
+      "text": "COG"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[32].country",
+      "tokens": [],
+      "text": "Poland"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[68].asset_type",
+      "tokens": [],
+      "text": "Rebar rolling mill"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[68].location",
+      "tokens": [
+        "1,",
+        "31",
+        "752"
+      ],
+      "text": "ul. Ujastek 1, 31-752 Kraków, Poland"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-krakow-rolling-mill.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the street address but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[68].source_note",
+      "tokens": [
+        "2025",
+        "10",
+        "1,",
+        "31",
+        "752",
+        "2025",
+        "21",
+        "400,000",
+        "2025",
+        "297,236",
+        "74.3%"
+      ],
+      "text": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Ferrostal Łabędy w Krakowie, ul. Ujastek 1, 31-752 Kraków\". The 2025 annual report PDF p.21 gives the Cracow rebar mill 400,000 t capacity and 2025 production of 297,236 t (74.3% utilisation). No coordinates are given; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[69].name",
+      "tokens": [],
+      "text": "Cognor Ferrostal Siemianowice Śląskie light-sections mill"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[32].name",
+      "tokens": [],
+      "text": "Cognor Holding S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[32].ticker",
+      "tokens": [],
+      "text": "COG"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[32].country",
+      "tokens": [],
+      "text": "Poland"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[69].asset_type",
+      "tokens": [],
+      "text": "Light-sections rolling mill"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[69].location",
+      "tokens": [
+        "8,",
+        "41",
+        "106"
+      ],
+      "text": "ul. Pawła Stalmacha 8, 41-106 Siemianowice Śląskie, Poland"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-siemianowice-rolling-mill.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the street address but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[69].source_note",
+      "tokens": [
+        "2025",
+        "10",
+        "8,",
+        "41",
+        "106",
+        "2025",
+        "21",
+        "450,000",
+        "2025",
+        "4,541",
+        "0.9%",
+        "2",
+        "2024"
+      ],
+      "text": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Ferrostal w Siemianowicach Śląskich, ul. Pawła Stalmacha 8, 41-106 Siemianowice Śląskie\". The 2025 annual report PDF p.21 gives the Siemianowice Śląskie light-sections mill 450,000 t capacity and 2025 production of 4,541 t (0.9% utilisation; the mill replaced the Zawiercie mill in Q2 2024). No coordinates are given; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[70].name",
+      "tokens": [],
+      "text": "Cognor OM Szopienice non-ferrous metals plant (Katowice)"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[32].name",
+      "tokens": [],
+      "text": "Cognor Holding S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[32].ticker",
+      "tokens": [],
+      "text": "COG"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[32].country",
+      "tokens": [],
+      "text": "Poland"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[70].asset_type",
+      "tokens": [],
+      "text": "Non-ferrous metals plant (brass bars and aluminium alloys)"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[70].location",
+      "tokens": [
+        "24,",
+        "40",
+        "389"
+      ],
+      "text": "ul. Ks. mjra K. Woźniaka 24, 40-389 Katowice, Poland"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-katowice-om-szopienice-nonferrous-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the street address but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[70].source_note",
+      "tokens": [
+        "2025",
+        "10",
+        "24,",
+        "40",
+        "389",
+        "2025",
+        "18"
+      ],
+      "text": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział OM Szopienice w Katowicach, ul. Ks. mjra K. Woźniaka 24, 40-389 Katowice\". The 2025 annual report PDF p.18 describes the non-ferrous metals products division as production of brass bars and aluminium alloys from non-ferrous scrap metal. No coordinates are given; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[71].name",
+      "tokens": [],
+      "text": "Cognor Złomrex Wrocław scrap processing and trading yard"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[32].name",
+      "tokens": [],
+      "text": "Cognor Holding S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[32].ticker",
+      "tokens": [],
+      "text": "COG"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[32].country",
+      "tokens": [],
+      "text": "Poland"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[71].asset_type",
+      "tokens": [],
+      "text": "Scrap processing and trading yard"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[71].location",
+      "tokens": [
+        "49",
+        "57,",
+        "50",
+        "032"
+      ],
+      "text": "ul. Piłsudskiego 49-57, 50-032 Wrocław, Poland"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-wroclaw-zlomrex-scrap-yard.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the street address but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[71].source_note",
+      "tokens": [
+        "2025",
+        "10",
+        "49",
+        "57,",
+        "50",
+        "032",
+        "14",
+        "2025",
+        "18",
+        "15"
+      ],
+      "text": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Złomrex we Wrocławiu, ul. Piłsudskiego 49-57, 50-032 Wrocław\" and says Złomrex operates scrap collection points in 14 listed cities. The 2025 annual report PDF p.18 says scrap operations are conducted by the Złomrex business unit and that the Group owns a network of 15 scrap branches. No coordinates are given; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[72].name",
+      "tokens": [],
+      "text": "JAP Industries Bystřice graphite products and refractories plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[32].name",
+      "tokens": [],
+      "text": "Cognor Holding S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[32].ticker",
+      "tokens": [],
+      "text": "COG"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[32].country",
+      "tokens": [],
+      "text": "Poland"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[72].asset_type",
+      "tokens": [],
+      "text": "Graphite products, metallurgical briquettes and refractory plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[72].location",
+      "tokens": [
+        "1260,",
+        "739",
+        "95"
+      ],
+      "text": "Bystřice 1260, 739 95 Bystřice, Czech Republic"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-jap-bystrice-graphite-plant.stac.window_start",
+      "tokens": [
+        "2026-09-27"
+      ],
+      "text": "2026-09-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-jap-bystrice-graphite-plant.stac.window_end",
+      "tokens": [
+        "2026-12-26"
+      ],
+      "text": "2026-12-26"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-jap-bystrice-graphite-plant.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-22"
+      ],
+      "text": "2026-12-22"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-jap-bystrice-graphite-plant.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "34",
+        "20261222",
+        "0",
+        "2"
+      ],
+      "text": "S2B_34UCV_20261222_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-jap-bystrice-graphite-plant.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-09-30"
+      ],
+      "text": "2026-09-30"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-jap-bystrice-graphite-plant.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "34",
+        "20260930",
+        "1",
+        "2"
+      ],
+      "text": "S2A_34UCV_20260930_1_L2A"
+    },
+    {
+      "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-jap-bystrice-graphite-plant.point_source",
+      "tokens": [],
+      "text": "Official JAP INDUSTRIES s.r.o. contact page GPS coordinates (official site map)"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[72].source_note",
+      "tokens": [
+        "2026-12-26",
+        "1260,",
+        "739",
+        "95,",
+        "49",
+        "37",
+        "48.624",
+        "18",
+        "43",
+        "19.194",
+        "49.630173",
+        "18.721998",
+        "2025",
+        "10",
+        "100%"
+      ],
+      "text": "Official JAP INDUSTRIES s.r.o. contact page read 2026-12-26 gives the Bystřice premises at Bystřice 1260, 739 95, Czech Republic and the GPS address 49°37'48.624\" N, 18°43'19.194\" E = 49.630173 N, 18.721998 E. The official company page says the Bystřice premises contain production of metallurgical briquettes, graphite carburizers, graphite products and refractory prefabricated products. Cognor 2025 consolidated financial statements PDF p.10 lists JAP Industries s.r.o. as a 100%-owned Czech subsidiary."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[73].name",
+      "tokens": [],
+      "text": "JAP Industries Třinec-Konská graphite electrode plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[32].name",
+      "tokens": [],
+      "text": "Cognor Holding S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[32].ticker",
+      "tokens": [],
+      "text": "COG"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[32].country",
+      "tokens": [],
+      "text": "Poland"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[73].asset_type",
+      "tokens": [],
+      "text": "Graphite electrode and graphite products plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[73].location",
+      "tokens": [
+        "744,",
+        "739",
+        "61"
+      ],
+      "text": "Konská 744, 739 61 Třinec-Konská, Czech Republic"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-jap-trinec-graphite-plant.stac.window_start",
+      "tokens": [
+        "2026-09-27"
+      ],
+      "text": "2026-09-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-jap-trinec-graphite-plant.stac.window_end",
+      "tokens": [
+        "2026-12-26"
+      ],
+      "text": "2026-12-26"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-jap-trinec-graphite-plant.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-22"
+      ],
+      "text": "2026-12-22"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-jap-trinec-graphite-plant.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "33",
+        "20261222",
+        "0",
+        "2"
+      ],
+      "text": "S2B_33UYR_20261222_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-jap-trinec-graphite-plant.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-09-28"
+      ],
+      "text": "2026-09-28"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-jap-trinec-graphite-plant.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "33",
+        "20260928",
+        "0",
+        "2"
+      ],
+      "text": "S2C_33UYR_20260928_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-26T14:33:17Z"
+      ],
+      "text": "2026-12-26T14:33:17Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-jap-trinec-graphite-plant.point_source",
+      "tokens": [],
+      "text": "Official JAP INDUSTRIES s.r.o. contact page GPS coordinates (official site map)"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[73].source_note",
+      "tokens": [
+        "2026-12-26",
+        "744,",
+        "739",
+        "61,",
+        "49",
+        "42",
+        "17.826",
+        "18",
+        "38",
+        "2.505",
+        "49.704952",
+        "18.634029",
+        "2025",
+        "10",
+        "100%"
+      ],
+      "text": "Official JAP INDUSTRIES s.r.o. contact page read 2026-12-26 gives the Třinec-Konská premises at Třinec, Konská 744, 739 61, Czech Republic and the GPS address 49°42'17.826\" N, 18°38'2.505\" E = 49.704952 N, 18.634029 E. The official company page says the Třinec-Konská premises concentrate production of impregnated graphite electrodes, metallurgical briquettes and graphite pellets. Cognor 2025 consolidated financial statements PDF p.10 lists JAP Industries s.r.o. as a 100%-owned Czech subsidiary."
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-26T14:33:17Z"
+      ],
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -27679,9 +29471,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "ledger-filtered-country",
@@ -28287,9 +30079,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "ledger-filtered-text",
@@ -28586,9 +30378,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "ledger-filtered-decision-country",
@@ -28977,9 +30769,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "ledger-filtered-decision-text",
@@ -29419,9 +31211,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "ledger-filtered-country-text",
@@ -29708,9 +31500,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     },
     {
       "view": "ledger-filtered-combined",
@@ -29861,9 +31653,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T00:27:40Z"
+        "2026-12-26T14:33:17Z"
       ],
-      "text": "2026-12-26T00:27:40Z"
+      "text": "2026-12-26T14:33:17Z"
     }
   ],
   "filteredStates": [
@@ -29903,7 +31695,7 @@
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
       "provId": "fig-8a571e21ab90cd6f",
-      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 ba3b6c2bb06cc9cc155b5e0b95e2f7d3e816641b06b9af96e6df21ac4a26cc3f · id fig-8a571e21ab90cd6f"
+      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 d000466583f063454808480b8e22e9951bf3893c57320f70270c7d2fe0b3a2a8 · id fig-8a571e21ab90cd6f"
     },
     {
       "name": "country",
@@ -29926,7 +31718,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 ba3b6c2bb06cc9cc155b5e0b95e2f7d3e816641b06b9af96e6df21ac4a26cc3f · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 d000466583f063454808480b8e22e9951bf3893c57320f70270c7d2fe0b3a2a8 · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -29947,7 +31739,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 ba3b6c2bb06cc9cc155b5e0b95e2f7d3e816641b06b9af96e6df21ac4a26cc3f · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 d000466583f063454808480b8e22e9951bf3893c57320f70270c7d2fe0b3a2a8 · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -29969,7 +31761,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 ba3b6c2bb06cc9cc155b5e0b95e2f7d3e816641b06b9af96e6df21ac4a26cc3f · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 d000466583f063454808480b8e22e9951bf3893c57320f70270c7d2fe0b3a2a8 · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -29991,7 +31783,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 ba3b6c2bb06cc9cc155b5e0b95e2f7d3e816641b06b9af96e6df21ac4a26cc3f · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 d000466583f063454808480b8e22e9951bf3893c57320f70270c7d2fe0b3a2a8 · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -30012,7 +31804,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 ba3b6c2bb06cc9cc155b5e0b95e2f7d3e816641b06b9af96e6df21ac4a26cc3f · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 d000466583f063454808480b8e22e9951bf3893c57320f70270c7d2fe0b3a2a8 · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -30031,7 +31823,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 ba3b6c2bb06cc9cc155b5e0b95e2f7d3e816641b06b9af96e6df21ac4a26cc3f · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 d000466583f063454808480b8e22e9951bf3893c57320f70270c7d2fe0b3a2a8 · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -30265,6 +32057,13 @@
       "marketCap": "Market cap: 37,035.60 TRY m at 2026-12-24 (Borsa İstanbul official daily bulletin session 2 ZIP (thm202612242.csv, header column KAPANIS FIYATI = closing price) row dated 2026-12-24: KRDMA.E closing price 26.36 TRY (reference 25.98), KRDMB.E closing price 38.46 TRY (reference 34.98), KRDMD.E closing price 33.46 TRY (reference 34.46, weighted average 34.003). Official exchange file, no third-party page used; price date 2026-12-24 is 2 days before 2026-12-26. Kardemir has three traded share classes with equal nominal rights; market cap is class-weighted: 240,303,646 A shares x 26.36 TRY = 6,334.40m TRY, 119,470,352 B shares x 38.46 TRY = 4,594.83m TRY and 780,226,002 D shares x 33.46 TRY = 26,106.36m TRY, sum 37,035.60m TRY. The D line KRDMD alone at 33.46 TRY x 1,140,000,000 total shares would give 38,144.40m TRY; the ledger reports the class-weighted sum.)",
       "freeFloat": "Free float: 93.05% (KAP company general information page \"Fiili Dolaşımdaki Paylar\" (shares in actual free float), MKK data creation date 2026-12-25: KRDMB free float 109,569,731.81 shares (91.71%), KRDMA 235,673,404.11 (98.07%), KRDMD 715,529,156.20 (91.70%). Total free float 1,060,772,292.12 shares = 93.05% of 1,140,000,000 total shares; non-public block 79,227,707.88 shares = 6.95%; 93.05% + 6.95% = 100.00%. The class ratios differ because KRDMD has Article I.C and I.D/I.E exclusions of 64,577,020.60 and 90,176.58 shares; the ledger checks the whole-company weighted total using rounded whole shares (1,060,772,292 free float, 79,227,708 non-public).)",
       "physicalAssets": "Physical assets: Kardemir Karabük integrated iron and steel works: asset registered, no free image check yet; Kardemir Karabük coke plant (Kok Fırınları): asset registered, no free image check yet; Kardemir Karabük rail and profile rolling mill (Ray Profil Haddehanesi): asset registered, no free image check yet; Kardemir Karabük railway wheel production plant (Demir Yolu Tekeri Üretim Tesisi): asset registered, no free image check yet",
+      "derivedLabels": []
+    },
+    {
+      "name": "Cognor Holding S.A.",
+      "marketCap": "Market cap: 1,240.82 PLN m at 2026-12-23 (Warsaw Stock Exchange (GPW) official Archiwum notowań archived quote table for 23 December 2026, ISIN PLCNTSL00014, instrument COGNOR: opening 4.672 PLN, high 4.82 PLN, low 4.62 PLN, closing 4.786 PLN, change +2.92%, volume 1,290,448 shares, 2,185 transactions and turnover PLN 6,132.9 thousand. Official exchange archive, no third-party page. GPW was not open for trading on 24 December 2026, so 23 December 2026 is the last session and the price date is 3 days before 2026-12-26. Market cap uses 259,260,663 shares after the December 2026 series 16 issue x 4.7860 PLN = PLN 1,240.82m (1,240.8215m before rounding).)",
+      "freeFloat": "Free float: 49.69% ((derived) Free float is derived, not published as a percentage: post-offering total 259,260,663 shares minus PS Holdco 130,435,462 shares = 128,825,201 shares = 49.69%; PS Holdco block 130,435,462 shares = 50.31%; 49.69% + 50.31% = 100.00%. PS Holdco sold 13,920,000 shares on 9 December 2026 (holding shown as 116,515,462 or 50.35% after the sale) and subscribed 13,920,000 new series 16 shares at PLN 4.00 on 10 December 2026, restoring its holding to 130,435,462 shares; 27,840,000 new series 16 shares were subscribed in total. PS Holdco held 129,463,583 shares (55.94%) at 31 December 2025; the 971,879-share increase to 130,435,462 before the December 2026 sale is not reconciled. Free float is calculated from filed holdings and the offering result; no independent free-float publication was found.)",
+      "physicalAssets": "Physical assets: Cognor HSJ Stalowa Wola steelworks and rolling mill (Huta Stalowa Wola): asset registered, no free image check yet; Cognor Ferrostal Gliwice steelworks (Ferrostal Łabędy): asset registered, no free image check yet; Cognor Ferrostal Kraków rebar rolling mill (PROFIL): asset registered, no free image check yet; Cognor Ferrostal Siemianowice Śląskie light-sections mill: asset registered, no free image check yet; Cognor OM Szopienice non-ferrous metals plant (Katowice): asset registered, no free image check yet; Cognor Złomrex Wrocław scrap processing and trading yard: asset registered, no free image check yet; JAP Industries Bystřice graphite products and refractories plant: free Sentinel-2 scenes available (75 in 90 days); JAP Industries Třinec-Konská graphite electrode plant: free Sentinel-2 scenes available (50 in 90 days)",
       "derivedLabels": []
     }
   ]

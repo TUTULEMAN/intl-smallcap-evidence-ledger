@@ -3313,6 +3313,223 @@
         "other_holders_pct": 87.83
       },
       "pdf_citations": []
+    },
+    {
+      "id": "E77",
+      "company_id": "cognor",
+      "event_type": "First nine months 2026 results: revenue PLN 1,859,206k, gross profit PLN 149,758k, operating profit PLN 50,494k, net loss PLN 3,842k, attributable net loss PLN 3,416k",
+      "category": "Operating results",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-11-13",
+      "date_as_of": "Interim financial statements dated 2026-11-13; PDF metadata date 2026-11-12; period ended 2026-09-30",
+      "filing_date": "2026-11-13",
+      "fiscal_year_end": "2026-12-31",
+      "period_end_date": "2026-09-30",
+      "title_original": "Cognor Holding S.A. Skrócone śródroczne skonsolidowane sprawozdanie finansowe na dzień 30 września 2026 r.",
+      "summary_en": "Cognor's unaudited condensed consolidated interim financial statements for the first nine months of 2026 report \"Przychody\" (revenue) of PLN 1,859,206 thousand (prior-year period: PLN 1,634,534 thousand), \"Zysk brutto ze sprzedaży\" (gross profit on sales) of PLN 149,758 thousand (prior: PLN 69,964 thousand), \"Zysk na działalności operacyjnej\" (operating profit) of PLN 50,494 thousand (prior: operating loss PLN 19,675 thousand) and \"(Strata)/zysk netto za okres sprawozdawczy\" (net loss for the reporting period) of PLN 3,842 thousand (prior: net loss PLN 52,860 thousand). \"Zysk/(strata) netto przypadający na: Właścicieli jednostki dominującej\" (net loss attributable to owners of the parent) was PLN 3,416 thousand (prior: PLN 49,970 thousand).",
+      "magnitude_text": "9M 2026 revenue PLN 1,859,206 thousand (up 13.75%), operating profit PLN 50,494 thousand and net loss PLN 3,842 thousand (attributable PLN 3,416 thousand; prior 9M 2025 net loss PLN 52,860 thousand, reduced 92.73%).",
+      "magnitude_pct": 13.75,
+      "magnitude_basis": "9M 2026 revenue growth calculated from stated 9M 2026 and 9M 2025 revenue",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Polish consolidated interim financial statements PDF p.4 checked; title date 2026-11-13, PDF metadata date 2026-11-12.",
+      "thesis_effect": "confirms",
+      "source_url": "https://money2.wpcdn.pl/gielda/gpw/espi/65/7350640030908993_1.pdf",
+      "source_type": "Consolidated interim financial statements (Polish, PDF)",
+      "structured_fields": {
+        "fiscal_year": 2026,
+        "prior_year": 2025,
+        "period_months": 9,
+        "period_end_date": "2026-09-30",
+        "revenue_pln_k": 1859206,
+        "prior_revenue_pln_k": 1634534,
+        "revenue_growth_pct": 13.75,
+        "gross_profit_pln_k": 149758,
+        "prior_gross_profit_pln_k": 69964,
+        "operating_profit_pln_k": 50494,
+        "prior_operating_loss_pln_k": 19675,
+        "net_loss_pln_k": 3842,
+        "prior_net_loss_pln_k": 52860,
+        "net_loss_reduction_pct": 92.73,
+        "attributable_net_loss_pln_k": 3416,
+        "prior_attributable_net_loss_pln_k": 49970
+      },
+      "pdf_citations": [
+        {
+          "url": "https://money2.wpcdn.pl/gielda/gpw/espi/65/7350640030908993_1.pdf",
+          "page": 4,
+          "pdf_page": 4,
+          "snippet": "Przychody 5 617 971 496 330 1 859 206 1 634 534"
+        },
+        {
+          "url": "https://money2.wpcdn.pl/gielda/gpw/espi/65/7350640030908993_1.pdf",
+          "page": 4,
+          "pdf_page": 4,
+          "snippet": "(Strata)/zysk netto za okres sprawozdawczy (9 575) (26 353) (3 842) (52 860)"
+        }
+      ]
+    },
+    {
+      "id": "E78",
+      "company_id": "cognor",
+      "event_type": "FY2025 operations and capacities: 536,215 t crude steel, two melting shops, three rolling mills; 31 Dec 2025 share capital 231,420,663 shares (PS Holdco 129,463,583, 55.94%)",
+      "category": "Operations and assets",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-04-30",
+      "date_as_of": "2025 annual report dated 2026-04-30; PDF metadata date 2026-05-04; financial year ended 2025-12-31",
+      "filing_date": "2026-04-30",
+      "fiscal_year_end": "2025-12-31",
+      "period_end_date": "2025-12-31",
+      "title_original": "Cognor Group 2025 Annual Report and Management Discussion and Analysis: Share Capital, Semi-Finished Steel Products Segment and Finished Steel Products Segment",
+      "summary_en": "Cognor's 2025 annual report states that the Group produced 536,215 tonnes of crude steel in 2025 and owns two steel melting shops in Poland, in Gliwice (Ferrostal) and Stalowa Wola (HSJ), with capacities of 530,000 and 300,000 tonnes (64.6% combined utilisation). It operates three rolling mills in Poland: Cracow (Ferrostal) rebars capacity 400,000 tonnes, Siemianowice Śląskie (Ferrostal) light sections capacity 450,000 tonnes and Stalowa Wola (HSJ) bars capacity 178,000 tonnes; the Zawiercie mill was replaced in Q2 2024. The share capital table at 31 December 2025 shows 231,420,663 shares, of which PS Holdco Sp. z o.o. held 129,463,583 (55.94%) and others 101,957,080 (44.06%); the company also issued 20,000,000 conditionally issuable shares under PLN 100,000,000 convertible notes.",
+      "magnitude_text": "2025 crude steel production 536,215 tonnes; two melting shops (Gliwice 530,000 t, Stalowa Wola 300,000 t; 64.6% combined utilisation); rolling mills Kraków 400,000 t, Siemianowice 450,000 t and Stalowa Wola 178,000 t; 231,420,663 shares at 31 December 2025 with PS Holdco 129,463,583 (55.94%).",
+      "magnitude_pct": 55.94,
+      "magnitude_basis": "PS Holdco shareholding at 31 December 2025 as stated",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English 2025 annual report PDF pp.17, 20 and 21 checked; PDF metadata date 2026-05-04.",
+      "thesis_effect": "watch",
+      "source_url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+      "source_type": "Annual report and management discussion and analysis (English, PDF)",
+      "structured_fields": {
+        "fiscal_year": 2025,
+        "period_end_date": "2025-12-31",
+        "crude_steel_production_t": 536215,
+        "gliwice_capacity_t": 530000,
+        "stalowa_wola_melting_capacity_t": 300000,
+        "combined_melting_utilisation_pct": 64.6,
+        "krakow_rebar_capacity_t": 400000,
+        "siemianowice_light_sections_capacity_t": 450000,
+        "stalowa_wola_bars_capacity_t": 178000,
+        "zawiercie_shutdown_quarter": 2,
+        "zawiercie_shutdown_year": 2024,
+        "total_shares": 231420663,
+        "ps_holdco_shares": 129463583,
+        "ps_holdco_pct": 55.94,
+        "other_shares": 101957080,
+        "other_pct": 44.06,
+        "conditional_shares": 20000000,
+        "convertible_notes_pln": 100000000
+      },
+      "pdf_citations": [
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+          "page": 17,
+          "pdf_page": 17,
+          "snippet": "PS Holdco Sp. z o.o. (formerly 4 Workers Sp. z o.o.) 129 463 583 55.94 Others 101 957 080 44.06 Total 231 420 663 100.00"
+        },
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+          "page": 20,
+          "pdf_page": 20,
+          "snippet": "GLIWICE 530 000 348036 65.7% STALOWA WOLA 300 000 188 178 62.7% Total 830 000 536215 64.6%"
+        },
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+          "page": 21,
+          "pdf_page": 21,
+          "snippet": "SIEMIANOWICE ŚLĄSKIE–light sections 450 000 4 541 0.9% CRACOW–rebars 400 000 297 236 74.3% STALOWA WOLA– bars 178 000 145575 81.8%"
+        }
+      ]
+    },
+    {
+      "id": "E79",
+      "company_id": "cognor",
+      "event_type": "December 2026 equity offering and PS Holdco stake: 27,840,000 new series 16 shares at PLN 4.00 (PLN 111.36m); post-offering 259,260,663 shares, PS Holdco 130,435,462 (50.31%), free float 128,825,201 (49.69%)",
+      "category": "Ownership and capital",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-12-18",
+      "date_as_of": "ESPI 24/2026 subscription summary dated 2026-12-18; Form A and MAR notification dated 2026-12-10; PS Holdco pre-offering total from 2025 annual report p.17",
+      "filing_date": "2026-12-18",
+      "title_original": "GPW ESPI 24/2026 – Podsumowanie subskrypcji akcji emisji nr 16; Formularz A – Zawiadomienie o zmianie stanu posiadania (PS Holdco); Notyfikacja MAR – objęcie akcji emisji nr 16",
+      "summary_en": "Cognor's ESPI 24/2026 subscription summary reports that under the private subscription 27,840,000 series 16 new shares were subscribed at an issue price of PLN 4.00 each, for a total issue value of PLN 111,360,000, with subscription agreements signed on 10-12 December 2026 and a share-capital update statement filed on 14 December 2026. The Polish wording is \"W ramach subskrypcji prywatnej zostało objętych 27.840.000 Akcji Nowej Emisji\" (translation: under the private subscription, 27,840,000 New Issue Shares were subscribed) and \"Cena emisyjna jednej Akcji Nowej Emisji wynosiła 4,00 PLN, a zatem łączna cena emisyjna wszystkich Akcji Nowej Emisji objętych przez inwestorów wyniosła 111.360.000 PLN\" (translation: the issue price of one New Issue Share was PLN 4.00, so the total issue price of all New Issue Shares subscribed by investors was PLN 111,360,000). PS Holdco's Form A notification reports \"Zbycie przez PS Holdco Spółka z o.o. 13 920 000 akcji Cognor Holding SA\" (translation: sale by PS Holdco Sp. z o.o. of 13,920,000 Cognor Holding S.A. shares), reducing its holding from 130,435,462 shares (56.36%) to 116,515,462 shares (50.35%). PS Holdco's MAR notification reports \"Zawarcie umowy objęcia Akcji oznaczonych jako akcje emisji nr 16\" (translation: conclusion of an agreement to subscribe for shares designated as series 16 shares) at \"Cena Wolumen 4 PLN 13920000\" (price PLN 4, volume 13,920,000), restoring PS Holdco's holding to 130,435,462 shares. With the 31 December 2025 total of 231,420,663 shares plus 27,840,000 new shares, post-offering total shares are 259,260,663; PS Holdco holds 130,435,462 (50.31%) and free float is 128,825,201 shares (49.69%).",
+      "magnitude_text": "New series 16 shares 27,840,000 at PLN 4.00 (PLN 111,360,000); post-offering total 259,260,663 shares; PS Holdco 130,435,462 (50.31%); free float 128,825,201 (49.69%).",
+      "magnitude_pct": 50.31,
+      "magnitude_basis": "PS Holdco post-offering shares / post-offering total shares (derived)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "GPW ESPI 24/2026 HTML read 2026-12-26; Form A PDF p.2 and MAR notification PDF p.1 read; PS Holdco 100% owner confirmed in 2025 consolidated financial statements PDF p.88; PS pre-offering total from 2025 annual report p.17.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.gpw.pl/komunikat?geru_id=502916&title=Podsumowanie+subskrypcji+akcji+emisji+nr+16",
+      "source_type": "GPW ESPI 24/2026 subscription summary (Polish, HTML) with Form A and MAR notification PDFs",
+      "extra_sources": [
+        {
+          "label": "PS Holdco Form A shareholding notification, 10 December 2026 (PDF)",
+          "url": "https://bonnier.pl/static/att/emitent/2026-12/20261210_223127_0643922611_FormularzA.pdf",
+          "date": "2026-12-10"
+        },
+        {
+          "label": "PS Holdco MAR management transaction notification, 10 December 2026 (PDF)",
+          "url": "https://money2.wpcdn.pl/gielda/gpw/espi/65/7360268882068033_1.pdf",
+          "date": "2026-12-10"
+        },
+        {
+          "label": "Cognor Group 2025 Annual Report share capital table (PDF)",
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+          "date": "2026-04-30"
+        }
+      ],
+      "structured_fields": {
+        "report_no": 24,
+        "report_year": 2026,
+        "series_number": 16,
+        "new_shares": 27840000,
+        "issue_price_pln": 4.0,
+        "gross_proceeds_pln": 111360000,
+        "subscription_start_day": 10,
+        "subscription_end_day": 12,
+        "capital_statement_day": 14,
+        "sale_shares": 13920000,
+        "ps_shares_before_sale": 130435462,
+        "ps_pct_before_sale": 56.36,
+        "ps_shares_after_sale": 116515462,
+        "ps_pct_after_sale": 50.35,
+        "ps_subscribed_shares": 13920000,
+        "ps_shares_post_offering": 130435462,
+        "pre_offering_total_shares": 231420663,
+        "post_offering_total_shares": 259260663,
+        "ps_pct_post_offering": 50.31,
+        "free_float_shares": 128825201,
+        "free_float_pct": 49.69,
+        "prior_year_end_date": "2025-12-31",
+        "quoted_share_count_millions": 27.84,
+        "quoted_issue_price_groszy": 400
+      },
+      "pdf_citations": [
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+          "page": 17,
+          "pdf_page": 17,
+          "snippet": "PS Holdco Sp. z o.o. (formerly 4 Workers Sp. z o.o.) 129 463 583 55.94 Others 101 957 080 44.06 Total 231 420 663 100.00"
+        },
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+          "page": 88,
+          "pdf_page": 88,
+          "snippet": "100% udziałów w podmiocie PS HoldCo Sp. z o.o. posiada Przemysław Sztuczkowski"
+        },
+        {
+          "url": "https://bonnier.pl/static/att/emitent/2026-12/20261210_223127_0643922611_FormularzA.pdf",
+          "page": 2,
+          "pdf_page": 2,
+          "snippet": "Zbycie przez PS Holdco Spółka z o.o. 13 920 000 akcji Cognor Holding SA"
+        },
+        {
+          "url": "https://money2.wpcdn.pl/gielda/gpw/espi/65/7360268882068033_1.pdf",
+          "page": 1,
+          "pdf_page": 1,
+          "snippet": "Zawarcie umowy objęcia Akcji oznaczonych jako akcje emisji nr 16"
+        }
+      ]
     }
   ]
 }

@@ -94,7 +94,7 @@
     ]
   },
   "tolerated_failures": {
-    "expected_count": 10,
+    "expected_count": 12,
     "links": [
       {
         "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251218800677",
@@ -235,6 +235,32 @@
         "last_hand_checked": "2026-12-26",
         "expected_codes": [
           "000"
+        ]
+      },
+      {
+        "url": "https://www.gpw.pl/archiwum-notowan?date=2026-12-23&fetch=1&instrument=COGNOR&show_x=Poka%C5%BC+wyniki&type=10",
+        "host": "www.gpw.pl",
+        "records": [
+          "cognor market_cap"
+        ],
+        "reason": "GPW official archived-quote page resets command-line connections from this VM (HTTP 000); the archived quote row for 23 December 2026 was verified through a browser-style text fetch of the same official GPW URL.",
+        "last_hand_checked": "2026-12-26",
+        "expected_codes": [
+          "000",
+          "403"
+        ]
+      },
+      {
+        "url": "https://www.gpw.pl/komunikat?geru_id=502916&title=Podsumowanie+subskrypcji+akcji+emisji+nr+16",
+        "host": "www.gpw.pl",
+        "records": [
+          "E79 cognor"
+        ],
+        "reason": "GPW ESPI 24/2026 report page resets command-line connections from this VM (HTTP 000); the report text and attachments were read through a browser-style fetch and the issuer PDF attachments during research.",
+        "last_hand_checked": "2026-12-26",
+        "expected_codes": [
+          "000",
+          "403"
         ]
       }
     ]

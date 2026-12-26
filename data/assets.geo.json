@@ -1191,6 +1191,210 @@
           "snippet": "Demir Yolu Tekeri Ürt. Tesisi (*) 200.000 12,05% 11,48%"
         }
       ]
+    },
+    {
+      "id": "cognor-stalowa-wola-steelworks",
+      "company_id": "cognor",
+      "name": "Cognor HSJ Stalowa Wola steelworks and rolling mill (Huta Stalowa Wola)",
+      "location": "ul. Eugeniusza Kwiatkowskiego 1, 37-450 Stalowa Wola, Poland",
+      "asset_type": "Electric-arc steelworks and bar/special-plate rolling mill",
+      "source": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+      "source_note": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział HSJ w Stalowej Woli, ul. Eugeniusza Kwiatkowskiego 1, 37-450 Stalowa Wola\" (HSJ branch in Stalowa Wola). The 2025 annual report PDF p.20 gives the Stalowa Wola melting shop 300,000 t billet capacity and p.21 gives the Stalowa Wola bars mill 178,000 t capacity (2025 production 145,575 t, 81.8% utilisation). No coordinates are given; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+          "page": 10,
+          "pdf_page": 10,
+          "snippet": "Oddział HSJ w Stalowej Woli, ul. Eugeniusza Kwiatkowskiego 1, 37-450 Stalowa Wola"
+        },
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+          "page": 20,
+          "pdf_page": 20,
+          "snippet": "STALOWA WOLA 300 000 188 178 62.7%"
+        },
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+          "page": 21,
+          "pdf_page": 21,
+          "snippet": "STALOWA WOLA– bars 178 000 145575 81.8%"
+        }
+      ]
+    },
+    {
+      "id": "cognor-gliwice-steelworks",
+      "company_id": "cognor",
+      "name": "Cognor Ferrostal Gliwice steelworks (Ferrostal Łabędy)",
+      "location": "ul. Anny Jagielonki 47, 44-109 Gliwice, Poland",
+      "asset_type": "Electric-arc steel melting shop (billets)",
+      "source": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+      "source_note": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Ferrostal Łabędy w Gliwicach, ul. Anny Jagielonki 47, 44-109 Gliwice\". The 2025 annual report PDF p.20 gives the Gliwice melting shop 530,000 t billet capacity and 2025 production of 348,036 t (65.7% utilisation). No coordinates are given; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+          "page": 10,
+          "pdf_page": 10,
+          "snippet": "Oddział Ferrostal Łabędy w Gliwicach, ul. Anny Jagielonki 47, 44-109 Gliwice"
+        },
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+          "page": 20,
+          "pdf_page": 20,
+          "snippet": "GLIWICE 530 000 348036 65.7%"
+        }
+      ]
+    },
+    {
+      "id": "cognor-krakow-rolling-mill",
+      "company_id": "cognor",
+      "name": "Cognor Ferrostal Kraków rebar rolling mill (PROFIL)",
+      "location": "ul. Ujastek 1, 31-752 Kraków, Poland",
+      "asset_type": "Rebar rolling mill",
+      "source": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+      "source_note": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Ferrostal Łabędy w Krakowie, ul. Ujastek 1, 31-752 Kraków\". The 2025 annual report PDF p.21 gives the Cracow rebar mill 400,000 t capacity and 2025 production of 297,236 t (74.3% utilisation). No coordinates are given; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+          "page": 10,
+          "pdf_page": 10,
+          "snippet": "Oddział Ferrostal Łabędy w Krakowie, ul. Ujastek 1, 31-752 Kraków"
+        },
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+          "page": 21,
+          "pdf_page": 21,
+          "snippet": "CRACOW–rebars 400 000 297 236 74.3%"
+        }
+      ]
+    },
+    {
+      "id": "cognor-siemianowice-rolling-mill",
+      "company_id": "cognor",
+      "name": "Cognor Ferrostal Siemianowice Śląskie light-sections mill",
+      "location": "ul. Pawła Stalmacha 8, 41-106 Siemianowice Śląskie, Poland",
+      "asset_type": "Light-sections rolling mill",
+      "source": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+      "source_note": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Ferrostal w Siemianowicach Śląskich, ul. Pawła Stalmacha 8, 41-106 Siemianowice Śląskie\". The 2025 annual report PDF p.21 gives the Siemianowice Śląskie light-sections mill 450,000 t capacity and 2025 production of 4,541 t (0.9% utilisation; the mill replaced the Zawiercie mill in Q2 2024). No coordinates are given; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+          "page": 10,
+          "pdf_page": 10,
+          "snippet": "Oddział Ferrostal w Siemianowicach Śląskich, ul. Pawła Stalmacha 8, 41-106 Siemianowice Śląskie"
+        },
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+          "page": 21,
+          "pdf_page": 21,
+          "snippet": "SIEMIANOWICE ŚLĄSKIE–light sections 450 000 4 541 0.9%"
+        }
+      ]
+    },
+    {
+      "id": "cognor-katowice-om-szopienice-nonferrous-plant",
+      "company_id": "cognor",
+      "name": "Cognor OM Szopienice non-ferrous metals plant (Katowice)",
+      "location": "ul. Ks. mjra K. Woźniaka 24, 40-389 Katowice, Poland",
+      "asset_type": "Non-ferrous metals plant (brass bars and aluminium alloys)",
+      "source": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+      "source_note": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział OM Szopienice w Katowicach, ul. Ks. mjra K. Woźniaka 24, 40-389 Katowice\". The 2025 annual report PDF p.18 describes the non-ferrous metals products division as production of brass bars and aluminium alloys from non-ferrous scrap metal. No coordinates are given; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+          "page": 10,
+          "pdf_page": 10,
+          "snippet": "Oddział OM Szopienice w Katowicach, ul. Ks. mjra K. Woźniaka 24, 40-389 Katowice"
+        },
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+          "page": 18,
+          "pdf_page": 18,
+          "snippet": "production of non-ferrous metals products division – including the production of brass bars and aluminium alloys from non-ferrous scrap metal"
+        }
+      ]
+    },
+    {
+      "id": "cognor-wroclaw-zlomrex-scrap-yard",
+      "company_id": "cognor",
+      "name": "Cognor Złomrex Wrocław scrap processing and trading yard",
+      "location": "ul. Piłsudskiego 49-57, 50-032 Wrocław, Poland",
+      "asset_type": "Scrap processing and trading yard",
+      "source": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+      "source_note": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Złomrex we Wrocławiu, ul. Piłsudskiego 49-57, 50-032 Wrocław\" and says Złomrex operates scrap collection points in 14 listed cities. The 2025 annual report PDF p.18 says scrap operations are conducted by the Złomrex business unit and that the Group owns a network of 15 scrap branches. No coordinates are given; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+          "page": 10,
+          "pdf_page": 10,
+          "snippet": "Oddział Złomrex we Wrocławiu, ul. Piłsudskiego 49-57, 50-032 Wrocław"
+        },
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+          "page": 18,
+          "pdf_page": 18,
+          "snippet": "Scrap operations are conducted by Złomrex business unit (branch)."
+        }
+      ]
+    },
+    {
+      "id": "cognor-jap-bystrice-graphite-plant",
+      "company_id": "cognor",
+      "name": "JAP Industries Bystřice graphite products and refractories plant",
+      "location": "Bystřice 1260, 739 95 Bystřice, Czech Republic",
+      "asset_type": "Graphite products, metallurgical briquettes and refractory plant",
+      "source": "https://www.jap.cz/kontakt",
+      "source_note": "Official JAP INDUSTRIES s.r.o. contact page read 2026-12-26 gives the Bystřice premises at Bystřice 1260, 739 95, Czech Republic and the GPS address 49°37'48.624\" N, 18°43'19.194\" E = 49.630173 N, 18.721998 E. The official company page says the Bystřice premises contain production of metallurgical briquettes, graphite carburizers, graphite products and refractory prefabricated products. Cognor 2025 consolidated financial statements PDF p.10 lists JAP Industries s.r.o. as a 100%-owned Czech subsidiary.",
+      "geocode_query": null,
+      "coord_source": "Official JAP INDUSTRIES s.r.o. contact page GPS coordinates (jap.cz/kontakt)",
+      "lat": 49.630173,
+      "lon": 18.721998,
+      "pdf_citations": [
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+          "page": 10,
+          "pdf_page": 10,
+          "snippet": "JAP INDUSTRIES s.r.o."
+        },
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+          "page": 10,
+          "pdf_page": 10,
+          "snippet": "Czechy 100% 2023-01-01"
+        }
+      ]
+    },
+    {
+      "id": "cognor-jap-trinec-graphite-plant",
+      "company_id": "cognor",
+      "name": "JAP Industries Třinec-Konská graphite electrode plant",
+      "location": "Konská 744, 739 61 Třinec-Konská, Czech Republic",
+      "asset_type": "Graphite electrode and graphite products plant",
+      "source": "https://www.jap.cz/kontakt",
+      "source_note": "Official JAP INDUSTRIES s.r.o. contact page read 2026-12-26 gives the Třinec-Konská premises at Třinec, Konská 744, 739 61, Czech Republic and the GPS address 49°42'17.826\" N, 18°38'2.505\" E = 49.704952 N, 18.634029 E. The official company page says the Třinec-Konská premises concentrate production of impregnated graphite electrodes, metallurgical briquettes and graphite pellets. Cognor 2025 consolidated financial statements PDF p.10 lists JAP Industries s.r.o. as a 100%-owned Czech subsidiary.",
+      "geocode_query": null,
+      "coord_source": "Official JAP INDUSTRIES s.r.o. contact page GPS coordinates (jap.cz/kontakt)",
+      "lat": 49.704952,
+      "lon": 18.634029,
+      "pdf_citations": [
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+          "page": 10,
+          "pdf_page": 10,
+          "snippet": "JAP INDUSTRIES s.r.o."
+        },
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+          "page": 10,
+          "pdf_page": 10,
+          "snippet": "Czechy 100% 2023-01-01"
+        }
+      ]
     }
   ]
 }

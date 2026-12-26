@@ -34,8 +34,12 @@ EXPECTED_ROWS = {
 EXPECTED_ASSETS = {
     "afrimat": ["afrimat-demaneng-mine", "afrimat-jenkins-mine", "afrimat-nkomati-anthracite-mine", "afrimat-glenover-project", "afrimat-integrated-cement-plant"],
     "kardemir": ["kardemir-karabuk-steelworks", "kardemir-karabuk-coke-plant", "kardemir-karabuk-rail-profile-mill", "kardemir-karabuk-railway-wheel-plant"],
-    "cognor": ["cognor-stalowa-wola-steelworks"],
+    "cognor": ["cognor-stalowa-wola-steelworks", "cognor-gliwice-steelworks", "cognor-krakow-rolling-mill", "cognor-siemianowice-rolling-mill", "cognor-katowice-om-szopienice-nonferrous-plant", "cognor-wroclaw-zlomrex-scrap-yard", "cognor-jap-bystrice-graphite-plant", "cognor-jap-trinec-graphite-plant"],
     "elhalcor": ["elvalhalcor-oinofyta-aluminium", "elvalhalcor-thisvi-copper"],
+}
+EXPECTED_GEOCODED = {
+    "cognor-jap-bystrice-graphite-plant",
+    "cognor-jap-trinec-graphite-plant",
 }
 EXPECTED_UNITS = {
     "afrimat": "ZAR m",
@@ -214,13 +218,36 @@ def main():
             if asset is None:
                 fail(f"data/assets.geo.json:assets[id={aid}]", "missing new asset")
                 continue
+            ch = cur_checks.get(aid) or {}
+            if aid in EXPECTED_GEOCODED:
+                lat, lon = asset.get("lat"), asset.get("lon")
+                if not isinstance(lat, (int, float)) or isinstance(lat, bool) or not isinstance(lon, (int, float)) or isinstance(lon, bool):
+                    fail(
+                        f"data/assets.geo.json:assets[id={aid}]",
+                        f"expected recorded coordinates for a source-verified asset, actual lat={lat!r} lon={lon!r}",
+                    )
+                if ch.get("status") != "checked":
+                    fail(
+                        f"data/physical_checks.json:assets[{aid}].status",
+                        f"expected 'checked' for a geocoded asset, actual {ch.get('status')!r}",
+                    )
+                if ch.get("lat") != lat or ch.get("lon") != lon:
+                    fail(
+                        f"data/physical_checks.json:assets[{aid}]",
+                        f"expected physical-check point ({lat!r}, {lon!r}), actual ({ch.get('lat')!r}, {ch.get('lon')!r})",
+                    )
+                if not ch.get("point_source") or not (ch.get("stac") or {}).get("latest_scene"):
+                    fail(
+                        f"data/physical_checks.json:assets[{aid}]",
+                        "expected point_source and a complete STAC availability result for a geocoded asset",
+                    )
+                continue
             for key in ("lat", "lon", "lng", "latitude", "longitude", "coordinates"):
                 if asset.get(key) not in (None, ""):
                     fail(
                         f"data/assets.geo.json:assets[id={aid}].{key}",
                         f"expected no coordinates for an unverified asset, actual {asset.get(key)!r}",
                     )
-            ch = cur_checks.get(aid) or {}
             if ch.get("status") != "not_geocoded":
                 fail(
                     f"data/physical_checks.json:assets[{aid}].status",

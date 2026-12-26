@@ -25,12 +25,12 @@ server and open `index.html`. There is no build step and no backend.
 
 - **What changed** (first screen): evidence rows filed since the last review (`2026-11-01`), ranked.
 - **Five decision views**: Enter, Hold, Add, Trim, Exit. Each shows the question from the spec and the cited rows that touch it.
-- **Evidence Ledger**: 70 cited rows across 30 asset-heavy international small caps (4 Japan, 3 Korea, 10 Europe, 2 India, 2 Taiwan, 2 Thailand, 1 Malaysia, 2 Philippines, 2 Brazil, 1 Peru, 1 South Africa). Each row has company, country, event, date, magnitude versus shares outstanding / free float / market cap, primary source link, confidence and the decision it touches. Ledger filters live in the URL hash (`#ledger?decision=...&country=...&text=...`), so reload keeps them and a filtered view can be deep-linked.
+- **Evidence Ledger**: 79 cited rows across 33 asset-heavy international small caps (4 Japan, 3 Korea, 12 Europe, 2 India, 2 Taiwan, 2 Thailand, 1 Malaysia, 2 Philippines, 2 Brazil, 1 Peru, 2 South Africa). Each row has company, country, event, date, magnitude versus shares outstanding / free float / market cap, primary source link, confidence and the decision it touches. Ledger filters live in the URL hash (`#ledger?decision=...&country=...&text=...`), so reload keeps them and a filtered view can be deep-linked.
 - **Thesis contracts**: one card per company with the thesis, kill criteria, and the rows that confirm, break or watch it. Market cap and free float show every stored note; computed values carry a visible `derived` label beside their inputs.
 - **Monday review pack**: dated `2026-12-28`, a weekly review sequence anyone can reuse.
 - **Daily exception list**: maximum five rows filed since the last review, ranked; in-browser triage buttons.
 - **Haptic sound**: navigation feels physical, like the continuous-UI reference that inspired the altitude control. Zoom detents rise in pitch as you go Overview, Read, Inspect; expanding, collapsing, dragging to re-sort, traversing a decision edge, triage, sorting and the provenance note each have a short synthesized tick or thock (WebAudio, no audio files, no network), mirrored by vibration on devices that support it. Sound starts only after your first click and the SOUND ON/OFF toggle in the altitude bar is remembered in your browser.
-- **Physical Reality**: 66 registered assets. 12 have a free Sentinel-2 L2A availability check (scenes in the last 90 days within about 650 m of a recorded point; the point is not the plant polygon for every asset). 54 are marked "asset registered, no free image check yet". **No change detection was run and no physical change is claimed.**
+- **Physical Reality**: 74 registered assets. 14 have a free Sentinel-2 L2A availability check (scenes in the last 90 days within about 650 m of a recorded point; the point is not the plant polygon for every asset). 60 are marked "asset registered, no free image check yet". **No change detection was run and no physical change is claimed.**
 
 ## Corrections record
 
@@ -157,7 +157,7 @@ Checks are run locally; there is no CI workflow in this repo yet. Contributions 
 
 ## Notes on the starter set
 
-- This is a starter set, not a 500-name universe. It is a hand-audited sample of 32 names and 66 assets.
+- This is a starter set, not a 500-name universe. It is a hand-audited sample of 33 names and 74 assets.
 - No prices, valuation, entry ladders or bear/base return scenarios are computed; the reader owns those assumptions.
 - Fields that a fuller product would carry but this tool does not have are labelled "not checked" or "not enough data".
 

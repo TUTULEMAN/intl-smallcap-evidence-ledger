@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-26T00:27:40Z",
+  "as_of": "2026-12-26T14:33:17Z",
   "physical_changes_claimed": 0,
   "constants": {
     "cloud_cover_threshold_pct": 30,
@@ -600,6 +600,86 @@
     "kardemir-karabuk-railway-wheel-plant": {
       "status": "not_geocoded",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    "cognor-stalowa-wola-steelworks": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the street address but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "cognor-gliwice-steelworks": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the street address but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "cognor-krakow-rolling-mill": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the street address but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "cognor-siemianowice-rolling-mill": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the street address but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "cognor-katowice-om-szopienice-nonferrous-plant": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the street address but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "cognor-wroclaw-zlomrex-scrap-yard": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the street address but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "cognor-jap-bystrice-graphite-plant": {
+      "status": "checked",
+      "lat": 49.630173,
+      "lon": 18.721998,
+      "point_source": "Official JAP INDUSTRIES s.r.o. contact page GPS coordinates (official site map)",
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-27",
+        "window_end": "2026-12-26",
+        "scenes_in_window": 75,
+        "scenes_under_30pct_cloud": 27,
+        "count_capped": false,
+        "pages_fetched": 1,
+        "latest_scene": {
+          "id": "S2B_34UCV_20261222_0_L2A",
+          "datetime": "2026-12-22T09:57:00.661000Z",
+          "cloud_cover": 99.425483,
+          "platform": "sentinel-2b"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2A_34UCV_20260930_1_L2A",
+          "datetime": "2026-09-30T09:57:12.378000Z",
+          "cloud_cover": 0.085945,
+          "platform": "sentinel-2a"
+        }
+      }
+    },
+    "cognor-jap-trinec-graphite-plant": {
+      "status": "checked",
+      "lat": 49.704952,
+      "lon": 18.634029,
+      "point_source": "Official JAP INDUSTRIES s.r.o. contact page GPS coordinates (official site map)",
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-27",
+        "window_end": "2026-12-26",
+        "scenes_in_window": 50,
+        "scenes_under_30pct_cloud": 19,
+        "count_capped": false,
+        "pages_fetched": 1,
+        "latest_scene": {
+          "id": "S2B_33UYR_20261222_0_L2A",
+          "datetime": "2026-12-22T09:56:48.310000Z",
+          "cloud_cover": 99.926978,
+          "platform": "sentinel-2b"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2C_33UYR_20260928_0_L2A",
+          "datetime": "2026-09-28T09:56:47.731000Z",
+          "cloud_cover": 0.772894,
+          "platform": "sentinel-2c"
+        }
+      }
     }
   }
 }
