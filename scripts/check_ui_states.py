@@ -110,17 +110,18 @@ def static_narrow_check():
         app_src = ""
         findings.append(f'app.js expected="readable source for exception header check" actual="{e}"')
     if app_src:
-        start = app_src.find("function viewExceptions()")
-        end = app_src.find("function assetCard", start if start >= 0 else 0)
-        seg = app_src[start:end] if start >= 0 and end > start else ""
-        if 'class="score"' not in seg or "signalBars(r._score)" not in seg:
-            findings.append('app.js viewExceptions header expected="score and signalBars in the rank-head" actual="missing"')
+        for fn_name, next_name in (("rankCard", "viewChanged"), ("viewExceptions", "assetCard")):
+            start = app_src.find(f"function {fn_name}(")
+            end = app_src.find(f"function {next_name}", start if start >= 0 else 0)
+            seg = app_src[start:end] if start >= 0 and end > start else ""
+            if 'class="score"' not in seg or not re.search(r"signalBars\([^)]*_score\)", seg):
+                findings.append(f'app.js {fn_name} header expected="score and signalBars in the rank-head" actual="missing"')
     if findings:
         for f in findings:
             print(f"check_ui_states.py: FAIL [narrow layout] {f}")
         print(f"check_ui_states.py: FAIL [narrow layout] ({len(findings)} problem(s))")
         return 1
-    print("check_ui_states.py: PASS --static [narrow layout] (narrow media wraps .rank-head with effective flex-wrap wrap, white-space normal, overflow visible, no flex-flow or flex-direction override and max-height none; min-width 0 and wrapping pack-head; Daily exceptions header includes score and signal bars)")
+    print("check_ui_states.py: PASS --static [narrow layout] (narrow media wraps .rank-head with effective flex-wrap wrap, white-space normal, overflow visible, no flex-flow or flex-direction override and max-height none; min-width 0 and wrapping pack-head; shared rankCard and Daily exceptions headers include score and signal bars)")
     return 0
 
 
