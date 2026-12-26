@@ -1424,7 +1424,7 @@
         "unit": "ZAR m",
         "as_of": "2026-12-24",
         "source": "https://www.sharenet.co.za/jse/PPC",
-        "note": "Sharenet JSE quote page for PPC (15-minute delayed, market closing 24 Dec 2026 19:15): last price R8.22 (+0.05, +0.61%), previous close R8.17; the share-history table shows 24/12/26 closing price R8.22. Market cap ZAR 12,771.95m = 1,553,764,624 shares x R8.22 = R12,771,945,209.28 (12,771.95m); the price date is 2 days before 2026-12-26. Shares from the audited annual financial statements 2026 shareholder analysis at 31 March 2026 (issued share capital 1,553,764,624).",
+        "note": "Sharenet JSE third-party quote page for PPC (15-minute delayed, market closing 24 Dec 2026 19:15): last price R8.22 (+0.05, +0.61%), previous close R8.17; the share-history table shows 24/12/26 closing price R8.22. Market cap ZAR 12,771.95m = 1,553,764,624 shares x R8.22 = R12,771,945,209.28 (12,771.95m); the price date is 2 days before 2026-12-26. Shares from the audited annual financial statements 2026 shareholder analysis at 31 March 2026 (issued share capital 1,553,764,624).",
         "value_check": {
           "price_local": 8.22,
           "price_as_of": "2026-12-24",

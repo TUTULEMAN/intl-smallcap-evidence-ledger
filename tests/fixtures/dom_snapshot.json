@@ -16949,7 +16949,7 @@
         "2026",
         "1,553,764,624"
       ],
-      "text": "Sharenet JSE quote page for PPC (15-minute delayed, market closing 24 Dec 2026 19:15): last price R8.22 (+0.05, +0.61%), previous close R8.17; the share-history table shows 24/12/26 closing price R8.22. Market cap ZAR 12,771.95m = 1,553,764,624 shares x R8.22 = R12,771,945,209.28 (12,771.95m); the price date is 2 days before 2026-12-26. Shares from the audited annual financial statements 2026 shareholder analysis at 31 March 2026 (issued share capital 1,553,764,624)."
+      "text": "Sharenet JSE third-party quote page for PPC (15-minute delayed, market closing 24 Dec 2026 19:15): last price R8.22 (+0.05, +0.61%), previous close R8.17; the share-history table shows 24/12/26 closing price R8.22. Market cap ZAR 12,771.95m = 1,553,764,624 shares x R8.22 = R12,771,945,209.28 (12,771.95m); the price date is 2 days before 2026-12-26. Shares from the audited annual financial statements 2026 shareholder analysis at 31 March 2026 (issued share capital 1,553,764,624)."
     },
     {
       "view": "contracts",
@@ -28182,7 +28182,7 @@
     },
     {
       "name": "PPC Ltd",
-      "marketCap": "Market cap: 12,771.95 ZAR m at 2026-12-24 (Sharenet JSE quote page for PPC (15-minute delayed, market closing 24 Dec 2026 19:15): last price R8.22 (+0.05, +0.61%), previous close R8.17; the share-history table shows 24/12/26 closing price R8.22. Market cap ZAR 12,771.95m = 1,553,764,624 shares x R8.22 = R12,771,945,209.28 (12,771.95m); the price date is 2 days before 2026-12-26. Shares from the audited annual financial statements 2026 shareholder analysis at 31 March 2026 (issued share capital 1,553,764,624).)",
+      "marketCap": "Market cap: 12,771.95 ZAR m at 2026-12-24 (Sharenet JSE third-party quote page for PPC (15-minute delayed, market closing 24 Dec 2026 19:15): last price R8.22 (+0.05, +0.61%), previous close R8.17; the share-history table shows 24/12/26 closing price R8.22. Market cap ZAR 12,771.95m = 1,553,764,624 shares x R8.22 = R12,771,945,209.28 (12,771.95m); the price date is 2 days before 2026-12-26. Shares from the audited annual financial statements 2026 shareholder analysis at 31 March 2026 (issued share capital 1,553,764,624).)",
       "freeFloat": "Free float: 78.61% (PPC audited annual financial statements 2026 PDF p.115 shareholder analysis at 31 March 2026: issued share capital 1,553,764,624; public shareholders 1,221,416,032 = 78.61%; non-public shareholders 332,348,592 = 21.39% (directors and prescribed officers 246,300,866 = 15.85%, own holdings 64,638,471 = 4.16%, treasury shares 19,644,837 = 1.26%, empowerment holdings 1,764,418 = 0.11%). Check: 1,221,416,032 + 332,348,592 = 1,553,764,624; 78.61% + 21.39% = 100.00% within 0.01pp.)",
       "physicalAssets": "Physical assets: PPC Slurry cement plant: asset registered, no free image check yet; PPC Dwaalboom cement plant: asset registered, no free image check yet; PPC De Hoek cement plant: asset registered, no free image check yet; PPC Riebeeck cement plant site: asset registered, no free image check yet",
       "derivedLabels": []
