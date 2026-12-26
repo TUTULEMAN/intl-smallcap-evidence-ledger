@@ -10,6 +10,15 @@
     { key: "Exit", q: "Did thesis evidence break, guidance credibility collapse, an auditor or governance red flag appear, a controlling holder expropriate minorities, the balance sheet weaken, or a tender or squeeze-out force a decision?" }
   ];
 
+  /* RENDERED_TEXT_FIELDS_BEGIN */
+  const RENDERED_TEXT_FIELDS = {
+    "data/companies.json": ["name", "ticker", "exchange", "country", "sector", "lifecycle", "thesis", "kill_criteria", "market_cap.value", "market_cap.unit", "market_cap.as_of", "market_cap.note", "free_float.value", "free_float.note"],
+    "data/assets.geo.json": ["name", "asset_type", "location", "source_note"],
+    "data/evidence.json": ["date", "date_as_of", "category", "event_type", "source_type", "title_original", "summary_en", "magnitude_text", "confidence", "confidence_note", "thesis_effect", "decisions", "extra_sources.label", "source_url"],
+    "data/physical_checks.json": ["method", "note", "point_source", "geocoded.matched"]
+  };
+  /* RENDERED_TEXT_FIELDS_END */
+
   const STATE = {
     view: "changed",
     ledger: { decision: "All", country: "All", text: "", sort: "date", dir: -1 },

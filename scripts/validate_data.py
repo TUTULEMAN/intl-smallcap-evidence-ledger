@@ -128,6 +128,45 @@ def load(name):
     return json.loads((ROOT / "data" / name).read_text(encoding="utf-8"))
 
 
+def rendered_text_fields():
+    """Read the one rendered string field list declared in app.js render code."""
+    src = (ROOT / "app.js").read_text(encoding="utf-8")
+    m = re.search(
+        r"/\* RENDERED_TEXT_FIELDS_BEGIN \*/\s*const RENDERED_TEXT_FIELDS\s*=\s*(\{[\s\S]*?\});\s*/\* RENDERED_TEXT_FIELDS_END \*/",
+        src,
+    )
+    if not m:
+        raise ValueError("app.js RENDERED_TEXT_FIELDS block not found")
+    data = json.loads(m.group(1))
+    for key in ("data/companies.json", "data/assets.geo.json"):
+        if not isinstance(data.get(key), list) or not data[key]:
+            raise ValueError(f"app.js RENDERED_TEXT_FIELDS missing {key}")
+    return data
+
+
+def field_strings(obj, path):
+    """Yield string values for a dotted field path, including lists of strings or objects."""
+    parts = str(path).split(".")
+
+    def rec(cur, idx):
+        if idx == len(parts):
+            if isinstance(cur, str):
+                yield cur
+            elif isinstance(cur, list):
+                for item in cur:
+                    if isinstance(item, str):
+                        yield item
+            return
+        part = parts[idx]
+        if isinstance(cur, dict):
+            yield from rec(cur.get(part), idx + 1)
+        elif isinstance(cur, list):
+            for item in cur:
+                yield from rec(item, idx)
+
+    yield from rec(obj, 0)
+
+
 def plant_state_claims(text, prose=False):
     """Return plant-state words in text.
 
@@ -150,6 +189,11 @@ def main():
     rows = ev["rows"]
     assets = load("assets.geo.json")["assets"]
     checks = load("physical_checks.json")
+    try:
+        render_fields = rendered_text_fields()
+    except Exception as e:  # noqa: BLE001
+        err(f"app.js rendered field list: {e}")
+        render_fields = {"data/companies.json": [], "data/assets.geo.json": []}
 
     html = (ROOT / "index.html").read_text(encoding="utf-8")
     for label in ["OPEN SOURCE · NOT INVESTMENT ADVICE", "MIT LICENSED"]:
@@ -244,8 +288,9 @@ def main():
             err(f"duplicate asset id {a['id']}")
         aids.add(a["id"])
         ach = (checks.get("assets") or {}).get(a["id"]) or {}
-        for field in ("name", "location", "asset_type", "source_note"):
-            check_plant_state(f"asset {a['id']} {field}", a.get(field), [a["id"]])
+        for field in render_fields["data/assets.geo.json"]:
+            for val in field_strings(a, field):
+                check_plant_state(f"asset {a['id']} {field}", val, [a["id"]])
     for c in comp:
         for aid in c["assets"]:
             if aid not in aids:
@@ -254,11 +299,11 @@ def main():
     if "physical_changes_claimed" not in checks:
         err("physical_checks.json missing physical_changes_claimed (scope statement must be data-backed)")
     for c in comp:
-        check_plant_state(f"company {c['id']} thesis", c.get("thesis"), [], prose=True, company_id=c["id"])
-        for ki, k in enumerate(c.get("kill_criteria") or []):
-            check_plant_state(f"company {c['id']} kill_criteria[{ki}]", k, [], prose=True, company_id=c["id"])
-        for field in ("name", "sector", "lifecycle"):
-            check_plant_state(f"company {c['id']} {field}", c.get(field), [], prose=True, company_id=c["id"])
+        for field in render_fields["data/companies.json"]:
+            vals = list(field_strings(c, field))
+            for vi, val in enumerate(vals):
+                suffix = f"[{vi}]" if field == "kill_criteria" else ""
+                check_plant_state(f"company {c['id']} {field}{suffix}", val, [], prose=True, company_id=c["id"])
     for aid in aids:
         ch = checks.get("assets", {}).get(aid)
         if ch is None:
