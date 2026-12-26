@@ -88,7 +88,7 @@ def build_facts():
     checks = load("physical_checks.json")
 
     countries = sorted({c["country"] for c in comp})
-    region_order = [r for r in ("Japan", "Korea", "Europe", "India", "Taiwan", "Thailand", "Malaysia", "Philippines", "Brazil", "Peru", "South Africa", "Middle East", "Africa") if any(c["region"] == r for c in comp)]
+    region_order = [r for r in ("Japan", "Korea", "Europe", "India", "South Asia", "Taiwan", "Thailand", "Malaysia", "Philippines", "Brazil", "Peru", "South Africa", "Middle East", "Africa") if any(c["region"] == r for c in comp)]
     region_count = {r: sum(1 for c in comp if c["region"] == r) for r in region_order}
     new = [r for r in rows if r["date"] > ev["last_review_date"]]
     new_cos = {r["company_id"] for r in new}
@@ -123,8 +123,8 @@ def build_facts():
         data_fails.append("data/physical_checks.json: expected physical_changes_claimed field, actual missing")
     if not (len(mc_unverified) == 2 and all(n in " ".join(mc_unverified) for n in ("Ponsse", "Danieli"))):
         data_fails.append(f"data/companies.json: expected market cap not verified for Ponsse and Danieli (2 names), actual {mc_unverified}")
-    if new_countries != ["Egypt", "Germany", "Greece", "India", "Italy", "Japan", "Nigeria", "Peru", "Poland", "Saudi Arabia", "South Africa", "Spain", "Switzerland", "Turkey", "United Kingdom"]:
-        data_fails.append(f"data/evidence.json: expected new rows in Egypt, Germany, Greece, India, Italy, Japan, Nigeria, Peru, Poland, Saudi Arabia, South Africa, Spain, Switzerland, Turkey and United Kingdom, actual {new_countries}")
+    if new_countries != ["Egypt", "Germany", "Greece", "India", "Italy", "Japan", "Nigeria", "Peru", "Poland", "Romania", "Saudi Arabia", "South Africa", "Spain", "Switzerland", "Turkey", "United Kingdom"]:
+        data_fails.append(f"data/evidence.json: expected new rows in Egypt, Germany, Greece, India, Italy, Japan, Nigeria, Peru, Poland, Romania, Saudi Arabia, South Africa, Spain, Switzerland, Turkey and United Kingdom, actual {new_countries}")
     if onahama is None or onahama.get("lat") is None:
         data_fails.append("data/assets.geo.json: expected toho-onahama coordinates, actual missing")
     if on_scenes is None:

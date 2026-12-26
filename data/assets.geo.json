@@ -1931,6 +1931,66 @@
           "snippet": "CEMBRE Ltd. – Factory in Curdworth Birmingham (UK)"
         }
       ]
+    },
+    {
+      "id": "conpet-ticleni-ploiesti-pipeline",
+      "company_id": "conpet",
+      "name": "Țicleni–Ploiești crude oil pipelines (Line I and Line II)",
+      "location": "Țicleni, Gorj County to Ploiești, Prahova County, Romania",
+      "asset_type": "Crude oil pipelines",
+      "source": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+      "source_note": "Conpet Annual report 2025 (PDF p.42) describes the Ticleni–Ploiesti component as two main pipelines of about 250 km, Line I and Line II, carrying crude oil and condensate to the Ploiești refineries. No coordinates are published in the report; the pipelines are recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+          "page": 42,
+          "pdf_page": 42,
+          "snippet": "the Ticleni–Ploiesti component includes two main pipelines with a length of approximately 250 km, line I and line II."
+        }
+      ]
+    },
+    {
+      "id": "conpet-cartojani-ploiesti-pipeline",
+      "company_id": "conpet",
+      "name": "Cartojani–Ploiești crude oil pipelines",
+      "location": "Cartojani, Giurgiu County to Ploiești, Prahova County, Romania",
+      "asset_type": "Crude oil pipelines",
+      "source": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+      "source_note": "Conpet Annual report 2025 (PDF p.45) lists 2025 safety works on the Ø 12\" and Ø 14\" Cartojani - Ploiești pipelines at the Cricovul Dulce overcrossing and replacement of a 250 m section of the Ø 12\" Cartojani - Ploiești pipeline. No coordinates are published in the report; the pipelines are recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+          "page": 45,
+          "pdf_page": 45,
+          "snippet": "Safety works for the Ø 12\" and Ø 14\" Cartojani - Ploiești pipelines at the Cricovul Dulce overcrossing;"
+        },
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+          "page": 45,
+          "pdf_page": 45,
+          "snippet": "Replacement of Ø 12\" Cartojani - Ploiești pipeline, 250 m, Gate 3 Lukoil;"
+        }
+      ]
+    },
+    {
+      "id": "conpet-constanta-sud-station",
+      "company_id": "conpet",
+      "name": "Constanța Sud automated pumping station",
+      "location": "Constanța, Romania",
+      "asset_type": "Crude oil pipeline pumping station",
+      "source": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+      "source_note": "Conpet Annual report 2025 (PDF p.45) lists 2025 completion of modernization of the pumping system at the Constanța - Sud automated station. No coordinates are published in the report; the station is recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+          "page": 45,
+          "pdf_page": 45,
+          "snippet": "Modernization of the pumping system at the Constanța - Sud automated station;"
+        }
+      ]
     }
   ]
 }

@@ -2382,6 +2382,97 @@
           "snippet": "the number of own shares held by Cembre S.p.A. was 185,041, corresponding to 1.09% of its capital stock"
         }
       ]
+    },
+    {
+      "id": "conpet",
+      "name": "Conpet S.A.",
+      "local_name": "Conpet S.A.",
+      "ticker": "COTE",
+      "exchange": "Bucharest Stock Exchange (BVB)",
+      "country": "Romania",
+      "region": "Europe",
+      "sector": "Crude oil pipeline transport",
+      "lifecycle": "Mature / regulated utility",
+      "market_cap": {
+        "value": "668.36",
+        "unit": "RON m",
+        "as_of": "2026-12-23",
+        "source": "https://www.bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=COTE",
+        "note": "BVB official instrument page for COTE (ISIN ROCOTEACNOR7) read on 26 December 2026 shows segment Principal, category Premium, state Tranzactionabila; last price RON 77.2000 dated 23.12.2026 16:43:35 and 'Capitalizare' RON 668.361.161,60. BVB's 'Numar total actiuni' is 8.657.528 and nominal value is RON 3.3000. 8,657,528 x RON 77.20 = RON 668,361,161.60 = RON 668.36 million, equal to BVB's published capitalisation. The BVB page read on 26 December 2026 shows no later price than 23 December 2026 16:43:35.",
+        "value_check": {
+          "price_local": 77.2,
+          "price_as_of": "2026-12-23",
+          "share_count": 8657528,
+          "rounding_m": 0.01
+        }
+      },
+      "share_count": {
+        "value": 8657528,
+        "unit": "shares",
+        "as_of": "2025-12-31",
+        "source": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+        "note": "Conpet Annual report 2025 (PDF p.9): share capital RON 28,569,842.40 divided into 8,657,528 nominative shares of RON 3.30 each; the Company did not transact in own shares and holds no own shares. Shareholding at 31 December 2025 (PDF p.9, p.111 and p.405): Romanian State via the Ministry of Energy 5,083,372 shares = 58.7162%; other shareholders 3,574,156 shares = 41.2838%. No treasury shares."
+      },
+      "controlling_holder": {
+        "name": "Romanian State via the Ministry of Energy 58.72%",
+        "stake_pct": "58.72%",
+        "as_of": "2025-12-31",
+        "source": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+        "note": "Annual report 2025 (PDF p.9 and p.111): Romanian State by the Ministry of Energy 5,083,372 shares = 58.7162% at 31 December 2025; p.405 shows the same 5,083,372 shares and 3,574,156 other shares. The State stake is the whole non-public block: 58.72% of 8,657,528 shares."
+      },
+      "free_float": {
+        "value": "41.28%",
+        "as_of": "2025-12-31",
+        "source": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+        "note": "Derived from Conpet Annual report 2025 (PDF p.9 and p.111): total 8,657,528 shares minus Romanian State via the Ministry of Energy 5,083,372 shares = 3,574,156 shares = 41.2838%, rounded 41.28%. Non-public block = 5,083,372 / 8,657,528 = 58.7162%, rounded 58.72%. Check 3,574,156 + 5,083,372 = 8,657,528; 41.28% + 58.72% = 100.00%. The Company holds no own shares (PDF p.9)."
+      },
+      "ownership_check": {
+        "free_float_shares": 3574156,
+        "non_public_shares": 5083372,
+        "total_shares": 8657528,
+        "non_public_pct": 58.72,
+        "controlling_holder_shares": 5083372,
+        "controlling_holder_pct": 58.72,
+        "rounding_pp": 0.01
+      },
+      "listing_check": {
+        "status": "Listed and trading on Bucharest Stock Exchange (COTE), Main Market / Premium category; no suspension, delisting notice or active takeover offer found",
+        "as_of": "2026-12-26",
+        "source": "https://www.bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=COTE",
+        "note": "BVB official COTE page read on 26 December 2026 shows ISIN ROCOTEACNOR7, Segment Principal, Categorie Premium, Stare Tranzactionabila, last price RON 77.2000 dated 23.12.2026 16:43:35. Conpet Annual report 2025 (PDF p.8) gives the regulated market as Bucharest Stock Exchange, Premium category; p.4 says listed on BVB in the PREMIUM category. No suspension, delisting or takeover notice was shown on the BVB page read on 26 December 2026."
+      },
+      "thesis": "Conpet operates Romania's National Crude Oil Transport System, a regulated pipeline network of about 3,800 km (3,200 km available, about 2,200 km operational) serving refineries. FY2025 turnover was RON 545.5 million (+2.2%), EBITDA RON 139.9 million (+8.7%) and net profit RON 53.8 million (+9.1%), EPS RON 6.21; 9M 2026 turnover fell 13.9% to RON 363.45 million and net profit fell 31.0% to RON 33.084 million after the Petrotel-Lukoil refinery shutdown cut import volumes by 35.3%. The Romanian State via the Ministry of Energy controls 58.72%, free float is 41.28% and there are no treasury shares; the case depends on throughput recovery, regulated tariffs and state stewardship.",
+      "kill_criteria": [
+        "FY2026 net profit falls below the FY2025 RON 53.8 million or the 9M 2026 decline worsens; Petrotel-Lukoil import volumes do not recover and 9M 2026 net profit RON 33.084 million becomes the full-year run rate.",
+        "Regulated transport tariffs or throughput set by ANRMPSG, or further refinery shutdowns, cut turnover and EBITDA; kill if FY2026 turnover falls more than 15% or EBITDA falls below the 9M 2026 annualised RON 134.3 million.",
+        "State control at 58.72% leads to dividend, capex or related-party decisions against minorities, or the 41.28% free float and legal disputes impair capital allocation."
+      ],
+      "assets": [
+        "conpet-ticleni-ploiesti-pipeline",
+        "conpet-cartojani-ploiesti-pipeline",
+        "conpet-constanta-sud-station"
+      ],
+      "not_verified": "BVB's official COTE page read on 26 December 2026 shows the latest price date 23 December 2026 and does not publish a free-float percentage; free float is the residual from the annual report shareholding (41.28%). No separate suspension or takeover certificate was downloaded beyond the BVB page read on 26 December 2026. No coordinates are published for the pipelines or pumping station, so all three assets are not geocoded.",
+      "pdf_citations": [
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+          "page": 9,
+          "pdf_page": 9,
+          "snippet": "The share capital of CONPET on December 31st, 2025 is of 28,569,842.40 RON and is divided into 8,657,528 nominative shares, each share with a nominal value of 3.3 RON/share."
+        },
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+          "page": 9,
+          "pdf_page": 9,
+          "snippet": "CONPET did not perform transactions having as scope its own shares and, consequently, the company does not hold own shares."
+        },
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+          "page": 111,
+          "pdf_page": 111,
+          "snippet": "Number of shares: 5,083,372 Value of contribution to the share capital (RON): 16,775,127.6 Profit and loss sharing ratio (%): 58.7162 %"
+        }
+      ]
     }
   ]
 }

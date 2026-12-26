@@ -181,6 +181,28 @@
     {
       "view": "changed",
       "file": "data/companies.json",
+      "field": "companies[40].ticker",
+      "tokens": [],
+      "text": "COTE"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[100].event_type",
+      "tokens": [
+        "77.20",
+        "23",
+        "2026",
+        "668,361,161.60",
+        "8,657,528",
+        "58.72%",
+        "41.28%"
+      ],
+      "text": "Listing status, price, share count and ownership: COTE on BVB Premium at RON 77.20 on 23 December 2026; BVB market cap RON 668,361,161.60; 8,657,528 shares; State 58.72%, free float 41.28%"
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
       "field": "companies[39].ticker",
       "tokens": [],
       "text": "CMB"
@@ -420,6 +442,29 @@
         "0.4314"
       ],
       "text": "9M 2026 results: sales EUR 3,322,727k (+21.2%), EBITDA EUR 290,823k, a-EBITDA EUR 209,121k, profit before tax EUR 211,299k, profit attributable EUR 168,276k, EPS EUR 0.4314"
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
+      "field": "companies[40].ticker",
+      "tokens": [],
+      "text": "COTE"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[102].event_type",
+      "tokens": [
+        "9",
+        "2026",
+        "363.45",
+        "-13.9%",
+        "100.692",
+        "-11.7%",
+        "33.084",
+        "-31.0%"
+      ],
+      "text": "9M 2026 results: turnover RON 363.45m -13.9%, EBITDA RON 100.692m -11.7%, net profit RON 33.084m -31.0%, hit by Petrotel-Lukoil refinery shutdown"
     },
     {
       "view": "changed",
@@ -1245,6 +1290,28 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[40].ticker",
+      "tokens": [],
+      "text": "COTE"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[100].event_type",
+      "tokens": [
+        "77.20",
+        "23",
+        "2026",
+        "668,361,161.60",
+        "8,657,528",
+        "58.72%",
+        "41.28%"
+      ],
+      "text": "Listing status, price, share count and ownership: COTE on BVB Premium at RON 77.20 on 23 December 2026; BVB market cap RON 668,361,161.60; 8,657,528 shares; State 58.72%, free float 41.28%"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[39].ticker",
       "tokens": [],
       "text": "CMB"
@@ -1484,6 +1551,29 @@
         "0.4314"
       ],
       "text": "9M 2026 results: sales EUR 3,322,727k (+21.2%), EBITDA EUR 290,823k, a-EBITDA EUR 209,121k, profit before tax EUR 211,299k, profit attributable EUR 168,276k, EPS EUR 0.4314"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[40].ticker",
+      "tokens": [],
+      "text": "COTE"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[102].event_type",
+      "tokens": [
+        "9",
+        "2026",
+        "363.45",
+        "-13.9%",
+        "100.692",
+        "-11.7%",
+        "33.084",
+        "-31.0%"
+      ],
+      "text": "9M 2026 results: turnover RON 363.45m -13.9%, EBITDA RON 100.692m -11.7%, net profit RON 33.084m -31.0%, hit by Petrotel-Lukoil refinery shutdown"
     },
     {
       "view": "dec-Hold",
@@ -2307,6 +2397,32 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[40].ticker",
+      "tokens": [],
+      "text": "COTE"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[101].event_type",
+      "tokens": [
+        "2025",
+        "545.5",
+        "+2.2%",
+        "617.7",
+        "+1.9%",
+        "139.9",
+        "+8.7%",
+        "53.8",
+        "+9.1%",
+        "6.21",
+        "65.764"
+      ],
+      "text": "FY2025 results: turnover RON 545.5m +2.2%, operating revenue RON 617.7m +1.9%, EBITDA RON 139.9m +8.7%, net profit RON 53.8m +9.1%, EPS RON 6.21, capex RON 65.764m"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[17].ticker",
       "tokens": [],
       "text": "FORT"
@@ -2782,6 +2898,13 @@
       "field": "companies[36].ticker",
       "tokens": [],
       "text": "BETAGLAS"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[40].ticker",
+      "tokens": [],
+      "text": "COTE"
     },
     {
       "view": "dec-Hold",
@@ -4217,6 +4340,152 @@
         "26"
       ],
       "text": "https://doclib.ngxgroup.com/DownloadsContent/SHARES%20OUTSTANDING%20FOR%2024-12-2026.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[100].date",
+      "tokens": [
+        "2026-12-23"
+      ],
+      "text": "2026-12-23NEW"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[40].ticker",
+      "tokens": [],
+      "text": "COTE"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[40].exchange",
+      "tokens": [],
+      "text": "Bucharest Stock Exchange (BVB)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[100].event_type",
+      "tokens": [
+        "77.20",
+        "23",
+        "2026",
+        "668,361,161.60",
+        "8,657,528",
+        "58.72%",
+        "41.28%"
+      ],
+      "text": "Listing status, price, share count and ownership: COTE on BVB Premium at RON 77.20 on 23 December 2026; BVB market cap RON 668,361,161.60; 8,657,528 shares; State 58.72%, free float 41.28%"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[100].title_original",
+      "tokens": [
+        "26",
+        "2026",
+        "2025"
+      ],
+      "text": "BVB official COTE instrument page (read 26 December 2026); CONPET S.A. Annual Report 2025"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[100].summary_en",
+      "tokens": [
+        "7",
+        "26",
+        "2026",
+        "77.20",
+        "23",
+        "2026",
+        "668,361,161.60",
+        "8,657,528",
+        "3.30",
+        "8,657,528",
+        "77.20",
+        "668,361,161.60",
+        "668.36",
+        "5,083,372",
+        "58.7162%",
+        "3,574,156",
+        "41.2838%",
+        "58.72%",
+        "41.28%",
+        "41.28%",
+        "58.72%",
+        "100.00%"
+      ],
+      "text": "Listing check first: Conpet S.A. (BVB: COTE; ISIN ROCOTEACNOR7) is listed on the Bucharest Stock Exchange Main Market, Premium category, state Tranzactionabila. The BVB official page read on 26 December 2026 shows last price RON 77.20 dated 23 December 2026 and 'Capitalizare' RON 668,361,161.60 with 8,657,528 total shares and nominal value RON 3.30. 8,657,528 x RON 77.20 = RON 668,361,161.60 = RON 668.36 million, equal to BVB's published capitalisation. The Romanian State via the Ministry of Energy holds 5,083,372 shares = 58.7162%; other shareholders hold 3,574,156 shares = 41.2838%. Non-public block = 58.72%, free float = 41.28%; no treasury shares. Check: 41.28% + 58.72% = 100.00%."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[100].magnitude_text",
+      "tokens": [
+        "77.20",
+        "23",
+        "2026",
+        "668,361,161.60",
+        "8,657,528",
+        "77.20",
+        "58.72%",
+        "5,083,372",
+        "41.28%",
+        "3,574,156"
+      ],
+      "text": "BVB last price RON 77.20 on 23 December 2026; BVB market cap RON 668,361,161.60 = 8,657,528 x RON 77.20; State block 58.72% = 5,083,372 shares; free float 41.28% = 3,574,156 shares."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[100].confidence_note",
+      "tokens": [
+        "26",
+        "2026",
+        "77.2000",
+        "23.12",
+        "2026",
+        "16",
+        "43",
+        "35",
+        "668.361",
+        "161,60",
+        "2025",
+        "9",
+        "9",
+        "111",
+        "111",
+        "405"
+      ],
+      "text": "BVB official COTE page read on 26 December 2026 for Segment Principal, Categorie Premium, Stare Tranzactionabila, last price RON 77.2000 dated 23.12.2026 16:43:35 and Capitalizare 668.361.161,60. Conpet Annual report 2025 read: share capital and no own shares (PDF p.9); shareholding structure (PDF p.9 and p.111); State and other shareholder share counts (PDF p.111 and p.405)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[100].source_type",
+      "tokens": [
+        "2025"
+      ],
+      "text": "BVB official instrument page (HTML) with Conpet Annual report 2025 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[100].extra_sources[0].label",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Conpet Annual report 2025 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[100].source_url",
+      "tokens": [],
+      "text": "https://www.bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=COTE"
     },
     {
       "view": "ledger",
@@ -6508,6 +6777,146 @@
         "1"
       ],
       "text": "https://money2.wpcdn.pl/gielda/gpw/espi/65/7350640030908993_1.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[102].date",
+      "tokens": [
+        "2026-11-12"
+      ],
+      "text": "2026-11-12NEW"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[40].ticker",
+      "tokens": [],
+      "text": "COTE"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[40].exchange",
+      "tokens": [],
+      "text": "Bucharest Stock Exchange (BVB)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[102].event_type",
+      "tokens": [
+        "9",
+        "2026",
+        "363.45",
+        "-13.9%",
+        "100.692",
+        "-11.7%",
+        "33.084",
+        "-31.0%"
+      ],
+      "text": "9M 2026 results: turnover RON 363.45m -13.9%, EBITDA RON 100.692m -11.7%, net profit RON 33.084m -31.0%, hit by Petrotel-Lukoil refinery shutdown"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[102].title_original",
+      "tokens": [
+        "2026",
+        "40380",
+        "12.11",
+        "2026"
+      ],
+      "text": "CONPET S.A. Results for the period January - September 2026 (report no. 40380/12.11.2026)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[102].summary_en",
+      "tokens": [
+        "9",
+        "2026",
+        "363.45",
+        "-13.9%",
+        "422.066",
+        "423.61",
+        "-11.0%",
+        "100.692",
+        "-11.7%",
+        "33.716",
+        "-33.6%",
+        "33.084",
+        "-31.0%",
+        "47.947",
+        "35.3%",
+        "1,786",
+        "15.606",
+        "112.0%"
+      ],
+      "text": "CONPET S.A. reported 9M 2026 turnover RON 363.45 million (-13.9% vs RON 422.066 million), operating revenue RON 423.61 million (-11.0%), EBITDA RON 100.692 million (-11.7%), operating profit RON 33.716 million (-33.6%) and net profit RON 33.084 million (-31.0% vs RON 47.947 million), with the financial statements unaudited. Transported volumes fell 35.3% (1,786 thousand tonnes lower) after the Petrotel-Lukoil refinery shutdown reduced import subsystem volumes; net profit still exceeded the RON 15.606 million budget by 112.0% on cost control."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[102].magnitude_text",
+      "tokens": [
+        "9",
+        "2026",
+        "363.45",
+        "-13.9%",
+        "423.61",
+        "-11.0%",
+        "100.692",
+        "-11.7%",
+        "33.716",
+        "-33.6%",
+        "33.084",
+        "-31.0%",
+        "-35.3%"
+      ],
+      "text": "9M 2026 turnover RON 363.45m (-13.9%), operating revenue RON 423.61m (-11.0%), EBITDA RON 100.692m (-11.7%), operating profit RON 33.716m (-33.6%), net profit RON 33.084m (-31.0%), unaudited; volumes -35.3% after Petrotel-Lukoil shutdown."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[102].confidence_note",
+      "tokens": [
+        "9",
+        "2026",
+        "363.45",
+        "-13.9%",
+        "423.61",
+        "33.72",
+        "-33.6%",
+        "35.3%",
+        "1",
+        "33.08",
+        "2",
+        "30",
+        "2026"
+      ],
+      "text": "Conpet 9M 2026 results summary read: turnover RON 363.45 million -13.9%, operating revenue RON 423.61 million, EBIT RON 33.72 million -33.6%, Petrotel-Lukoil shutdown and 35.3% volume decline (PDF p.1); net profit RON 33.08 million, budget comparison and unaudited statement (PDF p.2). Financial statements as of 30 September 2026 are unaudited."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[102].source_type",
+      "tokens": [
+        "9",
+        "2026"
+      ],
+      "text": "Conpet 9M 2026 results summary (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[102].source_url",
+      "tokens": [
+        "26",
+        "20261112181226",
+        "2026"
+      ],
+      "text": "https://bvb.ro/infocont/infocont26/COTE_20261112181226_Sinteza-raport-trim-III-2026-ST-A-eng.pdf"
     },
     {
       "view": "ledger",
@@ -12756,6 +13165,148 @@
         "70093"
       ],
       "text": "https://ir.feedgfm.com/filecontent//B82672C6-5B9B-4018-9C48-91B2FBF70093.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[101].date",
+      "tokens": [
+        "2026-03-25"
+      ],
+      "text": "2026-03-25"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[40].ticker",
+      "tokens": [],
+      "text": "COTE"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[40].exchange",
+      "tokens": [],
+      "text": "Bucharest Stock Exchange (BVB)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[101].event_type",
+      "tokens": [
+        "2025",
+        "545.5",
+        "+2.2%",
+        "617.7",
+        "+1.9%",
+        "139.9",
+        "+8.7%",
+        "53.8",
+        "+9.1%",
+        "6.21",
+        "65.764"
+      ],
+      "text": "FY2025 results: turnover RON 545.5m +2.2%, operating revenue RON 617.7m +1.9%, EBITDA RON 139.9m +8.7%, net profit RON 53.8m +9.1%, EPS RON 6.21, capex RON 65.764m"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[101].title_original",
+      "tokens": [
+        "2025"
+      ],
+      "text": "CONPET S.A. Annual Report 2025 - Administrators' Report and Financial Statements"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[101].summary_en",
+      "tokens": [
+        "2025",
+        "545.5",
+        "+2.2%",
+        "533.6",
+        "617.7",
+        "+1.9%",
+        "139.9",
+        "+8.7%",
+        "53.9",
+        "+8.9%",
+        "53.8",
+        "+9.1%",
+        "49.3",
+        "6.21",
+        "65.764",
+        "6,343",
+        "-11.1%",
+        "543.7",
+        "+2.3%"
+      ],
+      "text": "CONPET S.A., a BVB Premium-category company, reported FY2025 turnover RON 545.5 million (+2.2% vs RON 533.6 million), operating revenue RON 617.7 million (+1.9%), EBITDA RON 139.9 million (+8.7%), operating profit RON 53.9 million (+8.9%), net profit RON 53.8 million (+9.1% vs RON 49.3 million), EPS RON 6.21 and capex RON 65.764 million. Transported volumes were 6,343 thousand tonnes (-11.1%) while transport revenue was RON 543.7 million (+2.3%), reflecting regulated transport revenue growth despite lower volumes."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[101].magnitude_text",
+      "tokens": [
+        "2025",
+        "545.5",
+        "+2.2%",
+        "617.7",
+        "+1.9%",
+        "139.9",
+        "+8.7%",
+        "53.8",
+        "+9.1%",
+        "6.21",
+        "65.764",
+        "6,343",
+        "-11.1%",
+        "543.7",
+        "+2.3%"
+      ],
+      "text": "FY2025 turnover RON 545.5m (+2.2%), operating revenue RON 617.7m (+1.9%), EBITDA RON 139.9m (+8.7%), net profit RON 53.8m (+9.1%), EPS RON 6.21, capex RON 65.764m; volumes 6,343 thousand tonnes (-11.1%), transport revenue RON 543.7m (+2.3%)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[101].confidence_note",
+      "tokens": [
+        "2025",
+        "4",
+        "12",
+        "13",
+        "65,764",
+        "14",
+        "6.21",
+        "16",
+        "25",
+        "2026"
+      ],
+      "text": "Conpet Annual report 2025 read: chairman's result summary (PDF p.4); transported volumes and transport revenue (PDF p.12); financial result table (PDF p.13); net profit growth and capex RON 65,764 thousand (PDF p.14); EPS RON 6.21 (PDF p.16). The report date is 25 March 2026; amounts are RON unless stated."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[101].source_type",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Conpet Annual report 2025 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[101].source_url",
+      "tokens": [
+        "26",
+        "20260326011944",
+        "25",
+        "03",
+        "2026",
+        "2025"
+      ],
+      "text": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf"
     },
     {
       "view": "ledger",
@@ -26348,6 +26899,360 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[40].ticker",
+      "tokens": [],
+      "text": "COTE"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[40].exchange",
+      "tokens": [],
+      "text": "Bucharest Stock Exchange (BVB)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[40].thesis",
+      "tokens": [
+        "3,800",
+        "3,200",
+        "2,200",
+        "2025",
+        "545.5",
+        "+2.2%",
+        "139.9",
+        "+8.7%",
+        "53.8",
+        "+9.1%",
+        "6.21",
+        "9",
+        "2026",
+        "13.9%",
+        "363.45",
+        "31.0%",
+        "33.084",
+        "35.3%",
+        "58.72%",
+        "41.28%"
+      ],
+      "text": "Conpet operates Romania's National Crude Oil Transport System, a regulated pipeline network of about 3,800 km (3,200 km available, about 2,200 km operational) serving refineries. FY2025 turnover was RON 545.5 million (+2.2%), EBITDA RON 139.9 million (+8.7%) and net profit RON 53.8 million (+9.1%), EPS RON 6.21; 9M 2026 turnover fell 13.9% to RON 363.45 million and net profit fell 31.0% to RON 33.084 million after the Petrotel-Lukoil refinery shutdown cut import volumes by 35.3%. The Romanian State via the Ministry of Energy controls 58.72%, free float is 41.28% and there are no treasury shares; the case depends on throughput recovery, regulated tariffs and state stewardship."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[40].kill_criteria[0]",
+      "tokens": [
+        "2026",
+        "2025",
+        "53.8",
+        "9",
+        "2026",
+        "9",
+        "2026",
+        "33.084"
+      ],
+      "text": "FY2026 net profit falls below the FY2025 RON 53.8 million or the 9M 2026 decline worsens; Petrotel-Lukoil import volumes do not recover and 9M 2026 net profit RON 33.084 million becomes the full-year run rate."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[40].kill_criteria[1]",
+      "tokens": [
+        "2026",
+        "15%",
+        "9",
+        "2026",
+        "134.3"
+      ],
+      "text": "Regulated transport tariffs or throughput set by ANRMPSG, or further refinery shutdowns, cut turnover and EBITDA; kill if FY2026 turnover falls more than 15% or EBITDA falls below the 9M 2026 annualised RON 134.3 million."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[40].kill_criteria[2]",
+      "tokens": [
+        "58.72%",
+        "41.28%"
+      ],
+      "text": "State control at 58.72% leads to dividend, capex or related-party decisions against minorities, or the 41.28% free float and legal disputes impair capital allocation."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[100].date",
+      "tokens": [
+        "2026-12-23"
+      ],
+      "text": "2026-12-23"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[100].event_type",
+      "tokens": [
+        "77.20",
+        "23",
+        "2026",
+        "668,361,161.60",
+        "8,657,528",
+        "58.72%",
+        "41.28%"
+      ],
+      "text": "Listing status, price, share count and ownership: COTE on BVB Premium at RON 77.20 on 23 December 2026; BVB market cap RON 668,361,161.60; 8,657,528 shares; State 58.72%, free float 41.28%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[100].magnitude_text",
+      "tokens": [
+        "77.20",
+        "23",
+        "2026",
+        "668,361,161.60",
+        "8,657,528",
+        "77.20",
+        "58.72%",
+        "5,083,372",
+        "41.28%",
+        "3,574,156"
+      ],
+      "text": "BVB last price RON 77.20 on 23 December 2026; BVB market cap RON 668,361,161.60 = 8,657,528 x RON 77.20; State block 58.72% = 5,083,372 shares; free float 41.28% = 3,574,156 shares."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[100].extra_sources[0].label",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Conpet Annual report 2025 (PDF)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[101].date",
+      "tokens": [
+        "2026-03-25"
+      ],
+      "text": "2026-03-25"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[101].event_type",
+      "tokens": [
+        "2025",
+        "545.5",
+        "+2.2%",
+        "617.7",
+        "+1.9%",
+        "139.9",
+        "+8.7%",
+        "53.8",
+        "+9.1%",
+        "6.21",
+        "65.764"
+      ],
+      "text": "FY2025 results: turnover RON 545.5m +2.2%, operating revenue RON 617.7m +1.9%, EBITDA RON 139.9m +8.7%, net profit RON 53.8m +9.1%, EPS RON 6.21, capex RON 65.764m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[101].magnitude_text",
+      "tokens": [
+        "2025",
+        "545.5",
+        "+2.2%",
+        "617.7",
+        "+1.9%",
+        "139.9",
+        "+8.7%",
+        "53.8",
+        "+9.1%",
+        "6.21",
+        "65.764",
+        "6,343",
+        "-11.1%",
+        "543.7",
+        "+2.3%"
+      ],
+      "text": "FY2025 turnover RON 545.5m (+2.2%), operating revenue RON 617.7m (+1.9%), EBITDA RON 139.9m (+8.7%), net profit RON 53.8m (+9.1%), EPS RON 6.21, capex RON 65.764m; volumes 6,343 thousand tonnes (-11.1%), transport revenue RON 543.7m (+2.3%)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[102].date",
+      "tokens": [
+        "2026-11-12"
+      ],
+      "text": "2026-11-12"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[102].event_type",
+      "tokens": [
+        "9",
+        "2026",
+        "363.45",
+        "-13.9%",
+        "100.692",
+        "-11.7%",
+        "33.084",
+        "-31.0%"
+      ],
+      "text": "9M 2026 results: turnover RON 363.45m -13.9%, EBITDA RON 100.692m -11.7%, net profit RON 33.084m -31.0%, hit by Petrotel-Lukoil refinery shutdown"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[102].magnitude_text",
+      "tokens": [
+        "9",
+        "2026",
+        "363.45",
+        "-13.9%",
+        "423.61",
+        "-11.0%",
+        "100.692",
+        "-11.7%",
+        "33.716",
+        "-33.6%",
+        "33.084",
+        "-31.0%",
+        "-35.3%"
+      ],
+      "text": "9M 2026 turnover RON 363.45m (-13.9%), operating revenue RON 423.61m (-11.0%), EBITDA RON 100.692m (-11.7%), operating profit RON 33.716m (-33.6%), net profit RON 33.084m (-31.0%), unaudited; volumes -35.3% after Petrotel-Lukoil shutdown."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[40].market_cap.value",
+      "tokens": [
+        "668.36"
+      ],
+      "text": "668.36"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[40].market_cap.unit",
+      "tokens": [],
+      "text": "RON m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[40].market_cap.as_of",
+      "tokens": [
+        "2026-12-23"
+      ],
+      "text": "2026-12-23"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[40].market_cap.note",
+      "tokens": [
+        "7",
+        "26",
+        "2026",
+        "77.2000",
+        "23.12",
+        "2026",
+        "16",
+        "43",
+        "35",
+        "668.361",
+        "161,60",
+        "8.657",
+        "528",
+        "3.3000",
+        "8,657,528",
+        "77.20",
+        "668,361,161.60",
+        "668.36",
+        "26",
+        "2026",
+        "23",
+        "2026",
+        "16",
+        "43",
+        "35"
+      ],
+      "text": "BVB official instrument page for COTE (ISIN ROCOTEACNOR7) read on 26 December 2026 shows segment Principal, category Premium, state Tranzactionabila; last price RON 77.2000 dated 23.12.2026 16:43:35 and 'Capitalizare' RON 668.361.161,60. BVB's 'Numar total actiuni' is 8.657.528 and nominal value is RON 3.3000. 8,657,528 x RON 77.20 = RON 668,361,161.60 = RON 668.36 million, equal to BVB's published capitalisation. The BVB page read on 26 December 2026 shows no later price than 23 December 2026 16:43:35."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[40].free_float.value",
+      "tokens": [
+        "41.28%"
+      ],
+      "text": "41.28%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[40].free_float.note",
+      "tokens": [
+        "2025",
+        "9",
+        "111",
+        "8,657,528",
+        "5,083,372",
+        "3,574,156",
+        "41.2838%",
+        "41.28%",
+        "5,083,372",
+        "8,657,528",
+        "58.7162%",
+        "58.72%",
+        "3,574,156",
+        "5,083,372",
+        "8,657,528",
+        "41.28%",
+        "58.72%",
+        "100.00%",
+        "9"
+      ],
+      "text": "Derived from Conpet Annual report 2025 (PDF p.9 and p.111): total 8,657,528 shares minus Romanian State via the Ministry of Energy 5,083,372 shares = 3,574,156 shares = 41.2838%, rounded 41.28%. Non-public block = 5,083,372 / 8,657,528 = 58.7162%, rounded 58.72%. Check 3,574,156 + 5,083,372 = 8,657,528; 41.28% + 58.72% = 100.00%. The Company holds no own shares (PDF p.9)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[102].name",
+      "tokens": [],
+      "text": "Țicleni–Ploiești crude oil pipelines (Line I and Line II)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[103].name",
+      "tokens": [],
+      "text": "Cartojani–Ploiești crude oil pipelines"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[104].name",
+      "tokens": [],
+      "text": "Constanța Sud automated pumping station"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -26529,6 +27434,28 @@
         "2026"
       ],
       "text": "Listing check, market price and takeover-offer status: BETAGLAS listed and trading on NGX, no suspension or delisting; Emerald mandatory takeover completed; no active offer; free float 23.54% at 30 September 2026"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[40].ticker",
+      "tokens": [],
+      "text": "COTE"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[100].event_type",
+      "tokens": [
+        "77.20",
+        "23",
+        "2026",
+        "668,361,161.60",
+        "8,657,528",
+        "58.72%",
+        "41.28%"
+      ],
+      "text": "Listing status, price, share count and ownership: COTE on BVB Premium at RON 77.20 on 23 December 2026; BVB market cap RON 668,361,161.60; 8,657,528 shares; State 58.72%, free float 41.28%"
     },
     {
       "view": "monday",
@@ -26772,6 +27699,29 @@
         "0.4314"
       ],
       "text": "9M 2026 results: sales EUR 3,322,727k (+21.2%), EBITDA EUR 290,823k, a-EBITDA EUR 209,121k, profit before tax EUR 211,299k, profit attributable EUR 168,276k, EPS EUR 0.4314"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[40].ticker",
+      "tokens": [],
+      "text": "COTE"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[102].event_type",
+      "tokens": [
+        "9",
+        "2026",
+        "363.45",
+        "-13.9%",
+        "100.692",
+        "-11.7%",
+        "33.084",
+        "-31.0%"
+      ],
+      "text": "9M 2026 results: turnover RON 363.45m -13.9%, EBITDA RON 100.692m -11.7%, net profit RON 33.084m -31.0%, hit by Petrotel-Lukoil refinery shutdown"
     },
     {
       "view": "monday",
@@ -28211,6 +29161,120 @@
     {
       "view": "exceptions",
       "file": "data/companies.json",
+      "field": "companies[40].ticker",
+      "tokens": [],
+      "text": "COTE"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
+      "field": "companies[40].country",
+      "tokens": [],
+      "text": "Romania"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[100].event_type",
+      "tokens": [
+        "77.20",
+        "23",
+        "2026",
+        "668,361,161.60",
+        "8,657,528",
+        "58.72%",
+        "41.28%"
+      ],
+      "text": "Listing status, price, share count and ownership: COTE on BVB Premium at RON 77.20 on 23 December 2026; BVB market cap RON 668,361,161.60; 8,657,528 shares; State 58.72%, free float 41.28%"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[100].summary_en",
+      "tokens": [
+        "7",
+        "26",
+        "2026",
+        "77.20",
+        "23",
+        "2026",
+        "668,361,161.60",
+        "8,657,528",
+        "3.30",
+        "8,657,528",
+        "77.20",
+        "668,361,161.60",
+        "668.36",
+        "5,083,372",
+        "58.7162%",
+        "3,574,156",
+        "41.2838%",
+        "58.72%",
+        "41.28%",
+        "41.28%",
+        "58.72%",
+        "100.00%"
+      ],
+      "text": "Listing check first: Conpet S.A. (BVB: COTE; ISIN ROCOTEACNOR7) is listed on the Bucharest Stock Exchange Main Market, Premium category, state Tranzactionabila. The BVB official page read on 26 December 2026 shows last price RON 77.20 dated 23 December 2026 and 'Capitalizare' RON 668,361,161.60 with 8,657,528 total shares and nominal value RON 3.30. 8,657,528 x RON 77.20 = RON 668,361,161.60 = RON 668.36 million, equal to BVB's published capitalisation. The Romanian State via the Ministry of Energy holds 5,083,372 shares = 58.7162%; other shareholders hold 3,574,156 shares = 41.2838%. Non-public block = 58.72%, free float = 41.28%; no treasury shares. Check: 41.28% + 58.72% = 100.00%."
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[100].magnitude_text",
+      "tokens": [
+        "77.20",
+        "23",
+        "2026",
+        "668,361,161.60",
+        "8,657,528",
+        "77.20",
+        "58.72%",
+        "5,083,372",
+        "41.28%",
+        "3,574,156"
+      ],
+      "text": "BVB last price RON 77.20 on 23 December 2026; BVB market cap RON 668,361,161.60 = 8,657,528 x RON 77.20; State block 58.72% = 5,083,372 shares; free float 41.28% = 3,574,156 shares."
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[100].date",
+      "tokens": [
+        "2026-12-23"
+      ],
+      "text": "2026-12-23"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[100].date_as_of",
+      "tokens": [
+        "2026-12-26",
+        "2025"
+      ],
+      "text": "BVB official COTE instrument page read 2026-12-26; Conpet Annual report 2025 (PDF)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[100].source_type",
+      "tokens": [
+        "2025"
+      ],
+      "text": "BVB official instrument page (HTML) with Conpet Annual report 2025 (PDF)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[100].extra_sources[0].label",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Conpet Annual report 2025 (PDF)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
       "field": "companies[39].ticker",
       "tokens": [],
       "text": "CMB"
@@ -28506,151 +29570,6 @@
         "2025"
       ],
       "text": "Tubacex Annual report 2025 (PDF)"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/companies.json",
-      "field": "companies[37].ticker",
-      "tokens": [],
-      "text": "VETN"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/companies.json",
-      "field": "companies[37].country",
-      "tokens": [],
-      "text": "Switzerland"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[91].event_type",
-      "tokens": [
-        "19.84",
-        "23",
-        "2026",
-        "44,024,000",
-        "71.61%",
-        "28.39%"
-      ],
-      "text": "Listing status, share classes, market price and control: VETN listed on SIX at CHF 19.84 on 23 December 2026; 44,024,000 shares in two classes; Cornaz 71.61% of votes; free float 28.39%"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[91].summary_en",
-      "tokens": [
-        "23",
-        "2026",
-        "0530235594",
-        "19.84",
-        "11,651",
-        "24",
-        "2026",
-        "25",
-        "2026,",
-        "26",
-        "2026",
-        "23",
-        "2026",
-        "26",
-        "2026",
-        "31",
-        "2025",
-        "13,774,000",
-        "1.00",
-        "30,250,000",
-        "0.20",
-        "44,024,000",
-        "19,824,000",
-        "13,774,000",
-        "1.00",
-        "30,250,000",
-        "0.20",
-        "19.84",
-        "19,824,000",
-        "19.84",
-        "393.31",
-        "1,276,110",
-        "30,250,000",
-        "31,526,110",
-        "71.6%",
-        "12,497,890",
-        "28.39%",
-        "44,024,000",
-        "63.04%",
-        "19,824,000",
-        "31,526,110",
-        "71.61%",
-        "12,497,890",
-        "31,526,110",
-        "44,024,000",
-        "28.39%",
-        "71.61%",
-        "100.00%"
-      ],
-      "text": "Listing check first: Vetropack Holding AG (SIX: VETN) is listed on the SIX Swiss Exchange. The SIX official daily closing-price file for 23 December 2026 lists VETROPACK N registered shares A (ISIN CH0530235594) with a closing price of CHF 19.84 per registered share A and 11,651 shares traded. SIX had no trading session on 24 December 2026 or 25 December 2026, and 26 December 2026 is a Saturday, so 23 December 2026 is the last session before 26 December 2026. No suspension, delisting notice or active takeover offer was found in the records checked. Share capital at 31 December 2025 comprised 13,774,000 registered shares A (nominal CHF 1.00, listed) and 30,250,000 registered shares B (nominal CHF 0.20, unlisted), total 44,024,000 shares. The company's market-capitalisation convention uses 19,824,000 nominal-equivalent units (13,774,000 A x CHF 1.00 plus 30,250,000 B x CHF 0.20); at the SIX closing price of CHF 19.84, 19,824,000 units x CHF 19.84 = CHF 393.31 million. The Cornaz shareholder group holds 1,276,110 A shares and 30,250,000 B shares = 31,526,110 shares = 71.6% of voting rights. Free float is the residual 12,497,890 A shares = 28.39% of 44,024,000 shares (63.04% of 19,824,000 nominal-equivalent units); non-public block 31,526,110 shares = 71.61%. Check: 12,497,890 + 31,526,110 = 44,024,000; 28.39% + 71.61% = 100.00%."
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[91].magnitude_text",
-      "tokens": [
-        "19.84",
-        "23",
-        "2026",
-        "44,024,000",
-        "13,774,000",
-        "30,250,000",
-        "393.31",
-        "19,824,000",
-        "31,526,110",
-        "71.61%",
-        "12,497,890",
-        "28.39%"
-      ],
-      "text": "Listed on SIX at CHF 19.84 per registered share A on 23 December 2026; 44,024,000 shares (13,774,000 A and 30,250,000 B); market cap CHF 393.31m on 19,824,000 nominal-equivalent units; Cornaz 31,526,110 shares = 71.61%; free float 12,497,890 shares = 28.39%."
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[91].date",
-      "tokens": [
-        "2026-12-23"
-      ],
-      "text": "2026-12-23"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[91].date_as_of",
-      "tokens": [
-        "2026-12-23",
-        "2025",
-        "12",
-        "156",
-        "110",
-        "2026-12-26"
-      ],
-      "text": "SIX daily closing-price file for 2026-12-23; Vetropack Annual report 2025 note 12 (PDF p.156) and corporate governance report (PDF p.110); checked through 2026-12-26"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[91].source_type",
-      "tokens": [
-        "2025"
-      ],
-      "text": "SIX official daily closing-price CSV with Vetropack Annual report 2025 (PDF)"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[91].extra_sources[0].label",
-      "tokens": [
-        "2025"
-      ],
-      "text": "Vetropack annual report 2025 (PDF)"
     },
     {
       "view": "exceptions",
@@ -36165,6 +37084,190 @@
     },
     {
       "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[102].name",
+      "tokens": [],
+      "text": "Țicleni–Ploiești crude oil pipelines (Line I and Line II)"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[40].name",
+      "tokens": [],
+      "text": "Conpet S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[40].ticker",
+      "tokens": [],
+      "text": "COTE"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[40].country",
+      "tokens": [],
+      "text": "Romania"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[102].asset_type",
+      "tokens": [],
+      "text": "Crude oil pipelines"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[102].location",
+      "tokens": [],
+      "text": "Țicleni, Gorj County to Ploiești, Prahova County, Romania"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.conpet-ticleni-ploiesti-pipeline.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[102].source_note",
+      "tokens": [
+        "2025",
+        "42",
+        "250"
+      ],
+      "text": "Conpet Annual report 2025 (PDF p.42) describes the Ticleni–Ploiesti component as two main pipelines of about 250 km, Line I and Line II, carrying crude oil and condensate to the Ploiești refineries. No coordinates are published in the report; the pipelines are recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[103].name",
+      "tokens": [],
+      "text": "Cartojani–Ploiești crude oil pipelines"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[40].name",
+      "tokens": [],
+      "text": "Conpet S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[40].ticker",
+      "tokens": [],
+      "text": "COTE"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[40].country",
+      "tokens": [],
+      "text": "Romania"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[103].asset_type",
+      "tokens": [],
+      "text": "Crude oil pipelines"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[103].location",
+      "tokens": [],
+      "text": "Cartojani, Giurgiu County to Ploiești, Prahova County, Romania"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.conpet-cartojani-ploiesti-pipeline.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[103].source_note",
+      "tokens": [
+        "2025",
+        "45",
+        "2025",
+        "12",
+        "14",
+        "250",
+        "12"
+      ],
+      "text": "Conpet Annual report 2025 (PDF p.45) lists 2025 safety works on the Ø 12\" and Ø 14\" Cartojani - Ploiești pipelines at the Cricovul Dulce overcrossing and replacement of a 250 m section of the Ø 12\" Cartojani - Ploiești pipeline. No coordinates are published in the report; the pipelines are recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[104].name",
+      "tokens": [],
+      "text": "Constanța Sud automated pumping station"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[40].name",
+      "tokens": [],
+      "text": "Conpet S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[40].ticker",
+      "tokens": [],
+      "text": "COTE"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[40].country",
+      "tokens": [],
+      "text": "Romania"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[104].asset_type",
+      "tokens": [],
+      "text": "Crude oil pipeline pumping station"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[104].location",
+      "tokens": [],
+      "text": "Constanța, Romania"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.conpet-constanta-sud-station.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[104].source_note",
+      "tokens": [
+        "2025",
+        "45",
+        "2025"
+      ],
+      "text": "Conpet Annual report 2025 (PDF p.45) lists 2025 completion of modernization of the pumping system at the Constanța - Sud automated station. No coordinates are published in the report; the station is recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -40719,7 +41822,7 @@
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
       "provId": "fig-8a571e21ab90cd6f",
-      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 39bff150956191f40979add75f1133374606d32220a15af28b2bb0e4015bd0e5 · id fig-8a571e21ab90cd6f"
+      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 6068965832036da6c16104c4777cdc7029d6d347c5fbfbde987ce7289f9e873d · id fig-8a571e21ab90cd6f"
     },
     {
       "name": "country",
@@ -40742,7 +41845,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 39bff150956191f40979add75f1133374606d32220a15af28b2bb0e4015bd0e5 · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 6068965832036da6c16104c4777cdc7029d6d347c5fbfbde987ce7289f9e873d · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -40763,7 +41866,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 39bff150956191f40979add75f1133374606d32220a15af28b2bb0e4015bd0e5 · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 6068965832036da6c16104c4777cdc7029d6d347c5fbfbde987ce7289f9e873d · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -40785,7 +41888,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 39bff150956191f40979add75f1133374606d32220a15af28b2bb0e4015bd0e5 · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 6068965832036da6c16104c4777cdc7029d6d347c5fbfbde987ce7289f9e873d · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -40807,7 +41910,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 39bff150956191f40979add75f1133374606d32220a15af28b2bb0e4015bd0e5 · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 6068965832036da6c16104c4777cdc7029d6d347c5fbfbde987ce7289f9e873d · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -40828,7 +41931,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 39bff150956191f40979add75f1133374606d32220a15af28b2bb0e4015bd0e5 · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 6068965832036da6c16104c4777cdc7029d6d347c5fbfbde987ce7289f9e873d · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -40847,7 +41950,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 39bff150956191f40979add75f1133374606d32220a15af28b2bb0e4015bd0e5 · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 6068965832036da6c16104c4777cdc7029d6d347c5fbfbde987ce7289f9e873d · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -41140,6 +42243,15 @@
       "freeFloat": "Free float: 30.17% (Cembre corporate governance report 2025 (PDF p.5-6): Lysne S.p.A. 51.5696%, Giovanni Rosani 8.5294%, Sara Rosani 8.6471% of ordinary capital and voting capital. Annual report 2025 (PDF p.19) reports 185,041 treasury shares (1.09%) at 31 December 2025. Non-public block = Lysne 8,766,832 + Giovanni Rosani 1,449,998 + Sara Rosani 1,470,007 + treasury 185,041 = 11,871,878 shares = 69.83% of 17,000,000. Free float = 17,000,000 - 11,871,878 = 5,128,122 shares = 30.17%. Check: 69.83% + 30.17% = 100.00%. The Rosani family controls Lysne S.p.A., so the three family-related holdings are counted in the non-public block; no separate free-float percentage is published.)",
       "physicalAssets": "Physical assets: Brescia production facility: asset registered, no free image check yet; Curdworth factory: asset registered, no free image check yet",
       "derivedLabels": []
+    },
+    {
+      "name": "Conpet S.A.",
+      "marketCap": "Market cap: 668.36 RON m at 2026-12-23 (BVB official instrument page for COTE (ISIN ROCOTEACNOR7) read on 26 December 2026 shows segment Principal, category Premium, state Tranzactionabila; last price RON 77.2000 dated 23.12.2026 16:43:35 and 'Capitalizare' RON 668.361.161,60. BVB's 'Numar total actiuni' is 8.657.528 and nominal value is RON 3.3000. 8,657,528 x RON 77.20 = RON 668,361,161.60 = RON 668.36 million, equal to BVB's published capitalisation. The BVB page read on 26 December 2026 shows no later price than 23 December 2026 16:43:35.)",
+      "freeFloat": "Free float: 41.28% derived (Derived from Conpet Annual report 2025 (PDF p.9 and p.111): total 8,657,528 shares minus Romanian State via the Ministry of Energy 5,083,372 shares = 3,574,156 shares = 41.2838%, rounded 41.28%. Non-public block = 5,083,372 / 8,657,528 = 58.7162%, rounded 58.72%. Check 3,574,156 + 5,083,372 = 8,657,528; 41.28% + 58.72% = 100.00%. The Company holds no own shares (PDF p.9).)",
+      "physicalAssets": "Physical assets: Țicleni–Ploiești crude oil pipelines (Line I and Line II): asset registered, no free image check yet; Cartojani–Ploiești crude oil pipelines: asset registered, no free image check yet; Constanța Sud automated pumping station: asset registered, no free image check yet",
+      "derivedLabels": [
+        "derived"
+      ]
     }
   ]
 }

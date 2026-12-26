@@ -5329,6 +5329,272 @@
           "snippet": "CEMBRE Ltd. – Factory in Curdworth Birmingham (UK)"
         }
       ]
+    },
+    {
+      "id": "E101",
+      "company_id": "conpet",
+      "event_type": "Listing status, price, share count and ownership: COTE on BVB Premium at RON 77.20 on 23 December 2026; BVB market cap RON 668,361,161.60; 8,657,528 shares; State 58.72%, free float 41.28%",
+      "category": "Listing and ownership",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-12-23",
+      "date_as_of": "BVB official COTE instrument page read 2026-12-26; Conpet Annual report 2025 (PDF)",
+      "filing_date": "2026-03-25",
+      "fiscal_year_end": "2025-12-31",
+      "period_end_date": "2025-12-31",
+      "title_original": "BVB official COTE instrument page (read 26 December 2026); CONPET S.A. Annual Report 2025",
+      "summary_en": "Listing check first: Conpet S.A. (BVB: COTE; ISIN ROCOTEACNOR7) is listed on the Bucharest Stock Exchange Main Market, Premium category, state Tranzactionabila. The BVB official page read on 26 December 2026 shows last price RON 77.20 dated 23 December 2026 and 'Capitalizare' RON 668,361,161.60 with 8,657,528 total shares and nominal value RON 3.30. 8,657,528 x RON 77.20 = RON 668,361,161.60 = RON 668.36 million, equal to BVB's published capitalisation. The Romanian State via the Ministry of Energy holds 5,083,372 shares = 58.7162%; other shareholders hold 3,574,156 shares = 41.2838%. Non-public block = 58.72%, free float = 41.28%; no treasury shares. Check: 41.28% + 58.72% = 100.00%.",
+      "magnitude_text": "BVB last price RON 77.20 on 23 December 2026; BVB market cap RON 668,361,161.60 = 8,657,528 x RON 77.20; State block 58.72% = 5,083,372 shares; free float 41.28% = 3,574,156 shares.",
+      "magnitude_pct": 41.28,
+      "magnitude_basis": "Free float 3,574,156 / 8,657,528 = 41.28%; non-public State block 58.72%; controller Romanian State via Ministry of Energy 58.7162%",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "BVB official COTE page read on 26 December 2026 for Segment Principal, Categorie Premium, Stare Tranzactionabila, last price RON 77.2000 dated 23.12.2026 16:43:35 and Capitalizare 668.361.161,60. Conpet Annual report 2025 read: share capital and no own shares (PDF p.9); shareholding structure (PDF p.9 and p.111); State and other shareholder share counts (PDF p.111 and p.405).",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.bvb.ro/FinancialInstruments/Details/FinancialInstrumentsDetails.aspx?s=COTE",
+      "source_type": "BVB official instrument page (HTML) with Conpet Annual report 2025 (PDF)",
+      "extra_sources": [
+        {
+          "label": "Conpet Annual report 2025 (PDF)",
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+          "date": "2026-03-25"
+        }
+      ],
+      "structured_fields": {
+        "last_price_ron": 77.2,
+        "price_date": "2026-12-23",
+        "checked_date": "2026-12-26",
+        "bvb_market_cap_ron": 668361161.6,
+        "computed_market_cap_ron_m": 668.36,
+        "shares_outstanding": 8657528,
+        "bvb_total_shares": 8657528,
+        "par_value_ron": 3.3,
+        "controller_pct": 58.7162,
+        "controller_shares": 5083372,
+        "other_shareholders_pct": 41.2838,
+        "other_shareholders_shares": 3574156,
+        "non_public_pct": 58.72,
+        "non_public_shares": 5083372,
+        "free_float_pct": 41.28,
+        "free_float_shares": 3574156,
+        "treasury_shares": 0,
+        "ownership_sum_pct": 100.0,
+        "fiscal_year_end_date": "2025-12-31",
+        "filing_date": "2026-03-25"
+      },
+      "pdf_citations": [
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+          "page": 9,
+          "pdf_page": 9,
+          "snippet": "The share capital of CONPET on December 31st, 2025 is of 28,569,842.40 RON and is divided into 8,657,528 nominative shares, each share with a nominal value of 3.3 RON/share."
+        },
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+          "page": 9,
+          "pdf_page": 9,
+          "snippet": "CONPET did not perform transactions having as scope its own shares and, consequently, the company does not hold own shares."
+        },
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+          "page": 9,
+          "pdf_page": 9,
+          "snippet": "- 58.7162% - the Romanian State by the Ministry of Energy; - 41.2838% - other shareholders natural or legal persons."
+        },
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+          "page": 111,
+          "pdf_page": 111,
+          "snippet": "Number of shares: 5,083,372 Value of contribution to the share capital (RON): 16,775,127.6 Profit and loss sharing ratio (%): 58.7162 %"
+        },
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+          "page": 405,
+          "pdf_page": 405,
+          "snippet": "OTHER SHAREHOLDERS NATURAL OR LEGAL PERSONS Number of shares: 3,574,156 Value of the contribution to the share capital: 11,794,714.8 RON Share on profit and loss: 41.2838 %"
+        }
+      ]
+    },
+    {
+      "id": "E102",
+      "company_id": "conpet",
+      "event_type": "FY2025 results: turnover RON 545.5m +2.2%, operating revenue RON 617.7m +1.9%, EBITDA RON 139.9m +8.7%, net profit RON 53.8m +9.1%, EPS RON 6.21, capex RON 65.764m",
+      "category": "Financial results",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-03-25",
+      "date_as_of": "Conpet Annual report 2025 (PDF, report date 25 March 2026)",
+      "filing_date": "2026-03-25",
+      "fiscal_year_end": "2025-12-31",
+      "period_end_date": "2025-12-31",
+      "title_original": "CONPET S.A. Annual Report 2025 - Administrators' Report and Financial Statements",
+      "summary_en": "CONPET S.A., a BVB Premium-category company, reported FY2025 turnover RON 545.5 million (+2.2% vs RON 533.6 million), operating revenue RON 617.7 million (+1.9%), EBITDA RON 139.9 million (+8.7%), operating profit RON 53.9 million (+8.9%), net profit RON 53.8 million (+9.1% vs RON 49.3 million), EPS RON 6.21 and capex RON 65.764 million. Transported volumes were 6,343 thousand tonnes (-11.1%) while transport revenue was RON 543.7 million (+2.3%), reflecting regulated transport revenue growth despite lower volumes.",
+      "magnitude_text": "FY2025 turnover RON 545.5m (+2.2%), operating revenue RON 617.7m (+1.9%), EBITDA RON 139.9m (+8.7%), net profit RON 53.8m (+9.1%), EPS RON 6.21, capex RON 65.764m; volumes 6,343 thousand tonnes (-11.1%), transport revenue RON 543.7m (+2.3%).",
+      "magnitude_pct": 9.1,
+      "magnitude_basis": "Net profit RON 53.8m vs RON 49.3m = +9.1%; turnover +2.2%; EBITDA +8.7%; volumes -11.1%",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Conpet Annual report 2025 read: chairman's result summary (PDF p.4); transported volumes and transport revenue (PDF p.12); financial result table (PDF p.13); net profit growth and capex RON 65,764 thousand (PDF p.14); EPS RON 6.21 (PDF p.16). The report date is 25 March 2026; amounts are RON unless stated.",
+      "thesis_effect": "confirms",
+      "source_url": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+      "source_type": "Conpet Annual report 2025 (PDF)",
+      "extra_sources": [],
+      "structured_fields": {
+        "turnover_fy_ron_m": 545.5,
+        "turnover_growth_pct": 2.2,
+        "prior_turnover_ron_m": 533.6,
+        "operating_revenue_ron_m": 617.7,
+        "operating_revenue_growth_pct": 1.9,
+        "ebitda_fy_ron_m": 139.9,
+        "ebitda_growth_pct": 8.7,
+        "operating_profit_ron_m": 53.9,
+        "operating_profit_growth_pct": 8.9,
+        "net_profit_fy_ron_m": 53.8,
+        "net_profit_growth_pct": 9.1,
+        "prior_net_profit_ron_m": 49.3,
+        "eps_ron": 6.21,
+        "capex_ron_m": 65.764,
+        "transported_volume_kt": 6343,
+        "transported_volume_growth_pct": -11.1,
+        "transport_revenue_ron_m": 543.7,
+        "transport_revenue_growth_pct": 2.3,
+        "fy_year": 2025,
+        "prior_year": 2024,
+        "period_end_date": "2025-12-31",
+        "filing_date": "2026-03-25"
+      },
+      "pdf_citations": [
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+          "page": 4,
+          "pdf_page": 4,
+          "snippet": "CONPET registered, in 2025, a turnover of 545.5 mRON higher by 2.2% YoY. At the same time, the operating revenues were of 617.7 mRON, registering an increase of 1.9 % compared to 2024."
+        },
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+          "page": 4,
+          "pdf_page": 4,
+          "snippet": "The net profit recorded in 2025 was of 53.8 million RON, above the 2024 level by 4.5 million RON."
+        },
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+          "page": 12,
+          "pdf_page": 12,
+          "snippet": "Total transported quantities thousand tons 6,343 7,131 6,294 ▼ 11.1% Total transport revenues million RON 543.7 531.4 482.9 ▲ 2.3%"
+        },
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+          "page": 13,
+          "pdf_page": 13,
+          "snippet": "139.9 131.5 ▲ 6.4% EBITDA 139.9 128.7 127.9 ▲ 8.7%"
+        },
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+          "page": 13,
+          "pdf_page": 13,
+          "snippet": "53.8 44.3 ▲ 21.4% NET PROFIT 53.8 49.3 61.6 ▲ 9.1%"
+        },
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+          "page": 13,
+          "pdf_page": 13,
+          "snippet": "53.9 47.8 ▲12.8% EBIT (operating profit) 53.9 49.5 66.4 ▲ 8.9%"
+        },
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+          "page": 14,
+          "pdf_page": 14,
+          "snippet": "The net profit related to 2025 is 53.8 million RON, 9.1% higher (4.5 million RON) as compared to 2024."
+        },
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+          "page": 14,
+          "pdf_page": 14,
+          "snippet": "In 2025 were achieved investments amounting to 65,764 thousand RON as compared to 88,000 thousand RON programmed (74.7%)."
+        },
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20260326011944_COTE-25-03-2026--Annual-Report-Fin-Statements-2025-BVB-ASF.pdf",
+          "page": 16,
+          "pdf_page": 16,
+          "snippet": "The net profit per share is of 6.21 RON/share in 2025."
+        }
+      ]
+    },
+    {
+      "id": "E103",
+      "company_id": "conpet",
+      "event_type": "9M 2026 results: turnover RON 363.45m -13.9%, EBITDA RON 100.692m -11.7%, net profit RON 33.084m -31.0%, hit by Petrotel-Lukoil refinery shutdown",
+      "category": "Financial results",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-11-12",
+      "date_as_of": "Conpet results for January-September 2026 summary, report no. 40380/12.11.2026 (PDF)",
+      "filing_date": "2026-11-12",
+      "period_end_date": "2026-09-30",
+      "title_original": "CONPET S.A. Results for the period January - September 2026 (report no. 40380/12.11.2026)",
+      "summary_en": "CONPET S.A. reported 9M 2026 turnover RON 363.45 million (-13.9% vs RON 422.066 million), operating revenue RON 423.61 million (-11.0%), EBITDA RON 100.692 million (-11.7%), operating profit RON 33.716 million (-33.6%) and net profit RON 33.084 million (-31.0% vs RON 47.947 million), with the financial statements unaudited. Transported volumes fell 35.3% (1,786 thousand tonnes lower) after the Petrotel-Lukoil refinery shutdown reduced import subsystem volumes; net profit still exceeded the RON 15.606 million budget by 112.0% on cost control.",
+      "magnitude_text": "9M 2026 turnover RON 363.45m (-13.9%), operating revenue RON 423.61m (-11.0%), EBITDA RON 100.692m (-11.7%), operating profit RON 33.716m (-33.6%), net profit RON 33.084m (-31.0%), unaudited; volumes -35.3% after Petrotel-Lukoil shutdown.",
+      "magnitude_pct": -13.9,
+      "magnitude_basis": "Turnover RON 363.45m vs RON 422.066m = -13.9%; EBITDA RON 100.692m vs RON 113.967m = -11.7%; net profit RON 33.084m vs RON 47.947m = -31.0%; transported volumes -35.3%",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Conpet 9M 2026 results summary read: turnover RON 363.45 million -13.9%, operating revenue RON 423.61 million, EBIT RON 33.72 million -33.6%, Petrotel-Lukoil shutdown and 35.3% volume decline (PDF p.1); net profit RON 33.08 million, budget comparison and unaudited statement (PDF p.2). Financial statements as of 30 September 2026 are unaudited.",
+      "thesis_effect": "watch",
+      "source_url": "https://bvb.ro/infocont/infocont26/COTE_20261112181226_Sinteza-raport-trim-III-2026-ST-A-eng.pdf",
+      "source_type": "Conpet 9M 2026 results summary (PDF)",
+      "extra_sources": [],
+      "structured_fields": {
+        "turnover_9m_ron_m": 363.45,
+        "turnover_growth_pct": -13.9,
+        "prior_turnover_9m_ron_m": 422.066,
+        "operating_revenue_9m_ron_m": 423.61,
+        "operating_revenue_growth_pct": -11.0,
+        "ebitda_9m_ron_m": 100.692,
+        "ebitda_growth_pct": -11.7,
+        "operating_profit_9m_ron_m": 33.716,
+        "operating_profit_growth_pct": -33.6,
+        "net_profit_9m_ron_m": 33.084,
+        "net_profit_growth_pct": -31.0,
+        "prior_net_profit_9m_ron_m": 47.947,
+        "net_profit_budget_ron_m": 15.606,
+        "net_profit_vs_budget_pct": 112.0,
+        "volume_decline_pct": 35.3,
+        "volume_decline_kt": 1786,
+        "period_end_date": "2026-09-30",
+        "report_date": "2026-11-12"
+      },
+      "pdf_citations": [
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20261112181226_Sinteza-raport-trim-III-2026-ST-A-eng.pdf",
+          "page": 1,
+          "pdf_page": 1,
+          "snippet": "In the period January – September 2026, CONPET S.A. achieved a turnover of 363.45 million RON, down by 13.9% compared to the same period in 2025."
+        },
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20261112181226_Sinteza-raport-trim-III-2026-ST-A-eng.pdf",
+          "page": 1,
+          "pdf_page": 1,
+          "snippet": "35.3% decrease in transported quantities compared to the same period in 2025, namely by 1,786 thousand tonnes, following the shutdown of the Petrotel-Lukoil refinery"
+        },
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20261112181226_Sinteza-raport-trim-III-2026-ST-A-eng.pdf",
+          "page": 2,
+          "pdf_page": 2,
+          "snippet": "In the first nine months of 2026, the company recorded a net profit of 33.08 million RON, exceeding the budgeted level by 112.0% (17.48 million RON)."
+        },
+        {
+          "url": "https://bvb.ro/infocont/infocont26/COTE_20261112181226_Sinteza-raport-trim-III-2026-ST-A-eng.pdf",
+          "page": 2,
+          "pdf_page": 2,
+          "snippet": "Please note that the financial statements prepared as of 30.09.2026 are unaudited."
+        }
+      ]
     }
   ]
 }
