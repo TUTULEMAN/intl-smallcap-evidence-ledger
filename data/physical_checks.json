@@ -812,6 +812,18 @@
     "kakuzi-kaboswa-tea-estate": {
       "status": "not_geocoded",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "fauji-cement-jhang-bahtar-plant": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "fauji-cement-wah-plant": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "fauji-cement-nizampur-plant": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
     }
   }
 }

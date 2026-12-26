@@ -163,6 +163,28 @@
     {
       "view": "changed",
       "file": "data/companies.json",
+      "field": "companies[42].ticker",
+      "tokens": [],
+      "text": "FCCL"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[106].event_type",
+      "tokens": [
+        "57.36",
+        "24",
+        "2026",
+        "140,695.32",
+        "2,452,847,220",
+        "61.65%",
+        "33.19%"
+      ],
+      "text": "Listing status, price, share count and ownership: FCCL on PSX at PKR 57.36 on 24 December 2026; PSX market cap PKR 140,695.32m; 2,452,847,220 shares; Fauji Foundation 61.65%; free float 33.19%"
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
       "field": "companies[41].ticker",
       "tokens": [],
       "text": "KUKZ"
@@ -1294,6 +1316,28 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[42].ticker",
+      "tokens": [],
+      "text": "FCCL"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[106].event_type",
+      "tokens": [
+        "57.36",
+        "24",
+        "2026",
+        "140,695.32",
+        "2,452,847,220",
+        "61.65%",
+        "33.19%"
+      ],
+      "text": "Listing status, price, share count and ownership: FCCL on PSX at PKR 57.36 on 24 December 2026; PSX market cap PKR 140,695.32m; 2,452,847,220 shares; Fauji Foundation 61.65%; free float 33.19%"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[41].ticker",
       "tokens": [],
       "text": "KUKZ"
@@ -1833,6 +1877,54 @@
         "36.39%"
       ],
       "text": "Sep 30 2026 public ownership report: public ownership 36.39%, no single controlling stockholder"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[42].ticker",
+      "tokens": [],
+      "text": "FCCL"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[108].event_type",
+      "tokens": [
+        "2026",
+        "4",
+        "34,860",
+        "70.3",
+        "47.9",
+        "108",
+        "106,869",
+        "46.02%",
+        "21,197"
+      ],
+      "text": "FY2026 operations and assets: 4 cement plants at 34,860 tpd, 70.3 MWp solar, 47.9 MW waste heat recovery, 108m PP bags/year; PP&E PKR 106,869m; Attock Cement stake 46.02% for PKR 21,197m"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[42].ticker",
+      "tokens": [],
+      "text": "FCCL"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[107].event_type",
+      "tokens": [
+        "2026",
+        "93,690",
+        "+5%",
+        "33,064",
+        "+4%",
+        "16,183",
+        "+21%",
+        "6.60",
+        "5,700,796"
+      ],
+      "text": "FY2026 results: turnover PKR 93,690m +5%, EBITDA PKR 33,064m +4%, PAT PKR 16,183m +21%, EPS PKR 6.60, cement sales 5,700,796 tons"
     },
     {
       "view": "dec-Hold",
@@ -2976,6 +3068,13 @@
       "field": "companies[31].ticker",
       "tokens": [],
       "text": "KRDMD"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[42].ticker",
+      "tokens": [],
+      "text": "FCCL"
     },
     {
       "view": "dec-Hold",
@@ -4233,6 +4332,171 @@
         "0707"
       ],
       "text": "https://kap.org.tr/tr/sirket-bilgileri/genel/4028e4a140f2ed7201412ace3ada0707"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[106].date",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24NEW"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[42].ticker",
+      "tokens": [],
+      "text": "FCCL"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[42].exchange",
+      "tokens": [],
+      "text": "Pakistan Stock Exchange (PSX)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[106].event_type",
+      "tokens": [
+        "57.36",
+        "24",
+        "2026",
+        "140,695.32",
+        "2,452,847,220",
+        "61.65%",
+        "33.19%"
+      ],
+      "text": "Listing status, price, share count and ownership: FCCL on PSX at PKR 57.36 on 24 December 2026; PSX market cap PKR 140,695.32m; 2,452,847,220 shares; Fauji Foundation 61.65%; free float 33.19%"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[106].title_original",
+      "tokens": [
+        "26",
+        "2026",
+        "2026"
+      ],
+      "text": "Pakistan Stock Exchange Fauji Cement Company Limited company page (read 26 December 2026); Fauji Cement Annual Report 2026"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[106].summary_en",
+      "tokens": [
+        "26",
+        "2026",
+        "24",
+        "2026",
+        "57.36",
+        "2,452,847,220",
+        "000",
+        "140,695,316.54",
+        "2,452,847,220",
+        "57.36",
+        "140,695.32",
+        "140,695,316.54",
+        "9",
+        "1996",
+        "1,638,724,338",
+        "66.81%",
+        "1,512,161,838",
+        "61.6492%",
+        "814,122,882",
+        "33.19%",
+        "858,496,527",
+        "35.00%",
+        "814,122,882",
+        "1,638,724,338",
+        "2,452,847,220",
+        "33.19%",
+        "66.81%",
+        "100.00%"
+      ],
+      "text": "Listing check first: Fauji Cement Company Limited (PSX: FCCL) is listed on the Pakistan Stock Exchange Main Board; the PSX official company page read on 26 December 2026 is timestamped as of 24 December 2026 at Rs 57.36 with 2,452,847,220 shares and Market Cap (000's) 140,695,316.54. 2,452,847,220 x PKR 57.36 = PKR 140,695.32 million, equal to the PSX figure at two decimals (PSX value PKR 140,695,316.54 thousand). No suspension or delisting indicator was shown; the annual report says the Company was listed on the PSX on 9 October 1996. The annual report parent/associated block is 1,638,724,338 shares = 66.81% and Fauji Foundation holds 1,512,161,838 shares = 61.6492%; residual free float is 814,122,882 shares = 33.19%. No treasury shares are disclosed. The PSX page separately displays Free Float 858,496,527 = 35.00%; that page figure is not the residual from the annual report categories. Check: 814,122,882 + 1,638,724,338 = 2,452,847,220; 33.19% + 66.81% = 100.00%."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[106].magnitude_text",
+      "tokens": [
+        "24",
+        "2026",
+        "57.36",
+        "2,452,847,220",
+        "140,695.32",
+        "140,695,316.54",
+        "66.81%",
+        "1,638,724,338",
+        "61.6492%",
+        "1,512,161,838",
+        "33.19%",
+        "814,122,882",
+        "35.00%",
+        "858,496,527"
+      ],
+      "text": "PSX 24 December 2026: PKR 57.36; 2,452,847,220 shares -> PKR 140,695.32m market cap, equal to PSX Market Cap 140,695,316.54 thousand; parent/associated block 66.81% = 1,638,724,338 shares; Fauji Foundation 61.6492% = 1,512,161,838; free float 33.19% = 814,122,882; PSX page free float 35.00% = 858,496,527."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[106].confidence_note",
+      "tokens": [
+        "26",
+        "2026",
+        "57.36",
+        "24,",
+        "2026",
+        "3",
+        "44",
+        "2,452,847,220,",
+        "000",
+        "140,695,316.54",
+        "858,496,527",
+        "35.00%",
+        "2026",
+        "9",
+        "1996",
+        "61.65%",
+        "265",
+        "2,452,847,220",
+        "329",
+        "1,512,161,838",
+        "61.6492%",
+        "332",
+        "1,638,724,338",
+        "66.8091%",
+        "333"
+      ],
+      "text": "PSX official FCCL company page read on 26 December 2026: price Rs 57.36 with 'As of Thu, Dec 24, 2026 3:44 PM', Shares 2,452,847,220, Market Cap (000's) 140,695,316.54, Free Float 858,496,527 (35.00%). Fauji Cement Annual Report 2026 read: PSX listing on 9 October 1996 and Fauji Foundation 61.65% (PDF p.265); total 2,452,847,220 shares (PDF p.329); Fauji Foundation 1,512,161,838 = 61.6492% (PDF p.332); parent/associated block 1,638,724,338 = 66.8091% (PDF p.333)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[106].source_type",
+      "tokens": [
+        "2026"
+      ],
+      "text": "PSX official company page (HTML) with Fauji Cement Annual Report 2026 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[106].extra_sources[0].label",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Fauji Cement Annual Report 2026 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[106].source_url",
+      "tokens": [],
+      "text": "https://dps.psx.com.pk/company/FCCL"
     },
     {
       "view": "ledger",
@@ -9284,6 +9548,268 @@
         "1979837"
       ],
       "text": "https://edge.pse.com.ph/downloadHtml.do?file_id=1979837"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[108].date",
+      "tokens": [
+        "2026-09-04"
+      ],
+      "text": "2026-09-04"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[42].ticker",
+      "tokens": [],
+      "text": "FCCL"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[42].exchange",
+      "tokens": [],
+      "text": "Pakistan Stock Exchange (PSX)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[108].event_type",
+      "tokens": [
+        "2026",
+        "4",
+        "34,860",
+        "70.3",
+        "47.9",
+        "108",
+        "106,869",
+        "46.02%",
+        "21,197"
+      ],
+      "text": "FY2026 operations and assets: 4 cement plants at 34,860 tpd, 70.3 MWp solar, 47.9 MW waste heat recovery, 108m PP bags/year; PP&E PKR 106,869m; Attock Cement stake 46.02% for PKR 21,197m"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[108].title_original",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Fauji Cement Company Limited Annual Report 2026"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[108].summary_en",
+      "tokens": [
+        "2026",
+        "34,860",
+        "70.3",
+        "47.9",
+        "108",
+        "106,869",
+        "30",
+        "2026",
+        "2,153",
+        "21,197",
+        "46.02%",
+        "92.03%"
+      ],
+      "text": "Fauji Cement's FY2026 annual report describes four cement production locations with 34,860 tons per day capacity, 70.3 MWp of solar captive power, 47.9 MW of waste heat recovery and a polypropylene bags plant at Hattar with 108 million bags per year. Property, plant and equipment were PKR 106,869 million at 30 June 2026 (additions PKR 2,153 million), and the long-term equity investment in Attock Cement Pakistan Limited was PKR 21,197 million for a 46.02% equity stake; FCCL, alongside Kot Addu Power Company Limited (KAPCO), acquired a 92.03% controlling stake in Attock Cement Pakistan Limited."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[108].magnitude_text",
+      "tokens": [
+        "4",
+        "34,860",
+        "70.3",
+        "47.9",
+        "108",
+        "106,869",
+        "2,153",
+        "21,197",
+        "46.02%",
+        "92.03%"
+      ],
+      "text": "4 cement plants at 34,860 tpd; 70.3 MWp solar; 47.9 MW waste heat recovery; 108m PP bags/year at Hattar; PP&E PKR 106,869m (additions PKR 2,153m); Attock Cement investment PKR 21,197m = 46.02% stake; consortium stake 92.03%."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[108].confidence_note",
+      "tokens": [
+        "2026",
+        "92.03%",
+        "70.3",
+        "3",
+        "4",
+        "34,860",
+        "70.3",
+        "47.9",
+        "108",
+        "72",
+        "106,869",
+        "2,153",
+        "21,197",
+        "46.02%",
+        "110"
+      ],
+      "text": "Fauji Cement Annual Report 2026 read: scope and significant events including 92.03% Attock Cement stake and 70.3 MWp solar (PDF p.3); business model 4 locations, 34,860 TPD, 70.3 MWp solar, 47.9 MW waste heat recovery and 108 million PP bags (PDF p.72); property, plant and equipment PKR 106,869 million, additions PKR 2,153 million and Attock Cement investment PKR 21,197 million / 46.02% (PDF p.110)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[108].source_type",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Fauji Cement Annual Report 2026 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[108].source_url",
+      "tokens": [
+        "2025",
+        "05",
+        "2026"
+      ],
+      "text": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[107].date",
+      "tokens": [
+        "2026-09-04"
+      ],
+      "text": "2026-09-04"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[42].ticker",
+      "tokens": [],
+      "text": "FCCL"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[42].exchange",
+      "tokens": [],
+      "text": "Pakistan Stock Exchange (PSX)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[107].event_type",
+      "tokens": [
+        "2026",
+        "93,690",
+        "+5%",
+        "33,064",
+        "+4%",
+        "16,183",
+        "+21%",
+        "6.60",
+        "5,700,796"
+      ],
+      "text": "FY2026 results: turnover PKR 93,690m +5%, EBITDA PKR 33,064m +4%, PAT PKR 16,183m +21%, EPS PKR 6.60, cement sales 5,700,796 tons"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[107].title_original",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Fauji Cement Company Limited Annual Report 2026"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[107].summary_en",
+      "tokens": [
+        "2026",
+        "30",
+        "2026",
+        "93,690.178",
+        "+5%",
+        "88,956.328",
+        "32,721.171",
+        "33,064.211",
+        "+4%",
+        "31,696.991",
+        "24,522.829",
+        "+14%",
+        "21,525.520",
+        "16,182.912",
+        "+21%",
+        "13,326.202",
+        "6.60",
+        "2025",
+        "5.43",
+        "35%",
+        "55%",
+        "5,700,796"
+      ],
+      "text": "Fauji Cement Company Limited reported FY2026 (year ended 30 June 2026) turnover of PKR 93,690.178 million (+5% vs PKR 88,956.328 million), gross profit PKR 32,721.171 million, EBITDA PKR 33,064.211 million (+4% vs PKR 31,696.991 million), profit before tax PKR 24,522.829 million (+14% vs PKR 21,525.520 million), profit after tax PKR 16,182.912 million (+21% vs PKR 13,326.202 million) and EPS PKR 6.60 (2025: PKR 5.43). Gross margin was 35%, capacity utilization was 55% and total cement sales were 5,700,796 tons; this was the fourth consecutive year of record profit after tax."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[107].magnitude_text",
+      "tokens": [
+        "2026",
+        "93,690.178",
+        "+5%",
+        "33,064.211",
+        "+4%",
+        "24,522.829",
+        "+14%",
+        "16,182.912",
+        "+21%",
+        "6.60",
+        "35%",
+        "55%",
+        "5,700,796"
+      ],
+      "text": "FY2026 turnover PKR 93,690.178m (+5%), EBITDA PKR 33,064.211m (+4%), PBT PKR 24,522.829m (+14%), PAT PKR 16,182.912m (+21%), EPS PKR 6.60; gross margin 35%, capacity utilization 55%, cement sales 5,700,796 tons."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[107].confidence_note",
+      "tokens": [
+        "2026",
+        "11",
+        "108",
+        "30"
+      ],
+      "text": "Fauji Cement Annual Report 2026 read: Managing Director's review (PDF p.11) for turnover, PAT, EPS, EBITDA, capacity utilization and cement sales; directors' report financial summary table (PDF p.108) for gross revenue, net revenue, gross margin, EBITDA, PBT, PAT and EPS. Amounts are PKR unless stated; fiscal year ends 30 June."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[107].source_type",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Fauji Cement Annual Report 2026 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[107].source_url",
+      "tokens": [
+        "2025",
+        "05",
+        "2026"
+      ],
+      "text": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf"
     },
     {
       "view": "ledger",
@@ -28105,6 +28631,356 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[42].ticker",
+      "tokens": [],
+      "text": "FCCL"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[42].exchange",
+      "tokens": [],
+      "text": "Pakistan Stock Exchange (PSX)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[42].thesis",
+      "tokens": [
+        "34,860",
+        "70.3",
+        "47.9",
+        "2026",
+        "93,690",
+        "+5%",
+        "33,064",
+        "+4%",
+        "16,183",
+        "+21%",
+        "6.60",
+        "5,700,796",
+        "55%",
+        "92.03%",
+        "46.02%",
+        "21,197",
+        "61.65%",
+        "66.81%",
+        "33.19%",
+        "35.00%"
+      ],
+      "text": "Fauji Cement operates four cement production locations (Jhang Bahtar, Wah, Nizampur and Dera Ghazi Khan) with 34,860 tons per day capacity, 70.3 MWp of solar captive power and 47.9 MW of waste heat recovery. FY2026 turnover was PKR 93,690 million (+5%), EBITDA PKR 33,064 million (+4%) and profit after tax PKR 16,183 million (+21%), EPS PKR 6.60, with 5,700,796 tons of cement sales and 55% capacity utilization. It jointly acquired a 92.03% controlling stake in Attock Cement Pakistan Limited with KAPCO and holds a 46.02% stake for PKR 21,197 million; Fauji Foundation controls 61.65%, the parent/associated block is 66.81% and free float is 33.19% (PSX page displays 35.00%). The case depends on cement demand, energy costs, Attock integration and governance under Fauji Foundation control."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[42].kill_criteria[0]",
+      "tokens": [
+        "2026",
+        "93,690",
+        "16,183",
+        "55%",
+        "15%"
+      ],
+      "text": "Turnover or profit after tax falls below FY2026's PKR 93,690 million or PKR 16,183 million, or capacity utilization stays near 55% with pricing pressure; kill if earnings decline more than 15%."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[42].kill_criteria[1]",
+      "tokens": [
+        "2026",
+        "33,064"
+      ],
+      "text": "Energy and coal costs, Pakistan-Afghanistan border closures or export weakness cut margins; kill if EBITDA falls below FY2026's PKR 33,064 million or finance costs rise further."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[42].kill_criteria[2]",
+      "tokens": [
+        "92.03%",
+        "46.02%",
+        "21,197",
+        "61.65%"
+      ],
+      "text": "The Attock Cement investment (92.03% consortium stake; FCCL 46.02% for PKR 21,197 million) fails to earn its cost or Fauji Foundation's 61.65% control leads to related-party leakage; kill on impairment or governance action."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[106].date",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[106].event_type",
+      "tokens": [
+        "57.36",
+        "24",
+        "2026",
+        "140,695.32",
+        "2,452,847,220",
+        "61.65%",
+        "33.19%"
+      ],
+      "text": "Listing status, price, share count and ownership: FCCL on PSX at PKR 57.36 on 24 December 2026; PSX market cap PKR 140,695.32m; 2,452,847,220 shares; Fauji Foundation 61.65%; free float 33.19%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[106].magnitude_text",
+      "tokens": [
+        "24",
+        "2026",
+        "57.36",
+        "2,452,847,220",
+        "140,695.32",
+        "140,695,316.54",
+        "66.81%",
+        "1,638,724,338",
+        "61.6492%",
+        "1,512,161,838",
+        "33.19%",
+        "814,122,882",
+        "35.00%",
+        "858,496,527"
+      ],
+      "text": "PSX 24 December 2026: PKR 57.36; 2,452,847,220 shares -> PKR 140,695.32m market cap, equal to PSX Market Cap 140,695,316.54 thousand; parent/associated block 66.81% = 1,638,724,338 shares; Fauji Foundation 61.6492% = 1,512,161,838; free float 33.19% = 814,122,882; PSX page free float 35.00% = 858,496,527."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[106].extra_sources[0].label",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Fauji Cement Annual Report 2026 (PDF)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[107].date",
+      "tokens": [
+        "2026-09-04"
+      ],
+      "text": "2026-09-04"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[107].event_type",
+      "tokens": [
+        "2026",
+        "93,690",
+        "+5%",
+        "33,064",
+        "+4%",
+        "16,183",
+        "+21%",
+        "6.60",
+        "5,700,796"
+      ],
+      "text": "FY2026 results: turnover PKR 93,690m +5%, EBITDA PKR 33,064m +4%, PAT PKR 16,183m +21%, EPS PKR 6.60, cement sales 5,700,796 tons"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[107].magnitude_text",
+      "tokens": [
+        "2026",
+        "93,690.178",
+        "+5%",
+        "33,064.211",
+        "+4%",
+        "24,522.829",
+        "+14%",
+        "16,182.912",
+        "+21%",
+        "6.60",
+        "35%",
+        "55%",
+        "5,700,796"
+      ],
+      "text": "FY2026 turnover PKR 93,690.178m (+5%), EBITDA PKR 33,064.211m (+4%), PBT PKR 24,522.829m (+14%), PAT PKR 16,182.912m (+21%), EPS PKR 6.60; gross margin 35%, capacity utilization 55%, cement sales 5,700,796 tons."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[108].date",
+      "tokens": [
+        "2026-09-04"
+      ],
+      "text": "2026-09-04"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[108].event_type",
+      "tokens": [
+        "2026",
+        "4",
+        "34,860",
+        "70.3",
+        "47.9",
+        "108",
+        "106,869",
+        "46.02%",
+        "21,197"
+      ],
+      "text": "FY2026 operations and assets: 4 cement plants at 34,860 tpd, 70.3 MWp solar, 47.9 MW waste heat recovery, 108m PP bags/year; PP&E PKR 106,869m; Attock Cement stake 46.02% for PKR 21,197m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[108].magnitude_text",
+      "tokens": [
+        "4",
+        "34,860",
+        "70.3",
+        "47.9",
+        "108",
+        "106,869",
+        "2,153",
+        "21,197",
+        "46.02%",
+        "92.03%"
+      ],
+      "text": "4 cement plants at 34,860 tpd; 70.3 MWp solar; 47.9 MW waste heat recovery; 108m PP bags/year at Hattar; PP&E PKR 106,869m (additions PKR 2,153m); Attock Cement investment PKR 21,197m = 46.02% stake; consortium stake 92.03%."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[42].market_cap.value",
+      "tokens": [
+        "140,695.32"
+      ],
+      "text": "140,695.32"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[42].market_cap.unit",
+      "tokens": [],
+      "text": "PKR m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[42].market_cap.as_of",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[42].market_cap.note",
+      "tokens": [
+        "26",
+        "2026",
+        "24,",
+        "2026",
+        "3",
+        "44",
+        "57.36",
+        "000",
+        "140,695,316.54",
+        "2,452,847,220,",
+        "10.00",
+        "858,496,527",
+        "35.00%",
+        "2,452,847,220",
+        "57.36",
+        "140,695,316,539.20",
+        "140,695.3165",
+        "000",
+        "140,695,316.54",
+        "140,695.31654",
+        "140,695.32",
+        "26",
+        "2026"
+      ],
+      "text": "PSX official company page for FCCL read on 26 December 2026 shows 'As of Thu, Dec 24, 2026 3:44 PM', price Rs 57.36 and Equity Profile: Market Cap (000's) 140,695,316.54, Shares 2,452,847,220, Face Value 10.00 and Free Float 858,496,527 (35.00%). Product: 2,452,847,220 x PKR 57.36 = PKR 140,695,316,539.20 = PKR 140,695.3165 million; PSX Market Cap (000's) 140,695,316.54 = PKR 140,695.31654 million. The product equals the PSX market cap at two decimals (both PKR 140,695.32 million). No later PSX session appears on the page read on 26 December 2026."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[42].free_float.value",
+      "tokens": [
+        "33.19%"
+      ],
+      "text": "33.19%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[42].free_float.note",
+      "tokens": [
+        "2026",
+        "333",
+        "329",
+        "1,638,724,338",
+        "66.8091%",
+        "66.81%",
+        "2,452,847,220",
+        "1,638,724,338",
+        "814,122,882",
+        "33.1909%",
+        "33.19%",
+        "814,122,882",
+        "1,638,724,338",
+        "2,452,847,220",
+        "33.19%",
+        "66.81%",
+        "100.00%",
+        "26",
+        "2026",
+        "858,496,527",
+        "35.00%",
+        "44,373,645",
+        "1.81"
+      ],
+      "text": "Derived from Fauji Cement Annual Report 2026 categories of shareholding (PDF p.333) and total shares (PDF p.329): non-public block = Associated Companies, undertakings and related parties (Parent Company) 1,638,724,338 shares = 66.8091%, rounded 66.81%; free float = 2,452,847,220 - 1,638,724,338 = 814,122,882 shares = 33.1909%, rounded 33.19%. Check 814,122,882 + 1,638,724,338 = 2,452,847,220; 33.19% + 66.81% = 100.00%. No treasury shares are disclosed. The PSX page read on 26 December 2026 displays Free Float 858,496,527 shares = 35.00%; that PSX page figure is separate and is not used for this residual because the annual report discloses the named parent/associated block; the difference is 44,373,645 shares (1.81 percentage points)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[107].name",
+      "tokens": [],
+      "text": "Jhang Bahtar cement plant"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[108].name",
+      "tokens": [],
+      "text": "Wah cement plant"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[109].name",
+      "tokens": [],
+      "text": "Nizampur cement plant"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -28268,6 +29144,28 @@
       "field": "rows[75].source_type",
       "tokens": [],
       "text": "KAP public disclosure platform company general information page (HTML)"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[42].ticker",
+      "tokens": [],
+      "text": "FCCL"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[106].event_type",
+      "tokens": [
+        "57.36",
+        "24",
+        "2026",
+        "140,695.32",
+        "2,452,847,220",
+        "61.65%",
+        "33.19%"
+      ],
+      "text": "Listing status, price, share count and ownership: FCCL on PSX at PKR 57.36 on 24 December 2026; PSX market cap PKR 140,695.32m; 2,452,847,220 shares; Fauji Foundation 61.65%; free float 33.19%"
     },
     {
       "view": "monday",
@@ -29879,6 +30777,130 @@
     {
       "view": "exceptions",
       "file": "data/companies.json",
+      "field": "companies[42].ticker",
+      "tokens": [],
+      "text": "FCCL"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
+      "field": "companies[42].country",
+      "tokens": [],
+      "text": "Pakistan"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[106].event_type",
+      "tokens": [
+        "57.36",
+        "24",
+        "2026",
+        "140,695.32",
+        "2,452,847,220",
+        "61.65%",
+        "33.19%"
+      ],
+      "text": "Listing status, price, share count and ownership: FCCL on PSX at PKR 57.36 on 24 December 2026; PSX market cap PKR 140,695.32m; 2,452,847,220 shares; Fauji Foundation 61.65%; free float 33.19%"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[106].summary_en",
+      "tokens": [
+        "26",
+        "2026",
+        "24",
+        "2026",
+        "57.36",
+        "2,452,847,220",
+        "000",
+        "140,695,316.54",
+        "2,452,847,220",
+        "57.36",
+        "140,695.32",
+        "140,695,316.54",
+        "9",
+        "1996",
+        "1,638,724,338",
+        "66.81%",
+        "1,512,161,838",
+        "61.6492%",
+        "814,122,882",
+        "33.19%",
+        "858,496,527",
+        "35.00%",
+        "814,122,882",
+        "1,638,724,338",
+        "2,452,847,220",
+        "33.19%",
+        "66.81%",
+        "100.00%"
+      ],
+      "text": "Listing check first: Fauji Cement Company Limited (PSX: FCCL) is listed on the Pakistan Stock Exchange Main Board; the PSX official company page read on 26 December 2026 is timestamped as of 24 December 2026 at Rs 57.36 with 2,452,847,220 shares and Market Cap (000's) 140,695,316.54. 2,452,847,220 x PKR 57.36 = PKR 140,695.32 million, equal to the PSX figure at two decimals (PSX value PKR 140,695,316.54 thousand). No suspension or delisting indicator was shown; the annual report says the Company was listed on the PSX on 9 October 1996. The annual report parent/associated block is 1,638,724,338 shares = 66.81% and Fauji Foundation holds 1,512,161,838 shares = 61.6492%; residual free float is 814,122,882 shares = 33.19%. No treasury shares are disclosed. The PSX page separately displays Free Float 858,496,527 = 35.00%; that page figure is not the residual from the annual report categories. Check: 814,122,882 + 1,638,724,338 = 2,452,847,220; 33.19% + 66.81% = 100.00%."
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[106].magnitude_text",
+      "tokens": [
+        "24",
+        "2026",
+        "57.36",
+        "2,452,847,220",
+        "140,695.32",
+        "140,695,316.54",
+        "66.81%",
+        "1,638,724,338",
+        "61.6492%",
+        "1,512,161,838",
+        "33.19%",
+        "814,122,882",
+        "35.00%",
+        "858,496,527"
+      ],
+      "text": "PSX 24 December 2026: PKR 57.36; 2,452,847,220 shares -> PKR 140,695.32m market cap, equal to PSX Market Cap 140,695,316.54 thousand; parent/associated block 66.81% = 1,638,724,338 shares; Fauji Foundation 61.6492% = 1,512,161,838; free float 33.19% = 814,122,882; PSX page free float 35.00% = 858,496,527."
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[106].date",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[106].date_as_of",
+      "tokens": [
+        "2026-12-26",
+        "2026"
+      ],
+      "text": "PSX official FCCL company page read 2026-12-26; Fauji Cement Annual Report 2026 (PDF)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[106].source_type",
+      "tokens": [
+        "2026"
+      ],
+      "text": "PSX official company page (HTML) with Fauji Cement Annual Report 2026 (PDF)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[106].extra_sources[0].label",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Fauji Cement Annual Report 2026 (PDF)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
       "field": "companies[41].ticker",
       "tokens": [],
       "text": "KUKZ"
@@ -30262,143 +31284,6 @@
         "2025"
       ],
       "text": "Conpet Annual report 2025 (PDF)"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/companies.json",
-      "field": "companies[39].ticker",
-      "tokens": [],
-      "text": "CMB"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/companies.json",
-      "field": "companies[39].country",
-      "tokens": [],
-      "text": "Italy"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[97].event_type",
-      "tokens": [
-        "77.90",
-        "23",
-        "2026",
-        "1,324,300,000",
-        "51.5696%",
-        "30.17%"
-      ],
-      "text": "Listing status, price, share count and ownership: CMB listed on Euronext STAR Milan at EUR 77.90 on 23 December 2026; official market cap EUR 1,324,300,000; Lysne 51.5696%; free float 30.17%"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[97].summary_en",
-      "tokens": [
-        "0001128047",
-        "26",
-        "2026",
-        "23",
-        "2026",
-        "77.90",
-        "1,324,300,000",
-        "17,000,000",
-        "17,000,000",
-        "77.90",
-        "1,324,300,000",
-        "17,000,000",
-        "0.52",
-        "185,041",
-        "1.09%",
-        "31",
-        "2025",
-        "51.5696%",
-        "8,766,832",
-        "8.5294%",
-        "1,449,998",
-        "8.6471%",
-        "1,470,007",
-        "11,871,878",
-        "69.83%",
-        "5,128,122",
-        "30.17%",
-        "69.83%",
-        "30.17%",
-        "100.00%"
-      ],
-      "text": "Listing check first: Cembre S.p.A. (Borsa Italiana: CMB; ISIN IT0001128047) is listed on the Euronext STAR Milan segment. Borsa Italiana's official stock page read on 26 December 2026 shows 23 December 2026 closing price EUR 77.90 and official market capitalisation EUR 1,324,300,000. The page shows 17,000,000 ordinary shares: 17,000,000 x EUR 77.90 = EUR 1,324,300,000. No suspension, delisting notice or takeover offer was found on the Borsa Italiana page and the Cembre investor relations page checked. Share capital is 17,000,000 ordinary shares of EUR 0.52 par value in one class; 185,041 treasury shares (1.09%) were held at 31 December 2025. Lysne S.p.A. controls 51.5696% = 8,766,832 shares; Giovanni Rosani holds 8.5294% = 1,449,998 shares and Sara Rosani 8.6471% = 1,470,007 shares. Non-public block including treasury = 11,871,878 shares = 69.83%; free float = 5,128,122 shares = 30.17%. Check: 69.83% + 30.17% = 100.00%."
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[97].magnitude_text",
-      "tokens": [
-        "77.90",
-        "23",
-        "2026",
-        "1,324,300,000",
-        "17,000,000",
-        "0.52",
-        "51.5696%",
-        "8,766,832",
-        "8.5294%",
-        "1,449,998",
-        "8.6471%",
-        "1,470,007",
-        "69.83%",
-        "11,871,878",
-        "30.17%",
-        "5,128,122"
-      ],
-      "text": "Listed on Euronext STAR Milan at EUR 77.90 on 23 December 2026; official market cap EUR 1,324,300,000; 17,000,000 shares, par EUR 0.52; Lysne 51.5696% = 8,766,832 shares; Giovanni Rosani 8.5294% = 1,449,998; Sara Rosani 8.6471% = 1,470,007; non-public 69.83% = 11,871,878 shares, free float 30.17% = 5,128,122 shares."
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[97].date",
-      "tokens": [
-        "2026-12-23"
-      ],
-      "text": "2026-12-23"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[97].date_as_of",
-      "tokens": [
-        "2026-12-26",
-        "2026",
-        "2025"
-      ],
-      "text": "Borsa Italiana official CMB stock page read 2026-12-26; 2026 corporate governance report and Annual report 2025 (PDFs)"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[97].source_type",
-      "tokens": [
-        "2025"
-      ],
-      "text": "Borsa Italiana official stock page (HTML) with Cembre corporate governance report and Annual report 2025 (PDFs)"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[97].extra_sources[0].label",
-      "tokens": [
-        "2025"
-      ],
-      "text": "Cembre corporate governance report 2025 (PDF)"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[97].extra_sources[1].label",
-      "tokens": [
-        "2025"
-      ],
-      "text": "Cembre Annual report 2025 (PDF)"
     },
     {
       "view": "exceptions",
@@ -38217,6 +39102,186 @@
     },
     {
       "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[107].name",
+      "tokens": [],
+      "text": "Jhang Bahtar cement plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[42].name",
+      "tokens": [],
+      "text": "Fauji Cement Company Limited"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[42].ticker",
+      "tokens": [],
+      "text": "FCCL"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[42].country",
+      "tokens": [],
+      "text": "Pakistan"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[107].asset_type",
+      "tokens": [],
+      "text": "Integrated cement plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[107].location",
+      "tokens": [],
+      "text": "Near Village Jhang Bahtar, Tehsil Fateh Jang, District Attock, Punjab, Pakistan"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.fauji-cement-jhang-bahtar-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[107].source_note",
+      "tokens": [
+        "2026",
+        "265",
+        "19"
+      ],
+      "text": "Fauji Cement Annual Report 2026 lists manufacturing facilities at Village Jhang Bahtar, Tehsil Fateh Jang in District Attock (PDF p.265) and the business overview plant address near Village Jhang Bahtar, Tehsil Fateh Jang, District Attock (PDF p.19). No coordinates are published in the report; the plant is recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[108].name",
+      "tokens": [],
+      "text": "Wah cement plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[42].name",
+      "tokens": [],
+      "text": "Fauji Cement Company Limited"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[42].ticker",
+      "tokens": [],
+      "text": "FCCL"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[42].country",
+      "tokens": [],
+      "text": "Pakistan"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[108].asset_type",
+      "tokens": [],
+      "text": "Integrated cement plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[108].location",
+      "tokens": [],
+      "text": "Near Wah Railway Station, Tehsil Taxila, District Rawalpindi, Punjab, Pakistan"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.fauji-cement-wah-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[108].source_note",
+      "tokens": [
+        "2026",
+        "265",
+        "19"
+      ],
+      "text": "Fauji Cement Annual Report 2026 lists manufacturing facilities at Railway Station Wah in District Rawalpindi (PDF p.265) and the business overview plant address near Wah Railway Station, Tehsil Taxila, District Rawalpindi (PDF p.19). No coordinates are published in the report; the plant is recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[109].name",
+      "tokens": [],
+      "text": "Nizampur cement plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[42].name",
+      "tokens": [],
+      "text": "Fauji Cement Company Limited"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[42].ticker",
+      "tokens": [],
+      "text": "FCCL"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[42].country",
+      "tokens": [],
+      "text": "Pakistan"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[109].asset_type",
+      "tokens": [],
+      "text": "Integrated cement plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[109].location",
+      "tokens": [],
+      "text": "Village Kahi, Nizampur, District Nowshera, Khyber Pakhtunkhwa, Pakistan"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.fauji-cement-nizampur-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[109].source_note",
+      "tokens": [
+        "2026",
+        "265",
+        "19"
+      ],
+      "text": "Fauji Cement Annual Report 2026 lists manufacturing facilities at Village Kahi, Nizampur in District Nowshera (PDF p.265) and the business overview plant address Nizampur (Village Kahi) District Nowshera (PDF p.19). No coordinates are published in the report; the plant is recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -42771,7 +43836,7 @@
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
       "provId": "fig-8a571e21ab90cd6f",
-      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 06f91ba0bd137152cbd56be65195722e3ce6adf2e7e371e34298653365d0c7df · id fig-8a571e21ab90cd6f"
+      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3 · id fig-8a571e21ab90cd6f"
     },
     {
       "name": "country",
@@ -42794,7 +43859,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 06f91ba0bd137152cbd56be65195722e3ce6adf2e7e371e34298653365d0c7df · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3 · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -42815,7 +43880,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 06f91ba0bd137152cbd56be65195722e3ce6adf2e7e371e34298653365d0c7df · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3 · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -42837,7 +43902,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 06f91ba0bd137152cbd56be65195722e3ce6adf2e7e371e34298653365d0c7df · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3 · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -42859,7 +43924,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 06f91ba0bd137152cbd56be65195722e3ce6adf2e7e371e34298653365d0c7df · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3 · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -42880,7 +43945,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 06f91ba0bd137152cbd56be65195722e3ce6adf2e7e371e34298653365d0c7df · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3 · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -42899,7 +43964,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 06f91ba0bd137152cbd56be65195722e3ce6adf2e7e371e34298653365d0c7df · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3 · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -43207,6 +44272,15 @@
       "marketCap": "Market cap: 8,491.70 KES m at 2026-12-24 (NSE Daily Price List for 24 December 2026 (scanned image PDF p. 1) lists Kakuzi Plc Ord.5.00 under AGRICULTURAL, ISIN KE0000000281, trading status blank, high KES 432.75, low KES 406.25, VWAP KES 433.25, previous price KES 433.25 and volume 35 shares. The NSE Market Statistics page read on 26 December 2026 says 'Statistics as of 24-Dec-2026' and links this Daily Equity Price List. NSE does not publish a market-capitalisation column for Kakuzi; 19,599,999 shares x KES 433.25 = KES 8,491,699,566.75 = KES 8,491.70 million. The NSE list prints VWAP (not a separate close column), and the previous price is also KES 433.25.)",
       "freeFloat": "Free float: 15.78% derived (Derived from Kakuzi Annual report 2025: controlling shareholder Camellia Plc (PDF p.18) is deemed interested in Bordure Limited 5,107,920 shares and Lintak Investments Limited 4,828,714 shares (PDF p.37), total 9,936,634 shares = 50.70%; director John Kibunga Kimani holds 6,570,947 shares = 33.53%; the three holders over 1,000,000 shares total 16,507,581 shares = 84.22% and total shares are 19,599,999 (PDF p.38). Non-public block = 16,507,581 shares = 84.22%; free float = 3,092,418 shares = 15.7776%, rounded 15.78%. Check 3,092,418 + 16,507,581 = 19,599,999; 15.78% + 84.22% = 100.00%. No treasury shares are disclosed.)",
       "physicalAssets": "Physical assets: Makuyu estate and head office: asset registered, no free image check yet; Kaboswa Tea Estate, Nandi Hills: asset registered, no free image check yet",
+      "derivedLabels": [
+        "derived"
+      ]
+    },
+    {
+      "name": "Fauji Cement Company Limited",
+      "marketCap": "Market cap: 140,695.32 PKR m at 2026-12-24 (PSX official company page for FCCL read on 26 December 2026 shows 'As of Thu, Dec 24, 2026 3:44 PM', price Rs 57.36 and Equity Profile: Market Cap (000's) 140,695,316.54, Shares 2,452,847,220, Face Value 10.00 and Free Float 858,496,527 (35.00%). Product: 2,452,847,220 x PKR 57.36 = PKR 140,695,316,539.20 = PKR 140,695.3165 million; PSX Market Cap (000's) 140,695,316.54 = PKR 140,695.31654 million. The product equals the PSX market cap at two decimals (both PKR 140,695.32 million). No later PSX session appears on the page read on 26 December 2026.)",
+      "freeFloat": "Free float: 33.19% derived (Derived from Fauji Cement Annual Report 2026 categories of shareholding (PDF p.333) and total shares (PDF p.329): non-public block = Associated Companies, undertakings and related parties (Parent Company) 1,638,724,338 shares = 66.8091%, rounded 66.81%; free float = 2,452,847,220 - 1,638,724,338 = 814,122,882 shares = 33.1909%, rounded 33.19%. Check 814,122,882 + 1,638,724,338 = 2,452,847,220; 33.19% + 66.81% = 100.00%. No treasury shares are disclosed. The PSX page read on 26 December 2026 displays Free Float 858,496,527 shares = 35.00%; that PSX page figure is separate and is not used for this residual because the annual report discloses the named parent/associated block; the difference is 44,373,645 shares (1.81 percentage points).)",
+      "physicalAssets": "Physical assets: Jhang Bahtar cement plant: asset registered, no free image check yet; Wah cement plant: asset registered, no free image check yet; Nizampur cement plant: asset registered, no free image check yet",
       "derivedLabels": [
         "derived"
       ]

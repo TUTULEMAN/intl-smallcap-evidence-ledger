@@ -2033,6 +2033,78 @@
           "snippet": "The Group operates in two geographical areas in Kenya, Makuyu and Nandi Hills, and under several operating segments."
         }
       ]
+    },
+    {
+      "id": "fauji-cement-jhang-bahtar-plant",
+      "company_id": "fauji-cement",
+      "name": "Jhang Bahtar cement plant",
+      "location": "Near Village Jhang Bahtar, Tehsil Fateh Jang, District Attock, Punjab, Pakistan",
+      "asset_type": "Integrated cement plant",
+      "source": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+      "source_note": "Fauji Cement Annual Report 2026 lists manufacturing facilities at Village Jhang Bahtar, Tehsil Fateh Jang in District Attock (PDF p.265) and the business overview plant address near Village Jhang Bahtar, Tehsil Fateh Jang, District Attock (PDF p.19). No coordinates are published in the report; the plant is recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 265,
+          "pdf_page": 265,
+          "snippet": "Village Jhang Bahtar, Tehsil Fateh Jang in District Attock"
+        },
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 19,
+          "pdf_page": 19,
+          "snippet": "Near Village Jhang Bahtar, Tehsil Fateh Jang, District Attock"
+        }
+      ]
+    },
+    {
+      "id": "fauji-cement-wah-plant",
+      "company_id": "fauji-cement",
+      "name": "Wah cement plant",
+      "location": "Near Wah Railway Station, Tehsil Taxila, District Rawalpindi, Punjab, Pakistan",
+      "asset_type": "Integrated cement plant",
+      "source": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+      "source_note": "Fauji Cement Annual Report 2026 lists manufacturing facilities at Railway Station Wah in District Rawalpindi (PDF p.265) and the business overview plant address near Wah Railway Station, Tehsil Taxila, District Rawalpindi (PDF p.19). No coordinates are published in the report; the plant is recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 265,
+          "pdf_page": 265,
+          "snippet": "Railway Station Wah in District Rawalpindi"
+        },
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 19,
+          "pdf_page": 19,
+          "snippet": "Near Wah Railway Station, Tehsil Taxila, District Rawalpindi"
+        }
+      ]
+    },
+    {
+      "id": "fauji-cement-nizampur-plant",
+      "company_id": "fauji-cement",
+      "name": "Nizampur cement plant",
+      "location": "Village Kahi, Nizampur, District Nowshera, Khyber Pakhtunkhwa, Pakistan",
+      "asset_type": "Integrated cement plant",
+      "source": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+      "source_note": "Fauji Cement Annual Report 2026 lists manufacturing facilities at Village Kahi, Nizampur in District Nowshera (PDF p.265) and the business overview plant address Nizampur (Village Kahi) District Nowshera (PDF p.19). No coordinates are published in the report; the plant is recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 265,
+          "pdf_page": 265,
+          "snippet": "Village Kahi, Nizampur in District Nowshera"
+        },
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 19,
+          "pdf_page": 19,
+          "snippet": "Nizampur (Village Kahi) District Nowshera"
+        }
+      ]
     }
   ]
 }
