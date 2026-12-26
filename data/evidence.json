@@ -951,7 +951,7 @@
       "magnitude_derived": true,
       "materiality": "high",
       "confidence": "Medium",
-      "confidence_note": "Annual Report 2025 PDF fetched from ibstockplc.com and checked; audited income statement PDF p.126 (printed p.124) reports PBT £0.896m and basic EPS 0.8p, while narrative PDF p.33 shows £6.9m and highlights PDF p.3 shows £1m with EPS 0.8p; the row uses the audited income statement. Shares in issue PDF p.160 (printed p.158). Premium listing on the London Stock Exchange PDF p.131; the coverage doc lists no ticker trap for Ibstock.",
+      "confidence_note": "Annual Report 2025 PDF fetched from ibstockplc.com and checked. Contradictory lines: PDF p.126 (printed p.124) audited consolidated income statement reports PBT £896k, exceptional cost £19,478k and basic EPS 0.8p; PDF p.31 narrative reports PBT £0.9m and exceptional charge £19.5m; PDF p.3 highlights report PBT £1m and basic EPS 0.8p; PDF p.32 prints total revenue 371.1 beside segments 260.0 + 112.1 = 372.1 and narrative revenue £372.1m; PDF p.33 narrative reports PBT £6.9m, exceptional charge £13.5m and basic EPS 1.9p. The row uses the p.126 audited consolidated income statement set because the audited primary financial statement is authoritative and reconciles with the p.32 segment sum; the other lines are recorded as contradictions. Shares in issue PDF p.160 (printed p.158). Premium listing on the London Stock Exchange PDF p.131; the coverage doc lists no ticker trap for Ibstock.",
       "thesis_effect": "watch",
       "source_url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
       "source_type": "Company annual report"

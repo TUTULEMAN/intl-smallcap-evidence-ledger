@@ -203,6 +203,31 @@ def plant_state_claims(text, prose=False):
     return [m.group(1).lower() for m in PLANT_STATE_RE.finditer(raw)]
 
 
+def honesty_21_check(rows):
+    """Class 21: Ibstock E39 must record every contradictory annual report line."""
+    row = next((r for r in rows if r.get("id") == "E39"), None)
+    if row is None:
+        err("[honesty 21] Ibstock E39 missing expected=\"E39 row\" actual=\"row not found\"")
+        return
+    note = str(row.get("confidence_note") or "")
+    requirements = [
+        ("p.126 audited PBT 896k exceptional 19,478k EPS 0.8p", r"p\.126\b[^;]*PBT £896k[^;]*£19,478k[^;]*0\.8p"),
+        ("p.31 PBT 0.9m exceptional 19.5m", r"p\.31\b[^;]*£0\.9m[^;]*£19\.5m"),
+        ("p.3 PBT 1m", r"p\.3\b[^;]*£1m"),
+        ("p.32 revenue 371.1 against segments 260.0 + 112.1 = 372.1", r"p\.32\b[^;]*371\.1[^;]*260\.0 \+ 112\.1 = 372\.1[^;]*372\.1"),
+        ("p.33 PBT 6.9m exceptional 13.5m EPS 1.9p", r"p\.33\b[^;]*£6\.9m[^;]*£13\.5m[^;]*1\.9p"),
+        ("row uses p.126 audited set because it is authoritative", r"row uses the p\.126 audited[^.]*because[^.]*audited[^.]*authoritative"),
+    ]
+    missing = [label for label, rx in requirements if not re.search(rx, note, re.I)]
+    if missing:
+        err(
+            "[honesty 21] Ibstock E39 confidence_note expected=\"records every contradictory line and the chosen "
+            "p.126 audited figure set with the reason\" actual=\"missing " + "; ".join(missing) + "\""
+        )
+    else:
+        ok("Ibstock E39 confidence_note records every contradictory annual report line and the chosen audited p.126 set")
+
+
 def main():
     site = load("site.json")
     comp = load("companies.json")["companies"]
@@ -492,6 +517,8 @@ def main():
     for k in ["owner", "owner_mailing_address", "as_of", "last_review_date", "next_review_date", "disclaimer", "data_policy"]:
         if not site.get(k):
             err(f"site.json missing {k}")
+
+    honesty_21_check(rows)
 
     print(f"validate_data.py: {len(passed)} checks passed, {len(warnings)} warnings, {len(errors)} errors")
     for w in warnings:
