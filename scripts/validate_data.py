@@ -46,7 +46,7 @@ NON_PLANT_PHRASES = [
     r"\boperating\s+suspension\b",
     r"\bsuspended\s+(?:dividend|dividends|payments?|buyback|share\s+buyback)\b",
     r"\bdividends?\s+(?:was\s+|were\s+|is\s+|are\s+|has\s+been\s+|have\s+been\s+)?suspended\b",
-    r"\bexpanded\b[^.;]{0,60}\b(?:programme|program|target|authorisation|authorization|buyback|plan)\b",
+    r"\bexpanded\s+(?!\s*(?:its\s+|the\s+)?(?:capacity|production|output)\b)(?:its\s+|the\s+)?(?:[a-z]?\d+\s+)?(?:savings\s+)?(?:programme|program|target|authorisation|authorization|(?:share\s+)?buyback)\b",
     r"\b(?:share\s+)?buybacks?\b[^.;]{0,30}\bpaused\b",
     r"\bdividends?\b[^.;]{0,30}\bpaused\b",
     r"\bimpairment\b[^.;]{0,80}\bmothballed\b",
