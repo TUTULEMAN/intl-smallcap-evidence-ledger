@@ -9,9 +9,11 @@ Order in the default mode:
      and build data/provenance.json from the rendered figures (build_provenance.py).
   3. Run every check: build the single-file offline copy (make_offline_bundle.py),
      then validate_data.py, check_site.py, check_doc_numbers.py, check_live_figures.py,
-     check_provenance.py, check_provenance.py --static, check_live_figures.py --offline,
-     check_links.py, node --check app.js, check_capped_rule.py, smoke_dom.js,
-     check_ui_states.py (Playwright states).
+     check_provenance.py, check_provenance.py --static, check_provenance.py --derived-only,
+     check_live_figures.py --offline, check_links.py, check_links.py --self-test,
+     node --check app.js, check_capped_rule.py, smoke_dom.js, check_ui_states.py
+     (Playwright states), check_audit_pass6.py static and browser modes, and
+     check_audit_pass8.py static and browser modes.
   4. Compare every figure in docs/WALKTHROUGH.md with the fresh data.
 
 If a doc figure no longer matches, the script prints the doc line, the old value
@@ -72,13 +74,17 @@ def summary_line(out, fallback="ok"):
     for line in out.splitlines():
         if line.startswith("check_audit_pass6.py: PASS") or line.startswith("check_audit_pass6.py: FAIL"):
             return line.strip()
+        if line.startswith("check_audit_pass8.py: PASS") or line.startswith("check_audit_pass8.py: FAIL"):
+            return line.strip()
     for line in out.splitlines():
         s = line.strip()
+        if re.match(r"^check_links\.py: (?:PASS|FAIL) self-test", s):
+            return s
         if re.match(r"^check_live_figures\.py: (?:PASS|FAIL) \(", s):
             return s
         if re.match(r"^check_capped_rule\.py: (?:PASS|FAIL) \(", s):
             return s
-        if re.match(r"^check_provenance\.py: (?:PASS|FAIL) (?:\(|static \()", s):
+        if re.match(r"^check_provenance\.py: (?:PASS|FAIL) (?:\(|static \(|derived-only \()", s):
             return s
         if re.match(r"^check_ui_states\.py: (?:PASS|FAIL) \(", s):
             return s
@@ -251,6 +257,8 @@ def run_all_checks(node_path):
         ("check_live_figures.py", [sys.executable, "scripts/check_live_figures.py"]),
         ("check_provenance.py", [sys.executable, "scripts/check_provenance.py"]),
         ("check_provenance.py --static", [sys.executable, "scripts/check_provenance.py", "--static"]),
+        ("check_provenance.py --derived-only", [sys.executable, "scripts/check_provenance.py", "--derived-only"]),
+        ("check_links.py --self-test", [sys.executable, "scripts/check_links.py", "--self-test"]),
         ("check_derived_diff.py --validate-allowlist", [sys.executable, "scripts/check_derived_diff.py", "--validate-allowlist"]),
     ]:
         code, out = run_cmd(cmd, timeout=300)
@@ -304,6 +312,11 @@ def run_all_checks(node_path):
     add("check_audit_pass6.py --mode static", code, out)
     code, out = run_cmd([sys.executable, "scripts/check_audit_pass6.py"], timeout=900)
     add("check_audit_pass6.py", code, out)
+
+    code, out = run_cmd([sys.executable, "scripts/check_audit_pass8.py", "--mode", "static"], timeout=900)
+    add("check_audit_pass8.py --mode static", code, out)
+    code, out = run_cmd([sys.executable, "scripts/check_audit_pass8.py", "--mode", "browser"], timeout=1200)
+    add("check_audit_pass8.py --mode browser", code, out)
     return results
 
 
