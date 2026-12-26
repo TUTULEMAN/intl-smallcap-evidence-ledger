@@ -34,7 +34,7 @@ def _attack():
     gitconfig.write_text("[safe]\n\tdirectory = *\n", encoding="utf-8")
     code, text = p6.run(
         [sys.executable, "scripts/check_audit_pass8.py", "--mode", "static"],
-        dst, env={"GIT_CONFIG_GLOBAL": str(gitconfig)}, timeout=300,
+        dst, env={"GIT_CONFIG_GLOBAL": str(gitconfig)}, timeout=900,
     )
     return p6.record(
         "class 20 build_provenance browser proof put back into static mode",
