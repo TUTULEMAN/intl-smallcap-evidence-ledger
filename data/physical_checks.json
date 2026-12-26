@@ -524,6 +524,18 @@
     "ferbasa-campo-formoso-mine": {
       "status": "not_geocoded",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    "kepler-panambi-plant": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    "kepler-campo-grande-plant": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    "kepler-criciuma-plant": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     }
   }
 }

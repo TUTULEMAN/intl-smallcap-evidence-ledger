@@ -813,6 +813,60 @@
           "snippet": "duas unidades de extração de minério de cromo (uma subterrânea e outra a céu aberto)"
         }
       ]
+    },
+    {
+      "id": "kepler-panambi-plant",
+      "company_id": "kepler-weber",
+      "name": "Kepler Weber Panambi plant",
+      "location": "Panambi, Rio Grande do Sul, Brazil",
+      "asset_type": "Grain silo and storage systems factory",
+      "source": "https://api.mziq.com/mzfilemanager/v2/d/4eecf609-719e-4c7f-971f-b02a8a05c7b1/d2d1fabd-38b2-4ef8-d1c7-75eb982f7058?origin=2",
+      "source_note": "Kepler Weber DFP 2025 PDF p.31 states administrative headquarters in Sao Paulo (SP) and factories in Panambi (RS), Campo Grande (MS) and Criciuma (SC). The filing lists no Argentina plant; Argentina appears only as an export market. No coordinates are given; asset recorded with no coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/4eecf609-719e-4c7f-971f-b02a8a05c7b1/d2d1fabd-38b2-4ef8-d1c7-75eb982f7058?origin=2",
+          "page": 31,
+          "pdf_page": 31,
+          "snippet": "Com sede administrativa em São Paulo (SP), fábricas em Panambi (RS), em Campo Grande (MS) e em Criciúma (SC)"
+        }
+      ]
+    },
+    {
+      "id": "kepler-campo-grande-plant",
+      "company_id": "kepler-weber",
+      "name": "Kepler Weber Campo Grande plant",
+      "location": "Campo Grande, Mato Grosso do Sul, Brazil",
+      "asset_type": "Grain silo and storage systems factory",
+      "source": "https://api.mziq.com/mzfilemanager/v2/d/4eecf609-719e-4c7f-971f-b02a8a05c7b1/d2d1fabd-38b2-4ef8-d1c7-75eb982f7058?origin=2",
+      "source_note": "Kepler Weber DFP 2025 PDF p.31 states administrative headquarters in Sao Paulo (SP) and factories in Panambi (RS), Campo Grande (MS) and Criciuma (SC). No coordinates are given; asset recorded with no coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/4eecf609-719e-4c7f-971f-b02a8a05c7b1/d2d1fabd-38b2-4ef8-d1c7-75eb982f7058?origin=2",
+          "page": 31,
+          "pdf_page": 31,
+          "snippet": "Com sede administrativa em São Paulo (SP), fábricas em Panambi (RS), em Campo Grande (MS) e em Criciúma (SC)"
+        }
+      ]
+    },
+    {
+      "id": "kepler-criciuma-plant",
+      "company_id": "kepler-weber",
+      "name": "Kepler Weber Criciuma plant",
+      "location": "Criciuma, Santa Catarina, Brazil",
+      "asset_type": "Grain silo and storage systems factory",
+      "source": "https://api.mziq.com/mzfilemanager/v2/d/4eecf609-719e-4c7f-971f-b02a8a05c7b1/d2d1fabd-38b2-4ef8-d1c7-75eb982f7058?origin=2",
+      "source_note": "Kepler Weber DFP 2025 PDF p.31 states administrative headquarters in Sao Paulo (SP) and factories in Panambi (RS), Campo Grande (MS) and Criciuma (SC). No coordinates are given; asset recorded with no coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/4eecf609-719e-4c7f-971f-b02a8a05c7b1/d2d1fabd-38b2-4ef8-d1c7-75eb982f7058?origin=2",
+          "page": 31,
+          "pdf_page": 31,
+          "snippet": "Com sede administrativa em São Paulo (SP), fábricas em Panambi (RS), em Campo Grande (MS) e em Criciúma (SC)"
+        }
+      ]
     }
   ]
 }

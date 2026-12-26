@@ -535,6 +535,27 @@
     {
       "view": "dec-Enter",
       "file": "data/companies.json",
+      "field": "companies[27].ticker",
+      "tokens": [
+        "3"
+      ],
+      "text": "KEPL3"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[63].event_type",
+      "tokens": [
+        "2025",
+        "1,490.3",
+        "231.9",
+        "156.3"
+      ],
+      "text": "FY2025 results: net revenue R$1,490.3m, EBITDA R$231.9m, net income R$156.3m"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
       "field": "companies[0].ticker",
       "tokens": [
         "1515"
@@ -734,6 +755,15 @@
         "4"
       ],
       "text": "FESA4"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
+      "field": "companies[27].ticker",
+      "tokens": [
+        "3"
+      ],
+      "text": "KEPL3"
     },
     {
       "view": "dec-Enter",
@@ -1062,6 +1092,27 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[27].ticker",
+      "tokens": [
+        "3"
+      ],
+      "text": "KEPL3"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[64].event_type",
+      "tokens": [
+        "2026",
+        "96.24%",
+        "3.76%",
+        "11.59%"
+      ],
+      "text": "FRE 2026: no controlling holder; free float 96.24%, non-public block 3.76%; Heller group 11.59%"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[15].ticker",
       "tokens": [],
       "text": "SFR"
@@ -1325,6 +1376,27 @@
         "188.7"
       ],
       "text": "FY2025 results: net revenue R$2,334.5m, adjusted EBITDA R$183.8m, net income R$188.7m"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[27].ticker",
+      "tokens": [
+        "3"
+      ],
+      "text": "KEPL3"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[63].event_type",
+      "tokens": [
+        "2025",
+        "1,490.3",
+        "231.9",
+        "156.3"
+      ],
+      "text": "FY2025 results: net revenue R$1,490.3m, EBITDA R$231.9m, net income R$156.3m"
     },
     {
       "view": "dec-Hold",
@@ -1669,6 +1741,15 @@
         "4041"
       ],
       "text": "4041"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[27].ticker",
+      "tokens": [
+        "3"
+      ],
+      "text": "KEPL3"
     },
     {
       "view": "dec-Hold",
@@ -3457,6 +3538,138 @@
         "191096"
       ],
       "text": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-10/20261028_191096.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[64].date",
+      "tokens": [
+        "2026-10-23"
+      ],
+      "text": "2026-10-23"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[27].ticker",
+      "tokens": [
+        "3"
+      ],
+      "text": "KEPL3"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[27].exchange",
+      "tokens": [
+        "3"
+      ],
+      "text": "B3"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[64].event_type",
+      "tokens": [
+        "2026",
+        "96.24%",
+        "3.76%",
+        "11.59%"
+      ],
+      "text": "FRE 2026: no controlling holder; free float 96.24%, non-public block 3.76%; Heller group 11.59%"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[64].title_original",
+      "tokens": [
+        "2026",
+        "6"
+      ],
+      "text": "Formulário de Referência 2026 - Versão 6 - Kepler Weber S.A."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[64].summary_en",
+      "tokens": [
+        "2026,",
+        "6",
+        "172,962,285",
+        "96.240%",
+        "179,720,130",
+        "6,757,845",
+        "3.760%",
+        "11.59%"
+      ],
+      "text": "Kepler Weber's Portuguese-language Formulário de Referência 2026, Versão 6 states that the company has no controlling shareholder or majority control group. The capital-distribution table reports 172,962,285 shares in circulation, 96.240% of 179,720,130 total shares; the derived non-public block is 6,757,845 shares (3.760%). The shareholder group 'Família Heller' holds 11.59% in aggregate."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[64].magnitude_text",
+      "tokens": [
+        "172,962,285",
+        "96.240%",
+        "179,720,130",
+        "6,757,845",
+        "3.760%",
+        "11.59%"
+      ],
+      "text": "Free float is 172,962,285 shares (96.240%) of 179,720,130 total shares; the non-public block is 6,757,845 shares (3.760%); no controlling holder exists and the Heller family group holds 11.59%."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[64].confidence_note",
+      "tokens": [
+        "2026",
+        "6",
+        "96,",
+        "134,",
+        "138",
+        "141"
+      ],
+      "text": "Portuguese Formulário de Referência 2026 V6 PDF pp.96, 134, 138 and 141 checked directly; PDF pages. Original-language statements: 'A Companhia não possui acionista controlador ou grupo de controle majoritário' and 'Família Heller'; numbers quoted in original Portuguese."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[64].source_type",
+      "tokens": [
+        "3"
+      ],
+      "text": "CVM/B3 Formulário de Referência (Portuguese, PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[64].source_url",
+      "tokens": [
+        "4",
+        "609",
+        "719",
+        "4",
+        "7",
+        "971",
+        "02",
+        "8",
+        "05",
+        "7",
+        "1",
+        "935",
+        "4330",
+        "15",
+        "2",
+        "4",
+        "8",
+        "8",
+        "72",
+        "788",
+        "26",
+        "6469"
+      ],
+      "text": "https://filemanager-cdn.mziq.com/published/4eecf609-719e-4c7f-971f-b02a8a05c7b1/935e4330-15d2-4b8f-8b72-b788c26f6469"
     },
     {
       "view": "ledger",
@@ -8122,6 +8335,139 @@
         "140120260227571640"
       ],
       "text": "https://www2.jpx.co.jp/disc/15150/140120260227571640.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[63].date",
+      "tokens": [
+        "2026-02-25"
+      ],
+      "text": "2026-02-25"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[27].ticker",
+      "tokens": [
+        "3"
+      ],
+      "text": "KEPL3"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[27].exchange",
+      "tokens": [
+        "3"
+      ],
+      "text": "B3"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[63].event_type",
+      "tokens": [
+        "2025",
+        "1,490.3",
+        "231.9",
+        "156.3"
+      ],
+      "text": "FY2025 results: net revenue R$1,490.3m, EBITDA R$231.9m, net income R$156.3m"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[63].title_original",
+      "tokens": [
+        "31",
+        "12",
+        "2025"
+      ],
+      "text": "Demonstrações Financeiras Padronizadas - 31/12/2025 - Kepler Weber S.A."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[63].summary_en",
+      "tokens": [
+        "2025",
+        "1,490.3",
+        "2024",
+        "1,607.3",
+        "231.9",
+        "15.6%",
+        "156.3",
+        "2024",
+        "199.2"
+      ],
+      "text": "Kepler Weber's Portuguese-language DFP 2025 reports net operating revenue of R$ 1,490.3m (2024: R$ 1,607.3m), EBITDA of R$ 231.9m with a 15.6% margin, and net income of R$ 156.3m (2024: R$ 199.2m). The original-language table labels the lines 'Receita Operacional Líquida', 'Lucro Líquido' and 'EBITDA'."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[63].magnitude_text",
+      "tokens": [
+        "1,490.3",
+        "231.9",
+        "156.3",
+        "10.49%",
+        "156.3",
+        "1,490.3",
+        "15.6%"
+      ],
+      "text": "Net operating revenue R$ 1,490.3m, EBITDA R$ 231.9m and net income R$ 156.3m; net margin 10.49% (derived: 156.3 / 1,490.3); EBITDA margin 15.6% as stated."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[63].confidence_note",
+      "tokens": [
+        "2025",
+        "39"
+      ],
+      "text": "Portuguese DFP 2025 PDF p.39 checked directly; PDF page. Original-language line labels: Receita Operacional Líquida, Lucro Líquido, EBITDA. No English translation filed for this DFP; numbers quoted in original Portuguese."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[63].source_type",
+      "tokens": [
+        "3"
+      ],
+      "text": "CVM/B3 DFP financial statements (Portuguese, PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[63].source_url",
+      "tokens": [
+        "2",
+        "4",
+        "609",
+        "719",
+        "4",
+        "7",
+        "971",
+        "02",
+        "8",
+        "05",
+        "7",
+        "1",
+        "2",
+        "1",
+        "38",
+        "2",
+        "4",
+        "8",
+        "1",
+        "7",
+        "75",
+        "982",
+        "7058",
+        "2"
+      ],
+      "text": "https://api.mziq.com/mzfilemanager/v2/d/4eecf609-719e-4c7f-971f-b02a8a05c7b1/d2d1fabd-38b2-4ef8-d1c7-75eb982f7058?origin=2"
     },
     {
       "view": "ledger",
@@ -15183,6 +15529,252 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[27].ticker",
+      "tokens": [
+        "3"
+      ],
+      "text": "KEPL3"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[27].exchange",
+      "tokens": [
+        "3"
+      ],
+      "text": "B3"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[27].thesis",
+      "tokens": [
+        "96.24%",
+        "2025"
+      ],
+      "text": "Kepler Weber is a Brazilian grain silo and storage systems maker with three plants in Brazil (Panambi, Campo Grande and Criciuma); no controlling holder exists, the free float is 96.24%, and 2025 profit fell with lower revenue and EBITDA."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[27].kill_criteria[0]",
+      "tokens": [],
+      "text": "Brazilian grain harvest or farmer credit weakness cuts silo and grain-storage equipment orders."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[27].kill_criteria[1]",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Steel or freight costs rise faster than equipment prices, keeping EBITDA margin below the 2025 level."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[27].kill_criteria[2]",
+      "tokens": [],
+      "text": "Competition from global grain-handling groups or imports erodes Kepler Weber's Brazilian market position."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[27].kill_criteria[3]",
+      "tokens": [],
+      "text": "Governance or capital allocation risk rises because no controlling holder exists, including a hostile stake build or value-destructive M&A."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[64].date",
+      "tokens": [
+        "2026-10-23"
+      ],
+      "text": "2026-10-23"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[64].event_type",
+      "tokens": [
+        "2026",
+        "96.24%",
+        "3.76%",
+        "11.59%"
+      ],
+      "text": "FRE 2026: no controlling holder; free float 96.24%, non-public block 3.76%; Heller group 11.59%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[64].magnitude_text",
+      "tokens": [
+        "172,962,285",
+        "96.240%",
+        "179,720,130",
+        "6,757,845",
+        "3.760%",
+        "11.59%"
+      ],
+      "text": "Free float is 172,962,285 shares (96.240%) of 179,720,130 total shares; the non-public block is 6,757,845 shares (3.760%); no controlling holder exists and the Heller family group holds 11.59%."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[63].date",
+      "tokens": [
+        "2026-02-25"
+      ],
+      "text": "2026-02-25"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[63].event_type",
+      "tokens": [
+        "2025",
+        "1,490.3",
+        "231.9",
+        "156.3"
+      ],
+      "text": "FY2025 results: net revenue R$1,490.3m, EBITDA R$231.9m, net income R$156.3m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[63].magnitude_text",
+      "tokens": [
+        "1,490.3",
+        "231.9",
+        "156.3",
+        "10.49%",
+        "156.3",
+        "1,490.3",
+        "15.6%"
+      ],
+      "text": "Net operating revenue R$ 1,490.3m, EBITDA R$ 231.9m and net income R$ 156.3m; net margin 10.49% (derived: 156.3 / 1,490.3); EBITDA margin 15.6% as stated."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[27].market_cap.value",
+      "tokens": [
+        "1,346.10"
+      ],
+      "text": "1,346.10"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[27].market_cap.unit",
+      "tokens": [],
+      "text": "BRL m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[27].market_cap.as_of",
+      "tokens": [
+        "2026-12-23"
+      ],
+      "text": "2026-12-23"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[27].market_cap.note",
+      "tokens": [
+        "3",
+        "2026-12-23",
+        "24",
+        "3",
+        "7.49",
+        "179,720,130",
+        "1,346.1037737",
+        "1,346.10",
+        "3",
+        "2026-12-26",
+        "2026",
+        "6",
+        "179,720,130",
+        "3"
+      ],
+      "text": "B3 COTAHIST daily file for 2026-12-23 (latest file available; the 24 December file was not posted at check time): KEPL3 close R$7.49 on 179,720,130 shares = BRL 1,346.1037737m, rounded to 1,346.10m. The price date is 3 days before 2026-12-26. Shares from the FRE 2026 V6 share table (179,720,130 ordinary shares, no preferred shares). The B3 free quote file is in Portuguese (COTAHIST); price fields are numeric close prices."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[27].free_float.value",
+      "tokens": [
+        "96.24%"
+      ],
+      "text": "96.24%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[27].free_float.note",
+      "tokens": [
+        "2026",
+        "6",
+        "138",
+        "20",
+        "10",
+        "2026",
+        "172,962,285",
+        "96.240%",
+        "179,720,130",
+        "134",
+        "179,720,130",
+        "172,962,285",
+        "6,757,845",
+        "3.760%",
+        "138",
+        "172,962,285",
+        "6,757,845",
+        "179,720,130",
+        "96.24%",
+        "3.76%",
+        "100.00%",
+        "0.01"
+      ],
+      "text": "FRE 2026 V6 PDF p.138 (last change 20/10/2026): shares in circulation 172,962,285 = 96.240% of shares; total shares 179,720,130 per the share table on PDF p.134. Non-public block derived as 179,720,130 - 172,962,285 = 6,757,845 shares = 3.760%; p.138 does not itemize the block by holder. Check: 172,962,285 + 6,757,845 = 179,720,130; 96.24% + 3.76% = 100.00% within 0.01pp."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[47].name",
+      "tokens": [],
+      "text": "Kepler Weber Panambi plant"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[48].name",
+      "tokens": [],
+      "text": "Kepler Weber Campo Grande plant"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[49].name",
+      "tokens": [],
+      "text": "Kepler Weber Criciuma plant"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -15778,6 +16370,36 @@
         "2026-03-09"
       ],
       "text": "2026-03-09"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[27].ticker",
+      "tokens": [
+        "3"
+      ],
+      "text": "KEPL3"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[63].event_type",
+      "tokens": [
+        "2025",
+        "1,490.3",
+        "231.9",
+        "156.3"
+      ],
+      "text": "FY2025 results: net revenue R$1,490.3m, EBITDA R$231.9m, net income R$156.3m"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[63].date",
+      "tokens": [
+        "2026-02-25"
+      ],
+      "text": "2026-02-25"
     },
     {
       "view": "monday",
@@ -20753,6 +21375,189 @@
     },
     {
       "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[47].name",
+      "tokens": [],
+      "text": "Kepler Weber Panambi plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[27].name",
+      "tokens": [],
+      "text": "Kepler Weber S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[27].ticker",
+      "tokens": [
+        "3"
+      ],
+      "text": "KEPL3"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[27].country",
+      "tokens": [],
+      "text": "Brazil"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[47].asset_type",
+      "tokens": [],
+      "text": "Grain silo and storage systems factory"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[47].location",
+      "tokens": [],
+      "text": "Panambi, Rio Grande do Sul, Brazil"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.kepler-panambi-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[47].source_note",
+      "tokens": [
+        "2025",
+        "31"
+      ],
+      "text": "Kepler Weber DFP 2025 PDF p.31 states administrative headquarters in Sao Paulo (SP) and factories in Panambi (RS), Campo Grande (MS) and Criciuma (SC). The filing lists no Argentina plant; Argentina appears only as an export market. No coordinates are given; asset recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[48].name",
+      "tokens": [],
+      "text": "Kepler Weber Campo Grande plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[27].name",
+      "tokens": [],
+      "text": "Kepler Weber S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[27].ticker",
+      "tokens": [
+        "3"
+      ],
+      "text": "KEPL3"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[27].country",
+      "tokens": [],
+      "text": "Brazil"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[48].asset_type",
+      "tokens": [],
+      "text": "Grain silo and storage systems factory"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[48].location",
+      "tokens": [],
+      "text": "Campo Grande, Mato Grosso do Sul, Brazil"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.kepler-campo-grande-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[48].source_note",
+      "tokens": [
+        "2025",
+        "31"
+      ],
+      "text": "Kepler Weber DFP 2025 PDF p.31 states administrative headquarters in Sao Paulo (SP) and factories in Panambi (RS), Campo Grande (MS) and Criciuma (SC). No coordinates are given; asset recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[49].name",
+      "tokens": [],
+      "text": "Kepler Weber Criciuma plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[27].name",
+      "tokens": [],
+      "text": "Kepler Weber S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[27].ticker",
+      "tokens": [
+        "3"
+      ],
+      "text": "KEPL3"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[27].country",
+      "tokens": [],
+      "text": "Brazil"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[49].asset_type",
+      "tokens": [],
+      "text": "Grain silo and storage systems factory"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[49].location",
+      "tokens": [],
+      "text": "Criciuma, Santa Catarina, Brazil"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.kepler-criciuma-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[49].source_note",
+      "tokens": [
+        "2025",
+        "31"
+      ],
+      "text": "Kepler Weber DFP 2025 PDF p.31 states administrative headquarters in Sao Paulo (SP) and factories in Panambi (RS), Campo Grande (MS) and Criciuma (SC). No coordinates are given; asset recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -22485,6 +23290,139 @@
         "140120260227571640"
       ],
       "text": "https://www2.jpx.co.jp/disc/15150/140120260227571640.pdf"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[63].date",
+      "tokens": [
+        "2026-02-25"
+      ],
+      "text": "2026-02-25"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[27].ticker",
+      "tokens": [
+        "3"
+      ],
+      "text": "KEPL3"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[27].exchange",
+      "tokens": [
+        "3"
+      ],
+      "text": "B3"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[63].event_type",
+      "tokens": [
+        "2025",
+        "1,490.3",
+        "231.9",
+        "156.3"
+      ],
+      "text": "FY2025 results: net revenue R$1,490.3m, EBITDA R$231.9m, net income R$156.3m"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[63].title_original",
+      "tokens": [
+        "31",
+        "12",
+        "2025"
+      ],
+      "text": "Demonstrações Financeiras Padronizadas - 31/12/2025 - Kepler Weber S.A."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[63].summary_en",
+      "tokens": [
+        "2025",
+        "1,490.3",
+        "2024",
+        "1,607.3",
+        "231.9",
+        "15.6%",
+        "156.3",
+        "2024",
+        "199.2"
+      ],
+      "text": "Kepler Weber's Portuguese-language DFP 2025 reports net operating revenue of R$ 1,490.3m (2024: R$ 1,607.3m), EBITDA of R$ 231.9m with a 15.6% margin, and net income of R$ 156.3m (2024: R$ 199.2m). The original-language table labels the lines 'Receita Operacional Líquida', 'Lucro Líquido' and 'EBITDA'."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[63].magnitude_text",
+      "tokens": [
+        "1,490.3",
+        "231.9",
+        "156.3",
+        "10.49%",
+        "156.3",
+        "1,490.3",
+        "15.6%"
+      ],
+      "text": "Net operating revenue R$ 1,490.3m, EBITDA R$ 231.9m and net income R$ 156.3m; net margin 10.49% (derived: 156.3 / 1,490.3); EBITDA margin 15.6% as stated."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[63].confidence_note",
+      "tokens": [
+        "2025",
+        "39"
+      ],
+      "text": "Portuguese DFP 2025 PDF p.39 checked directly; PDF page. Original-language line labels: Receita Operacional Líquida, Lucro Líquido, EBITDA. No English translation filed for this DFP; numbers quoted in original Portuguese."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[63].source_type",
+      "tokens": [
+        "3"
+      ],
+      "text": "CVM/B3 DFP financial statements (Portuguese, PDF)"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[63].source_url",
+      "tokens": [
+        "2",
+        "4",
+        "609",
+        "719",
+        "4",
+        "7",
+        "971",
+        "02",
+        "8",
+        "05",
+        "7",
+        "1",
+        "2",
+        "1",
+        "38",
+        "2",
+        "4",
+        "8",
+        "1",
+        "7",
+        "75",
+        "982",
+        "7058",
+        "2"
+      ],
+      "text": "https://api.mziq.com/mzfilemanager/v2/d/4eecf609-719e-4c7f-971f-b02a8a05c7b1/d2d1fabd-38b2-4ef8-d1c7-75eb982f7058?origin=2"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -25147,8 +26085,8 @@
         "country": "All",
         "text": ""
       },
-      "shown": "19",
-      "rowCount": 19,
+      "shown": "20",
+      "rowCount": 20,
       "visibleRowIds": [
         "E01",
         "E03",
@@ -25168,12 +26106,13 @@
         "E53",
         "E55",
         "E58",
-        "E62"
+        "E62",
+        "E64"
       ],
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
-      "provId": "fig-8a4d2521ab8884cf",
-      "modalText": "19 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 0bfcb88dea74a03fe0f809f1b3f76afaf80af5bec230ea0546a85f4dae149282 · id fig-8a4d2521ab8884cf"
+      "provId": "fig-8a571e21ab90cd6f",
+      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 1f252db28a483537b07ede08572f9c021ae2b30b99f72bb13f9076c8c97b2d17 · id fig-8a571e21ab90cd6f"
     },
     {
       "name": "country",
@@ -25196,7 +26135,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 0bfcb88dea74a03fe0f809f1b3f76afaf80af5bec230ea0546a85f4dae149282 · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 1f252db28a483537b07ede08572f9c021ae2b30b99f72bb13f9076c8c97b2d17 · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -25217,7 +26156,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 0bfcb88dea74a03fe0f809f1b3f76afaf80af5bec230ea0546a85f4dae149282 · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 1f252db28a483537b07ede08572f9c021ae2b30b99f72bb13f9076c8c97b2d17 · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -25239,7 +26178,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 0bfcb88dea74a03fe0f809f1b3f76afaf80af5bec230ea0546a85f4dae149282 · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 1f252db28a483537b07ede08572f9c021ae2b30b99f72bb13f9076c8c97b2d17 · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -25261,7 +26200,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 0bfcb88dea74a03fe0f809f1b3f76afaf80af5bec230ea0546a85f4dae149282 · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 1f252db28a483537b07ede08572f9c021ae2b30b99f72bb13f9076c8c97b2d17 · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -25282,7 +26221,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 0bfcb88dea74a03fe0f809f1b3f76afaf80af5bec230ea0546a85f4dae149282 · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 1f252db28a483537b07ede08572f9c021ae2b30b99f72bb13f9076c8c97b2d17 · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -25301,7 +26240,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 0bfcb88dea74a03fe0f809f1b3f76afaf80af5bec230ea0546a85f4dae149282 · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 1f252db28a483537b07ede08572f9c021ae2b30b99f72bb13f9076c8c97b2d17 · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -25500,6 +26439,13 @@
       "marketCap": "Market cap: 2,039.00 BRL m at 2026-12-23 (B3 COTAHIST daily file for 2026-12-23 (latest file available; the 24 December file was not posted at check time): FESA3 close R$8.00 on 117,725,000 ON shares and FESA4 close R$4.66 on 235,450,000 PN shares. Market cap BRL 2,039.00m = (117,725,000 x 8.00 + 235,450,000 x 4.66) / 1,000,000 = 2,038.997m; the price date is 3 days before 2026-12-26. Share classes from the FRE 2026 V2 share table (117,725,000 ON + 235,450,000 PN = 353,175,000). The B3 free quote file is in Portuguese (COTAHIST); price fields are numeric close prices.)",
       "freeFloat": "Free float: 45.31% (FRE 2026 V2 PDF p.102 (last change 20/04/2026): shares in circulation 160,029,654, 45.312% of 353,175,000 shares (1,251,904 ON and 158,777,750 PN). Non-public block is 193,145,346 shares = 54.69% (controller 178,689,584 + treasury 14,307,400 + 148,362 residual). Check: 160,029,654 + 193,145,346 = 353,175,000; 45.31% + 54.69% = 100.00% within 0.01pp.)",
       "physicalAssets": "Physical assets: Pojuca metallurgy unit: asset registered, no free image check yet; Mina Ipueira (Andorinha): asset registered, no free image check yet; Campo Formoso chromium ore production unit: asset registered, no free image check yet",
+      "derivedLabels": []
+    },
+    {
+      "name": "Kepler Weber S.A.",
+      "marketCap": "Market cap: 1,346.10 BRL m at 2026-12-23 (B3 COTAHIST daily file for 2026-12-23 (latest file available; the 24 December file was not posted at check time): KEPL3 close R$7.49 on 179,720,130 shares = BRL 1,346.1037737m, rounded to 1,346.10m. The price date is 3 days before 2026-12-26. Shares from the FRE 2026 V6 share table (179,720,130 ordinary shares, no preferred shares). The B3 free quote file is in Portuguese (COTAHIST); price fields are numeric close prices.)",
+      "freeFloat": "Free float: 96.24% (FRE 2026 V6 PDF p.138 (last change 20/10/2026): shares in circulation 172,962,285 = 96.240% of shares; total shares 179,720,130 per the share table on PDF p.134. Non-public block derived as 179,720,130 - 172,962,285 = 6,757,845 shares = 3.760%; p.138 does not itemize the block by holder. Check: 172,962,285 + 6,757,845 = 179,720,130; 96.24% + 3.76% = 100.00% within 0.01pp.)",
+      "physicalAssets": "Physical assets: Kepler Weber Panambi plant: asset registered, no free image check yet; Kepler Weber Campo Grande plant: asset registered, no free image check yet; Kepler Weber Criciuma plant: asset registered, no free image check yet",
       "derivedLabels": []
     }
   ]

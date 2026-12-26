@@ -1231,6 +1231,91 @@
           "snippet": "Total 160.029.654 45,312%"
         }
       ]
+    },
+    {
+      "id": "kepler-weber",
+      "name": "Kepler Weber S.A.",
+      "local_name": "Kepler Weber S.A.",
+      "ticker": "KEPL3",
+      "exchange": "B3",
+      "country": "Brazil",
+      "region": "Brazil",
+      "sector": "Grain silos and storage systems",
+      "lifecycle": "Mature / cyclical",
+      "market_cap": {
+        "value": "1,346.10",
+        "unit": "BRL m",
+        "as_of": "2026-12-23",
+        "source": "https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_D23122026.ZIP",
+        "note": "B3 COTAHIST daily file for 2026-12-23 (latest file available; the 24 December file was not posted at check time): KEPL3 close R$7.49 on 179,720,130 shares = BRL 1,346.1037737m, rounded to 1,346.10m. The price date is 3 days before 2026-12-26. Shares from the FRE 2026 V6 share table (179,720,130 ordinary shares, no preferred shares). The B3 free quote file is in Portuguese (COTAHIST); price fields are numeric close prices.",
+        "value_check": {
+          "price_local": 7.49,
+          "price_as_of": "2026-12-23",
+          "share_count": 179720130,
+          "rounding_m": 0.01
+        }
+      },
+      "share_count": {
+        "value": 179720130,
+        "unit": "shares",
+        "as_of": "2026-10-20",
+        "source": "https://filemanager-cdn.mziq.com/published/4eecf609-719e-4c7f-971f-b02a8a05c7b1/935e4330-15d2-4b8f-8b72-b788c26f6469",
+        "note": "FRE 2026 Versao 6 PDF p.134 share table: 179,720,130 ordinary shares, 0 preferred shares, total 179,720,130 (100.000%); the capital-distribution table last-change date is 20/10/2026 (p.138)."
+      },
+      "controlling_holder": {
+        "name": "No controlling holder or control group; Heller family group 11.59%",
+        "stake_pct": "None (no controlling holder; non-public block 3.76%)",
+        "as_of": "2026-10-20",
+        "source": "https://filemanager-cdn.mziq.com/published/4eecf609-719e-4c7f-971f-b02a8a05c7b1/935e4330-15d2-4b8f-8b72-b788c26f6469",
+        "note": "FRE 2026 V6 PDF p.96 states the company has no controlling shareholder or majority control group. PDF p.141 states the shareholder group 'Família Heller' has 11.59% in aggregate but does not identify it as controller. Free-float table p.138 reports 172,962,285 shares in circulation (96.240% of 179,720,130); the non-public block derived as total less free float is 6,757,845 shares (3.760%) and is not itemized by holder on p.138."
+      },
+      "free_float": {
+        "value": "96.24%",
+        "as_of": "2026-10-20",
+        "source": "https://filemanager-cdn.mziq.com/published/4eecf609-719e-4c7f-971f-b02a8a05c7b1/935e4330-15d2-4b8f-8b72-b788c26f6469",
+        "note": "FRE 2026 V6 PDF p.138 (last change 20/10/2026): shares in circulation 172,962,285 = 96.240% of shares; total shares 179,720,130 per the share table on PDF p.134. Non-public block derived as 179,720,130 - 172,962,285 = 6,757,845 shares = 3.760%; p.138 does not itemize the block by holder. Check: 172,962,285 + 6,757,845 = 179,720,130; 96.24% + 3.76% = 100.00% within 0.01pp."
+      },
+      "ownership_check": {
+        "free_float_shares": 172962285,
+        "non_public_shares": 6757845,
+        "total_shares": 179720130,
+        "non_public_pct": 3.76,
+        "no_controlling_holder": true,
+        "rounding_pp": 0.01
+      },
+      "listing_check": {
+        "status": "Listed and trading on B3; no suspension, delisting notice or active takeover offer found",
+        "as_of": "2026-12-26",
+        "source": "https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_D23122026.ZIP",
+        "note": "B3 COTAHIST 2026-12-23 has KEPL3 trades; B3 and CVM filings checked on 2026-12-26. Disclosure history: the GPT merger lapsed on 2026-03-03; the Mubadala/Brazil Galaxia partial OPA auction scheduled for 2026-12-17 was not held because the 20% minimum was not reached, so the fund stays at 9.32%. No active offer, suspension or delisting notice found."
+      },
+      "thesis": "Kepler Weber is a Brazilian grain silo and storage systems maker with three plants in Brazil (Panambi, Campo Grande and Criciuma); no controlling holder exists, the free float is 96.24%, and 2025 profit fell with lower revenue and EBITDA.",
+      "kill_criteria": [
+        "Brazilian grain harvest or farmer credit weakness cuts silo and grain-storage equipment orders.",
+        "Steel or freight costs rise faster than equipment prices, keeping EBITDA margin below the 2025 level.",
+        "Competition from global grain-handling groups or imports erodes Kepler Weber's Brazilian market position.",
+        "Governance or capital allocation risk rises because no controlling holder exists, including a hostile stake build or value-destructive M&A."
+      ],
+      "assets": [
+        "kepler-panambi-plant",
+        "kepler-campo-grande-plant",
+        "kepler-criciuma-plant"
+      ],
+      "not_verified": "No Argentina plant is named in the DFP 2025 or FRE 2026; Argentina appears only as an export market, so no Argentina plant asset is recorded (not verified). The filings give no coordinates for any of the three Brazilian plants; all are recorded without coordinates and not geocoded. The FRE 2026 free-float table does not itemize the derived 6,757,845-share non-public block (3.76%) by holder, so treasury or director holdings at the free-float date are not verified. Current December 2026 free float and any post-October 2026 share-count change are not verified.",
+      "pdf_citations": [
+        {
+          "url": "https://filemanager-cdn.mziq.com/published/4eecf609-719e-4c7f-971f-b02a8a05c7b1/935e4330-15d2-4b8f-8b72-b788c26f6469",
+          "page": 134,
+          "pdf_page": 134,
+          "snippet": "179.720.130 100,000 % 0 100,000 % Qtde. total de ações"
+        },
+        {
+          "url": "https://filemanager-cdn.mziq.com/published/4eecf609-719e-4c7f-971f-b02a8a05c7b1/935e4330-15d2-4b8f-8b72-b788c26f6469",
+          "page": 138,
+          "pdf_page": 138,
+          "snippet": "Total 172.962.285 96,240%"
+        }
+      ]
     }
   ]
 }

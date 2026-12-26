@@ -2614,6 +2614,122 @@
           "snippet": "Quantidade ordinárias 1.251.904 1,063% Quantidade preferenciais 158.777.750 67,436% Total 160.029.654 45,312%"
         }
       ]
+    },
+    {
+      "id": "E64",
+      "company_id": "kepler-weber",
+      "event_type": "FY2025 results: net revenue R$1,490.3m, EBITDA R$231.9m, net income R$156.3m",
+      "category": "Operating results",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2026-02-25",
+      "date_as_of": "DFP 2025 filed 2026-02-25; financial year ended 2025-12-31",
+      "filing_date": "2026-02-25",
+      "fiscal_year_end": "2025-12-31",
+      "title_original": "Demonstrações Financeiras Padronizadas - 31/12/2025 - Kepler Weber S.A.",
+      "summary_en": "Kepler Weber's Portuguese-language DFP 2025 reports net operating revenue of R$ 1,490.3m (2024: R$ 1,607.3m), EBITDA of R$ 231.9m with a 15.6% margin, and net income of R$ 156.3m (2024: R$ 199.2m). The original-language table labels the lines 'Receita Operacional Líquida', 'Lucro Líquido' and 'EBITDA'.",
+      "magnitude_text": "Net operating revenue R$ 1,490.3m, EBITDA R$ 231.9m and net income R$ 156.3m; net margin 10.49% (derived: 156.3 / 1,490.3); EBITDA margin 15.6% as stated.",
+      "magnitude_pct": 10.49,
+      "magnitude_basis": "net income / net operating revenue (derived)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Portuguese DFP 2025 PDF p.39 checked directly; PDF page. Original-language line labels: Receita Operacional Líquida, Lucro Líquido, EBITDA. No English translation filed for this DFP; numbers quoted in original Portuguese.",
+      "thesis_effect": "watch",
+      "source_url": "https://api.mziq.com/mzfilemanager/v2/d/4eecf609-719e-4c7f-971f-b02a8a05c7b1/d2d1fabd-38b2-4ef8-d1c7-75eb982f7058?origin=2",
+      "source_type": "CVM/B3 DFP financial statements (Portuguese, PDF)",
+      "structured_fields": {
+        "fiscal_year": 2025,
+        "prior_fiscal_year": 2024,
+        "fiscal_year_end": "2025-12-31",
+        "net_revenue_brl_m": 1490.3,
+        "prior_net_revenue_brl_m": 1607.3,
+        "ebitda_brl_m": 231.9,
+        "ebitda_margin_pct": 15.6,
+        "net_income_brl_m": 156.3,
+        "prior_net_income_brl_m": 199.2,
+        "net_margin_pct": 10.49
+      },
+      "pdf_citations": [
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/4eecf609-719e-4c7f-971f-b02a8a05c7b1/d2d1fabd-38b2-4ef8-d1c7-75eb982f7058?origin=2",
+          "page": 39,
+          "pdf_page": 39,
+          "snippet": "Receita Operacional Líquida 398,7 460,1 -13,4% 423,3 -5,8% 1.490,3 1.607,3 -7,3% Lucro Líquido 64,8 50,4 28,5% 51,6 25,6% 156,3 199,2 -21,5%"
+        },
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/4eecf609-719e-4c7f-971f-b02a8a05c7b1/d2d1fabd-38b2-4ef8-d1c7-75eb982f7058?origin=2",
+          "page": 39,
+          "pdf_page": 39,
+          "snippet": "No acumulado de 2025, o EBITDA foi de R$231,9 milhões, retração de 29,4% na comparação com 2024, com margem de 15,6%."
+        }
+      ]
+    },
+    {
+      "id": "E65",
+      "company_id": "kepler-weber",
+      "event_type": "FRE 2026: no controlling holder; free float 96.24%, non-public block 3.76%; Heller group 11.59%",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-10-23",
+      "date_as_of": "FRE 2026 Versao 6 filed 2026-10-23; ownership position dated 2026-10-20",
+      "filing_date": "2026-10-23",
+      "ownership_date": "2026-10-20",
+      "title_original": "Formulário de Referência 2026 - Versão 6 - Kepler Weber S.A.",
+      "summary_en": "Kepler Weber's Portuguese-language Formulário de Referência 2026, Versão 6 states that the company has no controlling shareholder or majority control group. The capital-distribution table reports 172,962,285 shares in circulation, 96.240% of 179,720,130 total shares; the derived non-public block is 6,757,845 shares (3.760%). The shareholder group 'Família Heller' holds 11.59% in aggregate.",
+      "magnitude_text": "Free float is 172,962,285 shares (96.240%) of 179,720,130 total shares; the non-public block is 6,757,845 shares (3.760%); no controlling holder exists and the Heller family group holds 11.59%.",
+      "magnitude_pct": 96.24,
+      "magnitude_basis": "free float shares / total shares (derived)",
+      "magnitude_derived": true,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "Portuguese Formulário de Referência 2026 V6 PDF pp.96, 134, 138 and 141 checked directly; PDF pages. Original-language statements: 'A Companhia não possui acionista controlador ou grupo de controle majoritário' and 'Família Heller'; numbers quoted in original Portuguese.",
+      "thesis_effect": "watch",
+      "source_url": "https://filemanager-cdn.mziq.com/published/4eecf609-719e-4c7f-971f-b02a8a05c7b1/935e4330-15d2-4b8f-8b72-b788c26f6469",
+      "source_type": "CVM/B3 Formulário de Referência (Portuguese, PDF)",
+      "structured_fields": {
+        "reference_year": 2026,
+        "reference_version": 6,
+        "ownership_date": "2026-10-20",
+        "free_float_shares": 172962285,
+        "free_float_pct": 96.24,
+        "free_float_pct_2dp": 96.24,
+        "total_shares": 179720130,
+        "non_public_shares": 6757845,
+        "non_public_pct": 3.76,
+        "non_public_pct_2dp": 3.76,
+        "heller_group_pct": 11.59
+      },
+      "pdf_citations": [
+        {
+          "url": "https://filemanager-cdn.mziq.com/published/4eecf609-719e-4c7f-971f-b02a8a05c7b1/935e4330-15d2-4b8f-8b72-b788c26f6469",
+          "page": 96,
+          "pdf_page": 96,
+          "snippet": "A Companhia não possui acionista controlador ou grupo de controle majoritário"
+        },
+        {
+          "url": "https://filemanager-cdn.mziq.com/published/4eecf609-719e-4c7f-971f-b02a8a05c7b1/935e4330-15d2-4b8f-8b72-b788c26f6469",
+          "page": 134,
+          "pdf_page": 134,
+          "snippet": "179.720.130 100,000 % 0 100,000 % Qtde. total de ações"
+        },
+        {
+          "url": "https://filemanager-cdn.mziq.com/published/4eecf609-719e-4c7f-971f-b02a8a05c7b1/935e4330-15d2-4b8f-8b72-b788c26f6469",
+          "page": 138,
+          "pdf_page": 138,
+          "snippet": "Quantidade ordinárias 172.962.285 96,240% Quantidade preferenciais 0 0,000% Total 172.962.285 96,240%"
+        },
+        {
+          "url": "https://filemanager-cdn.mziq.com/published/4eecf609-719e-4c7f-971f-b02a8a05c7b1/935e4330-15d2-4b8f-8b72-b788c26f6469",
+          "page": 141,
+          "pdf_page": 141,
+          "snippet": "cuja participação conjunta, até a data de publicação deste formulário, corresponde a 11,59%."
+        }
+      ]
     }
   ]
 }
