@@ -98,9 +98,44 @@ def static_narrow_check():
     return 0
 
 
+def static_deep_link_check():
+    """Browser-free guard that ledger filters live in the hash and are applied on boot and hashchange."""
+    findings = []
+    try:
+        app_src = (ROOT / "app.js").read_text(encoding="utf-8")
+    except Exception as e:  # noqa: BLE001
+        print(f'check_ui_states.py: FAIL [deep link] app.js expected="readable source" actual="{e}"')
+        return 1
+
+    def need(label, pattern):
+        if not re.search(pattern, app_src, re.S):
+            findings.append(f'app.js {label} expected="present" actual="missing"')
+
+    need("ledgerHash function", r"function ledgerHash\(\)\s*\{[^}]*decision=[^}]*country=[^}]*text=")
+    need("parseHash function", r"function parseHash\(raw\)\s*\{")
+    need("parseHash ledger query branch", r'if \(hash\.indexOf\("ledger\?"\) === 0\) \{[\s\S]{0,300}?new URLSearchParams\(hash\.slice\("ledger\?"\.length\)\)')
+    need("syncLedgerHash writes hash", r"function syncLedgerHash\(\)\s*\{[^}]*history\.replaceState\(null,\s*\"\",\s*h\)")
+    need("applyHash restores ledger filters", r"function applyHash\(raw\)\s*\{[^}]*STATE\.ledger\.decision\s*=[^}]*STATE\.ledger\.country\s*=[^}]*STATE\.ledger\.text\s*=")
+    need("boot applies hash", r"applyHash\(location\.hash\)")
+    need("hashchange applies hash", r"window\.addEventListener\(\"hashchange\"[\s\S]*?applyHash\(raw\);")
+    need("decision handler syncs hash", r"if \(fd\) fd\.onchange = \(\) => \{ STATE\.ledger\.decision = fd\.value; syncLedgerHash\(\); render\(\); \};")
+    need("country handler syncs hash", r"if \(fc\) fc\.onchange = \(\) => \{ STATE\.ledger\.country = fc\.value; syncLedgerHash\(\); render\(\); \};")
+    need("text handler syncs hash", r"STATE\.ledger\.text = ft\.value;\s*syncLedgerHash\(\);",)
+    need("setView keeps ledger filters in hash", r"function setView\(v\)\s*\{[^}]*const target = \"#\" \+ \(v === \"ledger\" \? ledgerHash\(\) : v\);")
+    if findings:
+        for f in findings:
+            print(f"check_ui_states.py: FAIL [deep link] {f}")
+        print(f"check_ui_states.py: FAIL [deep link] ({len(findings)} problem(s))")
+        return 1
+    print("check_ui_states.py: PASS --static [deep link] (ledger filters are encoded in the hash, parsed on boot and hashchange, restored by applyHash and synced by every ledger filter handler)")
+    return 0
+
+
 def main():
     if "--static" in sys.argv[1:]:
-        return static_narrow_check()
+        rc1 = static_narrow_check()
+        rc2 = static_deep_link_check()
+        return 1 if (rc1 or rc2) else 0
     runner = SCRIPTS / "ui_states_runner.js"
     offline = ROOT / "dist" / "smallcap-codex-offline.html"
     if not runner.is_file():

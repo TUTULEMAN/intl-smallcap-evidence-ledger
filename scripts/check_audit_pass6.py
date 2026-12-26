@@ -882,6 +882,40 @@ def proof_17_static():
     return [record("static narrow CSS guard (no browser)", "PATH='' python3 scripts/check_ui_states.py --static", code, text, "[narrow layout]")]
 
 
+def proof_18_browser():
+    """Ledger filter state lives in the hash, deep links apply filters, reload keeps them."""
+    out = []
+
+    dst, _td = copy_repo()
+    mutate(
+        dst / "app.js",
+        '    if (hash.indexOf("ledger?") === 0) {\n      const params = new URLSearchParams(hash.slice("ledger?".length));',
+        '    if (hash.indexOf("ledger?") === 0) {\n      return { view: "ledger", unknown: "", filters: { decision: "All", country: "All", text: "" } };\n      const params = new URLSearchParams(hash.slice("ledger?".length));',
+    )
+    run([sys.executable, "scripts/make_offline_bundle.py"], dst, timeout=60)
+    code, text = run([sys.executable, "scripts/check_ui_states.py"], dst, timeout=240)
+    out.append(record("browser filtered ledger deep link ignores hash filters", "check_ui_states.py with parseHash returning default ledger filters for ledger? query", code, text, "ledger filtered deep link"))
+
+    dst2, _td2 = copy_repo()
+    mutate(dst2 / "app.js", "    if (parsed.filters) {", "    if (false && parsed.filters) {")
+    run([sys.executable, "scripts/make_offline_bundle.py"], dst2, timeout=60)
+    code, text = run([sys.executable, "scripts/check_ui_states.py"], dst2, timeout=240)
+    out.append(record("browser reload drops ledger filters", "check_ui_states.py with applyHash ignoring parsed ledger filters", code, text, "ledger filter reload"))
+    return out
+
+
+def proof_18_static():
+    """Browser-free guard catches a ledger filter handler that does not sync the hash."""
+    dst, _td = copy_repo()
+    mutate(
+        dst / "app.js",
+        "if (fd) fd.onchange = () => { STATE.ledger.decision = fd.value; syncLedgerHash(); render(); };",
+        "if (fd) fd.onchange = () => { STATE.ledger.decision = fd.value; render(); };",
+    )
+    code, text = run([sys.executable, "scripts/check_ui_states.py", "--static"], dst, env=NO_BROWSER_ENV, timeout=30)
+    return [record("static deep link hash guard (no browser)", "PATH='' python3 scripts/check_ui_states.py --static", code, text, "[deep link]")]
+
+
 PROOFS = {
     1: (proof_1_browser, proof_1_static),
     2: (proof_2, None),
@@ -900,6 +934,7 @@ PROOFS = {
     15: (proof_15_browser, proof_15_static),
     16: (proof_16_browser, proof_16_static),
     17: (proof_17_browser, proof_17_static),
+    18: (proof_18_browser, proof_18_static),
 }
 
 

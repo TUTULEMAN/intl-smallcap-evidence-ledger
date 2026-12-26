@@ -43,8 +43,37 @@ const UNKNOWN_SENTENCE = "Unknown link. Showing What changed instead.";
 const NO_MATCH_SENTENCE = "No rows match these filters.";
 const NO_PHYS_COMPANY_SENTENCE = "No physical check for this name yet.";
 const NO_PHYS_ASSET_SENTENCE = "No physical observation.";
+const DATA_COMPANIES = JSON.parse(fs.readFileSync(path.join(ROOT, "data/companies.json"), "utf8")).companies;
+const DATA_EVIDENCE = JSON.parse(fs.readFileSync(path.join(ROOT, "data/evidence.json"), "utf8")).rows;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const clean = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
+function expectedLedgerIds(decision, country, text) {
+  const co = new Map(DATA_COMPANIES.map((c) => [c.id, c]));
+  const q = String(text || "").trim().toLowerCase();
+  return DATA_EVIDENCE.filter((r) => {
+    if (decision && decision !== "All" && !(r.decisions || []).includes(decision)) return false;
+    const c = co.get(r.company_id);
+    if (country && country !== "All" && (!c || c.country !== country)) return false;
+    if (q) {
+      const hay = [c.name, c.ticker, c.sector, r.event_type, r.category, r.summary_en, r.magnitude_text].join(" ").toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  }).map((r) => r.id).sort();
+}
+async function ledgerState(page) {
+  return await page.evaluate(() => {
+    const clean = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
+    return {
+      dec: (document.querySelector("#f-dec") || {}).value,
+      country: (document.querySelector("#f-country") || {}).value,
+      text: (document.querySelector("#f-text") || {}).value,
+      hash: location.hash,
+      shown: clean((document.querySelector("#view .filters .small strong") || {}).textContent || ""),
+      ids: Array.from(document.querySelectorAll("#view tbody tr[data-row]")).map((tr) => tr.getAttribute("data-row")).filter(Boolean).sort(),
+    };
+  });
+}
 const failures = [];
 const consoleErrors = [];
 let passed = 0;
@@ -177,8 +206,49 @@ async function verify(page, watcher, before, state, view, h1, sentences, extra) 
       watcher.tag.state = "reload mid-view"; watcher.tag.view = v;
       await page.reload({ waitUntil: "networkidle" });
       await page.waitForSelector("#tabs button");
-      await verify(page, watcher, before, "reload mid-view", v, H1[v], SENTENCE[v]);
+      const reloadExtra = v === "ledger" ? async (p) => {
+        const r = await ledgerState(p);
+        const want = expectedLedgerIds("All", "All", "Heidelberg");
+        const ok = r.dec === "All" && r.country === "All" && r.text === "Heidelberg" && r.ids.join(",") === want.join(",") && /text=Heidelberg/.test(r.hash);
+        return { ok, expected: `reload keeps hash text=Heidelberg, filters All/All/Heidelberg and rows ${want.join(" ")}`, actual: `hash=${r.hash} dec=${r.dec} country=${r.country} text=${r.text} rows=${r.ids.join(" ")}`, why: "reload dropped ledger filters or their hash state" };
+      } : null;
+      await verify(page, watcher, before, "reload mid-view", v, H1[v], SENTENCE[v], reloadExtra);
     }
+
+    /* ---------- ledger filter deep link, hash update and reload persistence ---------- */
+    await page.goto(base + "?filtered=1#ledger?decision=Add&country=India&text=MOIL", { waitUntil: "networkidle" });
+    await page.waitForSelector("#tabs button");
+    before = watcher.errors.length;
+    watcher.tag.state = "ledger filtered deep link"; watcher.tag.view = "ledger (decision=Add, country=India, text=MOIL)";
+    await verify(page, watcher, before, "ledger filtered deep link", "ledger", H1.ledger, SENTENCE.ledger, async (p) => {
+      const r = await ledgerState(p);
+      const want = expectedLedgerIds("Add", "India", "MOIL");
+      const ok = r.dec === "Add" && r.country === "India" && r.text === "MOIL" && r.ids.join(",") === want.join(",") && r.shown === String(want.length) && r.hash === "#ledger?decision=Add&country=India&text=MOIL";
+      return { ok, expected: `deep link opens Add/India/MOIL with hash #ledger?decision=Add&country=India&text=MOIL and rows ${want.join(" ")}`, actual: `hash=${r.hash} dec=${r.dec} country=${r.country} text=${r.text} shown=${r.shown} rows=${r.ids.join(" ")}`, why: "filtered ledger deep link did not apply its hash filters" };
+    });
+
+    before = watcher.errors.length;
+    watcher.tag.state = "ledger filter change updates hash"; watcher.tag.view = "ledger";
+    await page.selectOption("#f-dec", "Enter");
+    await page.selectOption("#f-country", "All");
+    await page.fill("#f-text", "buyback");
+    await page.waitForTimeout(80);
+    const wantChanged = expectedLedgerIds("Enter", "All", "buyback");
+    await verify(page, watcher, before, "ledger filter change updates hash", "ledger", H1.ledger, SENTENCE.ledger, async (p) => {
+      const r = await ledgerState(p);
+      const ok = r.dec === "Enter" && r.country === "All" && r.text === "buyback" && r.ids.join(",") === wantChanged.join(",") && r.hash === "#ledger?decision=Enter&text=buyback";
+      return { ok, expected: `filter change writes hash #ledger?decision=Enter&text=buyback and rows ${wantChanged.join(" ")}`, actual: `hash=${r.hash} dec=${r.dec} country=${r.country} text=${r.text} rows=${r.ids.join(" ")}`, why: "ledger filter change did not update the hash" };
+    });
+
+    before = watcher.errors.length;
+    watcher.tag.state = "ledger filter reload"; watcher.tag.view = "ledger";
+    await page.reload({ waitUntil: "networkidle" });
+    await page.waitForSelector("#tabs button");
+    await verify(page, watcher, before, "ledger filter reload", "ledger", H1.ledger, SENTENCE.ledger, async (p) => {
+      const r = await ledgerState(p);
+      const ok = r.dec === "Enter" && r.country === "All" && r.text === "buyback" && r.ids.join(",") === wantChanged.join(",") && r.hash === "#ledger?decision=Enter&text=buyback";
+      return { ok, expected: `reload keeps hash #ledger?decision=Enter&text=buyback, filters Enter/All/buyback and rows ${wantChanged.join(" ")}`, actual: `hash=${r.hash} dec=${r.dec} country=${r.country} text=${r.text} rows=${r.ids.join(" ")}`, why: "reload dropped the ledger filter state" };
+    });
 
     /* ---------- ledger filter/search with no matches ---------- */
     await page.goto(base + "?nomatch=1#ledger", { waitUntil: "networkidle" });

@@ -788,11 +788,12 @@
   function bindView() {
     if (STATE.view === "ledger") {
       const fd = $("#f-dec"), fc = $("#f-country"), ft = $("#f-text");
-      if (fd) fd.onchange = () => { STATE.ledger.decision = fd.value; render(); };
-      if (fc) fc.onchange = () => { STATE.ledger.country = fc.value; render(); };
+      if (fd) fd.onchange = () => { STATE.ledger.decision = fd.value; syncLedgerHash(); render(); };
+      if (fc) fc.onchange = () => { STATE.ledger.country = fc.value; syncLedgerHash(); render(); };
       if (ft) {
         ft.oninput = () => {
           STATE.ledger.text = ft.value;
+          syncLedgerHash();
           const pos = ft.selectionStart;
           render();
           const el = $("#f-text"); if (el) { el.focus(); el.setSelectionRange(pos, pos); }
@@ -843,10 +844,56 @@
     });
   }
 
+  function validViews() {
+    return ["changed", "ledger", "contracts", "monday", "exceptions", "physical"].concat(DECISIONS.map((d) => "dec-" + d.key));
+  }
+
+  function ledgerHash() {
+    const L = STATE.ledger;
+    const parts = [];
+    if (L.decision && L.decision !== "All") parts.push("decision=" + encodeURIComponent(L.decision));
+    if (L.country && L.country !== "All") parts.push("country=" + encodeURIComponent(L.country));
+    if (L.text && L.text.trim()) parts.push("text=" + encodeURIComponent(L.text));
+    return "ledger" + (parts.length ? "?" + parts.join("&") : "");
+  }
+
+  function syncLedgerHash() {
+    if (STATE.view !== "ledger") return;
+    const h = "#" + ledgerHash();
+    if (location.hash !== h) history.replaceState(null, "", h);
+  }
+
+  function parseHash(raw) {
+    const hash = String(raw || "").replace(/^#/, "");
+    if (hash === "ledger") {
+      return { view: "ledger", unknown: "", filters: { decision: "All", country: "All", text: "" } };
+    }
+    if (hash.indexOf("ledger?") === 0) {
+      const params = new URLSearchParams(hash.slice("ledger?".length));
+      return { view: "ledger", unknown: "", filters: { decision: params.get("decision") || "All", country: params.get("country") || "All", text: params.get("text") || "" } };
+    }
+    if (validViews().includes(hash)) return { view: hash, unknown: "", filters: null };
+    return { view: "changed", unknown: hash, filters: null };
+  }
+
+  function applyHash(raw) {
+    const parsed = parseHash(raw);
+    if (parsed.filters) {
+      const countries = new Set(D.companies.map((c) => c.country));
+      const decisions = new Set(["All"].concat(DECISIONS.map((d) => d.key)));
+      STATE.ledger.decision = decisions.has(parsed.filters.decision) ? parsed.filters.decision : "All";
+      STATE.ledger.country = (parsed.filters.country === "All" || countries.has(parsed.filters.country)) ? parsed.filters.country : "All";
+      STATE.ledger.text = String(parsed.filters.text || "").slice(0, 200);
+    }
+    STATE.view = parsed.view;
+    STATE.unknownHash = parsed.unknown;
+  }
+
   function setView(v) {
     STATE.view = v;
     STATE.unknownHash = "";
-    if (location.hash !== "#" + v) history.replaceState(null, "", "#" + v);
+    const target = "#" + (v === "ledger" ? ledgerHash() : v);
+    if (location.hash !== target) history.replaceState(null, "", target);
     render();
   }
 
@@ -871,10 +918,7 @@
       $("#asof-date").textContent = D.site.as_of;
       $("#owner-line").textContent = `${D.site.owner} · ${D.site.owner_mailing_address}`;
       $("#foot-meta").innerHTML = `Evidence rows: <span data-pf="data/evidence.json" data-pd="rows.length">${D.evidence.rows.length}</span> · Companies: <span data-pf="data/companies.json" data-pd="companies.length">${D.companies.length}</span> · Physical checks: <span data-pf="data/physical_checks.json" data-pd="as_of">${esc(D.checks.as_of)}</span>`;
-      const hash = location.hash.replace("#", "");
-      const valid = ["changed", "ledger", "contracts", "monday", "exceptions", "physical"].concat(DECISIONS.map((d) => "dec-" + d.key));
-      STATE.unknownHash = hash && !valid.includes(hash) ? hash : "";
-      STATE.view = valid.includes(hash) ? hash : "changed";
+      applyHash(location.hash);
       $$("[data-zoom]").forEach((b) => { b.onclick = () => setZoom(b.getAttribute("data-zoom")); });
       const zr = $("#zoom-range"); if (zr) zr.oninput = () => setZoom(zr.value);
       setZoom(new URLSearchParams(location.search).get("zoom") || 1, false, true);
@@ -897,18 +941,12 @@
 
   window.addEventListener("hashchange", () => {
     if (!D) return;
-    const hash = location.hash.replace("#", "");
-    if (!hash || hash === STATE.view) return;
-    const ok = ["changed", "ledger", "contracts", "monday", "exceptions", "physical"].concat(DECISIONS.map((d) => "dec-" + d.key));
-    if (ok.includes(hash)) {
-      STATE.unknownHash = "";
-      STATE.view = hash;
-      render();
-    } else {
-      STATE.unknownHash = hash;
-      STATE.view = "changed";
-      render();
-    }
+    const raw = location.hash;
+    if (!raw || raw === "#") return;
+    const current = "#" + (STATE.view === "ledger" ? ledgerHash() : STATE.view);
+    if (raw === current && !STATE.unknownHash) return;
+    applyHash(raw);
+    render();
   });
 
   document.addEventListener("click", (e) => {
