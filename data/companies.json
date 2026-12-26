@@ -1,5 +1,5 @@
 {
-  "note": "Starter universe for the open-source research tool. 21 international small-cap asset-heavy / orphan names. Every figure states its source and as-of date, or is marked missing as 'not checked' or 'not enough data'.",
+  "note": "Starter universe for the open-source research tool. 22 international small-cap asset-heavy / orphan names. Every figure states its source and as-of date, or is marked missing as 'not checked' or 'not enough data'.",
   "companies": [
     {
       "id": "nittetsu-mining",
@@ -777,6 +777,61 @@
         "tungho-miaoli-plant",
         "tungho-kaohsiung-jiaxing",
         "tungho-kaohsiung-daye"
+      ]
+    },
+    {
+      "id": "tpi-polene",
+      "name": "TPI Polene Public Company Limited",
+      "local_name": "TPI Polene Public Company Limited",
+      "ticker": "TPIPL",
+      "exchange": "SET",
+      "country": "Thailand",
+      "region": "Thailand",
+      "sector": "Cement, construction materials and petrochemicals",
+      "lifecycle": "Mature / cyclical",
+      "market_cap": {
+        "value": "14,580.13",
+        "unit": "THB m",
+        "as_of": "2026-12-25",
+        "source": "https://www.set.or.th/en/market/product/stock/quote/TPIPL/factsheet",
+        "note": "SET factsheet for TPIPL (as of 2026-12-25): price THB 0.77, paid-up capital THB 18,935.24m, market cap THB 14,580.13m. The annual report records paid-up capital THB 18,935.235m = 18,935,235,000 shares at THB 1 par at 2025-12-31; SET's two-decimal paid-up figure rounds to THB 18,935.24m. 18,935,235,000 x THB 0.77 = THB 14,580.13m, matching the factsheet; the small paid-up gap is rounding only."
+      },
+      "share_count": {
+        "value": 18935235000,
+        "unit": "shares",
+        "as_of": "2025-12-31",
+        "source": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+        "note": "Annual Registration Statement / Annual Report 2025 (56-1 One Report) PDF p.109: paid-up capital THB 18,935.235m consisting of 18,935,235,000 ordinary shares at THB 1 par at 2025-12-31."
+      },
+      "controlling_holder": {
+        "name": "Leophairatana family group",
+        "stake_pct": "64.93",
+        "as_of": "2025-12-30",
+        "source": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+        "note": "Annual Report 2025 PDF p.109: individuals and companies in which Leophairatana family members are major shareholders hold a combined 64.93%. PDF p.108: at 30 December 2025 Leophairatana Enterprises held 4,794,734,490 shares (25.32%) and Thai Petrochemical Industry held 4,779,396,070 shares (25.24%)."
+      },
+      "free_float": {
+        "value": "33.22%",
+        "as_of": "2026-03-12",
+        "source": "https://www.set.or.th/en/market/product/stock/quote/TPIPL/factsheet",
+        "note": "SET factsheet (as of 2026-12-25) states free float 33.22% held by 21,260 shareholders as of 2026-03-12 and foreign holding 1.34%. The annual report reports free float 32.29% across 21,561 persons at 31 March 2025; both are stated and the SET figure is later."
+      },
+      "listing_check": {
+        "status": "Listed; no takeover, suspension or alert notice found",
+        "as_of": "2026-12-26",
+        "source": "https://www.set.or.th/en/market/product/stock/quote/TPIPL/factsheet",
+        "note": "Checked the SET factsheet for TPIPL (as of 2026-12-25; listed 1990-11-20) and available SET news and notices on 2026-12-26; no takeover, suspension or alert notice found."
+      },
+      "thesis": "Thailand's large cement producer also runs LDPE/EVA petrochemical plants at Rayong, so the case depends on domestic cement demand, energy costs and petrochemical spreads.",
+      "kill_criteria": [
+        "Thai cement demand stays weak while energy and clinker costs rise, compressing cement margins.",
+        "LDPE/EVA spreads narrow or ethylene supply from IRPC is disrupted.",
+        "Carbon charges, kiln environmental orders or limestone-mining rules raise costs or cut output.",
+        "High net interest-bearing debt leaves little room if cement or petrochemical spreads fall."
+      ],
+      "assets": [
+        "tpipl-kaeng-khoi-cement",
+        "tpipl-rayong-petrochemical"
       ]
     }
   ]

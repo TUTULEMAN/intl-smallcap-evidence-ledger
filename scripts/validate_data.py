@@ -851,13 +851,13 @@ def main():
         if c["id"] in cids:
             err(f"duplicate company id {c['id']}")
         cids.add(c["id"])
-        if c["region"] not in {"Japan", "Korea", "Europe", "India", "Taiwan"}:
+        if c["region"] not in {"Japan", "Korea", "Europe", "India", "Taiwan", "Thailand"}:
             err(f"company {c['id']} unexpected region {c['region']}")
     if len(comp) < 10:
         err(f"only {len(comp)} companies; at least 10 required")
     else:
         ok(f"{len(comp)} companies in starter universe")
-    for region in ["Japan", "Korea", "Europe", "India", "Taiwan"]:
+    for region in ["Japan", "Korea", "Europe", "India", "Taiwan", "Thailand"]:
         n = sum(1 for c in comp if c["region"] == region)
         if n == 0:
             err(f"no company from region {region}")

@@ -512,6 +512,40 @@
       "source": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
       "source_note": "English FY2025 annual report section on addresses of the head office, branch offices and factories places the Kaohsiung Works - Daye in Siaogang District, Kaohsiung City, Taiwan; the filing gives no coordinates, so the asset is recorded with no coordinates and not geocoded.",
       "geocode_query": null
+    },
+    {
+      "id": "tpipl-kaeng-khoi-cement",
+      "company_id": "tpi-polene",
+      "name": "Kaeng Khoi cement plant",
+      "location": "Kaeng Khoi District, Saraburi Province, Thailand",
+      "asset_type": "Cement plant, four production lines, 13.5m tonnes per year capacity",
+      "source": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+      "source_note": "Annual Registration Statement / Annual Report 2025, PDF p.64: cement production plant with four production lines in Kaeng Khoi District, Saraburi Province, capacity 13.5 million tons per year. The filing gives no coordinates; asset recorded with no coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 64,
+          "snippet": "Cement production plant with four production lines is located in Kaeng Khoi District, Saraburi Province, with a total production capacity of 13.5 million tons per year."
+        }
+      ]
+    },
+    {
+      "id": "tpipl-rayong-petrochemical",
+      "company_id": "tpi-polene",
+      "name": "Rayong LDPE/EVA plants",
+      "location": "IRPC petrochemical production centre, Rayong Province, Thailand",
+      "asset_type": "Two LDPE/EVA resin plants, 158,000 tonnes per year combined capacity",
+      "source": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+      "source_note": "Annual Registration Statement / Annual Report 2025, PDF p.77: two LDPE plastic resin factories within IRPC's petrochemical production center in Rayong Province, combined capacity about 158,000 tons per year. The filing gives no coordinates; asset recorded with no coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 77,
+          "snippet": "The Company operates two LDPE plastic resins factories, covering an area of 42.5 rai within IRPC’s petrochemical production center in Rayong Province."
+        }
+      ]
     }
   ]
 }

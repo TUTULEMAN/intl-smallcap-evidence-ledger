@@ -458,6 +458,24 @@
     {
       "view": "dec-Enter",
       "file": "data/companies.json",
+      "field": "companies[21].ticker",
+      "tokens": [],
+      "text": "TPIPL"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[50].event_type",
+      "tokens": [
+        "2025",
+        "36,381",
+        "2,673"
+      ],
+      "text": "FY2025 annual report: revenue THB 36,381m and net profit THB 2,673m"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
       "field": "companies[0].ticker",
       "tokens": [
         "1515"
@@ -608,6 +626,13 @@
         "2015"
       ],
       "text": "2015"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
+      "field": "companies[21].ticker",
+      "tokens": [],
+      "text": "TPIPL"
     },
     {
       "view": "dec-Enter",
@@ -917,6 +942,43 @@
       "field": "rows[5].event_type",
       "tokens": [],
       "text": "Plant accident notice"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[21].ticker",
+      "tokens": [],
+      "text": "TPIPL"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[50].event_type",
+      "tokens": [
+        "2025",
+        "36,381",
+        "2,673"
+      ],
+      "text": "FY2025 annual report: revenue THB 36,381m and net profit THB 2,673m"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[21].ticker",
+      "tokens": [],
+      "text": "TPIPL"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[51].event_type",
+      "tokens": [
+        "2025",
+        "64.93%",
+        "32.29%",
+        "2025"
+      ],
+      "text": "FY2025 annual report: Leophairatana family group holds 64.93%; free float 32.29% at March 2025"
     },
     {
       "view": "dec-Hold",
@@ -1275,6 +1337,13 @@
         "2015"
       ],
       "text": "2015"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[21].ticker",
+      "tokens": [],
+      "text": "TPIPL"
     },
     {
       "view": "dec-Hold",
@@ -5072,6 +5141,249 @@
         "2026"
       ],
       "text": "https://www.bulten.com/en/news/press-releases?slug=press-release-from-the-annual-general-meeting-of-bulten-ab-april-23-2026"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[50].date",
+      "tokens": [
+        "2026-04-20"
+      ],
+      "text": "2026-04-20"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[21].ticker",
+      "tokens": [],
+      "text": "TPIPL"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[21].exchange",
+      "tokens": [],
+      "text": "SET"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[50].event_type",
+      "tokens": [
+        "2025",
+        "36,381",
+        "2,673"
+      ],
+      "text": "FY2025 annual report: revenue THB 36,381m and net profit THB 2,673m"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[50].title_original",
+      "tokens": [
+        "2025",
+        "56",
+        "1"
+      ],
+      "text": "TPI Polene Public Company Limited Annual Registration Statement / Annual Report 2025 (56-1 One Report)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[50].summary_en",
+      "tokens": [
+        "2025",
+        "36,381",
+        "2024",
+        "37,862",
+        "9,176",
+        "2,673",
+        "2024",
+        "2,425",
+        "0.106",
+        "2024",
+        "0.076",
+        "18,935",
+        "1.00"
+      ],
+      "text": "TPI Polene reported FY2025 total revenue of THB 36,381m (FY2024: THB 37,862m), gross profit of THB 9,176m and net profit of THB 2,673m (FY2024: THB 2,425m). Earnings per share were THB 0.106 (FY2024: THB 0.076) and paid-up capital was THB 18,935m with par value THB 1.00."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[50].magnitude_text",
+      "tokens": [
+        "36,381",
+        "2,673",
+        "0.106",
+        "2025"
+      ],
+      "text": "Total revenue THB 36,381m and net profit THB 2,673m; earnings per share THB 0.106 (all stated in the FY2025 annual report)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[50].confidence_note",
+      "tokens": [
+        "2025",
+        "56",
+        "1",
+        "18"
+      ],
+      "text": "English Annual Registration Statement / Annual Report 2025 (56-1 One Report) PDF p.18 checked; page references are PDF pages."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[50].source_type",
+      "tokens": [
+        "56",
+        "1"
+      ],
+      "text": "SET annual registration statement (56-1 One Report)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[50].source_url",
+      "tokens": [
+        "56",
+        "1",
+        "1364",
+        "56",
+        "1",
+        "2025"
+      ],
+      "text": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[51].date",
+      "tokens": [
+        "2026-04-20"
+      ],
+      "text": "2026-04-20"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[21].ticker",
+      "tokens": [],
+      "text": "TPIPL"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[21].exchange",
+      "tokens": [],
+      "text": "SET"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[51].event_type",
+      "tokens": [
+        "2025",
+        "64.93%",
+        "32.29%",
+        "2025"
+      ],
+      "text": "FY2025 annual report: Leophairatana family group holds 64.93%; free float 32.29% at March 2025"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[51].title_original",
+      "tokens": [
+        "2025",
+        "56",
+        "1"
+      ],
+      "text": "TPI Polene Public Company Limited Annual Registration Statement / Annual Report 2025 (56-1 One Report)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[51].summary_en",
+      "tokens": [
+        "30",
+        "2025",
+        "4,794,734,490",
+        "25.32%",
+        "4,779,396,070",
+        "25.24%",
+        "64.93%",
+        "21,561",
+        "32.29%",
+        "31",
+        "2025",
+        "31",
+        "2025",
+        "18,935.235",
+        "18,935,235,000",
+        "1"
+      ],
+      "text": "At 30 December 2025 Leophairatana Enterprises held 4,794,734,490 shares (25.32%) and Thai Petrochemical Industry held 4,779,396,070 shares (25.24%). The annual report states that the Leophairatana family group held a combined 64.93% and that minority shareholders (free float) were 21,561 persons or 32.29% as of 31 March 2025. At 31 December 2025 paid-up capital was THB 18,935.235m in 18,935,235,000 ordinary shares at THB 1 par."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[51].magnitude_text",
+      "tokens": [
+        "4,794,734,490",
+        "25.32%",
+        "4,779,396,070",
+        "25.24%",
+        "30",
+        "2025",
+        "64.93%",
+        "32.29%",
+        "21,561",
+        "31",
+        "2025",
+        "18,935.235",
+        "18,935,235,000",
+        "1"
+      ],
+      "text": "Leophairatana Enterprises 4,794,734,490 shares = 25.32% and Thai Petrochemical Industry 4,779,396,070 shares = 25.24% (both stated, as of 30 December 2025). The Leophairatana family group held 64.93% (stated) and free float was 32.29% across 21,561 persons at 31 March 2025 (stated). Paid-up capital THB 18,935.235m = 18,935,235,000 shares at THB 1 par (stated)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[51].confidence_note",
+      "tokens": [
+        "2025",
+        "56",
+        "1",
+        "108",
+        "109"
+      ],
+      "text": "English Annual Registration Statement / Annual Report 2025 (56-1 One Report) PDF pp.108 and 109 checked; page references are PDF pages."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[51].source_type",
+      "tokens": [
+        "56",
+        "1"
+      ],
+      "text": "SET annual registration statement (56-1 One Report)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[51].source_url",
+      "tokens": [
+        "56",
+        "1",
+        "1364",
+        "56",
+        "1",
+        "2025"
+      ],
+      "text": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025"
     },
     {
       "view": "ledger",
@@ -11682,6 +11994,175 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[21].ticker",
+      "tokens": [],
+      "text": "TPIPL"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[21].thesis",
+      "tokens": [],
+      "text": "Thailand's large cement producer also runs LDPE/EVA petrochemical plants at Rayong, so the case depends on domestic cement demand, energy costs and petrochemical spreads."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[21].kill_criteria[0]",
+      "tokens": [],
+      "text": "Thai cement demand stays weak while energy and clinker costs rise, compressing cement margins."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[21].kill_criteria[1]",
+      "tokens": [],
+      "text": "LDPE/EVA spreads narrow or ethylene supply from IRPC is disrupted."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[21].kill_criteria[2]",
+      "tokens": [],
+      "text": "Carbon charges, kiln environmental orders or limestone-mining rules raise costs or cut output."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[21].kill_criteria[3]",
+      "tokens": [],
+      "text": "High net interest-bearing debt leaves little room if cement or petrochemical spreads fall."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[50].date",
+      "tokens": [
+        "2026-04-20"
+      ],
+      "text": "2026-04-20"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[50].event_type",
+      "tokens": [
+        "2025",
+        "36,381",
+        "2,673"
+      ],
+      "text": "FY2025 annual report: revenue THB 36,381m and net profit THB 2,673m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[50].magnitude_text",
+      "tokens": [
+        "36,381",
+        "2,673",
+        "0.106",
+        "2025"
+      ],
+      "text": "Total revenue THB 36,381m and net profit THB 2,673m; earnings per share THB 0.106 (all stated in the FY2025 annual report)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[21].market_cap.value",
+      "tokens": [
+        "14,580.13"
+      ],
+      "text": "14,580.13"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[21].market_cap.unit",
+      "tokens": [],
+      "text": "THB m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[21].market_cap.as_of",
+      "tokens": [
+        "2026-12-25"
+      ],
+      "text": "2026-12-25"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[21].market_cap.note",
+      "tokens": [
+        "2026-12-25",
+        "0.77",
+        "18,935.24",
+        "14,580.13",
+        "18,935.235",
+        "18,935,235,000",
+        "1",
+        "2025-12-31",
+        "18,935.24",
+        "18,935,235,000",
+        "0.77",
+        "14,580.13"
+      ],
+      "text": "SET factsheet for TPIPL (as of 2026-12-25): price THB 0.77, paid-up capital THB 18,935.24m, market cap THB 14,580.13m. The annual report records paid-up capital THB 18,935.235m = 18,935,235,000 shares at THB 1 par at 2025-12-31; SET's two-decimal paid-up figure rounds to THB 18,935.24m. 18,935,235,000 x THB 0.77 = THB 14,580.13m, matching the factsheet; the small paid-up gap is rounding only."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[21].free_float.value",
+      "tokens": [
+        "33.22%"
+      ],
+      "text": "33.22%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[21].free_float.note",
+      "tokens": [
+        "2026-12-25",
+        "33.22%",
+        "21,260",
+        "2026-03-12",
+        "1.34%",
+        "32.29%",
+        "21,561",
+        "31",
+        "2025"
+      ],
+      "text": "SET factsheet (as of 2026-12-25) states free float 33.22% held by 21,260 shareholders as of 2026-03-12 and foreign holding 1.34%. The annual report reports free float 32.29% across 21,561 persons at 31 March 2025; both are stated and the SET figure is later."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[33].name",
+      "tokens": [],
+      "text": "Kaeng Khoi cement plant"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[34].name",
+      "tokens": [],
+      "text": "Rayong LDPE/EVA plants"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -12164,6 +12645,33 @@
         "2026-05-08"
       ],
       "text": "2026-05-08"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[21].ticker",
+      "tokens": [],
+      "text": "TPIPL"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[50].event_type",
+      "tokens": [
+        "2025",
+        "36,381",
+        "2,673"
+      ],
+      "text": "FY2025 annual report: revenue THB 36,381m and net profit THB 2,673m"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[50].date",
+      "tokens": [
+        "2026-04-20"
+      ],
+      "text": "2026-04-20"
     },
     {
       "view": "monday",
@@ -16199,6 +16707,130 @@
     },
     {
       "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[33].name",
+      "tokens": [],
+      "text": "Kaeng Khoi cement plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[21].name",
+      "tokens": [],
+      "text": "TPI Polene Public Company Limited"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[21].ticker",
+      "tokens": [],
+      "text": "TPIPL"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[21].country",
+      "tokens": [],
+      "text": "Thailand"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[33].asset_type",
+      "tokens": [
+        "13.5"
+      ],
+      "text": "Cement plant, four production lines, 13.5m tonnes per year capacity"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[33].location",
+      "tokens": [],
+      "text": "Kaeng Khoi District, Saraburi Province, Thailand"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.tpipl-kaeng-khoi-cement.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[33].source_note",
+      "tokens": [
+        "2025,",
+        "64",
+        "13.5"
+      ],
+      "text": "Annual Registration Statement / Annual Report 2025, PDF p.64: cement production plant with four production lines in Kaeng Khoi District, Saraburi Province, capacity 13.5 million tons per year. The filing gives no coordinates; asset recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[34].name",
+      "tokens": [],
+      "text": "Rayong LDPE/EVA plants"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[21].name",
+      "tokens": [],
+      "text": "TPI Polene Public Company Limited"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[21].ticker",
+      "tokens": [],
+      "text": "TPIPL"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[21].country",
+      "tokens": [],
+      "text": "Thailand"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[34].asset_type",
+      "tokens": [
+        "158,000"
+      ],
+      "text": "Two LDPE/EVA resin plants, 158,000 tonnes per year combined capacity"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[34].location",
+      "tokens": [],
+      "text": "IRPC petrochemical production centre, Rayong Province, Thailand"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.tpipl-rayong-petrochemical.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[34].source_note",
+      "tokens": [
+        "2025,",
+        "77",
+        "158,000"
+      ],
+      "text": "Annual Registration Statement / Annual Report 2025, PDF p.77: two LDPE plastic resin factories within IRPC's petrochemical production center in Rayong Province, combined capacity about 158,000 tons per year. The filing gives no coordinates; asset recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -17206,6 +17838,120 @@
         "114"
       ],
       "text": "https://www.fenghsin.com.tw/Stocks/Annals/FH_Annals114_ENG.pdf"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[50].date",
+      "tokens": [
+        "2026-04-20"
+      ],
+      "text": "2026-04-20"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[21].ticker",
+      "tokens": [],
+      "text": "TPIPL"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[21].exchange",
+      "tokens": [],
+      "text": "SET"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[50].event_type",
+      "tokens": [
+        "2025",
+        "36,381",
+        "2,673"
+      ],
+      "text": "FY2025 annual report: revenue THB 36,381m and net profit THB 2,673m"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[50].title_original",
+      "tokens": [
+        "2025",
+        "56",
+        "1"
+      ],
+      "text": "TPI Polene Public Company Limited Annual Registration Statement / Annual Report 2025 (56-1 One Report)"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[50].summary_en",
+      "tokens": [
+        "2025",
+        "36,381",
+        "2024",
+        "37,862",
+        "9,176",
+        "2,673",
+        "2024",
+        "2,425",
+        "0.106",
+        "2024",
+        "0.076",
+        "18,935",
+        "1.00"
+      ],
+      "text": "TPI Polene reported FY2025 total revenue of THB 36,381m (FY2024: THB 37,862m), gross profit of THB 9,176m and net profit of THB 2,673m (FY2024: THB 2,425m). Earnings per share were THB 0.106 (FY2024: THB 0.076) and paid-up capital was THB 18,935m with par value THB 1.00."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[50].magnitude_text",
+      "tokens": [
+        "36,381",
+        "2,673",
+        "0.106",
+        "2025"
+      ],
+      "text": "Total revenue THB 36,381m and net profit THB 2,673m; earnings per share THB 0.106 (all stated in the FY2025 annual report)."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[50].confidence_note",
+      "tokens": [
+        "2025",
+        "56",
+        "1",
+        "18"
+      ],
+      "text": "English Annual Registration Statement / Annual Report 2025 (56-1 One Report) PDF p.18 checked; page references are PDF pages."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[50].source_type",
+      "tokens": [
+        "56",
+        "1"
+      ],
+      "text": "SET annual registration statement (56-1 One Report)"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[50].source_url",
+      "tokens": [
+        "56",
+        "1",
+        "1364",
+        "56",
+        "1",
+        "2025"
+      ],
+      "text": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -20022,8 +20768,8 @@
         "country": "All",
         "text": ""
       },
-      "shown": "14",
-      "rowCount": 14,
+      "shown": "15",
+      "rowCount": 15,
       "visibleRowIds": [
         "E01",
         "E03",
@@ -20038,12 +20784,13 @@
         "E44",
         "E45",
         "E47",
-        "E49"
+        "E49",
+        "E51"
       ],
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
-      "provId": "fig-8a4d2821ab8889e8",
-      "modalText": "14 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 47c6b8d538508e270a6d07dc4bb83694e17d1804439085967b5104cc768b4ed8 · id fig-8a4d2821ab8889e8"
+      "provId": "fig-8a4d2921ab888b9b",
+      "modalText": "15 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 a265f05b943cf44177758712873d3c5be8ea9f4d8ae151a69623045f26c0423e · id fig-8a4d2921ab888b9b"
     },
     {
       "name": "country",
@@ -20066,7 +20813,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 47c6b8d538508e270a6d07dc4bb83694e17d1804439085967b5104cc768b4ed8 · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 a265f05b943cf44177758712873d3c5be8ea9f4d8ae151a69623045f26c0423e · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -20087,7 +20834,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 47c6b8d538508e270a6d07dc4bb83694e17d1804439085967b5104cc768b4ed8 · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 a265f05b943cf44177758712873d3c5be8ea9f4d8ae151a69623045f26c0423e · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -20109,7 +20856,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 47c6b8d538508e270a6d07dc4bb83694e17d1804439085967b5104cc768b4ed8 · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 a265f05b943cf44177758712873d3c5be8ea9f4d8ae151a69623045f26c0423e · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -20131,7 +20878,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 47c6b8d538508e270a6d07dc4bb83694e17d1804439085967b5104cc768b4ed8 · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 a265f05b943cf44177758712873d3c5be8ea9f4d8ae151a69623045f26c0423e · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -20152,7 +20899,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 47c6b8d538508e270a6d07dc4bb83694e17d1804439085967b5104cc768b4ed8 · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 a265f05b943cf44177758712873d3c5be8ea9f4d8ae151a69623045f26c0423e · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -20171,7 +20918,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 47c6b8d538508e270a6d07dc4bb83694e17d1804439085967b5104cc768b4ed8 · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 a265f05b943cf44177758712873d3c5be8ea9f4d8ae151a69623045f26c0423e · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -20326,6 +21073,13 @@
       "marketCap": "Market cap: 64,916.01 TWD m at 2026-12-24 (TWSE individual stock profile for 2006 (PDF generated 2026-12-26): closing price TWD 88.9 on 2026-12-24 and paid-in capital NTD 7,302,138,180. At NTD 10 par value that is 730,213,818 shares, agreeing with the FY2025 annual report share count. 730,213,818 x TWD 88.9 = TWD 64,916.01m. No buyback or share-count change between the annual report and the quote date was found in the free filings checked.)",
       "freeFloat": "Free float: not checked (not found in free filing: the FY2025 English annual report does not state free float; a paid market-data terminal such as Bloomberg or LSEG Workspace would carry the free-float figure.)",
       "physicalAssets": "Physical assets: Taoyuan Plant: asset registered, no free image check yet; Miaoli Plant: asset registered, no free image check yet; Kaohsiung Works - Jiaxing: asset registered, no free image check yet; Kaohsiung Works - Daye: asset registered, no free image check yet",
+      "derivedLabels": []
+    },
+    {
+      "name": "TPI Polene Public Company Limited",
+      "marketCap": "Market cap: 14,580.13 THB m at 2026-12-25 (SET factsheet for TPIPL (as of 2026-12-25): price THB 0.77, paid-up capital THB 18,935.24m, market cap THB 14,580.13m. The annual report records paid-up capital THB 18,935.235m = 18,935,235,000 shares at THB 1 par at 2025-12-31; SET's two-decimal paid-up figure rounds to THB 18,935.24m. 18,935,235,000 x THB 0.77 = THB 14,580.13m, matching the factsheet; the small paid-up gap is rounding only.)",
+      "freeFloat": "Free float: 33.22% (SET factsheet (as of 2026-12-25) states free float 33.22% held by 21,260 shareholders as of 2026-03-12 and foreign holding 1.34%. The annual report reports free float 32.29% across 21,561 persons at 31 March 2025; both are stated and the SET figure is later.)",
+      "physicalAssets": "Physical assets: Kaeng Khoi cement plant: asset registered, no free image check yet; Rayong LDPE/EVA plants: asset registered, no free image check yet",
       "derivedLabels": []
     }
   ]

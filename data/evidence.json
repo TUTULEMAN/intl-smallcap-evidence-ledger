@@ -1827,6 +1827,151 @@
           "snippet": "Total 329,639,223 45.14"
         }
       ]
+    },
+    {
+      "id": "E51",
+      "company_id": "tpi-polene",
+      "event_type": "FY2025 annual report: revenue THB 36,381m and net profit THB 2,673m",
+      "category": "Operating results",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2026-04-20",
+      "date_as_of": "Annual report published 2026-04-20; financial year ended 2025-12-31",
+      "title_original": "TPI Polene Public Company Limited Annual Registration Statement / Annual Report 2025 (56-1 One Report)",
+      "summary_en": "TPI Polene reported FY2025 total revenue of THB 36,381m (FY2024: THB 37,862m), gross profit of THB 9,176m and net profit of THB 2,673m (FY2024: THB 2,425m). Earnings per share were THB 0.106 (FY2024: THB 0.076) and paid-up capital was THB 18,935m with par value THB 1.00.",
+      "magnitude_text": "Total revenue THB 36,381m and net profit THB 2,673m; earnings per share THB 0.106 (all stated in the FY2025 annual report).",
+      "magnitude_pct": 7.35,
+      "magnitude_basis": "net profit margin (stated); revenue and profit comparison",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English Annual Registration Statement / Annual Report 2025 (56-1 One Report) PDF p.18 checked; page references are PDF pages.",
+      "thesis_effect": "watch",
+      "source_url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+      "source_type": "SET annual registration statement (56-1 One Report)",
+      "structured_fields": {
+        "fiscal_year": 2025,
+        "prior_fiscal_year": 2024,
+        "total_revenue_fy2025_thb_m": 36381,
+        "total_revenue_fy2024_thb_m": 37862,
+        "gross_profit_fy2025_thb_m": 9176,
+        "net_profit_fy2025_thb_m": 2673,
+        "net_profit_fy2024_thb_m": 2425,
+        "eps_fy2025_thb": 0.106,
+        "eps_fy2024_thb": 0.076,
+        "paid_up_capital_thb_m": 18935,
+        "par_value_thb": 1.0,
+        "net_profit_margin_pct": 7.35
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 18,
+          "snippet": "Total Revenue (Baht Mil.) 44,963 37,862 36,381"
+        },
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 18,
+          "snippet": "Net Profit (Loss) (Baht Mil.) 4,305 2,425 2,673"
+        },
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 18,
+          "snippet": "Earnings pr share (Baht) 0.170 0.076 0.106"
+        },
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 18,
+          "snippet": "Paid-up Capital (Baht Mil.) 18,935 18,935 18,935"
+        }
+      ]
+    },
+    {
+      "id": "E52",
+      "company_id": "tpi-polene",
+      "event_type": "FY2025 annual report: Leophairatana family group holds 64.93%; free float 32.29% at March 2025",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-04-20",
+      "date_as_of": "Annual report published 2026-04-20; financial year ended 2025-12-31; top shareholders at 2025-12-30, free float at 2025-03-31 and paid-up capital at 2025-12-31",
+      "title_original": "TPI Polene Public Company Limited Annual Registration Statement / Annual Report 2025 (56-1 One Report)",
+      "summary_en": "At 30 December 2025 Leophairatana Enterprises held 4,794,734,490 shares (25.32%) and Thai Petrochemical Industry held 4,779,396,070 shares (25.24%). The annual report states that the Leophairatana family group held a combined 64.93% and that minority shareholders (free float) were 21,561 persons or 32.29% as of 31 March 2025. At 31 December 2025 paid-up capital was THB 18,935.235m in 18,935,235,000 ordinary shares at THB 1 par.",
+      "magnitude_text": "Leophairatana Enterprises 4,794,734,490 shares = 25.32% and Thai Petrochemical Industry 4,779,396,070 shares = 25.24% (both stated, as of 30 December 2025). The Leophairatana family group held 64.93% (stated) and free float was 32.29% across 21,561 persons at 31 March 2025 (stated). Paid-up capital THB 18,935.235m = 18,935,235,000 shares at THB 1 par (stated).",
+      "magnitude_pct": 64.93,
+      "magnitude_basis": "shares outstanding (family group holding, stated)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English Annual Registration Statement / Annual Report 2025 (56-1 One Report) PDF pp.108 and 109 checked; page references are PDF pages.",
+      "thesis_effect": "neutral",
+      "source_url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+      "source_type": "SET annual registration statement (56-1 One Report)",
+      "structured_fields": {
+        "shareholder_date": "2025-12-30",
+        "free_float_date": "2025-03-31",
+        "capital_date": "2025-12-31",
+        "leophairatana_enterprises_shares": 4794734490,
+        "leophairatana_enterprises_pct": 25.32,
+        "thai_petrochemical_shares": 4779396070,
+        "thai_petrochemical_pct": 25.24,
+        "family_group_pct": 64.93,
+        "free_float_persons": 21561,
+        "free_float_pct": 32.29,
+        "shares_outstanding": 18935235000,
+        "paid_up_capital_thb_m": 18935.235,
+        "par_value_thb": 1
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 108,
+          "snippet": "Top 10 major shareholders as at 30 December 2025 (latest closing date):"
+        },
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 108,
+          "snippet": "Leophairatana Enterprises Co., Ltd"
+        },
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 108,
+          "snippet": "4,794,734,490.00 4,779,396,070.00"
+        },
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 108,
+          "snippet": "25.32 25.24"
+        },
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 108,
+          "snippet": "Leophairatana Enterprise Co., Ltd. and Thai Petrochemical Industry Co., Ltd. holding 25.32% and 25.24% shares in the Company respectively."
+        },
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 108,
+          "snippet": "The number of minority shareholders (Free Float) is 21,561 persons, representing 32.29% as of March 31, 2025."
+        },
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 109,
+          "snippet": "hold a combined shareholding of 64.93% of the total number of shares"
+        },
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 109,
+          "snippet": "Paid-up capital is Baht 18,935.235 million consisting"
+        },
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 109,
+          "snippet": "of 18,935,235,000 ordinary shares, at the par value of Baht 1 each."
+        }
+      ]
     }
   ]
 }
