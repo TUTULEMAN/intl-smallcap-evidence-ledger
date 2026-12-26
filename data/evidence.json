@@ -3161,6 +3161,158 @@
         "revenue_decline_pct": 4.3,
         "operating_profit_decline_pct": 32.8
       }
+    },
+    {
+      "id": "E74",
+      "company_id": "kardemir",
+      "event_type": "First nine months 2026 results: revenue 60,569,912,207 TL, net profit 6,577,765,143 TL, EPS 5.8142 TL",
+      "category": "Operating results",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-11-04",
+      "date_as_of": "KAP filing date 2026-11-04; PDF metadata date 2026-11-04; period ended 2026-09-30",
+      "filing_date": "2026-11-04",
+      "fiscal_year_end": "2026-12-31",
+      "period_end_date": "2026-09-30",
+      "title_original": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş. 30 Eylül 2026 tarihinde sona eren dokuz aylık ara döneme ait özet konsolide finansal tablolar ve dipnotları",
+      "summary_en": "Kardemir's unaudited condensed consolidated interim financial statements for the first nine months of 2026 report \"Hasılat\" (revenue) of 60,569,912,207 TL (prior period: 62,529,748,050 TL) and \"Net dönem karı / (zararı)\" (net profit / (loss) for the period) of 6,577,765,143 TL (prior period loss: 1,239,048,792 TL). The earnings note reports \"Dönem boyunca mevcut olan hisselerin ortalama sayısı\" (weighted average number of shares in issue during the period) of 1,131,335,705 and \"Hisse başına kazanç / (kayıp)\" (earnings / (loss) per share) of 5.8142 TL (prior period loss per share: 1.0952 TL).",
+      "magnitude_text": "Revenue 60,569,912,207 TL (declined 3.13%); net profit 6,577,765,143 TL; EPS 5.8142 TL; weighted average shares 1,131,335,705.",
+      "magnitude_pct": 3.13,
+      "magnitude_basis": "revenue decline calculated from stated revenue figures",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Turkish KAP consolidated financial statements PDF p.5 (income statement) and PDF p.34 (earnings per share note) checked; PDF metadata date 2026-11-04.",
+      "thesis_effect": "confirms",
+      "source_url": "https://kap.org.tr/en/api/file/download/4028328da17e515f01a1a7246fd875ae",
+      "source_type": "KAP consolidated interim financial statements (Turkish, PDF)",
+      "structured_fields": {
+        "fiscal_year": 2026,
+        "prior_period_year": 2025,
+        "period_end_date": "2026-09-30",
+        "revenue_try": 60569912207,
+        "prior_revenue_try": 62529748050,
+        "revenue_decline_pct": 3.13,
+        "net_profit_try": 6577765143,
+        "prior_net_loss_try": 1239048792,
+        "weighted_avg_shares": 1131335705,
+        "eps_try": 5.8142,
+        "prior_eps_loss_try": 1.0952
+      },
+      "pdf_citations": [
+        {
+          "url": "https://kap.org.tr/en/api/file/download/4028328da17e515f01a1a7246fd875ae",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "Hasılat 14 60.569.912.207 21.136.207.877 62.529.748.050 20.832.489.476"
+        },
+        {
+          "url": "https://kap.org.tr/en/api/file/download/4028328da17e515f01a1a7246fd875ae",
+          "page": 34,
+          "pdf_page": 34,
+          "snippet": "Dönem boyunca mevcut olan hisselerin ortalama sayısı (Adet ) 1.131.335.705 1.131.335.705"
+        }
+      ]
+    },
+    {
+      "id": "E75",
+      "company_id": "kardemir",
+      "event_type": "First nine months 2026 operations: coke ovens, steel shop, sinter and blast furnaces, continuous casters, rail and profile mill and railway wheel plant capacities",
+      "category": "Operations and assets",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-11-04",
+      "date_as_of": "KAP filing date 2026-11-04; PDF metadata date 2026-11-04; period ended 2026-09-30",
+      "filing_date": "2026-11-04",
+      "fiscal_year_end": "2026-12-31",
+      "period_end_date": "2026-09-30",
+      "title_original": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş. 30 Eylül 2026 tarihinde sona eren dokuz aylık faaliyet raporu: Karşılaştırmalı kapasite kullanımı",
+      "summary_en": "Kardemir's consolidated activity report for the first nine months of 2026 gives the capacity table with \"Kok Fırınları\" (coke ovens) capacity of 1,170,000 tonnes and 99.31% utilisation, \"Çelikhane\" (steel shop) liquid steel capacity of 3,500,000 tonnes and 78.35% utilisation, \"Ray Profil Haddehanesi\" (rail and profile rolling mill) capacity of 450,000 tonnes and 75.43% utilisation, and \"Demir Yolu Tekeri Ürt. Tesisi\" (railway wheel production plant) capacity of 200,000 units and 12.05% utilisation. The same table lists \"Sinter ve Yüksek Fırınlar\" (sinter and blast furnaces) with 3,750,000 tonnes sinter capacity and 2,713,265 tonnes liquid pig iron capacity, and \"Sürekli Dökümler\" (continuous casters) with 4,700,000 tonnes capacity.",
+      "magnitude_text": "Coke ovens 1,170,000 t (99.31% utilisation); liquid steel 3,500,000 t (78.35%); rail and profile mill 450,000 t (75.43%); railway wheels 200,000 units (12.05%).",
+      "magnitude_pct": 78.35,
+      "magnitude_basis": "steel shop liquid steel capacity utilisation (as stated)",
+      "magnitude_derived": false,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "Turkish KAP consolidated activity report PDF p.10 capacity table checked; PDF metadata date 2026-11-04.",
+      "thesis_effect": "confirms",
+      "source_url": "https://kap.org.tr/tr/api/file/download/4028328ca17e4f5f01a1a6fd75c27598",
+      "source_type": "KAP consolidated activity report (Turkish, PDF)",
+      "structured_fields": {
+        "fiscal_year": 2026,
+        "period_end_date": "2026-09-30",
+        "coke_capacity_t": 1170000,
+        "coke_utilisation_pct": 99.31,
+        "liquid_steel_capacity_t": 3500000,
+        "liquid_steel_utilisation_pct": 78.35,
+        "rail_profile_capacity_t": 450000,
+        "rail_profile_utilisation_pct": 75.43,
+        "railway_wheel_capacity_units": 200000,
+        "railway_wheel_utilisation_pct": 12.05,
+        "sinter_capacity_t": 3750000,
+        "liquid_pig_iron_capacity_t": 2713265,
+        "continuous_casting_capacity_t": 4700000
+      },
+      "pdf_citations": [
+        {
+          "url": "https://kap.org.tr/tr/api/file/download/4028328ca17e4f5f01a1a6fd75c27598",
+          "page": 10,
+          "pdf_page": 10,
+          "snippet": "Çelikhane Sıvı Çelik 3.500.000 78,35% 73,64%"
+        }
+      ]
+    },
+    {
+      "id": "E76",
+      "company_id": "kardemir",
+      "event_type": "KAP shareholding and free-float snapshot: 1,140,000,000 total shares, free float 1,060,772,292 (93.05%), non-public 79,227,708 (6.95%)",
+      "category": "Ownership and capital",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-12-25",
+      "date_as_of": "MKK/KAP free-float data creation date 2026-12-25; KAP general information page read 2026-12-26",
+      "filing_date": "2026-12-25",
+      "title_original": "KAP – KARDEMİR KARABÜK DEMİR ÇELİK SANAYİ VE TİCARET A.Ş. genel bilgiler: Ortaklık Yapısı ve Fiili Dolaşımdaki Paylar",
+      "summary_en": "The KAP company general information page for Kardemir, at the December 2026 MKK/KAP snapshot, reports \"Toplam Pay Adedi\" (total number of shares) by class: KRDMA 240,303,646 shares (21.08%), KRDMB 119,470,352 shares (10.48%) and KRDMD 780,226,002 shares (68.44%), total 1,140,000,000 shares. Under \"Fiili Dolaşımdaki Paylar\" (shares in actual free float), it reports free-float shares of 109,569,732 for KRDMB (91.71%), 235,673,404 for KRDMA (98.07%) and 715,529,156 for KRDMD (91.70%), total 1,060,772,292 shares or 93.05% of total shares; non-public shares are 79,227,708 or 6.95%. The \"Ortaklık Yapısı\" (shareholding structure) table of holders above 3% lists Türkiye Varlık Fonu 4.41%, Goldman Sachs International 4.01%, Çağ Çelik Demir ve Çelik Endüstri A.Ş. 3.75% and other holders 87.83%.",
+      "magnitude_text": "Free float 1,060,772,292 shares (93.05%); non-public 79,227,708 shares (6.95%); total shares 1,140,000,000.",
+      "magnitude_pct": 93.05,
+      "magnitude_basis": "free-float shares / total shares calculated from the KAP per-class table",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "KAP Turkish general information page HTML read 2026-12-26; free-float table data creation date 2026-12-25; no PDF page reference.",
+      "thesis_effect": "confirms",
+      "source_url": "https://kap.org.tr/tr/sirket-bilgileri/genel/4028e4a140f2ed7201412ace3ada0707",
+      "source_type": "KAP public disclosure platform company general information page (HTML)",
+      "structured_fields": {
+        "snapshot_year": 2026,
+        "disclosure_threshold_pct": 3,
+        "krdma_shares": 240303646,
+        "krdma_pct": 21.08,
+        "krdmb_shares": 119470352,
+        "krdmb_pct": 10.48,
+        "krdmd_shares": 780226002,
+        "krdmd_pct": 68.44,
+        "total_shares": 1140000000,
+        "krdmb_free_float_shares": 109569732,
+        "krdmb_free_float_pct": 91.71,
+        "krdma_free_float_shares": 235673404,
+        "krdma_free_float_pct": 98.07,
+        "krdmd_free_float_shares": 715529156,
+        "krdmd_free_float_pct": 91.7,
+        "total_free_float_shares": 1060772292,
+        "total_free_float_pct": 93.05,
+        "non_public_shares": 79227708,
+        "non_public_pct": 6.95,
+        "tvf_pct": 4.41,
+        "goldman_pct": 4.01,
+        "cag_celik_pct": 3.75,
+        "other_holders_pct": 87.83
+      },
+      "pdf_citations": []
     }
   ]
 }

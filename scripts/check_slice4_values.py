@@ -33,7 +33,7 @@ EXPECTED_ROWS = {
 }
 EXPECTED_ASSETS = {
     "afrimat": ["afrimat-demaneng-mine", "afrimat-jenkins-mine", "afrimat-nkomati-anthracite-mine", "afrimat-glenover-project", "afrimat-integrated-cement-plant"],
-    "kardemir": ["kardemir-karabuk-steelworks"],
+    "kardemir": ["kardemir-karabuk-steelworks", "kardemir-karabuk-coke-plant", "kardemir-karabuk-rail-profile-mill", "kardemir-karabuk-railway-wheel-plant"],
     "cognor": ["cognor-stalowa-wola-steelworks"],
     "elhalcor": ["elvalhalcor-oinofyta-aluminium", "elvalhalcor-thisvi-copper"],
 }

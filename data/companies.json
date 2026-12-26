@@ -1575,6 +1575,94 @@
           "snippet": "Public shareholding 18 331 99,93 143 997 842 89,83"
         }
       ]
+    },
+    {
+      "id": "kardemir",
+      "name": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş.",
+      "local_name": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş.",
+      "ticker": "KRDMD",
+      "exchange": "Borsa İstanbul (BIST)",
+      "country": "Turkey",
+      "region": "Europe",
+      "sector": "Integrated iron and steel: coke, sinter and blast furnace, steelmaking, rail and profile rolling, railway wheels",
+      "lifecycle": "Mature / cyclical",
+      "market_cap": {
+        "value": "37,035.60",
+        "unit": "TRY m",
+        "as_of": "2026-12-24",
+        "source": "https://borsaistanbul.com/data/thm/2026/12/thm202612242.zip",
+        "note": "Borsa İstanbul official daily bulletin session 2 ZIP (thm202612242.csv, header column KAPANIS FIYATI = closing price) row dated 2026-12-24: KRDMA.E closing price 26.36 TRY (reference 25.98), KRDMB.E closing price 38.46 TRY (reference 34.98), KRDMD.E closing price 33.46 TRY (reference 34.46, weighted average 34.003). Official exchange file, no third-party page used; price date 2026-12-24 is 2 days before 2026-12-26. Kardemir has three traded share classes with equal nominal rights; market cap is class-weighted: 240,303,646 A shares x 26.36 TRY = 6,334.40m TRY, 119,470,352 B shares x 38.46 TRY = 4,594.83m TRY and 780,226,002 D shares x 33.46 TRY = 26,106.36m TRY, sum 37,035.60m TRY. The D line KRDMD alone at 33.46 TRY x 1,140,000,000 total shares would give 38,144.40m TRY; the ledger reports the class-weighted sum.",
+        "value_check": {
+          "price_as_of": "2026-12-24",
+          "legs": [
+            {
+              "class": "KRDMA",
+              "price_local": 26.36,
+              "share_count": 240303646
+            },
+            {
+              "class": "KRDMB",
+              "price_local": 38.46,
+              "share_count": 119470352
+            },
+            {
+              "class": "KRDMD",
+              "price_local": 33.46,
+              "share_count": 780226002
+            }
+          ],
+          "rounding_m": 0.01
+        }
+      },
+      "share_count": {
+        "value": 1140000000,
+        "unit": "shares",
+        "as_of": "2026-12-25",
+        "source": "https://kap.org.tr/tr/sirket-bilgileri/genel/4028e4a140f2ed7201412ace3ada0707",
+        "note": "KAP company general information page, MKK free-float table data creation date 2026-12-25: \"Toplam Pay Adedi\" (total number of shares) KRDMA 240,303,646.14, KRDMB 119,470,352.22 and KRDMD 780,226,001.64, which sum to 1,140,000,000 shares; the ledger uses the rounded class counts 240,303,646 + 119,470,352 + 780,226,002 = 1,140,000,000. The 9M 2026 earnings note reports a weighted-average share count of 1,131,335,705 used for EPS of 5.8142 TL. The 9M financial statements note 13 says the capital is 114,000,000,000 shares of 1 kuruş nominal, which conflicts with both the KAP share count and the EPS weighted-average count; flagged not verified."
+      },
+      "controlling_holder": {
+        "name": "No single controlling holder; largest disclosed holders Türkiye Varlık Fonu 4.41%, Goldman Sachs International 4.01% and Çağ Çelik Demir ve Çelik Endüstri A.Ş. 3.75%; other holders 87.83%",
+        "stake_pct": "None (no single controlling holder; largest disclosed holder 4.41%)",
+        "as_of": "2026-12-26",
+        "source": "https://kap.org.tr/tr/sirket-bilgileri/genel/4028e4a140f2ed7201412ace3ada0707",
+        "note": "KAP company general information page \"Ortaklık Yapısı\" (shareholding structure) table of holders above 3% of capital and voting rights: TÜRKİYE VARLIK FONU 50,294,346.76 TL nominal (4.41%), GOLDMAN SACHS INTERNATIONAL 45,685,406.07 TL nominal (4.01%), ÇAĞ ÇELİK DEMİR VE ÇELİK ENDÜSTRİ ANONİM ŞİRKETİ 42,790,615.27 TL nominal (3.75%), Diğer (Other) 1,001,229,631.9 TL nominal (87.83%), total 1,140,000,000 TL (100%). KAP lists no indirect shareholding information. All share groups are bearer shares with no voting privilege."
+      },
+      "free_float": {
+        "value": "93.05%",
+        "as_of": "2026-12-25",
+        "source": "https://kap.org.tr/tr/sirket-bilgileri/genel/4028e4a140f2ed7201412ace3ada0707",
+        "note": "KAP company general information page \"Fiili Dolaşımdaki Paylar\" (shares in actual free float), MKK data creation date 2026-12-25: KRDMB free float 109,569,731.81 shares (91.71%), KRDMA 235,673,404.11 (98.07%), KRDMD 715,529,156.20 (91.70%). Total free float 1,060,772,292.12 shares = 93.05% of 1,140,000,000 total shares; non-public block 79,227,707.88 shares = 6.95%; 93.05% + 6.95% = 100.00%. The class ratios differ because KRDMD has Article I.C and I.D/I.E exclusions of 64,577,020.60 and 90,176.58 shares; the ledger checks the whole-company weighted total using rounded whole shares (1,060,772,292 free float, 79,227,708 non-public)."
+      },
+      "ownership_check": {
+        "free_float_shares": 1060772292,
+        "non_public_shares": 79227708,
+        "total_shares": 1140000000,
+        "non_public_pct": 6.95,
+        "no_controlling_holder": true,
+        "rounding_pp": 0.01
+      },
+      "listing_check": {
+        "status": "Listed and trading on Borsa İstanbul (Yıldız Pazar); no suspension, delisting notice or active takeover or scheme offer found",
+        "as_of": "2026-12-26",
+        "source": "https://kap.org.tr/tr/sirket-bilgileri/genel/4028e4a140f2ed7201412ace3ada0707",
+        "note": "KAP general page shows KARDEMİR KARABÜK DEMİR ÇELİK SANAYİ VE TİCARET A.Ş. listed on BIST Yıldız Pazar with KRDMA, KRDMB and KRDMD. Borsa İstanbul official bulletin session 2 for 24 Dec 2026 shows all three lines trading. Latest KAP disclosures checked 2026-12-26: 23 December 2026 product sales announcement, 9 December 2026 talks on taking over Karçimsa shares, 7 December 2026 two rail supply contracts for Algeria, and 4 November 2026 first nine months 2026 results. No suspension, delisting notice, scheme of arrangement or active takeover offer found. (Kardemir Çelik Sanayi A.Ş. / KARCL is a separate listed company and is not covered here.)"
+      },
+      "thesis": "Kardemir is Turkey's first integrated iron and steel works, with coke ovens, blast furnaces, a 3.5 million tonne steel shop, rail and profile rolling and a railway wheel plant in Karabük; first nine months of 2026 net profit rose to 6.58 billion TL from a prior-year loss on lower revenue, helped by a gross margin recovery, while railway wheel utilisation is low and ownership is dispersed across three traded share classes.",
+      "kill_criteria": [
+        "Turkish domestic steel demand, export rail and profile orders or global steel spreads weaken and reverse the gross margin recovery.",
+        "Coking coal, iron ore or energy costs rise faster than product prices and compress margins again.",
+        "Railway wheel plant orders and utilisation stay near current low levels, leaving the new wheel capacity underused.",
+        "High inflation, working capital or capex needs raise leverage or force a share issue, or share-class governance and liquidity stay a persistent discount."
+      ],
+      "assets": [
+        "kardemir-karabuk-steelworks",
+        "kardemir-karabuk-coke-plant",
+        "kardemir-karabuk-rail-profile-mill",
+        "kardemir-karabuk-railway-wheel-plant"
+      ],
+      "not_verified": "No coordinates for any plant: KAP gives the factory address in Karabük but no coordinates, so all four assets are recorded without coordinates and not geocoded. The 9M 2026 financial statements note 13 states capital of 114,000,000,000 shares with 0.01 TL nominal value per share, conflicting with the weighted-average 1,131,335,705 shares used in EPS and with KAP's 1,140,000,000 total shares; the ledger uses KAP's 1,140,000,000 shares and flags the nominal-value conflict as not reconciled. KAP also lists 0.01 TL nominal value per share while each class total nominal value equals its class share count in TL, a second presentation inconsistency. Subsidiary facilities of Karçel, Kardökmak, Kardemir Enerji and Karlimtaş are not recorded as separate assets, nor are individual sinter, blast furnace, continuous casting, continuous and bar/wire-rod mill lines beyond the named mills. Shareholding and free float after the 25 December 2026 MKK snapshot and any treasury share changes are not verified.",
+      "pdf_citations": []
     }
   ]
 }

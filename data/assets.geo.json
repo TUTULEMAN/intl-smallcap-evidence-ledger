@@ -1119,6 +1119,78 @@
           "snippet": "North West 1 Integrated Cement Plant 1 Lime Quarry"
         }
       ]
+    },
+    {
+      "id": "kardemir-karabuk-steelworks",
+      "company_id": "kardemir",
+      "name": "Kardemir Karabük integrated iron and steel works",
+      "location": "Karabük, Turkey",
+      "asset_type": "Integrated iron and steel works (sinter, blast furnace, steel shop and continuous casters)",
+      "source": "https://kap.org.tr/tr/api/file/download/4028328ca17e4f5f01a1a6fd75c27598",
+      "source_note": "Kardemir 9M 2026 consolidated activity report PDF p.10 capacity table lists Çelikhane (steel shop) liquid steel capacity of 3,500,000 tonnes and Sürekli Dökümler (continuous casters) capacity of 4,700,000 tonnes at the Karabük works. No coordinates are given; asset recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://kap.org.tr/tr/api/file/download/4028328ca17e4f5f01a1a6fd75c27598",
+          "page": 10,
+          "pdf_page": 10,
+          "snippet": "Çelikhane Sıvı Çelik 3.500.000 78,35% 73,64%"
+        }
+      ]
+    },
+    {
+      "id": "kardemir-karabuk-coke-plant",
+      "company_id": "kardemir",
+      "name": "Kardemir Karabük coke plant (Kok Fırınları)",
+      "location": "Karabük, Turkey",
+      "asset_type": "Coke plant",
+      "source": "https://kap.org.tr/tr/api/file/download/4028328ca17e4f5f01a1a6fd75c27598",
+      "source_note": "Kardemir 9M 2026 consolidated activity report PDF p.10 capacity table lists Kok Fırınları (coke ovens) capacity of 1,170,000 tonnes at the Karabük works. No coordinates are given; asset recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://kap.org.tr/tr/api/file/download/4028328ca17e4f5f01a1a6fd75c27598",
+          "page": 10,
+          "pdf_page": 10,
+          "snippet": "Kok Fırınları Kok+Kok Tozu 1.170.000 99,31% 100,29%"
+        }
+      ]
+    },
+    {
+      "id": "kardemir-karabuk-rail-profile-mill",
+      "company_id": "kardemir",
+      "name": "Kardemir Karabük rail and profile rolling mill (Ray Profil Haddehanesi)",
+      "location": "Karabük, Turkey",
+      "asset_type": "Rail and profile rolling mill",
+      "source": "https://kap.org.tr/tr/api/file/download/4028328ca17e4f5f01a1a6fd75c27598",
+      "source_note": "Kardemir 9M 2026 consolidated activity report PDF p.10 capacity table lists Ray Profil Haddehanesi (rail and profile rolling mill) capacity of 450,000 tonnes at the Karabük works. No coordinates are given; asset recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://kap.org.tr/tr/api/file/download/4028328ca17e4f5f01a1a6fd75c27598",
+          "page": 10,
+          "pdf_page": 10,
+          "snippet": "Ray Profil Haddehanesi 450.000 75,43% 83,44%"
+        }
+      ]
+    },
+    {
+      "id": "kardemir-karabuk-railway-wheel-plant",
+      "company_id": "kardemir",
+      "name": "Kardemir Karabük railway wheel production plant (Demir Yolu Tekeri Üretim Tesisi)",
+      "location": "Karabük, Turkey",
+      "asset_type": "Railway wheel production plant",
+      "source": "https://kap.org.tr/tr/api/file/download/4028328ca17e4f5f01a1a6fd75c27598",
+      "source_note": "Kardemir 9M 2026 consolidated activity report PDF p.10 capacity table lists Demir Yolu Tekeri Ürt. Tesisi (railway wheel production plant) capacity of 200,000 wheels at the Karabük works. No coordinates are given; asset recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://kap.org.tr/tr/api/file/download/4028328ca17e4f5f01a1a6fd75c27598",
+          "page": 10,
+          "pdf_page": 10,
+          "snippet": "Demir Yolu Tekeri Ürt. Tesisi (*) 200.000 12,05% 11,48%"
+        }
+      ]
     }
   ]
 }

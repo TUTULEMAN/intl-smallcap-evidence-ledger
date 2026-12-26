@@ -52,6 +52,117 @@
     {
       "view": "changed",
       "file": "data/companies.json",
+      "field": "companies[31].ticker",
+      "tokens": [],
+      "text": "KRDMD"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[75].event_type",
+      "tokens": [
+        "1,140,000,000",
+        "1,060,772,292",
+        "93.05%",
+        "79,227,708",
+        "6.95%"
+      ],
+      "text": "KAP shareholding and free-float snapshot: 1,140,000,000 total shares, free float 1,060,772,292 (93.05%), non-public 79,227,708 (6.95%)"
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
+      "field": "companies[31].exchange",
+      "tokens": [],
+      "text": "Borsa İstanbul (BIST)"
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
+      "field": "companies[31].country",
+      "tokens": [],
+      "text": "Turkey"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[75].title_original",
+      "tokens": [],
+      "text": "KAP – KARDEMİR KARABÜK DEMİR ÇELİK SANAYİ VE TİCARET A.Ş. genel bilgiler: Ortaklık Yapısı ve Fiili Dolaşımdaki Paylar"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[75].summary_en",
+      "tokens": [
+        "2026",
+        "240,303,646",
+        "21.08%",
+        "119,470,352",
+        "10.48%",
+        "780,226,002",
+        "68.44%",
+        "1,140,000,000",
+        "109,569,732",
+        "91.71%",
+        "235,673,404",
+        "98.07%",
+        "715,529,156",
+        "91.70%",
+        "1,060,772,292",
+        "93.05%",
+        "79,227,708",
+        "6.95%",
+        "3%",
+        "4.41%",
+        "4.01%",
+        "3.75%",
+        "87.83%"
+      ],
+      "text": "The KAP company general information page for Kardemir, at the December 2026 MKK/KAP snapshot, reports \"Toplam Pay Adedi\" (total number of shares) by class: KRDMA 240,303,646 shares (21.08%), KRDMB 119,470,352 shares (10.48%) and KRDMD 780,226,002 shares (68.44%), total 1,140,000,000 shares. Under \"Fiili Dolaşımdaki Paylar\" (shares in actual free float), it reports free-float shares of 109,569,732 for KRDMB (91.71%), 235,673,404 for KRDMA (98.07%) and 715,529,156 for KRDMD (91.70%), total 1,060,772,292 shares or 93.05% of total shares; non-public shares are 79,227,708 or 6.95%. The \"Ortaklık Yapısı\" (shareholding structure) table of holders above 3% lists Türkiye Varlık Fonu 4.41%, Goldman Sachs International 4.01%, Çağ Çelik Demir ve Çelik Endüstri A.Ş. 3.75% and other holders 87.83%."
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[75].magnitude_text",
+      "tokens": [
+        "1,060,772,292",
+        "93.05%",
+        "79,227,708",
+        "6.95%",
+        "1,140,000,000"
+      ],
+      "text": "Free float 1,060,772,292 shares (93.05%); non-public 79,227,708 shares (6.95%); total shares 1,140,000,000."
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[75].date",
+      "tokens": [
+        "2026-12-25"
+      ],
+      "text": "2026-12-25"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[75].date_as_of",
+      "tokens": [
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "text": "MKK/KAP free-float data creation date 2026-12-25; KAP general information page read 2026-12-26"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[75].source_type",
+      "tokens": [],
+      "text": "KAP public disclosure platform company general information page (HTML)"
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
       "field": "companies[28].ticker",
       "tokens": [
         "1"
@@ -67,85 +178,6 @@
         "4,997,719"
       ],
       "text": "SMV ownership notice: Inversiones Aspi S.A. stake 94.83% after buying 4,997,719 shares"
-    },
-    {
-      "view": "changed",
-      "file": "data/companies.json",
-      "field": "companies[28].exchange",
-      "tokens": [],
-      "text": "Bolsa de Valores de Lima (BVL)"
-    },
-    {
-      "view": "changed",
-      "file": "data/companies.json",
-      "field": "companies[28].country",
-      "tokens": [],
-      "text": "Peru"
-    },
-    {
-      "view": "changed",
-      "file": "data/evidence.json",
-      "field": "rows[67].title_original",
-      "tokens": [],
-      "text": "HECHO DE IMPORTANCIA: Comunicación de Cambios en la Participación y Cargos de los Relacionados"
-    },
-    {
-      "view": "changed",
-      "file": "data/evidence.json",
-      "field": "rows[67].summary_en",
-      "tokens": [
-        "1",
-        "2026",
-        "30",
-        "2026",
-        "93.65%",
-        "94.83%",
-        "4,997,719",
-        "94.83",
-        "4,997,719",
-        "5.17%"
-      ],
-      "text": "Cementos Pacasmayo's Spanish-language SMV hecho de importancia dated 1 December 2026 (agreement date 30 November 2026) reports that Inversiones Aspi S.A. raised its stake from 93.65% to 94.83% after acquiring 4,997,719 shares. The original-language entries state 'Accionista: INVERSIONES ASPI S.A.', '% Participacion: 94.83' and 'Variación de porcentaje de participación por la adquisición de 4,997,719 acciones.' The remaining common-share free float is 5.17%."
-    },
-    {
-      "view": "changed",
-      "file": "data/evidence.json",
-      "field": "rows[67].magnitude_text",
-      "tokens": [
-        "93.65%",
-        "94.83%",
-        "4,997,719",
-        "30",
-        "2026",
-        "5.17%"
-      ],
-      "text": "Inversiones Aspi S.A. stake rose from 93.65% to 94.83% after acquiring 4,997,719 common shares on 30 November 2026; free float is 5.17%."
-    },
-    {
-      "view": "changed",
-      "file": "data/evidence.json",
-      "field": "rows[67].date",
-      "tokens": [
-        "2026-12-01"
-      ],
-      "text": "2026-12-01"
-    },
-    {
-      "view": "changed",
-      "file": "data/evidence.json",
-      "field": "rows[67].date_as_of",
-      "tokens": [
-        "2026-12-01",
-        "2026-11-30"
-      ],
-      "text": "SMV hecho de importancia dated 2026-12-01; agreement date 2026-11-30"
-    },
-    {
-      "view": "changed",
-      "file": "data/evidence.json",
-      "field": "rows[67].source_type",
-      "tokens": [],
-      "text": "SMV hecho de importancia (Spanish, PDF)"
     },
     {
       "view": "changed",
@@ -186,6 +218,25 @@
         "32"
       ],
       "text": "H1 FY2027 results: revenue R5,473m, EBITDA R1,216m (+23.7%), EPS/HEPS 32 cents"
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
+      "field": "companies[31].ticker",
+      "tokens": [],
+      "text": "KRDMD"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[73].event_type",
+      "tokens": [
+        "2026",
+        "60,569,912,207",
+        "6,577,765,143",
+        "5.8142"
+      ],
+      "text": "First nine months 2026 results: revenue 60,569,912,207 TL, net profit 6,577,765,143 TL, EPS 5.8142 TL"
     },
     {
       "view": "changed",
@@ -235,6 +286,22 @@
       "field": "rows[2].event_type",
       "tokens": [],
       "text": "Buyback resolution"
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
+      "field": "companies[31].ticker",
+      "tokens": [],
+      "text": "KRDMD"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[74].event_type",
+      "tokens": [
+        "2026"
+      ],
+      "text": "First nine months 2026 operations: coke ovens, steel shop, sinter and blast furnaces, continuous casters, rail and profile mill and railway wheel plant capacities"
     },
     {
       "view": "changed",
@@ -852,6 +919,26 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[31].ticker",
+      "tokens": [],
+      "text": "KRDMD"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[75].event_type",
+      "tokens": [
+        "1,140,000,000",
+        "1,060,772,292",
+        "93.05%",
+        "79,227,708",
+        "6.95%"
+      ],
+      "text": "KAP shareholding and free-float snapshot: 1,140,000,000 total shares, free float 1,060,772,292 (93.05%), non-public 79,227,708 (6.95%)"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[28].ticker",
       "tokens": [
         "1"
@@ -927,6 +1014,25 @@
         "58.0"
       ],
       "text": "H1 FY2027 results: revenue R 5,099.3m, operating profit R 255.2m, headline loss per share 58.0 cents, no interim dividend"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[31].ticker",
+      "tokens": [],
+      "text": "KRDMD"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[73].event_type",
+      "tokens": [
+        "2026",
+        "60,569,912,207",
+        "6,577,765,143",
+        "5.8142"
+      ],
+      "text": "First nine months 2026 results: revenue 60,569,912,207 TL, net profit 6,577,765,143 TL, EPS 5.8142 TL"
     },
     {
       "view": "dec-Hold",
@@ -1141,6 +1247,22 @@
       "field": "rows[4].event_type",
       "tokens": [],
       "text": "Forecast and dividend raise"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[31].ticker",
+      "tokens": [],
+      "text": "KRDMD"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[74].event_type",
+      "tokens": [
+        "2026"
+      ],
+      "text": "First nine months 2026 operations: coke ovens, steel shop, sinter and blast furnaces, continuous casters, rail and profile mill and railway wheel plant capacities"
     },
     {
       "view": "dec-Hold",
@@ -1829,6 +1951,13 @@
       "field": "rows[13].event_type",
       "tokens": [],
       "text": "Second treasury share cancellation"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[31].ticker",
+      "tokens": [],
+      "text": "KRDMD"
     },
     {
       "view": "dec-Hold",
@@ -2899,6 +3028,125 @@
     {
       "view": "ledger",
       "file": "data/evidence.json",
+      "field": "rows[75].date",
+      "tokens": [
+        "2026-12-25"
+      ],
+      "text": "2026-12-25NEW"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[31].ticker",
+      "tokens": [],
+      "text": "KRDMD"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[31].exchange",
+      "tokens": [],
+      "text": "Borsa İstanbul (BIST)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[75].event_type",
+      "tokens": [
+        "1,140,000,000",
+        "1,060,772,292",
+        "93.05%",
+        "79,227,708",
+        "6.95%"
+      ],
+      "text": "KAP shareholding and free-float snapshot: 1,140,000,000 total shares, free float 1,060,772,292 (93.05%), non-public 79,227,708 (6.95%)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[75].title_original",
+      "tokens": [],
+      "text": "KAP – KARDEMİR KARABÜK DEMİR ÇELİK SANAYİ VE TİCARET A.Ş. genel bilgiler: Ortaklık Yapısı ve Fiili Dolaşımdaki Paylar"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[75].summary_en",
+      "tokens": [
+        "2026",
+        "240,303,646",
+        "21.08%",
+        "119,470,352",
+        "10.48%",
+        "780,226,002",
+        "68.44%",
+        "1,140,000,000",
+        "109,569,732",
+        "91.71%",
+        "235,673,404",
+        "98.07%",
+        "715,529,156",
+        "91.70%",
+        "1,060,772,292",
+        "93.05%",
+        "79,227,708",
+        "6.95%",
+        "3%",
+        "4.41%",
+        "4.01%",
+        "3.75%",
+        "87.83%"
+      ],
+      "text": "The KAP company general information page for Kardemir, at the December 2026 MKK/KAP snapshot, reports \"Toplam Pay Adedi\" (total number of shares) by class: KRDMA 240,303,646 shares (21.08%), KRDMB 119,470,352 shares (10.48%) and KRDMD 780,226,002 shares (68.44%), total 1,140,000,000 shares. Under \"Fiili Dolaşımdaki Paylar\" (shares in actual free float), it reports free-float shares of 109,569,732 for KRDMB (91.71%), 235,673,404 for KRDMA (98.07%) and 715,529,156 for KRDMD (91.70%), total 1,060,772,292 shares or 93.05% of total shares; non-public shares are 79,227,708 or 6.95%. The \"Ortaklık Yapısı\" (shareholding structure) table of holders above 3% lists Türkiye Varlık Fonu 4.41%, Goldman Sachs International 4.01%, Çağ Çelik Demir ve Çelik Endüstri A.Ş. 3.75% and other holders 87.83%."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[75].magnitude_text",
+      "tokens": [
+        "1,060,772,292",
+        "93.05%",
+        "79,227,708",
+        "6.95%",
+        "1,140,000,000"
+      ],
+      "text": "Free float 1,060,772,292 shares (93.05%); non-public 79,227,708 shares (6.95%); total shares 1,140,000,000."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[75].confidence_note",
+      "tokens": [
+        "2026-12-26",
+        "2026-12-25"
+      ],
+      "text": "KAP Turkish general information page HTML read 2026-12-26; free-float table data creation date 2026-12-25; no PDF page reference."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[75].source_type",
+      "tokens": [],
+      "text": "KAP public disclosure platform company general information page (HTML)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[75].source_url",
+      "tokens": [
+        "4028",
+        "4",
+        "140",
+        "2",
+        "7201412",
+        "3",
+        "0707"
+      ],
+      "text": "https://kap.org.tr/tr/sirket-bilgileri/genel/4028e4a140f2ed7201412ace3ada0707"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
       "field": "rows[3].date",
       "tokens": [
         "2026-12-11"
@@ -3718,6 +3966,225 @@
         "00"
       ],
       "text": "https://ssl4.eir-parts.net/doc/4041/tdnet/2912904/00.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[73].date",
+      "tokens": [
+        "2026-11-04"
+      ],
+      "text": "2026-11-04NEW"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[31].ticker",
+      "tokens": [],
+      "text": "KRDMD"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[31].exchange",
+      "tokens": [],
+      "text": "Borsa İstanbul (BIST)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[73].event_type",
+      "tokens": [
+        "2026",
+        "60,569,912,207",
+        "6,577,765,143",
+        "5.8142"
+      ],
+      "text": "First nine months 2026 results: revenue 60,569,912,207 TL, net profit 6,577,765,143 TL, EPS 5.8142 TL"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[73].title_original",
+      "tokens": [
+        "30",
+        "2026"
+      ],
+      "text": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş. 30 Eylül 2026 tarihinde sona eren dokuz aylık ara döneme ait özet konsolide finansal tablolar ve dipnotları"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[73].summary_en",
+      "tokens": [
+        "2026",
+        "60,569,912,207",
+        "62,529,748,050",
+        "6,577,765,143",
+        "1,239,048,792",
+        "1,131,335,705",
+        "5.8142",
+        "1.0952"
+      ],
+      "text": "Kardemir's unaudited condensed consolidated interim financial statements for the first nine months of 2026 report \"Hasılat\" (revenue) of 60,569,912,207 TL (prior period: 62,529,748,050 TL) and \"Net dönem karı / (zararı)\" (net profit / (loss) for the period) of 6,577,765,143 TL (prior period loss: 1,239,048,792 TL). The earnings note reports \"Dönem boyunca mevcut olan hisselerin ortalama sayısı\" (weighted average number of shares in issue during the period) of 1,131,335,705 and \"Hisse başına kazanç / (kayıp)\" (earnings / (loss) per share) of 5.8142 TL (prior period loss per share: 1.0952 TL)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[73].magnitude_text",
+      "tokens": [
+        "60,569,912,207",
+        "3.13%",
+        "6,577,765,143",
+        "5.8142",
+        "1,131,335,705"
+      ],
+      "text": "Revenue 60,569,912,207 TL (declined 3.13%); net profit 6,577,765,143 TL; EPS 5.8142 TL; weighted average shares 1,131,335,705."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[73].confidence_note",
+      "tokens": [
+        "5",
+        "34",
+        "2026-11-04"
+      ],
+      "text": "Turkish KAP consolidated financial statements PDF p.5 (income statement) and PDF p.34 (earnings per share note) checked; PDF metadata date 2026-11-04."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[73].source_type",
+      "tokens": [],
+      "text": "KAP consolidated interim financial statements (Turkish, PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[73].source_url",
+      "tokens": [
+        "4028328",
+        "17",
+        "515",
+        "01",
+        "1",
+        "7246",
+        "875"
+      ],
+      "text": "https://kap.org.tr/en/api/file/download/4028328da17e515f01a1a7246fd875ae"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[74].date",
+      "tokens": [
+        "2026-11-04"
+      ],
+      "text": "2026-11-04NEW"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[31].ticker",
+      "tokens": [],
+      "text": "KRDMD"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[31].exchange",
+      "tokens": [],
+      "text": "Borsa İstanbul (BIST)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[74].event_type",
+      "tokens": [
+        "2026"
+      ],
+      "text": "First nine months 2026 operations: coke ovens, steel shop, sinter and blast furnaces, continuous casters, rail and profile mill and railway wheel plant capacities"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[74].title_original",
+      "tokens": [
+        "30",
+        "2026"
+      ],
+      "text": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş. 30 Eylül 2026 tarihinde sona eren dokuz aylık faaliyet raporu: Karşılaştırmalı kapasite kullanımı"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[74].summary_en",
+      "tokens": [
+        "2026",
+        "1,170,000",
+        "99.31%",
+        "3,500,000",
+        "78.35%",
+        "450,000",
+        "75.43%",
+        "200,000",
+        "12.05%",
+        "3,750,000",
+        "2,713,265",
+        "4,700,000"
+      ],
+      "text": "Kardemir's consolidated activity report for the first nine months of 2026 gives the capacity table with \"Kok Fırınları\" (coke ovens) capacity of 1,170,000 tonnes and 99.31% utilisation, \"Çelikhane\" (steel shop) liquid steel capacity of 3,500,000 tonnes and 78.35% utilisation, \"Ray Profil Haddehanesi\" (rail and profile rolling mill) capacity of 450,000 tonnes and 75.43% utilisation, and \"Demir Yolu Tekeri Ürt. Tesisi\" (railway wheel production plant) capacity of 200,000 units and 12.05% utilisation. The same table lists \"Sinter ve Yüksek Fırınlar\" (sinter and blast furnaces) with 3,750,000 tonnes sinter capacity and 2,713,265 tonnes liquid pig iron capacity, and \"Sürekli Dökümler\" (continuous casters) with 4,700,000 tonnes capacity."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[74].magnitude_text",
+      "tokens": [
+        "1,170,000",
+        "99.31%",
+        "3,500,000",
+        "78.35%",
+        "450,000",
+        "75.43%",
+        "200,000",
+        "12.05%"
+      ],
+      "text": "Coke ovens 1,170,000 t (99.31% utilisation); liquid steel 3,500,000 t (78.35%); rail and profile mill 450,000 t (75.43%); railway wheels 200,000 units (12.05%)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[74].confidence_note",
+      "tokens": [
+        "10",
+        "2026-11-04"
+      ],
+      "text": "Turkish KAP consolidated activity report PDF p.10 capacity table checked; PDF metadata date 2026-11-04."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[74].source_type",
+      "tokens": [],
+      "text": "KAP consolidated activity report (Turkish, PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[74].source_url",
+      "tokens": [
+        "4028328",
+        "17",
+        "4",
+        "5",
+        "01",
+        "1",
+        "6",
+        "75",
+        "27598"
+      ],
+      "text": "https://kap.org.tr/tr/api/file/download/4028328ca17e4f5f01a1a6fd75c27598"
     },
     {
       "view": "ledger",
@@ -17721,6 +18188,295 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[31].ticker",
+      "tokens": [],
+      "text": "KRDMD"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[31].exchange",
+      "tokens": [],
+      "text": "Borsa İstanbul (BIST)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[31].thesis",
+      "tokens": [
+        "3.5",
+        "2026",
+        "6.58"
+      ],
+      "text": "Kardemir is Turkey's first integrated iron and steel works, with coke ovens, blast furnaces, a 3.5 million tonne steel shop, rail and profile rolling and a railway wheel plant in Karabük; first nine months of 2026 net profit rose to 6.58 billion TL from a prior-year loss on lower revenue, helped by a gross margin recovery, while railway wheel utilisation is low and ownership is dispersed across three traded share classes."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[31].kill_criteria[0]",
+      "tokens": [],
+      "text": "Turkish domestic steel demand, export rail and profile orders or global steel spreads weaken and reverse the gross margin recovery."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[31].kill_criteria[1]",
+      "tokens": [],
+      "text": "Coking coal, iron ore or energy costs rise faster than product prices and compress margins again."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[31].kill_criteria[2]",
+      "tokens": [],
+      "text": "Railway wheel plant orders and utilisation stay near current low levels, leaving the new wheel capacity underused."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[31].kill_criteria[3]",
+      "tokens": [],
+      "text": "High inflation, working capital or capex needs raise leverage or force a share issue, or share-class governance and liquidity stay a persistent discount."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[75].date",
+      "tokens": [
+        "2026-12-25"
+      ],
+      "text": "2026-12-25"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[75].event_type",
+      "tokens": [
+        "1,140,000,000",
+        "1,060,772,292",
+        "93.05%",
+        "79,227,708",
+        "6.95%"
+      ],
+      "text": "KAP shareholding and free-float snapshot: 1,140,000,000 total shares, free float 1,060,772,292 (93.05%), non-public 79,227,708 (6.95%)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[75].magnitude_text",
+      "tokens": [
+        "1,060,772,292",
+        "93.05%",
+        "79,227,708",
+        "6.95%",
+        "1,140,000,000"
+      ],
+      "text": "Free float 1,060,772,292 shares (93.05%); non-public 79,227,708 shares (6.95%); total shares 1,140,000,000."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[74].date",
+      "tokens": [
+        "2026-11-04"
+      ],
+      "text": "2026-11-04"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[74].event_type",
+      "tokens": [
+        "2026"
+      ],
+      "text": "First nine months 2026 operations: coke ovens, steel shop, sinter and blast furnaces, continuous casters, rail and profile mill and railway wheel plant capacities"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[74].magnitude_text",
+      "tokens": [
+        "1,170,000",
+        "99.31%",
+        "3,500,000",
+        "78.35%",
+        "450,000",
+        "75.43%",
+        "200,000",
+        "12.05%"
+      ],
+      "text": "Coke ovens 1,170,000 t (99.31% utilisation); liquid steel 3,500,000 t (78.35%); rail and profile mill 450,000 t (75.43%); railway wheels 200,000 units (12.05%)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[73].date",
+      "tokens": [
+        "2026-11-04"
+      ],
+      "text": "2026-11-04"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[73].event_type",
+      "tokens": [
+        "2026",
+        "60,569,912,207",
+        "6,577,765,143",
+        "5.8142"
+      ],
+      "text": "First nine months 2026 results: revenue 60,569,912,207 TL, net profit 6,577,765,143 TL, EPS 5.8142 TL"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[73].magnitude_text",
+      "tokens": [
+        "60,569,912,207",
+        "3.13%",
+        "6,577,765,143",
+        "5.8142",
+        "1,131,335,705"
+      ],
+      "text": "Revenue 60,569,912,207 TL (declined 3.13%); net profit 6,577,765,143 TL; EPS 5.8142 TL; weighted average shares 1,131,335,705."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[31].market_cap.value",
+      "tokens": [
+        "37,035.60"
+      ],
+      "text": "37,035.60"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[31].market_cap.unit",
+      "tokens": [],
+      "text": "TRY m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[31].market_cap.as_of",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[31].market_cap.note",
+      "tokens": [
+        "2",
+        "202612242",
+        "2026-12-24",
+        "26.36",
+        "25.98",
+        "38.46",
+        "34.98",
+        "33.46",
+        "34.46",
+        "34.003",
+        "2026-12-24",
+        "2",
+        "2026-12-26",
+        "240,303,646",
+        "26.36",
+        "6,334.40",
+        "119,470,352",
+        "38.46",
+        "4,594.83",
+        "780,226,002",
+        "33.46",
+        "26,106.36",
+        "37,035.60",
+        "33.46",
+        "1,140,000,000",
+        "38,144.40"
+      ],
+      "text": "Borsa İstanbul official daily bulletin session 2 ZIP (thm202612242.csv, header column KAPANIS FIYATI = closing price) row dated 2026-12-24: KRDMA.E closing price 26.36 TRY (reference 25.98), KRDMB.E closing price 38.46 TRY (reference 34.98), KRDMD.E closing price 33.46 TRY (reference 34.46, weighted average 34.003). Official exchange file, no third-party page used; price date 2026-12-24 is 2 days before 2026-12-26. Kardemir has three traded share classes with equal nominal rights; market cap is class-weighted: 240,303,646 A shares x 26.36 TRY = 6,334.40m TRY, 119,470,352 B shares x 38.46 TRY = 4,594.83m TRY and 780,226,002 D shares x 33.46 TRY = 26,106.36m TRY, sum 37,035.60m TRY. The D line KRDMD alone at 33.46 TRY x 1,140,000,000 total shares would give 38,144.40m TRY; the ledger reports the class-weighted sum."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[31].free_float.value",
+      "tokens": [
+        "93.05%"
+      ],
+      "text": "93.05%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[31].free_float.note",
+      "tokens": [
+        "2026-12-25",
+        "109,569,731.81",
+        "91.71%",
+        "235,673,404.11",
+        "98.07%",
+        "715,529,156.20",
+        "91.70%",
+        "1,060,772,292.12",
+        "93.05%",
+        "1,140,000,000",
+        "79,227,707.88",
+        "6.95%",
+        "93.05%",
+        "6.95%",
+        "100.00%",
+        "64,577,020.60",
+        "90,176.58",
+        "1,060,772,292",
+        "79,227,708"
+      ],
+      "text": "KAP company general information page \"Fiili Dolaşımdaki Paylar\" (shares in actual free float), MKK data creation date 2026-12-25: KRDMB free float 109,569,731.81 shares (91.71%), KRDMA 235,673,404.11 (98.07%), KRDMD 715,529,156.20 (91.70%). Total free float 1,060,772,292.12 shares = 93.05% of 1,140,000,000 total shares; non-public block 79,227,707.88 shares = 6.95%; 93.05% + 6.95% = 100.00%. The class ratios differ because KRDMD has Article I.C and I.D/I.E exclusions of 64,577,020.60 and 90,176.58 shares; the ledger checks the whole-company weighted total using rounded whole shares (1,060,772,292 free float, 79,227,708 non-public)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[62].name",
+      "tokens": [],
+      "text": "Kardemir Karabük integrated iron and steel works"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[63].name",
+      "tokens": [],
+      "text": "Kardemir Karabük coke plant (Kok Fırınları)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[64].name",
+      "tokens": [],
+      "text": "Kardemir Karabük rail and profile rolling mill (Ray Profil Haddehanesi)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[65].name",
+      "tokens": [],
+      "text": "Kardemir Karabük railway wheel production plant (Demir Yolu Tekeri Üretim Tesisi)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -17777,6 +18533,117 @@
     {
       "view": "monday",
       "file": "data/companies.json",
+      "field": "companies[31].ticker",
+      "tokens": [],
+      "text": "KRDMD"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[75].event_type",
+      "tokens": [
+        "1,140,000,000",
+        "1,060,772,292",
+        "93.05%",
+        "79,227,708",
+        "6.95%"
+      ],
+      "text": "KAP shareholding and free-float snapshot: 1,140,000,000 total shares, free float 1,060,772,292 (93.05%), non-public 79,227,708 (6.95%)"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[31].exchange",
+      "tokens": [],
+      "text": "Borsa İstanbul (BIST)"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[31].country",
+      "tokens": [],
+      "text": "Turkey"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[75].title_original",
+      "tokens": [],
+      "text": "KAP – KARDEMİR KARABÜK DEMİR ÇELİK SANAYİ VE TİCARET A.Ş. genel bilgiler: Ortaklık Yapısı ve Fiili Dolaşımdaki Paylar"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[75].summary_en",
+      "tokens": [
+        "2026",
+        "240,303,646",
+        "21.08%",
+        "119,470,352",
+        "10.48%",
+        "780,226,002",
+        "68.44%",
+        "1,140,000,000",
+        "109,569,732",
+        "91.71%",
+        "235,673,404",
+        "98.07%",
+        "715,529,156",
+        "91.70%",
+        "1,060,772,292",
+        "93.05%",
+        "79,227,708",
+        "6.95%",
+        "3%",
+        "4.41%",
+        "4.01%",
+        "3.75%",
+        "87.83%"
+      ],
+      "text": "The KAP company general information page for Kardemir, at the December 2026 MKK/KAP snapshot, reports \"Toplam Pay Adedi\" (total number of shares) by class: KRDMA 240,303,646 shares (21.08%), KRDMB 119,470,352 shares (10.48%) and KRDMD 780,226,002 shares (68.44%), total 1,140,000,000 shares. Under \"Fiili Dolaşımdaki Paylar\" (shares in actual free float), it reports free-float shares of 109,569,732 for KRDMB (91.71%), 235,673,404 for KRDMA (98.07%) and 715,529,156 for KRDMD (91.70%), total 1,060,772,292 shares or 93.05% of total shares; non-public shares are 79,227,708 or 6.95%. The \"Ortaklık Yapısı\" (shareholding structure) table of holders above 3% lists Türkiye Varlık Fonu 4.41%, Goldman Sachs International 4.01%, Çağ Çelik Demir ve Çelik Endüstri A.Ş. 3.75% and other holders 87.83%."
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[75].magnitude_text",
+      "tokens": [
+        "1,060,772,292",
+        "93.05%",
+        "79,227,708",
+        "6.95%",
+        "1,140,000,000"
+      ],
+      "text": "Free float 1,060,772,292 shares (93.05%); non-public 79,227,708 shares (6.95%); total shares 1,140,000,000."
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[75].date",
+      "tokens": [
+        "2026-12-25"
+      ],
+      "text": "2026-12-25"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[75].date_as_of",
+      "tokens": [
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "text": "MKK/KAP free-float data creation date 2026-12-25; KAP general information page read 2026-12-26"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[75].source_type",
+      "tokens": [],
+      "text": "KAP public disclosure platform company general information page (HTML)"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
       "field": "companies[28].ticker",
       "tokens": [
         "1"
@@ -17792,85 +18659,6 @@
         "4,997,719"
       ],
       "text": "SMV ownership notice: Inversiones Aspi S.A. stake 94.83% after buying 4,997,719 shares"
-    },
-    {
-      "view": "monday",
-      "file": "data/companies.json",
-      "field": "companies[28].exchange",
-      "tokens": [],
-      "text": "Bolsa de Valores de Lima (BVL)"
-    },
-    {
-      "view": "monday",
-      "file": "data/companies.json",
-      "field": "companies[28].country",
-      "tokens": [],
-      "text": "Peru"
-    },
-    {
-      "view": "monday",
-      "file": "data/evidence.json",
-      "field": "rows[67].title_original",
-      "tokens": [],
-      "text": "HECHO DE IMPORTANCIA: Comunicación de Cambios en la Participación y Cargos de los Relacionados"
-    },
-    {
-      "view": "monday",
-      "file": "data/evidence.json",
-      "field": "rows[67].summary_en",
-      "tokens": [
-        "1",
-        "2026",
-        "30",
-        "2026",
-        "93.65%",
-        "94.83%",
-        "4,997,719",
-        "94.83",
-        "4,997,719",
-        "5.17%"
-      ],
-      "text": "Cementos Pacasmayo's Spanish-language SMV hecho de importancia dated 1 December 2026 (agreement date 30 November 2026) reports that Inversiones Aspi S.A. raised its stake from 93.65% to 94.83% after acquiring 4,997,719 shares. The original-language entries state 'Accionista: INVERSIONES ASPI S.A.', '% Participacion: 94.83' and 'Variación de porcentaje de participación por la adquisición de 4,997,719 acciones.' The remaining common-share free float is 5.17%."
-    },
-    {
-      "view": "monday",
-      "file": "data/evidence.json",
-      "field": "rows[67].magnitude_text",
-      "tokens": [
-        "93.65%",
-        "94.83%",
-        "4,997,719",
-        "30",
-        "2026",
-        "5.17%"
-      ],
-      "text": "Inversiones Aspi S.A. stake rose from 93.65% to 94.83% after acquiring 4,997,719 common shares on 30 November 2026; free float is 5.17%."
-    },
-    {
-      "view": "monday",
-      "file": "data/evidence.json",
-      "field": "rows[67].date",
-      "tokens": [
-        "2026-12-01"
-      ],
-      "text": "2026-12-01"
-    },
-    {
-      "view": "monday",
-      "file": "data/evidence.json",
-      "field": "rows[67].date_as_of",
-      "tokens": [
-        "2026-12-01",
-        "2026-11-30"
-      ],
-      "text": "SMV hecho de importancia dated 2026-12-01; agreement date 2026-11-30"
-    },
-    {
-      "view": "monday",
-      "file": "data/evidence.json",
-      "field": "rows[67].source_type",
-      "tokens": [],
-      "text": "SMV hecho de importancia (Spanish, PDF)"
     },
     {
       "view": "monday",
@@ -17911,6 +18699,25 @@
         "32"
       ],
       "text": "H1 FY2027 results: revenue R5,473m, EBITDA R1,216m (+23.7%), EPS/HEPS 32 cents"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[31].ticker",
+      "tokens": [],
+      "text": "KRDMD"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[73].event_type",
+      "tokens": [
+        "2026",
+        "60,569,912,207",
+        "6,577,765,143",
+        "5.8142"
+      ],
+      "text": "First nine months 2026 results: revenue 60,569,912,207 TL, net profit 6,577,765,143 TL, EPS 5.8142 TL"
     },
     {
       "view": "monday",
@@ -17960,6 +18767,22 @@
       "field": "rows[2].event_type",
       "tokens": [],
       "text": "Buyback resolution"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[31].ticker",
+      "tokens": [],
+      "text": "KRDMD"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[74].event_type",
+      "tokens": [
+        "2026"
+      ],
+      "text": "First nine months 2026 operations: coke ovens, steel shop, sinter and blast furnaces, continuous casters, rail and profile mill and railway wheel plant capacities"
     },
     {
       "view": "monday",
@@ -18976,6 +19799,103 @@
     {
       "view": "exceptions",
       "file": "data/companies.json",
+      "field": "companies[31].ticker",
+      "tokens": [],
+      "text": "KRDMD"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
+      "field": "companies[31].country",
+      "tokens": [],
+      "text": "Turkey"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[75].event_type",
+      "tokens": [
+        "1,140,000,000",
+        "1,060,772,292",
+        "93.05%",
+        "79,227,708",
+        "6.95%"
+      ],
+      "text": "KAP shareholding and free-float snapshot: 1,140,000,000 total shares, free float 1,060,772,292 (93.05%), non-public 79,227,708 (6.95%)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[75].summary_en",
+      "tokens": [
+        "2026",
+        "240,303,646",
+        "21.08%",
+        "119,470,352",
+        "10.48%",
+        "780,226,002",
+        "68.44%",
+        "1,140,000,000",
+        "109,569,732",
+        "91.71%",
+        "235,673,404",
+        "98.07%",
+        "715,529,156",
+        "91.70%",
+        "1,060,772,292",
+        "93.05%",
+        "79,227,708",
+        "6.95%",
+        "3%",
+        "4.41%",
+        "4.01%",
+        "3.75%",
+        "87.83%"
+      ],
+      "text": "The KAP company general information page for Kardemir, at the December 2026 MKK/KAP snapshot, reports \"Toplam Pay Adedi\" (total number of shares) by class: KRDMA 240,303,646 shares (21.08%), KRDMB 119,470,352 shares (10.48%) and KRDMD 780,226,002 shares (68.44%), total 1,140,000,000 shares. Under \"Fiili Dolaşımdaki Paylar\" (shares in actual free float), it reports free-float shares of 109,569,732 for KRDMB (91.71%), 235,673,404 for KRDMA (98.07%) and 715,529,156 for KRDMD (91.70%), total 1,060,772,292 shares or 93.05% of total shares; non-public shares are 79,227,708 or 6.95%. The \"Ortaklık Yapısı\" (shareholding structure) table of holders above 3% lists Türkiye Varlık Fonu 4.41%, Goldman Sachs International 4.01%, Çağ Çelik Demir ve Çelik Endüstri A.Ş. 3.75% and other holders 87.83%."
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[75].magnitude_text",
+      "tokens": [
+        "1,060,772,292",
+        "93.05%",
+        "79,227,708",
+        "6.95%",
+        "1,140,000,000"
+      ],
+      "text": "Free float 1,060,772,292 shares (93.05%); non-public 79,227,708 shares (6.95%); total shares 1,140,000,000."
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[75].date",
+      "tokens": [
+        "2026-12-25"
+      ],
+      "text": "2026-12-25"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[75].date_as_of",
+      "tokens": [
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "text": "MKK/KAP free-float data creation date 2026-12-25; KAP general information page read 2026-12-26"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[75].source_type",
+      "tokens": [],
+      "text": "KAP public disclosure platform company general information page (HTML)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
       "field": "companies[28].ticker",
       "tokens": [
         "1"
@@ -19265,176 +20185,84 @@
     {
       "view": "exceptions",
       "file": "data/companies.json",
-      "field": "companies[9].ticker",
+      "field": "companies[31].ticker",
       "tokens": [],
-      "text": "HDD"
+      "text": "KRDMD"
     },
     {
       "view": "exceptions",
       "file": "data/companies.json",
-      "field": "companies[9].country",
+      "field": "companies[31].country",
       "tokens": [],
-      "text": "Germany"
+      "text": "Turkey"
     },
     {
       "view": "exceptions",
       "file": "data/evidence.json",
-      "field": "rows[23].event_type",
+      "field": "rows[73].event_type",
       "tokens": [
         "2026",
-        "27"
+        "60,569,912,207",
+        "6,577,765,143",
+        "5.8142"
       ],
-      "text": "Guidance adjusted again for FY2026/27"
+      "text": "First nine months 2026 results: revenue 60,569,912,207 TL, net profit 6,577,765,143 TL, EPS 5.8142 TL"
     },
     {
       "view": "exceptions",
       "file": "data/evidence.json",
-      "field": "rows[23].summary_en",
+      "field": "rows[73].summary_en",
       "tokens": [
-        "2",
         "2026",
-        "27",
-        "5.6",
-        "6.6%",
-        "2026",
-        "27"
+        "60,569,912,207",
+        "62,529,748,050",
+        "6,577,765,143",
+        "1,239,048,792",
+        "1,131,335,705",
+        "5.8142",
+        "1.0952"
       ],
-      "text": "Q2 FY2026/27 release shows a further guidance adjustment to an adjusted EBITDA margin of 5.6-6.6% for FY2026/27."
+      "text": "Kardemir's unaudited condensed consolidated interim financial statements for the first nine months of 2026 report \"Hasılat\" (revenue) of 60,569,912,207 TL (prior period: 62,529,748,050 TL) and \"Net dönem karı / (zararı)\" (net profit / (loss) for the period) of 6,577,765,143 TL (prior period loss: 1,239,048,792 TL). The earnings note reports \"Dönem boyunca mevcut olan hisselerin ortalama sayısı\" (weighted average number of shares in issue during the period) of 1,131,335,705 and \"Hisse başına kazanç / (kayıp)\" (earnings / (loss) per share) of 5.8142 TL (prior period loss per share: 1.0952 TL)."
     },
     {
       "view": "exceptions",
       "file": "data/evidence.json",
-      "field": "rows[23].magnitude_text",
+      "field": "rows[73].magnitude_text",
       "tokens": [
-        "5.6",
-        "6.6%",
-        "6.1%",
-        "6.6%",
-        "2025",
-        "26,"
+        "60,569,912,207",
+        "3.13%",
+        "6,577,765,143",
+        "5.8142",
+        "1,131,335,705"
       ],
-      "text": "Adjusted EBITDA margin guidance 5.6-6.6%: the midpoint 6.1% is below the 6.6% delivered for FY2025/26, and the top of the range equals it. Financial magnitude: not enough data."
+      "text": "Revenue 60,569,912,207 TL (declined 3.13%); net profit 6,577,765,143 TL; EPS 5.8142 TL; weighted average shares 1,131,335,705."
     },
     {
       "view": "exceptions",
       "file": "data/evidence.json",
-      "field": "rows[23].date",
+      "field": "rows[73].date",
       "tokens": [
-        "2026-11-12"
+        "2026-11-04"
       ],
-      "text": "2026-11-12"
+      "text": "2026-11-04"
     },
     {
       "view": "exceptions",
       "file": "data/evidence.json",
-      "field": "rows[23].date_as_of",
+      "field": "rows[73].date_as_of",
       "tokens": [
-        "2",
-        "2026",
-        "27"
+        "2026-11-04",
+        "2026-11-04",
+        "2026-09-30"
       ],
-      "text": "Q2 FY2026/27 release date"
+      "text": "KAP filing date 2026-11-04; PDF metadata date 2026-11-04; period ended 2026-09-30"
     },
     {
       "view": "exceptions",
       "file": "data/evidence.json",
-      "field": "rows[23].source_type",
+      "field": "rows[73].source_type",
       "tokens": [],
-      "text": "Company press release"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[23].extra_sources[0].label",
-      "tokens": [
-        "2025",
-        "2026,",
-        "10",
-        "2026",
-        "6.6%"
-      ],
-      "text": "HEIDELBERG Annual Report 2025/2026, 10 June 2026 (6.6% adjusted EBITDA margin)"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/companies.json",
-      "field": "companies[1].ticker",
-      "tokens": [
-        "4041"
-      ],
-      "text": "4041"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/companies.json",
-      "field": "companies[1].country",
-      "tokens": [],
-      "text": "Japan"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[4].event_type",
-      "tokens": [],
-      "text": "Forecast and dividend raise"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[4].summary_en",
-      "tokens": [
-        "1",
-        "170",
-        "85,",
-        "85"
-      ],
-      "text": "H1 net profit beat forecast, full-year forecast raised and annual dividend forecast raised to JPY 170 per share (interim JPY 85, year-end JPY 85)."
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[4].magnitude_text",
-      "tokens": [
-        "10",
-        "+6.25%",
-        "160",
-        "170",
-        "14,200",
-        "16,300",
-        "+14.8%",
-        "15,800",
-        "17,300",
-        "+9.5%",
-        "1",
-        "6,873",
-        "4,800",
-        "+43.2%",
-        "50%"
-      ],
-      "text": "Annual DPS +JPY 10 (+6.25%): JPY 160 to JPY 170. Operating profit forecast JPY 14,200m to JPY 16,300m (+14.8%); net profit forecast JPY 15,800m to JPY 17,300m (+9.5%); H1 net profit JPY 6,873m vs JPY 4,800m forecast (+43.2%). Stated policy: progressive dividend, total payout ratio 50% or more."
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[4].date",
-      "tokens": [
-        "2026-11-12"
-      ],
-      "text": "2026-11-12"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[4].date_as_of",
-      "tokens": [],
-      "text": "Announcement date"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[4].source_type",
-      "tokens": [],
-      "text": "TDnet filing"
+      "text": "KAP consolidated interim financial statements (Turkish, PDF)"
     },
     {
       "view": "exceptions",
@@ -24276,6 +25104,251 @@
     },
     {
       "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[62].name",
+      "tokens": [],
+      "text": "Kardemir Karabük integrated iron and steel works"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[31].name",
+      "tokens": [],
+      "text": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[31].ticker",
+      "tokens": [],
+      "text": "KRDMD"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[31].country",
+      "tokens": [],
+      "text": "Turkey"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[62].asset_type",
+      "tokens": [],
+      "text": "Integrated iron and steel works (sinter, blast furnace, steel shop and continuous casters)"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[62].location",
+      "tokens": [],
+      "text": "Karabük, Turkey"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.kardemir-karabuk-steelworks.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[62].source_note",
+      "tokens": [
+        "9",
+        "2026",
+        "10",
+        "3,500,000",
+        "4,700,000"
+      ],
+      "text": "Kardemir 9M 2026 consolidated activity report PDF p.10 capacity table lists Çelikhane (steel shop) liquid steel capacity of 3,500,000 tonnes and Sürekli Dökümler (continuous casters) capacity of 4,700,000 tonnes at the Karabük works. No coordinates are given; asset recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[63].name",
+      "tokens": [],
+      "text": "Kardemir Karabük coke plant (Kok Fırınları)"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[31].name",
+      "tokens": [],
+      "text": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[31].ticker",
+      "tokens": [],
+      "text": "KRDMD"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[31].country",
+      "tokens": [],
+      "text": "Turkey"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[63].asset_type",
+      "tokens": [],
+      "text": "Coke plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[63].location",
+      "tokens": [],
+      "text": "Karabük, Turkey"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.kardemir-karabuk-coke-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[63].source_note",
+      "tokens": [
+        "9",
+        "2026",
+        "10",
+        "1,170,000"
+      ],
+      "text": "Kardemir 9M 2026 consolidated activity report PDF p.10 capacity table lists Kok Fırınları (coke ovens) capacity of 1,170,000 tonnes at the Karabük works. No coordinates are given; asset recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[64].name",
+      "tokens": [],
+      "text": "Kardemir Karabük rail and profile rolling mill (Ray Profil Haddehanesi)"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[31].name",
+      "tokens": [],
+      "text": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[31].ticker",
+      "tokens": [],
+      "text": "KRDMD"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[31].country",
+      "tokens": [],
+      "text": "Turkey"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[64].asset_type",
+      "tokens": [],
+      "text": "Rail and profile rolling mill"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[64].location",
+      "tokens": [],
+      "text": "Karabük, Turkey"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.kardemir-karabuk-rail-profile-mill.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[64].source_note",
+      "tokens": [
+        "9",
+        "2026",
+        "10",
+        "450,000"
+      ],
+      "text": "Kardemir 9M 2026 consolidated activity report PDF p.10 capacity table lists Ray Profil Haddehanesi (rail and profile rolling mill) capacity of 450,000 tonnes at the Karabük works. No coordinates are given; asset recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[65].name",
+      "tokens": [],
+      "text": "Kardemir Karabük railway wheel production plant (Demir Yolu Tekeri Üretim Tesisi)"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[31].name",
+      "tokens": [],
+      "text": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[31].ticker",
+      "tokens": [],
+      "text": "KRDMD"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[31].country",
+      "tokens": [],
+      "text": "Turkey"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[65].asset_type",
+      "tokens": [],
+      "text": "Railway wheel production plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[65].location",
+      "tokens": [],
+      "text": "Karabük, Turkey"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.kardemir-karabuk-railway-wheel-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[65].source_note",
+      "tokens": [
+        "9",
+        "2026",
+        "10",
+        "200,000"
+      ],
+      "text": "Kardemir 9M 2026 consolidated activity report PDF p.10 capacity table lists Demir Yolu Tekeri Ürt. Tesisi (railway wheel production plant) capacity of 200,000 wheels at the Karabük works. No coordinates are given; asset recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -28830,7 +29903,7 @@
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
       "provId": "fig-8a571e21ab90cd6f",
-      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 87c4a387db41a48429cff673940ee303a08b7f1d7410a0ea9a9e2fd167175af3 · id fig-8a571e21ab90cd6f"
+      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 ba3b6c2bb06cc9cc155b5e0b95e2f7d3e816641b06b9af96e6df21ac4a26cc3f · id fig-8a571e21ab90cd6f"
     },
     {
       "name": "country",
@@ -28853,7 +29926,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 87c4a387db41a48429cff673940ee303a08b7f1d7410a0ea9a9e2fd167175af3 · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 ba3b6c2bb06cc9cc155b5e0b95e2f7d3e816641b06b9af96e6df21ac4a26cc3f · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -28874,7 +29947,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 87c4a387db41a48429cff673940ee303a08b7f1d7410a0ea9a9e2fd167175af3 · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 ba3b6c2bb06cc9cc155b5e0b95e2f7d3e816641b06b9af96e6df21ac4a26cc3f · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -28896,7 +29969,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 87c4a387db41a48429cff673940ee303a08b7f1d7410a0ea9a9e2fd167175af3 · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 ba3b6c2bb06cc9cc155b5e0b95e2f7d3e816641b06b9af96e6df21ac4a26cc3f · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -28918,7 +29991,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 87c4a387db41a48429cff673940ee303a08b7f1d7410a0ea9a9e2fd167175af3 · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 ba3b6c2bb06cc9cc155b5e0b95e2f7d3e816641b06b9af96e6df21ac4a26cc3f · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -28939,7 +30012,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 87c4a387db41a48429cff673940ee303a08b7f1d7410a0ea9a9e2fd167175af3 · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 ba3b6c2bb06cc9cc155b5e0b95e2f7d3e816641b06b9af96e6df21ac4a26cc3f · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -28958,7 +30031,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 87c4a387db41a48429cff673940ee303a08b7f1d7410a0ea9a9e2fd167175af3 · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 ba3b6c2bb06cc9cc155b5e0b95e2f7d3e816641b06b9af96e6df21ac4a26cc3f · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -29185,6 +30258,13 @@
       "marketCap": "Market cap: 5,339.51 ZAR m at 2026-12-24 (Sharenet JSE third-party quote page for Afrimat (15-minute delayed, market closing 24 Dec 2026): last price R33.31 (+0.29, +0.88%), previous close R33.02; the share-history table shows 24/12/26 closing price R33.31. Market cap ZAR 5,339.51m = 160,297,456 issued shares x R33.31 = R5,339,508,259.36 (5,339.51m); the price date is 2 days before 2026-12-26. Shares from the Integrated Annual Report 2026 PDF p.153 analysis of shareholders (160,297,456 issued; note 8.2 reports 8,196,641 treasury shares; market cap uses issued shares, not net of treasury). The JSE has no free public daily closing-price file, so the Sharenet quote page is labelled third-party.)",
       "freeFloat": "Free float: 89.83% (Afrimat Integrated Annual Report 2026 PDF p.153 analysis of holdings at 28 February 2026: public shareholding 143,997,842 shares = 89.83%; non-public shareholding 16,299,614 shares = 10.17% (directors and associates 9,408,220 = 5.87%, AMS treasury 3,090 = 0.00%, Afrimat BEE Trust 6,888,304 = 4.30%). Check: 143,997,842 + 16,299,614 = 160,297,456; 89.83% + 10.17% = 100.00%. Note 8.2 reports total treasury shares 8,196,641, which exceeds the p.153 treasury lines (6,891,394) by 1,305,247 AMS FSP nominee shares; that difference is not reconciled in the analysis of shareholders (not verified).)",
       "physicalAssets": "Physical assets: Afrimat Demaneng iron ore mine: asset registered, no free image check yet; Afrimat Jenkins iron ore mine: asset registered, no free image check yet; Nkomati Anthracite Mine: asset registered, no free image check yet; Glenover phosphate and rare earth project: asset registered, no free image check yet; Afrimat integrated cement plant (North West): asset registered, no free image check yet",
+      "derivedLabels": []
+    },
+    {
+      "name": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş.",
+      "marketCap": "Market cap: 37,035.60 TRY m at 2026-12-24 (Borsa İstanbul official daily bulletin session 2 ZIP (thm202612242.csv, header column KAPANIS FIYATI = closing price) row dated 2026-12-24: KRDMA.E closing price 26.36 TRY (reference 25.98), KRDMB.E closing price 38.46 TRY (reference 34.98), KRDMD.E closing price 33.46 TRY (reference 34.46, weighted average 34.003). Official exchange file, no third-party page used; price date 2026-12-24 is 2 days before 2026-12-26. Kardemir has three traded share classes with equal nominal rights; market cap is class-weighted: 240,303,646 A shares x 26.36 TRY = 6,334.40m TRY, 119,470,352 B shares x 38.46 TRY = 4,594.83m TRY and 780,226,002 D shares x 33.46 TRY = 26,106.36m TRY, sum 37,035.60m TRY. The D line KRDMD alone at 33.46 TRY x 1,140,000,000 total shares would give 38,144.40m TRY; the ledger reports the class-weighted sum.)",
+      "freeFloat": "Free float: 93.05% (KAP company general information page \"Fiili Dolaşımdaki Paylar\" (shares in actual free float), MKK data creation date 2026-12-25: KRDMB free float 109,569,731.81 shares (91.71%), KRDMA 235,673,404.11 (98.07%), KRDMD 715,529,156.20 (91.70%). Total free float 1,060,772,292.12 shares = 93.05% of 1,140,000,000 total shares; non-public block 79,227,707.88 shares = 6.95%; 93.05% + 6.95% = 100.00%. The class ratios differ because KRDMD has Article I.C and I.D/I.E exclusions of 64,577,020.60 and 90,176.58 shares; the ledger checks the whole-company weighted total using rounded whole shares (1,060,772,292 free float, 79,227,708 non-public).)",
+      "physicalAssets": "Physical assets: Kardemir Karabük integrated iron and steel works: asset registered, no free image check yet; Kardemir Karabük coke plant (Kok Fırınları): asset registered, no free image check yet; Kardemir Karabük rail and profile rolling mill (Ray Profil Haddehanesi): asset registered, no free image check yet; Kardemir Karabük railway wheel production plant (Demir Yolu Tekeri Üretim Tesisi): asset registered, no free image check yet",
       "derivedLabels": []
     }
   ]
