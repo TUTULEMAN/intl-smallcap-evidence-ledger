@@ -304,6 +304,51 @@ KNOWN_INPUT_WORDS = {
     "decisions", "category", "country", "lifecycle", "status", "decision", "text",
     "event_type", "title_original", "summary_en", "magnitude_text", "id",
 }
+# Words that describe structure only. Condition words (after, before, since,
+# excludes, only, less, more, than) and date numbers are added only when the
+# derived spec actually contains a matching operator or value.
+FORMULA_BASE_WORDS = {
+    "across", "active", "among", "and", "check", "count", "distinct", "entries",
+    "equals", "evidence", "filter", "filters", "first", "for", "ids", "in",
+    "include", "includes", "is", "ledger", "matched", "matches", "no", "of", "on",
+    "physical", "registered", "render", "rows", "shown", "the", "values", "where",
+    "whose", "with", "asset", "assets", "companies", "row",
+}
+RANK_FORMULA_WORDS = {
+    "rank", "score", "x", "recency", "materiality", "confidence", "thesis_effect",
+    "max", "days", "where", "site", "as_of", "minus", "row", "date", "high",
+    "medium", "low", "breaks", "watch", "confirms", "neutral", "rounded", "to",
+    "decimals",
+}
+RANK_FORMULA_NUMBERS = {0.45, 0.35, 0.10, 0.6, 0.25, 1.0, 0.3, 0.15, 0.1, 0.0, 365.0, 2.0}
+WORD_RE = re.compile(r"[a-z][a-z0-9_]*")
+NUMBER_RE = re.compile(r"(?<![a-z0-9_])\d+(?:\.\d+)?(?![a-z0-9_])")
+
+
+def _collect_spec_tokens(spec):
+    """Collect words, identifiers and numbers that the spec itself contains."""
+    words, nums = set(), set()
+
+    def walk(x):
+        if isinstance(x, dict):
+            for v in x.values():
+                walk(v)
+        elif isinstance(x, list):
+            for v in x:
+                walk(v)
+        elif isinstance(x, str):
+            low = x.lower()
+            words.update(WORD_RE.findall(low))
+            nums.update(NUMBER_RE.findall(low))
+        elif isinstance(x, (int, float)) and not isinstance(x, bool):
+            nums.add(fmt_number(x))
+
+    walk(spec)
+    return words, nums
+
+
+def fmt_number(x):
+    return str(int(x)) if float(x).is_integer() else str(x)
 
 
 def formula_inputs(spec):
@@ -361,7 +406,12 @@ def formula_input_errors(spec, formula):
 
 
 def formula_unexpected_terms(spec, formula):
-    """Return input names or quoted conditions the formula uses that the spec lacks."""
+    """Return words, numbers or quoted conditions that the spec does not contain.
+
+    The whole formula vocabulary is checked, not only identifiers and quoted
+    strings. Condition words and date numbers are allowed only when the spec has
+    the matching operator or value.
+    """
     allowed = {str(x).lower() for x in formula_inputs(spec)}
     variants = set(allowed)
     for term in allowed:
@@ -381,6 +431,25 @@ def formula_unexpected_terms(spec, formula):
             continue
         if re.search(r"(?<![a-z0-9_])" + re.escape(word) + r"(?![a-z0-9_])", text):
             unexpected.append(word)
+    kind = spec.get("kind") if isinstance(spec, dict) else None
+    values_words, values_nums = _collect_spec_tokens(spec)
+    if kind == "rank_score":
+        vocab = set(RANK_FORMULA_WORDS) | set(FORMULA_BASE_WORDS) | variants | values_words
+        allowed_num_values = {float(x) for x in RANK_FORMULA_NUMBERS}
+    else:
+        vocab = set(FORMULA_BASE_WORDS) | variants | values_words
+        ops = {c.get("op") for c in (spec.get("where") or []) if isinstance(c, dict)} if isinstance(spec, dict) else set()
+        if "gt_ref" in ops:
+            vocab.add("after")
+        allowed_num_values = {float(x) for x in values_nums}
+    for m in WORD_RE.finditer(text):
+        tok = m.group(0)
+        if tok not in vocab and tok not in variants:
+            unexpected.append(tok)
+    for m in NUMBER_RE.finditer(text):
+        tok = m.group(0)
+        if float(tok) not in allowed_num_values:
+            unexpected.append(tok)
     return sorted(set(unexpected))
 
 
@@ -421,7 +490,7 @@ def build_derived(docs):
     add("rows.length", EVID, {"kind": "length", "file": EVID, "path": "rows"},
         "count of entries in evidence rows")
     add("rows.visible.length", EVID, {"kind": "length", "file": EVID, "path": "rows"},
-        "count of evidence rows shown in the Evidence Ledger after the active filters "
+        "count of evidence rows shown in the Evidence Ledger with the active filters "
         "(no filter active on first render; equals the count of entries in rows)")
     add("rows.new_since_last_review.length", EVID,
         {"kind": "count", "file": EVID, "path": "rows",

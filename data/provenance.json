@@ -216255,7 +216255,7 @@
     "rows.visible.length": {
       "file": "data/evidence.json",
       "value": "44",
-      "formula": "count of evidence rows shown in the Evidence Ledger after the active filters (no filter active on first render; equals the count of entries in rows)",
+      "formula": "count of evidence rows shown in the Evidence Ledger with the active filters (no filter active on first render; equals the count of entries in rows)",
       "rounding": "exact",
       "spec": {
         "kind": "length",
