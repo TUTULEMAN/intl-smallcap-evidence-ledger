@@ -68,6 +68,12 @@ def static_narrow_check():
         actual = vals[-1] if vals else "missing"
         if actual != need:
             findings.append(f'styles.css .rank-head last {prop} expected="{need}" actual="{actual}"')
+    # Vertical geometry guard: a max-height on the rank head can clip wrapped rows.
+    for block in re.findall(r"\.rank-head\s*\{([^}]*)\}", css):
+        for m in re.finditer(r"(?:^|;)\s*max-height\s*:\s*([^;]+)", block):
+            val = m.group(1).strip()
+            if val.lower() != "none":
+                findings.append(f'styles.css .rank-head max-height expected="none" actual="{val}"')
     if not narrow:
         findings.append('styles.css expected="a @media(max-width:600px) block" actual="missing"')
     else:
@@ -95,7 +101,7 @@ def static_narrow_check():
             print(f"check_ui_states.py: FAIL [narrow layout] {f}")
         print(f"check_ui_states.py: FAIL [narrow layout] ({len(findings)} problem(s))")
         return 1
-    print("check_ui_states.py: PASS --static [narrow layout] (narrow media wraps .rank-head with flex-wrap wrap, white-space normal, overflow visible, min-width 0 and wrapping pack-head; Daily exceptions header includes score and signal bars)")
+    print("check_ui_states.py: PASS --static [narrow layout] (narrow media wraps .rank-head with flex-wrap wrap, white-space normal, overflow visible and max-height none, min-width 0 and wrapping pack-head; Daily exceptions header includes score and signal bars)")
     return 0
 
 

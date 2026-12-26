@@ -327,8 +327,11 @@ async function verify(page, watcher, before, state, view, h1, sentences, extra) 
             if (hcs.flexWrap !== "wrap") problems.push({ kind: "head not wrapping", detail: `head#${idx} flex-wrap=${hcs.flexWrap} expected wrap` });
             if (hcs.whiteSpace !== "normal") problems.push({ kind: "head nowrap", detail: `head#${idx} white-space=${hcs.whiteSpace} expected normal` });
             if (hcs.overflow === "hidden") problems.push({ kind: "head overflow hidden", detail: `head#${idx} overflow=${hcs.overflow} expected visible` });
+            if (hcs.maxHeight !== "none") problems.push({ kind: "head max-height", detail: `head#${idx} max-height=${hcs.maxHeight} expected none` });
             const headOverflow = head.scrollWidth - head.clientWidth;
             if (headOverflow > 1) problems.push({ kind: "head overflow", detail: `head#${idx} scrollWidth ${head.scrollWidth} clientWidth ${head.clientWidth}` });
+            const headVerticalOverflow = head.scrollHeight - head.clientHeight;
+            if (headVerticalOverflow > 1) problems.push({ kind: "head scrollHeight", detail: `head#${idx} scrollHeight ${head.scrollHeight} clientHeight ${head.clientHeight}` });
             if (hr.right > vw + 0.5 || hr.left < -0.5) problems.push({ kind: "head outside viewport", detail: `head#${idx} left ${hr.left.toFixed(1)} right ${hr.right.toFixed(1)} vw ${vw}` });
             for (const sel of [".tick", ".co", ".score", ".bars"]) {
               const el = head.querySelector(sel);
@@ -342,6 +345,9 @@ async function verify(page, watcher, before, state, view, h1, sentences, extra) 
               if (r.left < hr.left - 1.5 || r.right > hr.right + 1.5 || r.right > vw + 0.5 || r.left < -0.5) {
                 problems.push({ kind: "clipped " + sel, detail: `head#${idx} ${sel} rect ${r.left.toFixed(1)}..${r.right.toFixed(1)} head ${hr.left.toFixed(1)}..${hr.right.toFixed(1)} vw ${vw}` });
               }
+              if (r.top < hr.top - 1.5 || r.bottom > hr.bottom + 1.5) {
+                problems.push({ kind: "clipped vertically " + sel, detail: `head#${idx} ${sel} top ${r.top.toFixed(1)} bottom ${r.bottom.toFixed(1)} head ${hr.top.toFixed(1)}..${hr.bottom.toFixed(1)}` });
+              }
             }
             for (const el of Array.from(head.children)) {
               const cs = getComputedStyle(el);
@@ -350,6 +356,9 @@ async function verify(page, watcher, before, state, view, h1, sentences, extra) 
               if (r.width <= 0 || r.height <= 0) continue;
               if (r.left < hr.left - 1.5 || r.right > hr.right + 1.5 || r.right > vw + 0.5 || r.left < -0.5) {
                 problems.push({ kind: "child clipped", detail: `head#${idx} child ${el.className || el.tagName} rect ${r.left.toFixed(1)}..${r.right.toFixed(1)} head ${hr.left.toFixed(1)}..${hr.right.toFixed(1)} vw ${vw}` });
+              }
+              if (r.top < hr.top - 1.5 || r.bottom > hr.bottom + 1.5) {
+                problems.push({ kind: "child clipped vertically", detail: `head#${idx} child ${el.className || el.tagName} top ${r.top.toFixed(1)} bottom ${r.bottom.toFixed(1)} head ${hr.top.toFixed(1)}..${hr.bottom.toFixed(1)}` });
               }
             }
           });
