@@ -168,7 +168,10 @@ module.exports = async function extractView(page, view) {
           if (assetName) field = "Physical assets / " + assetName + " / window length (days)";
           else if (/in\s+\d+\s+days/.test(clean(fullText + (textAfterIn(kv, node, matchStart) || "")))) field = "Physical assets / scenes in window";
         }
-        return { label: "Contract " + company + " / " + field, assetName, around: clean((el.closest(".kv") || el.closest(".ev-link") || el.closest("li") || el).textContent).slice(0, 240) };
+        const ctxRoot = kv || contract;
+        const before = clean(textBeforeIn(ctxRoot, node, matchStart)).slice(-90);
+        const after = clean(textAfterIn(ctxRoot, node, matchStart + token.length)).slice(0, 90);
+        return { label: "Contract " + company + " / " + field, assetName, before, after, around: clean((kv || el.closest(".ev-link") || el.closest("li") || el).textContent).slice(0, 240) };
       }
       const asset = el.closest(".asset");
       if (asset) {
