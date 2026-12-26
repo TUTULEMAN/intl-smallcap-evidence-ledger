@@ -950,15 +950,16 @@ function escapeRegExp(s) {
     const renderedText = String(b.text == null ? "" : b.text).replace(/\s+/g, " ").trim();
     const storedNorm = String(val).replace(/\s+/g, " ").trim();
     const expectedText = (b.field.endsWith(".datetime") && /^\d{4}-\d{2}-\d{2}/.test(storedNorm)) ? storedNorm.slice(0, 10) : storedNorm;
-    if (!renderedText || !renderedText.includes(expectedText)) {
+    const wordOnly = expected.length === 0;
+    if (wordOnly ? renderedText !== expectedText : (!renderedText || !renderedText.includes(expectedText))) {
       failures.push({
         kind: "binding",
         view: b.view,
         viewName: VIEW_NAMES[b.view] || b.view,
         label: `String field ${b.file} :: ${b.field}`,
-        expected: `rendered text contains stored string value "${expectedText}"`,
+        expected: wordOnly ? `word-only rendered text equals stored string value "${expectedText}"` : `rendered text contains stored string value "${expectedText}"`,
         actual: renderedText || "(missing rendered text)",
-        why: "rendered words differ from the stored string value (word-only strings must bind too)",
+        why: wordOnly ? "word-only strings require exact normalised equality; leading negation and extra words are rejected" : "rendered words differ from the stored string value (word-only strings must bind too)",
         field: b.field,
         file: b.file,
       });

@@ -183,11 +183,11 @@
   }
 
   function extraLinks(r) {
-    return (r.extra_sources || []).map((s, j) => ` <a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "extra_sources[" + j + "].label"))}">${esc(s.label)} ↗</a>`).join("");
+    return (r.extra_sources || []).map((s, j) => ` <a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer"><span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "extra_sources[" + j + "].label"))}">${esc(s.label)}</span> ↗</a>`).join("");
   }
 
   function sourceLink(r) {
-    return `<a href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "source_type"))}">${esc(r.source_type)} ↗</a>${extraLinks(r)}`;
+    return `<a href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer"><span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "source_type"))}">${esc(r.source_type)}</span> ↗</a>${extraLinks(r)}`;
   }
 
   const GLYPH = { confirms: "◎", breaks: "◇", watch: "△", neutral: "∞" };
@@ -216,7 +216,7 @@
           <div class="rank-meta"><span><span data-pf="data/companies.json" data-pd="${esc(coPath(c, "exchange"))}">${esc(c.exchange)}</span> / <span data-pf="data/companies.json" data-pd="${esc(coPath(c, "country"))}">${esc(c.country)}</span></span><span class="chip">${esc(r.category)}</span></div>
           <div class="ev-title" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "title_original"))}">${esc(r.title_original)}</div>
           <div class="ev-sum" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "summary_en"))}">${esc(r.summary_en)}</div>
-          <div class="ev-mag" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "magnitude_text"))}">MAGNITUDE: ${esc(r.magnitude_text)}</div>
+          <div class="ev-mag">MAGNITUDE: <span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "magnitude_text"))}">${esc(r.magnitude_text)}</span></div>
           <div class="ev-foot">
             <span class="mono"><span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "date"))}">${esc(r.date)}</span> · as-of: <span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "date_as_of"))}">${esc(r.date_as_of)}</span></span>
             ${chipsForRow(r)}
@@ -398,7 +398,7 @@
       const c = company(r.company_id);
       h += `<tr data-row="${esc(r.id)}">
         <td class="date" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "date"))}">${esc(r.date)}${r.date > D.evidence.last_review_date ? '<br><span class="chip new">NEW</span>' : ""}</td>
-        <td><span class="co">${esc(c.name)}</span><br><span class="loc" data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.ticker)} · ${esc(c.exchange)}</span></td>
+        <td><span class="co">${esc(c.name)}</span><br><span class="loc"><span data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.ticker)}</span> · <span data-pf="data/companies.json" data-pd="${esc(coPath(c, "exchange"))}">${esc(c.exchange)}</span></span></td>
         <td>${esc(c.country)}</td>
         <td class="sum"><strong data-pf="data/evidence.json" data-pd="${esc(evPath(r, "event_type"))}">${esc(r.event_type)}</strong><br><span class="small" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "title_original"))}">${esc(r.title_original)}</span><br><span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "summary_en"))}">${esc(r.summary_en)}</span></td>
         <td class="num" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "magnitude_text"))}" style="white-space:normal;min-width:220px;max-width:330px">${esc(r.magnitude_text)}</td>
@@ -435,7 +435,7 @@
           <div><h3>${esc(c.name)}</h3><div class="meta"><span data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.ticker)}</span> · ${esc(c.exchange)} · ${esc(c.country)} · ${esc(c.sector)} · lifecycle: ${esc(c.lifecycle)}</div></div>
           <div>${rows.map((r) => `<span class="chip ${r.thesis_effect}">${esc(r.thesis_effect)}</span>`).slice(0, 4).join(" ")}</div>
         </div>
-        <div class="thesis" data-pf="data/companies.json" data-pd="${esc(coPath(c, "thesis"))}"><strong>Thesis:</strong> ${esc(c.thesis)}</div>
+        <div class="thesis"><strong>Thesis:</strong> <span data-pf="data/companies.json" data-pd="${esc(coPath(c, "thesis"))}">${esc(c.thesis)}</span></div>
         <h3 style="margin-top:8px">Kill criteria</h3>
         <ul>${c.kill_criteria.map((k, ki) => `<li data-pf="data/companies.json" data-pd="${esc(coPath(c, "kill_criteria[" + ki + "]"))}">${esc(k)}</li>`).join("")}</ul>
         <h3>Evidence that confirms (<span data-pf="data/evidence.json" data-pd="rows.companies.${esc(c.id)}.confirms.length">${cf.length}</span>)</h3>
@@ -522,7 +522,7 @@
         <table class="mini-table"><thead><tr><th>Company</th><th>Country</th><th>Evidence touching Enter</th><th>Date</th><th>Thesis</th></tr></thead><tbody>
         ${Array.from(new Set(enterIdea.map((r) => r.company_id))).map((id) => {
           const c = company(id); const rs = enterIdea.filter((r) => r.company_id === id);
-          return `<tr><td><strong>${esc(c.name)}</strong> <span class="loc" data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">(${esc(c.ticker)})</span></td><td>${esc(c.country)}</td><td>${rs.map((r) => `<span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "event_type"))}">${esc(r.event_type)}</span>`).join("; ")}</td><td class="num">${rs.map((r) => `<span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "date"))}">${esc(r.date)}</span>`).join(", ")}</td><td><span class="chip ${rs[0].thesis_effect}">${esc(rs[0].thesis_effect)}</span></td></tr>`;
+          return `<tr><td><strong>${esc(c.name)}</strong> <span class="loc">(<span data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.ticker)}</span>)</span></td><td>${esc(c.country)}</td><td>${rs.map((r) => `<span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "event_type"))}">${esc(r.event_type)}</span>`).join("; ")}</td><td class="num">${rs.map((r) => `<span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "date"))}">${esc(r.date)}</span>`).join(", ")}</td><td><span class="chip ${rs[0].thesis_effect}">${esc(rs[0].thesis_effect)}</span></td></tr>`;
         }).join("")}
         </tbody></table>
       </div>
@@ -561,14 +561,14 @@
         <div class="rank-num">${String(i + 1).padStart(2, "0")}</div>
         <div>
           <div class="rank-head">
-            <span class="co">${esc(c.name)}</span><span class="tick" data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.ticker)} · ${esc(c.country)}</span>
+            <span class="co">${esc(c.name)}</span><span class="tick"><span data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.ticker)}</span> · <span data-pf="data/companies.json" data-pd="${esc(coPath(c, "country"))}">${esc(c.country)}</span></span>
             <span class="chip" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "event_type"))}">${esc(r.event_type)}</span>
             ${(r.decisions || []).map((d) => `<span class="chip dec">${esc(d)}</span>`).join(" ")}
             <span class="score" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "rank_score"))}" title="Composite rank score: recency 45%, materiality 35%, confidence 10%, thesis effect 10%">σ ${r._score.toFixed(2)}</span>
             ${signalBars(r._score)}
           </div>
           <div class="ev-sum" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "summary_en"))}">${esc(r.summary_en)}</div>
-          <div class="ev-mag" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "magnitude_text"))}">MAGNITUDE: ${esc(r.magnitude_text)}</div>
+          <div class="ev-mag">MAGNITUDE: <span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "magnitude_text"))}">${esc(r.magnitude_text)}</span></div>
           <div class="ev-foot">
             <span class="mono"><span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "date"))}">${esc(r.date)}</span> · <span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "date_as_of"))}">${esc(r.date_as_of)}</span></span>
             ${chipsForRow(r)}
@@ -619,7 +619,7 @@
       <div class="name"><span data-pf="data/assets.geo.json" data-pd="${esc(asPath(a, "name"))}">${esc(a.name)}</span></div>
       <div class="where"><span data-pf="data/companies.json" data-pd="${esc(coPath(c, "name"))}">${esc(c.name)}</span> (<span data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.ticker)}</span>, <span data-pf="data/companies.json" data-pd="${esc(coPath(c, "country"))}">${esc(c.country)}</span>) · <span data-pf="data/assets.geo.json" data-pd="${esc(asPath(a, "asset_type"))}">${esc(a.asset_type)}</span> · <span data-pf="data/assets.geo.json" data-pd="${esc(asPath(a, "location"))}">${esc(a.location)}</span></div>
       ${obs}
-      <div class="small">Asset source: <a href="${esc(a.source)}" target="_blank" rel="noopener noreferrer" data-pf="data/assets.geo.json" data-pd="${esc(asPath(a, "source_note"))}">${esc(a.source_note)} ↗</a></div>
+      <div class="small">Asset source: <a href="${esc(a.source)}" target="_blank" rel="noopener noreferrer"><span data-pf="data/assets.geo.json" data-pd="${esc(asPath(a, "source_note"))}">${esc(a.source_note)}</span> ↗</a></div>
     </div>`;
   }
 

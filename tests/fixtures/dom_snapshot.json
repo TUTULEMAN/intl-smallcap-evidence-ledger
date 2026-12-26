@@ -1,6 +1,6 @@
 {
   "note": "Saved DOM snapshot fixture for browser-free static provenance checks. Captured from the app.js render in the browser runner; regenerate after an intentional app.js or data change.",
-  "app_sha256": "68c79cd65e4a8d8b3b396d5023e7c13765b2e80437ddf126588b43fbb1ee2cfb",
+  "app_sha256": "54cc8c28e5db5c404ad67139dd741c11b0a0c9824f6c8abe496a76712ca436b5",
   "stringBindings": [
     {
       "view": "changed",
@@ -147,7 +147,7 @@
         "44.8",
         "21.7"
       ],
-      "text": "MAGNITUDE: Underlying profit before tax £7.0m = 2.36p per issued share (derived: £7.0m / 296,181,987 ordinary shares in issue at 2026-03-28; inputs stated in Annual Report 2026 and Interim Results 2026). Revenue £239.1m vs £199.3m, up 20% (stated); underlying PBT £7.0m vs £1.8m, up 289% (stated); statutory PBT £2.1m vs £(6.3)m; net debt £44.8m vs £21.7m (stated)."
+      "text": "Underlying profit before tax £7.0m = 2.36p per issued share (derived: £7.0m / 296,181,987 ordinary shares in issue at 2026-03-28; inputs stated in Annual Report 2026 and Interim Results 2026). Revenue £239.1m vs £199.3m, up 20% (stated); underlying PBT £7.0m vs £1.8m, up 289% (stated); statutory PBT £2.1m vs £(6.3)m; net debt £44.8m vs £21.7m (stated)."
     },
     {
       "view": "changed",
@@ -173,7 +173,7 @@
       "file": "data/evidence.json",
       "field": "rows[37].source_type",
       "tokens": [],
-      "text": "Company interim results ↗"
+      "text": "Company interim results"
     },
     {
       "view": "changed",
@@ -1932,7 +1932,14 @@
       "tokens": [
         "4041"
       ],
-      "text": "4041 · Tokyo Stock Exchange Prime"
+      "text": "4041"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[1].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
     },
     {
       "view": "ledger",
@@ -1984,7 +1991,7 @@
       "file": "data/evidence.json",
       "field": "rows[3].source_type",
       "tokens": [],
-      "text": "EDINET filing ↗"
+      "text": "EDINET filing"
     },
     {
       "view": "ledger",
@@ -2013,7 +2020,14 @@
       "tokens": [
         "4041"
       ],
-      "text": "4041 · Tokyo Stock Exchange Prime"
+      "text": "4041"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[1].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
     },
     {
       "view": "ledger",
@@ -2055,7 +2069,7 @@
       "file": "data/evidence.json",
       "field": "rows[5].source_type",
       "tokens": [],
-      "text": "Company IR release ↗"
+      "text": "Company IR release"
     },
     {
       "view": "ledger",
@@ -2084,7 +2098,14 @@
       "file": "data/companies.json",
       "field": "companies[15].ticker",
       "tokens": [],
-      "text": "SFR · London Stock Exchange Main Market"
+      "text": "SFR"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[15].exchange",
+      "tokens": [],
+      "text": "London Stock Exchange Main Market"
     },
     {
       "view": "ledger",
@@ -2184,7 +2205,7 @@
       "file": "data/evidence.json",
       "field": "rows[37].source_type",
       "tokens": [],
-      "text": "Company interim results ↗"
+      "text": "Company interim results"
     },
     {
       "view": "ledger",
@@ -2210,7 +2231,14 @@
       "file": "data/companies.json",
       "field": "companies[9].ticker",
       "tokens": [],
-      "text": "HDD · Xetra"
+      "text": "HDD"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[9].exchange",
+      "tokens": [],
+      "text": "Xetra"
     },
     {
       "view": "ledger",
@@ -2274,7 +2302,7 @@
       "file": "data/evidence.json",
       "field": "rows[23].source_type",
       "tokens": [],
-      "text": "Company press release ↗"
+      "text": "Company press release"
     },
     {
       "view": "ledger",
@@ -2287,7 +2315,7 @@
         "2026",
         "6.6%"
       ],
-      "text": "HEIDELBERG Annual Report 2025/2026, 10 June 2026 (6.6% adjusted EBITDA margin) ↗"
+      "text": "HEIDELBERG Annual Report 2025/2026, 10 June 2026 (6.6% adjusted EBITDA margin)"
     },
     {
       "view": "ledger",
@@ -2314,7 +2342,14 @@
       "tokens": [
         "4041"
       ],
-      "text": "4041 · Tokyo Stock Exchange Prime"
+      "text": "4041"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[1].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
     },
     {
       "view": "ledger",
@@ -2381,7 +2416,7 @@
       "file": "data/evidence.json",
       "field": "rows[4].source_type",
       "tokens": [],
-      "text": "TDnet filing ↗"
+      "text": "TDnet filing"
     },
     {
       "view": "ledger",
@@ -2411,7 +2446,14 @@
       "tokens": [
         "4041"
       ],
-      "text": "4041 · Tokyo Stock Exchange Prime"
+      "text": "4041"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[1].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
     },
     {
       "view": "ledger",
@@ -2465,7 +2507,7 @@
       "file": "data/evidence.json",
       "field": "rows[2].source_type",
       "tokens": [],
-      "text": "TDnet filing ↗"
+      "text": "TDnet filing"
     },
     {
       "view": "ledger",
@@ -2493,7 +2535,14 @@
       "file": "data/companies.json",
       "field": "companies[14].ticker",
       "tokens": [],
-      "text": "MOIL · NSE / BSE"
+      "text": "MOIL"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[14].exchange",
+      "tokens": [],
+      "text": "NSE / BSE"
     },
     {
       "view": "ledger",
@@ -2581,7 +2630,7 @@
       "file": "data/evidence.json",
       "field": "rows[34].source_type",
       "tokens": [],
-      "text": "Company press release (NSE/BSE filing) ↗"
+      "text": "Company press release (NSE/BSE filing)"
     },
     {
       "view": "ledger",
@@ -2621,7 +2670,14 @@
       "file": "data/companies.json",
       "field": "companies[13].ticker",
       "tokens": [],
-      "text": "DAN · Borsa Italiana (Milan)"
+      "text": "DAN"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[13].exchange",
+      "tokens": [],
+      "text": "Borsa Italiana (Milan)"
     },
     {
       "view": "ledger",
@@ -2683,7 +2739,7 @@
       "file": "data/evidence.json",
       "field": "rows[30].source_type",
       "tokens": [],
-      "text": "Company press release (authorised storage) ↗"
+      "text": "Company press release (authorised storage)"
     },
     {
       "view": "ledger",
@@ -2711,7 +2767,14 @@
       "file": "data/companies.json",
       "field": "companies[14].ticker",
       "tokens": [],
-      "text": "MOIL · NSE / BSE"
+      "text": "MOIL"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[14].exchange",
+      "tokens": [],
+      "text": "NSE / BSE"
     },
     {
       "view": "ledger",
@@ -2808,7 +2871,7 @@
       "file": "data/evidence.json",
       "field": "rows[32].source_type",
       "tokens": [],
-      "text": "Company annual report ↗"
+      "text": "Company annual report"
     },
     {
       "view": "ledger",
@@ -2837,7 +2900,14 @@
       "file": "data/companies.json",
       "field": "companies[13].ticker",
       "tokens": [],
-      "text": "DAN · Borsa Italiana (Milan)"
+      "text": "DAN"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[13].exchange",
+      "tokens": [],
+      "text": "Borsa Italiana (Milan)"
     },
     {
       "view": "ledger",
@@ -2896,7 +2966,7 @@
       "file": "data/evidence.json",
       "field": "rows[31].source_type",
       "tokens": [],
-      "text": "Company governance report ↗"
+      "text": "Company governance report"
     },
     {
       "view": "ledger",
@@ -2926,7 +2996,14 @@
       "tokens": [
         "1515"
       ],
-      "text": "1515 · Tokyo Stock Exchange Prime"
+      "text": "1515"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[0].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
     },
     {
       "view": "ledger",
@@ -2980,7 +3057,7 @@
       "file": "data/evidence.json",
       "field": "rows[1].source_type",
       "tokens": [],
-      "text": "TDnet filing (English translation) ↗"
+      "text": "TDnet filing (English translation)"
     },
     {
       "view": "ledger",
@@ -3008,7 +3085,14 @@
       "file": "data/companies.json",
       "field": "companies[14].ticker",
       "tokens": [],
-      "text": "MOIL · NSE / BSE"
+      "text": "MOIL"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[14].exchange",
+      "tokens": [],
+      "text": "NSE / BSE"
     },
     {
       "view": "ledger",
@@ -3079,7 +3163,7 @@
       "tokens": [
         "7"
       ],
-      "text": "Company annual return (MGT-7) ↗"
+      "text": "Company annual return (MGT-7)"
     },
     {
       "view": "ledger",
@@ -3109,7 +3193,14 @@
       "file": "data/companies.json",
       "field": "companies[16].ticker",
       "tokens": [],
-      "text": "IBST · London Stock Exchange Main Market"
+      "text": "IBST"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[16].exchange",
+      "tokens": [],
+      "text": "London Stock Exchange Main Market"
     },
     {
       "view": "ledger",
@@ -3212,7 +3303,7 @@
       "file": "data/evidence.json",
       "field": "rows[40].source_type",
       "tokens": [],
-      "text": "Company interim results ↗"
+      "text": "Company interim results"
     },
     {
       "view": "ledger",
@@ -3252,7 +3343,14 @@
       "file": "data/companies.json",
       "field": "companies[17].ticker",
       "tokens": [],
-      "text": "FORT · London Stock Exchange Main Market"
+      "text": "FORT"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[17].exchange",
+      "tokens": [],
+      "text": "London Stock Exchange Main Market"
     },
     {
       "view": "ledger",
@@ -3374,7 +3472,7 @@
       "file": "data/evidence.json",
       "field": "rows[43].source_type",
       "tokens": [],
-      "text": "Company interim results ↗"
+      "text": "Company interim results"
     },
     {
       "view": "ledger",
@@ -3402,7 +3500,14 @@
       "file": "data/companies.json",
       "field": "companies[12].ticker",
       "tokens": [],
-      "text": "BULTEN · Nasdaq Stockholm"
+      "text": "BULTEN"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[12].exchange",
+      "tokens": [],
+      "text": "Nasdaq Stockholm"
     },
     {
       "view": "ledger",
@@ -3465,7 +3570,7 @@
       "file": "data/evidence.json",
       "field": "rows[28].source_type",
       "tokens": [],
-      "text": "Company interim report ↗"
+      "text": "Company interim report"
     },
     {
       "view": "ledger",
@@ -3479,7 +3584,7 @@
         "1,900",
         "1,000"
       ],
-      "text": "Bulten press release, 9 July 2026 (enterprise value SEK 484m / EUR 44.5m, net sales SEK 1,900m, 1,000 employees) ↗"
+      "text": "Bulten press release, 9 July 2026 (enterprise value SEK 484m / EUR 44.5m, net sales SEK 1,900m, 1,000 employees)"
     },
     {
       "view": "ledger",
@@ -3519,7 +3624,14 @@
       "file": "data/companies.json",
       "field": "companies[15].ticker",
       "tokens": [],
-      "text": "SFR · London Stock Exchange Main Market"
+      "text": "SFR"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[15].exchange",
+      "tokens": [],
+      "text": "London Stock Exchange Main Market"
     },
     {
       "view": "ledger",
@@ -3610,7 +3722,7 @@
       "file": "data/evidence.json",
       "field": "rows[36].source_type",
       "tokens": [],
-      "text": "Company annual report ↗"
+      "text": "Company annual report"
     },
     {
       "view": "ledger",
@@ -3639,7 +3751,14 @@
       "file": "data/companies.json",
       "field": "companies[15].ticker",
       "tokens": [],
-      "text": "SFR · London Stock Exchange Main Market"
+      "text": "SFR"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[15].exchange",
+      "tokens": [],
+      "text": "London Stock Exchange Main Market"
     },
     {
       "view": "ledger",
@@ -3740,7 +3859,7 @@
       "file": "data/evidence.json",
       "field": "rows[35].source_type",
       "tokens": [],
-      "text": "Company annual report ↗"
+      "text": "Company annual report"
     },
     {
       "view": "ledger",
@@ -3771,7 +3890,14 @@
       "tokens": [
         "5210"
       ],
-      "text": "5210 · Tokyo Stock Exchange Standard"
+      "text": "5210"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[2].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Standard"
     },
     {
       "view": "ledger",
@@ -3831,7 +3957,7 @@
       "file": "data/evidence.json",
       "field": "rows[7].source_type",
       "tokens": [],
-      "text": "EDINET filing ↗"
+      "text": "EDINET filing"
     },
     {
       "view": "ledger",
@@ -3858,7 +3984,14 @@
       "file": "data/companies.json",
       "field": "companies[12].ticker",
       "tokens": [],
-      "text": "BULTEN · Nasdaq Stockholm"
+      "text": "BULTEN"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[12].exchange",
+      "tokens": [],
+      "text": "Nasdaq Stockholm"
     },
     {
       "view": "ledger",
@@ -3919,7 +4052,7 @@
       "file": "data/evidence.json",
       "field": "rows[29].source_type",
       "tokens": [],
-      "text": "Company AGM release ↗"
+      "text": "Company AGM release"
     },
     {
       "view": "ledger",
@@ -3931,7 +4064,7 @@
         "2024",
         "2.75"
       ],
-      "text": "Bulten AGM release, 28 Apr 2025 (FY2024 dividend SEK 2.75 per share) ↗"
+      "text": "Bulten AGM release, 28 Apr 2025 (FY2024 dividend SEK 2.75 per share)"
     },
     {
       "view": "ledger",
@@ -3957,7 +4090,14 @@
       "file": "data/companies.json",
       "field": "companies[9].ticker",
       "tokens": [],
-      "text": "HDD · Xetra"
+      "text": "HDD"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[9].exchange",
+      "tokens": [],
+      "text": "Xetra"
     },
     {
       "view": "ledger",
@@ -4010,7 +4150,7 @@
       "file": "data/evidence.json",
       "field": "rows[22].source_type",
       "tokens": [],
-      "text": "Ad hoc release (MAR) ↗"
+      "text": "Ad hoc release (MAR)"
     },
     {
       "view": "ledger",
@@ -4037,7 +4177,14 @@
       "tokens": [
         "460860"
       ],
-      "text": "460860 · KOSPI"
+      "text": "460860"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[6].exchange",
+      "tokens": [],
+      "text": "KOSPI"
     },
     {
       "view": "ledger",
@@ -4088,7 +4235,7 @@
       "file": "data/evidence.json",
       "field": "rows[15].source_type",
       "tokens": [],
-      "text": "DART filing ↗"
+      "text": "DART filing"
     },
     {
       "view": "ledger",
@@ -4116,7 +4263,14 @@
       "tokens": [
         "000670"
       ],
-      "text": "000670 · KOSPI"
+      "text": "000670"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[4].exchange",
+      "tokens": [],
+      "text": "KOSPI"
     },
     {
       "view": "ledger",
@@ -4174,7 +4328,7 @@
       "file": "data/evidence.json",
       "field": "rows[13].source_type",
       "tokens": [],
-      "text": "DART filing ↗"
+      "text": "DART filing"
     },
     {
       "view": "ledger",
@@ -4200,7 +4354,14 @@
       "file": "data/companies.json",
       "field": "companies[17].ticker",
       "tokens": [],
-      "text": "FORT · London Stock Exchange Main Market"
+      "text": "FORT"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[17].exchange",
+      "tokens": [],
+      "text": "London Stock Exchange Main Market"
     },
     {
       "view": "ledger",
@@ -4308,7 +4469,7 @@
       "file": "data/evidence.json",
       "field": "rows[42].source_type",
       "tokens": [],
-      "text": "Company annual report ↗"
+      "text": "Company annual report"
     },
     {
       "view": "ledger",
@@ -4336,7 +4497,14 @@
       "file": "data/companies.json",
       "field": "companies[17].ticker",
       "tokens": [],
-      "text": "FORT · London Stock Exchange Main Market"
+      "text": "FORT"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[17].exchange",
+      "tokens": [],
+      "text": "London Stock Exchange Main Market"
     },
     {
       "view": "ledger",
@@ -4441,7 +4609,7 @@
       "file": "data/evidence.json",
       "field": "rows[41].source_type",
       "tokens": [],
-      "text": "Company annual report ↗"
+      "text": "Company annual report"
     },
     {
       "view": "ledger",
@@ -4469,7 +4637,14 @@
       "file": "data/companies.json",
       "field": "companies[16].ticker",
       "tokens": [],
-      "text": "IBST · London Stock Exchange Main Market"
+      "text": "IBST"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[16].exchange",
+      "tokens": [],
+      "text": "London Stock Exchange Main Market"
     },
     {
       "view": "ledger",
@@ -4574,7 +4749,7 @@
       "file": "data/evidence.json",
       "field": "rows[39].source_type",
       "tokens": [],
-      "text": "Company annual report ↗"
+      "text": "Company annual report"
     },
     {
       "view": "ledger",
@@ -4612,7 +4787,14 @@
       "file": "data/companies.json",
       "field": "companies[16].ticker",
       "tokens": [],
-      "text": "IBST · London Stock Exchange Main Market"
+      "text": "IBST"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[16].exchange",
+      "tokens": [],
+      "text": "London Stock Exchange Main Market"
     },
     {
       "view": "ledger",
@@ -4712,7 +4894,7 @@
       "file": "data/evidence.json",
       "field": "rows[38].source_type",
       "tokens": [],
-      "text": "Company annual report ↗"
+      "text": "Company annual report"
     },
     {
       "view": "ledger",
@@ -4752,7 +4934,14 @@
       "tokens": [
         "460860"
       ],
-      "text": "460860 · KOSPI"
+      "text": "460860"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[6].exchange",
+      "tokens": [],
+      "text": "KOSPI"
     },
     {
       "view": "ledger",
@@ -4812,7 +5001,7 @@
       "file": "data/evidence.json",
       "field": "rows[16].source_type",
       "tokens": [],
-      "text": "KIND annual report (KRX) ↗"
+      "text": "KIND annual report (KRX)"
     },
     {
       "view": "ledger",
@@ -4844,7 +5033,14 @@
       "tokens": [
         "5210"
       ],
-      "text": "5210 · Tokyo Stock Exchange Standard"
+      "text": "5210"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[2].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Standard"
     },
     {
       "view": "ledger",
@@ -4901,7 +5097,7 @@
       "file": "data/evidence.json",
       "field": "rows[6].source_type",
       "tokens": [],
-      "text": "EDINET filing ↗"
+      "text": "EDINET filing"
     },
     {
       "view": "ledger",
@@ -4930,7 +5126,14 @@
       "tokens": [
         "5707"
       ],
-      "text": "5707 · Tokyo Stock Exchange Prime"
+      "text": "5707"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[3].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
     },
     {
       "view": "ledger",
@@ -4985,7 +5188,7 @@
       "file": "data/evidence.json",
       "field": "rows[11].source_type",
       "tokens": [],
-      "text": "Company IR release (English) ↗"
+      "text": "Company IR release (English)"
     },
     {
       "view": "ledger",
@@ -5012,7 +5215,14 @@
       "tokens": [
         "1515"
       ],
-      "text": "1515 · Tokyo Stock Exchange Prime"
+      "text": "1515"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[0].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
     },
     {
       "view": "ledger",
@@ -5064,7 +5274,7 @@
       "file": "data/evidence.json",
       "field": "rows[0].source_type",
       "tokens": [],
-      "text": "TDnet filing (TSE) ↗"
+      "text": "TDnet filing (TSE)"
     },
     {
       "view": "ledger",
@@ -5091,7 +5301,14 @@
       "file": "data/companies.json",
       "field": "companies[11].ticker",
       "tokens": [],
-      "text": "PONSSE · Nasdaq Helsinki"
+      "text": "PONSSE"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[11].exchange",
+      "tokens": [],
+      "text": "Nasdaq Helsinki"
     },
     {
       "view": "ledger",
@@ -5158,7 +5375,7 @@
       "file": "data/evidence.json",
       "field": "rows[27].source_type",
       "tokens": [],
-      "text": "Company stock exchange release ↗"
+      "text": "Company stock exchange release"
     },
     {
       "view": "ledger",
@@ -5188,7 +5405,14 @@
       "tokens": [
         "000670"
       ],
-      "text": "000670 · KOSPI"
+      "text": "000670"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[4].exchange",
+      "tokens": [],
+      "text": "KOSPI"
     },
     {
       "view": "ledger",
@@ -5241,7 +5465,7 @@
       "file": "data/evidence.json",
       "field": "rows[12].source_type",
       "tokens": [],
-      "text": "DART filing ↗"
+      "text": "DART filing"
     },
     {
       "view": "ledger",
@@ -5267,7 +5491,14 @@
       "file": "data/companies.json",
       "field": "companies[10].ticker",
       "tokens": [],
-      "text": "WAC · Xetra (SDAX)"
+      "text": "WAC"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[10].exchange",
+      "tokens": [],
+      "text": "Xetra (SDAX)"
     },
     {
       "view": "ledger",
@@ -5327,7 +5558,7 @@
       "file": "data/evidence.json",
       "field": "rows[25].source_type",
       "tokens": [],
-      "text": "Company press release ↗"
+      "text": "Company press release"
     },
     {
       "view": "ledger",
@@ -5354,7 +5585,14 @@
       "tokens": [
         "003240"
       ],
-      "text": "003240 · KOSPI"
+      "text": "003240"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[5].exchange",
+      "tokens": [],
+      "text": "KOSPI"
     },
     {
       "view": "ledger",
@@ -5409,7 +5647,7 @@
       "file": "data/evidence.json",
       "field": "rows[14].source_type",
       "tokens": [],
-      "text": "KIND filing (KRX) ↗"
+      "text": "KIND filing (KRX)"
     },
     {
       "view": "ledger",
@@ -5439,7 +5677,14 @@
       "file": "data/companies.json",
       "field": "companies[7].ticker",
       "tokens": [],
-      "text": "SZG · Xetra (MDAX)"
+      "text": "SZG"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[7].exchange",
+      "tokens": [],
+      "text": "Xetra (MDAX)"
     },
     {
       "view": "ledger",
@@ -5494,7 +5739,7 @@
       "file": "data/evidence.json",
       "field": "rows[18].source_type",
       "tokens": [],
-      "text": "Company press release ↗"
+      "text": "Company press release"
     },
     {
       "view": "ledger",
@@ -5521,7 +5766,14 @@
       "tokens": [
         "5707"
       ],
-      "text": "5707 · Tokyo Stock Exchange Prime"
+      "text": "5707"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[3].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
     },
     {
       "view": "ledger",
@@ -5575,7 +5827,7 @@
       "file": "data/evidence.json",
       "field": "rows[10].source_type",
       "tokens": [],
-      "text": "TDnet filing ↗"
+      "text": "TDnet filing"
     },
     {
       "view": "ledger",
@@ -5602,7 +5854,14 @@
       "file": "data/companies.json",
       "field": "companies[8].ticker",
       "tokens": [],
-      "text": "BEKB · Euronext Brussels"
+      "text": "BEKB"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[8].exchange",
+      "tokens": [],
+      "text": "Euronext Brussels"
     },
     {
       "view": "ledger",
@@ -5664,7 +5923,7 @@
       "file": "data/evidence.json",
       "field": "rows[20].source_type",
       "tokens": [],
-      "text": "Company press release ↗"
+      "text": "Company press release"
     },
     {
       "view": "ledger",
@@ -5692,7 +5951,14 @@
       "tokens": [
         "5707"
       ],
-      "text": "5707 · Tokyo Stock Exchange Prime"
+      "text": "5707"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[3].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
     },
     {
       "view": "ledger",
@@ -5749,7 +6015,7 @@
       "file": "data/evidence.json",
       "field": "rows[9].source_type",
       "tokens": [],
-      "text": "Company IR release ↗"
+      "text": "Company IR release"
     },
     {
       "view": "ledger",
@@ -5775,7 +6041,14 @@
       "file": "data/companies.json",
       "field": "companies[9].ticker",
       "tokens": [],
-      "text": "HDD · Xetra"
+      "text": "HDD"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[9].exchange",
+      "tokens": [],
+      "text": "Xetra"
     },
     {
       "view": "ledger",
@@ -5830,7 +6103,7 @@
       "file": "data/evidence.json",
       "field": "rows[21].source_type",
       "tokens": [],
-      "text": "Company press release ↗"
+      "text": "Company press release"
     },
     {
       "view": "ledger",
@@ -5855,7 +6128,14 @@
       "file": "data/companies.json",
       "field": "companies[8].ticker",
       "tokens": [],
-      "text": "BEKB · Euronext Brussels"
+      "text": "BEKB"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[8].exchange",
+      "tokens": [],
+      "text": "Euronext Brussels"
     },
     {
       "view": "ledger",
@@ -5910,7 +6190,7 @@
       "file": "data/evidence.json",
       "field": "rows[19].source_type",
       "tokens": [],
-      "text": "Company press release ↗"
+      "text": "Company press release"
     },
     {
       "view": "ledger",
@@ -5936,7 +6216,14 @@
       "file": "data/companies.json",
       "field": "companies[7].ticker",
       "tokens": [],
-      "text": "SZG · Xetra (MDAX)"
+      "text": "SZG"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[7].exchange",
+      "tokens": [],
+      "text": "Xetra (MDAX)"
     },
     {
       "view": "ledger",
@@ -5986,7 +6273,7 @@
       "file": "data/evidence.json",
       "field": "rows[17].source_type",
       "tokens": [],
-      "text": "Ad hoc release (MAR) ↗"
+      "text": "Ad hoc release (MAR)"
     },
     {
       "view": "ledger",
@@ -5997,7 +6284,7 @@
         "2025",
         "18.50"
       ],
-      "text": "Salzgitter ad hoc release, 23 Jan 2025 (indicative EUR 18.50 per share) ↗"
+      "text": "Salzgitter ad hoc release, 23 Jan 2025 (indicative EUR 18.50 per share)"
     },
     {
       "view": "ledger",
@@ -6024,7 +6311,14 @@
       "file": "data/companies.json",
       "field": "companies[11].ticker",
       "tokens": [],
-      "text": "PONSSE · Nasdaq Helsinki"
+      "text": "PONSSE"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[11].exchange",
+      "tokens": [],
+      "text": "Nasdaq Helsinki"
     },
     {
       "view": "ledger",
@@ -6086,7 +6380,7 @@
       "file": "data/evidence.json",
       "field": "rows[26].source_type",
       "tokens": [],
-      "text": "Company stock exchange release ↗"
+      "text": "Company stock exchange release"
     },
     {
       "view": "ledger",
@@ -6098,7 +6392,7 @@
         "2024",
         "36.8"
       ],
-      "text": "Ponsse financial statements release, 18 Feb 2025 (FY2024 operating profit EUR 36.8m) ↗"
+      "text": "Ponsse financial statements release, 18 Feb 2025 (FY2024 operating profit EUR 36.8m)"
     },
     {
       "view": "ledger",
@@ -6124,7 +6418,14 @@
       "file": "data/companies.json",
       "field": "companies[10].ticker",
       "tokens": [],
-      "text": "WAC · Xetra (SDAX)"
+      "text": "WAC"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[10].exchange",
+      "tokens": [],
+      "text": "Xetra (SDAX)"
     },
     {
       "view": "ledger",
@@ -6193,7 +6494,7 @@
       "file": "data/evidence.json",
       "field": "rows[24].source_type",
       "tokens": [],
-      "text": "Company press release ↗"
+      "text": "Company press release"
     },
     {
       "view": "ledger",
@@ -6221,7 +6522,14 @@
       "tokens": [
         "5210"
       ],
-      "text": "5210 · Tokyo Stock Exchange Standard"
+      "text": "5210"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[2].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Standard"
     },
     {
       "view": "ledger",
@@ -6274,7 +6582,7 @@
       "file": "data/evidence.json",
       "field": "rows[8].source_type",
       "tokens": [],
-      "text": "Company IR release ↗"
+      "text": "Company IR release"
     },
     {
       "view": "ledger",
@@ -6320,7 +6628,7 @@
       "file": "data/companies.json",
       "field": "companies[0].thesis",
       "tokens": [],
-      "text": "Thesis: Low-coverage limestone and copper extractor with a dominant domestic quarry and a new Chilean copper mine that could shift the earnings mix."
+      "text": "Low-coverage limestone and copper extractor with a dominant domestic quarry and a new Chilean copper mine that could shift the earnings mix."
     },
     {
       "view": "contracts",
@@ -6481,7 +6789,7 @@
       "tokens": [
         "50"
       ],
-      "text": "Thesis: Basic-chemicals and agrochemical producer with a stated progressive-dividend and total-payout policy of at least 50 percent, trading on modest expectations."
+      "text": "Basic-chemicals and agrochemical producer with a stated progressive-dividend and total-payout policy of at least 50 percent, trading on modest expectations."
     },
     {
       "view": "contracts",
@@ -6699,7 +7007,7 @@
       "tokens": [
         "5"
       ],
-      "text": "Thesis: Domestic glass-bottle leader with high book equity and a 5 percent-plus yield policy, where a known activist and event-driven holder base is now exiting."
+      "text": "Domestic glass-bottle leader with high book equity and a 5 percent-plus yield policy, where a known activist and event-driven holder base is now exiting."
     },
     {
       "view": "contracts",
@@ -6896,7 +7204,7 @@
       "file": "data/companies.json",
       "field": "companies[3].thesis",
       "tokens": [],
-      "text": "Thesis: Distressed zinc smelter mid-reorganisation into metal recycling under private-equity control, with heavy dilution and low equity ratio; a special-situation recovery case, not a quality compounder."
+      "text": "Distressed zinc smelter mid-reorganisation into metal recycling under private-equity control, with heavy dilution and low equity ratio; a special-situation recovery case, not a quality compounder."
     },
     {
       "view": "contracts",
@@ -7095,7 +7403,7 @@
       "file": "data/companies.json",
       "field": "companies[4].thesis",
       "tokens": [],
-      "text": "Thesis: Asset-heavy zinc smelter trading below tangible asset value; return hinge on smelter normalisation, environmental capex completion and the value of its Korea Zinc stake."
+      "text": "Asset-heavy zinc smelter trading below tangible asset value; return hinge on smelter normalisation, environmental capex completion and the value of its Korea Zinc stake."
     },
     {
       "view": "contracts",
@@ -7246,7 +7554,7 @@
       "file": "data/companies.json",
       "field": "companies[5].thesis",
       "tokens": [],
-      "text": "Thesis: Deep-asset petrochemical and fibre producer with a cash-rich balance sheet; value is protected only if treasury shares are cancelled rather than used for control or related-party transactions."
+      "text": "Deep-asset petrochemical and fibre producer with a cash-rich balance sheet; value is protected only if treasury shares are cancelled rather than used for control or related-party transactions."
     },
     {
       "view": "contracts",
@@ -7386,7 +7694,7 @@
       "tokens": [
         "2023"
       ],
-      "text": "Thesis: Cyclical steel plate and rebar producer whose controlling shareholder keeps buying stock; thesis rests on plate spread recovery and disciplined capital allocation after the 2023 three-way spin-off."
+      "text": "Cyclical steel plate and rebar producer whose controlling shareholder keeps buying stock; thesis rests on plate spread recovery and disciplined capital allocation after the 2023 three-way spin-off."
     },
     {
       "view": "contracts",
@@ -7542,7 +7850,7 @@
       "tokens": [
         "28"
       ],
-      "text": "Thesis: Integrated German steel producer whose asset base and SALCOS low-carbon conversion are not reflected in a small-cap valuation; P28 cost self-help and portfolio pruning are the value test."
+      "text": "Integrated German steel producer whose asset base and SALCOS low-carbon conversion are not reflected in a small-cap valuation; P28 cost self-help and portfolio pruning are the value test."
     },
     {
       "view": "contracts",
@@ -7637,7 +7945,7 @@
         "2025",
         "18.50"
       ],
-      "text": "Salzgitter ad hoc release, 23 Jan 2025 (indicative EUR 18.50 per share) ↗"
+      "text": "Salzgitter ad hoc release, 23 Jan 2025 (indicative EUR 18.50 per share)"
     },
     {
       "view": "contracts",
@@ -7712,7 +8020,7 @@
       "tokens": [
         "200"
       ],
-      "text": "Thesis: Global steel-wire leader with a EUR 200m cancellation buyback and low net debt; capital discipline plus restructuring is the case."
+      "text": "Global steel-wire leader with a EUR 200m cancellation buyback and low net debt; capital discipline plus restructuring is the case."
     },
     {
       "view": "contracts",
@@ -7888,7 +8196,7 @@
         "100",
         "338"
       ],
-      "text": "Thesis: Restructuring of a 175-year-old press maker into packaging, digital, automation and defence-adjacent segments; more than EUR 100m cost savings against a EUR 338m market cap."
+      "text": "Restructuring of a 175-year-old press maker into packaging, digital, automation and defence-adjacent segments; more than EUR 100m cost savings against a EUR 338m market cap."
     },
     {
       "view": "contracts",
@@ -7991,7 +8299,7 @@
         "2026",
         "6.6%"
       ],
-      "text": "HEIDELBERG Annual Report 2025/2026, 10 June 2026 (6.6% adjusted EBITDA margin) ↗"
+      "text": "HEIDELBERG Annual Report 2025/2026, 10 June 2026 (6.6% adjusted EBITDA margin)"
     },
     {
       "view": "contracts",
@@ -8096,7 +8404,7 @@
         "2024",
         "25"
       ],
-      "text": "Thesis: Family-controlled compact-equipment maker at about EUR 1.7bn market cap; margin recovery from cost actions after the 2024-25 downcycle."
+      "text": "Family-controlled compact-equipment maker at about EUR 1.7bn market cap; margin recovery from cost actions after the 2024-25 downcycle."
     },
     {
       "view": "contracts",
@@ -8258,7 +8566,7 @@
         "5.6",
         "2025"
       ],
-      "text": "Thesis: Family-founded maker of cut-to-length forest machines with a fully owned Vierema factory; mid-cycle profitability near the 12 percent target against 5.6 percent delivered in 2025 is a margin-recovery orphan case."
+      "text": "Family-founded maker of cut-to-length forest machines with a fully owned Vierema factory; mid-cycle profitability near the 12 percent target against 5.6 percent delivered in 2025 is a margin-recovery orphan case."
     },
     {
       "view": "contracts",
@@ -8360,7 +8668,7 @@
         "2024",
         "36.8"
       ],
-      "text": "Ponsse financial statements release, 18 Feb 2025 (FY2024 operating profit EUR 36.8m) ↗"
+      "text": "Ponsse financial statements release, 18 Feb 2025 (FY2024 operating profit EUR 36.8m)"
     },
     {
       "view": "contracts",
@@ -8410,7 +8718,7 @@
       "tokens": [
         "1.06"
       ],
-      "text": "Thesis: Post-divestment Bulten is a smaller, higher-margin C-parts and precision-fastener group with net cash after a SEK ~1.06bn write-down."
+      "text": "Post-divestment Bulten is a smaller, higher-margin C-parts and precision-fastener group with net cash after a SEK ~1.06bn write-down."
     },
     {
       "view": "contracts",
@@ -8481,7 +8789,7 @@
         "1,900",
         "1,000"
       ],
-      "text": "Bulten press release, 9 July 2026 (enterprise value SEK 484m / EUR 44.5m, net sales SEK 1,900m, 1,000 employees) ↗"
+      "text": "Bulten press release, 9 July 2026 (enterprise value SEK 484m / EUR 44.5m, net sales SEK 1,900m, 1,000 employees)"
     },
     {
       "view": "contracts",
@@ -8526,7 +8834,7 @@
         "2024",
         "2.75"
       ],
-      "text": "Bulten AGM release, 28 Apr 2025 (FY2024 dividend SEK 2.75 per share) ↗"
+      "text": "Bulten AGM release, 28 Apr 2025 (FY2024 dividend SEK 2.75 per share)"
     },
     {
       "view": "contracts",
@@ -8608,7 +8916,7 @@
       "tokens": [
         "2.97"
       ],
-      "text": "Thesis: Founder-family-controlled, vertically integrated steel-plant builder and steelmaker with net equity of EUR 2.97bn and a consistent small dividend, where minorities own a thin slice of the ordinary shares and most of the non-voting savings line."
+      "text": "Founder-family-controlled, vertically integrated steel-plant builder and steelmaker with net equity of EUR 2.97bn and a consistent small dividend, where minorities own a thin slice of the ordinary shares and most of the non-voting savings line."
     },
     {
       "view": "contracts",
@@ -8750,7 +9058,7 @@
       "file": "data/companies.json",
       "field": "companies[14].thesis",
       "tokens": [],
-      "text": "Thesis: India's largest manganese ore producer, a debt-free central public sector undertaking with ten named mines in Maharashtra and Madhya Pradesh and a large shaft-and-mine expansion programme. The case depends on whether added volumes offset imported-ore-linked pricing and state control."
+      "text": "India's largest manganese ore producer, a debt-free central public sector undertaking with ten named mines in Maharashtra and Madhya Pradesh and a large shaft-and-mine expansion programme. The case depends on whether added volumes offset imported-ore-linked pricing and state control."
     },
     {
       "view": "contracts",
@@ -9000,7 +9308,7 @@
       "tokens": [
         "2026"
       ],
-      "text": "Thesis: UK structural steel market leader with fabrication sites in the UK, the Netherlands and an Indian joint venture with JSW Steel. The case depends on whether a refreshed strategy and cost reductions rebuild margins after FY2026 non-underlying charges and a suspended dividend."
+      "text": "UK structural steel market leader with fabrication sites in the UK, the Netherlands and an Indian joint venture with JSW Steel. The case depends on whether a refreshed strategy and cost reductions rebuild margins after FY2026 non-underlying charges and a suspended dividend."
     },
     {
       "view": "contracts",
@@ -9254,7 +9562,7 @@
       "file": "data/companies.json",
       "field": "companies[16].thesis",
       "tokens": [],
-      "text": "Thesis: UK clay brick and concrete products manufacturer with a network of factories, quarries and distribution sites, whose earnings track UK housing and repair, maintenance and improvement demand. The case depends on whether the Atlas and Nostell investments and cost actions lift returns as the market recovers and net debt falls."
+      "text": "UK clay brick and concrete products manufacturer with a network of factories, quarries and distribution sites, whose earnings track UK housing and repair, maintenance and improvement demand. The case depends on whether the Atlas and Nostell investments and cost actions lift returns as the market recovers and net debt falls."
     },
     {
       "view": "contracts",
@@ -9502,7 +9810,7 @@
         "20",
         "2025"
       ],
-      "text": "Thesis: UK manufacturer of clay bricks, concrete blocks and precast concrete products, with eight brick factories in seven locations and a £20m share buyback announced with FY2025 results. The case depends on whether housing and RMI demand recovers, the Desford, Wilnecote and Accrington projects lift output and cost efficiency, and capital returns continue."
+      "text": "UK manufacturer of clay bricks, concrete blocks and precast concrete products, with eight brick factories in seven locations and a £20m share buyback announced with FY2025 results. The case depends on whether housing and RMI demand recovers, the Desford, Wilnecote and Accrington projects lift output and cost efficiency, and capital returns continue."
     },
     {
       "view": "contracts",
@@ -9921,7 +10229,7 @@
         "44.8",
         "21.7"
       ],
-      "text": "MAGNITUDE: Underlying profit before tax £7.0m = 2.36p per issued share (derived: £7.0m / 296,181,987 ordinary shares in issue at 2026-03-28; inputs stated in Annual Report 2026 and Interim Results 2026). Revenue £239.1m vs £199.3m, up 20% (stated); underlying PBT £7.0m vs £1.8m, up 289% (stated); statutory PBT £2.1m vs £(6.3)m; net debt £44.8m vs £21.7m (stated)."
+      "text": "Underlying profit before tax £7.0m = 2.36p per issued share (derived: £7.0m / 296,181,987 ordinary shares in issue at 2026-03-28; inputs stated in Annual Report 2026 and Interim Results 2026). Revenue £239.1m vs £199.3m, up 20% (stated); underlying PBT £7.0m vs £1.8m, up 289% (stated); statutory PBT £2.1m vs £(6.3)m; net debt £44.8m vs £21.7m (stated)."
     },
     {
       "view": "monday",
@@ -9947,7 +10255,7 @@
       "file": "data/evidence.json",
       "field": "rows[37].source_type",
       "tokens": [],
-      "text": "Company interim results ↗"
+      "text": "Company interim results"
     },
     {
       "view": "monday",
@@ -10053,7 +10361,7 @@
       "file": "data/companies.json",
       "field": "companies[14].ticker",
       "tokens": [],
-      "text": "(MOIL)"
+      "text": "MOIL"
     },
     {
       "view": "monday",
@@ -10079,7 +10387,7 @@
       "file": "data/companies.json",
       "field": "companies[17].ticker",
       "tokens": [],
-      "text": "(FORT)"
+      "text": "FORT"
     },
     {
       "view": "monday",
@@ -10108,7 +10416,7 @@
       "tokens": [
         "4041"
       ],
-      "text": "(4041)"
+      "text": "4041"
     },
     {
       "view": "monday",
@@ -10147,7 +10455,7 @@
       "file": "data/companies.json",
       "field": "companies[15].ticker",
       "tokens": [],
-      "text": "(SFR)"
+      "text": "SFR"
     },
     {
       "view": "monday",
@@ -10174,7 +10482,7 @@
       "tokens": [
         "1515"
       ],
-      "text": "(1515)"
+      "text": "1515"
     },
     {
       "view": "monday",
@@ -10197,7 +10505,7 @@
       "file": "data/companies.json",
       "field": "companies[16].ticker",
       "tokens": [],
-      "text": "(IBST)"
+      "text": "IBST"
     },
     {
       "view": "monday",
@@ -10225,7 +10533,7 @@
       "tokens": [
         "000670"
       ],
-      "text": "(000670)"
+      "text": "000670"
     },
     {
       "view": "monday",
@@ -10248,7 +10556,7 @@
       "file": "data/companies.json",
       "field": "companies[7].ticker",
       "tokens": [],
-      "text": "(SZG)"
+      "text": "SZG"
     },
     {
       "view": "monday",
@@ -10273,7 +10581,7 @@
       "file": "data/companies.json",
       "field": "companies[8].ticker",
       "tokens": [],
-      "text": "(BEKB)"
+      "text": "BEKB"
     },
     {
       "view": "monday",
@@ -10300,7 +10608,7 @@
       "tokens": [
         "5210"
       ],
-      "text": "(5210)"
+      "text": "5210"
     },
     {
       "view": "monday",
@@ -10454,7 +10762,7 @@
         "36.9483958",
         "140.8738402"
       ],
-      "text": "Official plant page. Map on the official page is centred on the plant at 36.9483958 N, 140.8738402 E. The earlier Nominatim town query matched the Onahama expressway interchange and was replaced by that point. ↗"
+      "text": "Official plant page. Map on the official page is centred on the plant at 36.9483958 N, 140.8738402 E. The earlier Nominatim town query matched the Onahama expressway interchange and was replaced by that point."
     },
     {
       "view": "monday",
@@ -10592,7 +10900,7 @@
       "file": "data/assets.geo.json",
       "field": "assets[10].source_note",
       "tokens": [],
-      "text": "Official site page: largest printing press factory. ↗"
+      "text": "Official site page: largest printing press factory."
     },
     {
       "view": "monday",
@@ -10725,7 +11033,7 @@
         "63.7483",
         "27.0085"
       ],
-      "text": "Official factory page; coordinates approx. 63.7483 N, 27.0085 E (GLEIF geocode). ↗"
+      "text": "Official factory page; coordinates approx. 63.7483 N, 27.0085 E (GLEIF geocode)."
     },
     {
       "view": "monday",
@@ -10759,7 +11067,14 @@
       "file": "data/companies.json",
       "field": "companies[15].ticker",
       "tokens": [],
-      "text": "SFR · United Kingdom"
+      "text": "SFR"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
+      "field": "companies[15].country",
+      "tokens": [],
+      "text": "United Kingdom"
     },
     {
       "view": "exceptions",
@@ -10829,7 +11144,7 @@
         "44.8",
         "21.7"
       ],
-      "text": "MAGNITUDE: Underlying profit before tax £7.0m = 2.36p per issued share (derived: £7.0m / 296,181,987 ordinary shares in issue at 2026-03-28; inputs stated in Annual Report 2026 and Interim Results 2026). Revenue £239.1m vs £199.3m, up 20% (stated); underlying PBT £7.0m vs £1.8m, up 289% (stated); statutory PBT £2.1m vs £(6.3)m; net debt £44.8m vs £21.7m (stated)."
+      "text": "Underlying profit before tax £7.0m = 2.36p per issued share (derived: £7.0m / 296,181,987 ordinary shares in issue at 2026-03-28; inputs stated in Annual Report 2026 and Interim Results 2026). Revenue £239.1m vs £199.3m, up 20% (stated); underlying PBT £7.0m vs £1.8m, up 289% (stated); statutory PBT £2.1m vs £(6.3)m; net debt £44.8m vs £21.7m (stated)."
     },
     {
       "view": "exceptions",
@@ -10855,14 +11170,21 @@
       "file": "data/evidence.json",
       "field": "rows[37].source_type",
       "tokens": [],
-      "text": "Company interim results ↗"
+      "text": "Company interim results"
     },
     {
       "view": "exceptions",
       "file": "data/companies.json",
       "field": "companies[9].ticker",
       "tokens": [],
-      "text": "HDD · Germany"
+      "text": "HDD"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
+      "field": "companies[9].country",
+      "tokens": [],
+      "text": "Germany"
     },
     {
       "view": "exceptions",
@@ -10901,7 +11223,7 @@
         "2025",
         "26,"
       ],
-      "text": "MAGNITUDE: Adjusted EBITDA margin guidance 5.6-6.6%: the midpoint 6.1% is below the 6.6% delivered for FY2025/26, and the top of the range equals it. Financial magnitude: not enough data."
+      "text": "Adjusted EBITDA margin guidance 5.6-6.6%: the midpoint 6.1% is below the 6.6% delivered for FY2025/26, and the top of the range equals it. Financial magnitude: not enough data."
     },
     {
       "view": "exceptions",
@@ -10928,7 +11250,7 @@
       "file": "data/evidence.json",
       "field": "rows[23].source_type",
       "tokens": [],
-      "text": "Company press release ↗"
+      "text": "Company press release"
     },
     {
       "view": "exceptions",
@@ -10941,7 +11263,7 @@
         "2026",
         "6.6%"
       ],
-      "text": "HEIDELBERG Annual Report 2025/2026, 10 June 2026 (6.6% adjusted EBITDA margin) ↗"
+      "text": "HEIDELBERG Annual Report 2025/2026, 10 June 2026 (6.6% adjusted EBITDA margin)"
     },
     {
       "view": "exceptions",
@@ -10950,7 +11272,14 @@
       "tokens": [
         "4041"
       ],
-      "text": "4041 · Japan"
+      "text": "4041"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
+      "field": "companies[1].country",
+      "tokens": [],
+      "text": "Japan"
     },
     {
       "view": "exceptions",
@@ -10992,7 +11321,7 @@
         "+43.2%",
         "50%"
       ],
-      "text": "MAGNITUDE: Annual DPS +JPY 10 (+6.25%): JPY 160 to JPY 170. Operating profit forecast JPY 14,200m to JPY 16,300m (+14.8%); net profit forecast JPY 15,800m to JPY 17,300m (+9.5%); H1 net profit JPY 6,873m vs JPY 4,800m forecast (+43.2%). Stated policy: progressive dividend, total payout ratio 50% or more."
+      "text": "Annual DPS +JPY 10 (+6.25%): JPY 160 to JPY 170. Operating profit forecast JPY 14,200m to JPY 16,300m (+14.8%); net profit forecast JPY 15,800m to JPY 17,300m (+9.5%); H1 net profit JPY 6,873m vs JPY 4,800m forecast (+43.2%). Stated policy: progressive dividend, total payout ratio 50% or more."
     },
     {
       "view": "exceptions",
@@ -11015,7 +11344,7 @@
       "file": "data/evidence.json",
       "field": "rows[4].source_type",
       "tokens": [],
-      "text": "TDnet filing ↗"
+      "text": "TDnet filing"
     },
     {
       "view": "exceptions",
@@ -11024,7 +11353,14 @@
       "tokens": [
         "4041"
       ],
-      "text": "4041 · Japan"
+      "text": "4041"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
+      "field": "companies[1].country",
+      "tokens": [],
+      "text": "Japan"
     },
     {
       "view": "exceptions",
@@ -11057,7 +11393,7 @@
         "2.0",
         "1,473,694"
       ],
-      "text": "MAGNITUDE: Up to 700,000 shares = 1.30% of 53,820,840 issued shares excluding treasury at 2026-09-30 (stated in filing). Buyback cap JPY 2.0bn (stated). Treasury shares 1,473,694 (stated)."
+      "text": "Up to 700,000 shares = 1.30% of 53,820,840 issued shares excluding treasury at 2026-09-30 (stated in filing). Buyback cap JPY 2.0bn (stated). Treasury shares 1,473,694 (stated)."
     },
     {
       "view": "exceptions",
@@ -11080,14 +11416,21 @@
       "file": "data/evidence.json",
       "field": "rows[2].source_type",
       "tokens": [],
-      "text": "TDnet filing ↗"
+      "text": "TDnet filing"
     },
     {
       "view": "exceptions",
       "file": "data/companies.json",
       "field": "companies[14].ticker",
       "tokens": [],
-      "text": "MOIL · India"
+      "text": "MOIL"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
+      "field": "companies[14].country",
+      "tokens": [],
+      "text": "India"
     },
     {
       "view": "exceptions",
@@ -11150,7 +11493,7 @@
         "70.44",
         "2.20"
       ],
-      "text": "MAGNITUDE: H1 FY2026-27 revenue from operations ₹740.01 crore vs ₹680.8 crore; PAT ₹149.39 crore vs ₹121.94 crore, up 22.5% (stated). Production 9.61 lakh tonnes vs 9.44; sales 7.78 lakh tonnes vs 7.10. Q2 FY2026-27 revenue ₹369.13 crore vs ₹332.74 crore; PAT ₹61.78 crore vs ₹70.44 crore (stated). Interim dividend ₹2.20 per share (stated)."
+      "text": "H1 FY2026-27 revenue from operations ₹740.01 crore vs ₹680.8 crore; PAT ₹149.39 crore vs ₹121.94 crore, up 22.5% (stated). Production 9.61 lakh tonnes vs 9.44; sales 7.78 lakh tonnes vs 7.10. Q2 FY2026-27 revenue ₹369.13 crore vs ₹332.74 crore; PAT ₹61.78 crore vs ₹70.44 crore (stated). Interim dividend ₹2.20 per share (stated)."
     },
     {
       "view": "exceptions",
@@ -11176,7 +11519,7 @@
       "file": "data/evidence.json",
       "field": "rows[34].source_type",
       "tokens": [],
-      "text": "Company press release (NSE/BSE filing) ↗"
+      "text": "Company press release (NSE/BSE filing)"
     },
     {
       "view": "exceptions",
@@ -11275,7 +11618,7 @@
       "tokens": [
         "2026"
       ],
-      "text": "Integrated Report 2026: largest domestic limestone mine, ~half of company limestone output. ↗"
+      "text": "Integrated Report 2026: largest domestic limestone mine, ~half of company limestone output."
     },
     {
       "view": "physical",
@@ -11333,7 +11676,7 @@
       "file": "data/assets.geo.json",
       "field": "assets[1].source_note",
       "tokens": [],
-      "text": "Group page lists Arqueros mine in La Serena, Coquimbo Region. ↗"
+      "text": "Group page lists Arqueros mine in La Serena, Coquimbo Region."
     },
     {
       "view": "physical",
@@ -11469,7 +11812,7 @@
         "36.7659",
         "137.0169"
       ],
-      "text": "Official domestic sites page; map link gives approx. 36.7659 N, 137.0169 E. ↗"
+      "text": "Official domestic sites page; map link gives approx. 36.7659 N, 137.0169 E."
     },
     {
       "view": "physical",
@@ -11609,7 +11952,7 @@
       "file": "data/assets.geo.json",
       "field": "assets[3].source_note",
       "tokens": [],
-      "text": "Official office and plant list. ↗"
+      "text": "Official office and plant list."
     },
     {
       "view": "physical",
@@ -11745,7 +12088,7 @@
         "36.9483958",
         "140.8738402"
       ],
-      "text": "Official plant page. Map on the official page is centred on the plant at 36.9483958 N, 140.8738402 E. The earlier Nominatim town query matched the Onahama expressway interchange and was replaced by that point. ↗"
+      "text": "Official plant page. Map on the official page is centred on the plant at 36.9483958 N, 140.8738402 E. The earlier Nominatim town query matched the Onahama expressway interchange and was replaced by that point."
     },
     {
       "view": "physical",
@@ -11878,7 +12221,7 @@
       "tokens": [
         "2025"
       ],
-      "text": "2025 business report; site listed in DART filings. Coordinates from public map place data. ↗"
+      "text": "2025 business report; site listed in DART filings. Coordinates from public map place data."
     },
     {
       "view": "physical",
@@ -12018,7 +12361,7 @@
       "file": "data/assets.geo.json",
       "field": "assets[6].source_note",
       "tokens": [],
-      "text": "Official plant network page. ↗"
+      "text": "Official plant network page."
     },
     {
       "view": "physical",
@@ -12159,7 +12502,7 @@
       "file": "data/assets.geo.json",
       "field": "assets[7].source_note",
       "tokens": [],
-      "text": "Official plant network page. ↗"
+      "text": "Official plant network page."
     },
     {
       "view": "physical",
@@ -12292,7 +12635,7 @@
         "52.161794",
         "10.409371"
       ],
-      "text": "Official business unit page. Coordinates from Global Energy Monitor wiki (52.161794, 10.409371). ↗"
+      "text": "Official business unit page. Coordinates from Global Energy Monitor wiki (52.161794, 10.409371)."
     },
     {
       "view": "physical",
@@ -12434,7 +12777,7 @@
       "tokens": [
         "2025"
       ],
-      "text": "Annual Report 2025 registered office address. ↗"
+      "text": "Annual Report 2025 registered office address."
     },
     {
       "view": "physical",
@@ -12572,7 +12915,7 @@
       "file": "data/assets.geo.json",
       "field": "assets[10].source_note",
       "tokens": [],
-      "text": "Official site page: largest printing press factory. ↗"
+      "text": "Official site page: largest printing press factory."
     },
     {
       "view": "physical",
@@ -12714,7 +13057,7 @@
       "tokens": [
         "102,000"
       ],
-      "text": "Official production site page: 102,000 square metre facility. ↗"
+      "text": "Official production site page: 102,000 square metre facility."
     },
     {
       "view": "physical",
@@ -12847,7 +13190,7 @@
         "63.7483",
         "27.0085"
       ],
-      "text": "Official factory page; coordinates approx. 63.7483 N, 27.0085 E (GLEIF geocode). ↗"
+      "text": "Official factory page; coordinates approx. 63.7483 N, 27.0085 E (GLEIF geocode)."
     },
     {
       "view": "physical",
@@ -12907,7 +13250,7 @@
         "2026",
         "2026"
       ],
-      "text": "Q3 2026 report: sale agreed, possession transfer scheduled December 2026. Street address not verified. ↗"
+      "text": "Q3 2026 report: sale agreed, possession transfer scheduled December 2026. Street address not verified."
     },
     {
       "view": "physical",
@@ -13049,7 +13392,7 @@
       "tokens": [
         "2026-10-07"
       ],
-      "text": "Corporate governance report 2026-10-07 lists registered office. ↗"
+      "text": "Corporate governance report 2026-10-07 lists registered office."
     },
     {
       "view": "physical",
@@ -13118,7 +13461,7 @@
         "8,00,000",
         "3,00,000"
       ],
-      "text": "Annual Report 2025-26, p.14 (Balaghat district mine) and p.81 (address list); pp.37-38: 660 m revised-depth high-speed vertical shaft project, with planned production expansion from 3,00,000 MT to 8,00,000 MT (stated; PDF text has a typo '3,00,000 lakh MT'). Postal address published; no verified mine coordinate. ↗"
+      "text": "Annual Report 2025-26, p.14 (Balaghat district mine) and p.81 (address list); pp.37-38: 660 m revised-depth high-speed vertical shaft project, with planned production expansion from 3,00,000 MT to 8,00,000 MT (stated; PDF text has a typo '3,00,000 lakh MT'). Postal address published; no verified mine coordinate."
     },
     {
       "view": "physical",
@@ -13184,7 +13527,7 @@
         "37",
         "505"
       ],
-      "text": "Annual Report 2025-26, pp.14 and 81 (address list; also lists a 1,500 TPY EMD plant at Dongri Buzurg); p.37: planned 505 m production shaft and two ventilation shafts, tendering in progress. Postal address published; no verified mine coordinate. ↗"
+      "text": "Annual Report 2025-26, pp.14 and 81 (address list; also lists a 1,500 TPY EMD plant at Dongri Buzurg); p.37: planned 505 m production shaft and two ventilation shafts, tendering in progress. Postal address published; no verified mine coordinate."
     },
     {
       "view": "physical",
@@ -13249,7 +13592,7 @@
         "208",
         "206"
       ],
-      "text": "Annual Report 2026, PDF p.20 (printed p.18): Commercial and Industrial manufacturing site at Dalton; PDF p.208 (printed p.206): registered office at Severs House, Dalton Airfield Industrial Estate. Postal address published; no verified site coordinate. ↗"
+      "text": "Annual Report 2026, PDF p.20 (printed p.18): Commercial and Industrial manufacturing site at Dalton; PDF p.208 (printed p.206): registered office at Severs House, Dalton Airfield Industrial Estate. Postal address published; no verified site coordinate."
     },
     {
       "view": "physical",
@@ -13309,7 +13652,7 @@
         "20",
         "18"
       ],
-      "text": "Annual Report 2026, PDF p.20 (printed p.18): Commercial and Industrial manufacturing location at Lostock. No verified address or coordinate. ↗"
+      "text": "Annual Report 2026, PDF p.20 (printed p.18): Commercial and Industrial manufacturing location at Lostock. No verified address or coordinate."
     },
     {
       "view": "physical",
@@ -13374,7 +13717,7 @@
         "50",
         "114,000"
       ],
-      "text": "Annual Report 2026, PDF pp.21 and 29 (printed pp.19 and 27): JSW Severfield Structures Limited (50:50 joint venture) fabrication facility at Bellary, Karnataka; approximately 114,000 tonnes annual in-house capacity. No verified coordinate. ↗"
+      "text": "Annual Report 2026, PDF pp.21 and 29 (printed pp.19 and 27): JSW Severfield Structures Limited (50:50 joint venture) fabrication facility at Bellary, Karnataka; approximately 114,000 tonnes annual in-house capacity. No verified coordinate."
     },
     {
       "view": "physical",
@@ -13435,7 +13778,7 @@
         "24",
         "64"
       ],
-      "text": "Annual Report 2025, PDF p.74: Board site visit to Atlas Factory, Aldridge, West Midlands; PDF p.24 describes the Atlas Pathfinder factory and £64m investment. Town and region published; no verified site coordinate. ↗"
+      "text": "Annual Report 2025, PDF p.74: Board site visit to Atlas Factory, Aldridge, West Midlands; PDF p.24 describes the Atlas Pathfinder factory and £64m investment. Town and region published; no verified site coordinate."
     },
     {
       "view": "physical",
@@ -13496,7 +13839,7 @@
         "24",
         "45"
       ],
-      "text": "Annual Report 2025, PDF p.74: Board site visit to Nostell Factory, West Yorkshire; PDF p.24 describes the Nostell Horizon factory and £45m investment. Town and county published; no verified site coordinate. ↗"
+      "text": "Annual Report 2025, PDF p.74: Board site visit to Nostell Factory, West Yorkshire; PDF p.24 describes the Nostell Horizon factory and £45m investment. Town and county published; no verified site coordinate."
     },
     {
       "view": "physical",
@@ -13558,7 +13901,7 @@
         "67",
         "6"
       ],
-      "text": "Annual Report 2025, PDF p.74: Board site visit to the Eclipse and Cebastone Factories, Ibstock, Leicestershire; PDF p.131 gives registered office at Leicester Road, Ibstock, Leicestershire LE67 6HS. Postal address published for the registered office; no verified factory coordinate. ↗"
+      "text": "Annual Report 2025, PDF p.74: Board site visit to the Eclipse and Cebastone Factories, Ibstock, Leicestershire; PDF p.131 gives registered office at Leicester Road, Ibstock, Leicestershire LE67 6HS. Postal address published for the registered office; no verified factory coordinate."
     },
     {
       "view": "physical",
@@ -13619,7 +13962,7 @@
         "600",
         "7"
       ],
-      "text": "Annual Report 2025, PDF p.16: eight brick factories in seven locations with about 600 million bricks annual installed capacity; PDF p.7 describes the flagship brick factory at Desford. Town published; no verified site coordinate. ↗"
+      "text": "Annual Report 2025, PDF p.16: eight brick factories in seven locations with about 600 million bricks annual installed capacity; PDF p.7 describes the flagship brick factory at Desford. Town published; no verified site coordinate."
     },
     {
       "view": "physical",
@@ -13679,7 +14022,7 @@
         "7",
         "16"
       ],
-      "text": "Annual Report 2025, PDF p.7: reconstruction of the Wilnecote brick factory with a new specification-focused product range; PDF p.16 lists eight brick factories in seven locations. Town published; no verified site coordinate. ↗"
+      "text": "Annual Report 2025, PDF p.7: reconstruction of the Wilnecote brick factory with a new specification-focused product range; PDF p.16 lists eight brick factories in seven locations. Town published; no verified site coordinate."
     },
     {
       "view": "physical",
@@ -13739,7 +14082,7 @@
         "5",
         "16"
       ],
-      "text": "Annual Report 2025, PDF p.5: new brick slip line alongside the traditional brick factory in Accrington; PDF p.16 lists eight brick factories in seven locations. Town published; no verified site coordinate. ↗"
+      "text": "Annual Report 2025, PDF p.5: new brick slip line alongside the traditional brick factory in Accrington; PDF p.16 lists eight brick factories in seven locations. Town published; no verified site coordinate."
     },
     {
       "view": "physical",
@@ -13775,7 +14118,14 @@
       "tokens": [
         "4041"
       ],
-      "text": "4041 · Tokyo Stock Exchange Prime"
+      "text": "4041"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[1].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -13842,7 +14192,7 @@
       "file": "data/evidence.json",
       "field": "rows[4].source_type",
       "tokens": [],
-      "text": "TDnet filing ↗"
+      "text": "TDnet filing"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -13872,7 +14222,14 @@
       "tokens": [
         "4041"
       ],
-      "text": "4041 · Tokyo Stock Exchange Prime"
+      "text": "4041"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[1].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -13926,7 +14283,7 @@
       "file": "data/evidence.json",
       "field": "rows[2].source_type",
       "tokens": [],
-      "text": "TDnet filing ↗"
+      "text": "TDnet filing"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -13954,7 +14311,14 @@
       "file": "data/companies.json",
       "field": "companies[14].ticker",
       "tokens": [],
-      "text": "MOIL · NSE / BSE"
+      "text": "MOIL"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[14].exchange",
+      "tokens": [],
+      "text": "NSE / BSE"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -14051,7 +14415,7 @@
       "file": "data/evidence.json",
       "field": "rows[32].source_type",
       "tokens": [],
-      "text": "Company annual report ↗"
+      "text": "Company annual report"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -14080,7 +14444,14 @@
       "file": "data/companies.json",
       "field": "companies[17].ticker",
       "tokens": [],
-      "text": "FORT · London Stock Exchange Main Market"
+      "text": "FORT"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[17].exchange",
+      "tokens": [],
+      "text": "London Stock Exchange Main Market"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -14202,7 +14573,7 @@
       "file": "data/evidence.json",
       "field": "rows[43].source_type",
       "tokens": [],
-      "text": "Company interim results ↗"
+      "text": "Company interim results"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -14230,7 +14601,14 @@
       "file": "data/companies.json",
       "field": "companies[15].ticker",
       "tokens": [],
-      "text": "SFR · London Stock Exchange Main Market"
+      "text": "SFR"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[15].exchange",
+      "tokens": [],
+      "text": "London Stock Exchange Main Market"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -14331,7 +14709,7 @@
       "file": "data/evidence.json",
       "field": "rows[35].source_type",
       "tokens": [],
-      "text": "Company annual report ↗"
+      "text": "Company annual report"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -14360,7 +14738,14 @@
       "file": "data/companies.json",
       "field": "companies[16].ticker",
       "tokens": [],
-      "text": "IBST · London Stock Exchange Main Market"
+      "text": "IBST"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[16].exchange",
+      "tokens": [],
+      "text": "London Stock Exchange Main Market"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -14460,7 +14845,7 @@
       "file": "data/evidence.json",
       "field": "rows[38].source_type",
       "tokens": [],
-      "text": "Company annual report ↗"
+      "text": "Company annual report"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -14500,7 +14885,14 @@
       "tokens": [
         "1515"
       ],
-      "text": "1515 · Tokyo Stock Exchange Prime"
+      "text": "1515"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[0].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -14552,7 +14944,7 @@
       "file": "data/evidence.json",
       "field": "rows[0].source_type",
       "tokens": [],
-      "text": "TDnet filing (TSE) ↗"
+      "text": "TDnet filing (TSE)"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -14581,7 +14973,14 @@
       "tokens": [
         "000670"
       ],
-      "text": "000670 · KOSPI"
+      "text": "000670"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[4].exchange",
+      "tokens": [],
+      "text": "KOSPI"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -14634,7 +15033,7 @@
       "file": "data/evidence.json",
       "field": "rows[12].source_type",
       "tokens": [],
-      "text": "DART filing ↗"
+      "text": "DART filing"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -14660,7 +15059,14 @@
       "file": "data/companies.json",
       "field": "companies[7].ticker",
       "tokens": [],
-      "text": "SZG · Xetra (MDAX)"
+      "text": "SZG"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[7].exchange",
+      "tokens": [],
+      "text": "Xetra (MDAX)"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -14715,7 +15121,7 @@
       "file": "data/evidence.json",
       "field": "rows[18].source_type",
       "tokens": [],
-      "text": "Company press release ↗"
+      "text": "Company press release"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -14740,7 +15146,14 @@
       "file": "data/companies.json",
       "field": "companies[8].ticker",
       "tokens": [],
-      "text": "BEKB · Euronext Brussels"
+      "text": "BEKB"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[8].exchange",
+      "tokens": [],
+      "text": "Euronext Brussels"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -14795,7 +15208,7 @@
       "file": "data/evidence.json",
       "field": "rows[19].source_type",
       "tokens": [],
-      "text": "Company press release ↗"
+      "text": "Company press release"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -14823,7 +15236,14 @@
       "tokens": [
         "5210"
       ],
-      "text": "5210 · Tokyo Stock Exchange Standard"
+      "text": "5210"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[2].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Standard"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -14876,7 +15296,7 @@
       "file": "data/evidence.json",
       "field": "rows[8].source_type",
       "tokens": [],
-      "text": "Company IR release ↗"
+      "text": "Company IR release"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -14922,7 +15342,14 @@
       "file": "data/companies.json",
       "field": "companies[14].ticker",
       "tokens": [],
-      "text": "MOIL · NSE / BSE"
+      "text": "MOIL"
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/companies.json",
+      "field": "companies[14].exchange",
+      "tokens": [],
+      "text": "NSE / BSE"
     },
     {
       "view": "ledger-filtered-country",
@@ -15010,7 +15437,7 @@
       "file": "data/evidence.json",
       "field": "rows[34].source_type",
       "tokens": [],
-      "text": "Company press release (NSE/BSE filing) ↗"
+      "text": "Company press release (NSE/BSE filing)"
     },
     {
       "view": "ledger-filtered-country",
@@ -15050,7 +15477,14 @@
       "file": "data/companies.json",
       "field": "companies[14].ticker",
       "tokens": [],
-      "text": "MOIL · NSE / BSE"
+      "text": "MOIL"
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/companies.json",
+      "field": "companies[14].exchange",
+      "tokens": [],
+      "text": "NSE / BSE"
     },
     {
       "view": "ledger-filtered-country",
@@ -15147,7 +15581,7 @@
       "file": "data/evidence.json",
       "field": "rows[32].source_type",
       "tokens": [],
-      "text": "Company annual report ↗"
+      "text": "Company annual report"
     },
     {
       "view": "ledger-filtered-country",
@@ -15176,7 +15610,14 @@
       "file": "data/companies.json",
       "field": "companies[14].ticker",
       "tokens": [],
-      "text": "MOIL · NSE / BSE"
+      "text": "MOIL"
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/companies.json",
+      "field": "companies[14].exchange",
+      "tokens": [],
+      "text": "NSE / BSE"
     },
     {
       "view": "ledger-filtered-country",
@@ -15247,7 +15688,7 @@
       "tokens": [
         "7"
       ],
-      "text": "Company annual return (MGT-7) ↗"
+      "text": "Company annual return (MGT-7)"
     },
     {
       "view": "ledger-filtered-country",
@@ -15295,7 +15736,14 @@
       "file": "data/companies.json",
       "field": "companies[9].ticker",
       "tokens": [],
-      "text": "HDD · Xetra"
+      "text": "HDD"
+    },
+    {
+      "view": "ledger-filtered-text",
+      "file": "data/companies.json",
+      "field": "companies[9].exchange",
+      "tokens": [],
+      "text": "Xetra"
     },
     {
       "view": "ledger-filtered-text",
@@ -15359,7 +15807,7 @@
       "file": "data/evidence.json",
       "field": "rows[23].source_type",
       "tokens": [],
-      "text": "Company press release ↗"
+      "text": "Company press release"
     },
     {
       "view": "ledger-filtered-text",
@@ -15372,7 +15820,7 @@
         "2026",
         "6.6%"
       ],
-      "text": "HEIDELBERG Annual Report 2025/2026, 10 June 2026 (6.6% adjusted EBITDA margin) ↗"
+      "text": "HEIDELBERG Annual Report 2025/2026, 10 June 2026 (6.6% adjusted EBITDA margin)"
     },
     {
       "view": "ledger-filtered-text",
@@ -15397,7 +15845,14 @@
       "file": "data/companies.json",
       "field": "companies[9].ticker",
       "tokens": [],
-      "text": "HDD · Xetra"
+      "text": "HDD"
+    },
+    {
+      "view": "ledger-filtered-text",
+      "file": "data/companies.json",
+      "field": "companies[9].exchange",
+      "tokens": [],
+      "text": "Xetra"
     },
     {
       "view": "ledger-filtered-text",
@@ -15450,7 +15905,7 @@
       "file": "data/evidence.json",
       "field": "rows[22].source_type",
       "tokens": [],
-      "text": "Ad hoc release (MAR) ↗"
+      "text": "Ad hoc release (MAR)"
     },
     {
       "view": "ledger-filtered-text",
@@ -15475,7 +15930,14 @@
       "file": "data/companies.json",
       "field": "companies[9].ticker",
       "tokens": [],
-      "text": "HDD · Xetra"
+      "text": "HDD"
+    },
+    {
+      "view": "ledger-filtered-text",
+      "file": "data/companies.json",
+      "field": "companies[9].exchange",
+      "tokens": [],
+      "text": "Xetra"
     },
     {
       "view": "ledger-filtered-text",
@@ -15530,7 +15992,7 @@
       "file": "data/evidence.json",
       "field": "rows[21].source_type",
       "tokens": [],
-      "text": "Company press release ↗"
+      "text": "Company press release"
     },
     {
       "view": "ledger-filtered-text",
@@ -15575,7 +16037,14 @@
       "tokens": [
         "4041"
       ],
-      "text": "4041 · Tokyo Stock Exchange Prime"
+      "text": "4041"
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/companies.json",
+      "field": "companies[1].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
     },
     {
       "view": "ledger-filtered-decision-country",
@@ -15642,7 +16111,7 @@
       "file": "data/evidence.json",
       "field": "rows[4].source_type",
       "tokens": [],
-      "text": "TDnet filing ↗"
+      "text": "TDnet filing"
     },
     {
       "view": "ledger-filtered-decision-country",
@@ -15672,7 +16141,14 @@
       "tokens": [
         "4041"
       ],
-      "text": "4041 · Tokyo Stock Exchange Prime"
+      "text": "4041"
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/companies.json",
+      "field": "companies[1].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
     },
     {
       "view": "ledger-filtered-decision-country",
@@ -15726,7 +16202,7 @@
       "file": "data/evidence.json",
       "field": "rows[2].source_type",
       "tokens": [],
-      "text": "TDnet filing ↗"
+      "text": "TDnet filing"
     },
     {
       "view": "ledger-filtered-decision-country",
@@ -15756,7 +16232,14 @@
       "tokens": [
         "1515"
       ],
-      "text": "1515 · Tokyo Stock Exchange Prime"
+      "text": "1515"
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/companies.json",
+      "field": "companies[0].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
     },
     {
       "view": "ledger-filtered-decision-country",
@@ -15808,7 +16291,7 @@
       "file": "data/evidence.json",
       "field": "rows[0].source_type",
       "tokens": [],
-      "text": "TDnet filing (TSE) ↗"
+      "text": "TDnet filing (TSE)"
     },
     {
       "view": "ledger-filtered-decision-country",
@@ -15837,7 +16320,14 @@
       "tokens": [
         "5210"
       ],
-      "text": "5210 · Tokyo Stock Exchange Standard"
+      "text": "5210"
+    },
+    {
+      "view": "ledger-filtered-decision-country",
+      "file": "data/companies.json",
+      "field": "companies[2].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Standard"
     },
     {
       "view": "ledger-filtered-decision-country",
@@ -15890,7 +16380,7 @@
       "file": "data/evidence.json",
       "field": "rows[8].source_type",
       "tokens": [],
-      "text": "Company IR release ↗"
+      "text": "Company IR release"
     },
     {
       "view": "ledger-filtered-decision-country",
@@ -15938,7 +16428,14 @@
       "tokens": [
         "4041"
       ],
-      "text": "4041 · Tokyo Stock Exchange Prime"
+      "text": "4041"
+    },
+    {
+      "view": "ledger-filtered-decision-text",
+      "file": "data/companies.json",
+      "field": "companies[1].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
     },
     {
       "view": "ledger-filtered-decision-text",
@@ -15992,7 +16489,7 @@
       "file": "data/evidence.json",
       "field": "rows[2].source_type",
       "tokens": [],
-      "text": "TDnet filing ↗"
+      "text": "TDnet filing"
     },
     {
       "view": "ledger-filtered-decision-text",
@@ -16020,7 +16517,14 @@
       "file": "data/companies.json",
       "field": "companies[17].ticker",
       "tokens": [],
-      "text": "FORT · London Stock Exchange Main Market"
+      "text": "FORT"
+    },
+    {
+      "view": "ledger-filtered-decision-text",
+      "file": "data/companies.json",
+      "field": "companies[17].exchange",
+      "tokens": [],
+      "text": "London Stock Exchange Main Market"
     },
     {
       "view": "ledger-filtered-decision-text",
@@ -16142,7 +16646,7 @@
       "file": "data/evidence.json",
       "field": "rows[43].source_type",
       "tokens": [],
-      "text": "Company interim results ↗"
+      "text": "Company interim results"
     },
     {
       "view": "ledger-filtered-decision-text",
@@ -16172,7 +16676,14 @@
       "tokens": [
         "1515"
       ],
-      "text": "1515 · Tokyo Stock Exchange Prime"
+      "text": "1515"
+    },
+    {
+      "view": "ledger-filtered-decision-text",
+      "file": "data/companies.json",
+      "field": "companies[0].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
     },
     {
       "view": "ledger-filtered-decision-text",
@@ -16224,7 +16735,7 @@
       "file": "data/evidence.json",
       "field": "rows[0].source_type",
       "tokens": [],
-      "text": "TDnet filing (TSE) ↗"
+      "text": "TDnet filing (TSE)"
     },
     {
       "view": "ledger-filtered-decision-text",
@@ -16251,7 +16762,14 @@
       "file": "data/companies.json",
       "field": "companies[8].ticker",
       "tokens": [],
-      "text": "BEKB · Euronext Brussels"
+      "text": "BEKB"
+    },
+    {
+      "view": "ledger-filtered-decision-text",
+      "file": "data/companies.json",
+      "field": "companies[8].exchange",
+      "tokens": [],
+      "text": "Euronext Brussels"
     },
     {
       "view": "ledger-filtered-decision-text",
@@ -16306,7 +16824,7 @@
       "file": "data/evidence.json",
       "field": "rows[19].source_type",
       "tokens": [],
-      "text": "Company press release ↗"
+      "text": "Company press release"
     },
     {
       "view": "ledger-filtered-decision-text",
@@ -16352,7 +16870,14 @@
       "tokens": [
         "5707"
       ],
-      "text": "5707 · Tokyo Stock Exchange Prime"
+      "text": "5707"
+    },
+    {
+      "view": "ledger-filtered-country-text",
+      "file": "data/companies.json",
+      "field": "companies[3].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
     },
     {
       "view": "ledger-filtered-country-text",
@@ -16407,7 +16932,7 @@
       "file": "data/evidence.json",
       "field": "rows[11].source_type",
       "tokens": [],
-      "text": "Company IR release (English) ↗"
+      "text": "Company IR release (English)"
     },
     {
       "view": "ledger-filtered-country-text",
@@ -16434,7 +16959,14 @@
       "tokens": [
         "5707"
       ],
-      "text": "5707 · Tokyo Stock Exchange Prime"
+      "text": "5707"
+    },
+    {
+      "view": "ledger-filtered-country-text",
+      "file": "data/companies.json",
+      "field": "companies[3].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
     },
     {
       "view": "ledger-filtered-country-text",
@@ -16488,7 +17020,7 @@
       "file": "data/evidence.json",
       "field": "rows[10].source_type",
       "tokens": [],
-      "text": "TDnet filing ↗"
+      "text": "TDnet filing"
     },
     {
       "view": "ledger-filtered-country-text",
@@ -16517,7 +17049,14 @@
       "tokens": [
         "5707"
       ],
-      "text": "5707 · Tokyo Stock Exchange Prime"
+      "text": "5707"
+    },
+    {
+      "view": "ledger-filtered-country-text",
+      "file": "data/companies.json",
+      "field": "companies[3].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
     },
     {
       "view": "ledger-filtered-country-text",
@@ -16574,7 +17113,7 @@
       "file": "data/evidence.json",
       "field": "rows[9].source_type",
       "tokens": [],
-      "text": "Company IR release ↗"
+      "text": "Company IR release"
     },
     {
       "view": "ledger-filtered-country-text",
@@ -16618,7 +17157,14 @@
       "file": "data/companies.json",
       "field": "companies[14].ticker",
       "tokens": [],
-      "text": "MOIL · NSE / BSE"
+      "text": "MOIL"
+    },
+    {
+      "view": "ledger-filtered-combined",
+      "file": "data/companies.json",
+      "field": "companies[14].exchange",
+      "tokens": [],
+      "text": "NSE / BSE"
     },
     {
       "view": "ledger-filtered-combined",
@@ -16706,7 +17252,7 @@
       "file": "data/evidence.json",
       "field": "rows[34].source_type",
       "tokens": [],
-      "text": "Company press release (NSE/BSE filing) ↗"
+      "text": "Company press release (NSE/BSE filing)"
     },
     {
       "view": "ledger-filtered-combined",

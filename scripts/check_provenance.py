@@ -117,12 +117,25 @@ def normalize_text(value):
 
 
 def binding_text_problem(field, value, text):
-    """Return a one-line problem when rendered text does not contain the stored string."""
+    """Return a one-line problem when rendered text differs from the stored string.
+
+    Word-only fields (no numeric tokens) require exact normalised equality, so a
+    leading negation or extra words cannot pass by containment. Numeric fields
+    keep the full ordered-token check plus the stored text binding.
+    """
     if not isinstance(text, str) or not text.strip():
         return 'expected="rendered text for the stamped string field" actual="missing rendered text" - word-only strings must bind too'
     rendered = normalize_text(text)
     stored = normalize_text(value)
     need = stored[:10] if (isinstance(field, str) and field.endswith(".datetime") and re.match(r"^\d{4}-\d{2}-\d{2}", stored)) else stored
+    word_only = not expected_string_tokens(field, stored)
+    if word_only:
+        if rendered != need:
+            return (
+                f'expected="word-only rendered text equals stored string value {q(need)}" actual="{q(rendered)}" '
+                "- word-only strings require exact normalised equality; leading negation and extra words are rejected"
+            )
+        return None
     if need and need not in rendered:
         return (
             f'expected="rendered text contains stored string value {q(need)}" actual="{q(rendered)}" '
