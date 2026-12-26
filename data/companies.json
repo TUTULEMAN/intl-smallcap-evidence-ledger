@@ -200,7 +200,8 @@
         "Operating cash flow stays weak.",
         "Savings programme fails to reach more than EUR 100m."
       ],
-      "assets": ["heidelberg-wiesloch"]
+      "assets": ["heidelberg-wiesloch"],
+      "pdf_citations": [{"url": "https://cdn.financialreports.eu/financialreports/media/filings/204/2026/10-K/204_10-k_2026-06-10_f3dd74d1-4abc-49aa-9690-269a2f673b15.pdf", "page": 17, "snippet": "Market capitalization – financial year-end in € millions 338 408", "pdf_page": 21, "printed_page": 17, "page_kind": "printed"}]
     },
     {
       "id": "wacker-neuson",
@@ -300,7 +301,8 @@
         "Manganese ore volumes or average sales realisation fall again, extending the FY2025-26 profit decline and weakening the dividend.",
         "A state-directed capital-allocation, joint-venture or related-party decision transfers value away from minority shareholders."
       ],
-      "assets": ["moil-balaghat", "moil-dongri-buzurg"]
+      "assets": ["moil-balaghat", "moil-dongri-buzurg"],
+      "pdf_citations": [{"url": "https://backend.moil.nic.in/getFiles/public/document/69c3c544f0-annual-return-2025-26.pdf", "page": 6, "snippet": "Total 131624088 64.69"}, {"url": "https://backend.moil.nic.in/getFiles/public/document/69c3c544f0-annual-return-2025-26.pdf", "page": 7, "snippet": "Total 71861123 35.31"}]
     },
     {
       "id": "severfield",
@@ -320,7 +322,8 @@
         "Bridge remedial costs, insurance recoveries, impairments or restructuring charges worsen again and erase the benefit of the c.£6m annualised cost savings.",
         "JSSL capacity work at Gujarat or Odisha slips, or Indian order intake weakens, without a disclosed schedule or funding update."
       ],
-      "assets": ["severfield-dalton", "severfield-lostock", "severfield-bellary"]
+      "assets": ["severfield-dalton", "severfield-lostock", "severfield-bellary"],
+      "pdf_citations": [{"url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781", "page": 121, "snippet": "At 28 March 2026, there were 296,181,987 ordinary shares in issue and fully paid"}]
     },
     {
       "id": "ibstock",

@@ -13651,10 +13651,13 @@
         "2026,",
         "20",
         "18",
-        "208",
-        "206"
+        "212",
+        "210",
+        "217",
+        "215",
+        "218"
       ],
-      "text": "Annual Report 2026, PDF p.20 (printed p.18): Commercial and Industrial manufacturing site at Dalton; PDF p.208 (printed p.206): registered office at Severs House, Dalton Airfield Industrial Estate. Postal address published; no verified site coordinate."
+      "text": "Annual Report 2026, PDF p.20 (printed p.18): Commercial and Industrial manufacturing site at Dalton; PDF p.212 (printed p.210), PDF p.217 (printed p.215) and PDF p.218: registered office at Severs House, Dalton Airfield Industrial Estate. Postal address published; no verified site coordinate."
     },
     {
       "view": "physical",
@@ -13837,10 +13840,10 @@
       "tokens": [
         "2025,",
         "74",
-        "24",
+        "23",
         "64"
       ],
-      "text": "Annual Report 2025, PDF p.74: Board site visit to Atlas Factory, Aldridge, West Midlands; PDF p.24 describes the Atlas Pathfinder factory and £64m investment. Town and region published; no verified site coordinate."
+      "text": "Annual Report 2025, PDF p.74: Board site visit to Atlas Factory, Aldridge, West Midlands; PDF p.23 describes the Atlas Pathfinder factory and £64m investment. Town and region published; no verified site coordinate."
     },
     {
       "view": "physical",
@@ -17392,7 +17395,7 @@
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
       "provId": "fig-8a4d2d21ab889267",
-      "modalText": "11 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 046c68709782f552300a55939ebb3e5815c9c460ad3820b1cbe3fe9863004955 · id fig-8a4d2d21ab889267"
+      "modalText": "11 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 744c71e8690fd58e7c51cda09df86f70b4724c98dd43e1e82e4a07b1c052f1e0 · id fig-8a4d2d21ab889267"
     },
     {
       "name": "country",
@@ -17413,7 +17416,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20636200a21a1",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 046c68709782f552300a55939ebb3e5815c9c460ad3820b1cbe3fe9863004955 · id fig-d9d20636200a21a1"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 744c71e8690fd58e7c51cda09df86f70b4724c98dd43e1e82e4a07b1c052f1e0 · id fig-d9d20636200a21a1"
     },
     {
       "name": "text",
@@ -17434,7 +17437,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 046c68709782f552300a55939ebb3e5815c9c460ad3820b1cbe3fe9863004955 · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 744c71e8690fd58e7c51cda09df86f70b4724c98dd43e1e82e4a07b1c052f1e0 · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -17456,7 +17459,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 046c68709782f552300a55939ebb3e5815c9c460ad3820b1cbe3fe9863004955 · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 744c71e8690fd58e7c51cda09df86f70b4724c98dd43e1e82e4a07b1c052f1e0 · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -17478,7 +17481,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 046c68709782f552300a55939ebb3e5815c9c460ad3820b1cbe3fe9863004955 · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 744c71e8690fd58e7c51cda09df86f70b4724c98dd43e1e82e4a07b1c052f1e0 · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -17499,7 +17502,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 046c68709782f552300a55939ebb3e5815c9c460ad3820b1cbe3fe9863004955 · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 744c71e8690fd58e7c51cda09df86f70b4724c98dd43e1e82e4a07b1c052f1e0 · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -17518,7 +17521,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 046c68709782f552300a55939ebb3e5815c9c460ad3820b1cbe3fe9863004955 · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 744c71e8690fd58e7c51cda09df86f70b4724c98dd43e1e82e4a07b1c052f1e0 · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [

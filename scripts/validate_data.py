@@ -402,6 +402,151 @@ def honesty_23_check(rows):
         ok("Forterra E43 recomputes all holder percentages from 212,803,389 and flags Cobas 10 March 2026 7.14% as 6.79%")
 
 
+PDF_PAGE_REF_RE = re.compile(
+    r"(?<!printed )\bpp?\.\s*(\d+(?:\s*-\s*\d+)?(?:\s*(?:,|and)\s*\d+(?:\s*-\s*\d+)?)*)",
+    re.I,
+)
+
+
+def pdf_pages_in_text(text):
+    """Return the PDF page numbers cited in text, skipping 'printed p.X' refs."""
+    raw = str(text or "")
+    pages = set()
+    for m in PDF_PAGE_REF_RE.finditer(raw):
+        if m.start() >= 8 and raw[m.start() - 8:m.start()].lower() == "printed ":
+            continue
+        seq = m.group(1)
+        for part in re.split(r"\s*(?:,|and)\s*", seq):
+            part = part.strip()
+            if not part:
+                continue
+            if "-" in part:
+                a, b = [int(x.strip()) for x in part.split("-", 1)]
+                if a <= b and b - a <= 30:
+                    pages.update(range(a, b + 1))
+                else:
+                    pages.update((a, b))
+            else:
+                pages.add(int(part))
+    return pages
+
+
+def honesty_24_check(rows, assets, comp, render_fields):
+    """Class 24: correct PDF page citations and store a verified snippet for every cited page."""
+    issues = []
+    fx_path = ROOT / "tests" / "fixtures" / "pdf_citation_pages.json"
+    try:
+        fixture = json.loads(fx_path.read_text(encoding="utf-8"))
+        page_texts = fixture.get("pages") if isinstance(fixture, dict) else None
+        if not isinstance(page_texts, dict) or not page_texts:
+            raise ValueError("pages object missing")
+    except Exception as e:  # noqa: BLE001
+        err(f"[honesty 24] PDF citation fixture expected=\"tests/fixtures/pdf_citation_pages.json with page text\" actual=\"{e}\"")
+        return
+
+    def norm(s):
+        return re.sub(r"\s+", " ", str(s or "")).strip()
+
+    def check_record(label, obj, fields):
+        cited_pages = set()
+        for field in fields:
+            for val in field_strings(obj, field):
+                cited_pages.update(pdf_pages_in_text(val))
+        cites = obj.get("pdf_citations")
+        if cited_pages and not cites:
+            issues.append(f"{label} cites PDF pages {sorted(cited_pages)} but has no pdf_citations snippets")
+            return
+        if not cites:
+            return
+        if not isinstance(cites, list):
+            issues.append(f"{label} pdf_citations is not a list")
+            return
+        seen = set()
+        for i, c in enumerate(cites):
+            if not isinstance(c, dict):
+                issues.append(f"{label} pdf_citations[{i}] is not an object")
+                continue
+            url = c.get("url")
+            page = c.get("page")
+            pdf_page = c.get("pdf_page", page)
+            snippet = c.get("snippet")
+            if not isinstance(url, str) or not url.startswith("https://"):
+                issues.append(f"{label} pdf_citations[{i}] url is not https")
+                continue
+            if not isinstance(page, int) or isinstance(page, bool) or page < 1:
+                issues.append(f"{label} pdf_citations[{i}] page is not a positive integer")
+                continue
+            if not isinstance(pdf_page, int) or isinstance(pdf_page, bool) or pdf_page < 1:
+                issues.append(f"{label} pdf_citations[{i}] pdf_page is not a positive integer")
+                continue
+            if not isinstance(snippet, str) or not (8 <= len(norm(snippet)) <= 220):
+                issues.append(f"{label} pdf_citations[{i}] page {page} snippet missing or outside 8..220 characters")
+                continue
+            seen.add(page)
+            key = f"{url}|{pdf_page}"
+            ptxt = page_texts.get(key)
+            if not isinstance(ptxt, str) or not ptxt:
+                issues.append(f"{label} pdf_citations[{i}] page {page}: no fixture page text for {key}")
+                continue
+            if norm(snippet) not in norm(ptxt):
+                issues.append(
+                    f"{label} pdf_citations[{i}] page {page}: snippet not found on named PDF page="
+                    f"{norm(snippet)[:120]!r}"
+                )
+        if cited_pages and seen != cited_pages:
+            issues.append(
+                f"{label} PDF citation pages expected={sorted(cited_pages)} actual={sorted(seen)}"
+            )
+
+    for r in rows:
+        check_record(f"row {r.get('id')}", r, render_fields["data/evidence.json"])
+    for a in assets:
+        check_record(f"asset {a.get('id')}", a, render_fields["data/assets.geo.json"])
+    for c in comp:
+        check_record(f"company {c.get('id')}", c, render_fields["data/companies.json"])
+
+    by_asset = {a.get("id"): a for a in assets}
+    dalton = by_asset.get("severfield-dalton") or {}
+    dnote = str(dalton.get("source_note") or "")
+    for need in ("p.212", "p.217", "p.218"):
+        if need not in dnote:
+            issues.append(f"asset severfield-dalton source_note missing registered office page {need}")
+    if re.search(r"\bp\.208\b", dnote):
+        issues.append("asset severfield-dalton source_note still cites wrong page p.208")
+    dcites = dalton.get("pdf_citations") if isinstance(dalton.get("pdf_citations"), list) else []
+    dpages = {c.get("page") for c in dcites if isinstance(c, dict)}
+    for need in (212, 217, 218):
+        if need not in dpages:
+            issues.append(f"asset severfield-dalton pdf_citations missing page {need}")
+        snips = [norm(c.get("snippet")) for c in dcites if isinstance(c, dict) and c.get("page") == need]
+        if not any("Severs House" in s or "Dalton Airfield" in s for s in snips):
+            issues.append(f"asset severfield-dalton page {need} snippet does not quote the registered office address")
+    atlas = by_asset.get("ibstock-atlas") or {}
+    anote = str(atlas.get("source_note") or "")
+    if "p.23" not in anote:
+        issues.append("asset ibstock-atlas source_note missing corrected page p.23")
+    if re.search(r"\bp\.24\b", anote):
+        issues.append("asset ibstock-atlas source_note still cites wrong page p.24")
+    acites = atlas.get("pdf_citations") if isinstance(atlas.get("pdf_citations"), list) else []
+    p23snips = [norm(c.get("snippet")) for c in acites if isinstance(c, dict) and c.get("page") == 23]
+    if not p23snips:
+        issues.append("asset ibstock-atlas pdf_citations missing page 23")
+    else:
+        if not any("Atlas" in s for s in p23snips):
+            issues.append("asset ibstock-atlas page 23 snippet does not name Atlas")
+        if not any("£64" in s or "64 million" in s for s in p23snips):
+            issues.append("asset ibstock-atlas page 23 snippet does not quote the £64m investment")
+
+    if issues:
+        err(
+            "[honesty 24] PDF citations expected=\"corrected pages with one verified quoted snippet per cited PDF page\" "
+            "actual=\"" + "; ".join(issues[:12]) + (" ..." if len(issues) > 12 else "") + "\""
+        )
+    else:
+        n_cites = sum(len(x.get("pdf_citations") or []) for x in list(rows) + list(assets) + list(comp))
+        ok(f"PDF citations and snippets checked ({n_cites} citations; corrected severfield-dalton p.212/p.217/p.218 and ibstock-atlas p.23)")
+
+
 def main():
     site = load("site.json")
     comp = load("companies.json")["companies"]
@@ -695,6 +840,7 @@ def main():
     honesty_21_check(rows)
     honesty_22_check(rows)
     honesty_23_check(rows)
+    honesty_24_check(rows, assets, comp, render_fields)
 
     print(f"validate_data.py: {len(passed)} checks passed, {len(warnings)} warnings, {len(errors)} errors")
     for w in warnings:

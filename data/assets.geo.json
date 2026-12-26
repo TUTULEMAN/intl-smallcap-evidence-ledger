@@ -170,7 +170,29 @@
       "asset_type": "Manganese ore mine",
       "source": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
       "source_note": "Annual Report 2025-26, p.14 (Balaghat district mine) and p.81 (address list); pp.37-38: 660 m revised-depth high-speed vertical shaft project, with planned production expansion from 3,00,000 MT to 8,00,000 MT (stated; PDF text has a typo '3,00,000 lakh MT'). Postal address published; no verified mine coordinate.",
-      "geocode_query": null
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+          "page": 14,
+          "snippet": "Madhya Pradesh (Balaghat District) Balaghat"
+        },
+        {
+          "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+          "page": 81,
+          "snippet": "Balaghat Mine, P.O. Bharveli, Dist-Balaghat, M.P., Pin-481102"
+        },
+        {
+          "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+          "page": 37,
+          "snippet": "high speed vertical shaft of 750 Mtrs. Depth (revised depth 660 Mtrs.) at Balaghat Mine"
+        },
+        {
+          "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+          "page": 38,
+          "snippet": "from 3,00,000 lakh MT to 8,00,000 MT"
+        }
+      ]
     },
     {
       "id": "moil-dongri-buzurg",
@@ -180,7 +202,24 @@
       "asset_type": "Manganese ore mine",
       "source": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
       "source_note": "Annual Report 2025-26, pp.14 and 81 (address list; also lists a 1,500 TPY EMD plant at Dongri Buzurg); p.37: planned 505 m production shaft and two ventilation shafts, tendering in progress. Postal address published; no verified mine coordinate.",
-      "geocode_query": null
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+          "page": 14,
+          "snippet": "Maharashtra (Bhandara District) Chikla Dongri-Buzurg"
+        },
+        {
+          "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+          "page": 81,
+          "snippet": "Dongri Buzurg Mine, P.O.- Dongri Buzurg, Tah.-Tumsar, Dist- Bhandara, Maharashtra, Pin-441907"
+        },
+        {
+          "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+          "page": 37,
+          "snippet": "sinking a 505 mtr deep Production Shaft and two ventilation shafts"
+        }
+      ]
     },
     {
       "id": "severfield-dalton",
@@ -189,8 +228,30 @@
       "location": "Dalton Airfield Industrial Estate, Dalton, Thirsk, North Yorkshire YO7 3JN, United Kingdom",
       "asset_type": "Structural steel fabrication site",
       "source": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
-      "source_note": "Annual Report 2026, PDF p.20 (printed p.18): Commercial and Industrial manufacturing site at Dalton; PDF p.208 (printed p.206): registered office at Severs House, Dalton Airfield Industrial Estate. Postal address published; no verified site coordinate.",
-      "geocode_query": null
+      "source_note": "Annual Report 2026, PDF p.20 (printed p.18): Commercial and Industrial manufacturing site at Dalton; PDF p.212 (printed p.210), PDF p.217 (printed p.215) and PDF p.218: registered office at Severs House, Dalton Airfield Industrial Estate. Postal address published; no verified site coordinate.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 20,
+          "snippet": "manufacturing sites in four locations: Dalton, Lostock, Enniskillen"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 212,
+          "snippet": "Unless otherwise stated, the registered office address for each of the above is Severs House, Dalton Airfield Industrial Estate, Dalton, Thirsk, North Yorkshire YO7 3JN"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 217,
+          "snippet": "Registered office and headquarters Severfield plc Severs House Dalton Airfield Industrial Estate Dalton, Thirsk North Yorkshire YO7 3JN"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 218,
+          "snippet": "Severs House, Dalton Airfield Industrial Estate Dalton, Thirsk, North Yorkshire, YO7 3JN"
+        }
+      ]
     },
     {
       "id": "severfield-lostock",
@@ -200,7 +261,14 @@
       "asset_type": "Structural steel fabrication site",
       "source": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
       "source_note": "Annual Report 2026, PDF p.20 (printed p.18): Commercial and Industrial manufacturing location at Lostock. No verified address or coordinate.",
-      "geocode_query": null
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 20,
+          "snippet": "manufacturing sites in four locations: Dalton, Lostock, Enniskillen"
+        }
+      ]
     },
     {
       "id": "severfield-bellary",
@@ -210,7 +278,19 @@
       "asset_type": "Structural steel fabrication facility (JV)",
       "source": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
       "source_note": "Annual Report 2026, PDF pp.21 and 29 (printed pp.19 and 27): JSW Severfield Structures Limited (50:50 joint venture) fabrication facility at Bellary, Karnataka; approximately 114,000 tonnes annual in-house capacity. No verified coordinate.",
-      "geocode_query": null
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 21,
+          "snippet": "situated in the district of Bellary, Karnataka, India"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 29,
+          "snippet": "fabrication facility at Bellary, Karnataka"
+        }
+      ]
     },
     {
       "id": "ibstock-atlas",
@@ -219,8 +299,25 @@
       "location": "Aldridge, West Midlands, United Kingdom",
       "asset_type": "Clay brick factory",
       "source": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
-      "source_note": "Annual Report 2025, PDF p.74: Board site visit to Atlas Factory, Aldridge, West Midlands; PDF p.24 describes the Atlas Pathfinder factory and £64m investment. Town and region published; no verified site coordinate.",
-      "geocode_query": null
+      "source_note": "Annual Report 2025, PDF p.74: Board site visit to Atlas Factory, Aldridge, West Midlands; PDF p.23 describes the Atlas Pathfinder factory and £64m investment. Town and region published; no verified site coordinate.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 74,
+          "snippet": "Atlas Factory, Aldridge, West Midlands"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 23,
+          "snippet": "This £64 million investment is the cornerstone"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 23,
+          "snippet": "Atlas Pathfinder factory"
+        }
+      ]
     },
     {
       "id": "ibstock-nostell",
@@ -230,7 +327,19 @@
       "asset_type": "Clay brick factory",
       "source": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
       "source_note": "Annual Report 2025, PDF p.74: Board site visit to Nostell Factory, West Yorkshire; PDF p.24 describes the Nostell Horizon factory and £45m investment. Town and county published; no verified site coordinate.",
-      "geocode_query": null
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 74,
+          "snippet": "Atlas Factory, Aldridge, West Midlands"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 24,
+          "snippet": "Our new Nostell Horizon factory"
+        }
+      ]
     },
     {
       "id": "ibstock-eclipse-cebastone",
@@ -240,7 +349,19 @@
       "asset_type": "Clay brick factories",
       "source": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
       "source_note": "Annual Report 2025, PDF p.74: Board site visit to the Eclipse and Cebastone Factories, Ibstock, Leicestershire; PDF p.131 gives registered office at Leicester Road, Ibstock, Leicestershire LE67 6HS. Postal address published for the registered office; no verified factory coordinate.",
-      "geocode_query": null
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 74,
+          "snippet": "Eclipse and Cebastone Factories, Ibstock, Leicestershire"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 131,
+          "snippet": "The registered office is Leicester Road, Ibstock, Leicestershire LE67 6HS"
+        }
+      ]
     },
     {
       "id": "forterra-desford",
@@ -250,7 +371,19 @@
       "asset_type": "Clay brick factory",
       "source": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
       "source_note": "Annual Report 2025, PDF p.16: eight brick factories in seven locations with about 600 million bricks annual installed capacity; PDF p.7 describes the flagship brick factory at Desford. Town published; no verified site coordinate.",
-      "geocode_query": null
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 16,
+          "snippet": "We operate eight brick factories in seven locations across the country with a total installed production capacity of approximately 600 million bricks per annum"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 7,
+          "snippet": "In a major milestone for our flagship brick factory at Desford"
+        }
+      ]
     },
     {
       "id": "forterra-wilnecote",
@@ -260,7 +393,19 @@
       "asset_type": "Clay brick factory",
       "source": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
       "source_note": "Annual Report 2025, PDF p.7: reconstruction of the Wilnecote brick factory with a new specification-focused product range; PDF p.16 lists eight brick factories in seven locations. Town published; no verified site coordinate.",
-      "geocode_query": null
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 7,
+          "snippet": "Reconstruction of our Wilnecote brick is virtually complete"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 16,
+          "snippet": "We operate eight brick factories in seven locations across the country with a total installed production capacity of approximately 600 million bricks per annum"
+        }
+      ]
     },
     {
       "id": "forterra-accrington",
@@ -270,7 +415,19 @@
       "asset_type": "Clay brick factory and brick slip line",
       "source": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
       "source_note": "Annual Report 2025, PDF p.5: new brick slip line alongside the traditional brick factory in Accrington; PDF p.16 lists eight brick factories in seven locations. Town published; no verified site coordinate.",
-      "geocode_query": null
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 5,
+          "snippet": "new brick slip line alongside our traditional brick factory in Accrington"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 16,
+          "snippet": "We operate eight brick factories in seven locations across the country with a total installed production capacity of approximately 600 million bricks per annum"
+        }
+      ]
     }
   ]
 }

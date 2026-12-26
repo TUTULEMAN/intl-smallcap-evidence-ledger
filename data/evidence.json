@@ -810,7 +810,34 @@
       "confidence_note": "Annual Report 2025-26 PDF fetched from the MOIL website and checked; figures on PDF pp.35-38 and 81 (printed pp.33-36 and 79).",
       "thesis_effect": "watch",
       "source_url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
-      "source_type": "Company annual report"
+      "source_type": "Company annual report",
+      "pdf_citations": [
+        {
+          "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+          "page": 35,
+          "snippet": "Financial results of FY 2025-26 and of the previous year are highlighted below"
+        },
+        {
+          "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+          "page": 36,
+          "snippet": "we achieved a turnover of H1,472.84 crore"
+        },
+        {
+          "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+          "page": 37,
+          "snippet": "MOIL is the largest manganese ore producer in India"
+        },
+        {
+          "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+          "page": 38,
+          "snippet": "from 3,00,000 lakh MT to 8,00,000 MT"
+        },
+        {
+          "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+          "page": 81,
+          "snippet": "Balaghat Mine, P.O. Bharveli, Dist-Balaghat, M.P., Pin-481102"
+        }
+      ]
     },
     {
       "id": "E34",
@@ -834,7 +861,19 @@
       "confidence_note": "Form MGT-7 annual return PDF fetched from the MOIL website; shareholding table on PDF pp.6-7.",
       "thesis_effect": "watch",
       "source_url": "https://backend.moil.nic.in/getFiles/public/document/69c3c544f0-annual-return-2025-26.pdf",
-      "source_type": "Company annual return (MGT-7)"
+      "source_type": "Company annual return (MGT-7)",
+      "pdf_citations": [
+        {
+          "url": "https://backend.moil.nic.in/getFiles/public/document/69c3c544f0-annual-return-2025-26.pdf",
+          "page": 6,
+          "snippet": "Total 131624088 64.69"
+        },
+        {
+          "url": "https://backend.moil.nic.in/getFiles/public/document/69c3c544f0-annual-return-2025-26.pdf",
+          "page": 7,
+          "snippet": "Total 71861123 35.31"
+        }
+      ]
     },
     {
       "id": "E35",
@@ -882,7 +921,44 @@
       "confidence_note": "Annual Report 2026 PDF fetched from severfield.com and checked; financial highlights PDF pp.4-5, financial review pp.50-51, five-year summary p.207, registered number p.208 (printed pp.2-3, 48-49, 205, 206). Report cover states Stock Code SFR and p.114 refers to UK Listing Authority rules for companies listed on the London Stock Exchange; the coverage doc lists no ticker trap for Severfield.",
       "thesis_effect": "watch",
       "source_url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
-      "source_type": "Company annual report"
+      "source_type": "Company annual report",
+      "pdf_citations": [
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 4,
+          "snippet": "Our year in review Revenue (£m)"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 5,
+          "snippet": "Revenue of £454.3m (2025: £450.9m)"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 50,
+          "snippet": "Revenue 454.3 450.9 +1%"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 51,
+          "snippet": "Underlying basic earnings per share decreased by 1.6p to 2.7p"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 114,
+          "snippet": "UK Listing Rules (Listing Authority Rules for companies listed on the London Stock Exchange)"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 207,
+          "snippet": "Dividends per share nil 1.4p 3.70p 3.40p 3.10p"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 208,
+          "snippet": "Registered in England No.1721262"
+        }
+      ]
     },
     {
       "id": "E37",
@@ -906,7 +982,24 @@
       "confidence_note": "Annual Report 2026 PDF pp.121-122 (printed pp.119-120) substantial holdings and share capital; p.207 dividends per share nil. Only notified holdings above 3% are disclosed; a complete free float is not checked.",
       "thesis_effect": "watch",
       "source_url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
-      "source_type": "Company annual report"
+      "source_type": "Company annual report",
+      "pdf_citations": [
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 121,
+          "snippet": "At 28 March 2026, there were 296,181,987 ordinary shares in issue and fully paid"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 122,
+          "snippet": "Howells does not exercise any voting rights in respect of the shares held by"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 207,
+          "snippet": "Dividends per share nil 1.4p 3.70p 3.40p 3.10p"
+        }
+      ]
     },
     {
       "id": "E38",
@@ -930,7 +1023,29 @@
       "confidence_note": "Interim results PDF fetched from severfield.com and checked; highlights PDF p.2, JSSL and outlook pp.7-8; shares in issue from Annual Report 2026 p.121. The coverage doc lists no ticker trap for Severfield.",
       "thesis_effect": "confirms",
       "source_url": "https://cultured-aardwolf.files.svdcdn.com/production/FY27-Interim-Statement.pdf?dm=1795525553",
-      "source_type": "Company interim results"
+      "source_type": "Company interim results",
+      "pdf_citations": [
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/FY27-Interim-Statement.pdf?dm=1795525553",
+          "page": 2,
+          "snippet": "Strong growth in revenue and profit in H1 FY27"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/FY27-Interim-Statement.pdf?dm=1795525553",
+          "page": 7,
+          "snippet": "positioning JSSL for further growth through phased, demand-led capacity expansion"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/FY27-Interim-Statement.pdf?dm=1795525553",
+          "page": 8,
+          "snippet": "Reflecting the strong H1 performance and progress in delivering the refreshed strategy"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 121,
+          "snippet": "At 28 March 2026, there were 296,181,987 ordinary shares in issue and fully paid"
+        }
+      ]
     },
     {
       "id": "E39",
@@ -954,7 +1069,44 @@
       "confidence_note": "Annual Report 2025 PDF fetched from ibstockplc.com and checked. Contradictory lines: PDF p.126 (printed p.124) audited consolidated income statement reports PBT £896k, exceptional cost £19,478k and basic EPS 0.8p; PDF p.31 narrative reports PBT £0.9m and exceptional charge £19.5m; PDF p.3 highlights report PBT £1m and basic EPS 0.8p; PDF p.32 prints total revenue 371.1 beside segments 260.0 + 112.1 = 372.1 and narrative revenue £372.1m; PDF p.33 narrative reports PBT £6.9m, exceptional charge £13.5m and basic EPS 1.9p. The row uses the p.126 audited consolidated income statement set because the audited primary financial statement is authoritative and reconciles with the p.32 segment sum; the other lines are recorded as contradictions. Shares in issue PDF p.160 (printed p.158). Premium listing on the London Stock Exchange PDF p.131; the coverage doc lists no ticker trap for Ibstock.",
       "thesis_effect": "watch",
       "source_url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
-      "source_type": "Company annual report"
+      "source_type": "Company annual report",
+      "pdf_citations": [
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 126,
+          "snippet": "Profit before taxation 896 20,680"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 31,
+          "snippet": "Group statutory profit before taxation of £0.9 million (2024: £20.7 million)"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 3,
+          "snippet": "Statutory reported profit before tax £1m"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 32,
+          "snippet": "Total revenue 260.0 112.1 – 371.1"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 33,
+          "snippet": "Group statutory profit before taxation of £6.9 million (2024: £20.7 million)"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 160,
+          "snippet": "Ordinary Shares of £0.01 each 409,631,594"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 131,
+          "snippet": "premium listing on the London Stock Exchange"
+        }
+      ]
     },
     {
       "id": "E40",
@@ -1061,6 +1213,28 @@
           "shares": 12646219,
           "stated_pct": 3.2
         }
+      ],
+      "pdf_citations": [
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 114,
+          "snippet": "Name of shareholder Shares disclosed % Lansdowne Partners 39,282,856 9.95"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 113,
+          "snippet": "14,961,918 shares purchased are held in treasury, exclusive of voting and dividend rights"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 160,
+          "snippet": "Ordinary Shares of £0.01 each 409,631,594"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 175,
+          "snippet": "Closing share price 204p 154p 152p 174p 140p Closing market capitalisation (£m) 834.8 630.8 594.0 712.7 544.8"
+        }
       ]
     },
     {
@@ -1085,7 +1259,29 @@
       "confidence_note": "Interim results PDF fetched from ibstockplc.com and checked; statutory results PDF p.1, impairment and net debt PDF p.2, financial review PDF p.6. Shares in issue from Annual Report 2025 p.160. The coverage doc lists no ticker trap for Ibstock.",
       "thesis_effect": "watch",
       "source_url": "https://assets.ctfassets.net/eta2vegx3yuv/2rWEEA1Jczf9OVifP1MPsn/b7fcc19a76324c3ee5d6125fa8b3cf2b/Ibstock-HY26-Results.pdf",
-      "source_type": "Company interim results"
+      "source_type": "Company interim results",
+      "pdf_citations": [
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/2rWEEA1Jczf9OVifP1MPsn/b7fcc19a76324c3ee5d6125fa8b3cf2b/Ibstock-HY26-Results.pdf",
+          "page": 1,
+          "snippet": "Interim results for the six months ended 30 June 2026"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/2rWEEA1Jczf9OVifP1MPsn/b7fcc19a76324c3ee5d6125fa8b3cf2b/Ibstock-HY26-Results.pdf",
+          "page": 2,
+          "snippet": "Statutory loss before tax was £27m"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/2rWEEA1Jczf9OVifP1MPsn/b7fcc19a76324c3ee5d6125fa8b3cf2b/Ibstock-HY26-Results.pdf",
+          "page": 6,
+          "snippet": "Revenues for H1 were £119.9 million versus £133.5 million"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 160,
+          "snippet": "Ordinary Shares of £0.01 each 409,631,594"
+        }
+      ]
     },
     {
       "id": "E42",
@@ -1109,7 +1305,59 @@
       "confidence_note": "Annual Report 2025 PDF fetched from forterraplc.com and checked; strategic report PDF p.13, financial review PDF pp.30-32, five-year summary PDF p.3, directors' report PDF p.125, share price PDF p.116, shares in issue PDF p.178. Listed on the London Stock Exchange PDF p.176 and main-market admission referenced PDF p.141; the coverage doc lists no ticker trap for Forterra.",
       "thesis_effect": "confirms",
       "source_url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
-      "source_type": "Company annual report"
+      "source_type": "Company annual report",
+      "pdf_citations": [
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 13,
+          "snippet": "OUR STRATEGY Our strategy remains focused on delivering long-term earnings growth"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 30,
+          "snippet": "Revenue1 307.7 307.7 276.7 276.7"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 31,
+          "snippet": "The decrease in the ETR is largely driven by the increase in adjusted profit before tax"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 32,
+          "snippet": "Strategic capital expenditure has been focused"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 3,
+          "snippet": "2025 Highlights STRONG RESULTS UNDER CHALLENGING MARKET CONDITIONS"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 125,
+          "snippet": "As at 31 December 2025 there were 212,803,389 Ordinary Shares of 1p nominal value in issue"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 116,
+          "snippet": "This is based on a closing share price of £1.854"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 178,
+          "snippet": "Ordinary Shares of £0.01 212,803,389 2.1 212,803,389 2.1"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 176,
+          "snippet": "Forterra plc is a public limited company which is listed on the London Stock Exchange"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 141,
+          "snippet": "before admission to the main market of the London Stock Exchange"
+        }
+      ]
     },
     {
       "id": "E43",
@@ -1206,6 +1454,23 @@
           "stated_pct_2026_03_10": 3.02,
           "recomputed_pct_2026_03_10": 3.02
         }
+      ],
+      "pdf_citations": [
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 126,
+          "snippet": "Cobas Asset Management Indirect 10,731,743 5.04 14,454,764 7.14"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 125,
+          "snippet": "As at 31 December 2025 there were 212,803,389 Ordinary Shares of 1p nominal value in issue"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 12,
+          "snippet": "The Board intends to spend £20m repurchasing and subsequently cancelling shares over the remainder of 2026"
+        }
       ]
     },
     {
@@ -1230,7 +1495,39 @@
       "confidence_note": "Interim results PDF fetched from forterraplc.com and checked; highlights PDF p.1, trading review PDF p.2, share buyback PDF p.11, borrowings PDF p.12; shares in issue and closing price from Annual Report 2025 pp.178 and 116. The coverage doc lists no ticker trap for Forterra.",
       "thesis_effect": "confirms",
       "source_url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/07/28061453/Forterra-Statement-Interim-Results-2026-Final.pdf",
-      "source_type": "Company interim results"
+      "source_type": "Company interim results",
+      "pdf_citations": [
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/07/28061453/Forterra-Statement-Interim-Results-2026-Final.pdf",
+          "page": 1,
+          "snippet": "A resilient performance in challenging market conditions; no change to FY expectations"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/07/28061453/Forterra-Statement-Interim-Results-2026-Final.pdf",
+          "page": 2,
+          "snippet": "Like-for-like revenue reduced 9.3% to £168.8m"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/07/28061453/Forterra-Statement-Interim-Results-2026-Final.pdf",
+          "page": 11,
+          "snippet": "We have made good progress with the share buyback programme that was announced in March"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/07/28061453/Forterra-Statement-Interim-Results-2026-Final.pdf",
+          "page": 12,
+          "snippet": "Closing net debt before leases was £74.5m"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 178,
+          "snippet": "Ordinary Shares of £0.01 212,803,389 2.1 212,803,389 2.1"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 116,
+          "snippet": "This is based on a closing share price of £1.854"
+        }
+      ]
     }
   ]
 }
