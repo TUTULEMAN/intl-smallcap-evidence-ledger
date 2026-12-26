@@ -437,6 +437,22 @@ def q(s, limit=180):
     return s if len(s) <= limit else s[: limit - 3] + "..."
 
 
+def derived_note_problems(note):
+    """Return problems when a derived note lacks numeric inputs or a source reference."""
+    text = str(note or "")
+    numbers = [t for t in expected_string_tokens("note", text) if re.search(r"\d", t)]
+    problems = []
+    if len(numbers) < 2:
+        problems.append("numeric inputs")
+    if not re.search(
+        r"\b(?:report|reports|filing|statement|accounts|governance|prospectus|annual|quarter|quarterly|interim|Q[1-4]\s+\d{4}|p\.?\s*\d+|page\s+\d+|https?://)\b",
+        text,
+        re.I,
+    ):
+        problems.append("source reference")
+    return problems
+
+
 def contract_derived_issues(cards, docs):
     """Return failure lines when Thesis contracts hide derived labels or note inputs."""
     issues = []
@@ -477,6 +493,14 @@ def contract_derived_issues(cards, docs):
                     f'expected="derived label inside the value row" actual="{q(row)}" '
                     "- a computed value must show the derived label"
                 )
+            if derived:
+                problems = derived_note_problems(note)
+                if problems:
+                    issues.append(
+                        f'view="Thesis contracts" company="{q(name)}" field="{field}.note" '
+                        f'expected="derived note carries numeric inputs and a source reference" '
+                        f'actual="{q(note)}" - missing {" and ".join(problems)}; a label alone is not enough'
+                    )
     return issues
 
 
@@ -890,7 +914,7 @@ def validate(prov, runner_data, require_expected_bindings=True):
                 fail("filtered ledger", f'state="{q(label)}" count="{q(shown)}" id="{q(pid)}" expected="record field={expected_field} value={shown}" actual="field={q(rec.get("field"))} value={q(rec.get("value"))}"')
     counts["filtered_states"] = checked_states
     for issue in contract_derived_issues(runner_data.get("contractCards"), docs):
-        fail("derived label", issue)
+        fail("derived note" if "derived note carries" in issue else "derived label", issue)
     return failures, counts
 
 
@@ -1056,7 +1080,7 @@ def validate_static(prov, docs, fixture):
             fail("filtered ledger", f'snapshot state="{q(label)}" id="{expected_pid}" expected="record field={expected_field} value={expected_val}" actual="field={q(rec.get("field"))} value={q(rec.get("value"))}"')
     counts["filtered_states"] = checked
     for issue in contract_derived_issues(fixture.get("contractCards"), docs):
-        fail("derived label", issue)
+        fail("derived note" if "derived note carries" in issue else "derived label", issue)
     return failures, counts
 
 
@@ -1066,7 +1090,7 @@ def print_failures(failures, counts):
         "missing stamp", "wrong hash", "missing field", "container field", "not scalar",
         "string binding", "value mismatch", "derived spec", "derived formula",
         "derived mismatch", "bad derived", "derived label", "wrong id", "missing provenance record",
-        "stamp mismatch", "filtered ledger", "static fixture",
+        "stamp mismatch", "filtered ledger", "derived note", "static fixture",
     ]
     for cls in order:
         for fcls, line in failures:
@@ -1124,7 +1148,7 @@ def main():
         if failures:
             order = [
                 "precision declaration", "missing figures", "empty figures", "derived spec", "derived formula",
-                "derived mismatch", "bad derived", "derived label", "string binding", "filtered ledger", "static fixture",
+                "derived mismatch", "bad derived", "derived label", "derived note", "string binding", "filtered ledger", "static fixture",
             ]
             for cls in order:
                 for fcls, line in failures:

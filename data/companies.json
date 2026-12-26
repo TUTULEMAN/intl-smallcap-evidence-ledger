@@ -113,7 +113,7 @@
       "sector": "Petrochemicals, synthetic fibres",
       "lifecycle": "Mature",
       "market_cap": {"value": "831.53", "unit": "KRW bn", "as_of": "2026-12-22", "source": "https://stockanalysis.com/quote/krx/003240/market-cap/", "note": "third-party quote page (S&P Global Market Intelligence data)"},
-      "free_float": {"value": "about 21.07% (derived)", "as_of": "2026-03-31", "source": "http://taekwang.co.kr/ir/2026%EB%85%84_1%EB%B6%84%EA%B8%B0_%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf", "note": "derived: 1,113,400 issued minus 271,769 treasury minus 607,102 related-party shares = 234,529 shares"},
+      "free_float": {"value": "about 21.07% (derived)", "as_of": "2026-03-31", "source": "http://taekwang.co.kr/ir/2026%EB%85%84_1%EB%B6%84%EA%B8%B0_%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf", "note": "derived: 1,113,400 issued minus 271,769 treasury minus 607,102 related-party shares = 234,529 shares (per Q1 2026 report)"},
       "thesis": "Deep-asset petrochemical and fibre producer with a cash-rich balance sheet; value is protected only if treasury shares are cancelled rather than used for control or related-party transactions.",
       "kill_criteria": [
         "Treasury shares sold or exchanged to a friendly party below fair value.",

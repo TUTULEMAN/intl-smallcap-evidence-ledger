@@ -182,7 +182,7 @@ def main():
             "missing figures", "empty figures", "precision declaration",
             "missing stamp", "wrong hash", "missing field", "container field", "not scalar",
             "string binding", "value mismatch", "derived spec", "derived formula",
-            "derived mismatch", "bad derived", "wrong id", "missing provenance record",
+            "derived mismatch", "bad derived", "derived note", "wrong id", "missing provenance record",
             "stamp mismatch", "filtered ledger",
         ]
         rows = [(c, line) for c in order for fcls, line in failures if fcls == c]
