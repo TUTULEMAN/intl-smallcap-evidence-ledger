@@ -364,7 +364,8 @@ def doc_issues(item, data):
         if len(text) < 400:
             return issues
         variants = date_variants(item["date"])
-        if not any(v in text for v in variants):
+        raw_text = data.decode("utf-8", "replace").lower()
+        if not any(v in text or v in raw_text for v in variants):
             issues.append(f"stated date {stated.isoformat()} not found on HTML page")
         toks = title_tokens(item.get("title"))
         if len(toks) >= 2 and not any(t in text for t in toks):
