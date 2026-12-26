@@ -1408,6 +1408,92 @@
           "snippet": "Variación de porcentaje de participación por la adquisición de 4,997,719 acciones."
         }
       ]
+    },
+    {
+      "id": "ppc",
+      "name": "PPC Ltd",
+      "local_name": "PPC Ltd",
+      "ticker": "PPC",
+      "exchange": "Johannesburg Stock Exchange (JSE)",
+      "country": "South Africa",
+      "region": "South Africa",
+      "sector": "Cement, lime, aggregates and readymix",
+      "lifecycle": "Mature / cyclical",
+      "market_cap": {
+        "value": "12,771.95",
+        "unit": "ZAR m",
+        "as_of": "2026-12-24",
+        "source": "https://www.sharenet.co.za/jse/PPC",
+        "note": "Sharenet JSE quote page for PPC (15-minute delayed, market closing 24 Dec 2026 19:15): last price R8.22 (+0.05, +0.61%), previous close R8.17; the share-history table shows 24/12/26 closing price R8.22. Market cap ZAR 12,771.95m = 1,553,764,624 shares x R8.22 = R12,771,945,209.28 (12,771.95m); the price date is 2 days before 2026-12-26. Shares from the audited annual financial statements 2026 shareholder analysis at 31 March 2026 (issued share capital 1,553,764,624).",
+        "value_check": {
+          "price_local": 8.22,
+          "price_as_of": "2026-12-24",
+          "share_count": 1553764624,
+          "rounding_m": 0.01
+        }
+      },
+      "share_count": {
+        "value": 1553764624,
+        "unit": "shares",
+        "as_of": "2026-03-31",
+        "source": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+        "note": "PPC audited annual financial statements 2026 PDF p.115 shareholder analysis at 31 March 2026: issued share capital 1,553,764,624; public shareholders 1,221,416,032 (78.61%) and non-public shareholders 332,348,592 (21.39%). Market cap uses issued shares; the weighted average share count used for EPS is a separate measure."
+      },
+      "controlling_holder": {
+        "name": "No single controlling holder; directors and prescribed officers 15.85%; largest beneficial holder GEPF 11.47%",
+        "stake_pct": "None (no single controlling holder; non-public block 21.39%)",
+        "as_of": "2026-03-31",
+        "source": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+        "note": "PPC audited annual financial statements 2026 PDF p.115 shareholder analysis at 31 March 2026: non-public shareholders 332,348,592 (21.39%) comprising directors and prescribed officers 246,300,866 (15.85%), own holdings 64,638,471 (4.16%), treasury shares 19,644,837 (1.26%) and empowerment holdings 1,764,418 (0.11%); public shareholders 1,221,416,032 (78.61%). PDF p.116: Government Employees Pension Fund 178,267,510 (11.47%) is the largest beneficial holder; Value Capital Partners 246,300,866 (15.85%) is the aggregated institutional group matching the directors' line. No single holder is above 50%."
+      },
+      "free_float": {
+        "value": "78.61%",
+        "as_of": "2026-03-31",
+        "source": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+        "note": "PPC audited annual financial statements 2026 PDF p.115 shareholder analysis at 31 March 2026: issued share capital 1,553,764,624; public shareholders 1,221,416,032 = 78.61%; non-public shareholders 332,348,592 = 21.39% (directors and prescribed officers 246,300,866 = 15.85%, own holdings 64,638,471 = 4.16%, treasury shares 19,644,837 = 1.26%, empowerment holdings 1,764,418 = 0.11%). Check: 1,221,416,032 + 332,348,592 = 1,553,764,624; 78.61% + 21.39% = 100.00% within 0.01pp."
+      },
+      "ownership_check": {
+        "free_float_shares": 1221416032,
+        "non_public_shares": 332348592,
+        "total_shares": 1553764624,
+        "non_public_pct": 21.39,
+        "no_controlling_holder": true,
+        "rounding_pp": 0.01
+      },
+      "listing_check": {
+        "status": "Listed and trading on JSE; no suspension, delisting notice or active takeover or scheme offer found",
+        "as_of": "2026-12-26",
+        "source": "https://www.sharenet.co.za/jse/PPC",
+        "note": "Sharenet JSE quote page shows PPC trading at R8.22 at market closing 24 Dec 2026. PPC SENS announcements and Sharenet SENS feed checked 2026-12-26; the latest SENS is the 16 November 2026 H1 FY2027 short-form results. 'Takeover' mentions are routine Takeover Regulation Panel filings; 'scheme' references are the old B-BBEE equity scheme; no active takeover, scheme of arrangement, suspension or delisting notice found."
+      },
+      "thesis": "PPC is a South African cement, lime, aggregates and readymix supplier with plants at Slurry, Dwaalboom, De Hoek and Riebeeck; no single controlling holder exists, the free float is 78.61%, and FY2026 profit rose on revenue of R10,255m.",
+      "kill_criteria": [
+        "South African or Zimbabwean construction demand weakens enough to cut cement volumes and prices.",
+        "Energy, clinker or logistics costs rise faster than cement prices, compressing EBITDA margins.",
+        "The RK3 integrated plant at Riebeeck costs more or starts slower than planned, absorbing cash and raising leverage.",
+        "Governance or capital allocation risk rises because no single controlling shareholder exists, including value-destructive M&A or a hostile stake build."
+      ],
+      "assets": [
+        "ppc-slurry-plant",
+        "ppc-dwaalboom-plant",
+        "ppc-de-hoek-plant",
+        "ppc-riebeeck-plant"
+      ],
+      "not_verified": "The filings give no coordinates for the four plants; all are recorded without coordinates and not geocoded. PPC's current December 2026 free float and any post-March 2026 share-count change are not verified; the 78.61% free float is at 31 March 2026. Group-level ownership of the individual plants and any plant-level joint-venture or lease interests are not verified from the filing pages read. The exact timing and cost of the RK3 project are not verified beyond the 2026 reports.",
+      "pdf_citations": [
+        {
+          "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+          "page": 115,
+          "pdf_page": 115,
+          "snippet": "Public shareholders 45 930 99,95 1 221 416 032 78,61"
+        },
+        {
+          "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+          "page": 115,
+          "pdf_page": 115,
+          "snippet": "Non-public shareholders 21 0,05 332 348 592 21,39"
+        }
+      ]
     }
   ]
 }

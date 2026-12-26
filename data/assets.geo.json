@@ -927,6 +927,102 @@
           "snippet": "La planta de Rioja cuenta con 4 hornos verticales con una capacidad total de producción anual de clinker de 289,080 toneladas métricas"
         }
       ]
+    },
+    {
+      "id": "ppc-slurry-plant",
+      "company_id": "ppc",
+      "name": "PPC Slurry cement plant",
+      "location": "Slurry, North West Province, South Africa",
+      "asset_type": "Cement plant (SK9)",
+      "source": "https://www.ppc.africa/media/w2upf3wx/ppc-and-yellow-door-energy-sign-245-mw-solar-power-purchase-agreement-25-march-2025.pdf",
+      "source_note": "PPC/Yellow Door Energy release PDF p.1 places PPC Slurry in the North West Province; PPC audited annual financial statements 2026 PDF p.86 refers to the new SK9 plant at Slurry. No coordinates are given; asset recorded with no coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.ppc.africa/media/w2upf3wx/ppc-and-yellow-door-energy-sign-245-mw-solar-power-purchase-agreement-25-march-2025.pdf",
+          "page": 1,
+          "pdf_page": 1,
+          "snippet": "PPC Slurry in the North West Province"
+        },
+        {
+          "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+          "page": 86,
+          "pdf_page": 86,
+          "snippet": "In 2014, the new SK9 plant at Slurry was approved as eligible for the section 12I tax allowances."
+        }
+      ]
+    },
+    {
+      "id": "ppc-dwaalboom-plant",
+      "company_id": "ppc",
+      "name": "PPC Dwaalboom cement plant",
+      "location": "Dwaalboom, Limpopo, South Africa",
+      "asset_type": "Cement plant",
+      "source": "https://www.ppc.africa/media/w2upf3wx/ppc-and-yellow-door-energy-sign-245-mw-solar-power-purchase-agreement-25-march-2025.pdf",
+      "source_note": "PPC/Yellow Door Energy release PDF p.1 places PPC Dwaalboom in Limpopo; PPC audited annual financial statements 2026 PDF p.59 names the Dwaalboom plant. No coordinates are given; asset recorded with no coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.ppc.africa/media/w2upf3wx/ppc-and-yellow-door-energy-sign-245-mw-solar-power-purchase-agreement-25-march-2025.pdf",
+          "page": 1,
+          "pdf_page": 1,
+          "snippet": "PPC Dwaalboom in Limpopo"
+        },
+        {
+          "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+          "page": 59,
+          "pdf_page": 59,
+          "snippet": "pre-crushing system at the Dwaalboom plant"
+        }
+      ]
+    },
+    {
+      "id": "ppc-de-hoek-plant",
+      "company_id": "ppc",
+      "name": "PPC De Hoek cement plant",
+      "location": "De Hoek, Western Cape, South Africa",
+      "asset_type": "Cement plant",
+      "source": "https://www.ppc.africa/media/w2upf3wx/ppc-and-yellow-door-energy-sign-245-mw-solar-power-purchase-agreement-25-march-2025.pdf",
+      "source_note": "PPC/Yellow Door Energy release PDF p.1 places PPC De Hoek in the Western Cape; PPC audited annual financial statements 2026 PDF p.59 refers to the De Hoek plant and the Riebeeck quarry supplying it. No coordinates are given; asset recorded with no coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.ppc.africa/media/w2upf3wx/ppc-and-yellow-door-energy-sign-245-mw-solar-power-purchase-agreement-25-march-2025.pdf",
+          "page": 1,
+          "pdf_page": 1,
+          "snippet": "PPC De Hoek and PPC Riebeek in the Western Cape"
+        },
+        {
+          "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+          "page": 59,
+          "pdf_page": 59,
+          "snippet": "increased mining at the Riebeeck quarry to supply the De Hoek plant"
+        }
+      ]
+    },
+    {
+      "id": "ppc-riebeeck-plant",
+      "company_id": "ppc",
+      "name": "PPC Riebeeck cement plant site",
+      "location": "Riebeek, Western Cape, South Africa",
+      "asset_type": "Integrated cement plant site (RK3)",
+      "source": "https://www.ppc.africa/media/w2upf3wx/ppc-and-yellow-door-energy-sign-245-mw-solar-power-purchase-agreement-25-march-2025.pdf",
+      "source_note": "PPC/Yellow Door Energy release PDF p.1 places PPC Riebeek in the Western Cape (spelled Riebeeck in the annual financial statements); PPC audited annual financial statements 2026 PDF p.59 says the new integrated plant (RK3) will be built on the current Riebeeck site. No coordinates are given; asset recorded with no coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.ppc.africa/media/w2upf3wx/ppc-and-yellow-door-energy-sign-245-mw-solar-power-purchase-agreement-25-march-2025.pdf",
+          "page": 1,
+          "pdf_page": 1,
+          "snippet": "PPC De Hoek and PPC Riebeek in the Western Cape"
+        },
+        {
+          "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+          "page": 59,
+          "pdf_page": 59,
+          "snippet": "The new integrated plant (RK3) in the Western Cape will be built on the current Riebeeck site."
+        }
+      ]
     }
   ]
 }

@@ -169,6 +169,27 @@
     {
       "view": "changed",
       "file": "data/companies.json",
+      "field": "companies[29].ticker",
+      "tokens": [],
+      "text": "PPC"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[69].event_type",
+      "tokens": [
+        "1",
+        "2027",
+        "5,473",
+        "1,216",
+        "+23.7%",
+        "32"
+      ],
+      "text": "H1 FY2027 results: revenue R5,473m, EBITDA R1,216m (+23.7%), EPS/HEPS 32 cents"
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
       "field": "companies[9].ticker",
       "tokens": [],
       "text": "HDD"
@@ -869,6 +890,27 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[29].ticker",
+      "tokens": [],
+      "text": "PPC"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[69].event_type",
+      "tokens": [
+        "1",
+        "2027",
+        "5,473",
+        "1,216",
+        "+23.7%",
+        "32"
+      ],
+      "text": "H1 FY2027 results: revenue R5,473m, EBITDA R1,216m (+23.7%), EPS/HEPS 32 cents"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[14].ticker",
       "tokens": [],
       "text": "MOIL"
@@ -1188,6 +1230,26 @@
         "26.14%"
       ],
       "text": "FY2026 annual report: Tata Steel via T S Global holds 67.90%; free float 26.14%"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[29].ticker",
+      "tokens": [],
+      "text": "PPC"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[68].event_type",
+      "tokens": [
+        "2026",
+        "10,255",
+        "2,079",
+        "859",
+        "56"
+      ],
+      "text": "FY2026 results: revenue R10,255m, EBITDA R2,079m, profit R859m, EPS 56 cents"
     },
     {
       "view": "dec-Hold",
@@ -1724,6 +1786,13 @@
       "field": "companies[15].ticker",
       "tokens": [],
       "text": "SFR"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[29].ticker",
+      "tokens": [],
+      "text": "PPC"
     },
     {
       "view": "dec-Hold",
@@ -3166,6 +3235,119 @@
         "1795525553"
       ],
       "text": "https://cultured-aardwolf.files.svdcdn.com/production/FY27-Interim-Statement.pdf?dm=1795525553"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[69].date",
+      "tokens": [
+        "2026-11-16"
+      ],
+      "text": "2026-11-16NEW"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[29].ticker",
+      "tokens": [],
+      "text": "PPC"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[29].exchange",
+      "tokens": [],
+      "text": "Johannesburg Stock Exchange (JSE)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[69].event_type",
+      "tokens": [
+        "1",
+        "2027",
+        "5,473",
+        "1,216",
+        "+23.7%",
+        "32"
+      ],
+      "text": "H1 FY2027 results: revenue R5,473m, EBITDA R1,216m (+23.7%), EPS/HEPS 32 cents"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[69].title_original",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Short-Form Announcement: Condensed Unaudited Consolidated Financial Statements for the six months ended September 2026"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[69].summary_en",
+      "tokens": [
+        "2026",
+        "5,473",
+        "2026",
+        "5,382",
+        "1,216",
+        "2026",
+        "983",
+        "22.2%",
+        "2026",
+        "18.3%",
+        "906",
+        "2026",
+        "688",
+        "32",
+        "2026",
+        "25",
+        "38",
+        "2026",
+        "30"
+      ],
+      "text": "PPC's JSE SENS short-form announcement for the six months ended September 2026 reports revenue of R 5,473m (first half FY2026: R 5,382m), EBITDA of R 1,216m (first half FY2026: R 983m), EBITDA margin of 22.2% (first half FY2026: 18.3%), trading profit of R 906m (first half FY2026: R 688m), EPS and HEPS of 32 cents (first half FY2026: 25 cents), and pro forma HEPS of 38 cents (first half FY2026: 30 cents)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[69].magnitude_text",
+      "tokens": [
+        "5,473",
+        "1,216",
+        "+23.7%",
+        "22.2%",
+        "32",
+        "38"
+      ],
+      "text": "Revenue R 5,473m, EBITDA R 1,216m (+23.7%) at a 22.2% margin and EPS/HEPS 32 cents; pro forma HEPS 38 cents."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[69].confidence_note",
+      "tokens": [
+        "16",
+        "2026"
+      ],
+      "text": "English SENS short-form announcement HTML dated 16 November 2026 read directly; no PDF page reference."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[69].source_type",
+      "tokens": [],
+      "text": "JSE SENS short-form announcement (HTML)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[69].source_url",
+      "tokens": [
+        "202611160009"
+      ],
+      "text": "https://sharenet.co.za/sens/202611160009A"
     },
     {
       "view": "ledger",
@@ -6096,6 +6278,119 @@
         "1"
       ],
       "text": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[68].date",
+      "tokens": [
+        "2026-06-05"
+      ],
+      "text": "2026-06-05"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[29].ticker",
+      "tokens": [],
+      "text": "PPC"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[29].exchange",
+      "tokens": [],
+      "text": "Johannesburg Stock Exchange (JSE)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[68].event_type",
+      "tokens": [
+        "2026",
+        "10,255",
+        "2,079",
+        "859",
+        "56"
+      ],
+      "text": "FY2026 results: revenue R10,255m, EBITDA R2,079m, profit R859m, EPS 56 cents"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[68].title_original",
+      "tokens": [
+        "2026"
+      ],
+      "text": "PPC Ltd Audited Annual Financial Statements 2026"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[68].summary_en",
+      "tokens": [
+        "31",
+        "2026",
+        "10,255",
+        "2025",
+        "9,871",
+        "2,079",
+        "2025",
+        "1,593",
+        "1,473",
+        "2025",
+        "982",
+        "859",
+        "2025",
+        "466",
+        "56",
+        "2025",
+        "32"
+      ],
+      "text": "PPC's audited annual financial statements for the year ended 31 March 2026 report group revenue of R 10,255m (FY2025: R 9,871m), EBITDA of R 2,079m (FY2025: R 1,593m), trading profit of R 1,473m (FY2025: R 982m), profit for the year of R 859m (FY2025: R 466m), and basic earnings per share of 56 cents (FY2025: 32 cents)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[68].magnitude_text",
+      "tokens": [
+        "10,255",
+        "2,079",
+        "1,473",
+        "859",
+        "8.38%",
+        "859",
+        "10,255"
+      ],
+      "text": "Group revenue R 10,255m, EBITDA R 2,079m, trading profit R 1,473m and profit for the year R 859m; net margin 8.38% (derived: 859 / 10,255)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[68].confidence_note",
+      "tokens": [
+        "2026",
+        "9",
+        "20"
+      ],
+      "text": "English audited annual financial statements 2026 PDF pp.9 and 20 checked; PDF pages; company and group reported in rand millions."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[68].source_type",
+      "tokens": [],
+      "text": "JSE audited annual financial statements (English, PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[68].source_url",
+      "tokens": [
+        "2026",
+        "2026"
+      ],
+      "text": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf"
     },
     {
       "view": "ledger",
@@ -16472,6 +16767,271 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[29].ticker",
+      "tokens": [],
+      "text": "PPC"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[29].exchange",
+      "tokens": [],
+      "text": "Johannesburg Stock Exchange (JSE)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[29].thesis",
+      "tokens": [
+        "78.61%",
+        "2026",
+        "10,255"
+      ],
+      "text": "PPC is a South African cement, lime, aggregates and readymix supplier with plants at Slurry, Dwaalboom, De Hoek and Riebeeck; no single controlling holder exists, the free float is 78.61%, and FY2026 profit rose on revenue of R10,255m."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[29].kill_criteria[0]",
+      "tokens": [],
+      "text": "South African or Zimbabwean construction demand weakens enough to cut cement volumes and prices."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[29].kill_criteria[1]",
+      "tokens": [],
+      "text": "Energy, clinker or logistics costs rise faster than cement prices, compressing EBITDA margins."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[29].kill_criteria[2]",
+      "tokens": [
+        "3"
+      ],
+      "text": "The RK3 integrated plant at Riebeeck costs more or starts slower than planned, absorbing cash and raising leverage."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[29].kill_criteria[3]",
+      "tokens": [],
+      "text": "Governance or capital allocation risk rises because no single controlling shareholder exists, including value-destructive M&A or a hostile stake build."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[69].date",
+      "tokens": [
+        "2026-11-16"
+      ],
+      "text": "2026-11-16"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[69].event_type",
+      "tokens": [
+        "1",
+        "2027",
+        "5,473",
+        "1,216",
+        "+23.7%",
+        "32"
+      ],
+      "text": "H1 FY2027 results: revenue R5,473m, EBITDA R1,216m (+23.7%), EPS/HEPS 32 cents"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[69].magnitude_text",
+      "tokens": [
+        "5,473",
+        "1,216",
+        "+23.7%",
+        "22.2%",
+        "32",
+        "38"
+      ],
+      "text": "Revenue R 5,473m, EBITDA R 1,216m (+23.7%) at a 22.2% margin and EPS/HEPS 32 cents; pro forma HEPS 38 cents."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[68].date",
+      "tokens": [
+        "2026-06-05"
+      ],
+      "text": "2026-06-05"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[68].event_type",
+      "tokens": [
+        "2026",
+        "10,255",
+        "2,079",
+        "859",
+        "56"
+      ],
+      "text": "FY2026 results: revenue R10,255m, EBITDA R2,079m, profit R859m, EPS 56 cents"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[68].magnitude_text",
+      "tokens": [
+        "10,255",
+        "2,079",
+        "1,473",
+        "859",
+        "8.38%",
+        "859",
+        "10,255"
+      ],
+      "text": "Group revenue R 10,255m, EBITDA R 2,079m, trading profit R 1,473m and profit for the year R 859m; net margin 8.38% (derived: 859 / 10,255)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[29].market_cap.value",
+      "tokens": [
+        "12,771.95"
+      ],
+      "text": "12,771.95"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[29].market_cap.unit",
+      "tokens": [],
+      "text": "ZAR m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[29].market_cap.as_of",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[29].market_cap.note",
+      "tokens": [
+        "15",
+        "24",
+        "2026",
+        "19",
+        "15",
+        "8.22",
+        "+0.05",
+        "+0.61%",
+        "8.17",
+        "24",
+        "12",
+        "26",
+        "8.22",
+        "12,771.95",
+        "1,553,764,624",
+        "8.22",
+        "12,771,945,209.28",
+        "12,771.95",
+        "2",
+        "2026-12-26",
+        "2026",
+        "31",
+        "2026",
+        "1,553,764,624"
+      ],
+      "text": "Sharenet JSE quote page for PPC (15-minute delayed, market closing 24 Dec 2026 19:15): last price R8.22 (+0.05, +0.61%), previous close R8.17; the share-history table shows 24/12/26 closing price R8.22. Market cap ZAR 12,771.95m = 1,553,764,624 shares x R8.22 = R12,771,945,209.28 (12,771.95m); the price date is 2 days before 2026-12-26. Shares from the audited annual financial statements 2026 shareholder analysis at 31 March 2026 (issued share capital 1,553,764,624)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[29].free_float.value",
+      "tokens": [
+        "78.61%"
+      ],
+      "text": "78.61%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[29].free_float.note",
+      "tokens": [
+        "2026",
+        "115",
+        "31",
+        "2026",
+        "1,553,764,624",
+        "1,221,416,032",
+        "78.61%",
+        "332,348,592",
+        "21.39%",
+        "246,300,866",
+        "15.85%",
+        "64,638,471",
+        "4.16%",
+        "19,644,837",
+        "1.26%",
+        "1,764,418",
+        "0.11%",
+        "1,221,416,032",
+        "332,348,592",
+        "1,553,764,624",
+        "78.61%",
+        "21.39%",
+        "100.00%",
+        "0.01"
+      ],
+      "text": "PPC audited annual financial statements 2026 PDF p.115 shareholder analysis at 31 March 2026: issued share capital 1,553,764,624; public shareholders 1,221,416,032 = 78.61%; non-public shareholders 332,348,592 = 21.39% (directors and prescribed officers 246,300,866 = 15.85%, own holdings 64,638,471 = 4.16%, treasury shares 19,644,837 = 1.26%, empowerment holdings 1,764,418 = 0.11%). Check: 1,221,416,032 + 332,348,592 = 1,553,764,624; 78.61% + 21.39% = 100.00% within 0.01pp."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[53].name",
+      "tokens": [],
+      "text": "PPC Slurry cement plant"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[54].name",
+      "tokens": [],
+      "text": "PPC Dwaalboom cement plant"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[55].name",
+      "tokens": [],
+      "text": "PPC De Hoek cement plant"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[56].name",
+      "tokens": [],
+      "text": "PPC Riebeeck cement plant site"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -16641,6 +17201,27 @@
         "629"
       ],
       "text": "H1 FY2027 interim results: revenue up 20%; underlying profit up; order book £629m"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[29].ticker",
+      "tokens": [],
+      "text": "PPC"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[69].event_type",
+      "tokens": [
+        "1",
+        "2027",
+        "5,473",
+        "1,216",
+        "+23.7%",
+        "32"
+      ],
+      "text": "H1 FY2027 results: revenue R5,473m, EBITDA R1,216m (+23.7%), EPS/HEPS 32 cents"
     },
     {
       "view": "monday",
@@ -17900,6 +18481,101 @@
     {
       "view": "exceptions",
       "file": "data/companies.json",
+      "field": "companies[29].ticker",
+      "tokens": [],
+      "text": "PPC"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
+      "field": "companies[29].country",
+      "tokens": [],
+      "text": "South Africa"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[69].event_type",
+      "tokens": [
+        "1",
+        "2027",
+        "5,473",
+        "1,216",
+        "+23.7%",
+        "32"
+      ],
+      "text": "H1 FY2027 results: revenue R5,473m, EBITDA R1,216m (+23.7%), EPS/HEPS 32 cents"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[69].summary_en",
+      "tokens": [
+        "2026",
+        "5,473",
+        "2026",
+        "5,382",
+        "1,216",
+        "2026",
+        "983",
+        "22.2%",
+        "2026",
+        "18.3%",
+        "906",
+        "2026",
+        "688",
+        "32",
+        "2026",
+        "25",
+        "38",
+        "2026",
+        "30"
+      ],
+      "text": "PPC's JSE SENS short-form announcement for the six months ended September 2026 reports revenue of R 5,473m (first half FY2026: R 5,382m), EBITDA of R 1,216m (first half FY2026: R 983m), EBITDA margin of 22.2% (first half FY2026: 18.3%), trading profit of R 906m (first half FY2026: R 688m), EPS and HEPS of 32 cents (first half FY2026: 25 cents), and pro forma HEPS of 38 cents (first half FY2026: 30 cents)."
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[69].magnitude_text",
+      "tokens": [
+        "5,473",
+        "1,216",
+        "+23.7%",
+        "22.2%",
+        "32",
+        "38"
+      ],
+      "text": "Revenue R 5,473m, EBITDA R 1,216m (+23.7%) at a 22.2% margin and EPS/HEPS 32 cents; pro forma HEPS 38 cents."
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[69].date",
+      "tokens": [
+        "2026-11-16"
+      ],
+      "text": "2026-11-16"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[69].date_as_of",
+      "tokens": [
+        "2026-11-16",
+        "2026-09-30"
+      ],
+      "text": "SENS release date 2026-11-16; six months ended 2026-09-30"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[69].source_type",
+      "tokens": [],
+      "text": "JSE SENS short-form announcement (HTML)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
       "field": "companies[9].ticker",
       "tokens": [],
       "text": "HDD"
@@ -18068,78 +18744,6 @@
       "view": "exceptions",
       "file": "data/evidence.json",
       "field": "rows[4].source_type",
-      "tokens": [],
-      "text": "TDnet filing"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/companies.json",
-      "field": "companies[1].ticker",
-      "tokens": [
-        "4041"
-      ],
-      "text": "4041"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/companies.json",
-      "field": "companies[1].country",
-      "tokens": [],
-      "text": "Japan"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[2].event_type",
-      "tokens": [],
-      "text": "Buyback resolution"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[2].summary_en",
-      "tokens": [
-        "700,000",
-        "2,000,000,000",
-        "2026-11-13",
-        "2027-02-28"
-      ],
-      "text": "Board resolved to buy back up to 700,000 shares for up to JPY 2,000,000,000 from 2026-11-13 to 2027-02-28 by market purchase."
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[2].magnitude_text",
-      "tokens": [
-        "700,000",
-        "1.30%",
-        "53,820,840",
-        "2026-09-30",
-        "2.0",
-        "1,473,694"
-      ],
-      "text": "Up to 700,000 shares = 1.30% of 53,820,840 issued shares excluding treasury at 2026-09-30 (stated in filing). Buyback cap JPY 2.0bn (stated). Treasury shares 1,473,694 (stated)."
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[2].date",
-      "tokens": [
-        "2026-11-12"
-      ],
-      "text": "2026-11-12"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[2].date_as_of",
-      "tokens": [],
-      "text": "Board resolution and announcement date"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[2].source_type",
       "tokens": [],
       "text": "TDnet filing"
     },
@@ -22430,6 +23034,252 @@
         "1,750"
       ],
       "text": "Cementos Pacasmayo 2025 annual report PDF p.151 states the Rioja plant has 4 vertical kilns with 289,080 t/yr clinker capacity and 3 cement mills with 440,000 t/yr capacity, plus silos for 1,750 t. No coordinates are given; asset recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[53].name",
+      "tokens": [],
+      "text": "PPC Slurry cement plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[29].name",
+      "tokens": [],
+      "text": "PPC Ltd"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[29].ticker",
+      "tokens": [],
+      "text": "PPC"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[29].country",
+      "tokens": [],
+      "text": "South Africa"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[53].asset_type",
+      "tokens": [
+        "9"
+      ],
+      "text": "Cement plant (SK9)"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[53].location",
+      "tokens": [],
+      "text": "Slurry, North West Province, South Africa"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-slurry-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[53].source_note",
+      "tokens": [
+        "1",
+        "2026",
+        "86",
+        "9"
+      ],
+      "text": "PPC/Yellow Door Energy release PDF p.1 places PPC Slurry in the North West Province; PPC audited annual financial statements 2026 PDF p.86 refers to the new SK9 plant at Slurry. No coordinates are given; asset recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[54].name",
+      "tokens": [],
+      "text": "PPC Dwaalboom cement plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[29].name",
+      "tokens": [],
+      "text": "PPC Ltd"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[29].ticker",
+      "tokens": [],
+      "text": "PPC"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[29].country",
+      "tokens": [],
+      "text": "South Africa"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[54].asset_type",
+      "tokens": [],
+      "text": "Cement plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[54].location",
+      "tokens": [],
+      "text": "Dwaalboom, Limpopo, South Africa"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-dwaalboom-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[54].source_note",
+      "tokens": [
+        "1",
+        "2026",
+        "59"
+      ],
+      "text": "PPC/Yellow Door Energy release PDF p.1 places PPC Dwaalboom in Limpopo; PPC audited annual financial statements 2026 PDF p.59 names the Dwaalboom plant. No coordinates are given; asset recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[55].name",
+      "tokens": [],
+      "text": "PPC De Hoek cement plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[29].name",
+      "tokens": [],
+      "text": "PPC Ltd"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[29].ticker",
+      "tokens": [],
+      "text": "PPC"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[29].country",
+      "tokens": [],
+      "text": "South Africa"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[55].asset_type",
+      "tokens": [],
+      "text": "Cement plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[55].location",
+      "tokens": [],
+      "text": "De Hoek, Western Cape, South Africa"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-de-hoek-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[55].source_note",
+      "tokens": [
+        "1",
+        "2026",
+        "59"
+      ],
+      "text": "PPC/Yellow Door Energy release PDF p.1 places PPC De Hoek in the Western Cape; PPC audited annual financial statements 2026 PDF p.59 refers to the De Hoek plant and the Riebeeck quarry supplying it. No coordinates are given; asset recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[56].name",
+      "tokens": [],
+      "text": "PPC Riebeeck cement plant site"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[29].name",
+      "tokens": [],
+      "text": "PPC Ltd"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[29].ticker",
+      "tokens": [],
+      "text": "PPC"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[29].country",
+      "tokens": [],
+      "text": "South Africa"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[56].asset_type",
+      "tokens": [
+        "3"
+      ],
+      "text": "Integrated cement plant site (RK3)"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[56].location",
+      "tokens": [],
+      "text": "Riebeek, Western Cape, South Africa"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-riebeeck-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[56].source_note",
+      "tokens": [
+        "1",
+        "2026",
+        "59",
+        "3"
+      ],
+      "text": "PPC/Yellow Door Energy release PDF p.1 places PPC Riebeek in the Western Cape (spelled Riebeeck in the annual financial statements); PPC audited annual financial statements 2026 PDF p.59 says the new integrated plant (RK3) will be built on the current Riebeeck site. No coordinates are given; asset recorded with no coordinates and not geocoded."
     },
     {
       "view": "physical",
@@ -26987,7 +27837,7 @@
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
       "provId": "fig-8a571e21ab90cd6f",
-      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 937435ced4a5f33117d317c1553614e942242ff9fc3597790e565c029331d0c3 · id fig-8a571e21ab90cd6f"
+      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 6810e10f359834bc212b438aae62f5582e7f8b45766cfb6fdf9519f46edacb95 · id fig-8a571e21ab90cd6f"
     },
     {
       "name": "country",
@@ -27010,7 +27860,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 937435ced4a5f33117d317c1553614e942242ff9fc3597790e565c029331d0c3 · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 6810e10f359834bc212b438aae62f5582e7f8b45766cfb6fdf9519f46edacb95 · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -27031,7 +27881,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 937435ced4a5f33117d317c1553614e942242ff9fc3597790e565c029331d0c3 · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 6810e10f359834bc212b438aae62f5582e7f8b45766cfb6fdf9519f46edacb95 · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -27053,7 +27903,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 937435ced4a5f33117d317c1553614e942242ff9fc3597790e565c029331d0c3 · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 6810e10f359834bc212b438aae62f5582e7f8b45766cfb6fdf9519f46edacb95 · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -27075,7 +27925,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 937435ced4a5f33117d317c1553614e942242ff9fc3597790e565c029331d0c3 · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 6810e10f359834bc212b438aae62f5582e7f8b45766cfb6fdf9519f46edacb95 · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -27096,7 +27946,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 937435ced4a5f33117d317c1553614e942242ff9fc3597790e565c029331d0c3 · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 6810e10f359834bc212b438aae62f5582e7f8b45766cfb6fdf9519f46edacb95 · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -27115,7 +27965,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 937435ced4a5f33117d317c1553614e942242ff9fc3597790e565c029331d0c3 · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 6810e10f359834bc212b438aae62f5582e7f8b45766cfb6fdf9519f46edacb95 · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -27328,6 +28178,13 @@
       "marketCap": "Market cap: 2,649.18 PEN m at 2026-12-23 (BVL daily bulletin 2026-12-23, PDF p.5: the Spanish-language quotation line reads 'CPACASC1 S/ 6.00 22/12/26 6.10 6.25 6.25 6.10 4.17%', where 6.00 is the previous quotation dated 22/12/26 and 6.25 is the closing price ('Cierre') for 23/12/26. Market cap PEN 2,649.18m = 423,868,449 common shares x S/6.25 = S/2,649,177,806.25 (2,649.18m); price date is 3 days before 2026-12-26. The 24 December 2026 bulletin, PDF p.5, still lists CPACASC1 with previous price S/6.25 dated 23/12/26 and no new closing price. Market cap uses common shares only; 40,278,894 investment shares (8.68%) are a separate class and excluded.)",
       "freeFloat": "Free float: 5.17% (SMV hecho de importancia filed 2026-12-01, PDF p.1: Inversiones Aspi S.A. reports '% Participacion: 94.83' after 'la adquisición de 4,997,719 acciones' (agreement date 30/11/2026), up from 93.65% on 25/11/2026. Free float of common shares = 100% - 94.83% = 5.17% (21,924,249 of 423,868,449 common shares; controller shares 401,944,200). Check: 21,924,249 + 401,944,200 = 423,868,449; 5.17% + 94.83% = 100.00% within 0.01pp. The 40,278,894 investment shares are a separate class and are not included in this common-share free-float check.)",
       "physicalAssets": "Physical assets: Pacasmayo cement plant: asset registered, no free image check yet; Piura cement plant: asset registered, no free image check yet; Rioja cement plant: asset registered, no free image check yet",
+      "derivedLabels": []
+    },
+    {
+      "name": "PPC Ltd",
+      "marketCap": "Market cap: 12,771.95 ZAR m at 2026-12-24 (Sharenet JSE quote page for PPC (15-minute delayed, market closing 24 Dec 2026 19:15): last price R8.22 (+0.05, +0.61%), previous close R8.17; the share-history table shows 24/12/26 closing price R8.22. Market cap ZAR 12,771.95m = 1,553,764,624 shares x R8.22 = R12,771,945,209.28 (12,771.95m); the price date is 2 days before 2026-12-26. Shares from the audited annual financial statements 2026 shareholder analysis at 31 March 2026 (issued share capital 1,553,764,624).)",
+      "freeFloat": "Free float: 78.61% (PPC audited annual financial statements 2026 PDF p.115 shareholder analysis at 31 March 2026: issued share capital 1,553,764,624; public shareholders 1,221,416,032 = 78.61%; non-public shareholders 332,348,592 = 21.39% (directors and prescribed officers 246,300,866 = 15.85%, own holdings 64,638,471 = 4.16%, treasury shares 19,644,837 = 1.26%, empowerment holdings 1,764,418 = 0.11%). Check: 1,221,416,032 + 332,348,592 = 1,553,764,624; 78.61% + 21.39% = 100.00% within 0.01pp.)",
+      "physicalAssets": "Physical assets: PPC Slurry cement plant: asset registered, no free image check yet; PPC Dwaalboom cement plant: asset registered, no free image check yet; PPC De Hoek cement plant: asset registered, no free image check yet; PPC Riebeeck cement plant site: asset registered, no free image check yet",
       "derivedLabels": []
     }
   ]

@@ -2896,6 +2896,131 @@
           "snippet": "Variación de porcentaje de participación por la adquisición de 4,997,719 acciones."
         }
       ]
+    },
+    {
+      "id": "E69",
+      "company_id": "ppc",
+      "event_type": "FY2026 results: revenue R10,255m, EBITDA R2,079m, profit R859m, EPS 56 cents",
+      "category": "Operating results",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-06-05",
+      "date_as_of": "Audited annual financial statements published 2026-06-05; financial year ended 2026-03-31",
+      "filing_date": "2026-06-05",
+      "fiscal_year_end": "2026-03-31",
+      "title_original": "PPC Ltd Audited Annual Financial Statements 2026",
+      "summary_en": "PPC's audited annual financial statements for the year ended 31 March 2026 report group revenue of R 10,255m (FY2025: R 9,871m), EBITDA of R 2,079m (FY2025: R 1,593m), trading profit of R 1,473m (FY2025: R 982m), profit for the year of R 859m (FY2025: R 466m), and basic earnings per share of 56 cents (FY2025: 32 cents).",
+      "magnitude_text": "Group revenue R 10,255m, EBITDA R 2,079m, trading profit R 1,473m and profit for the year R 859m; net margin 8.38% (derived: 859 / 10,255).",
+      "magnitude_pct": 8.38,
+      "magnitude_basis": "profit for the year / revenue (derived)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English audited annual financial statements 2026 PDF pp.9 and 20 checked; PDF pages; company and group reported in rand millions.",
+      "thesis_effect": "watch",
+      "source_url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+      "source_type": "JSE audited annual financial statements (English, PDF)",
+      "structured_fields": {
+        "fiscal_year": 2026,
+        "prior_fiscal_year": 2025,
+        "fiscal_year_end": "2026-03-31",
+        "revenue_zar_m": 10255,
+        "prior_revenue_zar_m": 9871,
+        "ebitda_zar_m": 2079,
+        "prior_ebitda_zar_m": 1593,
+        "trading_profit_zar_m": 1473,
+        "prior_trading_profit_zar_m": 982,
+        "profit_for_year_zar_m": 859,
+        "prior_profit_for_year_zar_m": 466,
+        "basic_eps_cents": 56,
+        "prior_basic_eps_cents": 32,
+        "net_margin_pct": 8.38
+      },
+      "pdf_citations": [
+        {
+          "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+          "page": 9,
+          "pdf_page": 9,
+          "snippet": "Group revenue increased 3,9% to R10 255 million (FY25: R9 871 million)"
+        },
+        {
+          "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+          "page": 9,
+          "pdf_page": 9,
+          "snippet": "Group earnings before interest, depreciation and amortisation (EBITDA) increased by 31% to R2 079 million (FY25: R1 593 million)"
+        },
+        {
+          "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+          "page": 20,
+          "pdf_page": 20,
+          "snippet": "Revenue from contracts with customers 19 10 255 9 871"
+        },
+        {
+          "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+          "page": 20,
+          "pdf_page": 20,
+          "snippet": "Trading profit before items listed below: 29 1 473 982"
+        },
+        {
+          "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+          "page": 20,
+          "pdf_page": 20,
+          "snippet": "Profit for the year 859 466 Attributable to:"
+        },
+        {
+          "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+          "page": 20,
+          "pdf_page": 20,
+          "snippet": "Earnings per share (cents) 26 Basic 56 32 Diluted 56 32"
+        }
+      ]
+    },
+    {
+      "id": "E70",
+      "company_id": "ppc",
+      "event_type": "H1 FY2027 results: revenue R5,473m, EBITDA R1,216m (+23.7%), EPS/HEPS 32 cents",
+      "category": "Operating results",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-11-16",
+      "date_as_of": "SENS release date 2026-11-16; six months ended 2026-09-30",
+      "filing_date": "2026-11-16",
+      "period_end_date": "2026-09-30",
+      "title_original": "Short-Form Announcement: Condensed Unaudited Consolidated Financial Statements for the six months ended September 2026",
+      "summary_en": "PPC's JSE SENS short-form announcement for the six months ended September 2026 reports revenue of R 5,473m (first half FY2026: R 5,382m), EBITDA of R 1,216m (first half FY2026: R 983m), EBITDA margin of 22.2% (first half FY2026: 18.3%), trading profit of R 906m (first half FY2026: R 688m), EPS and HEPS of 32 cents (first half FY2026: 25 cents), and pro forma HEPS of 38 cents (first half FY2026: 30 cents).",
+      "magnitude_text": "Revenue R 5,473m, EBITDA R 1,216m (+23.7%) at a 22.2% margin and EPS/HEPS 32 cents; pro forma HEPS 38 cents.",
+      "magnitude_pct": 23.7,
+      "magnitude_basis": "EBITDA growth rate (as stated)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English SENS short-form announcement HTML dated 16 November 2026 read directly; no PDF page reference.",
+      "thesis_effect": "confirms",
+      "source_url": "https://sharenet.co.za/sens/202611160009A",
+      "source_type": "JSE SENS short-form announcement (HTML)",
+      "structured_fields": {
+        "fiscal_year": 2027,
+        "prior_fiscal_year": 2026,
+        "period_end_date": "2026-09-30",
+        "revenue_zar_m": 5473,
+        "prior_revenue_zar_m": 5382,
+        "revenue_growth_pct": 1.7,
+        "ebitda_zar_m": 1216,
+        "prior_ebitda_zar_m": 983,
+        "ebitda_growth_pct": 23.7,
+        "ebitda_margin_pct": 22.2,
+        "prior_ebitda_margin_pct": 18.3,
+        "trading_profit_zar_m": 906,
+        "prior_trading_profit_zar_m": 688,
+        "eps_cents": 32,
+        "heps_cents": 32,
+        "prior_eps_cents": 25,
+        "prior_heps_cents": 25,
+        "pro_forma_heps_cents": 38,
+        "prior_pro_forma_heps_cents": 30
+      }
     }
   ]
 }
