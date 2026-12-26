@@ -19,8 +19,10 @@ SITE = "data/site.json"
 DECISIONS = ["Enter", "Hold", "Add", "Trim", "Exit"]
 EFFECTS = ["confirms", "breaks", "watch"]
 
+RANK_WEIGHTS = {"recency": 0.45, "materiality": 0.35, "confidence": 0.10, "thesis_effect": 0.10}
 RANK_FORMULA = (
-    "rank score = 0.45 x recency + 0.35 x materiality + 0.10 x confidence + 0.10 x thesis_effect; "
+    f"rank score = {RANK_WEIGHTS['recency']:.2f} x recency + {RANK_WEIGHTS['materiality']:.2f} x materiality + "
+    f"{RANK_WEIGHTS['confidence']:.2f} x confidence + {RANK_WEIGHTS['thesis_effect']:.2f} x thesis_effect; "
     "recency = max(0, 1 - days/365) where days = site as_of minus row date; "
     "materiality high = 1, medium = 0.6, low = 0.25; "
     "confidence High = 1, Medium = 0.6, Low = 0.3; "
@@ -255,7 +257,12 @@ def compute(spec, docs):
         mat = {"high": 1.0, "medium": 0.6, "low": 0.25}.get(row.get("materiality"), 0.25)
         conf = {"High": 1.0, "Medium": 0.6, "Low": 0.3}.get(row.get("confidence"), 0.3)
         eff = {"breaks": 0.3, "watch": 0.15, "confirms": 0.1, "neutral": 0.0}.get(row.get("thesis_effect"), 0.0)
-        return 0.45 * recency + 0.35 * mat + 0.10 * conf + 0.10 * eff
+        return (
+            RANK_WEIGHTS["recency"] * recency
+            + RANK_WEIGHTS["materiality"] * mat
+            + RANK_WEIGHTS["confidence"] * conf
+            + RANK_WEIGHTS["thesis_effect"] * eff
+        )
     raise ValueError(f"unsupported derived spec kind {kind!r}")
 
 
@@ -320,7 +327,10 @@ RANK_FORMULA_WORDS = {
     "medium", "low", "breaks", "watch", "confirms", "neutral", "rounded", "to",
     "decimals",
 }
-RANK_FORMULA_NUMBERS = {0.45, 0.35, 0.10, 0.6, 0.25, 1.0, 0.3, 0.15, 0.1, 0.0, 365.0, 2.0}
+RANK_FORMULA_NUMBERS = (
+    {float(x) for x in RANK_WEIGHTS.values()}
+    | {0.6, 0.25, 1.0, 0.3, 0.15, 0.1, 0.0, 365.0, 2.0}
+)
 WORD_RE = re.compile(r"[a-z][a-z0-9_]*")
 NUMBER_RE = re.compile(r"(?<![a-z0-9_])\d+(?:\.\d+)?(?![a-z0-9_])")
 
@@ -453,8 +463,23 @@ def formula_unexpected_terms(spec, formula):
     return sorted(set(unexpected))
 
 
+def rank_formula_coefficient_errors(formula):
+    """Compare the prose weights in RANK_FORMULA with the one coefficient table used by compute()."""
+    text = str(formula or "")
+    seen = {}
+    for m in re.finditer(r"(-?\d+(?:\.\d+)?)\s*x\s*(recency|materiality|confidence|thesis_effect)\b", text):
+        seen[m.group(2)] = float(m.group(1))
+    errors = []
+    for name, expected in RANK_WEIGHTS.items():
+        if name not in seen:
+            errors.append(f"weight for {name} missing expected={expected:.2f}")
+        elif abs(seen[name] - expected) > 1e-9:
+            errors.append(f"weight for {name} expected={expected:.2f} actual={seen[name]:.2f}")
+    return errors
+
+
 def formula_errors(spec, formula):
-    """Return every formula problem: missing spec inputs and extra spec inputs/conditions."""
+    """Return every formula problem: missing inputs, extra vocabulary, or wrong rank weights."""
     problems = []
     missing = formula_input_errors(spec, formula)
     if missing:
@@ -462,6 +487,10 @@ def formula_errors(spec, formula):
     unexpected = formula_unexpected_terms(spec, formula)
     if unexpected:
         problems.append("names input or condition(s) not in spec: " + ", ".join(unexpected))
+    if isinstance(spec, dict) and spec.get("kind") == "rank_score":
+        coeffs = rank_formula_coefficient_errors(formula)
+        if coeffs:
+            problems.extend(coeffs)
     return problems
 
 
