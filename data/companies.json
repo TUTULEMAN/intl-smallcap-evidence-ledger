@@ -1,5 +1,5 @@
 {
-  "note": "Starter universe for the open-source research tool. 24 international small-cap asset-heavy / orphan names. Every figure states its source and as-of date, or is marked missing as 'not checked' or 'not enough data'.",
+  "note": "Starter universe for the open-source research tool. 25 international small-cap asset-heavy / orphan names. Every figure states its source and as-of date, or is marked missing as 'not checked' or 'not enough data'.",
   "companies": [
     {
       "id": "nittetsu-mining",
@@ -851,7 +851,7 @@
         "source": "https://www.set.or.th/en/market/product/stock/quote/TSTH/factsheet",
         "note": "SET factsheet for TSTH (as of 2026-12-25): price THB 0.80, paid-up capital THB 8,421.54m, market cap THB 6,737.23m. The annual report records THB 8,421,540,848 paid-up capital in 8,421,540,848 ordinary shares at THB 1 par at 2026-03-31; the factsheet's THB 8,421.54m paid-up capital is that figure rounded to two decimals. 8,421,540,848 x THB 0.80 = THB 6,737,232,678.40 = THB 6,737.23m, matching the factsheet within THB 0.01m rounding.",
         "value_check": {
-          "price_local": 0.80,
+          "price_local": 0.8,
           "price_as_of": "2026-12-25",
           "share_count": 8421540848,
           "rounding_m": 0.01
@@ -1005,6 +1005,74 @@
           "snippet": "The last transacted market price of the Company’s Shares on Bursa Securities as at LPD was RM 1.120 per share/unit."
         }
       ]
+    },
+    {
+      "id": "philex",
+      "name": "Philex Mining Corporation",
+      "local_name": "Philex Mining Corporation",
+      "ticker": "PX",
+      "exchange": "Philippine Stock Exchange",
+      "country": "Philippines",
+      "region": "Philippines",
+      "sector": "Copper-gold-silver mining and exploration (with an oil and gas associate)",
+      "lifecycle": "Mature / cyclical with project capex",
+      "market_cap": {
+        "value": "51,752.47",
+        "unit": "PHP m",
+        "as_of": "2026-12-23",
+        "source": "https://edge.pse.com.ph/companyPage/stockData.do?cmpy_id=137",
+        "note": "PSE EDGE stock data page as of 2026-12-23 02:50 PM: stated market capitalization PHP 51,752,471,658.60, which equals 5,782,399,068 outstanding shares x previous close PHP 8.95 (the page states the market cap; the multiplication is a check). Last traded price at that time was PHP 8.80, which gives 5,782,399,068 x 8.80 = PHP 50,885,111,798.40 (difference PHP 867,359,860.20). The stated market cap uses the previous close; both prices are shown and the stated value is recorded.",
+        "value_check": {
+          "price_local": 8.95,
+          "price_as_of": "2026-12-23",
+          "share_count": 5782399068,
+          "rounding_m": 0.01
+        }
+      },
+      "share_count": {
+        "value": 5782399068,
+        "unit": "shares",
+        "as_of": "2026-09-30",
+        "source": "https://edge.pse.com.ph/downloadHtml.do?file_id=1979837",
+        "note": "PSE Public Ownership Report (POR-1) at 30 September 2026: number of issued common shares 5,782,399,068, treasury shares 0, number of outstanding common shares 5,782,399,068, number of listed common shares 5,782,399,068. PSE stock data page as of 2026-12-23 02:50 PM also lists outstanding, listed and issued shares each 5,782,399,068 and par value PHP 1.00."
+      },
+      "controlling_holder": {
+        "name": "No single controlling shareholder; First Pacific group is the largest block",
+        "stake_pct": "63.61 (non-public block; First Pacific group 31.22, Two Rivers 14.96, Social Security System 17.26; no single controller disclosed)",
+        "as_of": "2026-09-30",
+        "source": "https://edge.pse.com.ph/downloadHtml.do?file_id=1979837",
+        "note": "POR-1 at 30 September 2026, section C: First Pacific Company Limited 782,221,863 shares (13.52%, including indirect 312,908,501) and Asia Link B.V. 1,023,275,990 shares (17.70%), together 1,805,497,853 shares or 31.22% as the First Pacific group (derived sum and percentage); Two Rivers Pacific Holdings Corp. 864,799,776 shares (14.96%); Social Security System 997,815,143 shares (17.26%). Named principal holders total 3,668,112,772 shares or 63.44%; the reported non-public total is 3,678,471,816 shares or 63.61%. The 10,359,044-share (0.18 percentage point) difference sits in directors, officers, banks and other POR categories (sections A, B and F) and is not individually reconciled here (not verified). No stockholder is disclosed as controlling; the First Pacific group is the largest block."
+      },
+      "free_float": {
+        "value": "36.39%",
+        "as_of": "2026-09-30",
+        "source": "https://edge.pse.com.ph/downloadHtml.do?file_id=1979837",
+        "note": "POR-1 at 30 September 2026: public ownership percentage 36.39%, total number of shares owned by the public 2,103,927,252, total number of non-public shares 3,678,471,816, total outstanding shares 5,782,399,068 (treasury 0). PSE stock data page as of 2026-12-23 02:50 PM also lists free float level 36.39%. Check: 2,103,927,252 + 3,678,471,816 = 5,782,399,068; 36.39% + 63.61% = 100.00% within 0.02pp (share-derived percentages rounded to two decimals)."
+      },
+      "ownership_check": {
+        "free_float_shares": 2103927252,
+        "non_public_shares": 3678471816,
+        "total_shares": 5782399068,
+        "rounding_pp": 0.02
+      },
+      "listing_check": {
+        "status": "Listed on the Philippine Stock Exchange; status Open as of 2026-12-23; no takeover, suspension or delisting notice found",
+        "as_of": "2026-12-26",
+        "source": "https://edge.pse.com.ph/companyPage/stockData.do?cmpy_id=137",
+        "note": "PSE EDGE stock data page as of 2026-12-23 02:50 PM shows status Open, issue type Common, listing date 23 November 1956. PSE EDGE company disclosures, halts and suspensions, exchange notices and listing notices for PX checked on 2026-12-26; no takeover, tender offer, suspension or delisting notice found."
+      },
+      "thesis": "Philex Mining operates the Padcal copper-gold-silver underground block-cave mine in Benguet, with mine life extended to December 2028, and is developing the Silangan copper-gold project in Surigao del Norte, which the PSE company profile slated for initial production in March 2026; it also holds an oil and gas associate, PXP Energy Corporation.",
+      "kill_criteria": [
+        "Padcal mine life ends in December 2028 with no further extension or new ore source, removing the main cash flow.",
+        "Silangan fails to reach commercial production, or its capital and operating costs run above plan.",
+        "Copper or gold prices fall far enough to make Padcal or Silangan uneconomic.",
+        "Environmental or regulatory problems, or stoppages, at Padcal or Silangan require heavy remediation spending or halt output."
+      ],
+      "assets": [
+        "px-padcal-mine",
+        "px-silangan-project"
+      ],
+      "not_verified": "The sources give no asset coordinates; both assets are recorded without coordinates and not geocoded. Whether Silangan reached its March 2026 initial-production target, the current 2026 mine life, and the current PXP Energy stake are not verified. The 0.18 percentage-point gap between named principal holders (63.44%) and the reported non-public block (63.61%) is not individually reconciled. Current December 2026 free float and any post-September 2026 share count change are not verified."
     }
   ]
 }

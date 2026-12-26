@@ -2271,6 +2271,95 @@
           "snippet": "The last transacted market price of the Company’s Shares on Bursa Securities as at LPD was RM 1.120 per share/unit."
         }
       ]
+    },
+    {
+      "id": "E57",
+      "company_id": "philex",
+      "event_type": "Sep 30 2026 public ownership report: public ownership 36.39%, no single controlling stockholder",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-10-15",
+      "date_as_of": "Report date 2026-09-30; PSE EDGE filing date 2026-10-15",
+      "report_date": "2026-09-30",
+      "filed_date": "2026-10-15",
+      "title_original": "Philex Mining Corporation PSE Disclosure Form POR-1 - Public Ownership Report",
+      "summary_en": "At the 30 September 2026 report date, Philex had 5,782,399,068 issued and outstanding common shares and 0 treasury shares. Principal stockholders were First Pacific Company Limited with 782,221,863 shares (13.52%), Asia Link B.V. with 1,023,275,990 shares (17.70%), together 1,805,497,853 shares or 31.22% as the First Pacific group; Two Rivers Pacific Holdings Corp. with 864,799,776 shares (14.96%); and Social Security System with 997,815,143 shares (17.26%). The report states public ownership of 36.39% (2,103,927,252 shares) and 3,678,471,816 non-public shares (63.61%). No single stockholder is disclosed as controlling.",
+      "magnitude_text": "Public ownership 36.39% (2,103,927,252 shares) and non-public 63.61% (3,678,471,816 shares) of 5,782,399,068 outstanding shares; the First Pacific group at 31.22% is the largest block, but no single controlling stockholder is disclosed.",
+      "magnitude_pct": 36.39,
+      "magnitude_basis": "public ownership percentage (POR stated)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English PSE EDGE POR-1 HTML page read directly from the filing; no PDF page reference.",
+      "thesis_effect": "watch",
+      "source_url": "https://edge.pse.com.ph/downloadHtml.do?file_id=1979837",
+      "source_type": "PSE EDGE disclosure form POR-1 (Public Ownership Report)",
+      "structured_fields": {
+        "share_count": 5782399068,
+        "treasury_shares": 0,
+        "first_pacific_shares": 782221863,
+        "first_pacific_pct": 13.52,
+        "first_pacific_indirect_shares": 312908501,
+        "asia_link_shares": 1023275990,
+        "asia_link_pct": 17.7,
+        "first_pacific_group_shares": 1805497853,
+        "first_pacific_group_pct": 31.22,
+        "two_rivers_shares": 864799776,
+        "two_rivers_pct": 14.96,
+        "sss_shares": 997815143,
+        "sss_pct": 17.26,
+        "named_principal_shares": 3668112772,
+        "named_principal_pct": 63.44,
+        "public_shares": 2103927252,
+        "public_pct": 36.39,
+        "non_public_shares": 3678471816,
+        "non_public_pct": 63.61
+      }
+    },
+    {
+      "id": "E58",
+      "company_id": "philex",
+      "event_type": "FY2025 annual results: gross revenue PHP 8,854,480k, net income PHP 929,686k, EPS PHP 0.16",
+      "category": "Operating results",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2026-04-14",
+      "date_as_of": "Fiscal year ended 2025-12-31; annual financial statements filed 2026-04-14",
+      "fiscal_year_end": "2025-12-31",
+      "filed_date": "2026-04-14",
+      "title_original": "Philex Mining Corporation Annual Financial Statements for the fiscal year ended December 31, 2025",
+      "summary_en": "For FY2025 Philex reported gross revenue of PHP 8,854,480 thousand (FY2024: PHP 8,182,983 thousand), income before tax of PHP 1,363,951 thousand, net income after tax of PHP 929,686 thousand and net income attributable to parent of PHP 929,690 thousand. Basic and diluted earnings per share were PHP 0.16 (FY2024: PHP 0.14). Total assets were PHP 60,366,885 thousand and total liabilities PHP 27,149,210 thousand.",
+      "magnitude_text": "Gross revenue PHP 8,854,480 thousand and net income after tax PHP 929,686 thousand; net margin 10.50% (derived: 929,686 / 8,854,480). EPS PHP 0.16; total assets PHP 60,366,885 thousand and total liabilities PHP 27,149,210 thousand.",
+      "magnitude_pct": 10.5,
+      "magnitude_basis": "net income after tax / gross revenue (derived)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English PSE EDGE financial reports HTML page read directly; currency and units PHP'000 stated on the page; no PDF page reference.",
+      "thesis_effect": "watch",
+      "source_url": "https://edge.pse.com.ph/companyPage/financial_reports_view.do?cmpy_id=137",
+      "source_type": "PSE EDGE financial reports page (annual statements)",
+      "structured_fields": {
+        "fiscal_year": 2025,
+        "prior_fiscal_year": 2024,
+        "gross_revenue_fy2025_php_thousand": 8854480,
+        "gross_revenue_fy2024_php_thousand": 8182983,
+        "gross_expense_fy2025_php_thousand": 7338909,
+        "income_before_tax_fy2025_php_thousand": 1363951,
+        "net_income_fy2025_php_thousand": 929686,
+        "net_income_parent_fy2025_php_thousand": 929690,
+        "eps_basic_fy2025_php": 0.16,
+        "eps_basic_fy2024_php": 0.14,
+        "eps_diluted_fy2025_php": 0.16,
+        "total_assets_fy2025_php_thousand": 60366885,
+        "total_liabilities_fy2025_php_thousand": 27149210,
+        "current_liabilities_fy2025_php_thousand": 7461263,
+        "net_margin_pct": 10.5
+      }
     }
   ]
 }

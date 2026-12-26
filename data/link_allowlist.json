@@ -68,7 +68,7 @@
     ]
   },
   "tolerated_failures": {
-    "expected_count": 9,
+    "expected_count": 10,
     "links": [
       {
         "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251218800677",
@@ -195,6 +195,19 @@
         "last_hand_checked": "2026-12-26",
         "expected_codes": [
           "403",
+          "000"
+        ]
+      },
+      {
+        "url": "https://www.philexmining.com.ph/2025_SEC_Form_17A_with_ACP_consent_forms.pdf",
+        "host": "www.philexmining.com.ph",
+        "records": [
+          "px-padcal-mine asset",
+          "px-silangan-project asset"
+        ],
+        "reason": "Company-hosted 2025 SEC Form 17-A PDF returns HTTP 000/timeout to curl from this VM; the same filing was read via its indexed text for asset locations, so only timeout code 000 is tolerated.",
+        "last_hand_checked": "2026-12-26",
+        "expected_codes": [
           "000"
         ]
       }

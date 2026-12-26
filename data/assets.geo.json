@@ -701,6 +701,26 @@
           "snippet": "Integrated Phosphate Complex Leasehold 48 years (2073) 141.64/ N/A 3 years 667,970"
         }
       ]
+    },
+    {
+      "id": "px-padcal-mine",
+      "company_id": "philex",
+      "name": "Padcal copper-gold-silver mine (Sto. Tomas II deposit)",
+      "location": "Padcal, Tuba, Benguet, Philippines",
+      "asset_type": "Underground block-cave copper-gold-silver mine and mill; mine life extended to December 2028",
+      "source": "https://www.philexmining.com.ph/2025_SEC_Form_17A_with_ACP_consent_forms.pdf",
+      "source_note": "Philex Mining SEC Form 17-A for fiscal year 2025, Business section, Product, Distribution and Customers: \"The Company has operated the Sto. Tomas II ore deposit at Padcal, Tuba, Benguet Province – the first underground block cave mining operation in the Far East, since 1958.\" PSE company information page (Source: SEC Form 17-A (2025)) confirms the Padcal mine has operated since 1958 using underground block-cave mining and produces copper concentrates containing copper, gold and silver. PSE Disclosure Form 4-30 dated 5 December 2024 (file_id=1616297) extends Padcal mine life by one year from December 2027 to December 2028. The sources give no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified.",
+      "geocode_query": null
+    },
+    {
+      "id": "px-silangan-project",
+      "company_id": "philex",
+      "name": "Silangan copper-gold project (Sta. Barbara I and Sta. Barbara II deposits)",
+      "location": "Surigao del Norte, Philippines",
+      "asset_type": "Copper-gold development project covering the Sta. Barbara I (formerly Boyongan) and Sta. Barbara II (formerly Bayugo) deposits",
+      "source": "https://www.philexmining.com.ph/2025_SEC_Form_17A_with_ACP_consent_forms.pdf",
+      "source_note": "Philex Mining SEC Form 17-A for fiscal year 2025, Business section, Silangan Project: the project is \"situated in Surigao del Norte\" and its tenements consist of two main ore deposits, Sta. Barbara I (formerly Boyongan) and Sta. Barbara II (Bayugo). PSE company information page (Source: SEC Form 17-A (2025)) says SMECI, through SMMCI, owns the Silangan Project covering the Boyongan and Bayugo deposits in Surigao del Norte and states the project is slated for initial production in March 2026; whether that target was met is not verified. The sources give no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified.",
+      "geocode_query": null
     }
   ]
 }

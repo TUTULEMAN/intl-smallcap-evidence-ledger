@@ -514,6 +514,25 @@
     {
       "view": "dec-Enter",
       "file": "data/companies.json",
+      "field": "companies[24].ticker",
+      "tokens": [],
+      "text": "PX"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[57].event_type",
+      "tokens": [
+        "2025",
+        "8,854,480",
+        "929,686",
+        "0.16"
+      ],
+      "text": "FY2025 annual results: gross revenue PHP 8,854,480k, net income PHP 929,686k, EPS PHP 0.16"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
       "field": "companies[0].ticker",
       "tokens": [
         "1515"
@@ -689,6 +708,13 @@
     {
       "view": "dec-Enter",
       "file": "data/companies.json",
+      "field": "companies[24].ticker",
+      "tokens": [],
+      "text": "PX"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
       "field": "companies[0].ticker",
       "tokens": [
         "1515"
@@ -770,6 +796,24 @@
         "629"
       ],
       "text": "H1 FY2027 interim results: revenue up 20%; underlying profit up; order book £629m"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[24].ticker",
+      "tokens": [],
+      "text": "PX"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[56].event_type",
+      "tokens": [
+        "30",
+        "2026",
+        "36.39%"
+      ],
+      "text": "Sep 30 2026 public ownership report: public ownership 36.39%, no single controlling stockholder"
     },
     {
       "view": "dec-Hold",
@@ -1091,6 +1135,25 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[24].ticker",
+      "tokens": [],
+      "text": "PX"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[57].event_type",
+      "tokens": [
+        "2025",
+        "8,854,480",
+        "929,686",
+        "0.16"
+      ],
+      "text": "FY2025 annual results: gross revenue PHP 8,854,480k, net income PHP 929,686k, EPS PHP 0.16"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[21].ticker",
       "tokens": [],
       "text": "TPIPL"
@@ -1402,6 +1465,13 @@
       "field": "companies[15].ticker",
       "tokens": [],
       "text": "SFR"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[24].ticker",
+      "tokens": [],
+      "text": "PX"
     },
     {
       "view": "dec-Hold",
@@ -3217,6 +3287,116 @@
         "191096"
       ],
       "text": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-10/20261028_191096.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[56].date",
+      "tokens": [
+        "2026-10-15"
+      ],
+      "text": "2026-10-15"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[24].ticker",
+      "tokens": [],
+      "text": "PX"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[24].exchange",
+      "tokens": [],
+      "text": "Philippine Stock Exchange"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[56].event_type",
+      "tokens": [
+        "30",
+        "2026",
+        "36.39%"
+      ],
+      "text": "Sep 30 2026 public ownership report: public ownership 36.39%, no single controlling stockholder"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[56].title_original",
+      "tokens": [
+        "1"
+      ],
+      "text": "Philex Mining Corporation PSE Disclosure Form POR-1 - Public Ownership Report"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[56].summary_en",
+      "tokens": [
+        "30",
+        "2026",
+        "5,782,399,068",
+        "0",
+        "782,221,863",
+        "13.52%",
+        "1,023,275,990",
+        "17.70%",
+        "1,805,497,853",
+        "31.22%",
+        "864,799,776",
+        "14.96%",
+        "997,815,143",
+        "17.26%",
+        "36.39%",
+        "2,103,927,252",
+        "3,678,471,816",
+        "63.61%"
+      ],
+      "text": "At the 30 September 2026 report date, Philex had 5,782,399,068 issued and outstanding common shares and 0 treasury shares. Principal stockholders were First Pacific Company Limited with 782,221,863 shares (13.52%), Asia Link B.V. with 1,023,275,990 shares (17.70%), together 1,805,497,853 shares or 31.22% as the First Pacific group; Two Rivers Pacific Holdings Corp. with 864,799,776 shares (14.96%); and Social Security System with 997,815,143 shares (17.26%). The report states public ownership of 36.39% (2,103,927,252 shares) and 3,678,471,816 non-public shares (63.61%). No single stockholder is disclosed as controlling."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[56].magnitude_text",
+      "tokens": [
+        "36.39%",
+        "2,103,927,252",
+        "63.61%",
+        "3,678,471,816",
+        "5,782,399,068",
+        "31.22%"
+      ],
+      "text": "Public ownership 36.39% (2,103,927,252 shares) and non-public 63.61% (3,678,471,816 shares) of 5,782,399,068 outstanding shares; the First Pacific group at 31.22% is the largest block, but no single controlling stockholder is disclosed."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[56].confidence_note",
+      "tokens": [
+        "1"
+      ],
+      "text": "English PSE EDGE POR-1 HTML page read directly from the filing; no PDF page reference."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[56].source_type",
+      "tokens": [
+        "1"
+      ],
+      "text": "PSE EDGE disclosure form POR-1 (Public Ownership Report)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[56].source_url",
+      "tokens": [
+        "1979837"
+      ],
+      "text": "https://edge.pse.com.ph/downloadHtml.do?file_id=1979837"
     },
     {
       "view": "ledger",
@@ -6066,6 +6246,112 @@
         "260415"
       ],
       "text": "https://www.heidelberg.com/global/en/about_heidelberg/investor_relations/financial_publications/adhoc_releases/adhoc_news/260415_adhoc.jsp"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[57].date",
+      "tokens": [
+        "2026-04-14"
+      ],
+      "text": "2026-04-14"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[24].ticker",
+      "tokens": [],
+      "text": "PX"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[24].exchange",
+      "tokens": [],
+      "text": "Philippine Stock Exchange"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[57].event_type",
+      "tokens": [
+        "2025",
+        "8,854,480",
+        "929,686",
+        "0.16"
+      ],
+      "text": "FY2025 annual results: gross revenue PHP 8,854,480k, net income PHP 929,686k, EPS PHP 0.16"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[57].title_original",
+      "tokens": [
+        "31,",
+        "2025"
+      ],
+      "text": "Philex Mining Corporation Annual Financial Statements for the fiscal year ended December 31, 2025"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[57].summary_en",
+      "tokens": [
+        "2025",
+        "8,854,480",
+        "2024",
+        "8,182,983",
+        "1,363,951",
+        "929,686",
+        "929,690",
+        "0.16",
+        "2024",
+        "0.14",
+        "60,366,885",
+        "27,149,210"
+      ],
+      "text": "For FY2025 Philex reported gross revenue of PHP 8,854,480 thousand (FY2024: PHP 8,182,983 thousand), income before tax of PHP 1,363,951 thousand, net income after tax of PHP 929,686 thousand and net income attributable to parent of PHP 929,690 thousand. Basic and diluted earnings per share were PHP 0.16 (FY2024: PHP 0.14). Total assets were PHP 60,366,885 thousand and total liabilities PHP 27,149,210 thousand."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[57].magnitude_text",
+      "tokens": [
+        "8,854,480",
+        "929,686",
+        "10.50%",
+        "929,686",
+        "8,854,480",
+        "0.16",
+        "60,366,885",
+        "27,149,210"
+      ],
+      "text": "Gross revenue PHP 8,854,480 thousand and net income after tax PHP 929,686 thousand; net margin 10.50% (derived: 929,686 / 8,854,480). EPS PHP 0.16; total assets PHP 60,366,885 thousand and total liabilities PHP 27,149,210 thousand."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[57].confidence_note",
+      "tokens": [
+        "000"
+      ],
+      "text": "English PSE EDGE financial reports HTML page read directly; currency and units PHP'000 stated on the page; no PDF page reference."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[57].source_type",
+      "tokens": [],
+      "text": "PSE EDGE financial reports page (annual statements)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[57].source_url",
+      "tokens": [
+        "137"
+      ],
+      "text": "https://edge.pse.com.ph/companyPage/financial_reports_view.do?cmpy_id=137"
     },
     {
       "view": "ledger",
@@ -13178,6 +13464,228 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[24].ticker",
+      "tokens": [],
+      "text": "PX"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[24].thesis",
+      "tokens": [
+        "2028,",
+        "2026"
+      ],
+      "text": "Philex Mining operates the Padcal copper-gold-silver underground block-cave mine in Benguet, with mine life extended to December 2028, and is developing the Silangan copper-gold project in Surigao del Norte, which the PSE company profile slated for initial production in March 2026; it also holds an oil and gas associate, PXP Energy Corporation."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[24].kill_criteria[0]",
+      "tokens": [
+        "2028"
+      ],
+      "text": "Padcal mine life ends in December 2028 with no further extension or new ore source, removing the main cash flow."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[24].kill_criteria[1]",
+      "tokens": [],
+      "text": "Silangan fails to reach commercial production, or its capital and operating costs run above plan."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[24].kill_criteria[2]",
+      "tokens": [],
+      "text": "Copper or gold prices fall far enough to make Padcal or Silangan uneconomic."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[24].kill_criteria[3]",
+      "tokens": [],
+      "text": "Environmental or regulatory problems, or stoppages, at Padcal or Silangan require heavy remediation spending or halt output."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[56].date",
+      "tokens": [
+        "2026-10-15"
+      ],
+      "text": "2026-10-15"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[56].event_type",
+      "tokens": [
+        "30",
+        "2026",
+        "36.39%"
+      ],
+      "text": "Sep 30 2026 public ownership report: public ownership 36.39%, no single controlling stockholder"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[56].magnitude_text",
+      "tokens": [
+        "36.39%",
+        "2,103,927,252",
+        "63.61%",
+        "3,678,471,816",
+        "5,782,399,068",
+        "31.22%"
+      ],
+      "text": "Public ownership 36.39% (2,103,927,252 shares) and non-public 63.61% (3,678,471,816 shares) of 5,782,399,068 outstanding shares; the First Pacific group at 31.22% is the largest block, but no single controlling stockholder is disclosed."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[57].date",
+      "tokens": [
+        "2026-04-14"
+      ],
+      "text": "2026-04-14"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[57].event_type",
+      "tokens": [
+        "2025",
+        "8,854,480",
+        "929,686",
+        "0.16"
+      ],
+      "text": "FY2025 annual results: gross revenue PHP 8,854,480k, net income PHP 929,686k, EPS PHP 0.16"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[57].magnitude_text",
+      "tokens": [
+        "8,854,480",
+        "929,686",
+        "10.50%",
+        "929,686",
+        "8,854,480",
+        "0.16",
+        "60,366,885",
+        "27,149,210"
+      ],
+      "text": "Gross revenue PHP 8,854,480 thousand and net income after tax PHP 929,686 thousand; net margin 10.50% (derived: 929,686 / 8,854,480). EPS PHP 0.16; total assets PHP 60,366,885 thousand and total liabilities PHP 27,149,210 thousand."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[24].market_cap.value",
+      "tokens": [
+        "51,752.47"
+      ],
+      "text": "51,752.47"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[24].market_cap.unit",
+      "tokens": [],
+      "text": "PHP m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[24].market_cap.as_of",
+      "tokens": [
+        "2026-12-23"
+      ],
+      "text": "2026-12-23"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[24].market_cap.note",
+      "tokens": [
+        "2026-12-23",
+        "02",
+        "50",
+        "51,752,471,658.60",
+        "5,782,399,068",
+        "8.95",
+        "8.80",
+        "5,782,399,068",
+        "8.80",
+        "50,885,111,798.40",
+        "867,359,860.20"
+      ],
+      "text": "PSE EDGE stock data page as of 2026-12-23 02:50 PM: stated market capitalization PHP 51,752,471,658.60, which equals 5,782,399,068 outstanding shares x previous close PHP 8.95 (the page states the market cap; the multiplication is a check). Last traded price at that time was PHP 8.80, which gives 5,782,399,068 x 8.80 = PHP 50,885,111,798.40 (difference PHP 867,359,860.20). The stated market cap uses the previous close; both prices are shown and the stated value is recorded."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[24].free_float.value",
+      "tokens": [
+        "36.39%"
+      ],
+      "text": "36.39%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[24].free_float.note",
+      "tokens": [
+        "1",
+        "30",
+        "2026",
+        "36.39%",
+        "2,103,927,252,",
+        "3,678,471,816,",
+        "5,782,399,068",
+        "0",
+        "2026-12-23",
+        "02",
+        "50",
+        "36.39%",
+        "2,103,927,252",
+        "3,678,471,816",
+        "5,782,399,068",
+        "36.39%",
+        "63.61%",
+        "100.00%",
+        "0.02"
+      ],
+      "text": "POR-1 at 30 September 2026: public ownership percentage 36.39%, total number of shares owned by the public 2,103,927,252, total number of non-public shares 3,678,471,816, total outstanding shares 5,782,399,068 (treasury 0). PSE stock data page as of 2026-12-23 02:50 PM also lists free float level 36.39%. Check: 2,103,927,252 + 3,678,471,816 = 5,782,399,068; 36.39% + 63.61% = 100.00% within 0.02pp (share-derived percentages rounded to two decimals)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[40].name",
+      "tokens": [],
+      "text": "Padcal copper-gold-silver mine (Sto. Tomas II deposit)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[41].name",
+      "tokens": [],
+      "text": "Silangan copper-gold project (Sta. Barbara I and Sta. Barbara II deposits)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -13743,6 +14251,34 @@
         "2026-04-20"
       ],
       "text": "2026-04-20"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[24].ticker",
+      "tokens": [],
+      "text": "PX"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[57].event_type",
+      "tokens": [
+        "2025",
+        "8,854,480",
+        "929,686",
+        "0.16"
+      ],
+      "text": "FY2025 annual results: gross revenue PHP 8,854,480k, net income PHP 929,686k, EPS PHP 0.16"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[57].date",
+      "tokens": [
+        "2026-04-14"
+      ],
+      "text": "2026-04-14"
     },
     {
       "view": "monday",
@@ -18245,6 +18781,140 @@
     },
     {
       "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[40].name",
+      "tokens": [],
+      "text": "Padcal copper-gold-silver mine (Sto. Tomas II deposit)"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[24].name",
+      "tokens": [],
+      "text": "Philex Mining Corporation"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[24].ticker",
+      "tokens": [],
+      "text": "PX"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[24].country",
+      "tokens": [],
+      "text": "Philippines"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[40].asset_type",
+      "tokens": [
+        "2028"
+      ],
+      "text": "Underground block-cave copper-gold-silver mine and mill; mine life extended to December 2028"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[40].location",
+      "tokens": [],
+      "text": "Padcal, Tuba, Benguet, Philippines"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.px-padcal-mine.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[40].source_note",
+      "tokens": [
+        "17",
+        "2025,",
+        "1958",
+        "17",
+        "2025",
+        "1958",
+        "4",
+        "30",
+        "5",
+        "2024",
+        "1616297",
+        "2027",
+        "2028"
+      ],
+      "text": "Philex Mining SEC Form 17-A for fiscal year 2025, Business section, Product, Distribution and Customers: \"The Company has operated the Sto. Tomas II ore deposit at Padcal, Tuba, Benguet Province – the first underground block cave mining operation in the Far East, since 1958.\" PSE company information page (Source: SEC Form 17-A (2025)) confirms the Padcal mine has operated since 1958 using underground block-cave mining and produces copper concentrates containing copper, gold and silver. PSE Disclosure Form 4-30 dated 5 December 2024 (file_id=1616297) extends Padcal mine life by one year from December 2027 to December 2028. The sources give no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[41].name",
+      "tokens": [],
+      "text": "Silangan copper-gold project (Sta. Barbara I and Sta. Barbara II deposits)"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[24].name",
+      "tokens": [],
+      "text": "Philex Mining Corporation"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[24].ticker",
+      "tokens": [],
+      "text": "PX"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[24].country",
+      "tokens": [],
+      "text": "Philippines"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[41].asset_type",
+      "tokens": [],
+      "text": "Copper-gold development project covering the Sta. Barbara I (formerly Boyongan) and Sta. Barbara II (formerly Bayugo) deposits"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[41].location",
+      "tokens": [],
+      "text": "Surigao del Norte, Philippines"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.px-silangan-project.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[41].source_note",
+      "tokens": [
+        "17",
+        "2025,",
+        "17",
+        "2025",
+        "2026"
+      ],
+      "text": "Philex Mining SEC Form 17-A for fiscal year 2025, Business section, Silangan Project: the project is \"situated in Surigao del Norte\" and its tenements consist of two main ore deposits, Sta. Barbara I (formerly Boyongan) and Sta. Barbara II (Bayugo). PSE company information page (Source: SEC Form 17-A (2025)) says SMECI, through SMMCI, owns the Silangan Project covering the Boyongan and Bayugo deposits in Surigao del Norte and states the project is slated for initial production in March 2026; whether that target was met is not verified. The sources give no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified."
+    },
+    {
+      "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -19584,6 +20254,112 @@
         "2025"
       ],
       "text": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[57].date",
+      "tokens": [
+        "2026-04-14"
+      ],
+      "text": "2026-04-14"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[24].ticker",
+      "tokens": [],
+      "text": "PX"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[24].exchange",
+      "tokens": [],
+      "text": "Philippine Stock Exchange"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[57].event_type",
+      "tokens": [
+        "2025",
+        "8,854,480",
+        "929,686",
+        "0.16"
+      ],
+      "text": "FY2025 annual results: gross revenue PHP 8,854,480k, net income PHP 929,686k, EPS PHP 0.16"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[57].title_original",
+      "tokens": [
+        "31,",
+        "2025"
+      ],
+      "text": "Philex Mining Corporation Annual Financial Statements for the fiscal year ended December 31, 2025"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[57].summary_en",
+      "tokens": [
+        "2025",
+        "8,854,480",
+        "2024",
+        "8,182,983",
+        "1,363,951",
+        "929,686",
+        "929,690",
+        "0.16",
+        "2024",
+        "0.14",
+        "60,366,885",
+        "27,149,210"
+      ],
+      "text": "For FY2025 Philex reported gross revenue of PHP 8,854,480 thousand (FY2024: PHP 8,182,983 thousand), income before tax of PHP 1,363,951 thousand, net income after tax of PHP 929,686 thousand and net income attributable to parent of PHP 929,690 thousand. Basic and diluted earnings per share were PHP 0.16 (FY2024: PHP 0.14). Total assets were PHP 60,366,885 thousand and total liabilities PHP 27,149,210 thousand."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[57].magnitude_text",
+      "tokens": [
+        "8,854,480",
+        "929,686",
+        "10.50%",
+        "929,686",
+        "8,854,480",
+        "0.16",
+        "60,366,885",
+        "27,149,210"
+      ],
+      "text": "Gross revenue PHP 8,854,480 thousand and net income after tax PHP 929,686 thousand; net margin 10.50% (derived: 929,686 / 8,854,480). EPS PHP 0.16; total assets PHP 60,366,885 thousand and total liabilities PHP 27,149,210 thousand."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[57].confidence_note",
+      "tokens": [
+        "000"
+      ],
+      "text": "English PSE EDGE financial reports HTML page read directly; currency and units PHP'000 stated on the page; no PDF page reference."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[57].source_type",
+      "tokens": [],
+      "text": "PSE EDGE financial reports page (annual statements)"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[57].source_url",
+      "tokens": [
+        "137"
+      ],
+      "text": "https://edge.pse.com.ph/companyPage/financial_reports_view.do?cmpy_id=137"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -22400,8 +23176,8 @@
         "country": "All",
         "text": ""
       },
-      "shown": "17",
-      "rowCount": 17,
+      "shown": "18",
+      "rowCount": 18,
       "visibleRowIds": [
         "E01",
         "E03",
@@ -22419,12 +23195,13 @@
         "E49",
         "E51",
         "E53",
-        "E55"
+        "E55",
+        "E58"
       ],
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
-      "provId": "fig-8a4d2b21ab888f01",
-      "modalText": "17 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 e358e9cd4bc4f8649e191fd261cc1531f6edfa5b9d93da9be184989be42fb550 · id fig-8a4d2b21ab888f01"
+      "provId": "fig-8a4d2421ab88831c",
+      "modalText": "18 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 43471e8437333ca9d8c0aa97bd7d39628cb52700734581488f91bb7aef304a5d · id fig-8a4d2421ab88831c"
     },
     {
       "name": "country",
@@ -22447,7 +23224,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 e358e9cd4bc4f8649e191fd261cc1531f6edfa5b9d93da9be184989be42fb550 · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 43471e8437333ca9d8c0aa97bd7d39628cb52700734581488f91bb7aef304a5d · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -22468,7 +23245,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 e358e9cd4bc4f8649e191fd261cc1531f6edfa5b9d93da9be184989be42fb550 · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 43471e8437333ca9d8c0aa97bd7d39628cb52700734581488f91bb7aef304a5d · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -22490,7 +23267,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 e358e9cd4bc4f8649e191fd261cc1531f6edfa5b9d93da9be184989be42fb550 · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 43471e8437333ca9d8c0aa97bd7d39628cb52700734581488f91bb7aef304a5d · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -22512,7 +23289,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 e358e9cd4bc4f8649e191fd261cc1531f6edfa5b9d93da9be184989be42fb550 · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 43471e8437333ca9d8c0aa97bd7d39628cb52700734581488f91bb7aef304a5d · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -22533,7 +23310,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 e358e9cd4bc4f8649e191fd261cc1531f6edfa5b9d93da9be184989be42fb550 · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 43471e8437333ca9d8c0aa97bd7d39628cb52700734581488f91bb7aef304a5d · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -22552,7 +23329,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 e358e9cd4bc4f8649e191fd261cc1531f6edfa5b9d93da9be184989be42fb550 · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 43471e8437333ca9d8c0aa97bd7d39628cb52700734581488f91bb7aef304a5d · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -22731,6 +23508,13 @@
       "derivedLabels": [
         "derived"
       ]
+    },
+    {
+      "name": "Philex Mining Corporation",
+      "marketCap": "Market cap: 51,752.47 PHP m at 2026-12-23 (PSE EDGE stock data page as of 2026-12-23 02:50 PM: stated market capitalization PHP 51,752,471,658.60, which equals 5,782,399,068 outstanding shares x previous close PHP 8.95 (the page states the market cap; the multiplication is a check). Last traded price at that time was PHP 8.80, which gives 5,782,399,068 x 8.80 = PHP 50,885,111,798.40 (difference PHP 867,359,860.20). The stated market cap uses the previous close; both prices are shown and the stated value is recorded.)",
+      "freeFloat": "Free float: 36.39% (POR-1 at 30 September 2026: public ownership percentage 36.39%, total number of shares owned by the public 2,103,927,252, total number of non-public shares 3,678,471,816, total outstanding shares 5,782,399,068 (treasury 0). PSE stock data page as of 2026-12-23 02:50 PM also lists free float level 36.39%. Check: 2,103,927,252 + 3,678,471,816 = 5,782,399,068; 36.39% + 63.61% = 100.00% within 0.02pp (share-derived percentages rounded to two decimals).)",
+      "physicalAssets": "Physical assets: Padcal copper-gold-silver mine (Sto. Tomas II deposit): asset registered, no free image check yet; Silangan copper-gold project (Sta. Barbara I and Sta. Barbara II deposits): asset registered, no free image check yet",
+      "derivedLabels": []
     }
   ]
 }
