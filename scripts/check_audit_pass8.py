@@ -18,6 +18,7 @@ Run:  python3 scripts/check_audit_pass8.py
 """
 import argparse
 import importlib.util
+import os
 import sys
 from pathlib import Path
 
@@ -97,6 +98,16 @@ def main():
             print(f"check_audit_pass8.py: SETUP ERROR (proof {n} not found in {PROOF_DIR})")
             return 2
     note = mode_note(mode, nums)
+    saved_no_browser = os.environ.get("SMALLCAP_STATIC_NO_BROWSER")
+    if mode == "static":
+        # Fail closed if a static proof tries to launch the browser runner.
+        os.environ["SMALLCAP_STATIC_NO_BROWSER"] = "1"
+        if not args.red:
+            for n in nums:
+                mod = load_proof(n)
+                if hasattr(mod, "browser"):
+                    why = "browser sub-proof needs Chromium/Node" if hasattr(mod, "static") else "browser-only proof"
+                    print(f"  [{n}] SKIPPED in static mode: {why}; run --mode browser for the browser proof")
     try:
         if args.red:
             n = args.red
@@ -135,6 +146,10 @@ def main():
         print(f"check_audit_pass8.py: PASS ({len(nums)} red proofs caught; all injected defects made their target checks fail with exit 1 and the expected failure class; mode={mode}, {note}; required static mode is run separately with --mode static)")
         return 0
     finally:
+        if saved_no_browser is None:
+            os.environ.pop("SMALLCAP_STATIC_NO_BROWSER", None)
+        else:
+            os.environ["SMALLCAP_STATIC_NO_BROWSER"] = saved_no_browser
         p6.cleanup_tmp()
 
 

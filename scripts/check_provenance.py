@@ -398,6 +398,8 @@ def validate_derived(prov, docs):
 
 
 def run_runner(bootstrap=None):
+    if os.environ.get("SMALLCAP_STATIC_NO_BROWSER") == "1":
+        raise RuntimeError("browser runner blocked in static mode (SMALLCAP_STATIC_NO_BROWSER=1)")
     if not clf.RUNNER_JS_PATH.is_file() or not clf.EXTRACT_JS_PATH.is_file():
         raise RuntimeError("missing runner files scripts/live_figures_runner.js or scripts/live_figures_extract.js")
     pw, acorn = clf.ensure_modules()

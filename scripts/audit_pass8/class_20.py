@@ -58,4 +58,12 @@ def _attack_diff_names():
 
 
 def static():
-    return [_attack_build_unlisted(), _attack_diff_names()]
+    # Browser-free sub-proofs only: check_derived_diff.py reads saved
+    # provenance snapshots and needs no Chromium or Node package.
+    return [_attack_diff_names()]
+
+
+def browser():
+    # build_provenance.py runs the headless browser runner, so it belongs to
+    # the browser group and is skipped with an explicit line in static mode.
+    return [_attack_build_unlisted()]
