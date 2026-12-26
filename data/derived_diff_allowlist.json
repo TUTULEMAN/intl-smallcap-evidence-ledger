@@ -1,0 +1,40 @@
+{
+  "note": "Reviewed derived value moves allowed by scripts/check_derived_diff.py. Any derived value move not listed here fails build_provenance.py and refresh.py. These five rank score moves of -0.01 happened in commit f647b61 when the refresh moved site as_of from 2026-12-25 to 2026-12-26 and recency fell by one day.",
+  "allowed_derived_moves": [
+    {
+      "field": "rows[30].rank_score",
+      "from": "0.58",
+      "to": "0.57",
+      "commit": "f647b61",
+      "reason": "f647b61 refresh: site as_of moved one day later, recency weight 0.45 makes the rank score fall by 0.01"
+    },
+    {
+      "field": "rows[34].rank_score",
+      "from": "0.71",
+      "to": "0.70",
+      "commit": "f647b61",
+      "reason": "f647b61 refresh: site as_of moved one day later, recency weight 0.45 makes the rank score fall by 0.01"
+    },
+    {
+      "field": "rows[38].rank_score",
+      "from": "0.53",
+      "to": "0.52",
+      "commit": "f647b61",
+      "reason": "f647b61 refresh: site as_of moved one day later, recency weight 0.45 makes the rank score fall by 0.01"
+    },
+    {
+      "field": "rows[39].rank_score",
+      "from": "0.53",
+      "to": "0.52",
+      "commit": "f647b61",
+      "reason": "f647b61 refresh: site as_of moved one day later, recency weight 0.45 makes the rank score fall by 0.01"
+    },
+    {
+      "field": "rows[43].rank_score",
+      "from": "0.73",
+      "to": "0.72",
+      "commit": "f647b61",
+      "reason": "f647b61 refresh: site as_of moved one day later, recency weight 0.45 makes the rank score fall by 0.01"
+    }
+  ]
+}

@@ -197,6 +197,28 @@ def main():
             "data/provenance.json not written; file unchanged)"
         )
         return 1
+    # Print every changed derived value and changed figure field, and fail closed
+    # when a derived value moves without an allowlist entry.
+    prov_path = ROOT / "data" / "provenance.json"
+    if prov_path.is_file():
+        try:
+            old_prov = json.loads(prov_path.read_text(encoding="utf-8"))
+        except Exception as e:  # noqa: BLE001
+            print(f"build_provenance.py: FAIL [derived diff] cannot read previous data/provenance.json: {e}")
+            return 1
+        if isinstance(old_prov, dict):
+            import check_derived_diff as cdd  # noqa: E402
+            diff_lines, diff_failures = cdd.compare_documents(old_prov, final)
+            for line in diff_lines:
+                print(line)
+            if diff_failures:
+                for line in diff_failures:
+                    print(line)
+                print(
+                    "build_provenance.py: FAIL [derived diff] (unlisted derived value move; "
+                    "data/provenance.json not written; file unchanged)"
+                )
+                return 1
     try:
         write_outputs(final, built_at)
         write_dom_snapshot(runner_data)

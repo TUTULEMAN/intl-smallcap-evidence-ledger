@@ -82,6 +82,8 @@ def summary_line(out, fallback="ok"):
             return s
         if re.match(r"^check_ui_states\.py: (?:PASS|FAIL) \(", s):
             return s
+        if re.match(r"^check_derived_diff\.py: (?:PASS|FAIL) ", s):
+            return s
         if re.match(r"^(validate_data|check_site|check_doc_numbers|check_links|make_offline_bundle|check_physical_constants|check_audit_pass6)\.py:", s):
             return s
         if s.startswith("smoke_dom:"):
@@ -249,6 +251,7 @@ def run_all_checks(node_path):
         ("check_live_figures.py", [sys.executable, "scripts/check_live_figures.py"]),
         ("check_provenance.py", [sys.executable, "scripts/check_provenance.py"]),
         ("check_provenance.py --static", [sys.executable, "scripts/check_provenance.py", "--static"]),
+        ("check_derived_diff.py --validate-allowlist", [sys.executable, "scripts/check_derived_diff.py", "--validate-allowlist"]),
     ]:
         code, out = run_cmd(cmd, timeout=300)
         add(name, code, out)
