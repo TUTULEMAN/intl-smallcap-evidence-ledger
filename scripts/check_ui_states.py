@@ -149,12 +149,59 @@ def static_deep_link_check():
     need("country handler syncs hash", r"if \(fc\) fc\.onchange = \(\) => \{ STATE\.ledger\.country = fc\.value; syncLedgerHash\(\); render\(\); \};")
     need("text handler syncs hash", r"STATE\.ledger\.text = ft\.value;\s*syncLedgerHash\(\);",)
     need("setView keeps ledger filters in hash", r"function setView\(v\)\s*\{[^}]*const target = \"#\" \+ \(v === \"ledger\" \? ledgerHash\(\) : v\);")
+    need("parseHash reads decision key", r'params\.get\("decision"\)')
+    need("parseHash reads country key", r'params\.get\("country"\)')
+    need("parseHash reads text key", r'params\.get\("text"\)')
+    # Exercise parseHash in Node with a fixture hash and compare exact keys and values.
+    start = app_src.find("function parseHash(raw)")
+    parse_src = ""
+    if start >= 0:
+        brace = app_src.find("{", start)
+        depth = 0
+        end = -1
+        for idx in range(brace, len(app_src)):
+            ch = app_src[idx]
+            if ch == "{":
+                depth += 1
+            elif ch == "}":
+                depth -= 1
+                if depth == 0:
+                    end = idx + 1
+                    break
+        if end > 0:
+            parse_src = app_src[start:end]
+    fixture_hash = "#ledger?decision=Add&country=India&text=MOIL"
+    want = {"view": "ledger", "unknown": "", "filters": {"decision": "Add", "country": "India", "text": "MOIL"}}
+    if not parse_src:
+        findings.append('app.js parseHash expected="extractable function for Node fixture test" actual="missing"')
+    else:
+        js = parse_src + f"\nconst __out = parseHash({json.dumps(fixture_hash)}); process.stdout.write(JSON.stringify(__out));"
+        try:
+            r = subprocess.run(["node", "-e", js], capture_output=True, text=True, timeout=30)
+        except FileNotFoundError:
+            findings.append('node expected="Node runtime for parseHash fixture test" actual="not found"')
+        except subprocess.TimeoutExpired:
+            findings.append('node parseHash fixture test expected="completion within 30s" actual="timed out"')
+        else:
+            if r.returncode != 0:
+                findings.append(f'node parseHash fixture test expected="exit 0" actual="exit {r.returncode}: {r.stderr.strip()[:180]}"')
+            else:
+                try:
+                    got = json.loads(r.stdout)
+                except Exception as e:  # noqa: BLE001
+                    findings.append(f'node parseHash fixture test expected="JSON object" actual="cannot parse: {e}"')
+                else:
+                    if got != want:
+                        findings.append(
+                            f'node parseHash({fixture_hash}) expected={json.dumps(want, sort_keys=True)} '
+                            f'actual={json.dumps(got, sort_keys=True)} - exact keys and values required'
+                        )
     if findings:
         for f in findings:
             print(f"check_ui_states.py: FAIL [deep link] {f}")
         print(f"check_ui_states.py: FAIL [deep link] ({len(findings)} problem(s))")
         return 1
-    print("check_ui_states.py: PASS --static [deep link] (ledger filters are encoded in the hash, parsed on boot and hashchange, restored by applyHash and synced by every ledger filter handler)")
+    print("check_ui_states.py: PASS --static [deep link] (ledger filters are encoded in the hash, parsed on boot and hashchange, restored by applyHash and synced by every ledger filter handler; Node parseHash fixture returns exact decision/country/text keys and values)")
     return 0
 
 
