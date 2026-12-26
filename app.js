@@ -162,12 +162,13 @@
   /* Deterministic ranking used for exception list and "what changed".
      score = 0.45 * recency + 0.35 * materiality + 0.10 * confidence + 0.10 * thesis effect */
   function rankScore(row) {
+    const RANK_WEIGHTS = { recency: 0.45, materiality: 0.35, confidence: 0.10, thesis_effect: 0.10 };
     const days = Math.max(0, (parseDate(D.site.as_of) - parseDate(row.date)) / dayMs);
     const recency = Math.max(0, 1 - days / 365);
     const mat = { high: 1, medium: 0.6, low: 0.25 }[row.materiality] || 0.25;
     const conf = { High: 1, Medium: 0.6, Low: 0.3 }[row.confidence] || 0.3;
     const eff = { breaks: 0.3, watch: 0.15, confirms: 0.1, neutral: 0 }[row.thesis_effect] || 0;
-    return 0.45 * recency + 0.35 * mat + 0.10 * conf + 0.10 * eff;
+    return RANK_WEIGHTS.recency * recency + RANK_WEIGHTS.materiality * mat + RANK_WEIGHTS.confidence * conf + RANK_WEIGHTS.thesis_effect * eff;
   }
   const withScore = (rows) => rows.map((r) => Object.assign({}, r, { _score: rankScore(r) })).sort((a, b) => b._score - a._score || (a.date < b.date ? 1 : -1));
   const newRows = () => D.evidence.rows.filter((r) => r.date > D.evidence.last_review_date);

@@ -316,6 +316,12 @@ def validate_derived(prov, docs):
         failures.append(("schema", 'data/provenance.json has no derived object (counts and rank scores must be declared derived values)'))
         return {}, failures
     try:
+        app_src = (ROOT / "app.js").read_text(encoding="utf-8")
+        for msg in pder.app_rank_weight_errors(app_src):
+            failures.append(("rank weights", msg))
+    except Exception as e:  # noqa: BLE001
+        failures.append(("rank weights", f'cannot compare rank weights with app.js: {q(e)}'))
+    try:
         generated = pder.build_derived(docs)
     except Exception as e:  # noqa: BLE001
         failures.append(("bad derived", f'provenance_derived.py generator failed: {q(e)}'))

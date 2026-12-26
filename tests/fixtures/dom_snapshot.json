@@ -1,6 +1,6 @@
 {
   "note": "Saved DOM snapshot fixture for browser-free static provenance checks. Captured from the app.js render in the browser runner; regenerate after an intentional app.js or data change.",
-  "app_sha256": "54cc8c28e5db5c404ad67139dd741c11b0a0c9824f6c8abe496a76712ca436b5",
+  "app_sha256": "4961b88c557655baabbe7ae82e3e307bd7c73f930215cafae8ededf671dafad4",
   "styles_sha256": "7c687417acc4447b07b9dd22cd59689f82ce28c3abc9e1d863a1dbb2c0c46a9e",
   "stringBindings": [
     {

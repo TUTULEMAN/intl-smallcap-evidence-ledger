@@ -7,7 +7,10 @@ data/provenance.json under "derived", and recomputed from the committed data
 when provenance is checked. Each declaration has a plain-word formula for the
 click note and a small machine-readable spec for the check.
 """
+import ast
+import inspect
 import re
+import textwrap
 from datetime import date
 
 EVID = "data/evidence.json"
@@ -543,17 +546,107 @@ def formula_unexpected_terms(spec, formula):
 
 
 def rank_formula_coefficient_errors(formula):
-    """Compare the prose weights in RANK_FORMULA with the one coefficient table used by compute()."""
+    """Compare every prose coefficient in RANK_FORMULA with the coefficient table used by compute().
+
+    Every match is kept. A term must appear exactly once; a duplicate term fails
+    with all values found, not only the last match.
+    """
     text = str(formula or "")
-    seen = {}
+    seen = {name: [] for name in RANK_WEIGHTS}
     for m in re.finditer(r"(-?\d+(?:\.\d+)?)\s*x\s*(recency|materiality|confidence|thesis_effect)\b", text):
-        seen[m.group(2)] = float(m.group(1))
+        seen.setdefault(m.group(2), []).append(float(m.group(1)))
     errors = []
     for name, expected in RANK_WEIGHTS.items():
-        if name not in seen:
+        vals = seen.get(name, [])
+        if not vals:
             errors.append(f"weight for {name} missing expected={expected:.2f}")
-        elif abs(seen[name] - expected) > 1e-9:
-            errors.append(f"weight for {name} expected={expected:.2f} actual={seen[name]:.2f}")
+        elif len(vals) > 1:
+            errors.append(
+                f"weight for {name} appears {len(vals)} times expected exactly 1; "
+                f"all values found: {', '.join(f'{v:.2f}' for v in vals)}"
+            )
+        elif abs(vals[0] - expected) > 1e-9:
+            errors.append(f"weight for {name} expected={expected:.2f} actual={vals[0]:.2f}")
+    return errors
+
+
+def parse_app_rank_weights(app_src):
+    """Parse the four RANK_WEIGHTS values from app.js and return (weights, errors)."""
+    src = str(app_src or "")
+    blocks = re.findall(r"const\s+RANK_WEIGHTS\s*=\s*\{([^}]*)\}\s*;", src)
+    if len(blocks) != 1:
+        return {}, [f'app.js RANK_WEIGHTS expected="exactly one const RANK_WEIGHTS object" actual="{len(blocks)} blocks"']
+    raw = blocks[0]
+    pairs = re.findall(r"([A-Za-z_][A-Za-z0-9_]*)\s*:\s*(-?\d+(?:\.\d+)?)", raw)
+    weights = {}
+    errors = []
+    for key, val in pairs:
+        if key in weights:
+            errors.append(f'app.js RANK_WEIGHTS duplicate key {key}')
+        weights[key] = float(val)
+    if set(weights) != set(RANK_WEIGHTS):
+        errors.append(
+            f'app.js RANK_WEIGHTS keys expected={sorted(RANK_WEIGHTS)} actual={sorted(weights)}'
+        )
+    return weights, errors
+
+
+def compute_weight_errors():
+    """Check that compute() multiplies by RANK_WEIGHTS table entries with no extra term."""
+    try:
+        tree = ast.parse(textwrap.dedent(inspect.getsource(compute)))
+    except Exception as e:  # noqa: BLE001
+        return [f"compute() rank weights cannot parse compute source: {e}"]
+    errors = []
+    rank_terms = []
+    for node in ast.walk(tree):
+        if not isinstance(node, ast.Return) or node.value is None:
+            continue
+        if "RANK_WEIGHTS" not in ast.unparse(node.value):
+            continue
+        rank_terms.append(node.value)
+    if len(rank_terms) != 1:
+        return [f'compute() rank weights expected="one rank_score return expression" actual="{len(rank_terms)}"']
+
+    def flatten_add(node):
+        if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Add):
+            return flatten_add(node.left) + flatten_add(node.right)
+        return [node]
+
+    found = {}
+    for term in flatten_add(rank_terms[0]):
+        if isinstance(term, ast.BinOp) and isinstance(term.op, ast.Mult) and isinstance(term.left, ast.Subscript):
+            sub = term.left
+            key = sub.slice.value if isinstance(sub.slice, ast.Constant) else None
+            if isinstance(sub.value, ast.Name) and sub.value.id == "RANK_WEIGHTS" and isinstance(key, str):
+                found.setdefault(key, []).append(ast.unparse(term))
+                continue
+        errors.append(f"compute() rank score has unexpected term {ast.unparse(term)!r}")
+    for name, expected in RANK_WEIGHTS.items():
+        got = found.get(name, [])
+        if len(got) != 1:
+            errors.append(f'compute() rank weights for {name} expected="exactly one RANK_WEIGHTS term" actual="{len(got)} terms"')
+    for name in found:
+        if name not in RANK_WEIGHTS:
+            errors.append(f"compute() rank weights uses unknown key {name!r}")
+    return errors
+
+
+def app_rank_weight_errors(app_src):
+    """Static check: provenance_derived.py weights equal app.js RANK_WEIGHTS weights."""
+    errors = []
+    app_weights, parse_errors = parse_app_rank_weights(app_src)
+    errors.extend(parse_errors)
+    for name, derived_weight in RANK_WEIGHTS.items():
+        if name not in app_weights:
+            continue
+        app_weight = app_weights[name]
+        if abs(app_weight - derived_weight) > 1e-9:
+            errors.append(
+                f'rank weight for {name} differs: app.js RANK_WEIGHTS {app_weight:.2f}, '
+                f'provenance_derived.py {derived_weight:.2f}'
+            )
+    errors.extend(compute_weight_errors())
     return errors
 
 
