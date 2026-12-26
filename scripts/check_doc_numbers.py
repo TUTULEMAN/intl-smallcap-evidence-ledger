@@ -88,7 +88,7 @@ def build_facts():
     checks = load("physical_checks.json")
 
     countries = sorted({c["country"] for c in comp})
-    region_order = [r for r in ("Japan", "Korea", "Europe", "India", "Taiwan", "Thailand", "Malaysia", "Philippines") if any(c["region"] == r for c in comp)]
+    region_order = [r for r in ("Japan", "Korea", "Europe", "India", "Taiwan", "Thailand", "Malaysia", "Philippines", "Brazil", "Peru", "South Africa") if any(c["region"] == r for c in comp)]
     region_count = {r: sum(1 for c in comp if c["region"] == r) for r in region_order}
     new = [r for r in rows if r["date"] > ev["last_review_date"]]
     new_cos = {r["company_id"] for r in new}

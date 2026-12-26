@@ -512,6 +512,18 @@
     "at-carmen-concentrator": {
       "status": "not_geocoded",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    "ferbasa-pojuca-metallurgy": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    "ferbasa-ipueira-mine": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    "ferbasa-campo-formoso-mine": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     }
   }
 }

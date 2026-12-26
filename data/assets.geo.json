@@ -741,6 +741,78 @@
       "source": "https://edge.pse.com.ph/companyInformation/form.do?cmpy_id=34",
       "source_note": "PSE company information page (Source: SEC Form 17-A (2024)): Carmen Copper Corporation is the operator of Atlas' copper mines in Toledo, Cebu and produces copper metal in concentrate with gold and silver as the principal by-products; the profile states CCC exports 100% of its copper production and is pursuing pyrite, magnetite and molybdenum as marketable by-products. The page does not separately describe the concentrator circuit and gives no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified.",
       "geocode_query": null
+    },
+    {
+      "id": "ferbasa-pojuca-metallurgy",
+      "company_id": "ferbasa",
+      "name": "Pojuca metallurgy unit",
+      "location": "Pojuca, Bahia, Brazil",
+      "asset_type": "Ferroalloy metallurgy unit with 14 electric furnaces",
+      "source": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/9688f6d3-f2be-8646-0e91-10a88e71f1d9?origin=2",
+      "source_note": "Ferbasa 2025 results release PDF p.3 states that ore extraction goes almost entirely to the metallurgy unit in Pojuca/BA, where ferroalloys are made in 14 electric furnaces; it also describes two chromium ore extraction units (one underground, one open-pit), two quartz mines and a lime plant in Bahia. No coordinates are given; asset recorded with no coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/9688f6d3-f2be-8646-0e91-10a88e71f1d9?origin=2",
+          "page": 3,
+          "pdf_page": 3,
+          "snippet": "unidade metalúrgica, em Pojuca/BA, onde são produzidas as ferroligas em 14 fornos elétricos"
+        },
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/9688f6d3-f2be-8646-0e91-10a88e71f1d9?origin=2",
+          "page": 3,
+          "pdf_page": 3,
+          "snippet": "duas unidades de extração de minério de cromo (uma subterrânea e outra a céu aberto)"
+        }
+      ]
+    },
+    {
+      "id": "ferbasa-ipueira-mine",
+      "company_id": "ferbasa",
+      "name": "Mina Ipueira (Andorinha)",
+      "location": "Andorinha, Bahia, Brazil",
+      "asset_type": "Chromium mine",
+      "source": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+      "source_note": "Ferbasa FRE 2026 PDF p.180 names Mina Ipueira (Andorinha) under Mineração, and PDF p.5 describes two chromium ore extraction units in Bahia (one underground, one open-pit). The filing gives no coordinates; asset recorded with no coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+          "page": 180,
+          "pdf_page": 180,
+          "snippet": "Mina Ipueira (Andorinha), com foco em sondagem para conversão de recursos do Grupamento Mineiro Jacurici"
+        },
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "duas unidades de extração de minério de cromo (uma subterrânea e outra a céu aberto)"
+        }
+      ]
+    },
+    {
+      "id": "ferbasa-campo-formoso-mine",
+      "company_id": "ferbasa",
+      "name": "Campo Formoso chromium ore production unit",
+      "location": "Campo Formoso, Bahia, Brazil",
+      "asset_type": "Chromium ore production and mineral processing unit",
+      "source": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+      "source_note": "Ferbasa FRE 2026 PDF p.180 names the Unidade de Produção de Minério de Cromo (Campo Formoso/BA) and notes work on the mineral processing area, and PDF p.5 describes two chromium ore extraction units in Bahia (one underground, one open-pit). No coordinates are given; asset recorded with no coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+          "page": 180,
+          "pdf_page": 180,
+          "snippet": "Unidade de Produção de Minério de Cromo (Campo Formoso/BA): Ampliação no setor de Beneficiamento Mineral"
+        },
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "duas unidades de extração de minério de cromo (uma subterrânea e outra a céu aberto)"
+        }
+      ]
     }
   ]
 }

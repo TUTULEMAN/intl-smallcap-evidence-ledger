@@ -2493,6 +2493,127 @@
         "por_dhi_pct": 28.64,
         "dhi_share_difference": 292370500
       }
+    },
+    {
+      "id": "E62",
+      "company_id": "ferbasa",
+      "event_type": "FY2025 results: net revenue R$2,334.5m, adjusted EBITDA R$183.8m, net income R$188.7m",
+      "category": "Operating results",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2026-03-09",
+      "date_as_of": "Results release published 2026-03-09; financial year ended 2025-12-31",
+      "filing_date": "2026-03-09",
+      "report_date": "2026-03-09",
+      "title_original": "Resultados 2025 - Ferbasa",
+      "summary_en": "Ferbasa's Portuguese-language 2025 results release reports net revenue of R$ 2,334.5m (2024: R$ 2,236.7m), adjusted EBITDA of R$ 183.8m (2024: R$ 352.0m) and net income of R$ 188.7m (2024: R$ 327.8m). The original-language table labels the lines 'Receita líquida', 'EBITDA Ajustado' and 'Lucro Líquido'.",
+      "magnitude_text": "Net revenue R$ 2,334.5m, adjusted EBITDA R$ 183.8m and net income R$ 188.7m; net margin 8.08% (derived: 188.7 / 2,334.5).",
+      "magnitude_pct": 8.08,
+      "magnitude_basis": "net income / net revenue (derived)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Portuguese 2025 results release PDF p.5 checked directly; PDF page. Original-language line labels: Receita líquida, EBITDA Ajustado, Lucro Líquido. No English translation filed for this release; numbers quoted in original Portuguese.",
+      "thesis_effect": "watch",
+      "source_url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/9688f6d3-f2be-8646-0e91-10a88e71f1d9?origin=2",
+      "source_type": "B3/CVM results release (Portuguese, PDF)",
+      "structured_fields": {
+        "fiscal_year": 2025,
+        "prior_fiscal_year": 2024,
+        "fiscal_year_end": "2025-12-31",
+        "net_revenue_brl_m": 2334.5,
+        "prior_net_revenue_brl_m": 2236.7,
+        "adjusted_ebitda_brl_m": 183.8,
+        "prior_adjusted_ebitda_brl_m": 352.0,
+        "net_income_brl_m": 188.7,
+        "prior_net_income_brl_m": 327.8,
+        "net_margin_pct": 8.08
+      },
+      "pdf_citations": [
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/9688f6d3-f2be-8646-0e91-10a88e71f1d9?origin=2",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "Receita líquida 602,6 542,6 11,1% 607,5 -0,8% 2.334,5 2.236,7 4,4%"
+        },
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/9688f6d3-f2be-8646-0e91-10a88e71f1d9?origin=2",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "EBITDA Ajustado 4,3 50,8 -91,5% 47,0 -90,9% 183,8 352,0 -47,8%"
+        },
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/9688f6d3-f2be-8646-0e91-10a88e71f1d9?origin=2",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "Lucro Líquido 99,8 46,0 117,0% 126,3 -21,0% 188,7 327,8 -42,4%"
+        }
+      ]
+    },
+    {
+      "id": "E63",
+      "company_id": "ferbasa",
+      "event_type": "FRE 2026: Fundação José Carvalho 50.60% controller; free float 45.31%, non-public block 54.69%",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-08-12",
+      "date_as_of": "FRE 2026 Versao 2 filed 2026-08-12; ownership position dated 2026-04-20",
+      "filing_date": "2026-08-12",
+      "report_date": "2026-04-20",
+      "ownership_date": "2026-04-20",
+      "title_original": "Formulário de Referência 2026 - Versão 2 - Cia Ferro Ligas da Bahia - Ferbasa",
+      "summary_en": "Ferbasa's Portuguese-language Formulário de Referência 2026, Versão 2 identifies Fundação José Carvalho as controller with 178,689,584 shares (50.595% of total) and reports 14,307,400 treasury shares. The capital-distribution table reports 160,029,654 shares in circulation, 45.312% of 353,175,000 total shares; the original-language line is 'Total 160.029.654 45,312%'.",
+      "magnitude_text": "Fundação José Carvalho holds 178,689,584 shares (50.60%); free float is 160,029,654 shares (45.31%) and the non-public block is 193,145,346 shares (54.69%).",
+      "magnitude_pct": 54.69,
+      "magnitude_basis": "non-public shares / total shares (derived)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Portuguese Formulário de Referência 2026 V2 PDF pp.100 and 102 checked directly; PDF pages. Original-language table labels: Acionista controlador, Ações em tesouraria, Ações em circulação; numbers quoted in original Portuguese.",
+      "thesis_effect": "watch",
+      "source_url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+      "source_type": "CVM/B3 Formulário de Referência (Portuguese, PDF)",
+      "structured_fields": {
+        "reference_year": 2026,
+        "reference_version": 2,
+        "ownership_date": "2026-04-20",
+        "controller_shares": 178689584,
+        "total_shares": 353175000,
+        "controller_pct_4dp": 50.595,
+        "controller_pct": 50.6,
+        "treasury_shares": 14307400,
+        "treasury_pct": 4.051,
+        "free_float_shares": 160029654,
+        "free_float_pct": 45.312,
+        "free_float_pct_2dp": 45.31,
+        "non_public_shares": 193145346,
+        "non_public_pct": 54.69,
+        "residual_shares": 148362
+      },
+      "pdf_citations": [
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+          "page": 100,
+          "pdf_page": 100,
+          "snippet": "FUNDAÇÃO JOSÉ CARVALHO 13.962.766/0001-07 Brasil Não Sim 20/04/2026 Não 116.347.784 98,830 62.341.800 26,478 178.689.584 50,595"
+        },
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+          "page": 100,
+          "pdf_page": 100,
+          "snippet": "AÇÕES EM TESOURARIA 125.000 0,106 14.182.400 6,024 14.307.400 4,051"
+        },
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+          "page": 102,
+          "pdf_page": 102,
+          "snippet": "Quantidade ordinárias 1.251.904 1,063% Quantidade preferenciais 158.777.750 67,436% Total 160.029.654 45,312%"
+        }
+      ]
     }
   ]
 }

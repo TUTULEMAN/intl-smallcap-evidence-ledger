@@ -1,6 +1,6 @@
 {
   "note": "Saved DOM snapshot fixture for browser-free static provenance checks. Captured from the app.js render in the browser runner; regenerate after an intentional app.js or data change.",
-  "app_sha256": "4961b88c557655baabbe7ae82e3e307bd7c73f930215cafae8ededf671dafad4",
+  "app_sha256": "4455a8edfee592678c2547bbeb076f1bd303a629ba03f2245c4bc2facf880bcd",
   "styles_sha256": "7c687417acc4447b07b9dd22cd59689f82ce28c3abc9e1d863a1dbb2c0c46a9e",
   "stringBindings": [
     {
@@ -514,6 +514,27 @@
     {
       "view": "dec-Enter",
       "file": "data/companies.json",
+      "field": "companies[26].ticker",
+      "tokens": [
+        "4"
+      ],
+      "text": "FESA4"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[61].event_type",
+      "tokens": [
+        "2025",
+        "2,334.5",
+        "183.8",
+        "188.7"
+      ],
+      "text": "FY2025 results: net revenue R$2,334.5m, adjusted EBITDA R$183.8m, net income R$188.7m"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
       "field": "companies[0].ticker",
       "tokens": [
         "1515"
@@ -708,6 +729,15 @@
     {
       "view": "dec-Enter",
       "file": "data/companies.json",
+      "field": "companies[26].ticker",
+      "tokens": [
+        "4"
+      ],
+      "text": "FESA4"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
       "field": "companies[0].ticker",
       "tokens": [
         "1515"
@@ -880,6 +910,27 @@
         "64.69%"
       ],
       "text": "Annual return: Government promoter shareholding 64.69%"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[26].ticker",
+      "tokens": [
+        "4"
+      ],
+      "text": "FESA4"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[62].event_type",
+      "tokens": [
+        "2026",
+        "50.60%",
+        "45.31%",
+        "54.69%"
+      ],
+      "text": "FRE 2026: Fundação José Carvalho 50.60% controller; free float 45.31%, non-public block 54.69%"
     },
     {
       "view": "dec-Hold",
@@ -1257,6 +1308,27 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[26].ticker",
+      "tokens": [
+        "4"
+      ],
+      "text": "FESA4"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[61].event_type",
+      "tokens": [
+        "2025",
+        "2,334.5",
+        "183.8",
+        "188.7"
+      ],
+      "text": "FY2025 results: net revenue R$2,334.5m, adjusted EBITDA R$183.8m, net income R$188.7m"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[16].ticker",
       "tokens": [],
       "text": "IBST"
@@ -1549,6 +1621,15 @@
       "field": "companies[24].ticker",
       "tokens": [],
       "text": "PX"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[26].ticker",
+      "tokens": [
+        "4"
+      ],
+      "text": "FESA4"
     },
     {
       "view": "dec-Hold",
@@ -4024,6 +4105,140 @@
         "26"
       ],
       "text": "https://backend.moil.nic.in/getFiles/public/document/69c3c544f0-annual-return-2025-26.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[62].date",
+      "tokens": [
+        "2026-08-12"
+      ],
+      "text": "2026-08-12"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[26].ticker",
+      "tokens": [
+        "4"
+      ],
+      "text": "FESA4"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[26].exchange",
+      "tokens": [
+        "3"
+      ],
+      "text": "B3"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[62].event_type",
+      "tokens": [
+        "2026",
+        "50.60%",
+        "45.31%",
+        "54.69%"
+      ],
+      "text": "FRE 2026: Fundação José Carvalho 50.60% controller; free float 45.31%, non-public block 54.69%"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[62].title_original",
+      "tokens": [
+        "2026",
+        "2"
+      ],
+      "text": "Formulário de Referência 2026 - Versão 2 - Cia Ferro Ligas da Bahia - Ferbasa"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[62].summary_en",
+      "tokens": [
+        "2026,",
+        "2",
+        "178,689,584",
+        "50.595%",
+        "14,307,400",
+        "160,029,654",
+        "45.312%",
+        "353,175,000",
+        "160.029",
+        "654",
+        "45,312%"
+      ],
+      "text": "Ferbasa's Portuguese-language Formulário de Referência 2026, Versão 2 identifies Fundação José Carvalho as controller with 178,689,584 shares (50.595% of total) and reports 14,307,400 treasury shares. The capital-distribution table reports 160,029,654 shares in circulation, 45.312% of 353,175,000 total shares; the original-language line is 'Total 160.029.654 45,312%'."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[62].magnitude_text",
+      "tokens": [
+        "178,689,584",
+        "50.60%",
+        "160,029,654",
+        "45.31%",
+        "193,145,346",
+        "54.69%"
+      ],
+      "text": "Fundação José Carvalho holds 178,689,584 shares (50.60%); free float is 160,029,654 shares (45.31%) and the non-public block is 193,145,346 shares (54.69%)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[62].confidence_note",
+      "tokens": [
+        "2026",
+        "2",
+        "100",
+        "102"
+      ],
+      "text": "Portuguese Formulário de Referência 2026 V2 PDF pp.100 and 102 checked directly; PDF pages. Original-language table labels: Acionista controlador, Ações em tesouraria, Ações em circulação; numbers quoted in original Portuguese."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[62].source_type",
+      "tokens": [
+        "3"
+      ],
+      "text": "CVM/B3 Formulário de Referência (Portuguese, PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[62].source_url",
+      "tokens": [
+        "2",
+        "71",
+        "73",
+        "4",
+        "4",
+        "0",
+        "41",
+        "8",
+        "5",
+        "8",
+        "7",
+        "3660",
+        "6",
+        "9828277",
+        "7",
+        "2",
+        "648",
+        "55",
+        "2",
+        "1",
+        "8783",
+        "05",
+        "2"
+      ],
+      "text": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2"
     },
     {
       "view": "ledger",
@@ -7601,6 +7816,139 @@
     {
       "view": "ledger",
       "file": "data/evidence.json",
+      "field": "rows[61].date",
+      "tokens": [
+        "2026-03-09"
+      ],
+      "text": "2026-03-09"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[26].ticker",
+      "tokens": [
+        "4"
+      ],
+      "text": "FESA4"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[26].exchange",
+      "tokens": [
+        "3"
+      ],
+      "text": "B3"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[61].event_type",
+      "tokens": [
+        "2025",
+        "2,334.5",
+        "183.8",
+        "188.7"
+      ],
+      "text": "FY2025 results: net revenue R$2,334.5m, adjusted EBITDA R$183.8m, net income R$188.7m"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[61].title_original",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Resultados 2025 - Ferbasa"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[61].summary_en",
+      "tokens": [
+        "2025",
+        "2,334.5",
+        "2024",
+        "2,236.7",
+        "183.8",
+        "2024",
+        "352.0",
+        "188.7",
+        "2024",
+        "327.8"
+      ],
+      "text": "Ferbasa's Portuguese-language 2025 results release reports net revenue of R$ 2,334.5m (2024: R$ 2,236.7m), adjusted EBITDA of R$ 183.8m (2024: R$ 352.0m) and net income of R$ 188.7m (2024: R$ 327.8m). The original-language table labels the lines 'Receita líquida', 'EBITDA Ajustado' and 'Lucro Líquido'."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[61].magnitude_text",
+      "tokens": [
+        "2,334.5",
+        "183.8",
+        "188.7",
+        "8.08%",
+        "188.7",
+        "2,334.5"
+      ],
+      "text": "Net revenue R$ 2,334.5m, adjusted EBITDA R$ 183.8m and net income R$ 188.7m; net margin 8.08% (derived: 188.7 / 2,334.5)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[61].confidence_note",
+      "tokens": [
+        "2025",
+        "5"
+      ],
+      "text": "Portuguese 2025 results release PDF p.5 checked directly; PDF page. Original-language line labels: Receita líquida, EBITDA Ajustado, Lucro Líquido. No English translation filed for this release; numbers quoted in original Portuguese."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[61].source_type",
+      "tokens": [
+        "3"
+      ],
+      "text": "B3/CVM results release (Portuguese, PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[61].source_url",
+      "tokens": [
+        "2",
+        "71",
+        "73",
+        "4",
+        "4",
+        "0",
+        "41",
+        "8",
+        "5",
+        "8",
+        "7",
+        "3660",
+        "6",
+        "9688",
+        "6",
+        "3",
+        "2",
+        "8646",
+        "0",
+        "91",
+        "10",
+        "88",
+        "71",
+        "1",
+        "9",
+        "2"
+      ],
+      "text": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/9688f6d3-f2be-8646-0e91-10a88e71f1d9?origin=2"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
       "field": "rows[11].date",
       "tokens": [
         "2026-02-27"
@@ -9330,6 +9678,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[0].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[0].thesis",
       "tokens": [],
       "text": "Low-coverage limestone and copper extractor with a dominant domestic quarry and a new Chilean copper mine that could shift the earnings mix."
@@ -9485,6 +9840,13 @@
         "4041"
       ],
       "text": "4041"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[1].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
     },
     {
       "view": "contracts",
@@ -9707,6 +10069,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[2].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Standard"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[2].thesis",
       "tokens": [
         "5"
@@ -9902,6 +10271,13 @@
         "5707"
       ],
       "text": "5707"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[3].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
     },
     {
       "view": "contracts",
@@ -10105,6 +10481,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[4].exchange",
+      "tokens": [],
+      "text": "KOSPI"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[4].thesis",
       "tokens": [],
       "text": "Asset-heavy zinc smelter trading below tangible asset value; return hinge on smelter normalisation, environmental capex completion and the value of its Korea Zinc stake."
@@ -10256,6 +10639,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[5].exchange",
+      "tokens": [],
+      "text": "KOSPI"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[5].thesis",
       "tokens": [],
       "text": "Deep-asset petrochemical and fibre producer with a cash-rich balance sheet; value is protected only if treasury shares are cancelled rather than used for control or related-party transactions."
@@ -10392,6 +10782,13 @@
         "460860"
       ],
       "text": "460860"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[6].exchange",
+      "tokens": [],
+      "text": "KOSPI"
     },
     {
       "view": "contracts",
@@ -10548,6 +10945,13 @@
       "field": "companies[7].ticker",
       "tokens": [],
       "text": "SZG"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[7].exchange",
+      "tokens": [],
+      "text": "Xetra (MDAX)"
     },
     {
       "view": "contracts",
@@ -10722,6 +11126,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[8].exchange",
+      "tokens": [],
+      "text": "Euronext Brussels"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[8].thesis",
       "tokens": [
         "200"
@@ -10892,6 +11303,13 @@
       "field": "companies[9].ticker",
       "tokens": [],
       "text": "HDD"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[9].exchange",
+      "tokens": [],
+      "text": "Xetra"
     },
     {
       "view": "contracts",
@@ -11104,6 +11522,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[10].exchange",
+      "tokens": [],
+      "text": "Xetra (SDAX)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[10].thesis",
       "tokens": [
         "1.7",
@@ -11266,6 +11691,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[11].exchange",
+      "tokens": [],
+      "text": "Nasdaq Helsinki"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[11].thesis",
       "tokens": [
         "12",
@@ -11416,6 +11848,13 @@
       "field": "companies[12].ticker",
       "tokens": [],
       "text": "BULTEN"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[12].exchange",
+      "tokens": [],
+      "text": "Nasdaq Stockholm"
     },
     {
       "view": "contracts",
@@ -11618,6 +12057,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[13].exchange",
+      "tokens": [],
+      "text": "Borsa Italiana (Milan)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[13].thesis",
       "tokens": [
         "2.97"
@@ -11758,6 +12204,13 @@
       "field": "companies[14].ticker",
       "tokens": [],
       "text": "MOIL"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[14].exchange",
+      "tokens": [],
+      "text": "NSE / BSE"
     },
     {
       "view": "contracts",
@@ -12006,6 +12459,13 @@
       "field": "companies[15].ticker",
       "tokens": [],
       "text": "SFR"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[15].exchange",
+      "tokens": [],
+      "text": "London Stock Exchange Main Market"
     },
     {
       "view": "contracts",
@@ -12266,6 +12726,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[16].exchange",
+      "tokens": [],
+      "text": "London Stock Exchange Main Market"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[16].thesis",
       "tokens": [],
       "text": "UK clay brick and concrete products manufacturer with a network of factories, quarries and distribution sites, whose earnings track UK housing and repair, maintenance and improvement demand. The case depends on whether the Atlas and Nostell investments and cost actions lift returns as the market recovers and net debt falls."
@@ -12507,6 +12974,13 @@
       "field": "companies[17].ticker",
       "tokens": [],
       "text": "FORT"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[17].exchange",
+      "tokens": [],
+      "text": "London Stock Exchange Main Market"
     },
     {
       "view": "contracts",
@@ -12793,6 +13267,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[18].exchange",
+      "tokens": [],
+      "text": "NSE / BSE"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[18].thesis",
       "tokens": [
         "26"
@@ -12970,6 +13451,13 @@
         "2015"
       ],
       "text": "2015"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[19].exchange",
+      "tokens": [],
+      "text": "TWSE"
     },
     {
       "view": "contracts",
@@ -13155,6 +13643,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[20].exchange",
+      "tokens": [],
+      "text": "TWSE"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[20].thesis",
       "tokens": [],
       "text": "Taiwan's electric-arc-furnace producer of H-beams, sections and rebar runs plants in Taoyuan, Miaoli and Kaohsiung, so the case depends on scrap spreads, domestic construction and public-works steel demand and plant utilisation."
@@ -13317,6 +13812,13 @@
       "field": "companies[21].ticker",
       "tokens": [],
       "text": "TPIPL"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[21].exchange",
+      "tokens": [],
+      "text": "SET"
     },
     {
       "view": "contracts",
@@ -13486,6 +13988,13 @@
       "field": "companies[22].ticker",
       "tokens": [],
       "text": "TSTH"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[22].exchange",
+      "tokens": [],
+      "text": "SET"
     },
     {
       "view": "contracts",
@@ -13681,6 +14190,13 @@
       "field": "companies[23].ticker",
       "tokens": [],
       "text": "CMSB"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[23].exchange",
+      "tokens": [],
+      "text": "Bursa Malaysia Main Market"
     },
     {
       "view": "contracts",
@@ -13908,6 +14424,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[24].exchange",
+      "tokens": [],
+      "text": "Philippine Stock Exchange"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[24].thesis",
       "tokens": [
         "2028,",
@@ -14126,6 +14649,13 @@
       "field": "companies[25].ticker",
       "tokens": [],
       "text": "AT"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[25].exchange",
+      "tokens": [],
+      "text": "Philippine Stock Exchange"
     },
     {
       "view": "contracts",
@@ -14382,6 +14912,264 @@
       "field": "assets[43].name",
       "tokens": [],
       "text": "Carmen Copper concentrator (Toledo, Cebu)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[26].ticker",
+      "tokens": [
+        "4"
+      ],
+      "text": "FESA4"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[26].exchange",
+      "tokens": [
+        "3"
+      ],
+      "text": "B3"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[26].thesis",
+      "tokens": [
+        "14",
+        "2025",
+        "50.60%",
+        "45.31%"
+      ],
+      "text": "Ferbasa is a vertically integrated Bahia ferroalloys producer with chromium and quartz mines, lime and 14 electric furnaces at Pojuca; 2025 profit fell with ferroalloy prices while Fundação José Carvalho controls 50.60% and the free float is 45.31%."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[26].kill_criteria[0]",
+      "tokens": [
+        "2024"
+      ],
+      "text": "Chromium or silicon ferroalloy prices stay weak enough to keep EBITDA and net income well below 2024 levels."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[26].kill_criteria[1]",
+      "tokens": [],
+      "text": "Ore grades, furnace availability or energy costs at Pojuca or the Bahia mines raise unit costs faster than alloy prices."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[26].kill_criteria[2]",
+      "tokens": [],
+      "text": "Fundação José Carvalho changes the control or capital structure in a way that disadvantages preferred shareholders."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[26].kill_criteria[3]",
+      "tokens": [],
+      "text": "Environmental, licensing or tailings problems at the Bahia mines or Pojuca furnaces require heavy spending or stop output."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[62].date",
+      "tokens": [
+        "2026-08-12"
+      ],
+      "text": "2026-08-12"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[62].event_type",
+      "tokens": [
+        "2026",
+        "50.60%",
+        "45.31%",
+        "54.69%"
+      ],
+      "text": "FRE 2026: Fundação José Carvalho 50.60% controller; free float 45.31%, non-public block 54.69%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[62].magnitude_text",
+      "tokens": [
+        "178,689,584",
+        "50.60%",
+        "160,029,654",
+        "45.31%",
+        "193,145,346",
+        "54.69%"
+      ],
+      "text": "Fundação José Carvalho holds 178,689,584 shares (50.60%); free float is 160,029,654 shares (45.31%) and the non-public block is 193,145,346 shares (54.69%)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[61].date",
+      "tokens": [
+        "2026-03-09"
+      ],
+      "text": "2026-03-09"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[61].event_type",
+      "tokens": [
+        "2025",
+        "2,334.5",
+        "183.8",
+        "188.7"
+      ],
+      "text": "FY2025 results: net revenue R$2,334.5m, adjusted EBITDA R$183.8m, net income R$188.7m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[61].magnitude_text",
+      "tokens": [
+        "2,334.5",
+        "183.8",
+        "188.7",
+        "8.08%",
+        "188.7",
+        "2,334.5"
+      ],
+      "text": "Net revenue R$ 2,334.5m, adjusted EBITDA R$ 183.8m and net income R$ 188.7m; net margin 8.08% (derived: 188.7 / 2,334.5)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[26].market_cap.value",
+      "tokens": [
+        "2,039.00"
+      ],
+      "text": "2,039.00"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[26].market_cap.unit",
+      "tokens": [],
+      "text": "BRL m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[26].market_cap.as_of",
+      "tokens": [
+        "2026-12-23"
+      ],
+      "text": "2026-12-23"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[26].market_cap.note",
+      "tokens": [
+        "3",
+        "2026-12-23",
+        "24",
+        "3",
+        "8.00",
+        "117,725,000",
+        "4",
+        "4.66",
+        "235,450,000",
+        "2,039.00",
+        "117,725,000",
+        "8.00",
+        "235,450,000",
+        "4.66",
+        "1,000,000",
+        "2,038.997",
+        "3",
+        "2026-12-26",
+        "2026",
+        "2",
+        "117,725,000",
+        "235,450,000",
+        "353,175,000",
+        "3"
+      ],
+      "text": "B3 COTAHIST daily file for 2026-12-23 (latest file available; the 24 December file was not posted at check time): FESA3 close R$8.00 on 117,725,000 ON shares and FESA4 close R$4.66 on 235,450,000 PN shares. Market cap BRL 2,039.00m = (117,725,000 x 8.00 + 235,450,000 x 4.66) / 1,000,000 = 2,038.997m; the price date is 3 days before 2026-12-26. Share classes from the FRE 2026 V2 share table (117,725,000 ON + 235,450,000 PN = 353,175,000). The B3 free quote file is in Portuguese (COTAHIST); price fields are numeric close prices."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[26].free_float.value",
+      "tokens": [
+        "45.31%"
+      ],
+      "text": "45.31%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[26].free_float.note",
+      "tokens": [
+        "2026",
+        "2",
+        "102",
+        "20",
+        "04",
+        "2026",
+        "160,029,654,",
+        "45.312%",
+        "353,175,000",
+        "1,251,904",
+        "158,777,750",
+        "193,145,346",
+        "54.69%",
+        "178,689,584",
+        "14,307,400",
+        "148,362",
+        "160,029,654",
+        "193,145,346",
+        "353,175,000",
+        "45.31%",
+        "54.69%",
+        "100.00%",
+        "0.01"
+      ],
+      "text": "FRE 2026 V2 PDF p.102 (last change 20/04/2026): shares in circulation 160,029,654, 45.312% of 353,175,000 shares (1,251,904 ON and 158,777,750 PN). Non-public block is 193,145,346 shares = 54.69% (controller 178,689,584 + treasury 14,307,400 + 148,362 residual). Check: 160,029,654 + 193,145,346 = 353,175,000; 45.31% + 54.69% = 100.00% within 0.01pp."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[44].name",
+      "tokens": [],
+      "text": "Pojuca metallurgy unit"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[45].name",
+      "tokens": [],
+      "text": "Mina Ipueira (Andorinha)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[46].name",
+      "tokens": [],
+      "text": "Campo Formoso chromium ore production unit"
     },
     {
       "view": "contracts",
@@ -14960,6 +15748,36 @@
         "2026-04-20"
       ],
       "text": "2026-04-20"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[26].ticker",
+      "tokens": [
+        "4"
+      ],
+      "text": "FESA4"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[61].event_type",
+      "tokens": [
+        "2025",
+        "2,334.5",
+        "183.8",
+        "188.7"
+      ],
+      "text": "FY2025 results: net revenue R$2,334.5m, adjusted EBITDA R$183.8m, net income R$188.7m"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[61].date",
+      "tokens": [
+        "2026-03-09"
+      ],
+      "text": "2026-03-09"
     },
     {
       "view": "monday",
@@ -19747,6 +20565,194 @@
     },
     {
       "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[44].name",
+      "tokens": [],
+      "text": "Pojuca metallurgy unit"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[26].name",
+      "tokens": [],
+      "text": "Companhia Ferro Ligas da Bahia - Ferbasa"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[26].ticker",
+      "tokens": [
+        "4"
+      ],
+      "text": "FESA4"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[26].country",
+      "tokens": [],
+      "text": "Brazil"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[44].asset_type",
+      "tokens": [
+        "14"
+      ],
+      "text": "Ferroalloy metallurgy unit with 14 electric furnaces"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[44].location",
+      "tokens": [],
+      "text": "Pojuca, Bahia, Brazil"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ferbasa-pojuca-metallurgy.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[44].source_note",
+      "tokens": [
+        "2025",
+        "3",
+        "14"
+      ],
+      "text": "Ferbasa 2025 results release PDF p.3 states that ore extraction goes almost entirely to the metallurgy unit in Pojuca/BA, where ferroalloys are made in 14 electric furnaces; it also describes two chromium ore extraction units (one underground, one open-pit), two quartz mines and a lime plant in Bahia. No coordinates are given; asset recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[45].name",
+      "tokens": [],
+      "text": "Mina Ipueira (Andorinha)"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[26].name",
+      "tokens": [],
+      "text": "Companhia Ferro Ligas da Bahia - Ferbasa"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[26].ticker",
+      "tokens": [
+        "4"
+      ],
+      "text": "FESA4"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[26].country",
+      "tokens": [],
+      "text": "Brazil"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[45].asset_type",
+      "tokens": [],
+      "text": "Chromium mine"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[45].location",
+      "tokens": [],
+      "text": "Andorinha, Bahia, Brazil"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ferbasa-ipueira-mine.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[45].source_note",
+      "tokens": [
+        "2026",
+        "180",
+        "5"
+      ],
+      "text": "Ferbasa FRE 2026 PDF p.180 names Mina Ipueira (Andorinha) under Mineração, and PDF p.5 describes two chromium ore extraction units in Bahia (one underground, one open-pit). The filing gives no coordinates; asset recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[46].name",
+      "tokens": [],
+      "text": "Campo Formoso chromium ore production unit"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[26].name",
+      "tokens": [],
+      "text": "Companhia Ferro Ligas da Bahia - Ferbasa"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[26].ticker",
+      "tokens": [
+        "4"
+      ],
+      "text": "FESA4"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[26].country",
+      "tokens": [],
+      "text": "Brazil"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[46].asset_type",
+      "tokens": [],
+      "text": "Chromium ore production and mineral processing unit"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[46].location",
+      "tokens": [],
+      "text": "Campo Formoso, Bahia, Brazil"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ferbasa-campo-formoso-mine.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[46].source_note",
+      "tokens": [
+        "2026",
+        "180",
+        "5"
+      ],
+      "text": "Ferbasa FRE 2026 PDF p.180 names the Unidade de Produção de Minério de Cromo (Campo Formoso/BA) and notes work on the mineral processing area, and PDF p.5 describes two chromium ore extraction units in Bahia (one underground, one open-pit). No coordinates are given; asset recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -21258,6 +22264,139 @@
         "2025"
       ],
       "text": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[61].date",
+      "tokens": [
+        "2026-03-09"
+      ],
+      "text": "2026-03-09"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[26].ticker",
+      "tokens": [
+        "4"
+      ],
+      "text": "FESA4"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[26].exchange",
+      "tokens": [
+        "3"
+      ],
+      "text": "B3"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[61].event_type",
+      "tokens": [
+        "2025",
+        "2,334.5",
+        "183.8",
+        "188.7"
+      ],
+      "text": "FY2025 results: net revenue R$2,334.5m, adjusted EBITDA R$183.8m, net income R$188.7m"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[61].title_original",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Resultados 2025 - Ferbasa"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[61].summary_en",
+      "tokens": [
+        "2025",
+        "2,334.5",
+        "2024",
+        "2,236.7",
+        "183.8",
+        "2024",
+        "352.0",
+        "188.7",
+        "2024",
+        "327.8"
+      ],
+      "text": "Ferbasa's Portuguese-language 2025 results release reports net revenue of R$ 2,334.5m (2024: R$ 2,236.7m), adjusted EBITDA of R$ 183.8m (2024: R$ 352.0m) and net income of R$ 188.7m (2024: R$ 327.8m). The original-language table labels the lines 'Receita líquida', 'EBITDA Ajustado' and 'Lucro Líquido'."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[61].magnitude_text",
+      "tokens": [
+        "2,334.5",
+        "183.8",
+        "188.7",
+        "8.08%",
+        "188.7",
+        "2,334.5"
+      ],
+      "text": "Net revenue R$ 2,334.5m, adjusted EBITDA R$ 183.8m and net income R$ 188.7m; net margin 8.08% (derived: 188.7 / 2,334.5)."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[61].confidence_note",
+      "tokens": [
+        "2025",
+        "5"
+      ],
+      "text": "Portuguese 2025 results release PDF p.5 checked directly; PDF page. Original-language line labels: Receita líquida, EBITDA Ajustado, Lucro Líquido. No English translation filed for this release; numbers quoted in original Portuguese."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[61].source_type",
+      "tokens": [
+        "3"
+      ],
+      "text": "B3/CVM results release (Portuguese, PDF)"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[61].source_url",
+      "tokens": [
+        "2",
+        "71",
+        "73",
+        "4",
+        "4",
+        "0",
+        "41",
+        "8",
+        "5",
+        "8",
+        "7",
+        "3660",
+        "6",
+        "9688",
+        "6",
+        "3",
+        "2",
+        "8646",
+        "0",
+        "91",
+        "10",
+        "88",
+        "71",
+        "1",
+        "9",
+        "2"
+      ],
+      "text": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/9688f6d3-f2be-8646-0e91-10a88e71f1d9?origin=2"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -24008,8 +25147,8 @@
         "country": "All",
         "text": ""
       },
-      "shown": "18",
-      "rowCount": 18,
+      "shown": "19",
+      "rowCount": 19,
       "visibleRowIds": [
         "E01",
         "E03",
@@ -24028,12 +25167,13 @@
         "E51",
         "E53",
         "E55",
-        "E58"
+        "E58",
+        "E62"
       ],
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
-      "provId": "fig-8a4d2421ab88831c",
-      "modalText": "18 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 a86764a5c91d6775fc474127176e4b498a3149232c4b6ffdf0de9e31b4c974c0 · id fig-8a4d2421ab88831c"
+      "provId": "fig-8a4d2521ab8884cf",
+      "modalText": "19 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 0bfcb88dea74a03fe0f809f1b3f76afaf80af5bec230ea0546a85f4dae149282 · id fig-8a4d2521ab8884cf"
     },
     {
       "name": "country",
@@ -24056,7 +25196,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 a86764a5c91d6775fc474127176e4b498a3149232c4b6ffdf0de9e31b4c974c0 · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 0bfcb88dea74a03fe0f809f1b3f76afaf80af5bec230ea0546a85f4dae149282 · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -24077,7 +25217,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 a86764a5c91d6775fc474127176e4b498a3149232c4b6ffdf0de9e31b4c974c0 · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 0bfcb88dea74a03fe0f809f1b3f76afaf80af5bec230ea0546a85f4dae149282 · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -24099,7 +25239,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 a86764a5c91d6775fc474127176e4b498a3149232c4b6ffdf0de9e31b4c974c0 · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 0bfcb88dea74a03fe0f809f1b3f76afaf80af5bec230ea0546a85f4dae149282 · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -24121,7 +25261,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 a86764a5c91d6775fc474127176e4b498a3149232c4b6ffdf0de9e31b4c974c0 · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 0bfcb88dea74a03fe0f809f1b3f76afaf80af5bec230ea0546a85f4dae149282 · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -24142,7 +25282,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 a86764a5c91d6775fc474127176e4b498a3149232c4b6ffdf0de9e31b4c974c0 · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 0bfcb88dea74a03fe0f809f1b3f76afaf80af5bec230ea0546a85f4dae149282 · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -24161,7 +25301,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 a86764a5c91d6775fc474127176e4b498a3149232c4b6ffdf0de9e31b4c974c0 · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 0bfcb88dea74a03fe0f809f1b3f76afaf80af5bec230ea0546a85f4dae149282 · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -24353,6 +25493,13 @@
       "marketCap": "Market cap: 46,772.26 PHP m at 2026-12-23 (PSE EDGE stock data page as of 2026-12-23 02:50 PM: stated market capitalization PHP 46,772,260,650.36, which equals 3,559,532,774 outstanding shares x previous close PHP 13.14 (the page states the market cap; the multiplication is a check). Last traded price at that time was PHP 13.40, which gives 3,559,532,774 x 13.40 = PHP 47,697,739,171.60 (difference PHP 925,478,521.24). The stated market cap uses the previous close; both prices are shown and the stated value is recorded.)",
       "freeFloat": "Free float: 26.03% (POR-1 at 30 September 2026: public ownership percentage 26.03%, total number of shares owned by the public 926,415,422, total number of non-public shares 2,633,117,352, total outstanding shares 3,559,532,774 (treasury 0). PSE stock data page as of 2026-12-23 02:50 PM also lists free float level 26.03%. Check: 926,415,422 + 2,633,117,352 = 3,559,532,774; 26.03% + 73.97% = 100.00% within 0.02pp (share-derived percentages rounded to two decimals).)",
       "physicalAssets": "Physical assets: Toledo copper mine (Carmen Copper Corporation): asset registered, no free image check yet; Carmen Copper concentrator (Toledo, Cebu): asset registered, no free image check yet",
+      "derivedLabels": []
+    },
+    {
+      "name": "Companhia Ferro Ligas da Bahia - Ferbasa",
+      "marketCap": "Market cap: 2,039.00 BRL m at 2026-12-23 (B3 COTAHIST daily file for 2026-12-23 (latest file available; the 24 December file was not posted at check time): FESA3 close R$8.00 on 117,725,000 ON shares and FESA4 close R$4.66 on 235,450,000 PN shares. Market cap BRL 2,039.00m = (117,725,000 x 8.00 + 235,450,000 x 4.66) / 1,000,000 = 2,038.997m; the price date is 3 days before 2026-12-26. Share classes from the FRE 2026 V2 share table (117,725,000 ON + 235,450,000 PN = 353,175,000). The B3 free quote file is in Portuguese (COTAHIST); price fields are numeric close prices.)",
+      "freeFloat": "Free float: 45.31% (FRE 2026 V2 PDF p.102 (last change 20/04/2026): shares in circulation 160,029,654, 45.312% of 353,175,000 shares (1,251,904 ON and 158,777,750 PN). Non-public block is 193,145,346 shares = 54.69% (controller 178,689,584 + treasury 14,307,400 + 148,362 residual). Check: 160,029,654 + 193,145,346 = 353,175,000; 45.31% + 54.69% = 100.00% within 0.01pp.)",
+      "physicalAssets": "Physical assets: Pojuca metallurgy unit: asset registered, no free image check yet; Mina Ipueira (Andorinha): asset registered, no free image check yet; Campo Formoso chromium ore production unit: asset registered, no free image check yet",
       "derivedLabels": []
     }
   ]

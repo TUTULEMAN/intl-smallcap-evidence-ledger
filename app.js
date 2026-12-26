@@ -433,7 +433,7 @@
       const linkRow = (r) => `<div class="ev-link"><span class="d" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "date"))}">${esc(r.date)}</span><span class="chip ${r.thesis_effect}">${esc(r.thesis_effect)}</span><span><span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "event_type"))}">${esc(r.event_type)}</span>. <span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "magnitude_text"))}">${esc(r.magnitude_text)}</span> <a href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer">source ↗</a>${extraLinks(r)}</span></div>`;
       h += `<div class="contract">
         <div class="contract-top">
-          <div><h3>${esc(c.name)}</h3><div class="meta"><span data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.ticker)}</span> · ${esc(c.exchange)} · ${esc(c.country)} · ${esc(c.sector)} · lifecycle: ${esc(c.lifecycle)}</div></div>
+          <div><h3>${esc(c.name)}</h3><div class="meta"><span data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.ticker)}</span> · <span data-pf="data/companies.json" data-pd="${esc(coPath(c, "exchange"))}">${esc(c.exchange)}</span> · ${esc(c.country)} · ${esc(c.sector)} · lifecycle: ${esc(c.lifecycle)}</div></div>
           <div>${rows.map((r) => `<span class="chip ${r.thesis_effect}">${esc(r.thesis_effect)}</span>`).slice(0, 4).join(" ")}</div>
         </div>
         <div class="thesis"><strong>Thesis:</strong> <span data-pf="data/companies.json" data-pd="${esc(coPath(c, "thesis"))}">${esc(c.thesis)}</span></div>

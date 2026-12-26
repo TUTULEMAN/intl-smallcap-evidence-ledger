@@ -1141,6 +1141,96 @@
         "at-carmen-concentrator"
       ],
       "not_verified": "The sources give no asset coordinates; both assets are recorded without coordinates and not geocoded. The reason 1,472,500,000 outstanding shares are not listed in the 30 September 2026 report is not stated (not verified). DHI's 30 September 2026 POR holding of 1,019,570,792 shares is 292,370,500 shares above the 727,200,292 shares in its 7 August 2026 filing and is not reconciled (not verified). Whether DHI is a subsidiary of SMIC and the reported Sy-family group stake (54.48% on the filed DHI stake or 62.69% on the POR DHI figure) are not verified from the PSE filings read here. Current December 2026 free float and any post-September 2026 share count change are not verified."
+    },
+    {
+      "id": "ferbasa",
+      "name": "Companhia Ferro Ligas da Bahia - Ferbasa",
+      "local_name": "Cia. Ferro Ligas da Bahia - Ferbasa",
+      "ticker": "FESA4",
+      "exchange": "B3",
+      "country": "Brazil",
+      "region": "Brazil",
+      "sector": "Chromium and silicon ferroalloys, mining and lime",
+      "lifecycle": "Mature / cyclical",
+      "market_cap": {
+        "value": "2,039.00",
+        "unit": "BRL m",
+        "as_of": "2026-12-23",
+        "source": "https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_D23122026.ZIP",
+        "note": "B3 COTAHIST daily file for 2026-12-23 (latest file available; the 24 December file was not posted at check time): FESA3 close R$8.00 on 117,725,000 ON shares and FESA4 close R$4.66 on 235,450,000 PN shares. Market cap BRL 2,039.00m = (117,725,000 x 8.00 + 235,450,000 x 4.66) / 1,000,000 = 2,038.997m; the price date is 3 days before 2026-12-26. Share classes from the FRE 2026 V2 share table (117,725,000 ON + 235,450,000 PN = 353,175,000). The B3 free quote file is in Portuguese (COTAHIST); price fields are numeric close prices.",
+        "value_check": {
+          "price_as_of": "2026-12-23",
+          "legs": [
+            {
+              "class": "FESA3",
+              "price_local": 8.0,
+              "share_count": 117725000
+            },
+            {
+              "class": "FESA4",
+              "price_local": 4.66,
+              "share_count": 235450000
+            }
+          ],
+          "rounding_m": 0.01
+        }
+      },
+      "share_count": {
+        "value": 353175000,
+        "unit": "shares",
+        "as_of": "2026-04-20",
+        "source": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+        "note": "FRE 2026 Versao 2 PDF p.100 share table: 117,725,000 ON (ordinary) shares and 235,450,000 PN (preferred) shares, total 353,175,000; the capital-distribution table last-change date is 20/04/2026 (p.102)."
+      },
+      "controlling_holder": {
+        "name": "Fundação José Carvalho",
+        "stake_pct": "50.60",
+        "as_of": "2026-04-20",
+        "source": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+        "note": "FRE 2026 V2 PDF p.100: Fundação José Carvalho (CNPJ 13.962.766/0001-07) is marked as controller with 178,689,584 shares (98.830% of ON, 26.478% of PN, 50.595% of total). Treasury shares are 14,307,400 (4.051%) on the same table. The free-float table (p.102) reports 160,029,654 shares in circulation (45.312%), excluding controller, related persons, directors and treasury."
+      },
+      "free_float": {
+        "value": "45.31%",
+        "as_of": "2026-04-20",
+        "source": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+        "note": "FRE 2026 V2 PDF p.102 (last change 20/04/2026): shares in circulation 160,029,654, 45.312% of 353,175,000 shares (1,251,904 ON and 158,777,750 PN). Non-public block is 193,145,346 shares = 54.69% (controller 178,689,584 + treasury 14,307,400 + 148,362 residual). Check: 160,029,654 + 193,145,346 = 353,175,000; 45.31% + 54.69% = 100.00% within 0.01pp."
+      },
+      "ownership_check": {
+        "free_float_shares": 160029654,
+        "non_public_shares": 193145346,
+        "total_shares": 353175000,
+        "non_public_pct": 54.69,
+        "controlling_holder_shares": 178689584,
+        "controlling_holder_pct": 50.6,
+        "rounding_pp": 0.01
+      },
+      "listing_check": {
+        "status": "Listed and trading on B3; no suspension, delisting notice or active takeover offer found",
+        "as_of": "2026-12-26",
+        "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesPage/main/3069/overview?language=pt-br",
+        "note": "B3 listed-company overview for Ferbasa (code 3069) checked 2026-12-26 shows the company listed on B3; B3 COTAHIST 2026-12-23 has FESA3 and FESA4 trades. B3 filings and FRE 2026 were checked; only a buyback-program renewal from May 2026 was found, with no suspension, delisting notice or OPA/control offer."
+      },
+      "thesis": "Ferbasa is a vertically integrated Bahia ferroalloys producer with chromium and quartz mines, lime and 14 electric furnaces at Pojuca; 2025 profit fell with ferroalloy prices while Fundação José Carvalho controls 50.60% and the free float is 45.31%.",
+      "kill_criteria": [
+        "Chromium or silicon ferroalloy prices stay weak enough to keep EBITDA and net income well below 2024 levels.",
+        "Ore grades, furnace availability or energy costs at Pojuca or the Bahia mines raise unit costs faster than alloy prices.",
+        "Fundação José Carvalho changes the control or capital structure in a way that disadvantages preferred shareholders.",
+        "Environmental, licensing or tailings problems at the Bahia mines or Pojuca furnaces require heavy spending or stop output."
+      ],
+      "assets": [
+        "ferbasa-pojuca-metallurgy",
+        "ferbasa-ipueira-mine",
+        "ferbasa-campo-formoso-mine"
+      ],
+      "not_verified": "The filings give no coordinates for any of the three assets; all are recorded without coordinates and not geocoded. The FRE 2026 share table does not itemize the 148,362-share residual between controller, treasury and the 160,029,654 free-float total (not verified). Current December 2026 free float and any post-April 2026 share-count change are not verified.",
+      "pdf_citations": [
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+          "page": 102,
+          "pdf_page": 102,
+          "snippet": "Total 160.029.654 45,312%"
+        }
+      ]
     }
   ]
 }
