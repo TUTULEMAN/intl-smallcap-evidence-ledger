@@ -546,6 +546,87 @@
           "snippet": "The Company operates two LDPE plastic resins factories, covering an area of 42.5 rai within IRPC’s petrochemical production center in Rayong Province."
         }
       ]
+    },
+    {
+      "id": "tsth-nts-plant",
+      "company_id": "tata-steel-thailand",
+      "name": "NTS long-steel plant (Bowin)",
+      "location": "Bowin, Sriracha, Chonburi, Thailand",
+      "asset_type": "Scrap-based EAF billet plant, 550,000 tonnes per year, and rolling mill, 800,000 tonnes per year; bars, rebars and wire rods",
+      "source": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+      "source_note": "56-1 One Report 2025-26, PDF p.155: NTS Plant manufactures bars, rebars and wire rods; steel capacity 550,000 tons/year (EAF on scrap) and rolling capacity 800,000 tons/year, at Bowin, Sriracha, Chonburi. The filing gives no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+          "page": 155,
+          "snippet": "NTS Plant: Business Type : Manufacturer of bars, rebars and wire rods"
+        },
+        {
+          "url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+          "page": 155,
+          "snippet": "Steel Capacity (Billet) : 550,000 tons/year (EAF on scrap)"
+        },
+        {
+          "url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+          "page": 155,
+          "snippet": "Rolling Capacity : 800,000 tons/year"
+        }
+      ]
+    },
+    {
+      "id": "tsth-scsc-plant",
+      "company_id": "tata-steel-thailand",
+      "name": "SCSC long-steel plant (Map Ta Phut)",
+      "location": "Map Ta Phut, Rayong, Thailand",
+      "asset_type": "Scrap-based EAF billet plant, 550,000 tonnes per year, and rebar rolling mill, 500,000 tonnes per year",
+      "source": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+      "source_note": "56-1 One Report 2025-26, PDF p.155: SCSC Plant manufactures rebars; steel capacity 550,000 tons/year (EAF on scrap) and rolling capacity 500,000 tons/year, at Map Ta Phut, Rayong. The filing gives no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+          "page": 155,
+          "snippet": "SCSC Plant: Business Type : Manufacturer of rebars"
+        },
+        {
+          "url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+          "page": 155,
+          "snippet": "Steel Capacity (Billet) : 550,000 tons/year (EAF on scrap)"
+        },
+        {
+          "url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+          "page": 155,
+          "snippet": "Rolling Capacity : 500,000 tons/year"
+        }
+      ]
+    },
+    {
+      "id": "tsth-sisco-plant",
+      "company_id": "tata-steel-thailand",
+      "name": "SISCO long-steel plant (Bang Khamode)",
+      "location": "Bang Khamode, Ban Mor, Saraburi, Thailand",
+      "asset_type": "Scrap-based EAF billet plant, 300,000 tonnes per year, and rolling mill, 400,000 tonnes per year; wire rods and small sections",
+      "source": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+      "source_note": "56-1 One Report 2025-26, PDF p.155: SISCO Plant manufactures wire rods and small sections; steel capacity 300,000 tons/year (EAF on scrap) and rolling capacity 400,000 tons/year, at Bang Khamode, Ban Mor, Saraburi. The filing gives no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+          "page": 155,
+          "snippet": "SISCO Plant: Business Type : Manufacturer of wire rods and small sections"
+        },
+        {
+          "url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+          "page": 155,
+          "snippet": "Steel Capacity (Billet) : 300,000 tons/year (EAF on scrap)"
+        },
+        {
+          "url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+          "page": 155,
+          "snippet": "Rolling Capacity : 400,000 tons/year"
+        }
+      ]
     }
   ]
 }

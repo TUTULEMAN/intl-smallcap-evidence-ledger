@@ -439,6 +439,25 @@
     {
       "view": "dec-Enter",
       "file": "data/companies.json",
+      "field": "companies[22].ticker",
+      "tokens": [],
+      "text": "TSTH"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[52].event_type",
+      "tokens": [
+        "2026",
+        "26,389",
+        "2,608",
+        "1,900"
+      ],
+      "text": "FY2026 annual report: revenue THB 26,389m, EBITDA THB 2,608m, profit THB 1,900m"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
       "field": "companies[19].ticker",
       "tokens": [
         "2015"
@@ -617,6 +636,13 @@
       "field": "companies[15].ticker",
       "tokens": [],
       "text": "SFR"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
+      "field": "companies[22].ticker",
+      "tokens": [],
+      "text": "TSTH"
     },
     {
       "view": "dec-Enter",
@@ -907,6 +933,43 @@
         "2026"
       ],
       "text": "FY2026 annual report: statutory loss after non-underlying charges; India order book high"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[22].ticker",
+      "tokens": [],
+      "text": "TSTH"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[52].event_type",
+      "tokens": [
+        "2026",
+        "26,389",
+        "2,608",
+        "1,900"
+      ],
+      "text": "FY2026 annual report: revenue THB 26,389m, EBITDA THB 2,608m, profit THB 1,900m"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[22].ticker",
+      "tokens": [],
+      "text": "TSTH"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[53].event_type",
+      "tokens": [
+        "2026",
+        "67.90%",
+        "26.14%"
+      ],
+      "text": "FY2026 annual report: Tata Steel via T S Global holds 67.90%; free float 26.14%"
     },
     {
       "view": "dec-Hold",
@@ -1328,6 +1391,13 @@
         "4041"
       ],
       "text": "4041"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[22].ticker",
+      "tokens": [],
+      "text": "TSTH"
     },
     {
       "view": "dec-Hold",
@@ -4623,6 +4693,240 @@
         "1783323781"
       ],
       "text": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[52].date",
+      "tokens": [
+        "2026-06-24"
+      ],
+      "text": "2026-06-24"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[22].ticker",
+      "tokens": [],
+      "text": "TSTH"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[22].exchange",
+      "tokens": [],
+      "text": "SET"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[52].event_type",
+      "tokens": [
+        "2026",
+        "26,389",
+        "2,608",
+        "1,900"
+      ],
+      "text": "FY2026 annual report: revenue THB 26,389m, EBITDA THB 2,608m, profit THB 1,900m"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[52].title_original",
+      "tokens": [
+        "56",
+        "1",
+        "2025",
+        "26"
+      ],
+      "text": "Tata Steel (Thailand) Public Company Limited 56-1 One Report 2025-26"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[52].summary_en",
+      "tokens": [
+        "2026",
+        "26,389",
+        "2025",
+        "24,981",
+        "3,023",
+        "2,608",
+        "2,357",
+        "1,900",
+        "2025",
+        "333"
+      ],
+      "text": "Tata Steel (Thailand) reported fiscal 2026 revenue from sales and related services of THB 26,389m (fiscal 2025: THB 24,981m), gross profit of THB 3,023m, EBITDA of THB 2,608m, profit before income tax of THB 2,357m and profit for the year of THB 1,900m (fiscal 2025: THB 333m)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[52].magnitude_text",
+      "tokens": [
+        "26,389",
+        "2,608",
+        "1,900",
+        "7.20%",
+        "1,900",
+        "26,389"
+      ],
+      "text": "Revenue THB 26,389m, EBITDA THB 2,608m and profit for the year THB 1,900m; net profit margin 7.20% (derived: 1,900 / 26,389)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[52].confidence_note",
+      "tokens": [
+        "56",
+        "1",
+        "2025",
+        "26",
+        "6"
+      ],
+      "text": "English 56-1 One Report 2025-26 PDF p.6 checked; page reference is the PDF page."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[52].source_type",
+      "tokens": [
+        "56",
+        "1"
+      ],
+      "text": "SET annual registration statement (56-1 One Report)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[52].source_url",
+      "tokens": [
+        "2026",
+        "06",
+        "1"
+      ],
+      "text": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[53].date",
+      "tokens": [
+        "2026-06-24"
+      ],
+      "text": "2026-06-24"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[22].ticker",
+      "tokens": [],
+      "text": "TSTH"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[22].exchange",
+      "tokens": [],
+      "text": "SET"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[53].event_type",
+      "tokens": [
+        "2026",
+        "67.90%",
+        "26.14%"
+      ],
+      "text": "FY2026 annual report: Tata Steel via T S Global holds 67.90%; free float 26.14%"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[53].title_original",
+      "tokens": [
+        "56",
+        "1",
+        "2025",
+        "26"
+      ],
+      "text": "Tata Steel (Thailand) Public Company Limited 56-1 One Report 2025-26"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[53].summary_en",
+      "tokens": [
+        "22",
+        "2026",
+        "5,718,472,083",
+        "67.90%",
+        "501,317,700",
+        "5.95%",
+        "2,201,751,065",
+        "26.14%",
+        "8,421,540,848",
+        "1",
+        "31",
+        "2026"
+      ],
+      "text": "At 22 May 2026 T S Global Holdings, a wholly owned subsidiary of Tata Steel Limited, held 5,718,472,083 shares (67.90%) and Mr. Threerachai Keeratitechakorn held 501,317,700 shares (5.95%). The company reported free float of 2,201,751,065 shares (26.14%) and 8,421,540,848 paid-up ordinary shares at THB 1 par at 31 March 2026."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[53].magnitude_text",
+      "tokens": [
+        "5,718,472,083",
+        "67.90%",
+        "501,317,700",
+        "5.95%",
+        "22",
+        "2026",
+        "2,201,751,065",
+        "26.14%",
+        "8,421,540,848",
+        "22",
+        "2026",
+        "8,421,540,848"
+      ],
+      "text": "T S Global 5,718,472,083 shares = 67.90% and Mr. Threerachai Keeratitechakorn 501,317,700 shares = 5.95% (both stated, as of 22 May 2026). Free float 2,201,751,065 shares = 26.14% of 8,421,540,848 shares (stated, as of 22 May 2026). The two holders plus free float sum to all 8,421,540,848 shares (exact sum of stated holdings)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[53].confidence_note",
+      "tokens": [
+        "56",
+        "1",
+        "2025",
+        "26",
+        "37",
+        "38"
+      ],
+      "text": "English 56-1 One Report 2025-26 PDF pp.37-38 checked; page references are PDF pages."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[53].source_type",
+      "tokens": [
+        "56",
+        "1"
+      ],
+      "text": "SET annual registration statement (56-1 One Report)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[53].source_url",
+      "tokens": [
+        "2026",
+        "06",
+        "1"
+      ],
+      "text": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf"
     },
     {
       "view": "ledger",
@@ -12163,6 +12467,201 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[22].ticker",
+      "tokens": [],
+      "text": "TSTH"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[22].thesis",
+      "tokens": [],
+      "text": "Tata Steel's Thai long-steel subsidiary runs three scrap-based EAF mills making rebar, wire rods and sections for domestic construction, so the case depends on Thai steel spreads and parent support."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[22].kill_criteria[0]",
+      "tokens": [],
+      "text": "Thai construction demand weakens while scrap and electricity costs stay high, compressing steel spreads."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[22].kill_criteria[1]",
+      "tokens": [],
+      "text": "Imported steel, trade remedies or new domestic capacity pressure rebar and wire-rod prices."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[22].kill_criteria[2]",
+      "tokens": [],
+      "text": "One of the three mills suffers a prolonged outage or fails to meet efficiency targets."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[22].kill_criteria[3]",
+      "tokens": [],
+      "text": "Tata Steel reduces financial or operational support, or related-party terms become less favourable."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[52].date",
+      "tokens": [
+        "2026-06-24"
+      ],
+      "text": "2026-06-24"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[52].event_type",
+      "tokens": [
+        "2026",
+        "26,389",
+        "2,608",
+        "1,900"
+      ],
+      "text": "FY2026 annual report: revenue THB 26,389m, EBITDA THB 2,608m, profit THB 1,900m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[52].magnitude_text",
+      "tokens": [
+        "26,389",
+        "2,608",
+        "1,900",
+        "7.20%",
+        "1,900",
+        "26,389"
+      ],
+      "text": "Revenue THB 26,389m, EBITDA THB 2,608m and profit for the year THB 1,900m; net profit margin 7.20% (derived: 1,900 / 26,389)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[22].market_cap.value",
+      "tokens": [
+        "6,737.23"
+      ],
+      "text": "6,737.23"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[22].market_cap.unit",
+      "tokens": [],
+      "text": "THB m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[22].market_cap.as_of",
+      "tokens": [
+        "2026-12-25"
+      ],
+      "text": "2026-12-25"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[22].market_cap.note",
+      "tokens": [
+        "2026-12-25",
+        "0.80",
+        "8,421.54",
+        "6,737.23",
+        "8,421,540,848",
+        "8,421,540,848",
+        "1",
+        "2026-03-31",
+        "8,421.54",
+        "8,421,540,848",
+        "0.80",
+        "6,737,232,678.40",
+        "6,737.23",
+        "0.01"
+      ],
+      "text": "SET factsheet for TSTH (as of 2026-12-25): price THB 0.80, paid-up capital THB 8,421.54m, market cap THB 6,737.23m. The annual report records THB 8,421,540,848 paid-up capital in 8,421,540,848 ordinary shares at THB 1 par at 2026-03-31; the factsheet's THB 8,421.54m paid-up capital is that figure rounded to two decimals. 8,421,540,848 x THB 0.80 = THB 6,737,232,678.40 = THB 6,737.23m, matching the factsheet within THB 0.01m rounding."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[22].free_float.value",
+      "tokens": [
+        "26.14%"
+      ],
+      "text": "26.14%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[22].free_float.note",
+      "tokens": [
+        "56",
+        "1",
+        "2025",
+        "26",
+        "37",
+        "11,391",
+        "2,201,751,065",
+        "26.14%",
+        "8,421,540,848",
+        "22",
+        "2026",
+        "2026-12-25",
+        "26.14%",
+        "11,127",
+        "22",
+        "2026",
+        "2,201,751,065",
+        "5,718,472,083",
+        "501,317,700",
+        "8,421,540,848",
+        "26.14%",
+        "73.86%",
+        "100.00%"
+      ],
+      "text": "56-1 One Report 2025-26 PDF p.37: 11,391 non-strategic shareholders (free float) held 2,201,751,065 ordinary shares, 26.14% of 8,421,540,848 paid-up shares at 22 May 2026. SET factsheet (2026-12-25) shows the same 26.14% but 11,127 holders at 22 May 2026; the holder count differs and is not reconciled. Check: 2,201,751,065 + 5,718,472,083 + 501,317,700 = 8,421,540,848 shares; 26.14% + 73.86% = 100.00%."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[35].name",
+      "tokens": [],
+      "text": "NTS long-steel plant (Bowin)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[36].name",
+      "tokens": [],
+      "text": "SCSC long-steel plant (Map Ta Phut)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[37].name",
+      "tokens": [],
+      "text": "SISCO long-steel plant (Bang Khamode)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -12617,6 +13116,34 @@
         "2026-07-01"
       ],
       "text": "2026-07-01"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[22].ticker",
+      "tokens": [],
+      "text": "TSTH"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[52].event_type",
+      "tokens": [
+        "2026",
+        "26,389",
+        "2,608",
+        "1,900"
+      ],
+      "text": "FY2026 annual report: revenue THB 26,389m, EBITDA THB 2,608m, profit THB 1,900m"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[52].date",
+      "tokens": [
+        "2026-06-24"
+      ],
+      "text": "2026-06-24"
     },
     {
       "view": "monday",
@@ -16831,6 +17358,207 @@
     },
     {
       "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[35].name",
+      "tokens": [],
+      "text": "NTS long-steel plant (Bowin)"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[22].name",
+      "tokens": [],
+      "text": "Tata Steel (Thailand) Public Company Limited"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[22].ticker",
+      "tokens": [],
+      "text": "TSTH"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[22].country",
+      "tokens": [],
+      "text": "Thailand"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[35].asset_type",
+      "tokens": [
+        "550,000",
+        "800,000"
+      ],
+      "text": "Scrap-based EAF billet plant, 550,000 tonnes per year, and rolling mill, 800,000 tonnes per year; bars, rebars and wire rods"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[35].location",
+      "tokens": [],
+      "text": "Bowin, Sriracha, Chonburi, Thailand"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.tsth-nts-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[35].source_note",
+      "tokens": [
+        "56",
+        "1",
+        "2025",
+        "26,",
+        "155",
+        "550,000",
+        "800,000"
+      ],
+      "text": "56-1 One Report 2025-26, PDF p.155: NTS Plant manufactures bars, rebars and wire rods; steel capacity 550,000 tons/year (EAF on scrap) and rolling capacity 800,000 tons/year, at Bowin, Sriracha, Chonburi. The filing gives no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[36].name",
+      "tokens": [],
+      "text": "SCSC long-steel plant (Map Ta Phut)"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[22].name",
+      "tokens": [],
+      "text": "Tata Steel (Thailand) Public Company Limited"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[22].ticker",
+      "tokens": [],
+      "text": "TSTH"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[22].country",
+      "tokens": [],
+      "text": "Thailand"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[36].asset_type",
+      "tokens": [
+        "550,000",
+        "500,000"
+      ],
+      "text": "Scrap-based EAF billet plant, 550,000 tonnes per year, and rebar rolling mill, 500,000 tonnes per year"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[36].location",
+      "tokens": [],
+      "text": "Map Ta Phut, Rayong, Thailand"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.tsth-scsc-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[36].source_note",
+      "tokens": [
+        "56",
+        "1",
+        "2025",
+        "26,",
+        "155",
+        "550,000",
+        "500,000"
+      ],
+      "text": "56-1 One Report 2025-26, PDF p.155: SCSC Plant manufactures rebars; steel capacity 550,000 tons/year (EAF on scrap) and rolling capacity 500,000 tons/year, at Map Ta Phut, Rayong. The filing gives no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[37].name",
+      "tokens": [],
+      "text": "SISCO long-steel plant (Bang Khamode)"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[22].name",
+      "tokens": [],
+      "text": "Tata Steel (Thailand) Public Company Limited"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[22].ticker",
+      "tokens": [],
+      "text": "TSTH"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[22].country",
+      "tokens": [],
+      "text": "Thailand"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[37].asset_type",
+      "tokens": [
+        "300,000",
+        "400,000"
+      ],
+      "text": "Scrap-based EAF billet plant, 300,000 tonnes per year, and rolling mill, 400,000 tonnes per year; wire rods and small sections"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[37].location",
+      "tokens": [],
+      "text": "Bang Khamode, Ban Mor, Saraburi, Thailand"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.tsth-sisco-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[37].source_note",
+      "tokens": [
+        "56",
+        "1",
+        "2025",
+        "26,",
+        "155",
+        "300,000",
+        "400,000"
+      ],
+      "text": "56-1 One Report 2025-26, PDF p.155: SISCO Plant manufactures wire rods and small sections; steel capacity 300,000 tons/year (EAF on scrap) and rolling capacity 400,000 tons/year, at Bang Khamode, Ban Mor, Saraburi. The filing gives no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified."
+    },
+    {
+      "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -17730,6 +18458,119 @@
         "1783323781"
       ],
       "text": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[52].date",
+      "tokens": [
+        "2026-06-24"
+      ],
+      "text": "2026-06-24"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[22].ticker",
+      "tokens": [],
+      "text": "TSTH"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[22].exchange",
+      "tokens": [],
+      "text": "SET"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[52].event_type",
+      "tokens": [
+        "2026",
+        "26,389",
+        "2,608",
+        "1,900"
+      ],
+      "text": "FY2026 annual report: revenue THB 26,389m, EBITDA THB 2,608m, profit THB 1,900m"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[52].title_original",
+      "tokens": [
+        "56",
+        "1",
+        "2025",
+        "26"
+      ],
+      "text": "Tata Steel (Thailand) Public Company Limited 56-1 One Report 2025-26"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[52].summary_en",
+      "tokens": [
+        "2026",
+        "26,389",
+        "2025",
+        "24,981",
+        "3,023",
+        "2,608",
+        "2,357",
+        "1,900",
+        "2025",
+        "333"
+      ],
+      "text": "Tata Steel (Thailand) reported fiscal 2026 revenue from sales and related services of THB 26,389m (fiscal 2025: THB 24,981m), gross profit of THB 3,023m, EBITDA of THB 2,608m, profit before income tax of THB 2,357m and profit for the year of THB 1,900m (fiscal 2025: THB 333m)."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[52].magnitude_text",
+      "tokens": [
+        "26,389",
+        "2,608",
+        "1,900",
+        "7.20%",
+        "1,900",
+        "26,389"
+      ],
+      "text": "Revenue THB 26,389m, EBITDA THB 2,608m and profit for the year THB 1,900m; net profit margin 7.20% (derived: 1,900 / 26,389)."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[52].confidence_note",
+      "tokens": [
+        "56",
+        "1",
+        "2025",
+        "26",
+        "6"
+      ],
+      "text": "English 56-1 One Report 2025-26 PDF p.6 checked; page reference is the PDF page."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[52].source_type",
+      "tokens": [
+        "56",
+        "1"
+      ],
+      "text": "SET annual registration statement (56-1 One Report)"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[52].source_url",
+      "tokens": [
+        "2026",
+        "06",
+        "1"
+      ],
+      "text": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -20768,8 +21609,8 @@
         "country": "All",
         "text": ""
       },
-      "shown": "15",
-      "rowCount": 15,
+      "shown": "16",
+      "rowCount": 16,
       "visibleRowIds": [
         "E01",
         "E03",
@@ -20785,12 +21626,13 @@
         "E45",
         "E47",
         "E49",
-        "E51"
+        "E51",
+        "E53"
       ],
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
-      "provId": "fig-8a4d2921ab888b9b",
-      "modalText": "15 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 a265f05b943cf44177758712873d3c5be8ea9f4d8ae151a69623045f26c0423e · id fig-8a4d2921ab888b9b"
+      "provId": "fig-8a4d2a21ab888d4e",
+      "modalText": "16 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 dedae3ed5e17740d8373cd456fe6a0c5d73f79acd67361025c639fb71b15073d · id fig-8a4d2a21ab888d4e"
     },
     {
       "name": "country",
@@ -20813,7 +21655,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 a265f05b943cf44177758712873d3c5be8ea9f4d8ae151a69623045f26c0423e · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 dedae3ed5e17740d8373cd456fe6a0c5d73f79acd67361025c639fb71b15073d · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -20834,7 +21676,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 a265f05b943cf44177758712873d3c5be8ea9f4d8ae151a69623045f26c0423e · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 dedae3ed5e17740d8373cd456fe6a0c5d73f79acd67361025c639fb71b15073d · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -20856,7 +21698,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 a265f05b943cf44177758712873d3c5be8ea9f4d8ae151a69623045f26c0423e · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 dedae3ed5e17740d8373cd456fe6a0c5d73f79acd67361025c639fb71b15073d · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -20878,7 +21720,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 a265f05b943cf44177758712873d3c5be8ea9f4d8ae151a69623045f26c0423e · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 dedae3ed5e17740d8373cd456fe6a0c5d73f79acd67361025c639fb71b15073d · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -20899,7 +21741,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 a265f05b943cf44177758712873d3c5be8ea9f4d8ae151a69623045f26c0423e · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 dedae3ed5e17740d8373cd456fe6a0c5d73f79acd67361025c639fb71b15073d · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -20918,7 +21760,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 a265f05b943cf44177758712873d3c5be8ea9f4d8ae151a69623045f26c0423e · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 dedae3ed5e17740d8373cd456fe6a0c5d73f79acd67361025c639fb71b15073d · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -21080,6 +21922,13 @@
       "marketCap": "Market cap: 14,580.13 THB m at 2026-12-25 (SET factsheet for TPIPL (as of 2026-12-25): price THB 0.77, paid-up capital THB 18,935.24m, market cap THB 14,580.13m. The annual report records paid-up capital THB 18,935.235m = 18,935,235,000 shares at THB 1 par at 2025-12-31; SET's two-decimal paid-up figure rounds to THB 18,935.24m. 18,935,235,000 x THB 0.77 = THB 14,580.13m, matching the factsheet; the small paid-up gap is rounding only.)",
       "freeFloat": "Free float: 33.22% (SET factsheet (as of 2026-12-25) states free float 33.22% held by 21,260 shareholders as of 2026-03-12 and foreign holding 1.34%. The annual report reports free float 32.29% across 21,561 persons at 31 March 2025; both are stated and the SET figure is later.)",
       "physicalAssets": "Physical assets: Kaeng Khoi cement plant: asset registered, no free image check yet; Rayong LDPE/EVA plants: asset registered, no free image check yet",
+      "derivedLabels": []
+    },
+    {
+      "name": "Tata Steel (Thailand) Public Company Limited",
+      "marketCap": "Market cap: 6,737.23 THB m at 2026-12-25 (SET factsheet for TSTH (as of 2026-12-25): price THB 0.80, paid-up capital THB 8,421.54m, market cap THB 6,737.23m. The annual report records THB 8,421,540,848 paid-up capital in 8,421,540,848 ordinary shares at THB 1 par at 2026-03-31; the factsheet's THB 8,421.54m paid-up capital is that figure rounded to two decimals. 8,421,540,848 x THB 0.80 = THB 6,737,232,678.40 = THB 6,737.23m, matching the factsheet within THB 0.01m rounding.)",
+      "freeFloat": "Free float: 26.14% (56-1 One Report 2025-26 PDF p.37: 11,391 non-strategic shareholders (free float) held 2,201,751,065 ordinary shares, 26.14% of 8,421,540,848 paid-up shares at 22 May 2026. SET factsheet (2026-12-25) shows the same 26.14% but 11,127 holders at 22 May 2026; the holder count differs and is not reconciled. Check: 2,201,751,065 + 5,718,472,083 + 501,317,700 = 8,421,540,848 shares; 26.14% + 73.86% = 100.00%.)",
+      "physicalAssets": "Physical assets: NTS long-steel plant (Bowin): asset registered, no free image check yet; SCSC long-steel plant (Map Ta Phut): asset registered, no free image check yet; SISCO long-steel plant (Bang Khamode): asset registered, no free image check yet",
       "derivedLabels": []
     }
   ]

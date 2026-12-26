@@ -68,7 +68,7 @@
     ]
   },
   "tolerated_failures": {
-    "expected_count": 6,
+    "expected_count": 8,
     "links": [
       {
         "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251218800677",
@@ -146,6 +146,38 @@
         "expected_codes": [
           "000",
           "403"
+        ]
+      },
+      {
+        "url": "https://www.fenghsin.com.tw/Stocks/Annals/FH_Annals114_ENG.pdf",
+        "host": "www.fenghsin.com.tw",
+        "records": [
+          "E47 feng-hsin",
+          "E48 feng-hsin",
+          "feng-hsin free_float",
+          "fenghsin-houli-plant asset"
+        ],
+        "reason": "Slow-lane curl from this VM times out with HTTP 000 on the Feng Hsin annual-report PDF while a text-extraction service read the same PDF; kept as the primary annual-report URL with only code 000 tolerated.",
+        "last_hand_checked": "2026-12-26",
+        "expected_codes": [
+          "000"
+        ]
+      },
+      {
+        "url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+        "host": "tatasteelthailand.com",
+        "records": [
+          "E53 tata-steel-thailand",
+          "E54 tata-steel-thailand",
+          "tata-steel-thailand free_float",
+          "tsth-nts-plant asset",
+          "tsth-scsc-plant asset",
+          "tsth-sisco-plant asset"
+        ],
+        "reason": "Company-hosted annual-report PDF returns HTTP 000/timeout to curl from this VM; the same 56-1 One Report was read from the SET dissemination archive and checked on the cited pages, so only code 000 is tolerated.",
+        "last_hand_checked": "2026-12-26",
+        "expected_codes": [
+          "000"
         ]
       }
     ]

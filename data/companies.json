@@ -1,5 +1,5 @@
 {
-  "note": "Starter universe for the open-source research tool. 22 international small-cap asset-heavy / orphan names. Every figure states its source and as-of date, or is marked missing as 'not checked' or 'not enough data'.",
+  "note": "Starter universe for the open-source research tool. 23 international small-cap asset-heavy / orphan names. Every figure states its source and as-of date, or is marked missing as 'not checked' or 'not enough data'.",
   "companies": [
     {
       "id": "nittetsu-mining",
@@ -832,6 +832,87 @@
       "assets": [
         "tpipl-kaeng-khoi-cement",
         "tpipl-rayong-petrochemical"
+      ]
+    },
+    {
+      "id": "tata-steel-thailand",
+      "name": "Tata Steel (Thailand) Public Company Limited",
+      "local_name": "Tata Steel (Thailand) Public Company Limited",
+      "ticker": "TSTH",
+      "exchange": "SET",
+      "country": "Thailand",
+      "region": "Thailand",
+      "sector": "Long steel: EAF billet, rebar, wire rods and sections",
+      "lifecycle": "Mature / cyclical",
+      "market_cap": {
+        "value": "6,737.23",
+        "unit": "THB m",
+        "as_of": "2026-12-25",
+        "source": "https://www.set.or.th/en/market/product/stock/quote/TSTH/factsheet",
+        "note": "SET factsheet for TSTH (as of 2026-12-25): price THB 0.80, paid-up capital THB 8,421.54m, market cap THB 6,737.23m. The annual report records THB 8,421,540,848 paid-up capital in 8,421,540,848 ordinary shares at THB 1 par at 2026-03-31; the factsheet's THB 8,421.54m paid-up capital is that figure rounded to two decimals. 8,421,540,848 x THB 0.80 = THB 6,737,232,678.40 = THB 6,737.23m, matching the factsheet within THB 0.01m rounding.",
+        "value_check": {
+          "price_local": 0.80,
+          "price_as_of": "2026-12-25",
+          "share_count": 8421540848,
+          "rounding_m": 0.01
+        }
+      },
+      "share_count": {
+        "value": 8421540848,
+        "unit": "shares",
+        "as_of": "2026-03-31",
+        "source": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+        "note": "56-1 One Report 2025-26 PDF p.38: registered share capital was Baht 8,421,540,848 comprising 8,421,540,848 ordinary shares at a par value of Baht 1.00 per share at 31 March 2026; paid-up capital was Baht 8,421,540,848. The SET factsheet paid-up capital THB 8,421.54m rounds the same amount."
+      },
+      "controlling_holder": {
+        "name": "Tata Steel Limited via T S Global Holdings Pte. Ltd. (majority control); non-free-float block also includes one 5.95% holder",
+        "stake_pct": "73.86 (non-free-float block: Tata Steel via T S Global 67.90 + Mr. Threerachai Keeratitechakorn 5.95; exact 73.856%)",
+        "as_of": "2026-05-22",
+        "source": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+        "note": "56-1 One Report 2025-26 PDF p.37: T S Global Holdings Pte. Ltd. holds 5,718,472,083 shares (67.90%) and is a wholly owned subsidiary of Tata Steel Limited; Mr. Threerachai Keeratitechakorn holds 501,317,700 shares (5.95%). Free float is 2,201,751,065 shares (26.14%). The two non-free-float holders plus free float sum to all 8,421,540,848 shares; the non-free-float block is 73.86% as the complement of free float (rounded components 67.90 + 5.95 = 73.85 differ by 0.01 from rounding)."
+      },
+      "free_float": {
+        "value": "26.14%",
+        "as_of": "2026-05-22",
+        "source": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+        "note": "56-1 One Report 2025-26 PDF p.37: 11,391 non-strategic shareholders (free float) held 2,201,751,065 ordinary shares, 26.14% of 8,421,540,848 paid-up shares at 22 May 2026. SET factsheet (2026-12-25) shows the same 26.14% but 11,127 holders at 22 May 2026; the holder count differs and is not reconciled. Check: 2,201,751,065 + 5,718,472,083 + 501,317,700 = 8,421,540,848 shares; 26.14% + 73.86% = 100.00%."
+      },
+      "ownership_check": {
+        "free_float_shares": 2201751065,
+        "non_public_shares": 6219789783,
+        "total_shares": 8421540848,
+        "rounding_pp": 0.02
+      },
+      "listing_check": {
+        "status": "Listed; no takeover, suspension or delisting notice found",
+        "as_of": "2026-12-26",
+        "source": "https://www.set.or.th/en/market/product/stock/quote/TSTH/factsheet",
+        "note": "SET factsheet for TSTH (as of 2026-12-25; listed 2002-11-29) shows status Closed, which is the market-session state, not a suspension. SET news and notices checked on 2026-12-26; no takeover, suspension, alert or delisting notice found."
+      },
+      "thesis": "Tata Steel's Thai long-steel subsidiary runs three scrap-based EAF mills making rebar, wire rods and sections for domestic construction, so the case depends on Thai steel spreads and parent support.",
+      "kill_criteria": [
+        "Thai construction demand weakens while scrap and electricity costs stay high, compressing steel spreads.",
+        "Imported steel, trade remedies or new domestic capacity pressure rebar and wire-rod prices.",
+        "One of the three mills suffers a prolonged outage or fails to meet efficiency targets.",
+        "Tata Steel reduces financial or operational support, or related-party terms become less favourable."
+      ],
+      "assets": [
+        "tsth-nts-plant",
+        "tsth-scsc-plant",
+        "tsth-sisco-plant"
+      ],
+      "not_verified": "The annual report gives no asset coordinates; all three plants are recorded without coordinates and not geocoded. Holder count at 22 May 2026 differs between the annual report (11,391 non-strategic shareholders) and the SET factsheet (11,127 holders), though both state 26.14%; the holder-count difference is not verified. Market cap uses the 2026-12-25 SET price with the 2026-03-31 share count; no later share count was found in a filing, so any share change after 31 March 2026 is not verified.",
+      "pdf_citations": [
+        {
+          "url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+          "page": 37,
+          "snippet": "As of May 22, 2026, TSTH has 11,391 of Non-Strategic Shareholders (Free-Float), is equivalent to 2,201,751,065 of ordinary shares"
+        },
+        {
+          "url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+          "page": 37,
+          "snippet": "calculated from the total paid up ordinary shares of 8,421,540,848 or 26.14%"
+        }
       ]
     }
   ]

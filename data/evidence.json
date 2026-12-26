@@ -1972,6 +1972,143 @@
           "snippet": "of 18,935,235,000 ordinary shares, at the par value of Baht 1 each."
         }
       ]
+    },
+    {
+      "id": "E53",
+      "company_id": "tata-steel-thailand",
+      "event_type": "FY2026 annual report: revenue THB 26,389m, EBITDA THB 2,608m, profit THB 1,900m",
+      "category": "Operating results",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2026-06-24",
+      "date_as_of": "Annual report published 2026-06-24; financial year ended 2026-03-31",
+      "title_original": "Tata Steel (Thailand) Public Company Limited 56-1 One Report 2025-26",
+      "summary_en": "Tata Steel (Thailand) reported fiscal 2026 revenue from sales and related services of THB 26,389m (fiscal 2025: THB 24,981m), gross profit of THB 3,023m, EBITDA of THB 2,608m, profit before income tax of THB 2,357m and profit for the year of THB 1,900m (fiscal 2025: THB 333m).",
+      "magnitude_text": "Revenue THB 26,389m, EBITDA THB 2,608m and profit for the year THB 1,900m; net profit margin 7.20% (derived: 1,900 / 26,389).",
+      "magnitude_pct": 7.2,
+      "magnitude_basis": "net profit / revenue (derived)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English 56-1 One Report 2025-26 PDF p.6 checked; page reference is the PDF page.",
+      "thesis_effect": "watch",
+      "source_url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+      "source_type": "SET annual registration statement (56-1 One Report)",
+      "structured_fields": {
+        "fiscal_year": 2026,
+        "prior_fiscal_year": 2025,
+        "fiscal_year_end": "2026-03-31",
+        "revenue_fy2026_thb_m": 26389,
+        "revenue_fy2025_thb_m": 24981,
+        "gross_profit_fy2026_thb_m": 3023,
+        "ebitda_fy2026_thb_m": 2608,
+        "profit_before_tax_fy2026_thb_m": 2357,
+        "profit_fy2026_thb_m": 1900,
+        "profit_fy2025_thb_m": 333,
+        "net_profit_margin_pct": 7.2
+      },
+      "pdf_citations": [
+        {
+          "url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+          "page": 6,
+          "snippet": "Revenue from sales and related services 26,389 24,981 24,689 30,698 32,590"
+        },
+        {
+          "url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+          "page": 6,
+          "snippet": "Gross Profit 3,023 684 439 1,412 3,483"
+        },
+        {
+          "url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+          "page": 6,
+          "snippet": "EBITDA* 2,608 426 172 1,029 3,188"
+        },
+        {
+          "url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+          "page": 6,
+          "snippet": "Profit before income tax expense 2,357 417 93 681 2,600"
+        },
+        {
+          "url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+          "page": 6,
+          "snippet": "Profit for the year* 1,900 333 96 687 2,606"
+        }
+      ]
+    },
+    {
+      "id": "E54",
+      "company_id": "tata-steel-thailand",
+      "event_type": "FY2026 annual report: Tata Steel via T S Global holds 67.90%; free float 26.14%",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-06-24",
+      "date_as_of": "Annual report published 2026-06-24; shareholders and free float as of 2026-05-22; paid-up capital as of 2026-03-31",
+      "title_original": "Tata Steel (Thailand) Public Company Limited 56-1 One Report 2025-26",
+      "summary_en": "At 22 May 2026 T S Global Holdings, a wholly owned subsidiary of Tata Steel Limited, held 5,718,472,083 shares (67.90%) and Mr. Threerachai Keeratitechakorn held 501,317,700 shares (5.95%). The company reported free float of 2,201,751,065 shares (26.14%) and 8,421,540,848 paid-up ordinary shares at THB 1 par at 31 March 2026.",
+      "magnitude_text": "T S Global 5,718,472,083 shares = 67.90% and Mr. Threerachai Keeratitechakorn 501,317,700 shares = 5.95% (both stated, as of 22 May 2026). Free float 2,201,751,065 shares = 26.14% of 8,421,540,848 shares (stated, as of 22 May 2026). The two holders plus free float sum to all 8,421,540,848 shares (exact sum of stated holdings).",
+      "magnitude_pct": 67.9,
+      "magnitude_basis": "shares outstanding (T S Global holding, stated)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English 56-1 One Report 2025-26 PDF pp.37-38 checked; page references are PDF pages.",
+      "thesis_effect": "neutral",
+      "source_url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+      "source_type": "SET annual registration statement (56-1 One Report)",
+      "structured_fields": {
+        "shareholder_date": "2026-05-22",
+        "capital_date": "2026-03-31",
+        "t_s_global_shares": 5718472083,
+        "t_s_global_pct": 67.9,
+        "threerachai_shares": 501317700,
+        "threerachai_pct": 5.95,
+        "free_float_shares": 2201751065,
+        "free_float_pct": 26.14,
+        "shares_outstanding": 8421540848,
+        "paid_up_capital_thb": 8421540848,
+        "par_value_thb": 1
+      },
+      "pdf_citations": [
+        {
+          "url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+          "page": 37,
+          "snippet": "T S GLOBAL HOLDINGS PTE. LTD. (a) 5,718,472,083 67.90%"
+        },
+        {
+          "url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+          "page": 37,
+          "snippet": "Mr. Threerachai Keeratitechakorn 501,317,700 5.95%"
+        },
+        {
+          "url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+          "page": 37,
+          "snippet": "Operates its business as an investment company, a wholly owned subsidiary of Tata Steel Limited."
+        },
+        {
+          "url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+          "page": 37,
+          "snippet": "As of May 22, 2026, TSTH has 11,391 of Non-Strategic Shareholders (Free-Float), is equivalent to 2,201,751,065 of ordinary shares"
+        },
+        {
+          "url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+          "page": 37,
+          "snippet": "calculated from the total paid up ordinary shares of 8,421,540,848 or 26.14%"
+        },
+        {
+          "url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+          "page": 38,
+          "snippet": "Paid-up capital was Baht 8,421,540,848."
+        },
+        {
+          "url": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf",
+          "page": 38,
+          "snippet": "As of March 31, 2026, the Company’s registered share capital was of Baht 8,421,540,848 comprising of 8,421,540,848 ordinary shares at a par value of Baht 1.00 per share."
+        }
+      ]
     }
   ]
 }
