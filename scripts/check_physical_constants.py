@@ -69,27 +69,67 @@ def ast_value(node, module):
     raise ValueError(f"unsupported comparison value {type(node).__name__}")
 
 
+def _cloud_comparisons(nodes, module):
+    """Resolve every cloud_cover comparison in the given AST nodes."""
+    found, unresolved = [], []
+    for root in nodes:
+        for node in ast.walk(root):
+            if not isinstance(node, ast.Compare):
+                continue
+            texts = [ast.unparse(node.left)] + [ast.unparse(c) for c in node.comparators]
+            if not any("cloud_cover" in t for t in texts):
+                continue
+            expr = ast.unparse(node)
+            for op, comparator in zip(node.ops, node.comparators):
+                if isinstance(op, (ast.Is, ast.IsNot)) and isinstance(comparator, ast.Constant) and comparator.value is None:
+                    continue
+                if not isinstance(op, (ast.Lt, ast.LtE, ast.Gt, ast.GtE)):
+                    unresolved.append((expr, f"unsupported operator {type(op).__name__}"))
+                    continue
+                try:
+                    val = ast_value(comparator, module)
+                except Exception as e:  # noqa: BLE001
+                    unresolved.append((expr, f"cannot resolve comparator {ast.unparse(comparator)!r}: {e}"))
+                    continue
+                if isinstance(val, bool) or not isinstance(val, (int, float)):
+                    unresolved.append((expr, f"comparator {ast.unparse(comparator)!r} is not numeric: {val!r}"))
+                    continue
+                found.append((type(op).__name__, val, expr))
+    return found, unresolved
+
+
 def cloud_cover_filters(fetch_src, module):
-    """Return (operator, value, expression) for every cloud_cover threshold comparison."""
+    """Return resolved filters and unresolved problems for every cloud_cover comparison."""
     tree = ast.parse(fetch_src)
-    found = []
-    for node in ast.walk(tree):
-        if not isinstance(node, ast.Compare):
+    return _cloud_comparisons([tree], module)
+
+
+def live_cloud_count_filter(fetch_src, module):
+    """Return (found, unresolved, where) for the cloud filter in stac_check's clear list."""
+    tree = ast.parse(fetch_src)
+    stac = next((n for n in ast.walk(tree) if isinstance(n, ast.FunctionDef) and n.name == "stac_check"), None)
+    if stac is None:
+        return [], [("stac_check", "function stac_check not found")], "stac_check"
+    clear_comp = None
+    for node in ast.walk(stac):
+        if not isinstance(node, ast.Assign):
             continue
-        left_txt = ast.unparse(node.left)
-        if "cloud_cover" not in left_txt:
-            continue
-        for op, comparator in zip(node.ops, node.comparators):
-            if not isinstance(op, (ast.Lt, ast.LtE, ast.Gt, ast.GtE)):
-                continue
-            try:
-                val = ast_value(comparator, module)
-            except Exception:  # noqa: BLE001
-                continue
-            if isinstance(val, bool) or not isinstance(val, (int, float)):
-                continue
-            found.append((type(op).__name__, val, ast.unparse(node)))
-    return found
+        if any(isinstance(t, ast.Name) and t.id == "clear" for t in node.targets):
+            if isinstance(node.value, ast.ListComp):
+                clear_comp = node.value
+                break
+    if clear_comp is None:
+        return [], [("clear = [...]", "live count list comprehension 'clear' not found in stac_check")], "stac_check.clear"
+    nodes = []
+    for gen in clear_comp.generators:
+        for cond in gen.ifs:
+            nodes.extend(n for n in ast.walk(cond) if isinstance(n, ast.Compare))
+    if not nodes:
+        return [], [("clear = [...]", "clear list comprehension has no comparison condition")], "stac_check.clear"
+    found, unresolved = _cloud_comparisons(nodes, module)
+    if not found and not unresolved:
+        unresolved.append(("clear = [...]", "clear list comprehension has no cloud_cover comparison"))
+    return found, unresolved, "stac_check.clear"
 
 
 def contradictory_numbers(text, cloud_threshold, revisit_days):
@@ -146,10 +186,14 @@ def main():
     fetch_src = (ROOT / "scripts" / "fetch_physical_checks.py").read_text(encoding="utf-8")
     if "CLOUD_COVER_THRESHOLD_PCT" not in fetch_src:
         failures.append('fetch_physical_checks.py expected="uses CLOUD_COVER_THRESHOLD_PCT" actual="constant name missing"')
-    filters = cloud_cover_filters(fetch_src, fpc)
-    if not filters:
+    filters, unresolved = cloud_cover_filters(fetch_src, fpc)
+    if not filters and not unresolved:
         failures.append(
             'fetch filter expected="a cloud_cover comparison with CLOUD_COVER_THRESHOLD_PCT" actual="no cloud_cover threshold comparison found"'
+        )
+    for expr, why in unresolved:
+        failures.append(
+            f'fetch filter comparison value expected="a resolvable cloud_cover comparator" actual="unresolved {why} (comparison {expr})"'
         )
     for op_name, value, expr in filters:
         if value != fpc.CLOUD_COVER_THRESHOLD_PCT:
@@ -160,6 +204,22 @@ def main():
         if op_name not in ("Lt", "LtE"):
             failures.append(
                 f'fetch filter operator expected="cloud_cover < CLOUD_COVER_THRESHOLD_PCT" actual="{expr}"'
+            )
+    live_found, live_unresolved, live_where = live_cloud_count_filter(fetch_src, fpc)
+    if not live_found:
+        for expr, why in live_unresolved:
+            failures.append(
+                f'live count expression expected="cloud_cover comparison using the resolved threshold" actual="unresolved {why} (at {live_where}, {expr})"'
+            )
+    for op_name, value, expr in live_found:
+        if value != fpc.CLOUD_COVER_THRESHOLD_PCT:
+            failures.append(
+                f'live count expression expected="resolved cloud cover threshold {fpc.CLOUD_COVER_THRESHOLD_PCT}" '
+                f'actual={fmt_num(value)} (at {live_where}, comparison {expr})'
+            )
+        if op_name not in ("Lt", "LtE"):
+            failures.append(
+                f'live count expression expected="cloud_cover < CLOUD_COVER_THRESHOLD_PCT" actual="{expr}" (at {live_where})'
             )
     method_text = str(checks.get("method") or "")
     for kind, exp, act, snippet in contradictory_numbers(
