@@ -19,8 +19,12 @@ This check fails when:
     1 decimal with an optional % sign; rank scores declared rounded to 2 decimals;
     scene datetimes truncated to the date (YYYY-MM-DD) from the stored ISO
     timestamp, with the count of records using that rule reported on PASS),
-  * a string field renders a different ordered set of numbers than the stored
-    string value (all numbers in order must match; one matching member is not enough),
+  * a string field renders a different ordered token sequence than the stored
+    string value (all numbers in order must match, a leading minus sign is part
+    of the token, and word-only strings must render the stored words; one
+    matching member is not enough),
+  * a Thesis contract card hides a market cap or free float note, or a computed
+    value lacks a visible derived label beside its inputs,
   * a declared derived value does not match the committed data recomputed from
     provenance_derived.py (the stored spec and formula must equal the generator;
     the generator is the only source of specs),
@@ -40,8 +44,9 @@ This check fails when:
 
 Static mode reads the committed data/*.json and the saved DOM snapshot fixture
 tests/fixtures/dom_snapshot.json instead of launching Chromium. It validates
-the derived records, precision declaration, saved string bindings and saved
-filtered ledger states, including expected and actual values in each failure.
+the derived records, precision declaration, saved string bindings, saved
+contract cards and saved filtered ledger states, including expected and actual
+values in each failure.
 
 Run:  python3 scripts/check_provenance.py
        python3 scripts/check_provenance.py --static

@@ -228,7 +228,7 @@ def main():
     bind_fails = sum(1 for f in failures if f.get("kind") == "binding")
     fl_fails = sum(1 for f in failures if f.get("kind") == "filtered ledger")
     fl_states = data.get("filteredStates", [])
-    print(f"check_live_figures.py: string field bindings: {'FAIL' if bind_fails else 'PASS'} ({data.get('stringBindingsChecked', 0)} stamped string field elements checked as full ordered number lists)")
+    print(f"check_live_figures.py: string field bindings: {'FAIL' if bind_fails else 'PASS'} ({data.get('stringBindingsChecked', 0)} stamped string field elements checked as full ordered number lists and rendered words)")
     print(f"check_live_figures.py: filtered ledger count: {'FAIL' if fl_fails else 'PASS'} ({len(fl_states)} filter states clicked; each note must name an existing record holding the shown value)")
     print(f"check_live_figures.py: figure sentences: {'FAIL' if sent_fails else 'PASS'} ({data.get('sentencesChecked', 0)} sentences checked; no cut decimal or dangling operator)")
     print(f"check_live_figures.py: third-party labels: {'FAIL' if tp_fails else 'PASS'} ({data.get('thirdPartyChecked', 0)} quote-page figures checked in Thesis contracts)")

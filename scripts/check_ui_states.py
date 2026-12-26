@@ -3,7 +3,8 @@
 
 Also checks 390 px narrow layout in What changed, decision views, Monday pack
 and Daily exceptions (headers must wrap so name, ticker, score and bars stay
-visible). Run with --static for the browser-free narrow CSS guard.
+visible), a filtered ledger deep link, filter hash updates and reload
+persistence. Run with --static for browser-free narrow CSS and hash guards.
 
 States checked across all 11 views:
   * view opened without a hash (default What changed)
