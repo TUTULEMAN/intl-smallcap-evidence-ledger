@@ -81,6 +81,25 @@ def static_narrow_check():
         for prop, need in (("flex-wrap", "wrap"), ("white-space", "normal"), ("overflow", "visible")):
             if not re.search(r"(?:^|;)\s*" + prop + r"\s*:\s*" + need + r"\b", head_rules):
                 findings.append(f'styles.css narrow .rank-head expected="{prop}: {need}" actual="missing in @media(max-width:600px)"')
+        # Cascade guard: walk narrow rules in order and reject flex-flow/flex-direction
+        # overrides and any later override that beats the wrap declarations.
+        narrow_last = {"flex-wrap": None, "white-space": None, "overflow": None}
+        for sel, decls in re.findall(r"([^{}]+)\{([^{}]*)\}", narrow):
+            if ".rank-head" not in sel:
+                continue
+            for prop, val in re.findall(r"(?:^|;)\s*([a-z-]+)\s*:\s*([^;]+)", decls):
+                prop = prop.strip().lower()
+                val = val.strip().lower()
+                if prop in ("flex-flow", "flex-direction"):
+                    findings.append(f'styles.css narrow .rank-head {prop} override expected="no {prop} override in @media(max-width:600px)" actual="{prop}: {val}"')
+                elif prop == "max-height" and val != "none":
+                    findings.append(f'styles.css narrow .rank-head max-height expected="none" actual="{val}"')
+                elif prop in narrow_last:
+                    narrow_last[prop] = val
+        for prop, need in (("flex-wrap", "wrap"), ("white-space", "normal"), ("overflow", "visible")):
+            actual = narrow_last.get(prop) or "missing"
+            if actual != need:
+                findings.append(f'styles.css narrow .rank-head effective {prop} expected="{need}" actual="{actual}"')
         if not re.search(r"\.rank-card\s*>\s*div[^{]*\{[^}]*min-width\s*:\s*0", narrow):
             findings.append('styles.css narrow expected=".rank-card > div min-width: 0" actual="missing in @media(max-width:600px)"')
         if not re.search(r"\.pack-head\s*\{[^}]*flex-wrap\s*:\s*wrap", narrow):
@@ -101,7 +120,7 @@ def static_narrow_check():
             print(f"check_ui_states.py: FAIL [narrow layout] {f}")
         print(f"check_ui_states.py: FAIL [narrow layout] ({len(findings)} problem(s))")
         return 1
-    print("check_ui_states.py: PASS --static [narrow layout] (narrow media wraps .rank-head with flex-wrap wrap, white-space normal, overflow visible and max-height none, min-width 0 and wrapping pack-head; Daily exceptions header includes score and signal bars)")
+    print("check_ui_states.py: PASS --static [narrow layout] (narrow media wraps .rank-head with effective flex-wrap wrap, white-space normal, overflow visible, no flex-flow or flex-direction override and max-height none; min-width 0 and wrapping pack-head; Daily exceptions header includes score and signal bars)")
     return 0
 
 
