@@ -867,6 +867,66 @@
           "snippet": "Com sede administrativa em São Paulo (SP), fábricas em Panambi (RS), em Campo Grande (MS) e em Criciúma (SC)"
         }
       ]
+    },
+    {
+      "id": "pacasmayo-pacasmayo-plant",
+      "company_id": "cementos-pacasmayo",
+      "name": "Pacasmayo cement plant",
+      "location": "Pacasmayo, Peru",
+      "asset_type": "Integrated cement plant with 4 horizontal kilns (3 clinker, 1 lime) and 3 cement mills",
+      "source": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+      "source_note": "Cementos Pacasmayo 2025 annual report PDF p.150 states the Pacasmayo plant has 4 horizontal kilns, 3 for clinker and 1 for lime, and PDF p.151 gives 3 cement mills with 2.9m t/yr installed capacity plus silos for 26,700 t; the report names the plant at Pacasmayo. No coordinates are given; asset recorded with no coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+          "page": 150,
+          "pdf_page": 150,
+          "snippet": "la planta de Pacasmayo cuenta con 4 hornos horizontales, de los cuales 3 están destinados a producir clinker y 1 a producir cal"
+        },
+        {
+          "url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+          "page": 151,
+          "pdf_page": 151,
+          "snippet": "Para la producción de cemento, la planta cuenta con 3 molinos de cemento con una capacidad anual instalada de 2.9 millones de toneladas métricas."
+        }
+      ]
+    },
+    {
+      "id": "pacasmayo-piura-plant",
+      "company_id": "cementos-pacasmayo",
+      "name": "Piura cement plant",
+      "location": "Piura, Peru",
+      "asset_type": "Integrated cement plant with one horizontal kiln and one cement mill",
+      "source": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+      "source_note": "Cementos Pacasmayo 2025 annual report PDF p.151 states the Piura plant has one horizontal kiln with 1m t/yr capacity and one cement mill with 1.6m t/yr capacity, plus silos for 24,000 t and 1,300 t. No coordinates are given; asset recorded with no coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+          "page": 151,
+          "pdf_page": 151,
+          "snippet": "La planta de Piura cuenta con un horno horizontal con una capacidad total de producción anual de 1 millón de toneladas métricas y 1 molino de cemento con capacidad de 1.6 millones de toneladas métricas."
+        }
+      ]
+    },
+    {
+      "id": "pacasmayo-rioja-plant",
+      "company_id": "cementos-pacasmayo",
+      "name": "Rioja cement plant",
+      "location": "Rioja, Peru",
+      "asset_type": "Cement plant with 4 vertical kilns and 3 cement mills",
+      "source": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+      "source_note": "Cementos Pacasmayo 2025 annual report PDF p.151 states the Rioja plant has 4 vertical kilns with 289,080 t/yr clinker capacity and 3 cement mills with 440,000 t/yr capacity, plus silos for 1,750 t. No coordinates are given; asset recorded with no coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+          "page": 151,
+          "pdf_page": 151,
+          "snippet": "La planta de Rioja cuenta con 4 hornos verticales con una capacidad total de producción anual de clinker de 289,080 toneladas métricas"
+        }
+      ]
     }
   ]
 }

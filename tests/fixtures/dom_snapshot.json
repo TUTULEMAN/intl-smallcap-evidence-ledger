@@ -52,6 +52,104 @@
     {
       "view": "changed",
       "file": "data/companies.json",
+      "field": "companies[28].ticker",
+      "tokens": [
+        "1"
+      ],
+      "text": "CPACASC1"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[67].event_type",
+      "tokens": [
+        "94.83%",
+        "4,997,719"
+      ],
+      "text": "SMV ownership notice: Inversiones Aspi S.A. stake 94.83% after buying 4,997,719 shares"
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
+      "field": "companies[28].exchange",
+      "tokens": [],
+      "text": "Bolsa de Valores de Lima (BVL)"
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
+      "field": "companies[28].country",
+      "tokens": [],
+      "text": "Peru"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[67].title_original",
+      "tokens": [],
+      "text": "HECHO DE IMPORTANCIA: Comunicación de Cambios en la Participación y Cargos de los Relacionados"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[67].summary_en",
+      "tokens": [
+        "1",
+        "2026",
+        "30",
+        "2026",
+        "93.65%",
+        "94.83%",
+        "4,997,719",
+        "94.83",
+        "4,997,719",
+        "5.17%"
+      ],
+      "text": "Cementos Pacasmayo's Spanish-language SMV hecho de importancia dated 1 December 2026 (agreement date 30 November 2026) reports that Inversiones Aspi S.A. raised its stake from 93.65% to 94.83% after acquiring 4,997,719 shares. The original-language entries state 'Accionista: INVERSIONES ASPI S.A.', '% Participacion: 94.83' and 'Variación de porcentaje de participación por la adquisición de 4,997,719 acciones.' The remaining common-share free float is 5.17%."
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[67].magnitude_text",
+      "tokens": [
+        "93.65%",
+        "94.83%",
+        "4,997,719",
+        "30",
+        "2026",
+        "5.17%"
+      ],
+      "text": "Inversiones Aspi S.A. stake rose from 93.65% to 94.83% after acquiring 4,997,719 common shares on 30 November 2026; free float is 5.17%."
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[67].date",
+      "tokens": [
+        "2026-12-01"
+      ],
+      "text": "2026-12-01"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[67].date_as_of",
+      "tokens": [
+        "2026-12-01",
+        "2026-11-30"
+      ],
+      "text": "SMV hecho de importancia dated 2026-12-01; agreement date 2026-11-30"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[67].source_type",
+      "tokens": [],
+      "text": "SMV hecho de importancia (Spanish, PDF)"
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
       "field": "companies[15].ticker",
       "tokens": [],
       "text": "SFR"
@@ -67,114 +165,6 @@
         "629"
       ],
       "text": "H1 FY2027 interim results: revenue up 20%; underlying profit up; order book £629m"
-    },
-    {
-      "view": "changed",
-      "file": "data/companies.json",
-      "field": "companies[15].exchange",
-      "tokens": [],
-      "text": "London Stock Exchange Main Market"
-    },
-    {
-      "view": "changed",
-      "file": "data/companies.json",
-      "field": "companies[15].country",
-      "tokens": [],
-      "text": "United Kingdom"
-    },
-    {
-      "view": "changed",
-      "file": "data/evidence.json",
-      "field": "rows[37].title_original",
-      "tokens": [
-        "26",
-        "2026"
-      ],
-      "text": "Interim results for the period ended 26 September 2026"
-    },
-    {
-      "view": "changed",
-      "file": "data/evidence.json",
-      "field": "rows[37].summary_en",
-      "tokens": [
-        "1",
-        "2027",
-        "239.1",
-        "1",
-        "2026",
-        "199.3",
-        "7.0",
-        "1.8",
-        "2.1",
-        "6.3",
-        "16",
-        "44.8",
-        "21.7",
-        "629",
-        "1",
-        "2026",
-        "85",
-        "48",
-        "2027",
-        "200",
-        "6",
-        "2",
-        "80",
-        "190",
-        "400"
-      ],
-      "text": "Severfield reported H1 FY2027 revenue of £239.1m (H1 FY2026 restated: £199.3m), underlying profit before tax of £7.0m (£1.8m) and statutory profit before tax of £2.1m (loss £6.3m). Net debt pre-IFRS 16 was £44.8m (£21.7m). UK and Europe order book was £629m at 1 November 2026; JSSL output was 85kt (48kt) with FY2027 output expected above 200kt. Around £6m annualised net cost savings were delivered; no interim dividend was declared. Gujarat Phase 2 (c.80kt) and a new Odisha facility (c.190kt) were approved, targeting JSSL in-house capacity above 400kt."
-    },
-    {
-      "view": "changed",
-      "file": "data/evidence.json",
-      "field": "rows[37].magnitude_text",
-      "tokens": [
-        "7.0",
-        "2.36",
-        "7.0",
-        "296,181,987",
-        "2026-03-28",
-        "2026",
-        "2026",
-        "239.1",
-        "199.3",
-        "20%",
-        "7.0",
-        "1.8",
-        "289%",
-        "2.1",
-        "6.3",
-        "44.8",
-        "21.7"
-      ],
-      "text": "Underlying profit before tax £7.0m = 2.36p per issued share (derived: £7.0m / 296,181,987 ordinary shares in issue at 2026-03-28; inputs stated in Annual Report 2026 and Interim Results 2026). Revenue £239.1m vs £199.3m, up 20% (stated); underlying PBT £7.0m vs £1.8m, up 289% (stated); statutory PBT £2.1m vs £(6.3)m; net debt £44.8m vs £21.7m (stated)."
-    },
-    {
-      "view": "changed",
-      "file": "data/evidence.json",
-      "field": "rows[37].date",
-      "tokens": [
-        "2026-11-24"
-      ],
-      "text": "2026-11-24"
-    },
-    {
-      "view": "changed",
-      "file": "data/evidence.json",
-      "field": "rows[37].date_as_of",
-      "tokens": [
-        "2026-11-24",
-        "2026-09-26"
-      ],
-      "text": "Interim results dated 2026-11-24; six months ended 2026-09-26"
-    },
-    {
-      "view": "changed",
-      "file": "data/evidence.json",
-      "field": "rows[37].source_type",
-      "tokens": [],
-      "text": "Company interim results"
     },
     {
       "view": "changed",
@@ -841,6 +831,25 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[28].ticker",
+      "tokens": [
+        "1"
+      ],
+      "text": "CPACASC1"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[67].event_type",
+      "tokens": [
+        "94.83%",
+        "4,997,719"
+      ],
+      "text": "SMV ownership notice: Inversiones Aspi S.A. stake 94.83% after buying 4,997,719 shares"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[15].ticker",
       "tokens": [],
       "text": "SFR"
@@ -1435,6 +1444,27 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[28].ticker",
+      "tokens": [
+        "1"
+      ],
+      "text": "CPACASC1"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[65].event_type",
+      "tokens": [
+        "2025",
+        "2,116.9",
+        "506.6",
+        "154.2"
+      ],
+      "text": "FY2025 results: revenue S/2,116.9m, EBITDA S/506.6m, net income S/154.2m"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[19].ticker",
       "tokens": [
         "2015"
@@ -1562,6 +1592,26 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[28].ticker",
+      "tokens": [
+        "1"
+      ],
+      "text": "CPACASC1"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[66].event_type",
+      "tokens": [
+        "423,868,449",
+        "40,278,894",
+        "36,040,497"
+      ],
+      "text": "Capital structure: 423,868,449 common shares and 40,278,894 investment shares; company holds 36,040,497 investment shares"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[6].ticker",
       "tokens": [
         "460860"
@@ -1658,6 +1708,15 @@
       "field": "rows[13].event_type",
       "tokens": [],
       "text": "Second treasury share cancellation"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[28].ticker",
+      "tokens": [
+        "1"
+      ],
+      "text": "CPACASC1"
     },
     {
       "view": "dec-Hold",
@@ -2789,6 +2848,111 @@
         "6"
       ],
       "text": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZN6O.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[67].date",
+      "tokens": [
+        "2026-12-01"
+      ],
+      "text": "2026-12-01NEW"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[28].ticker",
+      "tokens": [
+        "1"
+      ],
+      "text": "CPACASC1"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[28].exchange",
+      "tokens": [],
+      "text": "Bolsa de Valores de Lima (BVL)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[67].event_type",
+      "tokens": [
+        "94.83%",
+        "4,997,719"
+      ],
+      "text": "SMV ownership notice: Inversiones Aspi S.A. stake 94.83% after buying 4,997,719 shares"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[67].title_original",
+      "tokens": [],
+      "text": "HECHO DE IMPORTANCIA: Comunicación de Cambios en la Participación y Cargos de los Relacionados"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[67].summary_en",
+      "tokens": [
+        "1",
+        "2026",
+        "30",
+        "2026",
+        "93.65%",
+        "94.83%",
+        "4,997,719",
+        "94.83",
+        "4,997,719",
+        "5.17%"
+      ],
+      "text": "Cementos Pacasmayo's Spanish-language SMV hecho de importancia dated 1 December 2026 (agreement date 30 November 2026) reports that Inversiones Aspi S.A. raised its stake from 93.65% to 94.83% after acquiring 4,997,719 shares. The original-language entries state 'Accionista: INVERSIONES ASPI S.A.', '% Participacion: 94.83' and 'Variación de porcentaje de participación por la adquisición de 4,997,719 acciones.' The remaining common-share free float is 5.17%."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[67].magnitude_text",
+      "tokens": [
+        "93.65%",
+        "94.83%",
+        "4,997,719",
+        "30",
+        "2026",
+        "5.17%"
+      ],
+      "text": "Inversiones Aspi S.A. stake rose from 93.65% to 94.83% after acquiring 4,997,719 common shares on 30 November 2026; free float is 5.17%."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[67].confidence_note",
+      "tokens": [
+        "1",
+        "403",
+        "94.83",
+        "4,997,719"
+      ],
+      "text": "Spanish SMV hecho de importancia PDF p.1 read; the SMV server returned HTTP 403 to command-line clients and link checking lists it as bot_blocked. PDF page. Original-language entries: 'Accionista: INVERSIONES ASPI S.A.', '% Participacion: 94.83', 'Variación de porcentaje de participación por la adquisición de 4,997,719 acciones.'"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[67].source_type",
+      "tokens": [],
+      "text": "SMV hecho de importancia (Spanish, PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[67].source_url",
+      "tokens": [
+        "8",
+        "0005",
+        "6",
+        "20261201220816"
+      ],
+      "text": "https://www.smv.gob.pe/ConsultasP8/temp/CartaCD0005_6_20261201220816.pdf"
     },
     {
       "view": "ledger",
@@ -8570,6 +8734,234 @@
         "2025"
       ],
       "text": "https://www.ponsse.com/company/investors/releases/-/asset_publisher/XbANRjhQNz7o/content/ponsse-s-financial-statements-for-1-january-31-december-2025"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[65].date",
+      "tokens": [
+        "2026-02-12"
+      ],
+      "text": "2026-02-12"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[28].ticker",
+      "tokens": [
+        "1"
+      ],
+      "text": "CPACASC1"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[28].exchange",
+      "tokens": [],
+      "text": "Bolsa de Valores de Lima (BVL)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[65].event_type",
+      "tokens": [
+        "2025",
+        "2,116.9",
+        "506.6",
+        "154.2"
+      ],
+      "text": "FY2025 results: revenue S/2,116.9m, EBITDA S/506.6m, net income S/154.2m"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[65].title_original",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Memoria Anual Integrada 2025 - Cementos Pacasmayo S.A.A."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[65].summary_en",
+      "tokens": [
+        "2025",
+        "2,116.9",
+        "7.0%",
+        "2024",
+        "806.9",
+        "10.8%",
+        "2024",
+        "506.6",
+        "584.2",
+        "154.2",
+        "231.8",
+        "2,116.9",
+        "506.6",
+        "154.2"
+      ],
+      "text": "Cementos Pacasmayo's Spanish-language Memoria Anual Integrada 2025 reports revenue of S/ 2,116.9m (7.0% above 2024), gross profit of S/ 806.9m (10.8% above 2024), EBITDA of S/ 506.6m including transaction expenses (S/ 584.2m excluding them), and net income of S/ 154.2m including transaction expenses (S/ 231.8m excluding them). Original-language lines quoted: 'los ingresos totalizaron S/ 2,116.9 millones' and 'el EBITDA consolidado fue de S/ 506.6 millones y la utilidad neta S/ 154.2 millones'."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[65].magnitude_text",
+      "tokens": [
+        "2,116.9",
+        "506.6",
+        "584.2",
+        "154.2",
+        "231.8",
+        "7.28%",
+        "154.2",
+        "2,116.9"
+      ],
+      "text": "Revenue S/ 2,116.9m, EBITDA S/ 506.6m including transaction expenses (S/ 584.2m excluding them) and net income S/ 154.2m (S/ 231.8m excluding them); net margin 7.28% (derived: 154.2 / 2,116.9)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[65].confidence_note",
+      "tokens": [
+        "2025",
+        "19",
+        "20",
+        "2,116.9",
+        "7.0%",
+        "2024",
+        "506.6",
+        "154.2"
+      ],
+      "text": "Spanish Memoria Anual Integrada 2025 PDF pp.19 and 20 checked directly; PDF pages. Original-language lines include 'los ingresos totalizaron S/ 2,116.9 millones (7.0% superiores al 2024)' and 'el EBITDA consolidado fue de S/ 506.6 millones y la utilidad neta S/ 154.2 millones'. Numbers quoted in original Spanish."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[65].source_type",
+      "tokens": [],
+      "text": "BVL annual report (Spanish, PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[65].source_url",
+      "tokens": [
+        "0005",
+        "20260212215601",
+        "32",
+        "322025"
+      ],
+      "text": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[66].date",
+      "tokens": [
+        "2026-02-12"
+      ],
+      "text": "2026-02-12"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[28].ticker",
+      "tokens": [
+        "1"
+      ],
+      "text": "CPACASC1"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[28].exchange",
+      "tokens": [],
+      "text": "Bolsa de Valores de Lima (BVL)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[66].event_type",
+      "tokens": [
+        "423,868,449",
+        "40,278,894",
+        "36,040,497"
+      ],
+      "text": "Capital structure: 423,868,449 common shares and 40,278,894 investment shares; company holds 36,040,497 investment shares"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[66].title_original",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Memoria Anual Integrada 2025 - Cementos Pacasmayo S.A.A."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[66].summary_en",
+      "tokens": [
+        "2025",
+        "423,868,449",
+        "91.32%",
+        "40,278,894",
+        "8.68%",
+        "31",
+        "2025",
+        "36,040,497",
+        "89.48%"
+      ],
+      "text": "Cementos Pacasmayo's Memoria Anual Integrada 2025 (Spanish) reports 423,868,449 common shares, 91.32% of total shares, and 40,278,894 investment shares, 8.68%; at 31 December 2025 the company held 36,040,497 investment shares, 89.48% of the investment shares."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[66].magnitude_text",
+      "tokens": [
+        "423,868,449",
+        "91.32%",
+        "40,278,894",
+        "8.68%",
+        "464,147,343",
+        "36,040,497",
+        "89.48%"
+      ],
+      "text": "Share capital: 423,868,449 common shares (91.32%) plus 40,278,894 investment shares (8.68%) = 464,147,343 total shares; company-held investment shares 36,040,497 (89.48% of investment shares)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[66].confidence_note",
+      "tokens": [
+        "2025",
+        "141",
+        "423,868,449",
+        "36,040,497",
+        "89.48%"
+      ],
+      "text": "Spanish Memoria Anual Integrada 2025 PDF p.141 checked directly; PDF page. Original-language lines: 'Capital social del emisor: está representado por 423,868,449 acciones comunes' and 'la compañía posee 36,040,497 acciones de inversión de propia emisión, que equivalen al 89.48% del total de acciones de inversión'. Numbers quoted in original Spanish."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[66].source_type",
+      "tokens": [],
+      "text": "BVL annual report (Spanish, PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[66].source_url",
+      "tokens": [
+        "0005",
+        "20260212215601",
+        "32",
+        "322025"
+      ],
+      "text": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF"
     },
     {
       "view": "ledger",
@@ -15775,6 +16167,311 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[28].ticker",
+      "tokens": [
+        "1"
+      ],
+      "text": "CPACASC1"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[28].exchange",
+      "tokens": [],
+      "text": "Bolsa de Valores de Lima (BVL)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[28].thesis",
+      "tokens": [
+        "94.83%",
+        "2026",
+        "5.17%"
+      ],
+      "text": "Cementos Pacasmayo is a northern Peru cement, lime and concrete producer with plants at Pacasmayo, Piura and Rioja; Holcim's Inversiones Aspi controls 94.83% after the November 2026 OPA, leaving a 5.17% common-share free float and an NYSE ADS delisting ahead."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[28].kill_criteria[0]",
+      "tokens": [],
+      "text": "Northern Peru construction demand or public spending weakens enough to cut cement volumes and prices."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[28].kill_criteria[1]",
+      "tokens": [],
+      "text": "Clinker, energy or freight costs rise faster than cement prices, compressing EBITDA margins."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[28].kill_criteria[2]",
+      "tokens": [
+        "94.83%"
+      ],
+      "text": "Minority shareholders face a squeeze-out or related-party actions after Aspi reaches 94.83% control."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[28].kill_criteria[3]",
+      "tokens": [],
+      "text": "Environmental, quarry or water-permit problems at Pacasmayo, Piura or Rioja require heavy spending or stop output."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[67].date",
+      "tokens": [
+        "2026-12-01"
+      ],
+      "text": "2026-12-01"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[67].event_type",
+      "tokens": [
+        "94.83%",
+        "4,997,719"
+      ],
+      "text": "SMV ownership notice: Inversiones Aspi S.A. stake 94.83% after buying 4,997,719 shares"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[67].magnitude_text",
+      "tokens": [
+        "93.65%",
+        "94.83%",
+        "4,997,719",
+        "30",
+        "2026",
+        "5.17%"
+      ],
+      "text": "Inversiones Aspi S.A. stake rose from 93.65% to 94.83% after acquiring 4,997,719 common shares on 30 November 2026; free float is 5.17%."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[66].date",
+      "tokens": [
+        "2026-02-12"
+      ],
+      "text": "2026-02-12"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[66].event_type",
+      "tokens": [
+        "423,868,449",
+        "40,278,894",
+        "36,040,497"
+      ],
+      "text": "Capital structure: 423,868,449 common shares and 40,278,894 investment shares; company holds 36,040,497 investment shares"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[66].magnitude_text",
+      "tokens": [
+        "423,868,449",
+        "91.32%",
+        "40,278,894",
+        "8.68%",
+        "464,147,343",
+        "36,040,497",
+        "89.48%"
+      ],
+      "text": "Share capital: 423,868,449 common shares (91.32%) plus 40,278,894 investment shares (8.68%) = 464,147,343 total shares; company-held investment shares 36,040,497 (89.48% of investment shares)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[65].date",
+      "tokens": [
+        "2026-02-12"
+      ],
+      "text": "2026-02-12"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[65].event_type",
+      "tokens": [
+        "2025",
+        "2,116.9",
+        "506.6",
+        "154.2"
+      ],
+      "text": "FY2025 results: revenue S/2,116.9m, EBITDA S/506.6m, net income S/154.2m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[65].magnitude_text",
+      "tokens": [
+        "2,116.9",
+        "506.6",
+        "584.2",
+        "154.2",
+        "231.8",
+        "7.28%",
+        "154.2",
+        "2,116.9"
+      ],
+      "text": "Revenue S/ 2,116.9m, EBITDA S/ 506.6m including transaction expenses (S/ 584.2m excluding them) and net income S/ 154.2m (S/ 231.8m excluding them); net margin 7.28% (derived: 154.2 / 2,116.9)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[28].market_cap.value",
+      "tokens": [
+        "2,649.18"
+      ],
+      "text": "2,649.18"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[28].market_cap.unit",
+      "tokens": [],
+      "text": "PEN m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[28].market_cap.as_of",
+      "tokens": [
+        "2026-12-23"
+      ],
+      "text": "2026-12-23"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[28].market_cap.note",
+      "tokens": [
+        "2026-12-23",
+        "5",
+        "1",
+        "6.00",
+        "22",
+        "12",
+        "26",
+        "6.10",
+        "6.25",
+        "6.25",
+        "6.10",
+        "4.17%",
+        "6.00",
+        "22",
+        "12",
+        "26",
+        "6.25",
+        "23",
+        "12",
+        "26",
+        "2,649.18",
+        "423,868,449",
+        "6.25",
+        "2,649,177,806.25",
+        "2,649.18",
+        "3",
+        "2026-12-26",
+        "24",
+        "2026",
+        "5,",
+        "1",
+        "6.25",
+        "23",
+        "12",
+        "26",
+        "40,278,894",
+        "8.68%"
+      ],
+      "text": "BVL daily bulletin 2026-12-23, PDF p.5: the Spanish-language quotation line reads 'CPACASC1 S/ 6.00 22/12/26 6.10 6.25 6.25 6.10 4.17%', where 6.00 is the previous quotation dated 22/12/26 and 6.25 is the closing price ('Cierre') for 23/12/26. Market cap PEN 2,649.18m = 423,868,449 common shares x S/6.25 = S/2,649,177,806.25 (2,649.18m); price date is 3 days before 2026-12-26. The 24 December 2026 bulletin, PDF p.5, still lists CPACASC1 with previous price S/6.25 dated 23/12/26 and no new closing price. Market cap uses common shares only; 40,278,894 investment shares (8.68%) are a separate class and excluded."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[28].free_float.value",
+      "tokens": [
+        "5.17%"
+      ],
+      "text": "5.17%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[28].free_float.note",
+      "tokens": [
+        "2026-12-01",
+        "1",
+        "94.83",
+        "4,997,719",
+        "30",
+        "11",
+        "2026",
+        "93.65%",
+        "25",
+        "11",
+        "2026",
+        "100%",
+        "94.83%",
+        "5.17%",
+        "21,924,249",
+        "423,868,449",
+        "401,944,200",
+        "21,924,249",
+        "401,944,200",
+        "423,868,449",
+        "5.17%",
+        "94.83%",
+        "100.00%",
+        "0.01",
+        "40,278,894"
+      ],
+      "text": "SMV hecho de importancia filed 2026-12-01, PDF p.1: Inversiones Aspi S.A. reports '% Participacion: 94.83' after 'la adquisición de 4,997,719 acciones' (agreement date 30/11/2026), up from 93.65% on 25/11/2026. Free float of common shares = 100% - 94.83% = 5.17% (21,924,249 of 423,868,449 common shares; controller shares 401,944,200). Check: 21,924,249 + 401,944,200 = 423,868,449; 5.17% + 94.83% = 100.00% within 0.01pp. The 40,278,894 investment shares are a separate class and are not included in this common-share free-float check."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[50].name",
+      "tokens": [],
+      "text": "Pacasmayo cement plant"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[51].name",
+      "tokens": [],
+      "text": "Piura cement plant"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[52].name",
+      "tokens": [],
+      "text": "Rioja cement plant"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -15831,6 +16528,104 @@
     {
       "view": "monday",
       "file": "data/companies.json",
+      "field": "companies[28].ticker",
+      "tokens": [
+        "1"
+      ],
+      "text": "CPACASC1"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[67].event_type",
+      "tokens": [
+        "94.83%",
+        "4,997,719"
+      ],
+      "text": "SMV ownership notice: Inversiones Aspi S.A. stake 94.83% after buying 4,997,719 shares"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[28].exchange",
+      "tokens": [],
+      "text": "Bolsa de Valores de Lima (BVL)"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[28].country",
+      "tokens": [],
+      "text": "Peru"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[67].title_original",
+      "tokens": [],
+      "text": "HECHO DE IMPORTANCIA: Comunicación de Cambios en la Participación y Cargos de los Relacionados"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[67].summary_en",
+      "tokens": [
+        "1",
+        "2026",
+        "30",
+        "2026",
+        "93.65%",
+        "94.83%",
+        "4,997,719",
+        "94.83",
+        "4,997,719",
+        "5.17%"
+      ],
+      "text": "Cementos Pacasmayo's Spanish-language SMV hecho de importancia dated 1 December 2026 (agreement date 30 November 2026) reports that Inversiones Aspi S.A. raised its stake from 93.65% to 94.83% after acquiring 4,997,719 shares. The original-language entries state 'Accionista: INVERSIONES ASPI S.A.', '% Participacion: 94.83' and 'Variación de porcentaje de participación por la adquisición de 4,997,719 acciones.' The remaining common-share free float is 5.17%."
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[67].magnitude_text",
+      "tokens": [
+        "93.65%",
+        "94.83%",
+        "4,997,719",
+        "30",
+        "2026",
+        "5.17%"
+      ],
+      "text": "Inversiones Aspi S.A. stake rose from 93.65% to 94.83% after acquiring 4,997,719 common shares on 30 November 2026; free float is 5.17%."
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[67].date",
+      "tokens": [
+        "2026-12-01"
+      ],
+      "text": "2026-12-01"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[67].date_as_of",
+      "tokens": [
+        "2026-12-01",
+        "2026-11-30"
+      ],
+      "text": "SMV hecho de importancia dated 2026-12-01; agreement date 2026-11-30"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[67].source_type",
+      "tokens": [],
+      "text": "SMV hecho de importancia (Spanish, PDF)"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
       "field": "companies[15].ticker",
       "tokens": [],
       "text": "SFR"
@@ -15846,114 +16641,6 @@
         "629"
       ],
       "text": "H1 FY2027 interim results: revenue up 20%; underlying profit up; order book £629m"
-    },
-    {
-      "view": "monday",
-      "file": "data/companies.json",
-      "field": "companies[15].exchange",
-      "tokens": [],
-      "text": "London Stock Exchange Main Market"
-    },
-    {
-      "view": "monday",
-      "file": "data/companies.json",
-      "field": "companies[15].country",
-      "tokens": [],
-      "text": "United Kingdom"
-    },
-    {
-      "view": "monday",
-      "file": "data/evidence.json",
-      "field": "rows[37].title_original",
-      "tokens": [
-        "26",
-        "2026"
-      ],
-      "text": "Interim results for the period ended 26 September 2026"
-    },
-    {
-      "view": "monday",
-      "file": "data/evidence.json",
-      "field": "rows[37].summary_en",
-      "tokens": [
-        "1",
-        "2027",
-        "239.1",
-        "1",
-        "2026",
-        "199.3",
-        "7.0",
-        "1.8",
-        "2.1",
-        "6.3",
-        "16",
-        "44.8",
-        "21.7",
-        "629",
-        "1",
-        "2026",
-        "85",
-        "48",
-        "2027",
-        "200",
-        "6",
-        "2",
-        "80",
-        "190",
-        "400"
-      ],
-      "text": "Severfield reported H1 FY2027 revenue of £239.1m (H1 FY2026 restated: £199.3m), underlying profit before tax of £7.0m (£1.8m) and statutory profit before tax of £2.1m (loss £6.3m). Net debt pre-IFRS 16 was £44.8m (£21.7m). UK and Europe order book was £629m at 1 November 2026; JSSL output was 85kt (48kt) with FY2027 output expected above 200kt. Around £6m annualised net cost savings were delivered; no interim dividend was declared. Gujarat Phase 2 (c.80kt) and a new Odisha facility (c.190kt) were approved, targeting JSSL in-house capacity above 400kt."
-    },
-    {
-      "view": "monday",
-      "file": "data/evidence.json",
-      "field": "rows[37].magnitude_text",
-      "tokens": [
-        "7.0",
-        "2.36",
-        "7.0",
-        "296,181,987",
-        "2026-03-28",
-        "2026",
-        "2026",
-        "239.1",
-        "199.3",
-        "20%",
-        "7.0",
-        "1.8",
-        "289%",
-        "2.1",
-        "6.3",
-        "44.8",
-        "21.7"
-      ],
-      "text": "Underlying profit before tax £7.0m = 2.36p per issued share (derived: £7.0m / 296,181,987 ordinary shares in issue at 2026-03-28; inputs stated in Annual Report 2026 and Interim Results 2026). Revenue £239.1m vs £199.3m, up 20% (stated); underlying PBT £7.0m vs £1.8m, up 289% (stated); statutory PBT £2.1m vs £(6.3)m; net debt £44.8m vs £21.7m (stated)."
-    },
-    {
-      "view": "monday",
-      "file": "data/evidence.json",
-      "field": "rows[37].date",
-      "tokens": [
-        "2026-11-24"
-      ],
-      "text": "2026-11-24"
-    },
-    {
-      "view": "monday",
-      "file": "data/evidence.json",
-      "field": "rows[37].date_as_of",
-      "tokens": [
-        "2026-11-24",
-        "2026-09-26"
-      ],
-      "text": "Interim results dated 2026-11-24; six months ended 2026-09-26"
-    },
-    {
-      "view": "monday",
-      "file": "data/evidence.json",
-      "field": "rows[37].source_type",
-      "tokens": [],
-      "text": "Company interim results"
     },
     {
       "view": "monday",
@@ -17019,6 +17706,90 @@
     {
       "view": "exceptions",
       "file": "data/companies.json",
+      "field": "companies[28].ticker",
+      "tokens": [
+        "1"
+      ],
+      "text": "CPACASC1"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
+      "field": "companies[28].country",
+      "tokens": [],
+      "text": "Peru"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[67].event_type",
+      "tokens": [
+        "94.83%",
+        "4,997,719"
+      ],
+      "text": "SMV ownership notice: Inversiones Aspi S.A. stake 94.83% after buying 4,997,719 shares"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[67].summary_en",
+      "tokens": [
+        "1",
+        "2026",
+        "30",
+        "2026",
+        "93.65%",
+        "94.83%",
+        "4,997,719",
+        "94.83",
+        "4,997,719",
+        "5.17%"
+      ],
+      "text": "Cementos Pacasmayo's Spanish-language SMV hecho de importancia dated 1 December 2026 (agreement date 30 November 2026) reports that Inversiones Aspi S.A. raised its stake from 93.65% to 94.83% after acquiring 4,997,719 shares. The original-language entries state 'Accionista: INVERSIONES ASPI S.A.', '% Participacion: 94.83' and 'Variación de porcentaje de participación por la adquisición de 4,997,719 acciones.' The remaining common-share free float is 5.17%."
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[67].magnitude_text",
+      "tokens": [
+        "93.65%",
+        "94.83%",
+        "4,997,719",
+        "30",
+        "2026",
+        "5.17%"
+      ],
+      "text": "Inversiones Aspi S.A. stake rose from 93.65% to 94.83% after acquiring 4,997,719 common shares on 30 November 2026; free float is 5.17%."
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[67].date",
+      "tokens": [
+        "2026-12-01"
+      ],
+      "text": "2026-12-01"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[67].date_as_of",
+      "tokens": [
+        "2026-12-01",
+        "2026-11-30"
+      ],
+      "text": "SMV hecho de importancia dated 2026-12-01; agreement date 2026-11-30"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[67].source_type",
+      "tokens": [],
+      "text": "SMV hecho de importancia (Spanish, PDF)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
       "field": "companies[15].ticker",
       "tokens": [],
       "text": "SFR"
@@ -17371,109 +18142,6 @@
       "field": "rows[2].source_type",
       "tokens": [],
       "text": "TDnet filing"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/companies.json",
-      "field": "companies[14].ticker",
-      "tokens": [],
-      "text": "MOIL"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/companies.json",
-      "field": "companies[14].country",
-      "tokens": [],
-      "text": "India"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[34].event_type",
-      "tokens": [
-        "1",
-        "2026",
-        "27"
-      ],
-      "text": "H1 FY2026-27 results: profit, production and sales up; interim dividend"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[34].summary_en",
-      "tokens": [
-        "1",
-        "2026",
-        "27",
-        "740.01",
-        "1",
-        "2025",
-        "26",
-        "680.8",
-        "149.39",
-        "121.94",
-        "9.61",
-        "9.44",
-        "7.78",
-        "7.10",
-        "2.20",
-        "10"
-      ],
-      "text": "MOIL reported H1 FY2026-27 standalone revenue from operations of ₹740.01 crore (H1 FY2025-26: ₹680.8 crore) and PAT of ₹149.39 crore (₹121.94 crore), with manganese ore production of 9.61 lakh tonnes (9.44) and sales of 7.78 lakh tonnes (7.10). The board declared a first interim dividend of ₹2.20 per equity share of ₹10 each."
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[34].magnitude_text",
-      "tokens": [
-        "1",
-        "2026",
-        "27",
-        "740.01",
-        "680.8",
-        "149.39",
-        "121.94",
-        "22.5%",
-        "9.61",
-        "9.44",
-        "7.78",
-        "7.10",
-        "2",
-        "2026",
-        "27",
-        "369.13",
-        "332.74",
-        "61.78",
-        "70.44",
-        "2.20"
-      ],
-      "text": "H1 FY2026-27 revenue from operations ₹740.01 crore vs ₹680.8 crore; PAT ₹149.39 crore vs ₹121.94 crore, up 22.5% (stated). Production 9.61 lakh tonnes vs 9.44; sales 7.78 lakh tonnes vs 7.10. Q2 FY2026-27 revenue ₹369.13 crore vs ₹332.74 crore; PAT ₹61.78 crore vs ₹70.44 crore (stated). Interim dividend ₹2.20 per share (stated)."
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[34].date",
-      "tokens": [
-        "2026-11-03"
-      ],
-      "text": "2026-11-03"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[34].date_as_of",
-      "tokens": [
-        "2026-11-03",
-        "2026-09-30"
-      ],
-      "text": "Company press release dated 2026-11-03 (quarter and half year ended 2026-09-30)"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[34].source_type",
-      "tokens": [],
-      "text": "Company press release (NSE/BSE filing)"
     },
     {
       "view": "exceptions",
@@ -21555,6 +22223,213 @@
         "31"
       ],
       "text": "Kepler Weber DFP 2025 PDF p.31 states administrative headquarters in Sao Paulo (SP) and factories in Panambi (RS), Campo Grande (MS) and Criciuma (SC). No coordinates are given; asset recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[50].name",
+      "tokens": [],
+      "text": "Pacasmayo cement plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[28].name",
+      "tokens": [],
+      "text": "Cementos Pacasmayo S.A.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[28].ticker",
+      "tokens": [
+        "1"
+      ],
+      "text": "CPACASC1"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[28].country",
+      "tokens": [],
+      "text": "Peru"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[50].asset_type",
+      "tokens": [
+        "4",
+        "3",
+        "1",
+        "3"
+      ],
+      "text": "Integrated cement plant with 4 horizontal kilns (3 clinker, 1 lime) and 3 cement mills"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[50].location",
+      "tokens": [],
+      "text": "Pacasmayo, Peru"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.pacasmayo-pacasmayo-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[50].source_note",
+      "tokens": [
+        "2025",
+        "150",
+        "4",
+        "3",
+        "1",
+        "151",
+        "3",
+        "2.9",
+        "26,700"
+      ],
+      "text": "Cementos Pacasmayo 2025 annual report PDF p.150 states the Pacasmayo plant has 4 horizontal kilns, 3 for clinker and 1 for lime, and PDF p.151 gives 3 cement mills with 2.9m t/yr installed capacity plus silos for 26,700 t; the report names the plant at Pacasmayo. No coordinates are given; asset recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[51].name",
+      "tokens": [],
+      "text": "Piura cement plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[28].name",
+      "tokens": [],
+      "text": "Cementos Pacasmayo S.A.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[28].ticker",
+      "tokens": [
+        "1"
+      ],
+      "text": "CPACASC1"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[28].country",
+      "tokens": [],
+      "text": "Peru"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[51].asset_type",
+      "tokens": [],
+      "text": "Integrated cement plant with one horizontal kiln and one cement mill"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[51].location",
+      "tokens": [],
+      "text": "Piura, Peru"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.pacasmayo-piura-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[51].source_note",
+      "tokens": [
+        "2025",
+        "151",
+        "1",
+        "1.6",
+        "24,000",
+        "1,300"
+      ],
+      "text": "Cementos Pacasmayo 2025 annual report PDF p.151 states the Piura plant has one horizontal kiln with 1m t/yr capacity and one cement mill with 1.6m t/yr capacity, plus silos for 24,000 t and 1,300 t. No coordinates are given; asset recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[52].name",
+      "tokens": [],
+      "text": "Rioja cement plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[28].name",
+      "tokens": [],
+      "text": "Cementos Pacasmayo S.A.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[28].ticker",
+      "tokens": [
+        "1"
+      ],
+      "text": "CPACASC1"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[28].country",
+      "tokens": [],
+      "text": "Peru"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[52].asset_type",
+      "tokens": [
+        "4",
+        "3"
+      ],
+      "text": "Cement plant with 4 vertical kilns and 3 cement mills"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[52].location",
+      "tokens": [],
+      "text": "Rioja, Peru"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.pacasmayo-rioja-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[52].source_note",
+      "tokens": [
+        "2025",
+        "151",
+        "4",
+        "289,080",
+        "3",
+        "440,000",
+        "1,750"
+      ],
+      "text": "Cementos Pacasmayo 2025 annual report PDF p.151 states the Rioja plant has 4 vertical kilns with 289,080 t/yr clinker capacity and 3 cement mills with 440,000 t/yr capacity, plus silos for 1,750 t. No coordinates are given; asset recorded with no coordinates and not geocoded."
     },
     {
       "view": "physical",
@@ -26112,7 +26987,7 @@
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
       "provId": "fig-8a571e21ab90cd6f",
-      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 1f252db28a483537b07ede08572f9c021ae2b30b99f72bb13f9076c8c97b2d17 · id fig-8a571e21ab90cd6f"
+      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 937435ced4a5f33117d317c1553614e942242ff9fc3597790e565c029331d0c3 · id fig-8a571e21ab90cd6f"
     },
     {
       "name": "country",
@@ -26135,7 +27010,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 1f252db28a483537b07ede08572f9c021ae2b30b99f72bb13f9076c8c97b2d17 · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 937435ced4a5f33117d317c1553614e942242ff9fc3597790e565c029331d0c3 · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -26156,7 +27031,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 1f252db28a483537b07ede08572f9c021ae2b30b99f72bb13f9076c8c97b2d17 · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 937435ced4a5f33117d317c1553614e942242ff9fc3597790e565c029331d0c3 · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -26178,7 +27053,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 1f252db28a483537b07ede08572f9c021ae2b30b99f72bb13f9076c8c97b2d17 · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 937435ced4a5f33117d317c1553614e942242ff9fc3597790e565c029331d0c3 · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -26200,7 +27075,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 1f252db28a483537b07ede08572f9c021ae2b30b99f72bb13f9076c8c97b2d17 · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 937435ced4a5f33117d317c1553614e942242ff9fc3597790e565c029331d0c3 · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -26221,7 +27096,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 1f252db28a483537b07ede08572f9c021ae2b30b99f72bb13f9076c8c97b2d17 · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 937435ced4a5f33117d317c1553614e942242ff9fc3597790e565c029331d0c3 · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -26240,7 +27115,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 1f252db28a483537b07ede08572f9c021ae2b30b99f72bb13f9076c8c97b2d17 · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 937435ced4a5f33117d317c1553614e942242ff9fc3597790e565c029331d0c3 · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -26446,6 +27321,13 @@
       "marketCap": "Market cap: 1,346.10 BRL m at 2026-12-23 (B3 COTAHIST daily file for 2026-12-23 (latest file available; the 24 December file was not posted at check time): KEPL3 close R$7.49 on 179,720,130 shares = BRL 1,346.1037737m, rounded to 1,346.10m. The price date is 3 days before 2026-12-26. Shares from the FRE 2026 V6 share table (179,720,130 ordinary shares, no preferred shares). The B3 free quote file is in Portuguese (COTAHIST); price fields are numeric close prices.)",
       "freeFloat": "Free float: 96.24% (FRE 2026 V6 PDF p.138 (last change 20/10/2026): shares in circulation 172,962,285 = 96.240% of shares; total shares 179,720,130 per the share table on PDF p.134. Non-public block derived as 179,720,130 - 172,962,285 = 6,757,845 shares = 3.760%; p.138 does not itemize the block by holder. Check: 172,962,285 + 6,757,845 = 179,720,130; 96.24% + 3.76% = 100.00% within 0.01pp.)",
       "physicalAssets": "Physical assets: Kepler Weber Panambi plant: asset registered, no free image check yet; Kepler Weber Campo Grande plant: asset registered, no free image check yet; Kepler Weber Criciuma plant: asset registered, no free image check yet",
+      "derivedLabels": []
+    },
+    {
+      "name": "Cementos Pacasmayo S.A.A.",
+      "marketCap": "Market cap: 2,649.18 PEN m at 2026-12-23 (BVL daily bulletin 2026-12-23, PDF p.5: the Spanish-language quotation line reads 'CPACASC1 S/ 6.00 22/12/26 6.10 6.25 6.25 6.10 4.17%', where 6.00 is the previous quotation dated 22/12/26 and 6.25 is the closing price ('Cierre') for 23/12/26. Market cap PEN 2,649.18m = 423,868,449 common shares x S/6.25 = S/2,649,177,806.25 (2,649.18m); price date is 3 days before 2026-12-26. The 24 December 2026 bulletin, PDF p.5, still lists CPACASC1 with previous price S/6.25 dated 23/12/26 and no new closing price. Market cap uses common shares only; 40,278,894 investment shares (8.68%) are a separate class and excluded.)",
+      "freeFloat": "Free float: 5.17% (SMV hecho de importancia filed 2026-12-01, PDF p.1: Inversiones Aspi S.A. reports '% Participacion: 94.83' after 'la adquisición de 4,997,719 acciones' (agreement date 30/11/2026), up from 93.65% on 25/11/2026. Free float of common shares = 100% - 94.83% = 5.17% (21,924,249 of 423,868,449 common shares; controller shares 401,944,200). Check: 21,924,249 + 401,944,200 = 423,868,449; 5.17% + 94.83% = 100.00% within 0.01pp. The 40,278,894 investment shares are a separate class and are not included in this common-share free-float check.)",
+      "physicalAssets": "Physical assets: Pacasmayo cement plant: asset registered, no free image check yet; Piura cement plant: asset registered, no free image check yet; Rioja cement plant: asset registered, no free image check yet",
       "derivedLabels": []
     }
   ]

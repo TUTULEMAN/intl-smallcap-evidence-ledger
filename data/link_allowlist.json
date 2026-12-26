@@ -1,7 +1,7 @@
 {
   "note": "URL-level link check allowlist. One entry per exact URL. Each entry lists every record that cites the URL in records and the HTTP codes allowed for that URL in expected_codes. expected_count counts URLs, not citations. bot_blocked allows only code 403; 429 is a rate limit, not a 403 bot block. 404, 410 and 500 are never allowed. Every listed URL must be hand-checked within 30 days and still cited by data. A URL that fails and is not listed here fails the link check. A listed URL with no valid or fresh date fails. A count that differs from the listed URLs fails, and the observed bot_blocked URL multiset must match the listed bot_blocked URLs.",
   "bot_blocked": {
-    "expected_count": 5,
+    "expected_count": 6,
     "links": [
       {
         "url": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-10/20261028_191096.pdf",
@@ -61,6 +61,19 @@
         ],
         "reason": "MarketScreener quote page returns 403 to command-line clients; opened in a browser during research.",
         "last_hand_checked": "2026-12-24",
+        "expected_codes": [
+          "403"
+        ]
+      },
+      {
+        "url": "https://www.smv.gob.pe/ConsultasP8/temp/CartaCD0005_6_20261201220816.pdf",
+        "host": "www.smv.gob.pe",
+        "records": [
+          "E68 cementos-pacasmayo",
+          "cementos-pacasmayo free_float"
+        ],
+        "reason": "SMV PDF returns HTTP 403 to command-line clients; the filing was read through the page-text extraction tool and the 94.83% stake is stated in the document; bot-blocked 403 only.",
+        "last_hand_checked": "2026-12-26",
         "expected_codes": [
           "403"
         ]

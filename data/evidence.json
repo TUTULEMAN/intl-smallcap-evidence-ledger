@@ -2730,6 +2730,172 @@
           "snippet": "cuja participação conjunta, até a data de publicação deste formulário, corresponde a 11,59%."
         }
       ]
+    },
+    {
+      "id": "E66",
+      "company_id": "cementos-pacasmayo",
+      "event_type": "FY2025 results: revenue S/2,116.9m, EBITDA S/506.6m, net income S/154.2m",
+      "category": "Operating results",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-02-12",
+      "date_as_of": "Memoria Anual Integrada 2025 filed 2026-02-12; financial year ended 2025-12-31",
+      "filing_date": "2026-02-12",
+      "fiscal_year_end": "2025-12-31",
+      "title_original": "Memoria Anual Integrada 2025 - Cementos Pacasmayo S.A.A.",
+      "summary_en": "Cementos Pacasmayo's Spanish-language Memoria Anual Integrada 2025 reports revenue of S/ 2,116.9m (7.0% above 2024), gross profit of S/ 806.9m (10.8% above 2024), EBITDA of S/ 506.6m including transaction expenses (S/ 584.2m excluding them), and net income of S/ 154.2m including transaction expenses (S/ 231.8m excluding them). Original-language lines quoted: 'los ingresos totalizaron S/ 2,116.9 millones' and 'el EBITDA consolidado fue de S/ 506.6 millones y la utilidad neta S/ 154.2 millones'.",
+      "magnitude_text": "Revenue S/ 2,116.9m, EBITDA S/ 506.6m including transaction expenses (S/ 584.2m excluding them) and net income S/ 154.2m (S/ 231.8m excluding them); net margin 7.28% (derived: 154.2 / 2,116.9).",
+      "magnitude_pct": 7.28,
+      "magnitude_basis": "net income including transaction expenses / revenue (derived)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Spanish Memoria Anual Integrada 2025 PDF pp.19 and 20 checked directly; PDF pages. Original-language lines include 'los ingresos totalizaron S/ 2,116.9 millones (7.0% superiores al 2024)' and 'el EBITDA consolidado fue de S/ 506.6 millones y la utilidad neta S/ 154.2 millones'. Numbers quoted in original Spanish.",
+      "thesis_effect": "watch",
+      "source_url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+      "source_type": "BVL annual report (Spanish, PDF)",
+      "structured_fields": {
+        "fiscal_year": 2025,
+        "prior_fiscal_year": 2024,
+        "fiscal_year_end": "2025-12-31",
+        "revenue_pen_m": 2116.9,
+        "revenue_growth_pct": 7.0,
+        "gross_profit_pen_m": 806.9,
+        "gross_profit_growth_pct": 10.8,
+        "ebitda_including_transaction_expenses_pen_m": 506.6,
+        "ebitda_excluding_transaction_expenses_pen_m": 584.2,
+        "net_income_including_transaction_expenses_pen_m": 154.2,
+        "net_income_excluding_transaction_expenses_pen_m": 231.8,
+        "net_margin_pct": 7.28
+      },
+      "pdf_citations": [
+        {
+          "url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+          "page": 19,
+          "pdf_page": 19,
+          "snippet": "los ingresos totalizaron S/ 2,116.9 millones (7.0% superiores al 2024); asimismo, la utilidad bruta ascendió a S/ 806.9 millones (10.8% mayor al 2024)"
+        },
+        {
+          "url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+          "page": 20,
+          "pdf_page": 20,
+          "snippet": "nuestro EBITDA consolidado fue de S/ 584.2 millones, excluyendo gastos no recurrentes generados por la transacción de acuerdo de compra"
+        },
+        {
+          "url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+          "page": 20,
+          "pdf_page": 20,
+          "snippet": "Incluyendo los gastos relacionados a la transacción, el EBITDA consolidado fue de S/ 506.6 millones y la utilidad neta S/ 154.2 millones."
+        },
+        {
+          "url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+          "page": 20,
+          "pdf_page": 20,
+          "snippet": "la utilidad neta, excluyendo dichos gastos, alcanzó los S/ 231.8 millones"
+        }
+      ]
+    },
+    {
+      "id": "E67",
+      "company_id": "cementos-pacasmayo",
+      "event_type": "Capital structure: 423,868,449 common shares and 40,278,894 investment shares; company holds 36,040,497 investment shares",
+      "category": "Capital structure",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-02-12",
+      "date_as_of": "Memoria Anual Integrada 2025 filed 2026-02-12; capital structure at 2025-12-31",
+      "filing_date": "2026-02-12",
+      "report_date": "2025-12-31",
+      "title_original": "Memoria Anual Integrada 2025 - Cementos Pacasmayo S.A.A.",
+      "summary_en": "Cementos Pacasmayo's Memoria Anual Integrada 2025 (Spanish) reports 423,868,449 common shares, 91.32% of total shares, and 40,278,894 investment shares, 8.68%; at 31 December 2025 the company held 36,040,497 investment shares, 89.48% of the investment shares.",
+      "magnitude_text": "Share capital: 423,868,449 common shares (91.32%) plus 40,278,894 investment shares (8.68%) = 464,147,343 total shares; company-held investment shares 36,040,497 (89.48% of investment shares).",
+      "magnitude_pct": 8.68,
+      "magnitude_basis": "investment shares / total shares (as stated)",
+      "magnitude_derived": false,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "Spanish Memoria Anual Integrada 2025 PDF p.141 checked directly; PDF page. Original-language lines: 'Capital social del emisor: está representado por 423,868,449 acciones comunes' and 'la compañía posee 36,040,497 acciones de inversión de propia emisión, que equivalen al 89.48% del total de acciones de inversión'. Numbers quoted in original Spanish.",
+      "thesis_effect": "watch",
+      "source_url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+      "source_type": "BVL annual report (Spanish, PDF)",
+      "structured_fields": {
+        "capital_structure_date": "2025-12-31",
+        "common_shares": 423868449,
+        "common_pct": 91.32,
+        "investment_shares": 40278894,
+        "investment_pct": 8.68,
+        "total_shares": 464147343,
+        "company_held_investment_shares": 36040497,
+        "company_held_investment_pct": 89.48
+      },
+      "pdf_citations": [
+        {
+          "url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+          "page": 141,
+          "pdf_page": 141,
+          "snippet": "Capital social del emisor: está representado por 423,868,449 acciones comunes"
+        },
+        {
+          "url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+          "page": 141,
+          "pdf_page": 141,
+          "snippet": "Adicionalmente, 40,278,894 acciones de inversión"
+        },
+        {
+          "url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+          "page": 141,
+          "pdf_page": 141,
+          "snippet": "la compañía posee 36,040,497 acciones de inversión de propia emisión, que equivalen al 89.48% del total de acciones de inversión"
+        }
+      ]
+    },
+    {
+      "id": "E68",
+      "company_id": "cementos-pacasmayo",
+      "event_type": "SMV ownership notice: Inversiones Aspi S.A. stake 94.83% after buying 4,997,719 shares",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-12-01",
+      "date_as_of": "SMV hecho de importancia dated 2026-12-01; agreement date 2026-11-30",
+      "filing_date": "2026-12-01",
+      "ownership_date": "2026-11-30",
+      "title_original": "HECHO DE IMPORTANCIA: Comunicación de Cambios en la Participación y Cargos de los Relacionados",
+      "summary_en": "Cementos Pacasmayo's Spanish-language SMV hecho de importancia dated 1 December 2026 (agreement date 30 November 2026) reports that Inversiones Aspi S.A. raised its stake from 93.65% to 94.83% after acquiring 4,997,719 shares. The original-language entries state 'Accionista: INVERSIONES ASPI S.A.', '% Participacion: 94.83' and 'Variación de porcentaje de participación por la adquisición de 4,997,719 acciones.' The remaining common-share free float is 5.17%.",
+      "magnitude_text": "Inversiones Aspi S.A. stake rose from 93.65% to 94.83% after acquiring 4,997,719 common shares on 30 November 2026; free float is 5.17%.",
+      "magnitude_pct": 94.83,
+      "magnitude_basis": "Inversiones Aspi S.A. % Participacion (as stated in SMV filing)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Spanish SMV hecho de importancia PDF p.1 read; the SMV server returned HTTP 403 to command-line clients and link checking lists it as bot_blocked. PDF page. Original-language entries: 'Accionista: INVERSIONES ASPI S.A.', '% Participacion: 94.83', 'Variación de porcentaje de participación por la adquisición de 4,997,719 acciones.'",
+      "thesis_effect": "watch",
+      "source_url": "https://www.smv.gob.pe/ConsultasP8/temp/CartaCD0005_6_20261201220816.pdf",
+      "source_type": "SMV hecho de importancia (Spanish, PDF)",
+      "structured_fields": {
+        "ownership_date": "2026-11-30",
+        "prior_pct": 93.65,
+        "new_pct": 94.83,
+        "shares_acquired": 4997719,
+        "free_float_pct": 5.17
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.smv.gob.pe/ConsultasP8/temp/CartaCD0005_6_20261201220816.pdf",
+          "page": 1,
+          "pdf_page": 1,
+          "snippet": "Accionista: INVERSIONES ASPI S.A. % Participacion: 94.83"
+        },
+        {
+          "url": "https://www.smv.gob.pe/ConsultasP8/temp/CartaCD0005_6_20261201220816.pdf",
+          "page": 1,
+          "pdf_page": 1,
+          "snippet": "Variación de porcentaje de participación por la adquisición de 4,997,719 acciones."
+        }
+      ]
     }
   ]
 }
