@@ -169,6 +169,25 @@ def field_strings(obj, path):
     yield from rec(obj, 0)
 
 
+def observation_state_claims(ch):
+    """Return (set of observed state words, record) for a real observation record.
+
+    Availability (status checked) is not an observation of plant state. Backing
+    must come from a recorded observation with observed states, a source and a date.
+    """
+    if not isinstance(ch, dict) or ch.get("status") != "checked":
+        return None
+    rec = ch.get("observation") if isinstance(ch.get("observation"), dict) else ch.get("state_observation")
+    if not isinstance(rec, dict):
+        return None
+    states = rec.get("states") if isinstance(rec.get("states"), list) else rec.get("state_claims")
+    source = rec.get("source") or rec.get("source_url")
+    observed_at = rec.get("observed_at") or rec.get("date")
+    if not isinstance(states, list) or not states or not source or not observed_at:
+        return None
+    return {str(x).lower() for x in states}, rec
+
+
 def plant_state_claims(text, prose=False):
     """Return plant-state words in text.
 
@@ -269,10 +288,13 @@ def main():
         unbacked = []
         for aid in tied:
             ch = (checks.get("assets") or {}).get(aid) or {}
-            backed = ch.get("state_claims_backed") is True and ch.get("status") == "checked"
-            if not backed:
+            obs = observation_state_claims(ch)
+            derived_backing = bool(obs) and all(c in obs[0] for c in claims)
+            if not derived_backing:
                 unbacked.append(
-                    f"{aid}(status={ch.get('status')}, state_claims_backed={ch.get('state_claims_backed')})"
+                    f"{aid}(status={ch.get('status')}, derived_state_claims_backed={derived_backing}, "
+                    f"recorded_state_claims_backed={ch.get('state_claims_backed')}, "
+                    f"observation_record={'present' if obs else 'missing'})"
                 )
         if unbacked:
             err(
@@ -323,6 +345,13 @@ def main():
             if not ch.get("note"):
                 err(f"asset {aid} not checked but has no explanation note")
         check_plant_state(f"asset {aid} physical check note", ch.get("note"), [aid])
+        if "state_claims_backed" in ch:
+            derived_flag = bool(observation_state_claims(ch))
+            if ch.get("state_claims_backed") is not derived_flag:
+                err(
+                    f"asset {aid} state_claims_backed: hand-set flag rejected expected=\"derived from an observation record: {derived_flag}\" "
+                    f"actual=\"{ch.get('state_claims_backed')}\""
+                )
     ok(f"physical checks cover {len(aids)} registered assets (as_of {checks.get('as_of')})")
     ok(f"plant state claims checked on asset notes, physical cards, evidence summaries and company text ({state_claims_checked} claim(s); all must be tied to a specific asset id and backed per asset)")
 
