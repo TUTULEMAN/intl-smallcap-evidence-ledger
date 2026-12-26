@@ -1,5 +1,5 @@
 {
-  "note": "Reviewed derived value moves allowed by scripts/check_derived_diff.py. Any derived value move not listed here fails build_provenance.py and refresh.py. The five rank score moves of -0.01 happened in commit f647b61 when the refresh moved site as_of from 2026-12-25 to 2026-12-26. The F7 moves are the rows.filters text, decision and country state counts changed by the E43 wording edit. The slice1-sandur moves are the counts, rank scores and closed filter-state counts changed by adding Sandur rows E45-E46 and the Sandur company row; they are derived counts only and no existing evidence row value changed. The slice1-fenghsin moves are the counts, rank scores and closed filter-state counts changed by adding Feng Hsin rows E47-E48 and the Feng Hsin company row; they are derived counts only and no existing evidence row value changed. The slice1-tungho moves are the counts, rank scores and closed filter-state counts changed by adding Tung Ho rows E49-E50, its four assets and the Tung Ho company row; they are derived counts only and no existing evidence row value changed. The slice1-tpi moves are the counts, rank scores and closed filter-state counts changed by adding TPI Polene rows E51-E52, its two assets and the TPI Polene company row; they are derived counts only and no existing evidence row value changed. The slice2-tsth moves are the counts, rank scores and closed filter-state counts changed by adding Tata Steel (Thailand) rows E53-E54, its three assets and the company row; they are derived counts only and no existing evidence row value changed. The slice2-cmsb moves are the counts, rank scores and closed filter-state counts changed by adding Cahya Mata Sarawak rows E55-E56, its two assets and the company row; they are derived counts only and no existing evidence row value changed. The additional slice2-cmsb wording-spacing moves are the closed filter-state text row-id keys affected by adding spaces after RM in E55-E56; they are derived counts only. The slice2-philex moves are the counts, rank scores and closed filter-state counts changed by adding Philex Mining rows E57-E58, its two assets and the company row; they are derived counts only and no existing evidence row value changed. The slice2-atlas moves are the counts, rank scores and closed filter-state counts changed by adding Atlas Consolidated Mining rows E59-E61, its two assets and the company row; they are derived counts only and no existing evidence row value changed.",
+  "note": "Reviewed derived value moves allowed by scripts/check_derived_diff.py. Any derived value move not listed here fails build_provenance.py and refresh.py. The five rank score moves of -0.01 happened in commit f647b61 when the refresh moved site as_of from 2026-12-25 to 2026-12-26. The F7 moves are the rows.filters text, decision and country state counts changed by the E43 wording edit. The slice1-sandur moves are the counts, rank scores and closed filter-state counts changed by adding Sandur rows E45-E46 and the Sandur company row; they are derived counts only and no existing evidence row value changed. The slice1-fenghsin moves are the counts, rank scores and closed filter-state counts changed by adding Feng Hsin rows E47-E48 and the Feng Hsin company row; they are derived counts only and no existing evidence row value changed. The slice1-tungho moves are the counts, rank scores and closed filter-state counts changed by adding Tung Ho rows E49-E50, its four assets and the Tung Ho company row; they are derived counts only and no existing evidence row value changed. The slice1-tpi moves are the counts, rank scores and closed filter-state counts changed by adding TPI Polene rows E51-E52, its two assets and the TPI Polene company row; they are derived counts only and no existing evidence row value changed. The slice2-tsth moves are the counts, rank scores and closed filter-state counts changed by adding Tata Steel (Thailand) rows E53-E54, its three assets and the company row; they are derived counts only and no existing evidence row value changed. The slice2-cmsb moves are the counts, rank scores and closed filter-state counts changed by adding Cahya Mata Sarawak rows E55-E56, its two assets and the company row; they are derived counts only and no existing evidence row value changed. The additional slice2-cmsb wording-spacing moves are the closed filter-state text row-id keys affected by adding spaces after RM in E55-E56; they are derived counts only. The slice2-philex moves are the counts, rank scores and closed filter-state counts changed by adding Philex Mining rows E57-E58, its two assets and the company row; they are derived counts only and no existing evidence row value changed. The slice2-atlas moves are the counts, rank scores and closed filter-state counts changed by adding Atlas Consolidated Mining rows E59-E61, its two assets and the company row; they are derived counts only and no existing evidence row value changed. The slice2-pse-dates moves are the rank-score changes from using the report dates and fiscal year ends printed on the PSE EDGE HTML pages for E57-E61; no other value moved.",
   "allowed_derived_moves": [
     {
       "field": "rows[30].rank_score",
@@ -280581,6 +280581,34 @@
       "to": "0.74",
       "commit": "slice2-atlas",
       "reason": "slice2-atlas adds Atlas Consolidated Mining E59-E61, two assets and the company row; counts, rank scores and closed filter-state counts move with the added rows"
+    },
+    {
+      "field": "rows[56].rank_score",
+      "from": "0.83",
+      "to": "0.81",
+      "commit": "slice2-pse-dates",
+      "reason": "PSE EDGE HTML pages state report dates and fiscal year ends, not the filing dates, so E57-E61 as-of dates use the dates printed on the linked pages; rank scores recompute from those dates"
+    },
+    {
+      "field": "rows[57].rank_score",
+      "from": "0.60",
+      "to": "0.47",
+      "commit": "slice2-pse-dates",
+      "reason": "PSE EDGE HTML pages state report dates and fiscal year ends, not the filing dates, so E57-E61 as-of dates use the dates printed on the linked pages; rank scores recompute from those dates"
+    },
+    {
+      "field": "rows[58].rank_score",
+      "from": "0.83",
+      "to": "0.81",
+      "commit": "slice2-pse-dates",
+      "reason": "PSE EDGE HTML pages state report dates and fiscal year ends, not the filing dates, so E57-E61 as-of dates use the dates printed on the linked pages; rank scores recompute from those dates"
+    },
+    {
+      "field": "rows[59].rank_score",
+      "from": "0.65",
+      "to": "0.47",
+      "commit": "slice2-pse-dates",
+      "reason": "PSE EDGE HTML pages state report dates and fiscal year ends, not the filing dates, so E57-E61 as-of dates use the dates printed on the linked pages; rank scores recompute from those dates"
     }
   ]
 }

@@ -514,25 +514,6 @@
     {
       "view": "dec-Enter",
       "file": "data/companies.json",
-      "field": "companies[24].ticker",
-      "tokens": [],
-      "text": "PX"
-    },
-    {
-      "view": "dec-Enter",
-      "file": "data/evidence.json",
-      "field": "rows[57].event_type",
-      "tokens": [
-        "2025",
-        "8,854,480",
-        "929,686",
-        "0.16"
-      ],
-      "text": "FY2025 annual results: gross revenue PHP 8,854,480k, net income PHP 929,686k, EPS PHP 0.16"
-    },
-    {
-      "view": "dec-Enter",
-      "file": "data/companies.json",
       "field": "companies[0].ticker",
       "tokens": [
         "1515"
@@ -562,6 +543,25 @@
         "19.5"
       ],
       "text": "FY2025 annual report: revenue stable, profit down and £19.5m exceptional charge"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
+      "field": "companies[24].ticker",
+      "tokens": [],
+      "text": "PX"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[57].event_type",
+      "tokens": [
+        "2025",
+        "8,854,480",
+        "929,686",
+        "0.16"
+      ],
+      "text": "FY2025 annual results: gross revenue PHP 8,854,480k, net income PHP 929,686k, EPS PHP 0.16"
     },
     {
       "view": "dec-Enter",
@@ -708,13 +708,6 @@
     {
       "view": "dec-Enter",
       "file": "data/companies.json",
-      "field": "companies[24].ticker",
-      "tokens": [],
-      "text": "PX"
-    },
-    {
-      "view": "dec-Enter",
-      "file": "data/companies.json",
       "field": "companies[0].ticker",
       "tokens": [
         "1515"
@@ -727,6 +720,13 @@
       "field": "companies[16].ticker",
       "tokens": [],
       "text": "IBST"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
+      "field": "companies[24].ticker",
+      "tokens": [],
+      "text": "PX"
     },
     {
       "view": "dec-Enter",
@@ -800,6 +800,37 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[14].ticker",
+      "tokens": [],
+      "text": "MOIL"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[32].event_type",
+      "tokens": [
+        "2025",
+        "26"
+      ],
+      "text": "FY2025-26 annual report: record manganese ore output; lower realisation; capex and shaft expansion"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[13].ticker",
+      "tokens": [],
+      "text": "DAN"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[31].event_type",
+      "tokens": [],
+      "text": "Corporate governance report: controlling holder and treasury shares"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[25].ticker",
       "tokens": [],
       "text": "AT"
@@ -833,37 +864,6 @@
         "36.39%"
       ],
       "text": "Sep 30 2026 public ownership report: public ownership 36.39%, no single controlling stockholder"
-    },
-    {
-      "view": "dec-Hold",
-      "file": "data/companies.json",
-      "field": "companies[14].ticker",
-      "tokens": [],
-      "text": "MOIL"
-    },
-    {
-      "view": "dec-Hold",
-      "file": "data/evidence.json",
-      "field": "rows[32].event_type",
-      "tokens": [
-        "2025",
-        "26"
-      ],
-      "text": "FY2025-26 annual report: record manganese ore output; lower realisation; capex and shaft expansion"
-    },
-    {
-      "view": "dec-Hold",
-      "file": "data/companies.json",
-      "field": "companies[13].ticker",
-      "tokens": [],
-      "text": "DAN"
-    },
-    {
-      "view": "dec-Hold",
-      "file": "data/evidence.json",
-      "field": "rows[31].event_type",
-      "tokens": [],
-      "text": "Corporate governance report: controlling holder and treasury shares"
     },
     {
       "view": "dec-Hold",
@@ -1081,25 +1081,6 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
-      "field": "companies[25].ticker",
-      "tokens": [],
-      "text": "AT"
-    },
-    {
-      "view": "dec-Hold",
-      "file": "data/evidence.json",
-      "field": "rows[59].event_type",
-      "tokens": [
-        "2025",
-        "17,192,348",
-        "246,218",
-        "0.06"
-      ],
-      "text": "FY2025 annual results: gross revenue PHP 17,192,348k, net loss PHP 246,218k, loss per share PHP 0.06"
-    },
-    {
-      "view": "dec-Hold",
-      "file": "data/companies.json",
       "field": "companies[19].ticker",
       "tokens": [
         "2015"
@@ -1187,25 +1168,6 @@
         "2,673"
       ],
       "text": "FY2025 annual report: revenue THB 36,381m and net profit THB 2,673m"
-    },
-    {
-      "view": "dec-Hold",
-      "file": "data/companies.json",
-      "field": "companies[24].ticker",
-      "tokens": [],
-      "text": "PX"
-    },
-    {
-      "view": "dec-Hold",
-      "file": "data/evidence.json",
-      "field": "rows[57].event_type",
-      "tokens": [
-        "2025",
-        "8,854,480",
-        "929,686",
-        "0.16"
-      ],
-      "text": "FY2025 annual results: gross revenue PHP 8,854,480k, net income PHP 929,686k, EPS PHP 0.16"
     },
     {
       "view": "dec-Hold",
@@ -1370,6 +1332,44 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[25].ticker",
+      "tokens": [],
+      "text": "AT"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[59].event_type",
+      "tokens": [
+        "2025",
+        "17,192,348",
+        "246,218",
+        "0.06"
+      ],
+      "text": "FY2025 annual results: gross revenue PHP 17,192,348k, net loss PHP 246,218k, loss per share PHP 0.06"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[24].ticker",
+      "tokens": [],
+      "text": "PX"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[57].event_type",
+      "tokens": [
+        "2025",
+        "8,854,480",
+        "929,686",
+        "0.16"
+      ],
+      "text": "FY2025 annual results: gross revenue PHP 8,854,480k, net income PHP 929,686k, EPS PHP 0.16"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[4].ticker",
       "tokens": [
         "000670"
@@ -1525,20 +1525,6 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
-      "field": "companies[25].ticker",
-      "tokens": [],
-      "text": "AT"
-    },
-    {
-      "view": "dec-Hold",
-      "file": "data/companies.json",
-      "field": "companies[24].ticker",
-      "tokens": [],
-      "text": "PX"
-    },
-    {
-      "view": "dec-Hold",
-      "file": "data/companies.json",
       "field": "companies[14].ticker",
       "tokens": [],
       "text": "MOIL"
@@ -1549,6 +1535,20 @@
       "field": "companies[13].ticker",
       "tokens": [],
       "text": "DAN"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[25].ticker",
+      "tokens": [],
+      "text": "AT"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[24].ticker",
+      "tokens": [],
+      "text": "PX"
     },
     {
       "view": "dec-Hold",
@@ -2192,25 +2192,6 @@
     {
       "view": "dec-Exit",
       "file": "data/companies.json",
-      "field": "companies[25].ticker",
-      "tokens": [],
-      "text": "AT"
-    },
-    {
-      "view": "dec-Exit",
-      "file": "data/evidence.json",
-      "field": "rows[59].event_type",
-      "tokens": [
-        "2025",
-        "17,192,348",
-        "246,218",
-        "0.06"
-      ],
-      "text": "FY2025 annual results: gross revenue PHP 17,192,348k, net loss PHP 246,218k, loss per share PHP 0.06"
-    },
-    {
-      "view": "dec-Exit",
-      "file": "data/companies.json",
       "field": "companies[2].ticker",
       "tokens": [
         "5210"
@@ -2371,6 +2352,25 @@
     {
       "view": "dec-Exit",
       "file": "data/companies.json",
+      "field": "companies[25].ticker",
+      "tokens": [],
+      "text": "AT"
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/evidence.json",
+      "field": "rows[59].event_type",
+      "tokens": [
+        "2025",
+        "17,192,348",
+        "246,218",
+        "0.06"
+      ],
+      "text": "FY2025 annual results: gross revenue PHP 17,192,348k, net loss PHP 246,218k, loss per share PHP 0.06"
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/companies.json",
       "field": "companies[2].ticker",
       "tokens": [
         "5210"
@@ -2463,13 +2463,6 @@
     {
       "view": "dec-Exit",
       "file": "data/companies.json",
-      "field": "companies[25].ticker",
-      "tokens": [],
-      "text": "AT"
-    },
-    {
-      "view": "dec-Exit",
-      "file": "data/companies.json",
       "field": "companies[2].ticker",
       "tokens": [
         "5210"
@@ -2514,6 +2507,13 @@
       "field": "companies[10].ticker",
       "tokens": [],
       "text": "WAC"
+    },
+    {
+      "view": "dec-Exit",
+      "file": "data/companies.json",
+      "field": "companies[25].ticker",
+      "tokens": [],
+      "text": "AT"
     },
     {
       "view": "dec-Exit",
@@ -3380,228 +3380,6 @@
     {
       "view": "ledger",
       "file": "data/evidence.json",
-      "field": "rows[58].date",
-      "tokens": [
-        "2026-10-15"
-      ],
-      "text": "2026-10-15"
-    },
-    {
-      "view": "ledger",
-      "file": "data/companies.json",
-      "field": "companies[25].ticker",
-      "tokens": [],
-      "text": "AT"
-    },
-    {
-      "view": "ledger",
-      "file": "data/companies.json",
-      "field": "companies[25].exchange",
-      "tokens": [],
-      "text": "Philippine Stock Exchange"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[58].event_type",
-      "tokens": [
-        "30",
-        "2026",
-        "26.03%",
-        "34.05%"
-      ],
-      "text": "Sep 30 2026 public ownership report: public 26.03%, SM Investments largest holder at 34.05%"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[58].title_original",
-      "tokens": [
-        "1"
-      ],
-      "text": "Atlas Consolidated Mining and Development Corporation PSE Disclosure Form POR-1 - Public Ownership Report"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[58].summary_en",
-      "tokens": [
-        "30",
-        "2026",
-        "3,559,532,774",
-        "0",
-        "2,087,032,774",
-        "1,472,500,000",
-        "1,212,028,143",
-        "34.05%",
-        "1,019,570,792",
-        "28.64%",
-        "295,215,100",
-        "8.29%",
-        "2,526,814,035",
-        "70.98%",
-        "26.03%",
-        "926,415,422",
-        "2,633,117,352",
-        "73.97%"
-      ],
-      "text": "At the 30 September 2026 report date, Atlas had 3,559,532,774 issued and outstanding common shares and 0 treasury shares; the report lists 2,087,032,774 listed common shares, so 1,472,500,000 outstanding shares are not listed (difference derived; reason not stated, not verified). Principal stockholders were SM Investments Corporation with 1,212,028,143 shares (34.05%), Dominion Holdings, Inc. with 1,019,570,792 shares (28.64%) and Alakor Corporation with 295,215,100 shares (8.29%), together 2,526,814,035 shares (70.98%). The report states public ownership of 26.03% (926,415,422 shares) and 2,633,117,352 non-public shares (73.97%)."
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[58].magnitude_text",
-      "tokens": [
-        "26.03%",
-        "926,415,422",
-        "73.97%",
-        "2,633,117,352",
-        "3,559,532,774",
-        "34.05%",
-        "50%"
-      ],
-      "text": "Public ownership 26.03% (926,415,422 shares) and non-public 73.97% (2,633,117,352 shares) of 3,559,532,774 outstanding shares; SM Investments Corporation is the largest holder at 34.05% and no single holder is above 50%."
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[58].confidence_note",
-      "tokens": [
-        "1"
-      ],
-      "text": "English PSE EDGE POR-1 HTML page read directly from the filing; no PDF page reference."
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[58].source_type",
-      "tokens": [
-        "1"
-      ],
-      "text": "PSE EDGE disclosure form POR-1 (Public Ownership Report)"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[58].source_url",
-      "tokens": [
-        "1980001"
-      ],
-      "text": "https://edge.pse.com.ph/downloadHtml.do?file_id=1980001"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[56].date",
-      "tokens": [
-        "2026-10-15"
-      ],
-      "text": "2026-10-15"
-    },
-    {
-      "view": "ledger",
-      "file": "data/companies.json",
-      "field": "companies[24].ticker",
-      "tokens": [],
-      "text": "PX"
-    },
-    {
-      "view": "ledger",
-      "file": "data/companies.json",
-      "field": "companies[24].exchange",
-      "tokens": [],
-      "text": "Philippine Stock Exchange"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[56].event_type",
-      "tokens": [
-        "30",
-        "2026",
-        "36.39%"
-      ],
-      "text": "Sep 30 2026 public ownership report: public ownership 36.39%, no single controlling stockholder"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[56].title_original",
-      "tokens": [
-        "1"
-      ],
-      "text": "Philex Mining Corporation PSE Disclosure Form POR-1 - Public Ownership Report"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[56].summary_en",
-      "tokens": [
-        "30",
-        "2026",
-        "5,782,399,068",
-        "0",
-        "782,221,863",
-        "13.52%",
-        "1,023,275,990",
-        "17.70%",
-        "1,805,497,853",
-        "31.22%",
-        "864,799,776",
-        "14.96%",
-        "997,815,143",
-        "17.26%",
-        "36.39%",
-        "2,103,927,252",
-        "3,678,471,816",
-        "63.61%"
-      ],
-      "text": "At the 30 September 2026 report date, Philex had 5,782,399,068 issued and outstanding common shares and 0 treasury shares. Principal stockholders were First Pacific Company Limited with 782,221,863 shares (13.52%), Asia Link B.V. with 1,023,275,990 shares (17.70%), together 1,805,497,853 shares or 31.22% as the First Pacific group; Two Rivers Pacific Holdings Corp. with 864,799,776 shares (14.96%); and Social Security System with 997,815,143 shares (17.26%). The report states public ownership of 36.39% (2,103,927,252 shares) and 3,678,471,816 non-public shares (63.61%). No single stockholder is disclosed as controlling."
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[56].magnitude_text",
-      "tokens": [
-        "36.39%",
-        "2,103,927,252",
-        "63.61%",
-        "3,678,471,816",
-        "5,782,399,068",
-        "31.22%"
-      ],
-      "text": "Public ownership 36.39% (2,103,927,252 shares) and non-public 63.61% (3,678,471,816 shares) of 5,782,399,068 outstanding shares; the First Pacific group at 31.22% is the largest block, but no single controlling stockholder is disclosed."
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[56].confidence_note",
-      "tokens": [
-        "1"
-      ],
-      "text": "English PSE EDGE POR-1 HTML page read directly from the filing; no PDF page reference."
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[56].source_type",
-      "tokens": [
-        "1"
-      ],
-      "text": "PSE EDGE disclosure form POR-1 (Public Ownership Report)"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[56].source_url",
-      "tokens": [
-        "1979837"
-      ],
-      "text": "https://edge.pse.com.ph/downloadHtml.do?file_id=1979837"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
       "field": "rows[32].date",
       "tokens": [
         "2026-10-15"
@@ -3825,6 +3603,228 @@
         "190283"
       ],
       "text": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-10/20261007_190283.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[58].date",
+      "tokens": [
+        "2026-09-30"
+      ],
+      "text": "2026-09-30"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[25].ticker",
+      "tokens": [],
+      "text": "AT"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[25].exchange",
+      "tokens": [],
+      "text": "Philippine Stock Exchange"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[58].event_type",
+      "tokens": [
+        "30",
+        "2026",
+        "26.03%",
+        "34.05%"
+      ],
+      "text": "Sep 30 2026 public ownership report: public 26.03%, SM Investments largest holder at 34.05%"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[58].title_original",
+      "tokens": [
+        "1"
+      ],
+      "text": "Atlas Consolidated Mining and Development Corporation PSE Disclosure Form POR-1 - Public Ownership Report"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[58].summary_en",
+      "tokens": [
+        "30",
+        "2026",
+        "3,559,532,774",
+        "0",
+        "2,087,032,774",
+        "1,472,500,000",
+        "1,212,028,143",
+        "34.05%",
+        "1,019,570,792",
+        "28.64%",
+        "295,215,100",
+        "8.29%",
+        "2,526,814,035",
+        "70.98%",
+        "26.03%",
+        "926,415,422",
+        "2,633,117,352",
+        "73.97%"
+      ],
+      "text": "At the 30 September 2026 report date, Atlas had 3,559,532,774 issued and outstanding common shares and 0 treasury shares; the report lists 2,087,032,774 listed common shares, so 1,472,500,000 outstanding shares are not listed (difference derived; reason not stated, not verified). Principal stockholders were SM Investments Corporation with 1,212,028,143 shares (34.05%), Dominion Holdings, Inc. with 1,019,570,792 shares (28.64%) and Alakor Corporation with 295,215,100 shares (8.29%), together 2,526,814,035 shares (70.98%). The report states public ownership of 26.03% (926,415,422 shares) and 2,633,117,352 non-public shares (73.97%)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[58].magnitude_text",
+      "tokens": [
+        "26.03%",
+        "926,415,422",
+        "73.97%",
+        "2,633,117,352",
+        "3,559,532,774",
+        "34.05%",
+        "50%"
+      ],
+      "text": "Public ownership 26.03% (926,415,422 shares) and non-public 73.97% (2,633,117,352 shares) of 3,559,532,774 outstanding shares; SM Investments Corporation is the largest holder at 34.05% and no single holder is above 50%."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[58].confidence_note",
+      "tokens": [
+        "1"
+      ],
+      "text": "English PSE EDGE POR-1 HTML page read directly from the filing; no PDF page reference."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[58].source_type",
+      "tokens": [
+        "1"
+      ],
+      "text": "PSE EDGE disclosure form POR-1 (Public Ownership Report)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[58].source_url",
+      "tokens": [
+        "1980001"
+      ],
+      "text": "https://edge.pse.com.ph/downloadHtml.do?file_id=1980001"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[56].date",
+      "tokens": [
+        "2026-09-30"
+      ],
+      "text": "2026-09-30"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[24].ticker",
+      "tokens": [],
+      "text": "PX"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[24].exchange",
+      "tokens": [],
+      "text": "Philippine Stock Exchange"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[56].event_type",
+      "tokens": [
+        "30",
+        "2026",
+        "36.39%"
+      ],
+      "text": "Sep 30 2026 public ownership report: public ownership 36.39%, no single controlling stockholder"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[56].title_original",
+      "tokens": [
+        "1"
+      ],
+      "text": "Philex Mining Corporation PSE Disclosure Form POR-1 - Public Ownership Report"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[56].summary_en",
+      "tokens": [
+        "30",
+        "2026",
+        "5,782,399,068",
+        "0",
+        "782,221,863",
+        "13.52%",
+        "1,023,275,990",
+        "17.70%",
+        "1,805,497,853",
+        "31.22%",
+        "864,799,776",
+        "14.96%",
+        "997,815,143",
+        "17.26%",
+        "36.39%",
+        "2,103,927,252",
+        "3,678,471,816",
+        "63.61%"
+      ],
+      "text": "At the 30 September 2026 report date, Philex had 5,782,399,068 issued and outstanding common shares and 0 treasury shares. Principal stockholders were First Pacific Company Limited with 782,221,863 shares (13.52%), Asia Link B.V. with 1,023,275,990 shares (17.70%), together 1,805,497,853 shares or 31.22% as the First Pacific group; Two Rivers Pacific Holdings Corp. with 864,799,776 shares (14.96%); and Social Security System with 997,815,143 shares (17.26%). The report states public ownership of 36.39% (2,103,927,252 shares) and 3,678,471,816 non-public shares (63.61%). No single stockholder is disclosed as controlling."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[56].magnitude_text",
+      "tokens": [
+        "36.39%",
+        "2,103,927,252",
+        "63.61%",
+        "3,678,471,816",
+        "5,782,399,068",
+        "31.22%"
+      ],
+      "text": "Public ownership 36.39% (2,103,927,252 shares) and non-public 63.61% (3,678,471,816 shares) of 5,782,399,068 outstanding shares; the First Pacific group at 31.22% is the largest block, but no single controlling stockholder is disclosed."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[56].confidence_note",
+      "tokens": [
+        "1"
+      ],
+      "text": "English PSE EDGE POR-1 HTML page read directly from the filing; no PDF page reference."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[56].source_type",
+      "tokens": [
+        "1"
+      ],
+      "text": "PSE EDGE disclosure form POR-1 (Public Ownership Report)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[56].source_url",
+      "tokens": [
+        "1979837"
+      ],
+      "text": "https://edge.pse.com.ph/downloadHtml.do?file_id=1979837"
     },
     {
       "view": "ledger",
@@ -4117,9 +4117,9 @@
       "field": "rows[60].confidence_note",
       "tokens": [
         "4",
-        "2,"
+        "2"
       ],
-      "text": "English DHI PSE Form 4-2, Atlas reply HTML and Atlas letter attachment read directly; no PDF page reference."
+      "text": "English DHI PSE Form 4-2 and Atlas letter attachment read directly; no PDF page reference."
     },
     {
       "view": "ledger",
@@ -4135,16 +4135,6 @@
       "view": "ledger",
       "file": "data/evidence.json",
       "field": "rows[60].extra_sources[0].label",
-      "tokens": [
-        "10",
-        "2026"
-      ],
-      "text": "Atlas reply to PSE query, 10 Aug 2026"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[60].extra_sources[1].label",
       "tokens": [
         "10",
         "2026"
@@ -5518,116 +5508,6 @@
     {
       "view": "ledger",
       "file": "data/evidence.json",
-      "field": "rows[59].date",
-      "tokens": [
-        "2026-05-25"
-      ],
-      "text": "2026-05-25"
-    },
-    {
-      "view": "ledger",
-      "file": "data/companies.json",
-      "field": "companies[25].ticker",
-      "tokens": [],
-      "text": "AT"
-    },
-    {
-      "view": "ledger",
-      "file": "data/companies.json",
-      "field": "companies[25].exchange",
-      "tokens": [],
-      "text": "Philippine Stock Exchange"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[59].event_type",
-      "tokens": [
-        "2025",
-        "17,192,348",
-        "246,218",
-        "0.06"
-      ],
-      "text": "FY2025 annual results: gross revenue PHP 17,192,348k, net loss PHP 246,218k, loss per share PHP 0.06"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[59].title_original",
-      "tokens": [
-        "31,",
-        "2025"
-      ],
-      "text": "Atlas Consolidated Mining and Development Corporation Annual Financial Statements for the fiscal year ended December 31, 2025"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[59].summary_en",
-      "tokens": [
-        "2025",
-        "17,192,348",
-        "2024",
-        "18,634,220",
-        "16,496,255",
-        "2024",
-        "18,508,243",
-        "76,410",
-        "246,218",
-        "248,150",
-        "0.06",
-        "2024",
-        "0.06",
-        "68,372,825",
-        "21,846,066",
-        "19,318,409",
-        "2024",
-        "5,112,311"
-      ],
-      "text": "For FY2025 Atlas reported gross revenue of PHP 17,192,348 thousand (FY2024: PHP 18,634,220 thousand) and gross expense of PHP 16,496,255 thousand (FY2024: PHP 18,508,243 thousand). Loss before tax was PHP 76,410 thousand, net loss after tax PHP 246,218 thousand and net loss attributable to parent PHP 248,150 thousand. Basic and diluted loss per share were PHP 0.06 (FY2024: PHP 0.06). Total assets were PHP 68,372,825 thousand, total liabilities PHP 21,846,066 thousand and current liabilities PHP 19,318,409 thousand (FY2024: PHP 5,112,311 thousand)."
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[59].magnitude_text",
-      "tokens": [
-        "17,192,348",
-        "246,218",
-        "1.43%",
-        "246,218",
-        "17,192,348",
-        "0.06",
-        "68,372,825",
-        "21,846,066"
-      ],
-      "text": "Gross revenue PHP 17,192,348 thousand; net loss after tax PHP 246,218 thousand; net loss margin 1.43% (derived: 246,218 / 17,192,348). Loss per share PHP 0.06; total assets PHP 68,372,825 thousand and total liabilities PHP 21,846,066 thousand."
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[59].confidence_note",
-      "tokens": [],
-      "text": "English PSE EDGE financial reports HTML page read directly; currency and units stated as in thousands, Php; no PDF page reference."
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[59].source_type",
-      "tokens": [],
-      "text": "PSE EDGE financial reports page (annual statements)"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[59].source_url",
-      "tokens": [
-        "34"
-      ],
-      "text": "https://edge.pse.com.ph/companyPage/financial_reports_view.do?cmpy_id=34"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
       "field": "rows[46].date",
       "tokens": [
         "2026-05-08"
@@ -6692,112 +6572,6 @@
         "260415"
       ],
       "text": "https://www.heidelberg.com/global/en/about_heidelberg/investor_relations/financial_publications/adhoc_releases/adhoc_news/260415_adhoc.jsp"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[57].date",
-      "tokens": [
-        "2026-04-14"
-      ],
-      "text": "2026-04-14"
-    },
-    {
-      "view": "ledger",
-      "file": "data/companies.json",
-      "field": "companies[24].ticker",
-      "tokens": [],
-      "text": "PX"
-    },
-    {
-      "view": "ledger",
-      "file": "data/companies.json",
-      "field": "companies[24].exchange",
-      "tokens": [],
-      "text": "Philippine Stock Exchange"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[57].event_type",
-      "tokens": [
-        "2025",
-        "8,854,480",
-        "929,686",
-        "0.16"
-      ],
-      "text": "FY2025 annual results: gross revenue PHP 8,854,480k, net income PHP 929,686k, EPS PHP 0.16"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[57].title_original",
-      "tokens": [
-        "31,",
-        "2025"
-      ],
-      "text": "Philex Mining Corporation Annual Financial Statements for the fiscal year ended December 31, 2025"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[57].summary_en",
-      "tokens": [
-        "2025",
-        "8,854,480",
-        "2024",
-        "8,182,983",
-        "1,363,951",
-        "929,686",
-        "929,690",
-        "0.16",
-        "2024",
-        "0.14",
-        "60,366,885",
-        "27,149,210"
-      ],
-      "text": "For FY2025 Philex reported gross revenue of PHP 8,854,480 thousand (FY2024: PHP 8,182,983 thousand), income before tax of PHP 1,363,951 thousand, net income after tax of PHP 929,686 thousand and net income attributable to parent of PHP 929,690 thousand. Basic and diluted earnings per share were PHP 0.16 (FY2024: PHP 0.14). Total assets were PHP 60,366,885 thousand and total liabilities PHP 27,149,210 thousand."
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[57].magnitude_text",
-      "tokens": [
-        "8,854,480",
-        "929,686",
-        "10.50%",
-        "929,686",
-        "8,854,480",
-        "0.16",
-        "60,366,885",
-        "27,149,210"
-      ],
-      "text": "Gross revenue PHP 8,854,480 thousand and net income after tax PHP 929,686 thousand; net margin 10.50% (derived: 929,686 / 8,854,480). EPS PHP 0.16; total assets PHP 60,366,885 thousand and total liabilities PHP 27,149,210 thousand."
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[57].confidence_note",
-      "tokens": [
-        "000"
-      ],
-      "text": "English PSE EDGE financial reports HTML page read directly; currency and units PHP'000 stated on the page; no PDF page reference."
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[57].source_type",
-      "tokens": [],
-      "text": "PSE EDGE financial reports page (annual statements)"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[57].source_url",
-      "tokens": [
-        "137"
-      ],
-      "text": "https://edge.pse.com.ph/companyPage/financial_reports_view.do?cmpy_id=137"
     },
     {
       "view": "ledger",
@@ -8102,6 +7876,222 @@
         "2025"
       ],
       "text": "https://www.ponsse.com/company/investors/releases/-/asset_publisher/XbANRjhQNz7o/content/ponsse-s-financial-statements-for-1-january-31-december-2025"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[59].date",
+      "tokens": [
+        "2025-12-31"
+      ],
+      "text": "2025-12-31"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[25].ticker",
+      "tokens": [],
+      "text": "AT"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[25].exchange",
+      "tokens": [],
+      "text": "Philippine Stock Exchange"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[59].event_type",
+      "tokens": [
+        "2025",
+        "17,192,348",
+        "246,218",
+        "0.06"
+      ],
+      "text": "FY2025 annual results: gross revenue PHP 17,192,348k, net loss PHP 246,218k, loss per share PHP 0.06"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[59].title_original",
+      "tokens": [
+        "31,",
+        "2025"
+      ],
+      "text": "Atlas Consolidated Mining and Development Corporation Annual Financial Statements for the fiscal year ended December 31, 2025"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[59].summary_en",
+      "tokens": [
+        "2025",
+        "17,192,348",
+        "2024",
+        "18,634,220",
+        "16,496,255",
+        "2024",
+        "18,508,243",
+        "76,410",
+        "246,218",
+        "248,150",
+        "0.06",
+        "2024",
+        "0.06",
+        "68,372,825",
+        "21,846,066",
+        "19,318,409",
+        "2024",
+        "5,112,311"
+      ],
+      "text": "For FY2025 Atlas reported gross revenue of PHP 17,192,348 thousand (FY2024: PHP 18,634,220 thousand) and gross expense of PHP 16,496,255 thousand (FY2024: PHP 18,508,243 thousand). Loss before tax was PHP 76,410 thousand, net loss after tax PHP 246,218 thousand and net loss attributable to parent PHP 248,150 thousand. Basic and diluted loss per share were PHP 0.06 (FY2024: PHP 0.06). Total assets were PHP 68,372,825 thousand, total liabilities PHP 21,846,066 thousand and current liabilities PHP 19,318,409 thousand (FY2024: PHP 5,112,311 thousand)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[59].magnitude_text",
+      "tokens": [
+        "17,192,348",
+        "246,218",
+        "1.43%",
+        "246,218",
+        "17,192,348",
+        "0.06",
+        "68,372,825",
+        "21,846,066"
+      ],
+      "text": "Gross revenue PHP 17,192,348 thousand; net loss after tax PHP 246,218 thousand; net loss margin 1.43% (derived: 246,218 / 17,192,348). Loss per share PHP 0.06; total assets PHP 68,372,825 thousand and total liabilities PHP 21,846,066 thousand."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[59].confidence_note",
+      "tokens": [],
+      "text": "English PSE EDGE financial reports HTML page read directly; currency and units stated as in thousands, Php; no PDF page reference."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[59].source_type",
+      "tokens": [],
+      "text": "PSE EDGE financial reports page (annual statements)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[59].source_url",
+      "tokens": [
+        "34"
+      ],
+      "text": "https://edge.pse.com.ph/companyPage/financial_reports_view.do?cmpy_id=34"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[57].date",
+      "tokens": [
+        "2025-12-31"
+      ],
+      "text": "2025-12-31"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[24].ticker",
+      "tokens": [],
+      "text": "PX"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[24].exchange",
+      "tokens": [],
+      "text": "Philippine Stock Exchange"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[57].event_type",
+      "tokens": [
+        "2025",
+        "8,854,480",
+        "929,686",
+        "0.16"
+      ],
+      "text": "FY2025 annual results: gross revenue PHP 8,854,480k, net income PHP 929,686k, EPS PHP 0.16"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[57].title_original",
+      "tokens": [
+        "31,",
+        "2025"
+      ],
+      "text": "Philex Mining Corporation Annual Financial Statements for the fiscal year ended December 31, 2025"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[57].summary_en",
+      "tokens": [
+        "2025",
+        "8,854,480",
+        "2024",
+        "8,182,983",
+        "1,363,951",
+        "929,686",
+        "929,690",
+        "0.16",
+        "2024",
+        "0.14",
+        "60,366,885",
+        "27,149,210"
+      ],
+      "text": "For FY2025 Philex reported gross revenue of PHP 8,854,480 thousand (FY2024: PHP 8,182,983 thousand), income before tax of PHP 1,363,951 thousand, net income after tax of PHP 929,686 thousand and net income attributable to parent of PHP 929,690 thousand. Basic and diluted earnings per share were PHP 0.16 (FY2024: PHP 0.14). Total assets were PHP 60,366,885 thousand and total liabilities PHP 27,149,210 thousand."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[57].magnitude_text",
+      "tokens": [
+        "8,854,480",
+        "929,686",
+        "10.50%",
+        "929,686",
+        "8,854,480",
+        "0.16",
+        "60,366,885",
+        "27,149,210"
+      ],
+      "text": "Gross revenue PHP 8,854,480 thousand and net income after tax PHP 929,686 thousand; net margin 10.50% (derived: 929,686 / 8,854,480). EPS PHP 0.16; total assets PHP 60,366,885 thousand and total liabilities PHP 27,149,210 thousand."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[57].confidence_note",
+      "tokens": [
+        "000"
+      ],
+      "text": "English PSE EDGE financial reports HTML page read directly; currency and units PHP'000 stated on the page; no PDF page reference."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[57].source_type",
+      "tokens": [],
+      "text": "PSE EDGE financial reports page (annual statements)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[57].source_url",
+      "tokens": [
+        "137"
+      ],
+      "text": "https://edge.pse.com.ph/companyPage/financial_reports_view.do?cmpy_id=137"
     },
     {
       "view": "ledger",
@@ -13960,9 +13950,9 @@
       "file": "data/evidence.json",
       "field": "rows[56].date",
       "tokens": [
-        "2026-10-15"
+        "2026-09-30"
       ],
-      "text": "2026-10-15"
+      "text": "2026-09-30"
     },
     {
       "view": "contracts",
@@ -13994,9 +13984,9 @@
       "file": "data/evidence.json",
       "field": "rows[57].date",
       "tokens": [
-        "2026-04-14"
+        "2025-12-31"
       ],
-      "text": "2026-04-14"
+      "text": "2025-12-31"
     },
     {
       "view": "contracts",
@@ -14183,9 +14173,9 @@
       "file": "data/evidence.json",
       "field": "rows[58].date",
       "tokens": [
-        "2026-10-15"
+        "2026-09-30"
       ],
-      "text": "2026-10-15"
+      "text": "2026-09-30"
     },
     {
       "view": "contracts",
@@ -14260,16 +14250,6 @@
         "10",
         "2026"
       ],
-      "text": "Atlas reply to PSE query, 10 Aug 2026"
-    },
-    {
-      "view": "contracts",
-      "file": "data/evidence.json",
-      "field": "rows[60].extra_sources[1].label",
-      "tokens": [
-        "10",
-        "2026"
-      ],
       "text": "Atlas letter attachment to PSE reply, 10 Aug 2026"
     },
     {
@@ -14277,9 +14257,9 @@
       "file": "data/evidence.json",
       "field": "rows[59].date",
       "tokens": [
-        "2026-05-25"
+        "2025-12-31"
       ],
-      "text": "2026-05-25"
+      "text": "2025-12-31"
     },
     {
       "view": "contracts",
@@ -14984,34 +14964,6 @@
     {
       "view": "monday",
       "file": "data/companies.json",
-      "field": "companies[24].ticker",
-      "tokens": [],
-      "text": "PX"
-    },
-    {
-      "view": "monday",
-      "file": "data/evidence.json",
-      "field": "rows[57].event_type",
-      "tokens": [
-        "2025",
-        "8,854,480",
-        "929,686",
-        "0.16"
-      ],
-      "text": "FY2025 annual results: gross revenue PHP 8,854,480k, net income PHP 929,686k, EPS PHP 0.16"
-    },
-    {
-      "view": "monday",
-      "file": "data/evidence.json",
-      "field": "rows[57].date",
-      "tokens": [
-        "2026-04-14"
-      ],
-      "text": "2026-04-14"
-    },
-    {
-      "view": "monday",
-      "file": "data/companies.json",
       "field": "companies[0].ticker",
       "tokens": [
         "1515"
@@ -15059,6 +15011,34 @@
         "2026-03-17"
       ],
       "text": "2026-03-17"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[24].ticker",
+      "tokens": [],
+      "text": "PX"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[57].event_type",
+      "tokens": [
+        "2025",
+        "8,854,480",
+        "929,686",
+        "0.16"
+      ],
+      "text": "FY2025 annual results: gross revenue PHP 8,854,480k, net income PHP 929,686k, EPS PHP 0.16"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[57].date",
+      "tokens": [
+        "2025-12-31"
+      ],
+      "text": "2025-12-31"
     },
     {
       "view": "monday",
@@ -21110,112 +21090,6 @@
     {
       "view": "ledger-filtered-Enter",
       "file": "data/evidence.json",
-      "field": "rows[57].date",
-      "tokens": [
-        "2026-04-14"
-      ],
-      "text": "2026-04-14"
-    },
-    {
-      "view": "ledger-filtered-Enter",
-      "file": "data/companies.json",
-      "field": "companies[24].ticker",
-      "tokens": [],
-      "text": "PX"
-    },
-    {
-      "view": "ledger-filtered-Enter",
-      "file": "data/companies.json",
-      "field": "companies[24].exchange",
-      "tokens": [],
-      "text": "Philippine Stock Exchange"
-    },
-    {
-      "view": "ledger-filtered-Enter",
-      "file": "data/evidence.json",
-      "field": "rows[57].event_type",
-      "tokens": [
-        "2025",
-        "8,854,480",
-        "929,686",
-        "0.16"
-      ],
-      "text": "FY2025 annual results: gross revenue PHP 8,854,480k, net income PHP 929,686k, EPS PHP 0.16"
-    },
-    {
-      "view": "ledger-filtered-Enter",
-      "file": "data/evidence.json",
-      "field": "rows[57].title_original",
-      "tokens": [
-        "31,",
-        "2025"
-      ],
-      "text": "Philex Mining Corporation Annual Financial Statements for the fiscal year ended December 31, 2025"
-    },
-    {
-      "view": "ledger-filtered-Enter",
-      "file": "data/evidence.json",
-      "field": "rows[57].summary_en",
-      "tokens": [
-        "2025",
-        "8,854,480",
-        "2024",
-        "8,182,983",
-        "1,363,951",
-        "929,686",
-        "929,690",
-        "0.16",
-        "2024",
-        "0.14",
-        "60,366,885",
-        "27,149,210"
-      ],
-      "text": "For FY2025 Philex reported gross revenue of PHP 8,854,480 thousand (FY2024: PHP 8,182,983 thousand), income before tax of PHP 1,363,951 thousand, net income after tax of PHP 929,686 thousand and net income attributable to parent of PHP 929,690 thousand. Basic and diluted earnings per share were PHP 0.16 (FY2024: PHP 0.14). Total assets were PHP 60,366,885 thousand and total liabilities PHP 27,149,210 thousand."
-    },
-    {
-      "view": "ledger-filtered-Enter",
-      "file": "data/evidence.json",
-      "field": "rows[57].magnitude_text",
-      "tokens": [
-        "8,854,480",
-        "929,686",
-        "10.50%",
-        "929,686",
-        "8,854,480",
-        "0.16",
-        "60,366,885",
-        "27,149,210"
-      ],
-      "text": "Gross revenue PHP 8,854,480 thousand and net income after tax PHP 929,686 thousand; net margin 10.50% (derived: 929,686 / 8,854,480). EPS PHP 0.16; total assets PHP 60,366,885 thousand and total liabilities PHP 27,149,210 thousand."
-    },
-    {
-      "view": "ledger-filtered-Enter",
-      "file": "data/evidence.json",
-      "field": "rows[57].confidence_note",
-      "tokens": [
-        "000"
-      ],
-      "text": "English PSE EDGE financial reports HTML page read directly; currency and units PHP'000 stated on the page; no PDF page reference."
-    },
-    {
-      "view": "ledger-filtered-Enter",
-      "file": "data/evidence.json",
-      "field": "rows[57].source_type",
-      "tokens": [],
-      "text": "PSE EDGE financial reports page (annual statements)"
-    },
-    {
-      "view": "ledger-filtered-Enter",
-      "file": "data/evidence.json",
-      "field": "rows[57].source_url",
-      "tokens": [
-        "137"
-      ],
-      "text": "https://edge.pse.com.ph/companyPage/financial_reports_view.do?cmpy_id=137"
-    },
-    {
-      "view": "ledger-filtered-Enter",
-      "file": "data/evidence.json",
       "field": "rows[38].date",
       "tokens": [
         "2026-03-17"
@@ -21472,6 +21346,112 @@
         "140120260227571640"
       ],
       "text": "https://www2.jpx.co.jp/disc/15150/140120260227571640.pdf"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[57].date",
+      "tokens": [
+        "2025-12-31"
+      ],
+      "text": "2025-12-31"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[24].ticker",
+      "tokens": [],
+      "text": "PX"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[24].exchange",
+      "tokens": [],
+      "text": "Philippine Stock Exchange"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[57].event_type",
+      "tokens": [
+        "2025",
+        "8,854,480",
+        "929,686",
+        "0.16"
+      ],
+      "text": "FY2025 annual results: gross revenue PHP 8,854,480k, net income PHP 929,686k, EPS PHP 0.16"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[57].title_original",
+      "tokens": [
+        "31,",
+        "2025"
+      ],
+      "text": "Philex Mining Corporation Annual Financial Statements for the fiscal year ended December 31, 2025"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[57].summary_en",
+      "tokens": [
+        "2025",
+        "8,854,480",
+        "2024",
+        "8,182,983",
+        "1,363,951",
+        "929,686",
+        "929,690",
+        "0.16",
+        "2024",
+        "0.14",
+        "60,366,885",
+        "27,149,210"
+      ],
+      "text": "For FY2025 Philex reported gross revenue of PHP 8,854,480 thousand (FY2024: PHP 8,182,983 thousand), income before tax of PHP 1,363,951 thousand, net income after tax of PHP 929,686 thousand and net income attributable to parent of PHP 929,690 thousand. Basic and diluted earnings per share were PHP 0.16 (FY2024: PHP 0.14). Total assets were PHP 60,366,885 thousand and total liabilities PHP 27,149,210 thousand."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[57].magnitude_text",
+      "tokens": [
+        "8,854,480",
+        "929,686",
+        "10.50%",
+        "929,686",
+        "8,854,480",
+        "0.16",
+        "60,366,885",
+        "27,149,210"
+      ],
+      "text": "Gross revenue PHP 8,854,480 thousand and net income after tax PHP 929,686 thousand; net margin 10.50% (derived: 929,686 / 8,854,480). EPS PHP 0.16; total assets PHP 60,366,885 thousand and total liabilities PHP 27,149,210 thousand."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[57].confidence_note",
+      "tokens": [
+        "000"
+      ],
+      "text": "English PSE EDGE financial reports HTML page read directly; currency and units PHP'000 stated on the page; no PDF page reference."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[57].source_type",
+      "tokens": [],
+      "text": "PSE EDGE financial reports page (annual statements)"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[57].source_url",
+      "tokens": [
+        "137"
+      ],
+      "text": "https://edge.pse.com.ph/companyPage/financial_reports_view.do?cmpy_id=137"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -24053,7 +24033,7 @@
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
       "provId": "fig-8a4d2421ab88831c",
-      "modalText": "18 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 f95c6b12bb881fe1be505e2041a4cb53badb27218b60e48a0f373515194a2215 · id fig-8a4d2421ab88831c"
+      "modalText": "18 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 a86764a5c91d6775fc474127176e4b498a3149232c4b6ffdf0de9e31b4c974c0 · id fig-8a4d2421ab88831c"
     },
     {
       "name": "country",
@@ -24076,7 +24056,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 f95c6b12bb881fe1be505e2041a4cb53badb27218b60e48a0f373515194a2215 · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 a86764a5c91d6775fc474127176e4b498a3149232c4b6ffdf0de9e31b4c974c0 · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -24097,7 +24077,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 f95c6b12bb881fe1be505e2041a4cb53badb27218b60e48a0f373515194a2215 · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 a86764a5c91d6775fc474127176e4b498a3149232c4b6ffdf0de9e31b4c974c0 · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -24119,7 +24099,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 f95c6b12bb881fe1be505e2041a4cb53badb27218b60e48a0f373515194a2215 · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 a86764a5c91d6775fc474127176e4b498a3149232c4b6ffdf0de9e31b4c974c0 · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -24141,7 +24121,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 f95c6b12bb881fe1be505e2041a4cb53badb27218b60e48a0f373515194a2215 · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 a86764a5c91d6775fc474127176e4b498a3149232c4b6ffdf0de9e31b4c974c0 · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -24162,7 +24142,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 f95c6b12bb881fe1be505e2041a4cb53badb27218b60e48a0f373515194a2215 · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 a86764a5c91d6775fc474127176e4b498a3149232c4b6ffdf0de9e31b4c974c0 · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -24181,7 +24161,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 f95c6b12bb881fe1be505e2041a4cb53badb27218b60e48a0f373515194a2215 · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 a86764a5c91d6775fc474127176e4b498a3149232c4b6ffdf0de9e31b4c974c0 · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [

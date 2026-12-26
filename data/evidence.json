@@ -2280,7 +2280,7 @@
       "decisions": [
         "Hold"
       ],
-      "date": "2026-10-15",
+      "date": "2026-09-30",
       "date_as_of": "Report date 2026-09-30; PSE EDGE filing date 2026-10-15",
       "report_date": "2026-09-30",
       "filed_date": "2026-10-15",
@@ -2327,7 +2327,7 @@
         "Enter",
         "Hold"
       ],
-      "date": "2026-04-14",
+      "date": "2025-12-31",
       "date_as_of": "Fiscal year ended 2025-12-31; annual financial statements filed 2026-04-14",
       "fiscal_year_end": "2025-12-31",
       "filed_date": "2026-04-14",
@@ -2369,7 +2369,7 @@
       "decisions": [
         "Hold"
       ],
-      "date": "2026-10-15",
+      "date": "2026-09-30",
       "date_as_of": "Report date 2026-09-30; PSE EDGE filing date 2026-10-15",
       "report_date": "2026-09-30",
       "filed_date": "2026-10-15",
@@ -2415,7 +2415,7 @@
         "Hold",
         "Exit"
       ],
-      "date": "2026-05-25",
+      "date": "2025-12-31",
       "date_as_of": "Fiscal year ended 2025-12-31; annual financial statements filed 2026-05-25",
       "fiscal_year_end": "2025-12-31",
       "filed_date": "2026-05-25",
@@ -2472,16 +2472,11 @@
       "magnitude_derived": false,
       "materiality": "high",
       "confidence": "High",
-      "confidence_note": "English DHI PSE Form 4-2, Atlas reply HTML and Atlas letter attachment read directly; no PDF page reference.",
+      "confidence_note": "English DHI PSE Form 4-2 and Atlas letter attachment read directly; no PDF page reference.",
       "thesis_effect": "watch",
       "source_url": "https://edge.pse.com.ph/downloadHtml.do?file_id=1953881",
       "source_type": "PSE EDGE disclosure form 4-2 (Dominion Holdings) with Atlas reply and attachment",
       "extra_sources": [
-        {
-          "label": "Atlas reply to PSE query, 10 Aug 2026",
-          "url": "https://edge.pse.com.ph/downloadHtml.do?file_id=1954822",
-          "date": "2026-08-10"
-        },
         {
           "label": "Atlas letter attachment to PSE reply, 10 Aug 2026",
           "url": "https://edge.pse.com.ph/downloadFile.do?file_id=1954823",
