@@ -973,9 +973,57 @@ def validate_static(prov, docs, fixture):
     for issue in precision_declaration_issues():
         fail("precision declaration", issue)
     counts = {"figures": 0, "stamped": 0, "derived": len(derived), "string_bindings": 0, "filtered_states": 0}
+    try:
+        current = file_meta()
+    except Exception as e:  # noqa: BLE001
+        fail("file", f"cannot read committed source files: {e}")
+        current = {}
+    files = prov.get("files") if isinstance(prov.get("files"), dict) else {}
+    for rel in sorted(files):
+        if rel not in ALLOWED_FILES:
+            fail("file", f'data/provenance.json files has disallowed path "{q(rel)}"')
+    for rel in ALLOWED_FILES:
+        if not current:
+            break
+        meta = files.get(rel, {}) if isinstance(files.get(rel), dict) else {}
+        if rel not in files:
+            fail("missing file", f'data/provenance.json files is missing "{rel}"')
+            continue
+        sha = meta.get("sha256")
+        fetched = meta.get("fetched")
+        if sha != current[rel]["sha256"]:
+            fail(
+                "wrong hash",
+                f'file="{rel}" field="files.sha256" expected="{current[rel]["sha256"]}" actual="{q(sha)}" (static provenance.json does not match committed file)',
+            )
+        if not fetched:
+            fail("wrong fetched date", f'file="{rel}" field="files.fetched" expected="a fetched date" actual="empty"')
+        elif fetched != current[rel]["fetched"]:
+            fail(
+                "wrong fetched date",
+                f'file="{rel}" field="files.fetched" expected="{current[rel]["fetched"]}" actual="{q(fetched)}"',
+            )
     figures = prov.get("figures") if isinstance(prov.get("figures"), dict) else {}
     counts["figures"] = len(figures)
     counts["stamped"] = len(figures)
+    for fid, rec in sorted(figures.items()):
+        if not isinstance(rec, dict):
+            fail("schema", f'figure="{q(fid)}" record is not an object')
+            continue
+        file = rec.get("file")
+        if current and file in current:
+            if rec.get("sha256") != current[file]["sha256"]:
+                fail(
+                    "wrong hash",
+                    f'figure="{q(fid)}" file="{file}" field="sha256" expected="{current[file]["sha256"]}" actual="{q(rec.get("sha256"))}" (static figure record hash differs from committed file)',
+                )
+            if rec.get("fetched") != current[file]["fetched"]:
+                fail(
+                    "wrong fetched date",
+                    f'figure="{q(fid)}" file="{file}" field="fetched" expected="{current[file]["fetched"]}" actual="{q(rec.get("fetched"))}"',
+                )
+        elif current:
+            fail("missing file", f'figure="{q(fid)}" file="{q(file)}" expected="one of the five existing data files"')
     if not isinstance(fixture, dict):
         fail("static fixture", 'expected="a saved DOM snapshot object in tests/fixtures/dom_snapshot.json" actual="not an object"')
         return failures, counts
@@ -1151,6 +1199,7 @@ def main():
         failures, counts = validate_static(prov, docs, fixture)
         if failures:
             order = [
+                "schema", "file", "missing file", "wrong hash", "wrong fetched date",
                 "precision declaration", "missing figures", "empty figures", "derived spec", "derived formula",
                 "derived mismatch", "bad derived", "derived label", "derived note", "string binding", "filtered ledger", "static fixture",
             ]
