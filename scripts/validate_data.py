@@ -22,6 +22,30 @@ DECISIONS = {"Enter", "Hold", "Add", "Trim", "Exit"}
 CONF = {"High", "Medium", "Low"}
 EFFECT = {"confirms", "breaks", "watch", "neutral"}
 PLACEHOLDER = re.compile(r"\b(TBD|TODO|placeholder|lorem ipsum|example\.com|xxx)\b", re.I)
+ALLOWED_OWNER_MAILING_ADDRESS = "Chicago, Illinois, USA"
+STREET_ADDRESS_RE = re.compile(
+    r"\b\d{1,6}\s+(?:[NSEW]\.?\s+)?(?:[A-Za-z0-9][A-Za-z0-9.'-]*\s+){1,3}"
+    r"(?:Street|St|Road|Rd|Avenue|Ave|Boulevard|Blvd|Drive|Dr|Lane|Ln|Way|Court|Ct|Place|Pl|Parkway|Pkwy|Highway|Hwy|Terrace|Close|Crescent|Quay|Square|Row)\b\.?",
+    re.I,
+)
+UNIT_ADDRESS_RE = re.compile(
+    r"\b(?:Unit|Apt|Apartment|Suite|Ste)\b\.?\s*#?\s*(?=[A-Za-z0-9-]*\d)[A-Za-z0-9-]+\b",
+    re.I,
+)
+US_STATE_ZIP_RE = re.compile(r"\b[A-Z]{2}\s+\d{5}(?:-\d{4})?\b")
+
+
+def street_address_shapes(text):
+    """Return (kind, match) for street-address shapes in text."""
+    hits = []
+    for kind, rx in (
+        ("street number plus street name", STREET_ADDRESS_RE),
+        ("unit", UNIT_ADDRESS_RE),
+        ("state plus ZIP", US_STATE_ZIP_RE),
+    ):
+        for m in rx.finditer(text):
+            hits.append((kind, m.group(0)))
+    return hits
 EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 PHONE = re.compile(r"(?:\+\d{1,3}[\s.-]?)?(?:\(\d{2,4}\)[\s.-]?)?\d{3}[\s.-]\d{3}[\s.-]\d{4}\b")
 # Japanese and Korean layouts: 03-1234-5678, 0246-54-4111, 0120-123-456, +81 3 1234 5678,
@@ -1073,6 +1097,7 @@ def main():
     ok(f"'what changed' window: {len(new)} rows newer than {ev['last_review_date']}")
 
     pub = [ROOT / "index.html", ROOT / "app.js", ROOT / "styles.css", ROOT / "README.md", ROOT / "CORRECTIONS.md", ROOT / "docs" / "WALKTHROUGH.md"] + sorted((ROOT / "data").glob("*.json"))
+    address_errors = []
     for p in pub:
         if not p.exists():
             continue
@@ -1086,11 +1111,32 @@ def main():
             m = PLACEHOLDER.search(text)
             if m:
                 err(f"placeholder text '{m.group(0)}' found in {p.name}")
-    ok("published files scanned for email, phone and placeholder text")
+        for kind, hit in street_address_shapes(text):
+            msg = (
+                f"[address rule] street-address shape ({kind}) found in published file {p.name}: {hit!r}; "
+                "expected=\"no street number plus street name, unit or ZIP in any published file\""
+            )
+            err(msg)
+            address_errors.append(msg)
+    ok("published files scanned for email, phone, placeholder text and street-address shapes (street number plus street name, unit, ZIP)")
 
     for k in ["owner", "owner_mailing_address", "as_of", "last_review_date", "next_review_date", "disclaimer", "data_policy"]:
         if not site.get(k):
             err(f"site.json missing {k}")
+    actual_address = site.get("owner_mailing_address")
+    if actual_address != ALLOWED_OWNER_MAILING_ADDRESS:
+        msg = (
+            f"[address rule] site.json owner_mailing_address expected=\"{ALLOWED_OWNER_MAILING_ADDRESS}\" "
+            f"actual=\"{actual_address}\" - owner_mailing_address is pinned; street-address shape "
+            "(street number plus street name, unit, ZIP) rejected"
+        )
+        err(msg)
+        address_errors.append(msg)
+    if not address_errors:
+        ok(
+            f"owner_mailing_address is pinned to \"{ALLOWED_OWNER_MAILING_ADDRESS}\" and no published file "
+            "contains a street-address shape (street number plus street name, unit, ZIP)"
+        )
 
     honesty_21_check(rows)
     honesty_22_check(rows)
