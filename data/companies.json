@@ -2473,6 +2473,108 @@
           "snippet": "Number of shares: 5,083,372 Value of contribution to the share capital (RON): 16,775,127.6 Profit and loss sharing ratio (%): 58.7162 %"
         }
       ]
+    },
+    {
+      "id": "kakuzi",
+      "name": "Kakuzi Plc",
+      "local_name": "Kakuzi Plc",
+      "ticker": "KUKZ",
+      "exchange": "Nairobi Securities Exchange (NSE)",
+      "country": "Kenya",
+      "region": "Africa",
+      "sector": "Agricultural estates (avocado, macadamia, tea, blueberries)",
+      "lifecycle": "Mature / cyclical",
+      "market_cap": {
+        "value": "8,491.70",
+        "unit": "KES m",
+        "as_of": "2026-12-24",
+        "source": "https://www.nse.co.ke/wp-content/uploads/24-DEC-26.pdf",
+        "note": "NSE Daily Price List for 24 December 2026 (scanned image PDF p. 1) lists Kakuzi Plc Ord.5.00 under AGRICULTURAL, ISIN KE0000000281, trading status blank, high KES 432.75, low KES 406.25, VWAP KES 433.25, previous price KES 433.25 and volume 35 shares. The NSE Market Statistics page read on 26 December 2026 says 'Statistics as of 24-Dec-2026' and links this Daily Equity Price List. NSE does not publish a market-capitalisation column for Kakuzi; 19,599,999 shares x KES 433.25 = KES 8,491,699,566.75 = KES 8,491.70 million. The NSE list prints VWAP (not a separate close column), and the previous price is also KES 433.25.",
+        "value_check": {
+          "price_local": 433.25,
+          "price_as_of": "2026-12-24",
+          "share_count": 19599999,
+          "rounding_m": 0.01
+        }
+      },
+      "share_count": {
+        "value": 19599999,
+        "unit": "shares",
+        "as_of": "2025-12-31",
+        "source": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+        "note": "Kakuzi Annual report 2025: distribution schedule (PDF p.38) totals 19,599,999 ordinary shares at 31 December 2025; earnings per share note 12 (PDF p.90) states 19,599,999 ordinary shares in issue at 31 December 2025 and 2024; share capital note 13 (PDF p.90) records 19,600 thousand shares of Shs 5 par value (Shs 98,000 thousand). No treasury shares are disclosed."
+      },
+      "controlling_holder": {
+        "name": "Camellia Plc (via Bordure Limited and Lintak Investments Limited) 50.70%",
+        "stake_pct": "50.70%",
+        "as_of": "2025-12-31",
+        "source": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+        "note": "Annual report 2025 says there is a controlling shareholder, Camellia Plc (PDF p.18), and that the group is controlled by Camellia Plc, its ultimate parent (PDF p.104). The principal shareholders table (PDF p.37) lists Bordure Limited 5,107,920 shares (26.06%) and Lintak Investments Limited 4,828,714 shares (24.64%) and the footnote says Camellia Plc is deemed interested in those shares. Combined Camellia stake = 9,936,634 shares = 50.6970%, rounded 50.70%, inside the non-public block of 16,507,581 shares = 84.22%."
+      },
+      "free_float": {
+        "value": "15.78%",
+        "as_of": "2025-12-31",
+        "source": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+        "note": "Derived from Kakuzi Annual report 2025: controlling shareholder Camellia Plc (PDF p.18) is deemed interested in Bordure Limited 5,107,920 shares and Lintak Investments Limited 4,828,714 shares (PDF p.37), total 9,936,634 shares = 50.70%; director John Kibunga Kimani holds 6,570,947 shares = 33.53%; the three holders over 1,000,000 shares total 16,507,581 shares = 84.22% and total shares are 19,599,999 (PDF p.38). Non-public block = 16,507,581 shares = 84.22%; free float = 3,092,418 shares = 15.7776%, rounded 15.78%. Check 3,092,418 + 16,507,581 = 19,599,999; 15.78% + 84.22% = 100.00%. No treasury shares are disclosed."
+      },
+      "ownership_check": {
+        "free_float_shares": 3092418,
+        "non_public_shares": 16507581,
+        "total_shares": 19599999,
+        "non_public_pct": 84.22,
+        "controlling_holder_shares": 9936634,
+        "controlling_holder_pct": 50.7,
+        "rounding_pp": 0.01
+      },
+      "listing_check": {
+        "status": "Listed and trading on Nairobi Securities Exchange (KUKZ); no suspension, delisting notice or active takeover offer found; also listed on London Stock Exchange per annual report",
+        "as_of": "2026-12-26",
+        "source": "https://www.nse.co.ke/wp-content/uploads/24-DEC-26.pdf",
+        "note": "NSE Daily Price List for 24 December 2026, page 1, lists Kakuzi Plc Ord.5.00 (ISIN KE0000000281) under AGRICULTURAL with a blank trading status and volume 35 shares; NSE Market Statistics page read on 26 December 2026 shows 'Statistics as of 24-Dec-2026'. Kakuzi Annual report 2025 (PDF p.58) says the ordinary shares are listed on the Nairobi Securities Exchange and the London Stock Exchange. No suspension, delisting notice or takeover offer was found on the NSE page read on 26 December 2026."
+      },
+      "thesis": "Kakuzi is a Kenyan agricultural estate company at Makuyu and Nandi Hills growing avocados, macadamia, tea, blueberries, forestry and livestock. FY2025 sales were KES 5,368.6 million and net profit KES 387.573 million, a turnaround from a KES 131.694 million loss in 2024, led by avocado segment profit KES 708.909 million and macadamia KES 365.497 million; it proposed a KES 16.00 dividend (KES 313.6 million). Camellia Plc controls 50.70% through Bordure and Lintak, the non-public block is 84.22% and free float is only 15.78%; the case depends on avocado and macadamia prices, export logistics and governance under Camellia control.",
+      "kill_criteria": [
+        "Net profit falls back below zero or avocado/macadamia segment profit drops sharply from FY2025's KES 708.909 million avocado and KES 365.497 million macadamia; a repeat of the 2024 KES 131.694 million loss is the exit trigger.",
+        "Tea losses deepen from FY2025's KES 56.731 million loss or weather, labour costs, export logistics and the unresolved land-claim issue pressure costs and volumes.",
+        "Camellia Plc's 50.70% control and 84.22% non-public block leave only 15.78% free float, with related-party sales to Camellia group; kill if related-party terms or governance harm minorities or the NSE listing changes."
+      ],
+      "assets": [
+        "kakuzi-makuyu-estate",
+        "kakuzi-kaboswa-tea-estate"
+      ],
+      "not_verified": "NSE's 24 December 2026 Daily Price List is a scanned image PDF; the price and row were read from the page image and the fixture page text is transcribed from that image. NSE does not publish a company market cap. The annual report gives no free-float percentage; free float is the share-count residual from the annual report holdings. No coordinates are published for the two estates, so both are not geocoded. Blueberry, forestry and livestock results are bundled in one segment.",
+      "pdf_citations": [
+        {
+          "url": "https://www.nse.co.ke/wp-content/uploads/24-DEC-26.pdf",
+          "page": 1,
+          "pdf_page": 1,
+          "snippet": "Kakuzi Plc Ord.5.00 KE0000000281 432.75 406.25 433.25 433.25 35"
+        },
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 18,
+          "pdf_page": 18,
+          "snippet": "there is a controlling shareholder, which itself is a listed entity in the United Kingdom, Camellia Plc."
+        },
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 37,
+          "pdf_page": 37,
+          "snippet": "Bordure Limited* 5,107,920 26.06% Lintak Investments Limited* 4,828,714 24.64%"
+        },
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 37,
+          "pdf_page": 37,
+          "snippet": "by virtue of its interests in Bordure Limited incorporated in England and Lintak Investments Limited incorporated in Kenya, is deemed to be interested in these ordinary shares"
+        },
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 38,
+          "pdf_page": 38,
+          "snippet": "Over 1,000,000 3 16,507,581 84.22% 1,618 19,599,999 100.00%"
+        }
+      ]
     }
   ]
 }

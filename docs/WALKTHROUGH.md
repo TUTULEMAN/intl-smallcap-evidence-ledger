@@ -9,33 +9,33 @@ Open the live site from the GitHub Pages link on the repository home page, or se
 The site opens on **What changed**. The data as-of date is **2026-12-26**, the last review date is **2026-11-01**, and the next Monday pack date is **2026-12-28**. Click any figure to open its provenance note: source file, field, file hash, fetched date and stable id. Counts and rank scores are declared derived values; their note also shows the formula in plain words. The same stamps are in `data/provenance.json`.
 
 Read the stat cards across the top:
-- **27** new evidence rows since the last review.
-- **41** companies in the starter universe, across **25** countries (4 Japan, 3 Korea, 17 Europe, 2 India, 2 Taiwan, 2 Thailand, 1 Malaysia, 2 Philippines, 2 Brazil, 1 Peru, 2 South Africa, 2 Middle East, 1 Africa).
-- **103** cited evidence rows in total.
-- **14/105** registered assets have free Sentinel-2 scenes within about 650 m of a recorded point in the last 90 days.
+- **28** new evidence rows since the last review.
+- **42** companies in the starter universe, across **26** countries (4 Japan, 3 Korea, 17 Europe, 2 India, 2 Taiwan, 2 Thailand, 1 Malaysia, 2 Philippines, 2 Brazil, 1 Peru, 2 South Africa, 2 Middle East, 2 Africa).
+- **106** cited evidence rows in total.
+- **14/107** registered assets have free Sentinel-2 scenes within about 650 m of a recorded point in the last 90 days.
 - **0** physical changes claimed.
 
-Below the cards, the 27 new rows are ranked. They touch 16 companies, Nippon Soda Co., Ltd., Heidelberger Druckmaschinen AG, MOIL Limited, Severfield plc, Cementos Pacasmayo S.A.A., PPC Ltd, Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş., Cognor Holding S.A., ElvalHalcor Hellenic Copper and Aluminium Industry S.A., Najran Cement Company, Sinai Cement Company, Beta Glass Plc, Vetropack Holding AG, Tubacex, S.A., Cembre S.p.A. and Conpet S.A., in 16 countries, Egypt, Germany, Greece, India, Italy, Japan, Nigeria, Peru, Poland, Romania, Saudi Arabia, South Africa, Spain, Switzerland, Turkey and United Kingdom. Each card names the source, the as-of date and the rank score.
+Below the cards, the 28 new rows are ranked. They touch 17 companies, Nippon Soda Co., Ltd., Heidelberger Druckmaschinen AG, MOIL Limited, Severfield plc, Cementos Pacasmayo S.A.A., PPC Ltd, Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş., Cognor Holding S.A., ElvalHalcor Hellenic Copper and Aluminium Industry S.A., Najran Cement Company, Sinai Cement Company, Beta Glass Plc, Vetropack Holding AG, Tubacex, S.A., Cembre S.p.A., Conpet S.A. and Kakuzi Plc, in 17 countries, Egypt, Germany, Greece, India, Italy, Japan, Kenya, Nigeria, Peru, Poland, Romania, Saudi Arabia, South Africa, Spain, Switzerland, Turkey and United Kingdom. Each card names the source, the as-of date and the rank score.
 
 ## Minutes 1 and 2: the five decision views
 
 Each decision view repeats its decision question and lists the cited rows that touch it. Read the question first, then the four counts.
 
 - **Enter** asks: "Is this orphan quality before coverage and perception normalise, at a price offering the required three-year bear and base return?" The view has **20** rows, **19** companies, **2** new rows, **0** break a thesis line. A note says valuation, the three-year bear and base return test and price zones are not checked; the reader owns those assumptions.
-- **Hold** asks: "Is quality persisting, reinvention real, capital allocation aligned, and governance not leaking value from minorities?" The view has **84** rows, **37** companies, **24** new rows, **2** break a thesis line. A note says quality scores are not computed.
+- **Hold** asks: "Is quality persisting, reinvention real, capital allocation aligned, and governance not leaking value from minorities?" The view has **87** rows, **38** companies, **25** new rows, **2** break a thesis line. A note says quality scores are not computed.
 - **Add** asks: "Is there a perception or liquidity dislocation without a thesis break, with insider, major-holder, or buyback alignment and a wider valuation gap?" The view has **12** rows, **9** companies, **4** new rows, **0** break a thesis line.
 - **Trim** asks: "Has price run ahead of evidence, local retail euphoria risen, position liquidity risk grown, or lifecycle quality faded?" The view has **4** rows, **3** companies, **1** new row, **3** break a thesis line. The yellow warning says the starter set has no verified price, attention or liquidity feed, so these are filed capital-return signals only and not a complete Trim screen.
 - **Exit** asks: "Did thesis evidence break, guidance credibility collapse, an auditor or governance red flag appear, a controlling holder expropriate minorities, the balance sheet weaken, or a tender or squeeze-out force a decision?" The view has **20** rows, **14** companies, **1** new row, **10** break a thesis line.
 
-For the raw list, open **Evidence Ledger** (**103** rows; filter by decision, country or text). **Thesis contracts** has **41** company cards with thesis, kill criteria and the rows that confirm, break or watch. **Daily exceptions** shows **5** items today.
+For the raw list, open **Evidence Ledger** (**106** rows; filter by decision, country or text). **Thesis contracts** has **42** company cards with thesis, kill criteria and the rows that confirm, break or watch. **Daily exceptions** shows **5** items today.
 
 ## Minute 3: Monday pack
 
-Open **Monday pack**. Review date **2026-12-28**; the window runs since **2026-11-01**. Section 01 states **41** companies across **25** countries and **103** cited evidence rows, with **27** new rows touching **16** companies and **16** countries. Section 02 says no portfolio weights, position sizes or prices are shown: no position data and no price feed. Section 05, reporting calendar: "Not enough data." Section 07 shows **3** physical-evidence cards, availability only. Section 08, decision journal: not started.
+Open **Monday pack**. Review date **2026-12-28**; the window runs since **2026-11-01**. Section 01 states **42** companies across **26** countries and **106** cited evidence rows, with **28** new rows touching **17** companies and **17** countries. Section 02 says no portfolio weights, position sizes or prices are shown: no position data and no price feed. Section 05, reporting calendar: "Not enough data." Section 07 shows **3** physical-evidence cards, availability only. Section 08, decision journal: not started.
 
 ## Minute 4: Physical Reality
 
-Open **Physical Reality**. It lists **105** registered assets across **41** companies. **14** have free Sentinel-2 L2A scenes within about 650 m of a recorded point in the last 90 days; **91** are marked "asset registered, no free image check yet". The check ran as of **the timestamp shown on the page**.
+Open **Physical Reality**. It lists **107** registered assets across **42** companies. **14** have free Sentinel-2 L2A scenes within about 650 m of a recorded point in the last 90 days; **93** are marked "asset registered, no free image check yet". The check ran as of **the timestamp shown on the page**.
 
 Read the warning on the page: "What this is not: no footprint, yard, stockpile, ship or construction measurement was run. No claim is made that a plant is busy, idle, expanding or damaged." Each checked card shows the scene count, window, latest scene, clearest scene, point and check as-of. Unchecked cards show only the status and reason. The point is not the plant polygon for every asset; each card names the point source (OpenStreetMap Nominatim, an official site map, public map place data, Global Energy Monitor wiki or GLEIF), and shows the matched place name where OpenStreetMap Nominatim was used. The Onahama card uses the plant map point on the official Toho Zinc page, **36.9484 N, 140.8738 E**, and shows **45** scenes in its 90-day window.
 

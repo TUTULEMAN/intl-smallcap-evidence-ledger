@@ -163,6 +163,28 @@
     {
       "view": "changed",
       "file": "data/companies.json",
+      "field": "companies[41].ticker",
+      "tokens": [],
+      "text": "KUKZ"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[103].event_type",
+      "tokens": [
+        "433.25",
+        "24",
+        "2026",
+        "19,599,999",
+        "8,491.70",
+        "50.70%",
+        "15.78%"
+      ],
+      "text": "Listing status, price, share count and ownership: KUKZ on NSE at KES 433.25 on 24 December 2026; 19,599,999 shares; market cap KES 8,491.70m; Camellia Plc 50.70%; free float 15.78%"
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
       "field": "companies[36].ticker",
       "tokens": [],
       "text": "BETAGLAS"
@@ -1272,6 +1294,28 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[41].ticker",
+      "tokens": [],
+      "text": "KUKZ"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[103].event_type",
+      "tokens": [
+        "433.25",
+        "24",
+        "2026",
+        "19,599,999",
+        "8,491.70",
+        "50.70%",
+        "15.78%"
+      ],
+      "text": "Listing status, price, share count and ownership: KUKZ on NSE at KES 433.25 on 24 December 2026; 19,599,999 shares; market cap KES 8,491.70m; Camellia Plc 50.70%; free float 15.78%"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[36].ticker",
       "tokens": [],
       "text": "BETAGLAS"
@@ -2329,6 +2373,28 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[41].ticker",
+      "tokens": [],
+      "text": "KUKZ"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[104].event_type",
+      "tokens": [
+        "2025",
+        "5,368.6",
+        "387.573",
+        "131.694",
+        "708.909",
+        "365.497",
+        "16.00"
+      ],
+      "text": "FY2025 results: sales KES 5,368.6m, net profit KES 387.573m vs loss KES 131.694m, avocado profit KES 708.909m, macadamia KES 365.497m, dividend KES 16.00"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[21].ticker",
       "tokens": [],
       "text": "TPIPL"
@@ -2676,6 +2742,25 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[41].ticker",
+      "tokens": [],
+      "text": "KUKZ"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[105].event_type",
+      "tokens": [
+        "2025",
+        "7,231.576",
+        "2,878.343",
+        "1,128.680"
+      ],
+      "text": "FY2025 balance sheet and operations: total assets KES 7,231.576m, PP&E KES 2,878.343m, biological assets KES 1,128.680m, operations in Makuyu and Nandi Hills"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[4].ticker",
       "tokens": [
         "000670"
@@ -2891,6 +2976,13 @@
       "field": "companies[31].ticker",
       "tokens": [],
       "text": "KRDMD"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[41].ticker",
+      "tokens": [],
+      "text": "KUKZ"
     },
     {
       "view": "dec-Hold",
@@ -4141,6 +4233,162 @@
         "0707"
       ],
       "text": "https://kap.org.tr/tr/sirket-bilgileri/genel/4028e4a140f2ed7201412ace3ada0707"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[103].date",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24NEW"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[41].ticker",
+      "tokens": [],
+      "text": "KUKZ"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[41].exchange",
+      "tokens": [],
+      "text": "Nairobi Securities Exchange (NSE)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[103].event_type",
+      "tokens": [
+        "433.25",
+        "24",
+        "2026",
+        "19,599,999",
+        "8,491.70",
+        "50.70%",
+        "15.78%"
+      ],
+      "text": "Listing status, price, share count and ownership: KUKZ on NSE at KES 433.25 on 24 December 2026; 19,599,999 shares; market cap KES 8,491.70m; Camellia Plc 50.70%; free float 15.78%"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[103].title_original",
+      "tokens": [
+        "24,",
+        "2026",
+        "2025"
+      ],
+      "text": "Nairobi Securities Exchange Daily Price List, December 24, 2026; Kakuzi Plc Annual Report and Financial Statements 2025"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[103].summary_en",
+      "tokens": [
+        "0000000281",
+        "24",
+        "2026",
+        "433.25",
+        "433.25",
+        "19,599,999",
+        "433.25",
+        "8,491.70",
+        "9,936,634",
+        "50.70%",
+        "6,570,947",
+        "33.53%",
+        "1,000,000",
+        "16,507,581",
+        "84.22%",
+        "3,092,418",
+        "15.78%",
+        "15.78%",
+        "84.22%",
+        "100.00%"
+      ],
+      "text": "Listing check first: Kakuzi Plc (NSE: KUKZ; ISIN KE0000000281) is listed on the Nairobi Securities Exchange, and the annual report says its ordinary shares are also listed on the London Stock Exchange. NSE's Daily Price List for 24 December 2026 lists Kakuzi under AGRICULTURAL with a blank trading status, price/VWAP KES 433.25 and previous price KES 433.25. NSE publishes no company market cap; 19,599,999 shares x KES 433.25 = KES 8,491.70 million. Camellia Plc, through Bordure Limited and Lintak Investments Limited, is deemed interested in 9,936,634 shares = 50.70% and is the controlling shareholder; director John Kibunga Kimani holds 6,570,947 shares = 33.53%. The non-public block of the three holders over 1,000,000 shares is 16,507,581 shares = 84.22%; free float is 3,092,418 shares = 15.78%. No treasury shares are disclosed; 15.78% + 84.22% = 100.00%."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[103].magnitude_text",
+      "tokens": [
+        "24",
+        "2026",
+        "433.25",
+        "19,599,999",
+        "8,491.70",
+        "50.70%",
+        "9,936,634",
+        "84.22%",
+        "16,507,581",
+        "15.78%",
+        "3,092,418"
+      ],
+      "text": "NSE 24 December 2026: KES 433.25; 19,599,999 shares -> market cap KES 8,491.70m (NSE publishes no market cap); Camellia Plc 50.70% = 9,936,634 shares; non-public 84.22% = 16,507,581 shares; free float 15.78% = 3,092,418 shares."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[103].confidence_note",
+      "tokens": [
+        "24",
+        "2026",
+        "1",
+        "0000000281,",
+        "433.25",
+        "433.25",
+        "35",
+        "26",
+        "2026",
+        "24",
+        "2026",
+        "2025",
+        "18",
+        "37",
+        "19,599,999",
+        "1,000,000",
+        "16,507,581",
+        "84.22%",
+        "38",
+        "58",
+        "19,599,999",
+        "90"
+      ],
+      "text": "NSE Daily Price List 24 December 2026 (scanned PDF p. 1) read from the page image: Kakuzi row ISIN KE0000000281, trading status blank, VWAP 433.25, previous price 433.25, volume 35; NSE Market Statistics page read on 26 December 2026 says Statistics as of 24-Dec-2026. Kakuzi Annual report 2025 read: controlling shareholder (PDF p.18), principal shareholders and Camellia footnote (PDF p.37), distribution schedule 19,599,999 shares and holders over 1,000,000 at 16,507,581 / 84.22% (PDF p.38), NSE and LSE listing (PDF p.58), EPS share count 19,599,999 (PDF p.90)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[103].source_type",
+      "tokens": [
+        "24",
+        "2026",
+        "2025"
+      ],
+      "text": "NSE Daily Price List 24 December 2026 (scanned PDF) with Kakuzi Annual report 2025 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[103].extra_sources[0].label",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Kakuzi Annual report 2025 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[103].source_url",
+      "tokens": [
+        "24",
+        "26"
+      ],
+      "text": "https://www.nse.co.ke/wp-content/uploads/24-DEC-26.pdf"
     },
     {
       "view": "ledger",
@@ -12479,6 +12727,292 @@
         "2025"
       ],
       "text": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[104].date",
+      "tokens": [
+        "2026-04-24"
+      ],
+      "text": "2026-04-24"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[41].ticker",
+      "tokens": [],
+      "text": "KUKZ"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[41].exchange",
+      "tokens": [],
+      "text": "Nairobi Securities Exchange (NSE)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[104].event_type",
+      "tokens": [
+        "2025",
+        "5,368.6",
+        "387.573",
+        "131.694",
+        "708.909",
+        "365.497",
+        "16.00"
+      ],
+      "text": "FY2025 results: sales KES 5,368.6m, net profit KES 387.573m vs loss KES 131.694m, avocado profit KES 708.909m, macadamia KES 365.497m, dividend KES 16.00"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[104].title_original",
+      "tokens": [
+        "31",
+        "2025"
+      ],
+      "text": "Kakuzi Plc Annual Report and Financial Statements for the year ended 31 December 2025"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[104].summary_en",
+      "tokens": [
+        "2025",
+        "5,368.6",
+        "2024",
+        "4,791.7",
+        "1,893.1",
+        "498.8",
+        "387.573",
+        "131.694",
+        "2024",
+        "19.77",
+        "708.909",
+        "2024",
+        "361.024",
+        "365.497",
+        "2024",
+        "68.607",
+        "56.731",
+        "2024",
+        "10.486",
+        "150.032",
+        "2024",
+        "302.585",
+        "16.00",
+        "313.600"
+      ],
+      "text": "Kakuzi Plc FY2025 sales were KES 5,368.6 million (2024: KES 4,791.7 million), gross profit KES 1,893.1 million, operating profit KES 498.8 million and net profit KES 387.573 million, a turnaround from a KES 131.694 million loss in 2024; EPS was KES 19.77. Avocado segment profit rose to KES 708.909 million (2024: KES 361.024 million), macadamia to KES 365.497 million (2024: KES 68.607 million), tea was a KES 56.731 million loss (2024: KES 10.486 million profit) and the forestry/livestock/arable/blueberry segment profit was KES 150.032 million (2024: KES 302.585 million). Directors proposed a first and final dividend of KES 16.00 per share = KES 313.600 million."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[104].magnitude_text",
+      "tokens": [
+        "2025",
+        "5,368.6",
+        "387.573",
+        "131.694",
+        "19.77",
+        "708.909",
+        "365.497",
+        "56.731",
+        "150.032",
+        "16.00",
+        "313.600"
+      ],
+      "text": "FY2025 sales KES 5,368.6m; net profit KES 387.573m vs KES 131.694m loss; EPS KES 19.77; avocado profit KES 708.909m, macadamia KES 365.497m, tea loss KES 56.731m, other segment profit KES 150.032m; dividend KES 16.00 per share = KES 313.600m."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[104].confidence_note",
+      "tokens": [
+        "2025",
+        "52",
+        "79",
+        "90",
+        "24",
+        "2026",
+        "24",
+        "2026"
+      ],
+      "text": "Kakuzi Annual report 2025 read: consolidated statement of profit or loss (PDF p.52); segment profit and loss (PDF p.79); EPS, dividend and share capital (PDF p.90). PDF creation date is 24 April 2026; the financial statements were approved on 24 March 2026. Amounts are KES thousand unless stated."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[104].source_type",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Kakuzi Annual report 2025 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[104].source_url",
+      "tokens": [
+        "78",
+        "0",
+        "81",
+        "9",
+        "8",
+        "47",
+        "9",
+        "4",
+        "56",
+        "94",
+        "6",
+        "78",
+        "0",
+        "81",
+        "9",
+        "8",
+        "47",
+        "9",
+        "4",
+        "56",
+        "94",
+        "6"
+      ],
+      "text": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[105].date",
+      "tokens": [
+        "2026-04-24"
+      ],
+      "text": "2026-04-24"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[41].ticker",
+      "tokens": [],
+      "text": "KUKZ"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[41].exchange",
+      "tokens": [],
+      "text": "Nairobi Securities Exchange (NSE)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[105].event_type",
+      "tokens": [
+        "2025",
+        "7,231.576",
+        "2,878.343",
+        "1,128.680"
+      ],
+      "text": "FY2025 balance sheet and operations: total assets KES 7,231.576m, PP&E KES 2,878.343m, biological assets KES 1,128.680m, operations in Makuyu and Nandi Hills"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[105].title_original",
+      "tokens": [
+        "31",
+        "2025"
+      ],
+      "text": "Kakuzi Plc Annual Report and Financial Statements for the year ended 31 December 2025"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[105].summary_en",
+      "tokens": [
+        "2025",
+        "7,231.576",
+        "2024",
+        "6,915.641",
+        "2,878.343",
+        "1,128.680",
+        "505.002",
+        "179.956"
+      ],
+      "text": "Kakuzi Plc's FY2025 consolidated statement of financial position shows total assets KES 7,231.576 million (2024: KES 6,915.641 million), property, plant and equipment KES 2,878.343 million, non-current biological assets KES 1,128.680 million and current biological assets KES 505.002 million; additions to property, plant and equipment were KES 179.956 million. The Group operates in two geographical areas in Kenya, Makuyu and Nandi Hills, with reportable segments avocados, macadamia and tea; all segment assets are located in Kenya."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[105].magnitude_text",
+      "tokens": [
+        "2025",
+        "7,231.576",
+        "2024",
+        "6,915.641",
+        "2,878.343",
+        "1,128.680",
+        "505.002",
+        "179.956"
+      ],
+      "text": "FY2025 total assets KES 7,231.576m (2024: KES 6,915.641m); PP&E KES 2,878.343m; biological assets KES 1,128.680m non-current and KES 505.002m current; PP&E additions KES 179.956m; operations in Makuyu and Nandi Hills."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[105].confidence_note",
+      "tokens": [
+        "2025",
+        "53",
+        "77",
+        "79",
+        "24",
+        "2026",
+        "24",
+        "2026"
+      ],
+      "text": "Kakuzi Annual report 2025 read: consolidated statement of financial position (PDF p.53) for property, plant and equipment and biological assets; segment reporting geographical areas and segments (PDF p.77); segment assets, additions and total assets (PDF p.79). PDF creation date is 24 April 2026; the statements were approved on 24 March 2026."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[105].source_type",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Kakuzi Annual report 2025 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[105].source_url",
+      "tokens": [
+        "78",
+        "0",
+        "81",
+        "9",
+        "8",
+        "47",
+        "9",
+        "4",
+        "56",
+        "94",
+        "6",
+        "78",
+        "0",
+        "81",
+        "9",
+        "8",
+        "47",
+        "9",
+        "4",
+        "56",
+        "94",
+        "6"
+      ],
+      "text": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf"
     },
     {
       "view": "ledger",
@@ -27253,6 +27787,324 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[41].ticker",
+      "tokens": [],
+      "text": "KUKZ"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[41].exchange",
+      "tokens": [],
+      "text": "Nairobi Securities Exchange (NSE)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[41].thesis",
+      "tokens": [
+        "2025",
+        "5,368.6",
+        "387.573",
+        "131.694",
+        "2024,",
+        "708.909",
+        "365.497",
+        "16.00",
+        "313.6",
+        "50.70%",
+        "84.22%",
+        "15.78%"
+      ],
+      "text": "Kakuzi is a Kenyan agricultural estate company at Makuyu and Nandi Hills growing avocados, macadamia, tea, blueberries, forestry and livestock. FY2025 sales were KES 5,368.6 million and net profit KES 387.573 million, a turnaround from a KES 131.694 million loss in 2024, led by avocado segment profit KES 708.909 million and macadamia KES 365.497 million; it proposed a KES 16.00 dividend (KES 313.6 million). Camellia Plc controls 50.70% through Bordure and Lintak, the non-public block is 84.22% and free float is only 15.78%; the case depends on avocado and macadamia prices, export logistics and governance under Camellia control."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[41].kill_criteria[0]",
+      "tokens": [
+        "2025",
+        "708.909",
+        "365.497",
+        "2024",
+        "131.694"
+      ],
+      "text": "Net profit falls back below zero or avocado/macadamia segment profit drops sharply from FY2025's KES 708.909 million avocado and KES 365.497 million macadamia; a repeat of the 2024 KES 131.694 million loss is the exit trigger."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[41].kill_criteria[1]",
+      "tokens": [
+        "2025",
+        "56.731"
+      ],
+      "text": "Tea losses deepen from FY2025's KES 56.731 million loss or weather, labour costs, export logistics and the unresolved land-claim issue pressure costs and volumes."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[41].kill_criteria[2]",
+      "tokens": [
+        "50.70%",
+        "84.22%",
+        "15.78%"
+      ],
+      "text": "Camellia Plc's 50.70% control and 84.22% non-public block leave only 15.78% free float, with related-party sales to Camellia group; kill if related-party terms or governance harm minorities or the NSE listing changes."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[103].date",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[103].event_type",
+      "tokens": [
+        "433.25",
+        "24",
+        "2026",
+        "19,599,999",
+        "8,491.70",
+        "50.70%",
+        "15.78%"
+      ],
+      "text": "Listing status, price, share count and ownership: KUKZ on NSE at KES 433.25 on 24 December 2026; 19,599,999 shares; market cap KES 8,491.70m; Camellia Plc 50.70%; free float 15.78%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[103].magnitude_text",
+      "tokens": [
+        "24",
+        "2026",
+        "433.25",
+        "19,599,999",
+        "8,491.70",
+        "50.70%",
+        "9,936,634",
+        "84.22%",
+        "16,507,581",
+        "15.78%",
+        "3,092,418"
+      ],
+      "text": "NSE 24 December 2026: KES 433.25; 19,599,999 shares -> market cap KES 8,491.70m (NSE publishes no market cap); Camellia Plc 50.70% = 9,936,634 shares; non-public 84.22% = 16,507,581 shares; free float 15.78% = 3,092,418 shares."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[103].extra_sources[0].label",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Kakuzi Annual report 2025 (PDF)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[105].date",
+      "tokens": [
+        "2026-04-24"
+      ],
+      "text": "2026-04-24"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[105].event_type",
+      "tokens": [
+        "2025",
+        "7,231.576",
+        "2,878.343",
+        "1,128.680"
+      ],
+      "text": "FY2025 balance sheet and operations: total assets KES 7,231.576m, PP&E KES 2,878.343m, biological assets KES 1,128.680m, operations in Makuyu and Nandi Hills"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[105].magnitude_text",
+      "tokens": [
+        "2025",
+        "7,231.576",
+        "2024",
+        "6,915.641",
+        "2,878.343",
+        "1,128.680",
+        "505.002",
+        "179.956"
+      ],
+      "text": "FY2025 total assets KES 7,231.576m (2024: KES 6,915.641m); PP&E KES 2,878.343m; biological assets KES 1,128.680m non-current and KES 505.002m current; PP&E additions KES 179.956m; operations in Makuyu and Nandi Hills."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[104].date",
+      "tokens": [
+        "2026-04-24"
+      ],
+      "text": "2026-04-24"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[104].event_type",
+      "tokens": [
+        "2025",
+        "5,368.6",
+        "387.573",
+        "131.694",
+        "708.909",
+        "365.497",
+        "16.00"
+      ],
+      "text": "FY2025 results: sales KES 5,368.6m, net profit KES 387.573m vs loss KES 131.694m, avocado profit KES 708.909m, macadamia KES 365.497m, dividend KES 16.00"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[104].magnitude_text",
+      "tokens": [
+        "2025",
+        "5,368.6",
+        "387.573",
+        "131.694",
+        "19.77",
+        "708.909",
+        "365.497",
+        "56.731",
+        "150.032",
+        "16.00",
+        "313.600"
+      ],
+      "text": "FY2025 sales KES 5,368.6m; net profit KES 387.573m vs KES 131.694m loss; EPS KES 19.77; avocado profit KES 708.909m, macadamia KES 365.497m, tea loss KES 56.731m, other segment profit KES 150.032m; dividend KES 16.00 per share = KES 313.600m."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[41].market_cap.value",
+      "tokens": [
+        "8,491.70"
+      ],
+      "text": "8,491.70"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[41].market_cap.unit",
+      "tokens": [],
+      "text": "KES m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[41].market_cap.as_of",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[41].market_cap.note",
+      "tokens": [
+        "24",
+        "2026",
+        "1",
+        "5.00",
+        "0000000281,",
+        "432.75",
+        "406.25",
+        "433.25",
+        "433.25",
+        "35",
+        "26",
+        "2026",
+        "24",
+        "2026",
+        "19,599,999",
+        "433.25",
+        "8,491,699,566.75",
+        "8,491.70",
+        "433.25"
+      ],
+      "text": "NSE Daily Price List for 24 December 2026 (scanned image PDF p. 1) lists Kakuzi Plc Ord.5.00 under AGRICULTURAL, ISIN KE0000000281, trading status blank, high KES 432.75, low KES 406.25, VWAP KES 433.25, previous price KES 433.25 and volume 35 shares. The NSE Market Statistics page read on 26 December 2026 says 'Statistics as of 24-Dec-2026' and links this Daily Equity Price List. NSE does not publish a market-capitalisation column for Kakuzi; 19,599,999 shares x KES 433.25 = KES 8,491,699,566.75 = KES 8,491.70 million. The NSE list prints VWAP (not a separate close column), and the previous price is also KES 433.25."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[41].free_float.value",
+      "tokens": [
+        "15.78%"
+      ],
+      "text": "15.78%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[41].free_float.note",
+      "tokens": [
+        "2025",
+        "18",
+        "5,107,920",
+        "4,828,714",
+        "37",
+        "9,936,634",
+        "50.70%",
+        "6,570,947",
+        "33.53%",
+        "1,000,000",
+        "16,507,581",
+        "84.22%",
+        "19,599,999",
+        "38",
+        "16,507,581",
+        "84.22%",
+        "3,092,418",
+        "15.7776%",
+        "15.78%",
+        "3,092,418",
+        "16,507,581",
+        "19,599,999",
+        "15.78%",
+        "84.22%",
+        "100.00%"
+      ],
+      "text": "Derived from Kakuzi Annual report 2025: controlling shareholder Camellia Plc (PDF p.18) is deemed interested in Bordure Limited 5,107,920 shares and Lintak Investments Limited 4,828,714 shares (PDF p.37), total 9,936,634 shares = 50.70%; director John Kibunga Kimani holds 6,570,947 shares = 33.53%; the three holders over 1,000,000 shares total 16,507,581 shares = 84.22% and total shares are 19,599,999 (PDF p.38). Non-public block = 16,507,581 shares = 84.22%; free float = 3,092,418 shares = 15.7776%, rounded 15.78%. Check 3,092,418 + 16,507,581 = 19,599,999; 15.78% + 84.22% = 100.00%. No treasury shares are disclosed."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[105].name",
+      "tokens": [],
+      "text": "Makuyu estate and head office"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[106].name",
+      "tokens": [],
+      "text": "Kaboswa Tea Estate, Nandi Hills"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -27416,6 +28268,28 @@
       "field": "rows[75].source_type",
       "tokens": [],
       "text": "KAP public disclosure platform company general information page (HTML)"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[41].ticker",
+      "tokens": [],
+      "text": "KUKZ"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[103].event_type",
+      "tokens": [
+        "433.25",
+        "24",
+        "2026",
+        "19,599,999",
+        "8,491.70",
+        "50.70%",
+        "15.78%"
+      ],
+      "text": "Listing status, price, share count and ownership: KUKZ on NSE at KES 433.25 on 24 December 2026; 19,599,999 shares; market cap KES 8,491.70m; Camellia Plc 50.70%; free float 15.78%"
     },
     {
       "view": "monday",
@@ -29005,6 +29879,123 @@
     {
       "view": "exceptions",
       "file": "data/companies.json",
+      "field": "companies[41].ticker",
+      "tokens": [],
+      "text": "KUKZ"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
+      "field": "companies[41].country",
+      "tokens": [],
+      "text": "Kenya"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[103].event_type",
+      "tokens": [
+        "433.25",
+        "24",
+        "2026",
+        "19,599,999",
+        "8,491.70",
+        "50.70%",
+        "15.78%"
+      ],
+      "text": "Listing status, price, share count and ownership: KUKZ on NSE at KES 433.25 on 24 December 2026; 19,599,999 shares; market cap KES 8,491.70m; Camellia Plc 50.70%; free float 15.78%"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[103].summary_en",
+      "tokens": [
+        "0000000281",
+        "24",
+        "2026",
+        "433.25",
+        "433.25",
+        "19,599,999",
+        "433.25",
+        "8,491.70",
+        "9,936,634",
+        "50.70%",
+        "6,570,947",
+        "33.53%",
+        "1,000,000",
+        "16,507,581",
+        "84.22%",
+        "3,092,418",
+        "15.78%",
+        "15.78%",
+        "84.22%",
+        "100.00%"
+      ],
+      "text": "Listing check first: Kakuzi Plc (NSE: KUKZ; ISIN KE0000000281) is listed on the Nairobi Securities Exchange, and the annual report says its ordinary shares are also listed on the London Stock Exchange. NSE's Daily Price List for 24 December 2026 lists Kakuzi under AGRICULTURAL with a blank trading status, price/VWAP KES 433.25 and previous price KES 433.25. NSE publishes no company market cap; 19,599,999 shares x KES 433.25 = KES 8,491.70 million. Camellia Plc, through Bordure Limited and Lintak Investments Limited, is deemed interested in 9,936,634 shares = 50.70% and is the controlling shareholder; director John Kibunga Kimani holds 6,570,947 shares = 33.53%. The non-public block of the three holders over 1,000,000 shares is 16,507,581 shares = 84.22%; free float is 3,092,418 shares = 15.78%. No treasury shares are disclosed; 15.78% + 84.22% = 100.00%."
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[103].magnitude_text",
+      "tokens": [
+        "24",
+        "2026",
+        "433.25",
+        "19,599,999",
+        "8,491.70",
+        "50.70%",
+        "9,936,634",
+        "84.22%",
+        "16,507,581",
+        "15.78%",
+        "3,092,418"
+      ],
+      "text": "NSE 24 December 2026: KES 433.25; 19,599,999 shares -> market cap KES 8,491.70m (NSE publishes no market cap); Camellia Plc 50.70% = 9,936,634 shares; non-public 84.22% = 16,507,581 shares; free float 15.78% = 3,092,418 shares."
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[103].date",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[103].date_as_of",
+      "tokens": [
+        "24",
+        "2026",
+        "2026-12-26",
+        "2025"
+      ],
+      "text": "NSE Daily Price List 24 December 2026 (scanned PDF) and NSE Market Statistics page read 2026-12-26; Kakuzi Annual report 2025 (PDF)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[103].source_type",
+      "tokens": [
+        "24",
+        "2026",
+        "2025"
+      ],
+      "text": "NSE Daily Price List 24 December 2026 (scanned PDF) with Kakuzi Annual report 2025 (PDF)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[103].extra_sources[0].label",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Kakuzi Annual report 2025 (PDF)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
       "field": "companies[36].ticker",
       "tokens": [],
       "text": "BETAGLAS"
@@ -29408,168 +30399,6 @@
         "2025"
       ],
       "text": "Cembre Annual report 2025 (PDF)"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/companies.json",
-      "field": "companies[38].ticker",
-      "tokens": [],
-      "text": "TUB"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/companies.json",
-      "field": "companies[38].country",
-      "tokens": [],
-      "text": "Spain"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[94].event_type",
-      "tokens": [
-        "2.655",
-        "23",
-        "2026",
-        "126,549,251",
-        "11.000%",
-        "70.1%"
-      ],
-      "text": "Listing status, price, share count and ownership: TUB listed on BME at EUR 2.655 on 23 December 2026; 126,549,251 single-class shares; Aristrain 11.000%; free float 70.1%"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[94].summary_en",
-      "tokens": [
-        "0132945017",
-        "23",
-        "2026",
-        "2.655",
-        "2.6650",
-        "2.5650",
-        "523,196",
-        "1,369,879.66",
-        "24",
-        "2026",
-        "25",
-        "2026",
-        "26",
-        "2026",
-        "23",
-        "2026",
-        "26",
-        "2026,",
-        "23",
-        "2026",
-        "24",
-        "2026",
-        "30",
-        "2026",
-        "31",
-        "2025",
-        "126,549,251",
-        "0.45",
-        "4,282,385",
-        "3.38%",
-        "30",
-        "2026",
-        "11.000%",
-        "13,920,418",
-        "10%",
-        "70.1%",
-        "31",
-        "2025",
-        "29.9%",
-        "88,711,025",
-        "37,838,226",
-        "126,549,251",
-        "70.10%",
-        "29.90%",
-        "100.00%"
-      ],
-      "text": "Listing check first: Tubacex, S.A. (BME: TUB; ISIN ES0132945017) is listed on the Spanish continuous market. BME's official Madrid daily bulletin for 23 December 2026 lists TUBACEX (TUB) at closing price EUR 2.655 per ordinary share, session high EUR 2.6650 and low EUR 2.5650, with 523,196 shares traded and turnover EUR 1,369,879.66. BME's calendar shows 24 December 2026 was a half session and 25 December 2026 had no trading session; 26 December 2026 is a Saturday. The BME Madrid daily bulletin for 23 December 2026 was the latest official bulletin read on 26 December 2026, so 23 December 2026 is the price date; no official BME 24 December 2026 closing price was available. No suspension, delisting notice or active takeover offer was found in the CNMV filings, BME notices and company investor page checked; the company page states that no public takeover offers exist. Share capital at 30 June 2026 and 31 December 2025 was 126,549,251 ordinary shares of EUR 0.45 nominal each in one class, all listed; treasury shares were 4,282,385 (3.38%) at 30 June 2026. Largest notified holder José María Aristrain de la Cruz holds 11.000% (about 13,920,418 shares); no other holder above 10% is disclosed. The company reports free float of 70.1% at 31 December 2025; non-public block 29.9% includes significant holders and treasury. Check: 88,711,025 free-float shares + 37,838,226 non-public shares = 126,549,251; 70.10% + 29.90% = 100.00%."
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[94].magnitude_text",
-      "tokens": [
-        "2.655",
-        "23",
-        "2026",
-        "126,549,251",
-        "335.99",
-        "11.000%",
-        "70.1%",
-        "88,711,025",
-        "29.9%",
-        "37,838,226"
-      ],
-      "text": "Listed on BME at EUR 2.655 per ordinary share on 23 December 2026; 126,549,251 shares in one class; market cap EUR 335.99m; largest holder Aristrain 11.000%; free float 70.1% = 88,711,025 shares, non-public 29.9% = 37,838,226 shares."
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[94].date",
-      "tokens": [
-        "2026-12-23"
-      ],
-      "text": "2026-12-23"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[94].date_as_of",
-      "tokens": [
-        "2026-12-23",
-        "1",
-        "2026",
-        "10",
-        "17",
-        "18",
-        "2025",
-        "79",
-        "2026-12-26"
-      ],
-      "text": "BME daily bulletin row for 2026-12-23; BME calendar; CNMV H1 2026 statement note 10 (PDF p.17-18) and Tubacex Annual report 2025 (PDF p.79); checked through 2026-12-26"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[94].source_type",
-      "tokens": [
-        "1",
-        "2026",
-        "2025"
-      ],
-      "text": "BME official Madrid daily bulletin (PDF) with CNMV H1 2026 statement and Tubacex Annual report 2025 (PDFs)"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[94].extra_sources[0].label",
-      "tokens": [],
-      "text": "CNMV other relevant information register for Tubacex"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[94].extra_sources[1].label",
-      "tokens": [
-        "1",
-        "2026"
-      ],
-      "text": "Tubacex H1 2026 interim financial statements (CNMV PDF)"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[94].extra_sources[2].label",
-      "tokens": [
-        "2025"
-      ],
-      "text": "Tubacex Annual report 2025 (PDF)"
     },
     {
       "view": "exceptions",
@@ -37268,6 +38097,126 @@
     },
     {
       "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[105].name",
+      "tokens": [],
+      "text": "Makuyu estate and head office"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[41].name",
+      "tokens": [],
+      "text": "Kakuzi Plc"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[41].ticker",
+      "tokens": [],
+      "text": "KUKZ"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[41].country",
+      "tokens": [],
+      "text": "Kenya"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[105].asset_type",
+      "tokens": [],
+      "text": "Agricultural estate and head office (avocado, macadamia, blueberry, forestry, livestock)"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[105].location",
+      "tokens": [],
+      "text": "Makuyu, Murang'a County, Kenya"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.kakuzi-makuyu-estate.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[105].source_note",
+      "tokens": [
+        "2025",
+        "58",
+        "5",
+        "77"
+      ],
+      "text": "Kakuzi Annual report 2025 (PDF p.58) gives the registered office at Main Office, Punda Milia Road, Makuyu and lists the Group's principal activities; note 5 segment information (PDF p.77) says the Group operates in two geographical areas in Kenya, Makuyu and Nandi Hills. No coordinates are published in the report; the estate is recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[106].name",
+      "tokens": [],
+      "text": "Kaboswa Tea Estate, Nandi Hills"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[41].name",
+      "tokens": [],
+      "text": "Kakuzi Plc"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[41].ticker",
+      "tokens": [],
+      "text": "KUKZ"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[41].country",
+      "tokens": [],
+      "text": "Kenya"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[106].asset_type",
+      "tokens": [],
+      "text": "Tea estate"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[106].location",
+      "tokens": [],
+      "text": "Nandi Hills, Kenya"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.kakuzi-kaboswa-tea-estate.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[106].source_note",
+      "tokens": [
+        "2025",
+        "77"
+      ],
+      "text": "Kakuzi's official Tea page names Kaboswa Tea Estate and states that the tea estate is situated in Nandi Hills; Annual report 2025 (PDF p.77) says the Group operates in two geographical areas in Kenya, Makuyu and Nandi Hills. No coordinates are published; the estate is recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -41822,7 +42771,7 @@
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
       "provId": "fig-8a571e21ab90cd6f",
-      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 6068965832036da6c16104c4777cdc7029d6d347c5fbfbde987ce7289f9e873d · id fig-8a571e21ab90cd6f"
+      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 06f91ba0bd137152cbd56be65195722e3ce6adf2e7e371e34298653365d0c7df · id fig-8a571e21ab90cd6f"
     },
     {
       "name": "country",
@@ -41845,7 +42794,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 6068965832036da6c16104c4777cdc7029d6d347c5fbfbde987ce7289f9e873d · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 06f91ba0bd137152cbd56be65195722e3ce6adf2e7e371e34298653365d0c7df · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -41866,7 +42815,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 6068965832036da6c16104c4777cdc7029d6d347c5fbfbde987ce7289f9e873d · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 06f91ba0bd137152cbd56be65195722e3ce6adf2e7e371e34298653365d0c7df · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -41888,7 +42837,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 6068965832036da6c16104c4777cdc7029d6d347c5fbfbde987ce7289f9e873d · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 06f91ba0bd137152cbd56be65195722e3ce6adf2e7e371e34298653365d0c7df · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -41910,7 +42859,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 6068965832036da6c16104c4777cdc7029d6d347c5fbfbde987ce7289f9e873d · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 06f91ba0bd137152cbd56be65195722e3ce6adf2e7e371e34298653365d0c7df · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -41931,7 +42880,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 6068965832036da6c16104c4777cdc7029d6d347c5fbfbde987ce7289f9e873d · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 06f91ba0bd137152cbd56be65195722e3ce6adf2e7e371e34298653365d0c7df · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -41950,7 +42899,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 6068965832036da6c16104c4777cdc7029d6d347c5fbfbde987ce7289f9e873d · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 06f91ba0bd137152cbd56be65195722e3ce6adf2e7e371e34298653365d0c7df · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -42249,6 +43198,15 @@
       "marketCap": "Market cap: 668.36 RON m at 2026-12-23 (BVB official instrument page for COTE (ISIN ROCOTEACNOR7) read on 26 December 2026 shows segment Principal, category Premium, state Tranzactionabila; last price RON 77.2000 dated 23.12.2026 16:43:35 and 'Capitalizare' RON 668.361.161,60. BVB's 'Numar total actiuni' is 8.657.528 and nominal value is RON 3.3000. 8,657,528 x RON 77.20 = RON 668,361,161.60 = RON 668.36 million, equal to BVB's published capitalisation. The BVB page read on 26 December 2026 shows no later price than 23 December 2026 16:43:35.)",
       "freeFloat": "Free float: 41.28% derived (Derived from Conpet Annual report 2025 (PDF p.9 and p.111): total 8,657,528 shares minus Romanian State via the Ministry of Energy 5,083,372 shares = 3,574,156 shares = 41.2838%, rounded 41.28%. Non-public block = 5,083,372 / 8,657,528 = 58.7162%, rounded 58.72%. Check 3,574,156 + 5,083,372 = 8,657,528; 41.28% + 58.72% = 100.00%. The Company holds no own shares (PDF p.9).)",
       "physicalAssets": "Physical assets: Țicleni–Ploiești crude oil pipelines (Line I and Line II): asset registered, no free image check yet; Cartojani–Ploiești crude oil pipelines: asset registered, no free image check yet; Constanța Sud automated pumping station: asset registered, no free image check yet",
+      "derivedLabels": [
+        "derived"
+      ]
+    },
+    {
+      "name": "Kakuzi Plc",
+      "marketCap": "Market cap: 8,491.70 KES m at 2026-12-24 (NSE Daily Price List for 24 December 2026 (scanned image PDF p. 1) lists Kakuzi Plc Ord.5.00 under AGRICULTURAL, ISIN KE0000000281, trading status blank, high KES 432.75, low KES 406.25, VWAP KES 433.25, previous price KES 433.25 and volume 35 shares. The NSE Market Statistics page read on 26 December 2026 says 'Statistics as of 24-Dec-2026' and links this Daily Equity Price List. NSE does not publish a market-capitalisation column for Kakuzi; 19,599,999 shares x KES 433.25 = KES 8,491,699,566.75 = KES 8,491.70 million. The NSE list prints VWAP (not a separate close column), and the previous price is also KES 433.25.)",
+      "freeFloat": "Free float: 15.78% derived (Derived from Kakuzi Annual report 2025: controlling shareholder Camellia Plc (PDF p.18) is deemed interested in Bordure Limited 5,107,920 shares and Lintak Investments Limited 4,828,714 shares (PDF p.37), total 9,936,634 shares = 50.70%; director John Kibunga Kimani holds 6,570,947 shares = 33.53%; the three holders over 1,000,000 shares total 16,507,581 shares = 84.22% and total shares are 19,599,999 (PDF p.38). Non-public block = 16,507,581 shares = 84.22%; free float = 3,092,418 shares = 15.7776%, rounded 15.78%. Check 3,092,418 + 16,507,581 = 19,599,999; 15.78% + 84.22% = 100.00%. No treasury shares are disclosed.)",
+      "physicalAssets": "Physical assets: Makuyu estate and head office: asset registered, no free image check yet; Kaboswa Tea Estate, Nandi Hills: asset registered, no free image check yet",
       "derivedLabels": [
         "derived"
       ]

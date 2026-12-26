@@ -804,6 +804,14 @@
     "conpet-constanta-sud-station": {
       "status": "not_geocoded",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "kakuzi-makuyu-estate": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "kakuzi-kaboswa-tea-estate": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
     }
   }
 }

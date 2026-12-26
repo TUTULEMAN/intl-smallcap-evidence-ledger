@@ -1991,6 +1991,48 @@
           "snippet": "Modernization of the pumping system at the Constanța - Sud automated station;"
         }
       ]
+    },
+    {
+      "id": "kakuzi-makuyu-estate",
+      "company_id": "kakuzi",
+      "name": "Makuyu estate and head office",
+      "location": "Makuyu, Murang'a County, Kenya",
+      "asset_type": "Agricultural estate and head office (avocado, macadamia, blueberry, forestry, livestock)",
+      "source": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+      "source_note": "Kakuzi Annual report 2025 (PDF p.58) gives the registered office at Main Office, Punda Milia Road, Makuyu and lists the Group's principal activities; note 5 segment information (PDF p.77) says the Group operates in two geographical areas in Kenya, Makuyu and Nandi Hills. No coordinates are published in the report; the estate is recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 58,
+          "pdf_page": 58,
+          "snippet": "Main Office Punda Milia Road, Makuyu"
+        },
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 77,
+          "pdf_page": 77,
+          "snippet": "The Group operates in two geographical areas in Kenya, Makuyu and Nandi Hills, and under several operating segments."
+        }
+      ]
+    },
+    {
+      "id": "kakuzi-kaboswa-tea-estate",
+      "company_id": "kakuzi",
+      "name": "Kaboswa Tea Estate, Nandi Hills",
+      "location": "Nandi Hills, Kenya",
+      "asset_type": "Tea estate",
+      "source": "https://www.kakuzi.co.ke/tea",
+      "source_note": "Kakuzi's official Tea page names Kaboswa Tea Estate and states that the tea estate is situated in Nandi Hills; Annual report 2025 (PDF p.77) says the Group operates in two geographical areas in Kenya, Makuyu and Nandi Hills. No coordinates are published; the estate is recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 77,
+          "pdf_page": 77,
+          "snippet": "The Group operates in two geographical areas in Kenya, Makuyu and Nandi Hills, and under several operating segments."
+        }
+      ]
     }
   ]
 }
