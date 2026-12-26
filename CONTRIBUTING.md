@@ -31,7 +31,8 @@ to buy, sell, or hold any security.
    (Enter, Hold, Add, Trim, or Exit).
 3. Register physical assets in `data/assets.geo.json` with an address or
    coordinates source named per asset.
-4. Run the checks below. Fix every failure before opening a pull request.
+4. Run the blocking checks below. The blocking check set must be green for a
+   merge. Fix every blocking failure before opening a pull request.
 5. If a figure in `docs/WALKTHROUGH.md` moved, run
    `python3 scripts/refresh.py --update-doc` and include the updated doc.
 
@@ -41,8 +42,14 @@ to buy, sell, or hold any security.
 python3 scripts/validate_data.py      # offline data and privacy checks
 python3 scripts/check_site.py         # static and served smoke test
 python3 scripts/check_doc_numbers.py  # walkthrough figures match data/*.json
-python3 scripts/check_links.py        # online: cited URLs still resolve
+python3 scripts/check_links.py --blocking  # blocking: self-test and allowlist validation only
+python3 scripts/check_links.py --slow      # slow network lane, non-gating: fetch, retry and drift evidence
 ```
+
+The `check_links.py --slow` network lane is a slow lane and does not gate a
+merge. It reports each URL, retries each failing URL once with fetch time, HTTP
+code and retry code, and records a batch timeout that answers on retry as
+network drift, not a data failure.
 
 The headless-Chromium checks (`check_live_figures.py`, `check_provenance.py`,
 `check_ui_states.py`) need Playwright and Chromium installed once; see the

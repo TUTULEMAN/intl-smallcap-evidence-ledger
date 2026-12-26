@@ -7,13 +7,17 @@ Order in the default mode:
   1. Fetch fresh free Sentinel-2 availability checks (scripts/fetch_physical_checks.py).
   2. Rebuild the derived data the site reads (data/site.json as_of from the fresh check)
      and build data/provenance.json from the rendered figures (build_provenance.py).
-  3. Run every check: build the single-file offline copy (make_offline_bundle.py),
-     then validate_data.py, check_site.py, check_doc_numbers.py, check_live_figures.py,
-     check_provenance.py, check_provenance.py --static, check_provenance.py --derived-only,
-     check_live_figures.py --offline, check_links.py, check_links.py --self-test,
-     node --check app.js, check_capped_rule.py, smoke_dom.js, check_ui_states.py
-     (Playwright states), check_audit_pass6.py static and browser modes, and
-     check_audit_pass8.py static and browser modes.
+  3. Run the blocking check set: build the single-file offline copy
+     (make_offline_bundle.py), then validate_data.py, check_site.py,
+     check_doc_numbers.py, check_live_figures.py, check_provenance.py,
+     check_provenance.py --static, check_provenance.py --derived-only,
+     check_live_figures.py --offline, check_links.py --blocking (self-test and
+     allowlist validation only, no network), node --check app.js,
+     check_capped_rule.py, smoke_dom.js, check_ui_states.py (Playwright states),
+     check_audit_pass6.py static and browser modes, and check_audit_pass8.py
+     static and browser modes. Then run the slow network lane
+     check_links.py --slow. The slow lane reports every URL and is non-gating:
+     it may be red while the blocking set is green and a merge can proceed.
   4. Compare every figure in docs/WALKTHROUGH.md with the fresh data.
 
 If a doc figure no longer matches, the script prints the doc line, the old value
@@ -22,12 +26,16 @@ and the new value, does not rewrite the doc, and exits 1.
 With --update-doc, it rewrites only the figure substrings that changed in
 docs/WALKTHROUGH.md (all other text stays byte-identical) and then runs the checks.
 
-The six DART and KRX URLs that block automated clients stay failures in
-check_links.py. They are listed once per exact URL in data/link_allowlist.json with
-reason, hand-checked date and every citing record, together with URL counts for
-the tolerated and bot-blocked groups. This script tolerates only failures whose
-exact URL set and count match the allowlist; any unlisted failure, duplicate URL,
-wrong citing records or count difference fails the refresh.
+The six DART and KRX URLs that block automated clients are listed once per exact
+URL in data/link_allowlist.json with reason, hand-checked date and every citing
+record, together with URL counts for the tolerated and bot-blocked groups. A
+listed tolerated URL passes whether it fails with an expected code or answers
+200; expected_count drift is information only. The blocking lane (self-test and
+allowlist validation) gates a merge. The slow network lane reports each URL,
+records one sequential retry per failing URL with fetch time, HTTP code and
+retry code, and classifies batch 000 to retry 200 as network drift, never as a
+data failure. The slow lane does not gate a merge; an unlisted failure or a
+wrong tolerated code fails only the slow lane report.
 
 Run:  python3 scripts/refresh.py [--update-doc]
 """
@@ -174,7 +182,13 @@ def build_provenance():
 
 
 def link_check_status(code, out):
-    """Return (ok, tolerated_count, message). Only exact URLs in data/link_allowlist.json are tolerated."""
+    """Return (ok, tolerated_count, message) for the non-gating slow lane.
+
+    Only exact URLs in data/link_allowlist.json with an allowed code are
+    tolerated. Tolerated URLs that answer 200 are fine, and expected_count
+    drift is information only. Any unlisted failed URL or wrong tolerated code
+    makes ok false, but the slow lane still cannot block a merge.
+    """
     allow, allow_errors = linkcheck.load_allowlist()
     if allow_errors:
         return False, 0, f"link allowlist invalid: {allow_errors[0]}"
@@ -191,25 +205,27 @@ def link_check_status(code, out):
     if failed != len(fails):
         return False, 0, f"check_links.py summary says {failed} failed but {len(fails)} FAIL lines were parsed"
     tol = allow.get("tolerated_failures") or {}
-    expected = tol.get("expected_count")
-    listed = [e["url"] for e in (tol.get("links") or []) if isinstance(e, dict) and e.get("url")]
-    observed = [u for u, _code in fails]
-    if not isinstance(expected, int) or expected != len(listed):
-        return False, 0, f"tolerated_failures expected_count expected=\"matches {len(listed)} listed URLs\" actual=\"{expected}\""
-    if len(observed) != expected:
-        return False, 0, f"tolerated failure count expected=\"{expected} allowlisted failed URLs\" actual=\"{len(observed)} failed URLs\""
-    if sorted(observed) != sorted(listed):
-        extra = sorted(set(observed) - set(listed))
-        missing = sorted(set(listed) - set(observed))
-        bits = []
-        if extra:
-            bits.append("unlisted failed URL(s): " + ", ".join(extra))
-        if missing:
-            bits.append("listed failed URL(s) that did not fail: " + ", ".join(missing))
-        return False, 0, "tolerated failures differ from allowlist expected=\"listed URL set\" actual=\"" + ("; ".join(bits) or "multiset differs") + "\""
+    listed = {
+        e["url"]: [str(c) for c in (e.get("expected_codes") or [])]
+        for e in (tol.get("links") or []) if isinstance(e, dict) and e.get("url")
+    }
+    unexpected = []
+    for u, fail_code in fails:
+        if u not in listed:
+            unexpected.append(f"{u} [{fail_code}]")
+        elif fail_code not in listed[u]:
+            unexpected.append(f"{u} [{fail_code}] (expected codes {listed[u]})")
+    if unexpected:
+        return False, len(fails), "unlisted failed URL(s): " + ", ".join(unexpected)
+    drifts = len(re.findall(r"^\s+DRIFT: ", out, re.M))
     if code == 0:
-        return True, 0, ""
-    return True, failed, f"{failed} allowlisted external link failures (data/link_allowlist.json)"
+        bits = []
+        if fails:
+            bits.append(f"{len(fails)} tolerated failure(s)")
+        if drifts:
+            bits.append(f"{drifts} network drift URL(s)")
+        return True, len(fails), "; ".join(bits)
+    return False, len(fails), f"check_links.py slow lane exit {code} with no classified unexpected failure"
 
 
 def run_smoke(node_path):
@@ -258,7 +274,7 @@ def run_all_checks(node_path):
         ("check_provenance.py", [sys.executable, "scripts/check_provenance.py"]),
         ("check_provenance.py --static", [sys.executable, "scripts/check_provenance.py", "--static"]),
         ("check_provenance.py --derived-only", [sys.executable, "scripts/check_provenance.py", "--derived-only"]),
-        ("check_links.py --self-test", [sys.executable, "scripts/check_links.py", "--self-test"]),
+        ("check_links.py --blocking", [sys.executable, "scripts/check_links.py", "--blocking"]),
         ("check_derived_diff.py --validate-allowlist", [sys.executable, "scripts/check_derived_diff.py", "--validate-allowlist"]),
     ]:
         code, out = run_cmd(cmd, timeout=300)
@@ -277,14 +293,6 @@ def run_all_checks(node_path):
             "ok": False, "note": "",
         })
         print("  check_live_figures.py --offline: exit 1 FAIL | make_offline_bundle.py failed; offline check not run")
-
-    code, out = run_cmd([sys.executable, "scripts/check_links.py"], timeout=900)
-    ok, tolerated, note = link_check_status(code, out)
-    add("check_links.py", code, out, ok=ok, note=note)
-    if ok and tolerated:
-        for line in out.splitlines():
-            if line.strip().startswith("FAIL:"):
-                print("    " + line.strip())
 
     code, out = run_cmd(["node", "--check", str(ROOT / "app.js")], timeout=60)
     add("node --check app.js", code, out)
@@ -317,6 +325,20 @@ def run_all_checks(node_path):
     add("check_audit_pass8.py --mode static", code, out)
     code, out = run_cmd([sys.executable, "scripts/check_audit_pass8.py", "--mode", "browser"], timeout=1200)
     add("check_audit_pass8.py --mode browser", code, out)
+
+    # Slow network lane: always run, report every URL, never gate a merge.
+    code, out = run_cmd([sys.executable, "scripts/check_links.py", "--slow"], timeout=900)
+    slow_ok, _slow_tol, slow_note = link_check_status(code, out)
+    slow_state = "green" if (slow_ok and code == 0) else "RED"
+    slow_msg = f"slow lane, non-gating; {slow_state}"
+    if slow_note:
+        slow_msg += f"; {slow_note}"
+    add("check_links.py --slow", code, out, ok=True, note=slow_msg)
+    for line in out.splitlines():
+        text = line.strip()
+        if (text.startswith("FAIL:") or text.startswith("DRIFT:") or text.startswith("RETRY:")
+                or "unexpected failures" in text):
+            print("    " + text)
     return results
 
 

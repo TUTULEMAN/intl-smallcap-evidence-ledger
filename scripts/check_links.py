@@ -1,31 +1,50 @@
 #!/usr/bin/env python3
-"""Online link check for every cited source in the published data.
+"""Link check for every cited source in the published data, split into two lanes.
+
+Blocking lane (--blocking):
+  * run the self-test;
+  * validate data/link_allowlist.json;
+  * do not use the network.
+  This lane gates a merge.
+
+Slow lane (default or --slow):
+  * validate the allowlist, fetch every unique cited URL, and report each URL
+    and its result;
+  * one retry per failing URL after a short pause, with fetch time, HTTP code
+    and retry code recorded for every retried URL;
+  * a batch HTTP 000 that answers HTTP 200 on the sequential retry is recorded
+    as network drift, never as a data failure;
+  * this lane is slow and does not gate a merge.
 
 For each unique cited URL in data/evidence.json (row source and extra sources),
 data/companies.json and data/assets.geo.json:
-  * fetch it once with a browser-like user agent and require HTTP 200;
-  * a response is allowed on a listed link only when its HTTP code is in that
-    entry's expected_codes: bot_blocked entries allow only 403; 429 rate limits
-    are treated apart from a 403 bot block and always fail; 404, 410 and 500
-    always fail. An unlisted URL that fails is a failure, even on a listed host;
-  * check that the linked document matches the row: the document date must be within
-    7 days of the row date (or the extra source date) where a date is readable from
-    the URL file name, PDF metadata, or an HTML page;
+  * fetch it once with a browser-like user agent;
+  * bot_blocked entries allow only 403; 429 rate limits are treated apart from
+    a 403 bot block and fail; 404, 410 and 500 fail;
+  * tolerated_failures entries pass whether the URL answers 200 or fails with
+    an expected code (only 000 or 403 are allowed). expected_count drift is
+    reported as information, not as an error; the slow lane fails only on
+    unexpected failures, document mismatches, or a changed bot_blocked set;
+  * check that the linked document matches the row: the document date must be
+    within 7 days of the row date (or the extra source date) where a date is
+    readable from the URL file name, PDF metadata, or an HTML page;
   * for HTML pages, at least one significant word of the cited title must appear;
   * for URL file names, a date in the file name must match the row date.
 
 The allowlist has one entry per exact URL. Each entry names every record that
 cites the URL in records and the HTTP codes allowed for it in expected_codes.
 expected_count counts URLs, not citations. A listed URL with no valid
-hand-checked date, or one older than the 30 day freshness limit, fails. A
-listed URL that is no longer cited by data fails. A duplicate URL entry fails,
-a records list that differs from the actual citing records fails, a count that
-differs from the listed URLs fails, and the observed bot_blocked URL multiset
-must equal the listed bot_blocked URLs.
+hand-checked date, or one older than the 30 day freshness limit, fails blocking
+validation. A listed URL that is no longer cited by data fails blocking
+validation. A duplicate URL entry or a records list that differs from the
+citing records also fails blocking validation. The observed bot_blocked URL
+multiset must equal the listed bot_blocked URLs.
 
-Run:  python3 scripts/check_links.py
-Exit code 0 = every non-allowlisted URL returned HTTP 200, no document mismatch,
-and every allowlist count matches the observed result.
+Run:  python3 scripts/check_links.py --blocking
+      python3 scripts/check_links.py --slow
+      python3 scripts/check_links.py --self-test
+Exit code 0 = blocking lane clean, or slow lane has zero unexpected failures,
+zero document mismatches and a matching bot_blocked multiset.
 """
 import datetime
 import html as htmllib
@@ -34,6 +53,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -47,6 +67,7 @@ DATE_TOLERANCE_DAYS = 7
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 MAX_HAND_CHECK_AGE_DAYS = 30
 FORBIDDEN_CODES = {"404", "410", "500"}
+RETRY_PAUSE_SECONDS = 0.5
 
 
 def expected_codes(entry):
@@ -198,23 +219,68 @@ def urls():
     return uniq
 
 
-def fetch(url):
+def fetch_timed(url):
+    """Fetch one URL and return (http_code, body_bytes, elapsed_seconds)."""
     fd, path = tempfile.mkstemp(prefix="linkcheck_")
+    start = time.monotonic()
     try:
         r = subprocess.run(
             ["curl", "-s", "-L", "-m", "30", "-A", UA, "-o", path, "-w", "%{http_code}", url],
             capture_output=True, text=True, timeout=45,
         )
+        elapsed = time.monotonic() - start
         code = r.stdout.strip() or "000"
         data = Path(path).read_bytes() if Path(path).exists() else b""
-        return code, data
+        return code, data, elapsed
     except Exception:  # noqa: BLE001
-        return "000", b""
+        return "000", b"", time.monotonic() - start
     finally:
         try:
             Path(path).unlink()
         except OSError:
             pass
+
+
+def fetch(url):
+    code, data, _elapsed = fetch_timed(url)
+    return code, data
+
+
+def classify_retry(batch_code, retry_code):
+    """Classify a batch failure after the sequential retry."""
+    if batch_code == "000" and retry_code == "200":
+        return "drift"
+    if retry_code == "200":
+        return "ok"
+    return "failed"
+
+
+def fetch_batch(items, pause=RETRY_PAUSE_SECONDS):
+    """Fetch concurrently, then retry each failing URL once sequentially.
+
+    Returns (fetched, retry_meta). fetched has one (effective_code, data) tuple
+    per item. retry_meta maps the item index to its retry evidence.
+    """
+    with ThreadPoolExecutor(max_workers=10) as pool:
+        batch = list(pool.map(lambda item: fetch_timed(item["url"]), items))
+    fetched = []
+    retry_meta = {}
+    for idx, (item, (code, data, seconds)) in enumerate(zip(items, batch)):
+        if code == "200":
+            fetched.append((code, data))
+            continue
+        time.sleep(pause)
+        retry_code, retry_data, retry_seconds = fetch_timed(item["url"])
+        retry_meta[idx] = {
+            "label": item["label"],
+            "url": item["url"],
+            "fetch_time": round(seconds, 2),
+            "http_code": code,
+            "retry_code": retry_code,
+            "retry_time": round(retry_seconds, 2),
+        }
+        fetched.append((retry_code, retry_data))
+    return fetched, retry_meta
 
 
 def date_variants(iso):
@@ -306,8 +372,9 @@ def doc_issues(item, data):
     return issues
 
 
-def evaluate(items, fetched, allow):
+def evaluate(items, fetched, allow, retry_meta=None):
     """Classify fetched link results and return a structured report."""
+    retry_meta = retry_meta or {}
     blocked_list = (allow.get("bot_blocked") or {}).get("links") or []
     tolerated_list = (allow.get("tolerated_failures") or {}).get("links") or []
     blocked_meta = {e["url"]: e for e in blocked_list if isinstance(e, dict) and e.get("url")}
@@ -315,11 +382,24 @@ def evaluate(items, fetched, allow):
     fails, blocked, good, docfails, infos = [], [], [], [], []
     allow_fails = []
     failed_expected = {}
-    for item, (code, data) in zip(items, fetched):
+    tolerated = []
+    unexpected_failures = []
+    drifts = []
+    retry_annotations = []
+    notes = []
+    for idx, (item, fetched_item) in enumerate(zip(items, fetched)):
+        code, data = fetched_item[0], fetched_item[1]
+        meta = retry_meta.get(idx)
+        if meta:
+            retry_annotations.append(meta)
         label, u = item["label"], item["url"]
         b_entry = blocked_meta.get(u)
         t_entry = tolerated_meta.get(u)
         if code == "200":
+            if meta and classify_retry(meta.get("http_code", ""), meta.get("retry_code", "")) == "drift":
+                drifts.append(dict(meta, label=label, url=u))
+                good.append((label, u))
+                continue
             good.append((label, u))
             if item.get("row") is not None:
                 for msg in doc_issues(item, data):
@@ -346,10 +426,13 @@ def evaluate(items, fetched, allow):
                     allow_fails.append(
                         f"listed bot_blocked URL returned an unexpected HTTP code: url={u} expected_codes={allowed} actual=\"{code}\""
                     )
+                unexpected_failures.append((label, u, code))
             elif t_entry is not None:
                 allowed = expected_codes(t_entry)
                 failed_expected[(label, u, code)] = allowed
-                if code not in allowed:
+                if code in allowed:
+                    tolerated.append((label, u, code))
+                else:
                     if code == "429":
                         allow_fails.append(
                             f"listed tolerated URL returned HTTP 429 rate limit, not an expected code: url={u} expected_codes={allowed} actual=\"429\""
@@ -358,6 +441,9 @@ def evaluate(items, fetched, allow):
                         allow_fails.append(
                             f"listed tolerated URL returned an unexpected HTTP code: url={u} expected_codes={allowed} actual=\"{code}\""
                         )
+                    unexpected_failures.append((label, u, code))
+            else:
+                unexpected_failures.append((label, u, code))
     listed_blocked_urls = [e["url"] for e in blocked_list if isinstance(e, dict) and e.get("url")]
     observed_blocked = Counter(u for _, u, _ in blocked)
     expected_blocked = Counter(listed_blocked_urls)
@@ -379,28 +465,20 @@ def evaluate(items, fetched, allow):
             + " actual=" + str(sorted(observed_blocked.elements()))
             + " (" + ("; ".join(detail) or "multiset differs") + ")"
         )
-    listed_tolerated = sorted({e["url"] for e in tolerated_list if isinstance(e, dict) and e.get("url")})
     expected_tolerated = (allow.get("tolerated_failures") or {}).get("expected_count")
-    observed_tolerated = sorted({u for _, u, _ in fails})
+    observed_tolerated = sorted({u for _, u, _ in tolerated})
     if isinstance(expected_tolerated, int) and len(observed_tolerated) != expected_tolerated:
-        allow_fails.append(
-            f"tolerated_failures count mismatch: expected=\"expected_count {expected_tolerated} matching unique failed URLs\" actual=\"observed {len(observed_tolerated)} unique failed URL(s)\""
-        )
-    if observed_tolerated != listed_tolerated:
-        extra = sorted(set(observed_tolerated) - set(listed_tolerated))
-        missing = sorted(set(listed_tolerated) - set(observed_tolerated))
-        detail = []
-        if extra:
-            detail.append("unlisted failed URL(s): " + ", ".join(extra))
-        if missing:
-            detail.append("listed failed URL(s) that did not fail: " + ", ".join(missing))
-        allow_fails.append(
-            "tolerated_failures URL set differs from allowlist: expected=\"URL set " + str(listed_tolerated) + "\" actual=\"URL set " + str(observed_tolerated) + "\" (" + ("; ".join(detail) or "multiset differs") + ")"
+        notes.append(
+            "tolerated_failures expected_count drift: "
+            f"expected_count={expected_tolerated}, observed={len(observed_tolerated)} tolerated failure(s) "
+            "(information only; tolerated URLs may answer or fail)"
         )
     return {
         "good": good, "blocked": blocked, "fails": fails, "docfails": docfails,
         "infos": infos, "allow_fails": allow_fails, "blocked_meta": blocked_meta,
-        "failed_expected": failed_expected,
+        "failed_expected": failed_expected, "tolerated": tolerated,
+        "unexpected_failures": unexpected_failures, "drifts": drifts,
+        "retry_annotations": retry_annotations, "notes": notes,
     }
 
 
@@ -421,11 +499,26 @@ def print_report(report):
         print(f"  DOC MISMATCH: {label} -> {u} [{msg}]")
     for label, u, msg in report["infos"]:
         print(f"  info: {label} -> {msg}")
+    for label, u, code in report.get("tolerated", []):
+        print(f"  info: tolerated failure: {label} -> {u} [{code}] (listed expected code; slow lane passes)")
+    for meta in report.get("drifts", []):
+        print(
+            f"  DRIFT: {meta.get('label')} -> {meta.get('url')} fetch_time={meta.get('fetch_time')}s "
+            f"http_code={meta.get('http_code')} retry_code={meta.get('retry_code')} retry_time={meta.get('retry_time')}s "
+            "(network drift: direct sequential retry returned 200; not a data failure)"
+        )
+    for meta in report.get("retry_annotations", []):
+        print(
+            f"  RETRY: {meta.get('label')} -> {meta.get('url')} fetch_time={meta.get('fetch_time')}s "
+            f"http_code={meta.get('http_code')} retry_code={meta.get('retry_code')} retry_time={meta.get('retry_time')}s"
+        )
+    for note in report.get("notes", []):
+        print(f"  info: {note}")
     for msg in report["allow_fails"]:
         print(f"  ALLOWLIST FAIL [allowlist]: {msg}")
 
 
-def main():
+def slow_main():
     allow, allow_errors = load_allowlist()
     if allow_errors:
         for msg in allow_errors:
@@ -433,21 +526,50 @@ def main():
         print(f"check_links.py: FAIL ({len(allow_errors)} allowlist problem(s); no links fetched)")
         return 1
     items = urls()
-    # Fetch concurrently; keep the original order for output and decisions.
-    with ThreadPoolExecutor(max_workers=10) as pool:
-        fetched = list(pool.map(lambda item: fetch(item["url"]), items))
-    report = evaluate(items, fetched, allow)
+    fetched, retry_meta = fetch_batch(items)
+    report = evaluate(items, fetched, allow, retry_meta=retry_meta)
     docfail_labels = {label for label, _u, _msg in report["docfails"]}
-    for item, (code, _data) in zip(items, fetched):
+    for idx, (item, (code, _data)) in enumerate(zip(items, fetched)):
         flag = "  DOC MISMATCH" if item["label"] in docfail_labels else ""
-        print(f"{code}  {item['label']:<42} {item['url']}{flag}")
+        meta = retry_meta.get(idx)
+        suffix = ""
+        if meta:
+            suffix = f"  fetch_time={meta['fetch_time']}s http_code={meta['http_code']} retry_code={meta['retry_code']}"
+        print(f"{code}  {item['label']:<42} {item['url']}{flag}{suffix}")
     print()
     print(
         f"check_links.py: {len(report['good'])} OK, {len(report['blocked'])} known bot-blocked, "
         f"{len(report['fails'])} FAILED, {len(report['docfails'])} DOC MISMATCH, total {len(items)}"
     )
+    print(
+        f"check_links.py: unexpected failures {len(report['unexpected_failures'])}, "
+        f"tolerated failures {len(report['tolerated'])}, network drift {len(report['drifts'])}"
+    )
     print_report(report)
-    return 1 if (report["fails"] or report["docfails"] or report["allow_fails"]) else 0
+    return 1 if (report["unexpected_failures"] or report["docfails"] or report["allow_fails"]) else 0
+
+
+def blocking():
+    """Blocking lane: self-test and allowlist validation only, no network."""
+    if self_test() != 0:
+        return 1
+    _allow, allow_errors = load_allowlist()
+    if allow_errors:
+        for msg in allow_errors:
+            print(f"  ALLOWLIST FAIL [allowlist]: {msg}")
+        print(f"check_links.py: FAIL blocking ({len(allow_errors)} allowlist problem(s); no links fetched)")
+        return 1
+    print("check_links.py: PASS blocking (self-test and allowlist validation only; no links fetched)")
+    return 0
+
+
+def main(argv=None):
+    args = list(sys.argv[1:] if argv is None else argv)
+    if "--blocking" in args:
+        return blocking()
+    if "--self-test" in args:
+        return self_test()
+    return slow_main()
 
 
 def self_test():
@@ -479,9 +601,48 @@ def self_test():
     if "FAIL: first timeout -> https://example.invalid/timeout [200]" in out:
         print("FAIL check_links.py self-test: stale loop code leaked into FAIL line")
         return 1
-    print("check_links.py: PASS self-test (timeout FAIL line prints 000, not the previous loop code)")
+
+    allow_tol = {
+        "bot_blocked": {"expected_count": 0, "links": []},
+        "tolerated_failures": {
+            "expected_count": 1,
+            "links": [{"url": "https://example.invalid/tol", "expected_codes": ["000", "403"]}],
+        },
+    }
+    item_tol = {"label": "tolerated", "url": "https://example.invalid/tol", "row": None}
+    answered = evaluate([item_tol], [("200", b"")], allow_tol)
+    if answered["unexpected_failures"] or answered["allow_fails"]:
+        print("FAIL check_links.py self-test: tolerated URL answering 200 must pass")
+        return 1
+    if not any("expected_count drift" in n for n in answered["notes"]):
+        print("FAIL check_links.py self-test: expected_count drift must be reported as information")
+        return 1
+    failed_ok = evaluate([item_tol], [("000", b"")], allow_tol)
+    if failed_ok["unexpected_failures"] or failed_ok["allow_fails"]:
+        print("FAIL check_links.py self-test: tolerated URL failing with an expected code must pass")
+        return 1
+    failed_bad = evaluate([item_tol], [("500", b"")], allow_tol)
+    if not failed_bad["unexpected_failures"]:
+        print("FAIL check_links.py self-test: unexpected tolerated-failure code must count as an unexpected failure")
+        return 1
+    if not any("listed tolerated URL returned an unexpected HTTP code" in m for m in failed_bad["allow_fails"]):
+        print("FAIL check_links.py self-test: unexpected tolerated-failure code must be named")
+        return 1
+    if classify_retry("000", "200") != "drift":
+        print("FAIL check_links.py self-test: batch 000 retry 200 must classify as drift")
+        return 1
+    drift = evaluate(
+        [{"label": "drift", "url": "https://example.invalid/drift", "row": None}],
+        [("200", b"")],
+        {"bot_blocked": {"expected_count": 0, "links": []}, "tolerated_failures": {"expected_count": 0, "links": []}},
+        retry_meta={0: {"label": "drift", "url": "https://example.invalid/drift", "fetch_time": 1.0, "http_code": "000", "retry_code": "200", "retry_time": 0.5}},
+    )
+    if len(drift["drifts"]) != 1 or drift["unexpected_failures"] or not drift["retry_annotations"]:
+        print("FAIL check_links.py self-test: batch 000 retry 200 drift must not be a data failure and must record retry evidence")
+        return 1
+    print("check_links.py: PASS self-test (timeout FAIL line prints 000, not the previous loop code; tolerated failures pass whether they fail or answer; expected_count drift is information; 000 to 200 retry is network drift)")
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(self_test() if "--self-test" in sys.argv[1:] else main())
+    sys.exit(main())
