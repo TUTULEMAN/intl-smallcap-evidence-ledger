@@ -4400,6 +4400,8 @@
         "7.14%",
         "10",
         "2026",
+        "6.79%",
+        "212,803,389",
         "10,870,862",
         "5.11%",
         "10,647,332",
@@ -4411,7 +4413,7 @@
         "20",
         "2026,"
       ],
-      "text": "At 31 December 2025 Forterra disclosed seven holdings above 3%: Lansdowne Partners 22,802,737 shares (10.72%), Vulcan Value Partners 20,379,023 (9.58%), Cobas Asset Management 10,731,743 (5.04%, rising to 14,454,764 or 7.14% by 10 March 2026), Aberforth Partners 10,870,862 (5.11%), JO Hambro Capital Management 10,647,332 (5.00%), MFS Investment Management 10,550,158 (4.96%) and Kayne Anderson Rudnick 6,432,738 (3.02%). The Board announced a £20m share buyback programme to run over the remainder of 2026, with shares to be cancelled."
+      "text": "At 31 December 2025 Forterra disclosed seven holdings above 3%: Lansdowne Partners 22,802,737 shares (10.72%), Vulcan Value Partners 20,379,023 (9.58%), Cobas Asset Management 10,731,743 (5.04%, rising to 14,454,764 or 7.14% as stated in the filing by 10 March 2026; 6.79% recomputed from 212,803,389 shares), Aberforth Partners 10,870,862 (5.11%), JO Hambro Capital Management 10,647,332 (5.00%), MFS Investment Management 10,550,158 (4.96%) and Kayne Anderson Rudnick 6,432,738 (3.02%). The Board announced a £20m share buyback programme to run over the remainder of 2026, with shares to be cancelled."
     },
     {
       "view": "ledger",
@@ -4442,9 +4444,11 @@
         "10",
         "2026",
         "14,454,764",
-        "7.14%"
+        "7.14%",
+        "6.79%",
+        "212,803,389"
       ],
-      "text": "Seven disclosed holders held 92,414,593 shares = 43.43% of 212,803,389 issued shares at 2025-12-31 (derived: 22,802,737 + 20,379,023 + 10,731,743 + 10,870,862 + 10,647,332 + 10,550,158 + 6,432,738 = 92,414,593; inputs stated in Annual Report 2025; stated percentage sum 10.72% + 9.58% + 5.04% + 5.11% + 5.00% + 4.96% + 3.02% = 43.43%). By 10 March 2026 Cobas disclosed 14,454,764 shares (7.14%, stated)."
+      "text": "Seven disclosed holders held 92,414,593 shares = 43.43% of 212,803,389 issued shares at 2025-12-31 (derived: 22,802,737 + 20,379,023 + 10,731,743 + 10,870,862 + 10,647,332 + 10,550,158 + 6,432,738 = 92,414,593; inputs stated in Annual Report 2025; stated percentage sum 10.72% + 9.58% + 5.04% + 5.11% + 5.00% + 4.96% + 3.02% = 43.43%). By 10 March 2026 Cobas disclosed 14,454,764 shares (7.14% as stated in the filing; 6.79% recomputed from 212,803,389 shares)."
     },
     {
       "view": "ledger",
@@ -4467,7 +4471,7 @@
         "212,803,389",
         "10",
         "2026",
-        "212.71",
+        "212.70",
         "213.00",
         "10",
         "212.7",
@@ -4484,7 +4488,7 @@
         "6.79%",
         "3%"
       ],
-      "text": "Annual Report 2025 PDF p.126 (printed p.125) substantial shareholdings table at 2025-12-31 and 2026-03-10; p.125 shares in issue 212,803,389; p.12 buyback. Every holder percentage was recomputed from the stated base 212,803,389: all seven 31 December 2025 percentages match and the shares sum to 92,414,593 = 43.43% of 212,803,389. At 10 March 2026 six rows match and imply bases from 212.71m to 213.00m shares, so the other 10 March rows imply about 212.7m shares. Mismatch flagged: Cobas Asset Management 10 March 2026 shows 14,454,764 shares and stated 7.14%, which is 6.79% of 212,803,389 (14,454,764 / 212,803,389 = 6.79%); the stated 7.14% fails and the row uses the recomputed 6.79%. Only notified holdings above 3% are disclosed; free float not checked."
+      "text": "Annual Report 2025 PDF p.126 (printed p.125) substantial shareholdings table at 2025-12-31 and 2026-03-10; p.125 shares in issue 212,803,389; p.12 buyback. Every holder percentage was recomputed from the stated base 212,803,389: all seven 31 December 2025 percentages match and the shares sum to 92,414,593 = 43.43% of 212,803,389. At 10 March 2026 six rows match and imply bases from 212.70m (MFS Investment Management) to 213.00m shares, so the other 10 March rows imply about 212.7m shares. Mismatch flagged: Cobas Asset Management 10 March 2026 shows 14,454,764 shares and stated 7.14%, which is 6.79% of 212,803,389 (14,454,764 / 212,803,389 = 6.79%); the stated 7.14% fails and the row uses the recomputed 6.79%. Only notified holdings above 3% are disclosed; free float not checked."
     },
     {
       "view": "ledger",
@@ -10073,9 +10077,11 @@
         "10",
         "2026",
         "14,454,764",
-        "7.14%"
+        "7.14%",
+        "6.79%",
+        "212,803,389"
       ],
-      "text": "Seven disclosed holders held 92,414,593 shares = 43.43% of 212,803,389 issued shares at 2025-12-31 (derived: 22,802,737 + 20,379,023 + 10,731,743 + 10,870,862 + 10,647,332 + 10,550,158 + 6,432,738 = 92,414,593; inputs stated in Annual Report 2025; stated percentage sum 10.72% + 9.58% + 5.04% + 5.11% + 5.00% + 4.96% + 3.02% = 43.43%). By 10 March 2026 Cobas disclosed 14,454,764 shares (7.14%, stated)."
+      "text": "Seven disclosed holders held 92,414,593 shares = 43.43% of 212,803,389 issued shares at 2025-12-31 (derived: 22,802,737 + 20,379,023 + 10,731,743 + 10,870,862 + 10,647,332 + 10,550,158 + 6,432,738 = 92,414,593; inputs stated in Annual Report 2025; stated percentage sum 10.72% + 9.58% + 5.04% + 5.11% + 5.00% + 4.96% + 3.02% = 43.43%). By 10 March 2026 Cobas disclosed 14,454,764 shares (7.14% as stated in the filing; 6.79% recomputed from 212,803,389 shares)."
     },
     {
       "view": "contracts",
@@ -17421,7 +17427,7 @@
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
       "provId": "fig-8a4d2d21ab889267",
-      "modalText": "11 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 fecd3cb949aae78c297c5e51f1f8106a494b8b6b1679d8dea4ac1811e06d6cc7 · id fig-8a4d2d21ab889267"
+      "modalText": "11 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 eeb6e46a8f423b7f010d77ccfd10ae01971d35521673f9779c41e7a854aeb80b · id fig-8a4d2d21ab889267"
     },
     {
       "name": "country",
@@ -17442,7 +17448,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20636200a21a1",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 fecd3cb949aae78c297c5e51f1f8106a494b8b6b1679d8dea4ac1811e06d6cc7 · id fig-d9d20636200a21a1"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 eeb6e46a8f423b7f010d77ccfd10ae01971d35521673f9779c41e7a854aeb80b · id fig-d9d20636200a21a1"
     },
     {
       "name": "text",
@@ -17463,7 +17469,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 fecd3cb949aae78c297c5e51f1f8106a494b8b6b1679d8dea4ac1811e06d6cc7 · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 eeb6e46a8f423b7f010d77ccfd10ae01971d35521673f9779c41e7a854aeb80b · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -17485,7 +17491,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 fecd3cb949aae78c297c5e51f1f8106a494b8b6b1679d8dea4ac1811e06d6cc7 · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 eeb6e46a8f423b7f010d77ccfd10ae01971d35521673f9779c41e7a854aeb80b · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -17507,7 +17513,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 fecd3cb949aae78c297c5e51f1f8106a494b8b6b1679d8dea4ac1811e06d6cc7 · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 eeb6e46a8f423b7f010d77ccfd10ae01971d35521673f9779c41e7a854aeb80b · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -17528,7 +17534,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 fecd3cb949aae78c297c5e51f1f8106a494b8b6b1679d8dea4ac1811e06d6cc7 · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 eeb6e46a8f423b7f010d77ccfd10ae01971d35521673f9779c41e7a854aeb80b · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -17547,7 +17553,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 fecd3cb949aae78c297c5e51f1f8106a494b8b6b1679d8dea4ac1811e06d6cc7 · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 eeb6e46a8f423b7f010d77ccfd10ae01971d35521673f9779c41e7a854aeb80b · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [

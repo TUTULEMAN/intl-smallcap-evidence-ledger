@@ -1,5 +1,5 @@
 {
-  "note": "Reviewed derived value moves allowed by scripts/check_derived_diff.py. Any derived value move not listed here fails build_provenance.py and refresh.py. These five rank score moves of -0.01 happened in commit f647b61 when the refresh moved site as_of from 2026-12-25 to 2026-12-26 and recency fell by one day.",
+  "note": "Reviewed derived value moves allowed by scripts/check_derived_diff.py. Any derived value move not listed here fails build_provenance.py and refresh.py. The five rank score moves of -0.01 happened in commit f647b61 when the refresh moved site as_of from 2026-12-25 to 2026-12-26 and recency fell by one day. The F7 moves are the rows.filters text, decision and country state counts changed by the E43 wording edit in summary_en and magnitude_text; all are filter-state length moves and no rank or other derived value moves.",
   "allowed_derived_moves": [
     {
       "field": "rows[30].rank_score",
@@ -35,6 +35,1665 @@
       "to": "0.72",
       "commit": "f647b61",
       "reason": "f647b61 refresh: site as_of moved one day later, recency weight 0.45 makes the rank score fall by 0.01"
+    },
+    {
+      "field": "rows.filters.country.united-kingdom.text.e36-e37-e38-e40-e41-e44.length",
+      "from": "6",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.country.united-kingdom.text.e36-e37-e40-e41-e42-e43.length",
+      "from": null,
+      "to": "6",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.country.united-kingdom.text.e36-e37-e40-e41-e42.length",
+      "from": "5",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.country.united-kingdom.text.e36-e37-e41-e42-e43.length",
+      "from": null,
+      "to": "5",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.country.united-kingdom.text.e36-e37-e41-e42.length",
+      "from": "4",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.country.united-kingdom.text.e36-e39-e40-e41-e43-e44.length",
+      "from": null,
+      "to": "6",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.country.united-kingdom.text.e36-e39-e40-e41-e44.length",
+      "from": "5",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.country.united-kingdom.text.e36-e40-e41-e43-e44.length",
+      "from": null,
+      "to": "5",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.country.united-kingdom.text.e37-e38-e41-e43.length",
+      "from": null,
+      "to": "4",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.country.united-kingdom.text.e37-e38-e41.length",
+      "from": "3",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.country.united-kingdom.text.e37-e40-e41-e42.length",
+      "from": "4",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.country.united-kingdom.text.e38-e41-e43.length",
+      "from": null,
+      "to": "3",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.country.united-kingdom.text.e39-e43-e44.length",
+      "from": null,
+      "to": "3",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e07-e08-e10-e11-e12-e15-e25-e27-e29-e32-e34-e40-e41-e43.length",
+      "from": null,
+      "to": "14",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e07-e08-e10-e11-e12-e15-e25-e27-e29-e32-e34-e40-e41.length",
+      "from": "13",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e07-e08-e10-e15-e25-e27-e32-e34-e40-e41-e43.length",
+      "from": null,
+      "to": "11",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e07-e08-e10-e15-e25-e27-e32-e34-e40-e41.length",
+      "from": "10",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e07-e08-e10-e15-e25-e27-e32-e37-e40-e41-e43.length",
+      "from": null,
+      "to": "11",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e07-e08-e10-e15-e25-e27-e32-e37-e40-e41.length",
+      "from": "10",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e07-e08-e10-e15-e25-e27-e32-e40-e41-e43.length",
+      "from": null,
+      "to": "10",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e07-e08-e10-e15-e25-e27-e32-e40-e41.length",
+      "from": "9",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e07-e08-e11-e12-e25-e29-e43.length",
+      "from": null,
+      "to": "7",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e07-e08-e15-e25-e27-e30-e32-e43.length",
+      "from": null,
+      "to": "8",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e07-e08-e15-e25-e27-e30-e32.length",
+      "from": "7",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e07-e11-e23-e24-e25-e27-e29-e37-e40-e41-e43.length",
+      "from": null,
+      "to": "11",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e07-e11-e23-e24-e25-e27-e29-e37-e40-e41.length",
+      "from": "10",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e07-e23-e24-e25-e37-e40-e41-e43.length",
+      "from": null,
+      "to": "8",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e07-e23-e24-e25-e37-e40-e41.length",
+      "from": "7",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e08-e10-e12-e29-e32-e34-e40-e41-e43.length",
+      "from": "9",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e08-e10-e12-e29-e32-e34-e40-e41.length",
+      "from": null,
+      "to": "8",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e08-e10-e43.length",
+      "from": null,
+      "to": "3",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e08-e15-e25-e27-e30-e32-e43.length",
+      "from": null,
+      "to": "7",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e08-e15-e25-e27-e30-e32.length",
+      "from": "6",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e08-e15-e25-e30-e32-e40-e43.length",
+      "from": null,
+      "to": "7",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e08-e15-e25-e30-e32-e40.length",
+      "from": "6",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e10-e11-e12-e15-e18-e30-e32-e43.length",
+      "from": null,
+      "to": "8",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e10-e11-e12-e15-e18-e30-e32.length",
+      "from": "7",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e10-e11-e12-e15-e18-e32-e43.length",
+      "from": null,
+      "to": "7",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e10-e11-e12-e15-e18-e32.length",
+      "from": "6",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e10-e11-e12-e18-e29-e43.length",
+      "from": null,
+      "to": "6",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e10-e11-e12-e32-e43.length",
+      "from": null,
+      "to": "5",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e10-e11-e15-e18-e43.length",
+      "from": null,
+      "to": "5",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e10-e11-e15-e18.length",
+      "from": "4",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e10-e12-e15-e23-e24-e25-e27-e34-e37-e41-e43.length",
+      "from": null,
+      "to": "11",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e10-e12-e15-e23-e24-e25-e27-e34-e37-e41.length",
+      "from": "10",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e10-e12-e32-e34-e40-e41-e43.length",
+      "from": "7",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e10-e15-e23-e24-e25-e27-e41-e43.length",
+      "from": null,
+      "to": "8",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e10-e15-e23-e24-e25-e27-e41.length",
+      "from": "7",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e11-e15-e24-e25-e27-e30-e32-e37-e40-e41-e43.length",
+      "from": null,
+      "to": "11",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e11-e15-e24-e25-e27-e30-e32-e37-e40-e41.length",
+      "from": "10",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e11-e15-e24-e25-e27-e32-e37-e41-e43.length",
+      "from": null,
+      "to": "9",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e11-e15-e24-e25-e27-e32-e37-e41.length",
+      "from": "8",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e11-e15-e32-e43.length",
+      "from": null,
+      "to": "4",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e11-e15-e32.length",
+      "from": "3",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e11-e23-e25-e29-e41-e43.length",
+      "from": null,
+      "to": "6",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e11-e23-e25-e29-e41.length",
+      "from": "5",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e11-e25-e29-e43.length",
+      "from": null,
+      "to": "4",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e15-e23-e24-e27-e32-e37-e40-e41-e43.length",
+      "from": null,
+      "to": "9",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e15-e23-e24-e27-e32-e37-e40-e41.length",
+      "from": "8",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e15-e23-e24-e37-e40.length",
+      "from": "5",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e15-e25-e27-e30-e32-e43.length",
+      "from": null,
+      "to": "6",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e15-e25-e27-e30-e32.length",
+      "from": "5",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e15-e25-e27-e32-e43.length",
+      "from": null,
+      "to": "5",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e15-e25-e27-e32.length",
+      "from": "4",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e15-e30-e32-e43.length",
+      "from": null,
+      "to": "4",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e15-e30-e32.length",
+      "from": "3",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Exit.text.e23-e25-e43.length",
+      "from": null,
+      "to": "3",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.country.united-kingdom.text.e36-e37-e38-e40-e41-e44.length",
+      "from": "6",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.country.united-kingdom.text.e36-e37-e40-e41-e42-e43.length",
+      "from": null,
+      "to": "6",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.country.united-kingdom.text.e36-e37-e40-e41-e42.length",
+      "from": "5",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.country.united-kingdom.text.e36-e37-e41-e42-e43.length",
+      "from": null,
+      "to": "5",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.country.united-kingdom.text.e36-e37-e41-e42.length",
+      "from": "4",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.country.united-kingdom.text.e36-e39-e40-e41-e43-e44.length",
+      "from": null,
+      "to": "6",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.country.united-kingdom.text.e36-e39-e40-e41-e44.length",
+      "from": "5",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.country.united-kingdom.text.e36-e40-e41-e43-e44.length",
+      "from": null,
+      "to": "5",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.country.united-kingdom.text.e37-e38-e41-e43.length",
+      "from": null,
+      "to": "4",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.country.united-kingdom.text.e37-e38-e41.length",
+      "from": "3",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.country.united-kingdom.text.e37-e40-e41-e42.length",
+      "from": "4",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.country.united-kingdom.text.e38-e41-e43.length",
+      "from": null,
+      "to": "3",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.country.united-kingdom.text.e39-e43-e44.length",
+      "from": null,
+      "to": "3",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e05-e06-e13-e17-e19-e22-e28-e31-e32-e35-e36-e37-e38-e39-e40-e41-e42-e43-e44.length",
+      "from": null,
+      "to": "19",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e05-e06-e13-e17-e19-e22-e28-e31-e32-e35-e36-e37-e38-e39-e40-e41-e42-e44.length",
+      "from": "18",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e05-e06-e13-e17-e22-e26-e33-e34-e35-e37-e38-e41-e43.length",
+      "from": null,
+      "to": "13",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e05-e06-e13-e17-e22-e26-e33-e34-e35-e37-e38-e41.length",
+      "from": "12",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e05-e06-e13-e26-e38-e41-e43.length",
+      "from": null,
+      "to": "7",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e05-e06-e13-e26-e38-e41.length",
+      "from": "6",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e05-e11-e13-e19-e26-e28-e36-e37-e38-e39-e40-e41-e42-e43-e44.length",
+      "from": null,
+      "to": "15",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e05-e11-e13-e19-e26-e28-e36-e37-e38-e39-e40-e41-e42-e44.length",
+      "from": "14",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e05-e11-e17-e19-e26-e32-e36-e37-e40-e41-e42-e43.length",
+      "from": null,
+      "to": "12",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e05-e11-e17-e19-e26-e32-e36-e37-e40-e41-e42.length",
+      "from": "11",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e09-e11-e13-e17-e19-e26-e32-e33-e34-e35-e36-e39-e40-e41-e43-e44.length",
+      "from": null,
+      "to": "17",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e09-e11-e13-e17-e19-e26-e32-e33-e34-e35-e36-e39-e40-e41-e44.length",
+      "from": "16",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e09-e11-e13-e26-e39-e43-e44.length",
+      "from": null,
+      "to": "8",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e09-e11-e13-e26-e39-e44.length",
+      "from": "7",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e09-e11-e14-e26-e36-e43.length",
+      "from": null,
+      "to": "7",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e09-e11-e14-e26-e36.length",
+      "from": "6",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e09-e11-e14-e36-e43.length",
+      "from": null,
+      "to": "6",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e09-e11-e14-e36.length",
+      "from": "5",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e09-e11-e22-e26-e33-e36-e41-e42-e43-e44.length",
+      "from": null,
+      "to": "11",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e09-e11-e22-e26-e33-e36-e41-e42-e44.length",
+      "from": "10",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e09-e11-e26-e43-e44.length",
+      "from": null,
+      "to": "6",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e09-e14-e36-e43.length",
+      "from": null,
+      "to": "5",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e09-e14-e36.length",
+      "from": "4",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e11-e13-e32-e43.length",
+      "from": null,
+      "to": "5",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e11-e13-e32.length",
+      "from": "4",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e13-e17-e19-e22-e35-e36-e37-e40-e43.length",
+      "from": null,
+      "to": "10",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e13-e17-e19-e22-e35-e36-e37-e40.length",
+      "from": "9",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e13-e43.length",
+      "from": null,
+      "to": "3",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e13.length",
+      "from": "2",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e14-e26-e36-e43.length",
+      "from": null,
+      "to": "5",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e14-e26-e36.length",
+      "from": "4",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e14-e36-e43.length",
+      "from": null,
+      "to": "4",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e14-e36.length",
+      "from": "3",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e14-e43.length",
+      "from": null,
+      "to": "3",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e14.length",
+      "from": "2",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e17-e22-e32-e33-e35-e40-e42-e43.length",
+      "from": null,
+      "to": "9",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e06-e17-e22-e32-e33-e35-e40-e42.length",
+      "from": "8",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e09-e17-e43.length",
+      "from": "3",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e09-e17.length",
+      "from": null,
+      "to": "2",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e09-e28-e31-e34-e38-e40-e42-e43.length",
+      "from": null,
+      "to": "8",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e09-e28-e31-e34-e38-e40-e42.length",
+      "from": "7",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e11-e17-e19-e26-e32-e36-e37-e41-e42-e43.length",
+      "from": null,
+      "to": "10",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e11-e17-e19-e26-e32-e36-e37-e41-e42.length",
+      "from": "9",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e11-e17-e19-e32-e43.length",
+      "from": null,
+      "to": "5",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e11-e17-e19-e32.length",
+      "from": "4",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e14-e26-e28-e32-e33-e34-e35-e36-e38-e39-e40-e41-e42-e43-e44.length",
+      "from": "15",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e14-e26-e28-e32-e33-e34-e35-e36-e38-e39-e40-e41-e42-e44.length",
+      "from": null,
+      "to": "14",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e14-e33-e43.length",
+      "from": null,
+      "to": "3",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e17-e19-e26-e32-e33-e34-e35-e36-e40-e41-e43-e44.length",
+      "from": null,
+      "to": "12",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e17-e19-e26-e32-e33-e34-e35-e36-e40-e41-e44.length",
+      "from": "11",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e17-e19-e26-e32-e33-e35-e36-e37-e38-e40-e41-e43-e44.length",
+      "from": null,
+      "to": "13",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e17-e19-e26-e32-e33-e35-e36-e37-e38-e40-e41-e44.length",
+      "from": "12",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e17-e19-e26-e32-e33-e35-e36-e40-e41-e43-e44.length",
+      "from": null,
+      "to": "11",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e17-e19-e26-e32-e33-e35-e36-e40-e41-e44.length",
+      "from": "10",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e17-e19-e28-e32-e43.length",
+      "from": null,
+      "to": "5",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e17-e19-e28-e32.length",
+      "from": "4",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e17-e19-e32-e43.length",
+      "from": null,
+      "to": "4",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e17-e19-e32.length",
+      "from": "3",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e26-e37-e40-e41-e42-e43.length",
+      "from": null,
+      "to": "6",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e26-e37-e40-e41-e42.length",
+      "from": "5",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e28-e32-e33-e34-e35-e36-e38-e39-e40-e41-e42-e43-e44.length",
+      "from": "13",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e31-e36-e37-e38-e43-e44.length",
+      "from": "6",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e31-e36-e37-e38-e44.length",
+      "from": null,
+      "to": "5",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.decision.Hold.text.e36-e37-e38-e43-e44.length",
+      "from": "5",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e02-e03-e04-e06-e07-e08-e09-e10-e11-e12-e13-e15-e16-e17-e19-e21-e25-e26-e27-e29-e32-e33-e34-e35-e36-e39-e40-e41-e43-e44.length",
+      "from": null,
+      "to": "31",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e02-e03-e04-e06-e07-e08-e09-e10-e11-e12-e13-e15-e16-e17-e19-e21-e25-e26-e27-e29-e32-e33-e34-e35-e36-e39-e40-e41-e44.length",
+      "from": "30",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e02-e06-e07-e08-e09-e11-e12-e13-e21-e25-e26-e29-e39-e43-e44.length",
+      "from": null,
+      "to": "16",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e02-e06-e07-e08-e09-e11-e12-e13-e21-e25-e26-e29-e39-e44.length",
+      "from": "15",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e02-e08-e10-e43.length",
+      "from": null,
+      "to": "5",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e02-e08-e10.length",
+      "from": "4",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e03-e04-e05-e06-e13-e15-e16-e17-e19-e20-e21-e22-e23-e24-e27-e28-e31-e32-e35-e36-e37-e38-e39-e40-e41-e42-e43-e44.length",
+      "from": null,
+      "to": "29",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e03-e04-e05-e06-e13-e15-e16-e17-e19-e20-e21-e22-e23-e24-e27-e28-e31-e32-e35-e36-e37-e38-e39-e40-e41-e42-e44.length",
+      "from": "28",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e03-e04-e06-e13-e15-e16-e17-e19-e20-e21-e22-e23-e24-e35-e36-e37-e40-e43.length",
+      "from": null,
+      "to": "19",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e03-e04-e06-e13-e15-e16-e17-e19-e20-e21-e22-e23-e24-e35-e36-e37-e40.length",
+      "from": "18",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e03-e04-e07-e08-e10-e15-e16-e17-e19-e25-e26-e27-e32-e33-e34-e35-e36-e40-e41-e43-e44.length",
+      "from": null,
+      "to": "22",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e03-e04-e07-e08-e10-e15-e16-e17-e19-e25-e26-e27-e32-e33-e34-e35-e36-e40-e41-e44.length",
+      "from": "21",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e03-e04-e07-e08-e10-e15-e16-e17-e19-e25-e26-e27-e32-e33-e35-e36-e37-e38-e40-e41-e43-e44.length",
+      "from": null,
+      "to": "23",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e03-e04-e07-e08-e10-e15-e16-e17-e19-e25-e26-e27-e32-e33-e35-e36-e37-e38-e40-e41-e44.length",
+      "from": "22",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e03-e04-e07-e08-e10-e15-e16-e17-e19-e25-e26-e27-e32-e33-e35-e36-e40-e41-e43-e44.length",
+      "from": null,
+      "to": "21",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e03-e04-e07-e08-e10-e15-e16-e17-e19-e25-e26-e27-e32-e33-e35-e36-e40-e41-e44.length",
+      "from": "20",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e03-e04-e43.length",
+      "from": null,
+      "to": "4",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e03-e05-e06-e10-e12-e13-e15-e16-e17-e22-e23-e24-e25-e26-e27-e33-e34-e35-e37-e38-e41-e43.length",
+      "from": null,
+      "to": "23",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e03-e05-e06-e10-e12-e13-e15-e16-e17-e22-e23-e24-e25-e26-e27-e33-e34-e35-e37-e38-e41.length",
+      "from": "22",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e03-e05-e06-e10-e13-e15-e16-e23-e24-e25-e26-e27-e38-e41-e43.length",
+      "from": null,
+      "to": "16",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e03-e05-e06-e10-e13-e15-e16-e23-e24-e25-e26-e27-e38-e41.length",
+      "from": "15",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e03-e06-e10-e11-e12-e13-e15-e16-e18-e30-e32-e43.length",
+      "from": null,
+      "to": "13",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e03-e06-e10-e11-e12-e13-e15-e16-e18-e30-e32.length",
+      "from": "12",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e03-e06-e10-e11-e12-e13-e15-e16-e18-e32-e43.length",
+      "from": null,
+      "to": "12",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e03-e06-e10-e11-e12-e13-e15-e16-e18-e32.length",
+      "from": "11",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e03-e06-e13-e15-e16-e43.length",
+      "from": null,
+      "to": "7",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e03-e06-e13-e15-e16.length",
+      "from": "6",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e05-e07-e11-e13-e19-e23-e24-e25-e26-e27-e28-e29-e36-e37-e38-e39-e40-e41-e42-e43-e44.length",
+      "from": null,
+      "to": "22",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e05-e07-e11-e13-e19-e23-e24-e25-e26-e27-e28-e29-e36-e37-e38-e39-e40-e41-e42-e44.length",
+      "from": "21",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e06-e09-e10-e11-e14-e15-e18-e26-e36-e43.length",
+      "from": null,
+      "to": "11",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e06-e09-e10-e11-e14-e15-e18-e26-e36.length",
+      "from": "10",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e06-e09-e11-e14-e18-e36-e43.length",
+      "from": null,
+      "to": "8",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e06-e09-e11-e14-e18-e36.length",
+      "from": "7",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e06-e09-e14-e18-e36-e43.length",
+      "from": null,
+      "to": "7",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e06-e09-e14-e18-e36.length",
+      "from": "6",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e07-e23-e24-e25-e26-e37-e40-e41-e42-e43.length",
+      "from": null,
+      "to": "11",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e01-e07-e23-e24-e25-e26-e37-e40-e41-e42.length",
+      "from": "10",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e02-e03-e08-e10-e12-e14-e20-e21-e26-e28-e29-e32-e33-e34-e35-e36-e38-e39-e40-e41-e42-e43-e44.length",
+      "from": "23",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e02-e03-e08-e10-e12-e14-e20-e21-e26-e28-e29-e32-e33-e34-e35-e36-e38-e39-e40-e41-e42-e44.length",
+      "from": null,
+      "to": "22",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e02-e06-e09-e11-e21-e22-e23-e25-e26-e29-e33-e36-e41-e42-e43-e44.length",
+      "from": null,
+      "to": "16",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e02-e06-e09-e11-e21-e22-e23-e25-e26-e29-e33-e36-e41-e42-e44.length",
+      "from": "15",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e02-e06-e09-e11-e21-e25-e26-e29-e43-e44.length",
+      "from": null,
+      "to": "10",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e02-e40.length",
+      "from": "2",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e03-e10-e12-e28-e32-e33-e34-e35-e36-e38-e39-e40-e41-e42-e43-e44.length",
+      "from": "16",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e04-e05-e11-e15-e17-e19-e21-e24-e25-e26-e27-e30-e32-e36-e37-e40-e41-e42-e43.length",
+      "from": null,
+      "to": "19",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e04-e05-e11-e15-e17-e19-e21-e24-e25-e26-e27-e30-e32-e36-e37-e40-e41-e42.length",
+      "from": "18",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e04-e07-e08-e15-e16-e17-e19-e25-e27-e28-e30-e32-e43.length",
+      "from": null,
+      "to": "13",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e04-e07-e08-e15-e16-e17-e19-e25-e27-e28-e30-e32.length",
+      "from": "12",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e04-e08-e15-e17-e19-e25-e27-e28-e30-e32-e43.length",
+      "from": null,
+      "to": "11",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e04-e08-e15-e17-e19-e25-e27-e28-e30-e32.length",
+      "from": "10",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e04-e11-e15-e17-e19-e21-e24-e25-e26-e27-e32-e36-e37-e41-e42-e43.length",
+      "from": null,
+      "to": "16",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e04-e11-e15-e17-e19-e21-e24-e25-e26-e27-e32-e36-e37-e41-e42.length",
+      "from": "15",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e04-e11-e15-e17-e19-e32-e43.length",
+      "from": null,
+      "to": "7",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e04-e11-e15-e17-e19-e32.length",
+      "from": "6",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e04-e15-e17-e19-e25-e27-e28-e30-e32-e43.length",
+      "from": null,
+      "to": "10",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e04-e15-e17-e19-e25-e27-e28-e30-e32.length",
+      "from": "9",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e04-e15-e17-e19-e25-e27-e32-e43.length",
+      "from": null,
+      "to": "8",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e04-e15-e17-e19-e25-e27-e32.length",
+      "from": "7",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e04-e15-e17-e19-e30-e32-e43.length",
+      "from": null,
+      "to": "7",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e04-e15-e17-e19-e30-e32.length",
+      "from": "6",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e06-e08-e15-e16-e17-e22-e25-e30-e32-e33-e35-e40-e42-e43.length",
+      "from": null,
+      "to": "14",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e06-e08-e15-e16-e17-e22-e25-e30-e32-e33-e35-e40-e42.length",
+      "from": "13",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e06-e14-e18-e26-e36-e43.length",
+      "from": null,
+      "to": "6",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e06-e14-e18-e26-e36.length",
+      "from": "5",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e06-e14-e18-e36-e43.length",
+      "from": null,
+      "to": "5",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e06-e14-e18-e36.length",
+      "from": "4",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e06-e14-e18-e43.length",
+      "from": null,
+      "to": "4",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e06-e14-e18.length",
+      "from": "3",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e06-e22-e40-e43.length",
+      "from": null,
+      "to": "4",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e06-e22-e40.length",
+      "from": "3",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e06-e33-e43.length",
+      "from": null,
+      "to": "3",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e09-e15-e16-e17-e18-e43.length",
+      "from": "6",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e09-e15-e16-e17-e18.length",
+      "from": null,
+      "to": "5",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e09-e21-e28-e31-e34-e38-e40-e42-e43.length",
+      "from": null,
+      "to": "9",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e09-e21-e28-e31-e34-e38-e40-e42.length",
+      "from": "8",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e10-e11-e12-e18-e29-e33-e43.length",
+      "from": null,
+      "to": "7",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e10-e11-e12-e18-e29-e33.length",
+      "from": "6",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e10-e11-e12-e32-e43.length",
+      "from": null,
+      "to": "5",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e10-e11-e12-e32.length",
+      "from": "4",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e10-e43.length",
+      "from": null,
+      "to": "2",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e12-e38-e43.length",
+      "from": null,
+      "to": "3",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e12-e38.length",
+      "from": "2",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e14-e18-e43.length",
+      "from": null,
+      "to": "3",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e14-e29-e33-e43.length",
+      "from": null,
+      "to": "4",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e14-e29-e33.length",
+      "from": "3",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e15-e30-e32-e43.length",
+      "from": null,
+      "to": "4",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e15-e30-e32.length",
+      "from": "3",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e15-e32-e43.length",
+      "from": null,
+      "to": "3",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e23-e25-e43.length",
+      "from": null,
+      "to": "3",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e29-e33-e43.length",
+      "from": null,
+      "to": "3",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e31-e36-e37-e38-e43-e44.length",
+      "from": "6",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e31-e36-e37-e38-e44.length",
+      "from": null,
+      "to": "5",
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
+    },
+    {
+      "field": "rows.filters.text.e36-e37-e38-e43-e44.length",
+      "from": "5",
+      "to": null,
+      "commit": "F7",
+      "reason": "F7 E43 summary_en and magnitude_text add the recomputed 6.79% and share base wording, which changes the closed text-filter match masks for rows; the derived filter-state count moves accordingly"
     }
   ]
 }

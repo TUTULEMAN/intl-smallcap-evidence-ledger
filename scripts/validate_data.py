@@ -386,6 +386,16 @@ def honesty_23_check(rows):
     elif not str(cobas.get("mismatch_note") or "").strip():
         issues.append("Cobas mismatch_note is empty")
     note = str(row.get("confidence_note") or "")
+    for field in ("summary_en", "magnitude_text"):
+        prose = str(row.get(field) or "")
+        if not re.search(r"7\.14% as stated in the filing", prose, re.I):
+            issues.append(f"{field} does not qualify 7.14% as stated in the filing")
+        if not re.search(r"6\.79% recomputed from 212,803,389 shares", prose, re.I):
+            issues.append(f"{field} does not give 6.79% recomputed from 212,803,389 shares")
+    if not re.search(r"from 212\.70m", note, re.I):
+        issues.append("implied base low end 212.70m missing from confidence_note")
+    if re.search(r"212\.71m", note):
+        issues.append("implied base low end still says 212.71m; MFS implies 212.70m")
     for label, rx in [
         ("base 212,803,389", r"212,803,389"),
         ("every holder recomputed", r"every holder percentage was recomputed"),
@@ -398,7 +408,9 @@ def honesty_23_check(rows):
     if issues:
         err(
             "[honesty 23] Forterra E43 holder percentages expected=\"every holder percentage recomputed from 212,803,389; "
-            "Cobas 10 March 2026 14,454,764 stated 7.14% recomputed 6.79% mismatch named in note\" "
+            "Cobas 10 March 2026 14,454,764 stated 7.14% recomputed 6.79% mismatch named in note; "
+            "summary_en and magnitude_text qualify 7.14% as stated in the filing and give 6.79% recomputed from 212,803,389 shares; "
+            "implied base low end 212.70m\" "
             "actual=\"" + "; ".join(issues) + "\""
         )
     else:
