@@ -36,7 +36,7 @@ PHONE_JPKR = re.compile(
 )
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 PLANT_STATE_RE = re.compile(
-    r"\b(stopped|idle|running|closed|damaged|expanded|halted|operating|suspended|mothballed|ramping|shut)\b",
+    r"\b(stopped|idle|idled|paused|offline|restarted|demothballed|running|closed|damaged|expanded|halted|operating|suspended|mothballed|ramping|shut)\b",
     re.I,
 )
 # Financial, dividend and programme phrases that use a plant-state word but do not
@@ -47,6 +47,8 @@ NON_PLANT_PHRASES = [
     r"\bsuspended\s+(?:dividend|dividends|payments?|buyback|share\s+buyback)\b",
     r"\bdividends?\s+(?:was\s+|were\s+|is\s+|are\s+|has\s+been\s+|have\s+been\s+)?suspended\b",
     r"\bexpanded\b[^.;]{0,60}\b(?:programme|program|target|authorisation|authorization|buyback|plan)\b",
+    r"\b(?:share\s+)?buybacks?\b[^.;]{0,30}\bpaused\b",
+    r"\bdividends?\b[^.;]{0,30}\bpaused\b",
     r"\bimpairment\b[^.;]{0,80}\bmothballed\b",
 ]
 NON_PLANT_RES = [re.compile(p, re.I) for p in NON_PLANT_PHRASES]
