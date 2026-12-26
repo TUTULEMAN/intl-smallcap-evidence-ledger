@@ -1692,6 +1692,141 @@
         "top_ten_shares": 149884251,
         "top_ten_pct": 25.77
       }
+    },
+    {
+      "id": "E49",
+      "company_id": "tung-ho",
+      "event_type": "FY2025 annual report: revenue fell 3.84%; net profit rose to NTD 4.76bn and EPS NTD 6.47",
+      "category": "Operating results",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2026-08-04",
+      "date_as_of": "English annual report updated 2026-08-04; financial year ended 2025-12-31",
+      "title_original": "Tung Ho Steel Enterprise Corp. Annual Report 2025 (English version, updated)",
+      "summary_en": "Tung Ho Steel Enterprise reported FY2025 consolidated operating revenue of NTD 57,855,435 thousand (FY2024: NTD 60,162,997 thousand), gross profit of NTD 8,576,988 thousand and net profit after tax of NTD 4,757,984 thousand (FY2024: NTD 4,525,713 thousand). Basic earnings per share were NTD 6.47 (FY2024: NTD 6.13).",
+      "magnitude_text": "Operating revenue NTD 57,855,435 thousand and net profit after tax NTD 4,757,984 thousand; basic EPS NTD 6.47 (all stated in the FY2025 annual report).",
+      "magnitude_pct": 3.84,
+      "magnitude_basis": "operating revenue change (stated); profit and EPS comparison",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English FY2025 annual report (updated 2026-08-04) fetched from tunghosteel.com; PDF p.8 checked; page references are PDF pages.",
+      "thesis_effect": "watch",
+      "source_url": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
+      "source_type": "TWSE MOPS English annual report",
+      "structured_fields": {
+        "fiscal_year": 2025,
+        "prior_fiscal_year": 2024,
+        "revenue_fy2025_ntd_thousand": 57855435,
+        "revenue_fy2024_ntd_thousand": 60162997,
+        "revenue_change_pct": 3.84,
+        "gross_profit_fy2025_ntd_thousand": 8576988,
+        "net_profit_fy2025_ntd_thousand": 4757984,
+        "net_profit_fy2024_ntd_thousand": 4525713,
+        "eps_fy2025_ntd": 6.47,
+        "eps_fy2024_ntd": 6.13
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
+          "page": 8,
+          "snippet": "Operating revenue 57,855,435 60,162,997 -3.84%"
+        },
+        {
+          "url": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
+          "page": 8,
+          "snippet": "Net profit after tax 4,757,984 4,525,713 5.13%"
+        },
+        {
+          "url": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
+          "page": 8,
+          "snippet": "Earnings per share (NT$) 6.47 6.13"
+        }
+      ]
+    },
+    {
+      "id": "E50",
+      "company_id": "tung-ho",
+      "event_type": "FY2025 annual report: Ho family holds 32.41% via three top holders; no single controller stated",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-08-04",
+      "date_as_of": "English annual report updated 2026-08-04; financial year ended 2025-12-31; shareholder data as of 2026-03-23",
+      "title_original": "Tung Ho Steel Enterprise Corp. Annual Report 2025 (English version, updated)",
+      "summary_en": "At 23 March 2026 Tung Ho had 730,213,818 listed ordinary shares and paid-up capital of NTD 7,302,138,180. The three largest holders were Earle Ho and Sons with 108,715,999 shares (14.89%), Mao Sheng Investment with 65,122,877 shares (8.92%) and Ho Jao Investment with 62,835,750 shares (8.61%), together 236,674,626 shares or 32.41% (derived). The filing names Henry C. T. Ho as chairman and shows he holds 77.86% of Mao Sheng, while George Y. S. Ho holds 77.85% of Ho Jao; it does not state a single controlling holder.",
+      "magnitude_text": "Three largest holders 108,715,999 + 65,122,877 + 62,835,750 = 236,674,626 shares = 32.41% of 730,213,818 shares (derived: sum of the three holdings / shares outstanding; each holding and percentage is stated). The top ten holders held 329,639,223 shares, 45.14% (stated).",
+      "magnitude_pct": 32.41,
+      "magnitude_basis": "shares outstanding (derived top-three aggregate)",
+      "magnitude_derived": true,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "English FY2025 annual report (updated 2026-08-04) PDF pp.13, 185 and 187 checked; page references are PDF pages. Corporate-shareholder table p.13 and major-shareholder list p.187 are both as of 2026-03-23.",
+      "thesis_effect": "neutral",
+      "source_url": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
+      "source_type": "TWSE MOPS English annual report",
+      "structured_fields": {
+        "shareholder_date": "2026-03-23",
+        "shares_outstanding": 730213818,
+        "paid_in_capital_ntd": 7302138180,
+        "earle_ho_sons_shares": 108715999,
+        "earle_ho_sons_pct": 14.89,
+        "mao_sheng_shares": 65122877,
+        "mao_sheng_pct": 8.92,
+        "ho_jao_shares": 62835750,
+        "ho_jao_pct": 8.61,
+        "top_three_shares": 236674626,
+        "top_three_pct": 32.41,
+        "mao_sheng_henry_pct": 77.86,
+        "ho_jao_george_pct": 77.85,
+        "top_ten_shares": 329639223,
+        "top_ten_pct": 45.14
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
+          "page": 13,
+          "snippet": "Mao Sheng Investment Inc. Henry C. T. Ho 77.86%, George Y. S. Ho 5.76%"
+        },
+        {
+          "url": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
+          "page": 13,
+          "snippet": "Ho Jao Investment Inc. George Y. S. Ho 77.85%, Earle Ho and Sons, Ltd. 16.39%"
+        },
+        {
+          "url": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
+          "page": 13,
+          "snippet": "Current Chairman of Tung Ho Steel Enterprise Corporation"
+        },
+        {
+          "url": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
+          "page": 185,
+          "snippet": "Listed ordinary shares 730,213,818 769,786,182 1,500,000,000 None"
+        },
+        {
+          "url": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
+          "page": 187,
+          "snippet": "Earle Ho and Sons 108,715,999 14.89"
+        },
+        {
+          "url": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
+          "page": 187,
+          "snippet": "Mao Sheng Investment Inc. 65,122,877 8.92"
+        },
+        {
+          "url": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
+          "page": 187,
+          "snippet": "Ho Jao Investment Inc. 62,835,750 8.61"
+        },
+        {
+          "url": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
+          "page": 187,
+          "snippet": "Total 329,639,223 45.14"
+        }
+      ]
     }
   ]
 }

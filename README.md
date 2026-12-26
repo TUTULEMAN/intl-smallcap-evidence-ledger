@@ -25,12 +25,12 @@ server and open `index.html`. There is no build step and no backend.
 
 - **What changed** (first screen): evidence rows filed since the last review (`2026-11-01`), ranked.
 - **Five decision views**: Enter, Hold, Add, Trim, Exit. Each shows the question from the spec and the cited rows that touch it.
-- **Evidence Ledger**: 48 cited rows across 20 asset-heavy international small caps (4 Japan, 3 Korea, 10 Europe, 2 India, 1 Taiwan). Each row has company, country, event, date, magnitude versus shares outstanding / free float / market cap, primary source link, confidence and the decision it touches. Ledger filters live in the URL hash (`#ledger?decision=...&country=...&text=...`), so reload keeps them and a filtered view can be deep-linked.
+- **Evidence Ledger**: 50 cited rows across 21 asset-heavy international small caps (4 Japan, 3 Korea, 10 Europe, 2 India, 2 Taiwan). Each row has company, country, event, date, magnitude versus shares outstanding / free float / market cap, primary source link, confidence and the decision it touches. Ledger filters live in the URL hash (`#ledger?decision=...&country=...&text=...`), so reload keeps them and a filtered view can be deep-linked.
 - **Thesis contracts**: one card per company with the thesis, kill criteria, and the rows that confirm, break or watch it. Market cap and free float show every stored note; computed values carry a visible `derived` label beside their inputs.
 - **Monday review pack**: dated `2026-12-28`, a weekly review sequence anyone can reuse.
 - **Daily exception list**: maximum five rows filed since the last review, ranked; in-browser triage buttons.
 - **Haptic sound**: navigation feels physical, like the continuous-UI reference that inspired the altitude control. Zoom detents rise in pitch as you go Overview, Read, Inspect; expanding, collapsing, dragging to re-sort, traversing a decision edge, triage, sorting and the provenance note each have a short synthesized tick or thock (WebAudio, no audio files, no network), mirrored by vibration on devices that support it. Sound starts only after your first click and the SOUND ON/OFF toggle in the altitude bar is remembered in your browser.
-- **Physical Reality**: 29 registered assets. 12 have a free Sentinel-2 L2A availability check (scenes in the last 90 days within about 650 m of a recorded point; the point is not the plant polygon for every asset). 17 are marked "asset registered, no free image check yet". **No change detection was run and no physical change is claimed.**
+- **Physical Reality**: 33 registered assets. 12 have a free Sentinel-2 L2A availability check (scenes in the last 90 days within about 650 m of a recorded point; the point is not the plant polygon for every asset). 21 are marked "asset registered, no free image check yet". **No change detection was run and no physical change is claimed.**
 
 ## Corrections record
 
@@ -49,8 +49,8 @@ superseded lines.
 ## Files
 
 - `index.html`, `app.js`, `styles.css` - static site, no build step, no external scripts.
-- `data/companies.json` - 20 companies, thesis, kill criteria, market cap / free float with source or "not checked".
-- `data/evidence.json` - 48 evidence rows with primary source links and as-of dates.
+- `data/companies.json` - 21 companies, thesis, kill criteria, market cap / free float with source or "not checked".
+- `data/evidence.json` - 50 evidence rows with primary source links and as-of dates.
 - `data/assets.geo.json` - registered physical assets with address / coordinates source.
 - `data/physical_checks.json` - output of the free Sentinel-2 STAC availability check (as-of timestamp inside).
 - `data/link_allowlist.json` - URL-level link allowlist with one entry per exact URL, each naming host, every citing record in `records`, reason, `last_hand_checked` date and explicit `expected_codes`. `expected_count` for `bot_blocked` and `tolerated_failures` counts URLs, not citations. The checked `bot_blocked` URL multiset must equal the allowlist, every listed URL must still be cited by data, `last_hand_checked` must be within 30 days, and a listed `bot_blocked` link may return only `403`. Tolerated DART/KRX links pass whether they return `000` or `403` (their expected codes) or answer `200`; `tolerated_failures` `expected_count` drift is information only. A 404, 410 or 500 on a listed URL fails, and a 429 is reported as rate limiting, not as a 403 bot block. An unlisted failing URL, duplicate URL entry, records mismatch, stale date or `bot_blocked` count difference fails the blocking lane.

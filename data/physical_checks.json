@@ -452,6 +452,22 @@
     "fenghsin-houli-plant": {
       "status": "not_geocoded",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    "tungho-taoyuan-plant": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    "tungho-miaoli-plant": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    "tungho-kaohsiung-jiaxing": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    "tungho-kaohsiung-daye": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     }
   }
 }

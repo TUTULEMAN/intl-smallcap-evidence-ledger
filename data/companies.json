@@ -1,5 +1,5 @@
 {
-  "note": "Starter universe for the open-source research tool. 20 international small-cap asset-heavy / orphan names. Every figure states its source and as-of date, or is marked missing as 'not checked' or 'not enough data'.",
+  "note": "Starter universe for the open-source research tool. 21 international small-cap asset-heavy / orphan names. Every figure states its source and as-of date, or is marked missing as 'not checked' or 'not enough data'.",
   "companies": [
     {
       "id": "nittetsu-mining",
@@ -721,6 +721,62 @@
       ],
       "assets": [
         "fenghsin-houli-plant"
+      ]
+    },
+    {
+      "id": "tung-ho",
+      "name": "Tung Ho Steel Enterprise Corp.",
+      "local_name": "東和鋼鐵企業股份有限公司",
+      "ticker": "2006",
+      "exchange": "TWSE",
+      "country": "Taiwan",
+      "region": "Taiwan",
+      "sector": "Electric-arc-furnace steelmaking, sections and rebar",
+      "lifecycle": "Mature / cyclical",
+      "market_cap": {
+        "value": "64,916.01",
+        "unit": "TWD m",
+        "as_of": "2026-12-24",
+        "source": "https://www.twse.com.tw/pdf/ch/2006_ch.pdf",
+        "note": "TWSE individual stock profile for 2006 (PDF generated 2026-12-26): closing price TWD 88.9 on 2026-12-24 and paid-in capital NTD 7,302,138,180. At NTD 10 par value that is 730,213,818 shares, agreeing with the FY2025 annual report share count. 730,213,818 x TWD 88.9 = TWD 64,916.01m. No buyback or share-count change between the annual report and the quote date was found in the free filings checked."
+      },
+      "share_count": {
+        "value": 730213818,
+        "unit": "shares",
+        "as_of": "2026-03-23",
+        "source": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
+        "note": "English FY2025 annual report section on capital and shares: 730,213,818 listed ordinary shares of NTD 10 par value and paid-up capital NTD 7,302,138,180. No buyback during FY2025 was stated."
+      },
+      "controlling_holder": {
+        "name": "Ho family (Earle Ho and Sons; Mao Sheng Investment; Ho Jao Investment)",
+        "stake_pct": "32.41 (top three holders, derived from shares)",
+        "as_of": "2026-03-23",
+        "source": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
+        "note": "English FY2025 annual report: Earle Ho and Sons held 108,715,999 shares (14.89%), Mao Sheng Investment 65,122,877 (8.92%) and Ho Jao Investment 62,835,750 (8.61%), together 236,674,626 shares or 32.41% (derived). Corporate-shareholder table shows Henry C. T. Ho owns 77.86% of Mao Sheng and George Y. S. Ho owns 77.85% of Ho Jao; Henry C. T. Ho is chairman. The filing does not state a single controlling holder."
+      },
+      "free_float": {
+        "value": null,
+        "source": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
+        "note": "not found in free filing: the FY2025 English annual report does not state free float; a paid market-data terminal such as Bloomberg or LSEG Workspace would carry the free-float figure."
+      },
+      "listing_check": {
+        "status": "Listed; no takeover, suspension or alert notice found",
+        "as_of": "2026-12-26",
+        "source": "https://www.twse.com.tw/pdf/ch/2006_ch.pdf",
+        "note": "Checked the TWSE individual stock profile for 2006 on 2026-12-26 (listed 1988-07-13, close 2026-12-24) and available TWSE notices; no takeover, suspension or alert notice found."
+      },
+      "thesis": "Taiwan's electric-arc-furnace producer of H-beams, sections and rebar runs plants in Taoyuan, Miaoli and Kaohsiung, so the case depends on scrap spreads, domestic construction and public-works steel demand and plant utilisation.",
+      "kill_criteria": [
+        "Scrap costs rise faster than section and rebar prices, compressing electric-arc-furnace spreads for a sustained period.",
+        "Taiwan construction or public-works demand weakens enough to cut utilisation at the Taoyuan, Miaoli or Kaohsiung works.",
+        "Imported sections or new domestic capacity forces price concessions in the domestic market.",
+        "Energy costs, carbon charges or environmental orders raise the cost base of the electric-arc-furnace operations."
+      ],
+      "assets": [
+        "tungho-taoyuan-plant",
+        "tungho-miaoli-plant",
+        "tungho-kaohsiung-jiaxing",
+        "tungho-kaohsiung-daye"
       ]
     }
   ]

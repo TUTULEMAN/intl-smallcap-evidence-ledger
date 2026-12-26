@@ -472,6 +472,46 @@
       "source": "https://www.fenghsin.com.tw/Stocks/Annals/FH_Annals114_ENG.pdf",
       "source_note": "English FY2025 annual report states that all of the company's plants are located in Houli, Taichung; the filing gives no coordinates, so the asset is recorded with no coordinates and not geocoded.",
       "geocode_query": null
+    },
+    {
+      "id": "tungho-taoyuan-plant",
+      "company_id": "tung-ho",
+      "name": "Taoyuan Plant",
+      "location": "Guanyin District, Taoyuan City, Taiwan",
+      "asset_type": "Steelmaking and rolling plant",
+      "source": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
+      "source_note": "English FY2025 annual report section on addresses of the head office, branch offices and factories places the Taoyuan Plant in Guanyin District, Taoyuan City, Taiwan; the filing gives no coordinates, so the asset is recorded with no coordinates and not geocoded.",
+      "geocode_query": null
+    },
+    {
+      "id": "tungho-miaoli-plant",
+      "company_id": "tung-ho",
+      "name": "Miaoli Plant",
+      "location": "Xihu Township, Miaoli County, Taiwan",
+      "asset_type": "Steelmaking and rolling plant",
+      "source": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
+      "source_note": "English FY2025 annual report section on addresses of the head office, branch offices and factories places the Miaoli Plant in Xihu Township, Miaoli County, Taiwan; the filing gives no coordinates, so the asset is recorded with no coordinates and not geocoded.",
+      "geocode_query": null
+    },
+    {
+      "id": "tungho-kaohsiung-jiaxing",
+      "company_id": "tung-ho",
+      "name": "Kaohsiung Works - Jiaxing",
+      "location": "Siaogang District, Kaohsiung City, Taiwan",
+      "asset_type": "Steel works",
+      "source": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
+      "source_note": "English FY2025 annual report section on addresses of the head office, branch offices and factories places the Kaohsiung Works - Jiaxing in Siaogang District, Kaohsiung City, Taiwan; the filing gives no coordinates, so the asset is recorded with no coordinates and not geocoded.",
+      "geocode_query": null
+    },
+    {
+      "id": "tungho-kaohsiung-daye",
+      "company_id": "tung-ho",
+      "name": "Kaohsiung Works - Daye",
+      "location": "Siaogang District, Kaohsiung City, Taiwan",
+      "asset_type": "Steel works",
+      "source": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
+      "source_note": "English FY2025 annual report section on addresses of the head office, branch offices and factories places the Kaohsiung Works - Daye in Siaogang District, Kaohsiung City, Taiwan; the filing gives no coordinates, so the asset is recorded with no coordinates and not geocoded.",
+      "geocode_query": null
     }
   ]
 }

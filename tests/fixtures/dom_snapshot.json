@@ -334,6 +334,27 @@
     {
       "view": "dec-Enter",
       "file": "data/companies.json",
+      "field": "companies[20].ticker",
+      "tokens": [
+        "2006"
+      ],
+      "text": "2006"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[48].event_type",
+      "tokens": [
+        "2025",
+        "3.84%",
+        "4.76",
+        "6.47"
+      ],
+      "text": "FY2025 annual report: revenue fell 3.84%; net profit rose to NTD 4.76bn and EPS NTD 6.47"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
       "field": "companies[17].ticker",
       "tokens": [],
       "text": "FORT"
@@ -543,6 +564,15 @@
     {
       "view": "dec-Enter",
       "file": "data/companies.json",
+      "field": "companies[20].ticker",
+      "tokens": [
+        "2006"
+      ],
+      "text": "2006"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
       "field": "companies[17].ticker",
       "tokens": [],
       "text": "FORT"
@@ -732,6 +762,27 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[20].ticker",
+      "tokens": [
+        "2006"
+      ],
+      "text": "2006"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[48].event_type",
+      "tokens": [
+        "2025",
+        "3.84%",
+        "4.76",
+        "6.47"
+      ],
+      "text": "FY2025 annual report: revenue fell 3.84%; net profit rose to NTD 4.76bn and EPS NTD 6.47"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[17].ticker",
       "tokens": [],
       "text": "FORT"
@@ -866,6 +917,25 @@
       "field": "rows[5].event_type",
       "tokens": [],
       "text": "Plant accident notice"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[20].ticker",
+      "tokens": [
+        "2006"
+      ],
+      "text": "2006"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[49].event_type",
+      "tokens": [
+        "2025",
+        "32.41%"
+      ],
+      "text": "FY2025 annual report: Ho family holds 32.41% via three top holders; no single controller stated"
     },
     {
       "view": "dec-Hold",
@@ -1164,6 +1234,15 @@
       "field": "companies[16].ticker",
       "tokens": [],
       "text": "IBST"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[20].ticker",
+      "tokens": [
+        "2006"
+      ],
+      "text": "2006"
     },
     {
       "view": "dec-Hold",
@@ -3504,6 +3583,324 @@
         "26"
       ],
       "text": "https://assets.ctfassets.net/eta2vegx3yuv/2rWEEA1Jczf9OVifP1MPsn/b7fcc19a76324c3ee5d6125fa8b3cf2b/Ibstock-HY26-Results.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[48].date",
+      "tokens": [
+        "2026-08-04"
+      ],
+      "text": "2026-08-04"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[20].ticker",
+      "tokens": [
+        "2006"
+      ],
+      "text": "2006"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[20].exchange",
+      "tokens": [],
+      "text": "TWSE"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[48].event_type",
+      "tokens": [
+        "2025",
+        "3.84%",
+        "4.76",
+        "6.47"
+      ],
+      "text": "FY2025 annual report: revenue fell 3.84%; net profit rose to NTD 4.76bn and EPS NTD 6.47"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[48].title_original",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Tung Ho Steel Enterprise Corp. Annual Report 2025 (English version, updated)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[48].summary_en",
+      "tokens": [
+        "2025",
+        "57,855,435",
+        "2024",
+        "60,162,997",
+        "8,576,988",
+        "4,757,984",
+        "2024",
+        "4,525,713",
+        "6.47",
+        "2024",
+        "6.13"
+      ],
+      "text": "Tung Ho Steel Enterprise reported FY2025 consolidated operating revenue of NTD 57,855,435 thousand (FY2024: NTD 60,162,997 thousand), gross profit of NTD 8,576,988 thousand and net profit after tax of NTD 4,757,984 thousand (FY2024: NTD 4,525,713 thousand). Basic earnings per share were NTD 6.47 (FY2024: NTD 6.13)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[48].magnitude_text",
+      "tokens": [
+        "57,855,435",
+        "4,757,984",
+        "6.47",
+        "2025"
+      ],
+      "text": "Operating revenue NTD 57,855,435 thousand and net profit after tax NTD 4,757,984 thousand; basic EPS NTD 6.47 (all stated in the FY2025 annual report)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[48].confidence_note",
+      "tokens": [
+        "2025",
+        "2026-08-04",
+        "8"
+      ],
+      "text": "English FY2025 annual report (updated 2026-08-04) fetched from tunghosteel.com; PDF p.8 checked; page references are PDF pages."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[48].source_type",
+      "tokens": [],
+      "text": "TWSE MOPS English annual report"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[48].source_url",
+      "tokens": [
+        "663",
+        "114%",
+        "6%",
+        "9",
+        "1%",
+        "9%",
+        "8",
+        "5%",
+        "9%",
+        "4%",
+        "5%",
+        "0%",
+        "1",
+        "8%",
+        "8",
+        "1%",
+        "6%",
+        "96%",
+        "87",
+        "1150803%",
+        "8%",
+        "82%",
+        "1%",
+        "6%",
+        "9",
+        "1%",
+        "6%",
+        "9",
+        "83%",
+        "5%",
+        "8",
+        "4%",
+        "4%",
+        "6%",
+        "98%",
+        "93%",
+        "6%",
+        "89%",
+        "80%",
+        "8%",
+        "6%",
+        "81%",
+        "6%",
+        "1%",
+        "82%",
+        "6%",
+        "9",
+        "4%",
+        "6%",
+        "96%",
+        "0"
+      ],
+      "text": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[49].date",
+      "tokens": [
+        "2026-08-04"
+      ],
+      "text": "2026-08-04"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[20].ticker",
+      "tokens": [
+        "2006"
+      ],
+      "text": "2006"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[20].exchange",
+      "tokens": [],
+      "text": "TWSE"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[49].event_type",
+      "tokens": [
+        "2025",
+        "32.41%"
+      ],
+      "text": "FY2025 annual report: Ho family holds 32.41% via three top holders; no single controller stated"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[49].title_original",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Tung Ho Steel Enterprise Corp. Annual Report 2025 (English version, updated)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[49].summary_en",
+      "tokens": [
+        "23",
+        "2026",
+        "730,213,818",
+        "7,302,138,180",
+        "108,715,999",
+        "14.89%",
+        "65,122,877",
+        "8.92%",
+        "62,835,750",
+        "8.61%",
+        "236,674,626",
+        "32.41%",
+        "77.86%",
+        "77.85%"
+      ],
+      "text": "At 23 March 2026 Tung Ho had 730,213,818 listed ordinary shares and paid-up capital of NTD 7,302,138,180. The three largest holders were Earle Ho and Sons with 108,715,999 shares (14.89%), Mao Sheng Investment with 65,122,877 shares (8.92%) and Ho Jao Investment with 62,835,750 shares (8.61%), together 236,674,626 shares or 32.41% (derived). The filing names Henry C. T. Ho as chairman and shows he holds 77.86% of Mao Sheng, while George Y. S. Ho holds 77.85% of Ho Jao; it does not state a single controlling holder."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[49].magnitude_text",
+      "tokens": [
+        "108,715,999",
+        "65,122,877",
+        "62,835,750",
+        "236,674,626",
+        "32.41%",
+        "730,213,818",
+        "329,639,223",
+        "45.14%"
+      ],
+      "text": "Three largest holders 108,715,999 + 65,122,877 + 62,835,750 = 236,674,626 shares = 32.41% of 730,213,818 shares (derived: sum of the three holdings / shares outstanding; each holding and percentage is stated). The top ten holders held 329,639,223 shares, 45.14% (stated)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[49].confidence_note",
+      "tokens": [
+        "2025",
+        "2026-08-04",
+        "13,",
+        "185",
+        "187",
+        "13",
+        "187",
+        "2026-03-23"
+      ],
+      "text": "English FY2025 annual report (updated 2026-08-04) PDF pp.13, 185 and 187 checked; page references are PDF pages. Corporate-shareholder table p.13 and major-shareholder list p.187 are both as of 2026-03-23."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[49].source_type",
+      "tokens": [],
+      "text": "TWSE MOPS English annual report"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[49].source_url",
+      "tokens": [
+        "663",
+        "114%",
+        "6%",
+        "9",
+        "1%",
+        "9%",
+        "8",
+        "5%",
+        "9%",
+        "4%",
+        "5%",
+        "0%",
+        "1",
+        "8%",
+        "8",
+        "1%",
+        "6%",
+        "96%",
+        "87",
+        "1150803%",
+        "8%",
+        "82%",
+        "1%",
+        "6%",
+        "9",
+        "1%",
+        "6%",
+        "9",
+        "83%",
+        "5%",
+        "8",
+        "4%",
+        "4%",
+        "6%",
+        "98%",
+        "93%",
+        "6%",
+        "89%",
+        "80%",
+        "8%",
+        "6%",
+        "81%",
+        "6%",
+        "1%",
+        "82%",
+        "6%",
+        "9",
+        "4%",
+        "6%",
+        "96%",
+        "0"
+      ],
+      "text": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf"
     },
     {
       "view": "ledger",
@@ -11117,6 +11514,174 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[20].ticker",
+      "tokens": [
+        "2006"
+      ],
+      "text": "2006"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[20].thesis",
+      "tokens": [],
+      "text": "Taiwan's electric-arc-furnace producer of H-beams, sections and rebar runs plants in Taoyuan, Miaoli and Kaohsiung, so the case depends on scrap spreads, domestic construction and public-works steel demand and plant utilisation."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[20].kill_criteria[0]",
+      "tokens": [],
+      "text": "Scrap costs rise faster than section and rebar prices, compressing electric-arc-furnace spreads for a sustained period."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[20].kill_criteria[1]",
+      "tokens": [],
+      "text": "Taiwan construction or public-works demand weakens enough to cut utilisation at the Taoyuan, Miaoli or Kaohsiung works."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[20].kill_criteria[2]",
+      "tokens": [],
+      "text": "Imported sections or new domestic capacity forces price concessions in the domestic market."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[20].kill_criteria[3]",
+      "tokens": [],
+      "text": "Energy costs, carbon charges or environmental orders raise the cost base of the electric-arc-furnace operations."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[48].date",
+      "tokens": [
+        "2026-08-04"
+      ],
+      "text": "2026-08-04"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[48].event_type",
+      "tokens": [
+        "2025",
+        "3.84%",
+        "4.76",
+        "6.47"
+      ],
+      "text": "FY2025 annual report: revenue fell 3.84%; net profit rose to NTD 4.76bn and EPS NTD 6.47"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[48].magnitude_text",
+      "tokens": [
+        "57,855,435",
+        "4,757,984",
+        "6.47",
+        "2025"
+      ],
+      "text": "Operating revenue NTD 57,855,435 thousand and net profit after tax NTD 4,757,984 thousand; basic EPS NTD 6.47 (all stated in the FY2025 annual report)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[20].market_cap.value",
+      "tokens": [
+        "64,916.01"
+      ],
+      "text": "64,916.01"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[20].market_cap.unit",
+      "tokens": [],
+      "text": "TWD m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[20].market_cap.as_of",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[20].market_cap.note",
+      "tokens": [
+        "2006",
+        "2026-12-26",
+        "88.9",
+        "2026-12-24",
+        "7,302,138,180",
+        "10",
+        "730,213,818",
+        "2025",
+        "730,213,818",
+        "88.9",
+        "64,916.01"
+      ],
+      "text": "TWSE individual stock profile for 2006 (PDF generated 2026-12-26): closing price TWD 88.9 on 2026-12-24 and paid-in capital NTD 7,302,138,180. At NTD 10 par value that is 730,213,818 shares, agreeing with the FY2025 annual report share count. 730,213,818 x TWD 88.9 = TWD 64,916.01m. No buyback or share-count change between the annual report and the quote date was found in the free filings checked."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[20].free_float.note",
+      "tokens": [
+        "2025"
+      ],
+      "text": "not found in free filing: the FY2025 English annual report does not state free float; a paid market-data terminal such as Bloomberg or LSEG Workspace would carry the free-float figure."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[29].name",
+      "tokens": [],
+      "text": "Taoyuan Plant"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[30].name",
+      "tokens": [],
+      "text": "Miaoli Plant"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[31].name",
+      "tokens": [],
+      "text": "Kaohsiung Works - Jiaxing"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[32].name",
+      "tokens": [],
+      "text": "Kaohsiung Works - Daye"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -11421,6 +11986,36 @@
         "2026-10-15"
       ],
       "text": "2026-10-15"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[20].ticker",
+      "tokens": [
+        "2006"
+      ],
+      "text": "2006"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[48].event_type",
+      "tokens": [
+        "2025",
+        "3.84%",
+        "4.76",
+        "6.47"
+      ],
+      "text": "FY2025 annual report: revenue fell 3.84%; net profit rose to NTD 4.76bn and EPS NTD 6.47"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[48].date",
+      "tokens": [
+        "2026-08-04"
+      ],
+      "text": "2026-08-04"
     },
     {
       "view": "monday",
@@ -15364,6 +15959,246 @@
     },
     {
       "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[29].name",
+      "tokens": [],
+      "text": "Taoyuan Plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[20].name",
+      "tokens": [],
+      "text": "Tung Ho Steel Enterprise Corp."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[20].ticker",
+      "tokens": [
+        "2006"
+      ],
+      "text": "2006"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[20].country",
+      "tokens": [],
+      "text": "Taiwan"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[29].asset_type",
+      "tokens": [],
+      "text": "Steelmaking and rolling plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[29].location",
+      "tokens": [],
+      "text": "Guanyin District, Taoyuan City, Taiwan"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.tungho-taoyuan-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[29].source_note",
+      "tokens": [
+        "2025"
+      ],
+      "text": "English FY2025 annual report section on addresses of the head office, branch offices and factories places the Taoyuan Plant in Guanyin District, Taoyuan City, Taiwan; the filing gives no coordinates, so the asset is recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[30].name",
+      "tokens": [],
+      "text": "Miaoli Plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[20].name",
+      "tokens": [],
+      "text": "Tung Ho Steel Enterprise Corp."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[20].ticker",
+      "tokens": [
+        "2006"
+      ],
+      "text": "2006"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[20].country",
+      "tokens": [],
+      "text": "Taiwan"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[30].asset_type",
+      "tokens": [],
+      "text": "Steelmaking and rolling plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[30].location",
+      "tokens": [],
+      "text": "Xihu Township, Miaoli County, Taiwan"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.tungho-miaoli-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[30].source_note",
+      "tokens": [
+        "2025"
+      ],
+      "text": "English FY2025 annual report section on addresses of the head office, branch offices and factories places the Miaoli Plant in Xihu Township, Miaoli County, Taiwan; the filing gives no coordinates, so the asset is recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[31].name",
+      "tokens": [],
+      "text": "Kaohsiung Works - Jiaxing"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[20].name",
+      "tokens": [],
+      "text": "Tung Ho Steel Enterprise Corp."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[20].ticker",
+      "tokens": [
+        "2006"
+      ],
+      "text": "2006"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[20].country",
+      "tokens": [],
+      "text": "Taiwan"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[31].asset_type",
+      "tokens": [],
+      "text": "Steel works"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[31].location",
+      "tokens": [],
+      "text": "Siaogang District, Kaohsiung City, Taiwan"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.tungho-kaohsiung-jiaxing.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[31].source_note",
+      "tokens": [
+        "2025"
+      ],
+      "text": "English FY2025 annual report section on addresses of the head office, branch offices and factories places the Kaohsiung Works - Jiaxing in Siaogang District, Kaohsiung City, Taiwan; the filing gives no coordinates, so the asset is recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[32].name",
+      "tokens": [],
+      "text": "Kaohsiung Works - Daye"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[20].name",
+      "tokens": [],
+      "text": "Tung Ho Steel Enterprise Corp."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[20].ticker",
+      "tokens": [
+        "2006"
+      ],
+      "text": "2006"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[20].country",
+      "tokens": [],
+      "text": "Taiwan"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[32].asset_type",
+      "tokens": [],
+      "text": "Steel works"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[32].location",
+      "tokens": [],
+      "text": "Siaogang District, Kaohsiung City, Taiwan"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.tungho-kaohsiung-daye.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[32].source_note",
+      "tokens": [
+        "2025"
+      ],
+      "text": "English FY2025 annual report section on addresses of the head office, branch offices and factories places the Kaohsiung Works - Daye in Siaogang District, Kaohsiung City, Taiwan; the filing gives no coordinates, so the asset is recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -15707,6 +16542,160 @@
         "26"
       ],
       "text": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[48].date",
+      "tokens": [
+        "2026-08-04"
+      ],
+      "text": "2026-08-04"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[20].ticker",
+      "tokens": [
+        "2006"
+      ],
+      "text": "2006"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[20].exchange",
+      "tokens": [],
+      "text": "TWSE"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[48].event_type",
+      "tokens": [
+        "2025",
+        "3.84%",
+        "4.76",
+        "6.47"
+      ],
+      "text": "FY2025 annual report: revenue fell 3.84%; net profit rose to NTD 4.76bn and EPS NTD 6.47"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[48].title_original",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Tung Ho Steel Enterprise Corp. Annual Report 2025 (English version, updated)"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[48].summary_en",
+      "tokens": [
+        "2025",
+        "57,855,435",
+        "2024",
+        "60,162,997",
+        "8,576,988",
+        "4,757,984",
+        "2024",
+        "4,525,713",
+        "6.47",
+        "2024",
+        "6.13"
+      ],
+      "text": "Tung Ho Steel Enterprise reported FY2025 consolidated operating revenue of NTD 57,855,435 thousand (FY2024: NTD 60,162,997 thousand), gross profit of NTD 8,576,988 thousand and net profit after tax of NTD 4,757,984 thousand (FY2024: NTD 4,525,713 thousand). Basic earnings per share were NTD 6.47 (FY2024: NTD 6.13)."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[48].magnitude_text",
+      "tokens": [
+        "57,855,435",
+        "4,757,984",
+        "6.47",
+        "2025"
+      ],
+      "text": "Operating revenue NTD 57,855,435 thousand and net profit after tax NTD 4,757,984 thousand; basic EPS NTD 6.47 (all stated in the FY2025 annual report)."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[48].confidence_note",
+      "tokens": [
+        "2025",
+        "2026-08-04",
+        "8"
+      ],
+      "text": "English FY2025 annual report (updated 2026-08-04) fetched from tunghosteel.com; PDF p.8 checked; page references are PDF pages."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[48].source_type",
+      "tokens": [],
+      "text": "TWSE MOPS English annual report"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[48].source_url",
+      "tokens": [
+        "663",
+        "114%",
+        "6%",
+        "9",
+        "1%",
+        "9%",
+        "8",
+        "5%",
+        "9%",
+        "4%",
+        "5%",
+        "0%",
+        "1",
+        "8%",
+        "8",
+        "1%",
+        "6%",
+        "96%",
+        "87",
+        "1150803%",
+        "8%",
+        "82%",
+        "1%",
+        "6%",
+        "9",
+        "1%",
+        "6%",
+        "9",
+        "83%",
+        "5%",
+        "8",
+        "4%",
+        "4%",
+        "6%",
+        "98%",
+        "93%",
+        "6%",
+        "89%",
+        "80%",
+        "8%",
+        "6%",
+        "81%",
+        "6%",
+        "1%",
+        "82%",
+        "6%",
+        "9",
+        "4%",
+        "6%",
+        "96%",
+        "0"
+      ],
+      "text": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -19033,8 +20022,8 @@
         "country": "All",
         "text": ""
       },
-      "shown": "13",
-      "rowCount": 13,
+      "shown": "14",
+      "rowCount": 14,
       "visibleRowIds": [
         "E01",
         "E03",
@@ -19048,12 +20037,13 @@
         "E39",
         "E44",
         "E45",
-        "E47"
+        "E47",
+        "E49"
       ],
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
-      "provId": "fig-8a4d2f21ab8895cd",
-      "modalText": "13 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 721c358531f4ed040d859419e06e6360b449dd0534e8d92b91cbfbe3ab3383a4 · id fig-8a4d2f21ab8895cd"
+      "provId": "fig-8a4d2821ab8889e8",
+      "modalText": "14 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 47c6b8d538508e270a6d07dc4bb83694e17d1804439085967b5104cc768b4ed8 · id fig-8a4d2821ab8889e8"
     },
     {
       "name": "country",
@@ -19076,7 +20066,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 721c358531f4ed040d859419e06e6360b449dd0534e8d92b91cbfbe3ab3383a4 · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 47c6b8d538508e270a6d07dc4bb83694e17d1804439085967b5104cc768b4ed8 · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -19097,7 +20087,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 721c358531f4ed040d859419e06e6360b449dd0534e8d92b91cbfbe3ab3383a4 · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 47c6b8d538508e270a6d07dc4bb83694e17d1804439085967b5104cc768b4ed8 · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -19119,7 +20109,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 721c358531f4ed040d859419e06e6360b449dd0534e8d92b91cbfbe3ab3383a4 · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 47c6b8d538508e270a6d07dc4bb83694e17d1804439085967b5104cc768b4ed8 · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -19141,7 +20131,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 721c358531f4ed040d859419e06e6360b449dd0534e8d92b91cbfbe3ab3383a4 · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 47c6b8d538508e270a6d07dc4bb83694e17d1804439085967b5104cc768b4ed8 · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -19162,7 +20152,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 721c358531f4ed040d859419e06e6360b449dd0534e8d92b91cbfbe3ab3383a4 · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 47c6b8d538508e270a6d07dc4bb83694e17d1804439085967b5104cc768b4ed8 · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -19181,7 +20171,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 721c358531f4ed040d859419e06e6360b449dd0534e8d92b91cbfbe3ab3383a4 · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 47c6b8d538508e270a6d07dc4bb83694e17d1804439085967b5104cc768b4ed8 · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -19329,6 +20319,13 @@
       "marketCap": "Market cap: 34,895.97 TWD m at 2026-12-24 (TWSE individual stock profile for 2015 (PDF generated 2026-12-26): closing price TWD 60.0 on 2026-12-24 and paid-in capital NTD 5,815,994,240. At NTD 10 par value that is 581,599,424 shares, agreeing with the FY2025 annual report share count. 581,599,424 x TWD 60.0 = TWD 34,895.97m. No buyback or share-count change between the annual report and the quote date was found in the free filings checked.)",
       "freeFloat": "Free float: not checked (not found in free filing: the FY2025 English annual report does not state free float; a paid market-data terminal such as Bloomberg or LSEG Workspace would carry the free-float figure.)",
       "physicalAssets": "Physical assets: Houli steel plant: asset registered, no free image check yet",
+      "derivedLabels": []
+    },
+    {
+      "name": "Tung Ho Steel Enterprise Corp.",
+      "marketCap": "Market cap: 64,916.01 TWD m at 2026-12-24 (TWSE individual stock profile for 2006 (PDF generated 2026-12-26): closing price TWD 88.9 on 2026-12-24 and paid-in capital NTD 7,302,138,180. At NTD 10 par value that is 730,213,818 shares, agreeing with the FY2025 annual report share count. 730,213,818 x TWD 88.9 = TWD 64,916.01m. No buyback or share-count change between the annual report and the quote date was found in the free filings checked.)",
+      "freeFloat": "Free float: not checked (not found in free filing: the FY2025 English annual report does not state free float; a paid market-data terminal such as Bloomberg or LSEG Workspace would carry the free-float figure.)",
+      "physicalAssets": "Physical assets: Taoyuan Plant: asset registered, no free image check yet; Miaoli Plant: asset registered, no free image check yet; Kaohsiung Works - Jiaxing: asset registered, no free image check yet; Kaohsiung Works - Daye: asset registered, no free image check yet",
       "derivedLabels": []
     }
   ]
