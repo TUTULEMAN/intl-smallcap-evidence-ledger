@@ -4932,22 +4932,35 @@
         "1",
         "0.8",
         "32",
+        "1",
         "371.1",
         "260.0",
         "112.1",
         "372.1",
         "372.1",
+        "6.9",
+        "2024",
+        "20.7",
+        "22.8",
+        "2.4",
+        "13.5",
         "33",
         "6.9",
         "13.5",
         "1.9",
         "126",
         "32",
+        "371.1",
+        "260.0",
+        "112.1",
+        "372.1",
+        "896",
+        "6.9",
         "160",
         "158",
         "131"
       ],
-      "text": "Annual Report 2025 PDF fetched from ibstockplc.com and checked. Contradictory lines: PDF p.126 (printed p.124) audited consolidated income statement reports PBT £896k, exceptional cost £19,478k and basic EPS 0.8p; PDF p.31 narrative reports PBT £0.9m and exceptional charge £19.5m; PDF p.3 highlights report PBT £1m and basic EPS 0.8p; PDF p.32 prints total revenue 371.1 beside segments 260.0 + 112.1 = 372.1 and narrative revenue £372.1m; PDF p.33 narrative reports PBT £6.9m, exceptional charge £13.5m and basic EPS 1.9p. The row uses the p.126 audited consolidated income statement set because the audited primary financial statement is authoritative and reconciles with the p.32 segment sum; the other lines are recorded as contradictions. Shares in issue PDF p.160 (printed p.158). Premium listing on the London Stock Exchange PDF p.131; the coverage doc lists no ticker trap for Ibstock."
+      "text": "Annual Report 2025 PDF fetched from ibstockplc.com and checked. Contradictory lines: PDF p.126 (printed p.124) audited consolidated income statement reports PBT £896k, exceptional cost £19,478k and basic EPS 0.8p; PDF p.31 narrative reports PBT £0.9m and exceptional charge £19.5m; PDF p.3 highlights report PBT £1m and basic EPS 0.8p; PDF p.32 Table 1 reports total revenue 371.1 beside segments 260.0 + 112.1 = 372.1 and narrative revenue £372.1m, and also reports PBT £6.9m (2024 £20.7m; segment PBT 22.8, (2.4), (13.5)); PDF p.33 narrative reports PBT £6.9m, exceptional charge £13.5m and basic EPS 1.9p. The row uses the p.126 audited consolidated income statement set because the audited primary financial statement is authoritative; revenue reconciles with the p.32 segment sum (371.1 against 260.0 + 112.1 = 372.1) but PBT does not (896k against 6.9m); both figures are named. Shares in issue PDF p.160 (printed p.158). Premium listing on the London Stock Exchange PDF p.131; the coverage doc lists no ticker trap for Ibstock."
     },
     {
       "view": "ledger",
@@ -14902,22 +14915,35 @@
         "1",
         "0.8",
         "32",
+        "1",
         "371.1",
         "260.0",
         "112.1",
         "372.1",
         "372.1",
+        "6.9",
+        "2024",
+        "20.7",
+        "22.8",
+        "2.4",
+        "13.5",
         "33",
         "6.9",
         "13.5",
         "1.9",
         "126",
         "32",
+        "371.1",
+        "260.0",
+        "112.1",
+        "372.1",
+        "896",
+        "6.9",
         "160",
         "158",
         "131"
       ],
-      "text": "Annual Report 2025 PDF fetched from ibstockplc.com and checked. Contradictory lines: PDF p.126 (printed p.124) audited consolidated income statement reports PBT £896k, exceptional cost £19,478k and basic EPS 0.8p; PDF p.31 narrative reports PBT £0.9m and exceptional charge £19.5m; PDF p.3 highlights report PBT £1m and basic EPS 0.8p; PDF p.32 prints total revenue 371.1 beside segments 260.0 + 112.1 = 372.1 and narrative revenue £372.1m; PDF p.33 narrative reports PBT £6.9m, exceptional charge £13.5m and basic EPS 1.9p. The row uses the p.126 audited consolidated income statement set because the audited primary financial statement is authoritative and reconciles with the p.32 segment sum; the other lines are recorded as contradictions. Shares in issue PDF p.160 (printed p.158). Premium listing on the London Stock Exchange PDF p.131; the coverage doc lists no ticker trap for Ibstock."
+      "text": "Annual Report 2025 PDF fetched from ibstockplc.com and checked. Contradictory lines: PDF p.126 (printed p.124) audited consolidated income statement reports PBT £896k, exceptional cost £19,478k and basic EPS 0.8p; PDF p.31 narrative reports PBT £0.9m and exceptional charge £19.5m; PDF p.3 highlights report PBT £1m and basic EPS 0.8p; PDF p.32 Table 1 reports total revenue 371.1 beside segments 260.0 + 112.1 = 372.1 and narrative revenue £372.1m, and also reports PBT £6.9m (2024 £20.7m; segment PBT 22.8, (2.4), (13.5)); PDF p.33 narrative reports PBT £6.9m, exceptional charge £13.5m and basic EPS 1.9p. The row uses the p.126 audited consolidated income statement set because the audited primary financial statement is authoritative; revenue reconciles with the p.32 segment sum (371.1 against 260.0 + 112.1 = 372.1) but PBT does not (896k against 6.9m); both figures are named. Shares in issue PDF p.160 (printed p.158). Premium listing on the London Stock Exchange PDF p.131; the coverage doc lists no ticker trap for Ibstock."
     },
     {
       "view": "ledger-filtered-Enter",
@@ -17395,7 +17421,7 @@
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
       "provId": "fig-8a4d2d21ab889267",
-      "modalText": "11 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 744c71e8690fd58e7c51cda09df86f70b4724c98dd43e1e82e4a07b1c052f1e0 · id fig-8a4d2d21ab889267"
+      "modalText": "11 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 fecd3cb949aae78c297c5e51f1f8106a494b8b6b1679d8dea4ac1811e06d6cc7 · id fig-8a4d2d21ab889267"
     },
     {
       "name": "country",
@@ -17416,7 +17442,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20636200a21a1",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 744c71e8690fd58e7c51cda09df86f70b4724c98dd43e1e82e4a07b1c052f1e0 · id fig-d9d20636200a21a1"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 fecd3cb949aae78c297c5e51f1f8106a494b8b6b1679d8dea4ac1811e06d6cc7 · id fig-d9d20636200a21a1"
     },
     {
       "name": "text",
@@ -17437,7 +17463,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 744c71e8690fd58e7c51cda09df86f70b4724c98dd43e1e82e4a07b1c052f1e0 · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 fecd3cb949aae78c297c5e51f1f8106a494b8b6b1679d8dea4ac1811e06d6cc7 · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -17459,7 +17485,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 744c71e8690fd58e7c51cda09df86f70b4724c98dd43e1e82e4a07b1c052f1e0 · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 fecd3cb949aae78c297c5e51f1f8106a494b8b6b1679d8dea4ac1811e06d6cc7 · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -17481,7 +17507,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 744c71e8690fd58e7c51cda09df86f70b4724c98dd43e1e82e4a07b1c052f1e0 · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 fecd3cb949aae78c297c5e51f1f8106a494b8b6b1679d8dea4ac1811e06d6cc7 · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -17502,7 +17528,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 744c71e8690fd58e7c51cda09df86f70b4724c98dd43e1e82e4a07b1c052f1e0 · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 fecd3cb949aae78c297c5e51f1f8106a494b8b6b1679d8dea4ac1811e06d6cc7 · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -17521,7 +17547,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 744c71e8690fd58e7c51cda09df86f70b4724c98dd43e1e82e4a07b1c052f1e0 · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 fecd3cb949aae78c297c5e51f1f8106a494b8b6b1679d8dea4ac1811e06d6cc7 · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [

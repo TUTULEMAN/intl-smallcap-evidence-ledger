@@ -215,9 +215,11 @@ def honesty_21_check(rows):
         ("p.126 audited PBT 896k exceptional 19,478k EPS 0.8p", r"p\.126\b[^;]*PBT £896k[^;]*£19,478k[^;]*0\.8p"),
         ("p.31 PBT 0.9m exceptional 19.5m", r"p\.31\b[^;]*£0\.9m[^;]*£19\.5m"),
         ("p.3 PBT 1m", r"p\.3\b[^;]*£1m"),
-        ("p.32 revenue 371.1 against segments 260.0 + 112.1 = 372.1", r"p\.32\b[^;]*371\.1[^;]*260\.0 \+ 112\.1 = 372\.1[^;]*372\.1"),
+        ("p.32 Table 1 revenue 371.1 against segments 260.0 + 112.1 = 372.1", r"p\.32\b[^;]*Table 1[^;]*371\.1[^;]*260\.0 \+ 112\.1 = 372\.1[^;]*372\.1m"),
+        ("p.32 Table 1 PBT 6.9m, 2024 20.7m, segment PBT 22.8, (2.4), (13.5)", r"p\.32\b(?:(?!PDF p\.33)[\s\S])*PBT £6\.9m(?:(?!PDF p\.33)[\s\S])*20\.7m(?:(?!PDF p\.33)[\s\S])*22\.8(?:(?!PDF p\.33)[\s\S])*\(2\.4\)(?:(?!PDF p\.33)[\s\S])*\(13\.5\)"),
         ("p.33 PBT 6.9m exceptional 13.5m EPS 1.9p", r"p\.33\b[^;]*£6\.9m[^;]*£13\.5m[^;]*1\.9p"),
         ("row uses p.126 audited set because it is authoritative", r"row uses the p\.126 audited[^.]*because[^.]*audited[^.]*authoritative"),
+        ("revenue reconciles and PBT does not, naming 896k and 6.9m", r"revenue reconciles with the p\.32 segment sum[^;]*PBT does not[^;]*896k[^;]*6\.9m"),
     ]
     missing = [label for label, rx in requirements if not re.search(rx, note, re.I)]
     if missing:
