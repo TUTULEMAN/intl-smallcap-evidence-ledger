@@ -211,15 +211,19 @@ def main():
         failures.append(
             f'fetch filter comparison value expected="a resolvable cloud_cover comparator" actual="unresolved {why} (comparison {expr})"'
         )
+    app_src = (ROOT / "app.js").read_text(encoding="utf-8")
+    method_early = str(checks.get("method") or "")
+    under_wording = bool(re.search(r"cloud\s+cover\s+under\b", app_src + "\n" + method_early, re.I))
+    op_expect = "strict Lt because display wording says cloud cover under the threshold" if under_wording else "Lt"
     for op_name, value, expr in filters:
         if value != fpc.CLOUD_COVER_THRESHOLD_PCT:
             failures.append(
                 f'fetch filter comparison value expected={fpc.CLOUD_COVER_THRESHOLD_PCT} actual={fmt_num(value)} '
                 f'(comparison {expr})'
             )
-        if op_name not in ("Lt", "LtE"):
+        if op_name != "Lt":
             failures.append(
-                f'fetch filter operator expected="cloud_cover < CLOUD_COVER_THRESHOLD_PCT" actual="{expr}"'
+                f'fetch filter operator expected="{op_expect}" actual="{expr}"'
             )
     live_found, live_unresolved, live_where = live_cloud_count_filter(fetch_src, fpc)
     if not live_found:
@@ -233,9 +237,9 @@ def main():
                 f'live count expression expected="resolved cloud cover threshold {fpc.CLOUD_COVER_THRESHOLD_PCT}" '
                 f'actual={fmt_num(value)} (at {live_where}, comparison {expr})'
             )
-        if op_name not in ("Lt", "LtE"):
+        if op_name != "Lt":
             failures.append(
-                f'live count expression expected="cloud_cover < CLOUD_COVER_THRESHOLD_PCT" actual="{expr}" (at {live_where})'
+                f'live count expression expected="strict Lt because threshold is excluded at the boundary" actual="{expr}" (at {live_where})'
             )
     method_text = str(checks.get("method") or "")
     for kind, exp, act, snippet in contradictory_numbers(
@@ -245,7 +249,6 @@ def main():
             f'data/physical_checks.json method expected="{kind} {fmt_num(exp)}" '
             f'actual="{fmt_num(act)} in {snippet!r}"'
         )
-    app_src = (ROOT / "app.js").read_text(encoding="utf-8")
     if "D.checks.constants.cloud_cover_threshold_pct" not in app_src:
         failures.append('app.js expected="reads D.checks.constants.cloud_cover_threshold_pct" actual="constant read missing"')
     if "D.checks.constants.nominal_revisit_days" not in app_src:
