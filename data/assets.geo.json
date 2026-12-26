@@ -462,6 +462,16 @@
           "snippet": "Plant located at Vyasanakere, Mariyammanahalli, Hosapete, Vijayanagara District, Karnataka"
         }
       ]
+    },
+    {
+      "id": "fenghsin-houli-plant",
+      "company_id": "feng-hsin",
+      "name": "Houli steel plant",
+      "location": "Houli District, Taichung City, Taiwan",
+      "asset_type": "Electric-arc-furnace meltshop, rolling lines and rebar production",
+      "source": "https://www.fenghsin.com.tw/Stocks/Annals/FH_Annals114_ENG.pdf",
+      "source_note": "English FY2025 annual report states that all of the company's plants are located in Houli, Taichung; the filing gives no coordinates, so the asset is recorded with no coordinates and not geocoded.",
+      "geocode_query": null
     }
   ]
 }

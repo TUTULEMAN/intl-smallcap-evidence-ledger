@@ -418,6 +418,25 @@
     {
       "view": "dec-Enter",
       "file": "data/companies.json",
+      "field": "companies[19].ticker",
+      "tokens": [
+        "2015"
+      ],
+      "text": "2015"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[46].event_type",
+      "tokens": [
+        "2025",
+        "887,420"
+      ],
+      "text": "FY2025 annual report: revenue and profit fell; rebar sales 887,420 tonnes"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
       "field": "companies[0].ticker",
       "tokens": [
         "1515"
@@ -550,6 +569,15 @@
       "field": "companies[15].ticker",
       "tokens": [],
       "text": "SFR"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
+      "field": "companies[19].ticker",
+      "tokens": [
+        "2015"
+      ],
+      "text": "2015"
     },
     {
       "view": "dec-Enter",
@@ -807,6 +835,25 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[19].ticker",
+      "tokens": [
+        "2015"
+      ],
+      "text": "2015"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[46].event_type",
+      "tokens": [
+        "2025",
+        "887,420"
+      ],
+      "text": "FY2025 annual report: revenue and profit fell; rebar sales 887,420 tonnes"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[1].ticker",
       "tokens": [
         "4041"
@@ -900,6 +947,26 @@
         "19.5"
       ],
       "text": "FY2025 annual report: revenue stable, profit down and £19.5m exceptional charge"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[19].ticker",
+      "tokens": [
+        "2015"
+      ],
+      "text": "2015"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[47].event_type",
+      "tokens": [
+        "2025",
+        "581.6",
+        "25.77%"
+      ],
+      "text": "FY2025 annual report: 581.6m shares; no single controlling holder; top ten hold 25.77%"
     },
     {
       "view": "dec-Hold",
@@ -1120,6 +1187,15 @@
         "4041"
       ],
       "text": "4041"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[19].ticker",
+      "tokens": [
+        "2015"
+      ],
+      "text": "2015"
     },
     {
       "view": "dec-Hold",
@@ -4081,6 +4157,216 @@
         "1783323781"
       ],
       "text": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[46].date",
+      "tokens": [
+        "2026-05-08"
+      ],
+      "text": "2026-05-08"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[19].ticker",
+      "tokens": [
+        "2015"
+      ],
+      "text": "2015"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[19].exchange",
+      "tokens": [],
+      "text": "TWSE"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[46].event_type",
+      "tokens": [
+        "2025",
+        "887,420"
+      ],
+      "text": "FY2025 annual report: revenue and profit fell; rebar sales 887,420 tonnes"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[46].title_original",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Feng Hsin Steel Co., Ltd. Annual Report 2025 (English version)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[46].summary_en",
+      "tokens": [
+        "2025",
+        "29,035,659",
+        "34,379,324",
+        "2024",
+        "2,502,212",
+        "2024",
+        "2,772,737",
+        "3.88",
+        "2024",
+        "4.26",
+        "1,482,897",
+        "8.07%",
+        "887,420",
+        "313,894",
+        "281,583"
+      ],
+      "text": "Feng Hsin Steel operates an electric-arc-furnace mini-mill in Houli and reported FY2025 consolidated revenue of NTD 29,035,659 thousand, down from NTD 34,379,324 thousand in FY2024. Net profit was NTD 2,502,212 thousand (FY2024: NTD 2,772,737 thousand) and basic EPS was NTD 3.88 (FY2024: NTD 4.26). Product sales were 1,482,897 tonnes, down 8.07%, including rebar 887,420 tonnes, round bar 313,894 tonnes and merchant bar 281,583 tonnes."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[46].magnitude_text",
+      "tokens": [
+        "29,035,659",
+        "2,502,212",
+        "3.88",
+        "1,482,897",
+        "8.07%",
+        "887,420",
+        "2025"
+      ],
+      "text": "Consolidated revenue NTD 29,035,659 thousand and net profit NTD 2,502,212 thousand; basic EPS NTD 3.88; product sales 1,482,897 tonnes, down 8.07%, of which rebar 887,420 tonnes (all stated in the FY2025 annual report)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[46].confidence_note",
+      "tokens": [
+        "2025",
+        "2026-12-26"
+      ],
+      "text": "English FY2025 annual report fetched from fenghsin.com.tw and read on 2026-12-26; PDF page mapping was unavailable, so this row cites the annual report sections on financial highlights, consolidated statements and product sales rather than PDF pages."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[46].source_type",
+      "tokens": [],
+      "text": "TWSE MOPS English annual report"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[46].source_url",
+      "tokens": [
+        "114"
+      ],
+      "text": "https://www.fenghsin.com.tw/Stocks/Annals/FH_Annals114_ENG.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[47].date",
+      "tokens": [
+        "2026-05-08"
+      ],
+      "text": "2026-05-08"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[19].ticker",
+      "tokens": [
+        "2015"
+      ],
+      "text": "2015"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[19].exchange",
+      "tokens": [],
+      "text": "TWSE"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[47].event_type",
+      "tokens": [
+        "2025",
+        "581.6",
+        "25.77%"
+      ],
+      "text": "FY2025 annual report: 581.6m shares; no single controlling holder; top ten hold 25.77%"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[47].title_original",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Feng Hsin Steel Co., Ltd. Annual Report 2025 (English version)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[47].summary_en",
+      "tokens": [
+        "29",
+        "2026",
+        "581,599,424",
+        "10",
+        "5,815,994,240",
+        "34,367,000",
+        "5.91%",
+        "149,884,251",
+        "25.77%"
+      ],
+      "text": "At 29 March 2026 Feng Hsin had 581,599,424 shares of NTD 10 par value and paid-in capital of NTD 5,815,994,240. No single controlling holder is identified: the largest shareholder, Cheng Chuang Investment, held 34,367,000 shares (5.91%), and the ten largest holders together held 149,884,251 shares (25.77%). The annual report's Special Notes state there is no presumed controlling or subsidiary relationship."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[47].magnitude_text",
+      "tokens": [
+        "149,884,251",
+        "25.77%",
+        "581,599,424",
+        "34,367,000",
+        "5.91%"
+      ],
+      "text": "Top ten holders 149,884,251 shares = 25.77% of 581,599,424 shares (derived: sum of the ten holders listed in the annual report divided by shares outstanding; each holding and percentage is stated). Largest holder Cheng Chuang Investment 34,367,000 shares = 5.91% (stated)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[47].confidence_note",
+      "tokens": [
+        "2025",
+        "2026-12-26",
+        "3"
+      ],
+      "text": "English FY2025 annual report fetched from fenghsin.com.tw and read on 2026-12-26; this row cites the annual report sections on capital and shareholding and Special Notes item 3 rather than PDF pages because PDF page mapping was unavailable."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[47].source_type",
+      "tokens": [],
+      "text": "TWSE MOPS English annual report"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[47].source_url",
+      "tokens": [
+        "114"
+      ],
+      "text": "https://www.fenghsin.com.tw/Stocks/Annals/FH_Annals114_ENG.pdf"
     },
     {
       "view": "ledger",
@@ -10650,6 +10936,187 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[19].ticker",
+      "tokens": [
+        "2015"
+      ],
+      "text": "2015"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[19].thesis",
+      "tokens": [],
+      "text": "Taiwan's large electric-arc-furnace rebar producer runs all of its plants in Houli, so the case depends on scrap-to-rebar spreads, domestic construction demand and stable melt-shop utilisation."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[19].kill_criteria[0]",
+      "tokens": [],
+      "text": "Scrap costs rise faster than rebar and section prices, squeezing electric-arc-furnace spreads for a sustained period."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[19].kill_criteria[1]",
+      "tokens": [],
+      "text": "Taiwan construction demand weakens enough to cut utilisation at the Houli rolling lines."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[19].kill_criteria[2]",
+      "tokens": [],
+      "text": "Imported rebar or new domestic capacity forces price concessions in the domestic market."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[19].kill_criteria[3]",
+      "tokens": [],
+      "text": "Energy costs, carbon charges or environmental orders raise the cost base of the Houli meltshop."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[47].date",
+      "tokens": [
+        "2026-05-08"
+      ],
+      "text": "2026-05-08"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[47].event_type",
+      "tokens": [
+        "2025",
+        "581.6",
+        "25.77%"
+      ],
+      "text": "FY2025 annual report: 581.6m shares; no single controlling holder; top ten hold 25.77%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[47].magnitude_text",
+      "tokens": [
+        "149,884,251",
+        "25.77%",
+        "581,599,424",
+        "34,367,000",
+        "5.91%"
+      ],
+      "text": "Top ten holders 149,884,251 shares = 25.77% of 581,599,424 shares (derived: sum of the ten holders listed in the annual report divided by shares outstanding; each holding and percentage is stated). Largest holder Cheng Chuang Investment 34,367,000 shares = 5.91% (stated)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[46].date",
+      "tokens": [
+        "2026-05-08"
+      ],
+      "text": "2026-05-08"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[46].event_type",
+      "tokens": [
+        "2025",
+        "887,420"
+      ],
+      "text": "FY2025 annual report: revenue and profit fell; rebar sales 887,420 tonnes"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[46].magnitude_text",
+      "tokens": [
+        "29,035,659",
+        "2,502,212",
+        "3.88",
+        "1,482,897",
+        "8.07%",
+        "887,420",
+        "2025"
+      ],
+      "text": "Consolidated revenue NTD 29,035,659 thousand and net profit NTD 2,502,212 thousand; basic EPS NTD 3.88; product sales 1,482,897 tonnes, down 8.07%, of which rebar 887,420 tonnes (all stated in the FY2025 annual report)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[19].market_cap.value",
+      "tokens": [
+        "34,895.97"
+      ],
+      "text": "34,895.97"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[19].market_cap.unit",
+      "tokens": [],
+      "text": "TWD m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[19].market_cap.as_of",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[19].market_cap.note",
+      "tokens": [
+        "2015",
+        "2026-12-26",
+        "60.0",
+        "2026-12-24",
+        "5,815,994,240",
+        "10",
+        "581,599,424",
+        "2025",
+        "581,599,424",
+        "60.0",
+        "34,895.97"
+      ],
+      "text": "TWSE individual stock profile for 2015 (PDF generated 2026-12-26): closing price TWD 60.0 on 2026-12-24 and paid-in capital NTD 5,815,994,240. At NTD 10 par value that is 581,599,424 shares, agreeing with the FY2025 annual report share count. 581,599,424 x TWD 60.0 = TWD 34,895.97m. No buyback or share-count change between the annual report and the quote date was found in the free filings checked."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[19].free_float.note",
+      "tokens": [
+        "2025"
+      ],
+      "text": "not found in free filing: the FY2025 English annual report does not state free float; a paid market-data terminal such as Bloomberg or LSEG Workspace would carry the free-float figure."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[28].name",
+      "tokens": [],
+      "text": "Houli steel plant"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -11074,6 +11541,34 @@
         "2026-07-01"
       ],
       "text": "2026-07-01"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[19].ticker",
+      "tokens": [
+        "2015"
+      ],
+      "text": "2015"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[46].event_type",
+      "tokens": [
+        "2025",
+        "887,420"
+      ],
+      "text": "FY2025 annual report: revenue and profit fell; rebar sales 887,420 tonnes"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[46].date",
+      "tokens": [
+        "2026-05-08"
+      ],
+      "text": "2026-05-08"
     },
     {
       "view": "monday",
@@ -14809,6 +15304,66 @@
     },
     {
       "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[28].name",
+      "tokens": [],
+      "text": "Houli steel plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[19].name",
+      "tokens": [],
+      "text": "Feng Hsin Steel Co., Ltd."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[19].ticker",
+      "tokens": [
+        "2015"
+      ],
+      "text": "2015"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[19].country",
+      "tokens": [],
+      "text": "Taiwan"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[28].asset_type",
+      "tokens": [],
+      "text": "Electric-arc-furnace meltshop, rolling lines and rebar production"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[28].location",
+      "tokens": [],
+      "text": "Houli District, Taichung City, Taiwan"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.fenghsin-houli-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[28].source_note",
+      "tokens": [
+        "2025"
+      ],
+      "text": "English FY2025 annual report states that all of the company's plants are located in Houli, Taichung; the filing gives no coordinates, so the asset is recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -15554,6 +16109,114 @@
         "1783323781"
       ],
       "text": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[46].date",
+      "tokens": [
+        "2026-05-08"
+      ],
+      "text": "2026-05-08"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[19].ticker",
+      "tokens": [
+        "2015"
+      ],
+      "text": "2015"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[19].exchange",
+      "tokens": [],
+      "text": "TWSE"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[46].event_type",
+      "tokens": [
+        "2025",
+        "887,420"
+      ],
+      "text": "FY2025 annual report: revenue and profit fell; rebar sales 887,420 tonnes"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[46].title_original",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Feng Hsin Steel Co., Ltd. Annual Report 2025 (English version)"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[46].summary_en",
+      "tokens": [
+        "2025",
+        "29,035,659",
+        "34,379,324",
+        "2024",
+        "2,502,212",
+        "2024",
+        "2,772,737",
+        "3.88",
+        "2024",
+        "4.26",
+        "1,482,897",
+        "8.07%",
+        "887,420",
+        "313,894",
+        "281,583"
+      ],
+      "text": "Feng Hsin Steel operates an electric-arc-furnace mini-mill in Houli and reported FY2025 consolidated revenue of NTD 29,035,659 thousand, down from NTD 34,379,324 thousand in FY2024. Net profit was NTD 2,502,212 thousand (FY2024: NTD 2,772,737 thousand) and basic EPS was NTD 3.88 (FY2024: NTD 4.26). Product sales were 1,482,897 tonnes, down 8.07%, including rebar 887,420 tonnes, round bar 313,894 tonnes and merchant bar 281,583 tonnes."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[46].magnitude_text",
+      "tokens": [
+        "29,035,659",
+        "2,502,212",
+        "3.88",
+        "1,482,897",
+        "8.07%",
+        "887,420",
+        "2025"
+      ],
+      "text": "Consolidated revenue NTD 29,035,659 thousand and net profit NTD 2,502,212 thousand; basic EPS NTD 3.88; product sales 1,482,897 tonnes, down 8.07%, of which rebar 887,420 tonnes (all stated in the FY2025 annual report)."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[46].confidence_note",
+      "tokens": [
+        "2025",
+        "2026-12-26"
+      ],
+      "text": "English FY2025 annual report fetched from fenghsin.com.tw and read on 2026-12-26; PDF page mapping was unavailable, so this row cites the annual report sections on financial highlights, consolidated statements and product sales rather than PDF pages."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[46].source_type",
+      "tokens": [],
+      "text": "TWSE MOPS English annual report"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[46].source_url",
+      "tokens": [
+        "114"
+      ],
+      "text": "https://www.fenghsin.com.tw/Stocks/Annals/FH_Annals114_ENG.pdf"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -18370,8 +19033,8 @@
         "country": "All",
         "text": ""
       },
-      "shown": "12",
-      "rowCount": 12,
+      "shown": "13",
+      "rowCount": 13,
       "visibleRowIds": [
         "E01",
         "E03",
@@ -18384,12 +19047,13 @@
         "E36",
         "E39",
         "E44",
-        "E45"
+        "E45",
+        "E47"
       ],
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
-      "provId": "fig-8a4d2e21ab88941a",
-      "modalText": "12 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 227c5dd35a5da96262de7beb8a6fdc8c24269a5213233c1993ee31b752c88ac7 · id fig-8a4d2e21ab88941a"
+      "provId": "fig-8a4d2f21ab8895cd",
+      "modalText": "13 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 721c358531f4ed040d859419e06e6360b449dd0534e8d92b91cbfbe3ab3383a4 · id fig-8a4d2f21ab8895cd"
     },
     {
       "name": "country",
@@ -18412,7 +19076,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 227c5dd35a5da96262de7beb8a6fdc8c24269a5213233c1993ee31b752c88ac7 · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 721c358531f4ed040d859419e06e6360b449dd0534e8d92b91cbfbe3ab3383a4 · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -18433,7 +19097,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 227c5dd35a5da96262de7beb8a6fdc8c24269a5213233c1993ee31b752c88ac7 · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 721c358531f4ed040d859419e06e6360b449dd0534e8d92b91cbfbe3ab3383a4 · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -18455,7 +19119,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 227c5dd35a5da96262de7beb8a6fdc8c24269a5213233c1993ee31b752c88ac7 · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 721c358531f4ed040d859419e06e6360b449dd0534e8d92b91cbfbe3ab3383a4 · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -18477,7 +19141,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 227c5dd35a5da96262de7beb8a6fdc8c24269a5213233c1993ee31b752c88ac7 · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 721c358531f4ed040d859419e06e6360b449dd0534e8d92b91cbfbe3ab3383a4 · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -18498,7 +19162,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 227c5dd35a5da96262de7beb8a6fdc8c24269a5213233c1993ee31b752c88ac7 · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 721c358531f4ed040d859419e06e6360b449dd0534e8d92b91cbfbe3ab3383a4 · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -18517,7 +19181,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 227c5dd35a5da96262de7beb8a6fdc8c24269a5213233c1993ee31b752c88ac7 · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 721c358531f4ed040d859419e06e6360b449dd0534e8d92b91cbfbe3ab3383a4 · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -18658,6 +19322,13 @@
       "marketCap": "Market cap: 105,480 INR m at 2026-05-07 (Q4 FY26 earnings presentation, PDF p.24 (NSE price data as on 2026-05-07): price INR 217, 48.61 crore shares, stated market cap INR 10,548 crore = INR 105,480m. Exact 31 March 2026 share count 486,104,814 x INR 217 = INR 105,484.7m; the INR 4.7m (0.004%) gap is presentation rounding. No buyback in FY26; 2:1 bonus shares credited 24 September 2025.)",
       "freeFloat": "Free float: 25.78% (Annual Report 2025-26, PDF p.115: non-promoter holding 12,53,28,540 shares = 25.78% against promoter group 74.22%; checked that promoter and public rows sum to 48,61,04,814 shares.)",
       "physicalAssets": "Physical assets: Deogiri, Kammathuru, Subbarayanahalli and Ramghad mines: asset registered, no free image check yet; Vyasanakere ferroalloy, coke and power plant: asset registered, no free image check yet",
+      "derivedLabels": []
+    },
+    {
+      "name": "Feng Hsin Steel Co., Ltd.",
+      "marketCap": "Market cap: 34,895.97 TWD m at 2026-12-24 (TWSE individual stock profile for 2015 (PDF generated 2026-12-26): closing price TWD 60.0 on 2026-12-24 and paid-in capital NTD 5,815,994,240. At NTD 10 par value that is 581,599,424 shares, agreeing with the FY2025 annual report share count. 581,599,424 x TWD 60.0 = TWD 34,895.97m. No buyback or share-count change between the annual report and the quote date was found in the free filings checked.)",
+      "freeFloat": "Free float: not checked (not found in free filing: the FY2025 English annual report does not state free float; a paid market-data terminal such as Bloomberg or LSEG Workspace would carry the free-float figure.)",
+      "physicalAssets": "Physical assets: Houli steel plant: asset registered, no free image check yet",
       "derivedLabels": []
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "note": "Starter universe for the open-source research tool. 19 international small-cap asset-heavy / orphan names. Every figure states its source and as-of date, or is marked missing as 'not checked' or 'not enough data'.",
+  "note": "Starter universe for the open-source research tool. 20 international small-cap asset-heavy / orphan names. Every figure states its source and as-of date, or is marked missing as 'not checked' or 'not enough data'.",
   "companies": [
     {
       "id": "nittetsu-mining",
@@ -668,6 +668,59 @@
           "page": 115,
           "snippet": "Promoter and Promoter Group 36,07,76,274 74.22"
         }
+      ]
+    },
+    {
+      "id": "feng-hsin",
+      "name": "Feng Hsin Steel Co., Ltd.",
+      "local_name": "豐興鋼鐵股份有限公司",
+      "ticker": "2015",
+      "exchange": "TWSE",
+      "country": "Taiwan",
+      "region": "Taiwan",
+      "sector": "Electric-arc-furnace steelmaking, rebar and sections",
+      "lifecycle": "Mature / cyclical",
+      "market_cap": {
+        "value": "34,895.97",
+        "unit": "TWD m",
+        "as_of": "2026-12-24",
+        "source": "https://www.twse.com.tw/pdf/ch/2015_ch.pdf",
+        "note": "TWSE individual stock profile for 2015 (PDF generated 2026-12-26): closing price TWD 60.0 on 2026-12-24 and paid-in capital NTD 5,815,994,240. At NTD 10 par value that is 581,599,424 shares, agreeing with the FY2025 annual report share count. 581,599,424 x TWD 60.0 = TWD 34,895.97m. No buyback or share-count change between the annual report and the quote date was found in the free filings checked."
+      },
+      "share_count": {
+        "value": 581599424,
+        "unit": "shares",
+        "as_of": "2026-03-29",
+        "source": "https://www.fenghsin.com.tw/Stocks/Annals/FH_Annals114_ENG.pdf",
+        "note": "English FY2025 annual report sections on capital and shareholding: 581,599,424 ordinary shares of NTD 10 par value and paid-in capital NTD 5,815,994,240. No buyback during FY2025 was stated."
+      },
+      "controlling_holder": {
+        "name": "None identified (no presumed controlling or subsidiary relationship stated)",
+        "stake_pct": "5.91 (largest holder, Cheng Chuang Investment)",
+        "as_of": "2026-03-29",
+        "source": "https://www.fenghsin.com.tw/Stocks/Annals/FH_Annals114_ENG.pdf",
+        "note": "English FY2025 annual report Special Notes item 3 states there is no presumed controlling or subsidiary relationship; the largest shareholder, Cheng Chuang Investment, held 34,367,000 shares (5.91%) and the top ten holders held 149,884,251 shares (25.77%)."
+      },
+      "free_float": {
+        "value": null,
+        "source": "https://www.fenghsin.com.tw/Stocks/Annals/FH_Annals114_ENG.pdf",
+        "note": "not found in free filing: the FY2025 English annual report does not state free float; a paid market-data terminal such as Bloomberg or LSEG Workspace would carry the free-float figure."
+      },
+      "listing_check": {
+        "status": "Listed; no takeover, suspension or alert notice found",
+        "as_of": "2026-12-26",
+        "source": "https://www.twse.com.tw/pdf/ch/2015_ch.pdf",
+        "note": "Checked the TWSE individual stock profile for 2015 on 2026-12-26 (listed 1992-05-25, close 2026-12-24) and available TWSE notices; no takeover, suspension or alert notice found."
+      },
+      "thesis": "Taiwan's large electric-arc-furnace rebar producer runs all of its plants in Houli, so the case depends on scrap-to-rebar spreads, domestic construction demand and stable melt-shop utilisation.",
+      "kill_criteria": [
+        "Scrap costs rise faster than rebar and section prices, squeezing electric-arc-furnace spreads for a sustained period.",
+        "Taiwan construction demand weakens enough to cut utilisation at the Houli rolling lines.",
+        "Imported rebar or new domestic capacity forces price concessions in the domestic market.",
+        "Energy costs, carbon charges or environmental orders raise the cost base of the Houli meltshop."
+      ],
+      "assets": [
+        "fenghsin-houli-plant"
       ]
     }
   ]

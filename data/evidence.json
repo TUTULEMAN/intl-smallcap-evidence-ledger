@@ -1620,6 +1620,78 @@
           "snippet": "Market Price Data (NSE) as on 7 May 2026"
         }
       ]
+    },
+    {
+      "id": "E47",
+      "company_id": "feng-hsin",
+      "event_type": "FY2025 annual report: revenue and profit fell; rebar sales 887,420 tonnes",
+      "category": "Operating results",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2026-05-08",
+      "date_as_of": "English annual report published 2026-05-08; financial year ended 2025-12-31",
+      "title_original": "Feng Hsin Steel Co., Ltd. Annual Report 2025 (English version)",
+      "summary_en": "Feng Hsin Steel operates an electric-arc-furnace mini-mill in Houli and reported FY2025 consolidated revenue of NTD 29,035,659 thousand, down from NTD 34,379,324 thousand in FY2024. Net profit was NTD 2,502,212 thousand (FY2024: NTD 2,772,737 thousand) and basic EPS was NTD 3.88 (FY2024: NTD 4.26). Product sales were 1,482,897 tonnes, down 8.07%, including rebar 887,420 tonnes, round bar 313,894 tonnes and merchant bar 281,583 tonnes.",
+      "magnitude_text": "Consolidated revenue NTD 29,035,659 thousand and net profit NTD 2,502,212 thousand; basic EPS NTD 3.88; product sales 1,482,897 tonnes, down 8.07%, of which rebar 887,420 tonnes (all stated in the FY2025 annual report).",
+      "magnitude_pct": 8.07,
+      "magnitude_basis": "product sales volume change (stated); revenue and profit comparison",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English FY2025 annual report fetched from fenghsin.com.tw and read on 2026-12-26; PDF page mapping was unavailable, so this row cites the annual report sections on financial highlights, consolidated statements and product sales rather than PDF pages.",
+      "thesis_effect": "watch",
+      "source_url": "https://www.fenghsin.com.tw/Stocks/Annals/FH_Annals114_ENG.pdf",
+      "source_type": "TWSE MOPS English annual report",
+      "structured_fields": {
+        "fiscal_year": 2025,
+        "prior_fiscal_year": 2024,
+        "revenue_fy2025_ntd_thousand": 29035659,
+        "revenue_fy2024_ntd_thousand": 34379324,
+        "net_profit_fy2025_ntd_thousand": 2502212,
+        "net_profit_fy2024_ntd_thousand": 2772737,
+        "eps_fy2025_ntd": 3.88,
+        "eps_fy2024_ntd": 4.26,
+        "product_sales_tonnes": 1482897,
+        "product_sales_change_pct": 8.07,
+        "rebar_sales_tonnes": 887420,
+        "round_bar_sales_tonnes": 313894,
+        "merchant_bar_sales_tonnes": 281583
+      }
+    },
+    {
+      "id": "E48",
+      "company_id": "feng-hsin",
+      "event_type": "FY2025 annual report: 581.6m shares; no single controlling holder; top ten hold 25.77%",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-05-08",
+      "date_as_of": "English annual report published 2026-05-08; financial year ended 2025-12-31; shareholder data as of 2026-03-29",
+      "title_original": "Feng Hsin Steel Co., Ltd. Annual Report 2025 (English version)",
+      "summary_en": "At 29 March 2026 Feng Hsin had 581,599,424 shares of NTD 10 par value and paid-in capital of NTD 5,815,994,240. No single controlling holder is identified: the largest shareholder, Cheng Chuang Investment, held 34,367,000 shares (5.91%), and the ten largest holders together held 149,884,251 shares (25.77%). The annual report's Special Notes state there is no presumed controlling or subsidiary relationship.",
+      "magnitude_text": "Top ten holders 149,884,251 shares = 25.77% of 581,599,424 shares (derived: sum of the ten holders listed in the annual report divided by shares outstanding; each holding and percentage is stated). Largest holder Cheng Chuang Investment 34,367,000 shares = 5.91% (stated).",
+      "magnitude_pct": 25.77,
+      "magnitude_basis": "shares outstanding (derived top-ten aggregate)",
+      "magnitude_derived": true,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "English FY2025 annual report fetched from fenghsin.com.tw and read on 2026-12-26; this row cites the annual report sections on capital and shareholding and Special Notes item 3 rather than PDF pages because PDF page mapping was unavailable.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.fenghsin.com.tw/Stocks/Annals/FH_Annals114_ENG.pdf",
+      "source_type": "TWSE MOPS English annual report",
+      "structured_fields": {
+        "shareholder_date": "2026-03-29",
+        "shares_outstanding": 581599424,
+        "par_value_ntd": 10,
+        "paid_in_capital_ntd": 5815994240,
+        "largest_holder_shares": 34367000,
+        "largest_holder_pct": 5.91,
+        "top_ten_shares": 149884251,
+        "top_ten_pct": 25.77
+      }
     }
   ]
 }

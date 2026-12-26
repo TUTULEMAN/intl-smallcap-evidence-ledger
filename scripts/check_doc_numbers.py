@@ -88,7 +88,8 @@ def build_facts():
     checks = load("physical_checks.json")
 
     countries = sorted({c["country"] for c in comp})
-    region_count = {r: sum(1 for c in comp if c["region"] == r) for r in ("Japan", "Korea", "Europe", "India")}
+    region_order = [r for r in ("Japan", "Korea", "Europe", "India", "Taiwan", "Thailand") if any(c["region"] == r for c in comp)]
+    region_count = {r: sum(1 for c in comp if c["region"] == r) for r in region_order}
     new = [r for r in rows if r["date"] > ev["last_review_date"]]
     new_cos = {r["company_id"] for r in new}
     new_countries = sorted({c["country"] for c in comp if c["id"] in new_cos})
@@ -145,7 +146,8 @@ def build_facts():
     add("new evidence rows", r"\*\*(\d+)\*\* new evidence rows since the last review", len(new))
     add("companies in starter universe", r"\*\*(\d+)\*\* companies in the starter universe", len(comp))
     add("countries covered", r"\*\*(\d+)\*\* countries \(", len(countries))
-    add("companies by region", r"\((\d+) Japan, (\d+) Korea, (\d+) Europe, (\d+) India\)", (region_count["Japan"], region_count["Korea"], region_count["Europe"], region_count["India"]), ["Japan", "Korea", "Europe", "India"])
+    region_pat = r"\(" + ", ".join(r"(\d+) " + re.escape(r) for r in region_order[:-1]) + (", " if len(region_order) > 1 else "") + r"(\d+) " + re.escape(region_order[-1]) + r"\)"
+    add("companies by region", region_pat, tuple(region_count[r] for r in region_order), region_order)
     add("cited rows in total", r"\*\*(\d+)\*\* cited evidence rows in total", len(rows))
     add("assets with scenes / registered", r"\*\*(\d+)/(\d+)\*\* registered assets", (checked, len(assets)), ["with scenes", "registered"])
     add("point radius", r"within about (\d+) m of (?:a|the) (?:geocoded|recorded) point", m650)
