@@ -715,15 +715,35 @@ function escapeRegExp(s) {
     if (v === "contracts") {
       contractCards = await page.evaluate(() => {
         const clean = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
+        const visible = (el) => {
+          if (!el || el.nodeType !== 1) return false;
+          const cs = getComputedStyle(el);
+          if (cs.display === "none" || cs.visibility === "hidden" || Number(cs.opacity) === 0) return false;
+          if (!el.getClientRects().length) return false;
+          const r = el.getBoundingClientRect();
+          return r.width > 0 && r.height > 0;
+        };
+        const visibleText = (el) => {
+          if (!el || !visible(el)) return "";
+          const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+          const parts = [];
+          let node;
+          while ((node = walker.nextNode())) {
+            const parent = node.parentElement;
+            if (!parent || !visible(parent)) continue;
+            parts.push(node.nodeValue || "");
+          }
+          return clean(parts.join(""));
+        };
         return Array.from(document.querySelectorAll("#view .contract")).map((card) => {
           const h3 = card.querySelector("h3");
-          const kv = Array.from(card.querySelectorAll(".kv span")).map((x) => clean(x.textContent));
+          const kv = Array.from(card.querySelectorAll(".kv > span")).filter(visible).map(visibleText);
           return {
             name: h3 ? clean(h3.textContent) : "",
             marketCap: kv.find((t) => /^Market cap:/.test(t)) || "",
             freeFloat: kv.find((t) => /^Free float:/.test(t)) || "",
             physicalAssets: kv.find((t) => /^Physical assets:/.test(t)) || "",
-            derivedLabels: Array.from(card.querySelectorAll(".kv .derived-label")).map((x) => clean(x.textContent)),
+            derivedLabels: Array.from(card.querySelectorAll(".kv .derived-label")).filter(visible).map(visibleText),
           };
         });
       });

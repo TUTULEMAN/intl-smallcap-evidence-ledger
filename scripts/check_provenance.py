@@ -983,6 +983,10 @@ def validate_static(prov, docs, fixture):
     actual_app = sha256_file("app.js")
     if fixture_app != actual_app:
         fail("static fixture", f'app.js snapshot hash expected="sha256 {fixture_app}" actual="sha256 {actual_app}" - saved DOM snapshot is stale; regenerate it in browser mode')
+    fixture_styles = fixture.get("styles_sha256")
+    actual_styles = sha256_file("styles.css")
+    if fixture_styles != actual_styles:
+        fail("static fixture", f'styles.css snapshot hash expected="sha256 {fixture_styles}" actual="sha256 {actual_styles}" - saved DOM snapshot is stale; regenerate it in browser mode')
 
     bindings = fixture.get("stringBindings")
     if not isinstance(bindings, list) or not bindings:

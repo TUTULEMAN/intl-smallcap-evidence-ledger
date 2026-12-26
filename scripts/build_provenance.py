@@ -83,6 +83,7 @@ def write_dom_snapshot(runner_data):
     fixture = {
         "note": "Saved DOM snapshot fixture for browser-free static provenance checks. Captured from the app.js render in the browser runner; regenerate after an intentional app.js or data change.",
         "app_sha256": hashlib.sha256((ROOT / "app.js").read_bytes()).hexdigest(),
+        "styles_sha256": hashlib.sha256((ROOT / "styles.css").read_bytes()).hexdigest(),
         "stringBindings": runner_data.get("stringBindings", []),
         "filteredStates": [{k: st.get(k) for k in keys} for st in runner_data.get("filteredStates", [])],
         "contractCards": runner_data.get("contractCards", []),
