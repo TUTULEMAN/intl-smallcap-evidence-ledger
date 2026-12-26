@@ -680,6 +680,66 @@
           "platform": "sentinel-2c"
         }
       }
+    },
+    "elvalhalcor-elval-oinofyta-rolling": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "elvalhalcor-symetal-oinofyta-foil": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "elvalhalcor-symetal-mandra-converting": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "elvalhalcor-elval-colour-agios-thomas": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "elvalhalcor-anoxal-agios-thomas": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "elvalhalcor-viomal-nea-artaki": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "elvalhalcor-vepal-thiva": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "elvalhalcor-halcor-oinofyta-casting": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "elvalhalcor-halcor-oinofyta-tubes": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "elvalhalcor-halcor-oinofyta-extrusion": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "elvalhalcor-sofia-med-sofia": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "elvalhalcor-epirus-metalworks-pogoni": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "elvalhalcor-halcor-ntt-oinofyta": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "elvalhalcor-hc-isitma-gebze": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "elvalhalcor-nedzink-budel-dorplein": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
     }
   }
 }

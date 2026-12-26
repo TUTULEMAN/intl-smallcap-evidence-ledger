@@ -35,7 +35,7 @@ EXPECTED_ASSETS = {
     "afrimat": ["afrimat-demaneng-mine", "afrimat-jenkins-mine", "afrimat-nkomati-anthracite-mine", "afrimat-glenover-project", "afrimat-integrated-cement-plant"],
     "kardemir": ["kardemir-karabuk-steelworks", "kardemir-karabuk-coke-plant", "kardemir-karabuk-rail-profile-mill", "kardemir-karabuk-railway-wheel-plant"],
     "cognor": ["cognor-stalowa-wola-steelworks", "cognor-gliwice-steelworks", "cognor-krakow-rolling-mill", "cognor-siemianowice-rolling-mill", "cognor-katowice-om-szopienice-nonferrous-plant", "cognor-wroclaw-zlomrex-scrap-yard", "cognor-jap-bystrice-graphite-plant", "cognor-jap-trinec-graphite-plant"],
-    "elhalcor": ["elvalhalcor-oinofyta-aluminium", "elvalhalcor-thisvi-copper"],
+    "elhalcor": ["elvalhalcor-elval-oinofyta-rolling", "elvalhalcor-symetal-oinofyta-foil", "elvalhalcor-symetal-mandra-converting", "elvalhalcor-elval-colour-agios-thomas", "elvalhalcor-anoxal-agios-thomas", "elvalhalcor-viomal-nea-artaki", "elvalhalcor-vepal-thiva", "elvalhalcor-halcor-oinofyta-casting", "elvalhalcor-halcor-oinofyta-tubes", "elvalhalcor-halcor-oinofyta-extrusion", "elvalhalcor-sofia-med-sofia", "elvalhalcor-epirus-metalworks-pogoni", "elvalhalcor-halcor-ntt-oinofyta", "elvalhalcor-hc-isitma-gebze", "elvalhalcor-nedzink-budel-dorplein"],
 }
 EXPECTED_GEOCODED = {
     "cognor-jap-bystrice-graphite-plant",

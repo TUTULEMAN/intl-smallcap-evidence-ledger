@@ -1395,6 +1395,276 @@
           "snippet": "Czechy 100% 2023-01-01"
         }
       ]
+    },
+    {
+      "id": "elvalhalcor-elval-oinofyta-rolling",
+      "company_id": "elhalcor",
+      "name": "Elval aluminium rolling plant, Oinofyta",
+      "location": "Oinofyta, Viotia, Greece",
+      "asset_type": "Aluminium rolling mill (coils, sheets, strips, circles and brazing alloys)",
+      "source": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+      "source_note": "ElvalHalcor 2025 Annual Report, Aluminium Segment 'Our facilities' (PDF p.24), lists Elval, Oinofyta, Viotia for aluminium rolling with production capacity 450,000 tons/year. The report gives the site and municipality but no coordinates; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+          "page": 24,
+          "pdf_page": 24,
+          "snippet": "Production capacity 450,000 tons/year"
+        }
+      ]
+    },
+    {
+      "id": "elvalhalcor-symetal-oinofyta-foil",
+      "company_id": "elhalcor",
+      "name": "Symetal aluminium foil plant, Oinofyta",
+      "location": "Oinofyta, Viotia, Greece",
+      "asset_type": "Aluminium foil rolling plant",
+      "source": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+      "source_note": "ElvalHalcor 2025 Annual Report, Aluminium Segment 'Our facilities' (PDF p.24), lists Symetal, Oinofyta, Viotia for aluminium foil rolling with production capacity 52,000 tons/year. The report gives the site and municipality but no coordinates; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+          "page": 24,
+          "pdf_page": 24,
+          "snippet": "Production capacity 52,000 tons/year"
+        }
+      ]
+    },
+    {
+      "id": "elvalhalcor-symetal-mandra-converting",
+      "company_id": "elhalcor",
+      "name": "Symetal aluminium foil converting and lacquer plant, Mandra",
+      "location": "Mandra, Attica, Greece",
+      "asset_type": "Aluminium foil converting and lacquer production plant",
+      "source": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+      "source_note": "ElvalHalcor 2025 Annual Report, Aluminium Segment 'Our facilities' (PDF p.24), lists Symetal, Mandra, Attica for aluminium foil converting and lacquer production with production capacity 31,500 tons/year. The report gives the site and municipality but no coordinates; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+          "page": 24,
+          "pdf_page": 24,
+          "snippet": "Production capacity 31,500 tons/year"
+        }
+      ]
+    },
+    {
+      "id": "elvalhalcor-elval-colour-agios-thomas",
+      "company_id": "elhalcor",
+      "name": "Elval Colour aluminium composite panels and coated products plant, Agios Thomas",
+      "location": "Agios Thomas, Viotia, Greece",
+      "asset_type": "Aluminium composite panels and coated aluminium products plant",
+      "source": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+      "source_note": "ElvalHalcor 2025 Annual Report, Aluminium Segment 'Our facilities' (PDF p.24), lists Elval Colour, Agios Thomas, Viotia for aluminium composite panels and coated products. The page gives no production capacity for this facility. The report gives the site and municipality but no coordinates; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+          "page": 24,
+          "pdf_page": 24,
+          "snippet": "Elval Colour Agios Thomas, Viotia"
+        }
+      ]
+    },
+    {
+      "id": "elvalhalcor-anoxal-agios-thomas",
+      "company_id": "elhalcor",
+      "name": "Anoxal aluminium recycling and casting plant, Agios Thomas",
+      "location": "Agios Thomas, Viotia, Greece",
+      "asset_type": "Aluminium recycling and casting plant (billets and slabs)",
+      "source": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+      "source_note": "ElvalHalcor 2025 Annual Report, Aluminium Segment 'Our facilities' (PDF p.25), lists Anoxal, Agios Thomas, Viotia for aluminium recycling and casting with production capacity 50,500 tons/year. The report gives the site and municipality but no coordinates; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+          "page": 25,
+          "pdf_page": 25,
+          "snippet": "Production capacity 50,500 tons/year"
+        }
+      ]
+    },
+    {
+      "id": "elvalhalcor-viomal-nea-artaki",
+      "company_id": "elhalcor",
+      "name": "Viomal aluminium coil and roller-shutter plant, Nea Artaki",
+      "location": "Nea Artaki, Evia, Greece",
+      "asset_type": "Aluminium coil and roller-shutter products plant",
+      "source": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+      "source_note": "ElvalHalcor 2025 Annual Report, Aluminium Segment 'Our facilities' (PDF p.25), lists Viomal, Nea Artaki, Evia for aluminium coil production and roller-shutter products with production capacity 36,500,000 meter long products. The report gives the site and municipality but no coordinates; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+          "page": 25,
+          "pdf_page": 25,
+          "snippet": "Production capacity 36,500,000 meter long products"
+        }
+      ]
+    },
+    {
+      "id": "elvalhalcor-vepal-thiva",
+      "company_id": "elhalcor",
+      "name": "Vepal aluminium coil and sheet coating plant, Thiva",
+      "location": "Thiva, Viotia, Greece",
+      "asset_type": "Aluminium coil and sheet painting and coating plant",
+      "source": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+      "source_note": "ElvalHalcor 2025 Annual Report, Aluminium Segment 'Our facilities' (PDF p.25), lists Vepal, Thiva, Viotia for aluminium sheet painting with production capacity 65,000 MT/year. The report gives the site and municipality but no coordinates; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+          "page": 25,
+          "pdf_page": 25,
+          "snippet": "Production capacity 65,000 MT/year"
+        }
+      ]
+    },
+    {
+      "id": "elvalhalcor-halcor-oinofyta-casting",
+      "company_id": "elhalcor",
+      "name": "Halcor copper casting and recycling plant, Oinofyta",
+      "location": "Oinofyta, Viotia, Greece",
+      "asset_type": "Copper, brass and alloy casting and recycling plant (billets and slabs)",
+      "source": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+      "source_note": "ElvalHalcor 2025 Annual Report, Copper Segment 'Our facilities' (PDF p.38), lists Halcor, Oinofyta, Viotia for casting and recycling of copper, brass and other alloy billets and slabs with production capacity 180,000 tons/year. The report gives the site and municipality but no coordinates; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+          "page": 38,
+          "pdf_page": 38,
+          "snippet": "Production capacity 180,000 tons/year"
+        }
+      ]
+    },
+    {
+      "id": "elvalhalcor-halcor-oinofyta-tubes",
+      "company_id": "elhalcor",
+      "name": "Halcor copper tubes plant, Oinofyta",
+      "location": "Oinofyta, Viotia, Greece",
+      "asset_type": "Copper tube plant (inner-grooved, insulated, clad and plain tubes)",
+      "source": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+      "source_note": "ElvalHalcor 2025 Annual Report, Copper Segment 'Our facilities' (PDF p.38), lists Halcor, Oinofyta, Viotia for copper tube production with production capacity 80,000 tons/year. The report gives the site and municipality but no coordinates; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+          "page": 38,
+          "pdf_page": 38,
+          "snippet": "Production capacity 80,000 tons/year"
+        }
+      ]
+    },
+    {
+      "id": "elvalhalcor-halcor-oinofyta-extrusion",
+      "company_id": "elhalcor",
+      "name": "Halcor brass and copper alloys extrusion plant, Oinofyta",
+      "location": "Oinofyta, Viotia, Greece",
+      "asset_type": "Brass and copper alloys extrusion plant (rods, tubes, bars, profiles and wire)",
+      "source": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+      "source_note": "ElvalHalcor 2025 Annual Report, Copper Segment 'Our facilities' (PDF p.38), lists Halcor, Oinofyta, Viotia for brass and copper alloys extrusion with production capacity 40,000 tons/year. The report gives the site and municipality but no coordinates; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+          "page": 38,
+          "pdf_page": 38,
+          "snippet": "Production capacity 40,000 tons/year"
+        }
+      ]
+    },
+    {
+      "id": "elvalhalcor-sofia-med-sofia",
+      "company_id": "elhalcor",
+      "name": "Sofia Med copper and copper alloys rolling and extrusion plant, Sofia",
+      "location": "Sofia, Bulgaria",
+      "asset_type": "Copper and copper alloy rolling and extrusion plant",
+      "source": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+      "source_note": "ElvalHalcor 2025 Annual Report, Copper Segment 'Our facilities' (PDF p.38), lists Sofia Med, Sofia, Bulgaria for copper and copper alloys rolling and extrusion with production capacity 145,000 tons/year. The group composition table lists Sofia Med as an 89.56% industrial subsidiary. The report gives the city but no coordinates; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+          "page": 38,
+          "pdf_page": 38,
+          "snippet": "Production capacity 145,000 tons/year"
+        }
+      ]
+    },
+    {
+      "id": "elvalhalcor-epirus-metalworks-pogoni",
+      "company_id": "elhalcor",
+      "name": "Epirus Metalworks coin-blank plant, Pogoni",
+      "location": "Pogoni, Ioannina, Greece",
+      "asset_type": "Coin blanks, rings, circles and case and bullet cup plant",
+      "source": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+      "source_note": "ElvalHalcor 2025 Annual Report, Copper Segment 'Our facilities' (PDF p.39), lists Epirus Metalworks, Pogoni, Ioannina for coin blanks, rings, circles and case and bullet cups with production capacity 12,000 tons/year. The group composition table lists Epirus Metalworks as a 92.73% industrial subsidiary. The report gives the site and municipality but no coordinates; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+          "page": 39,
+          "pdf_page": 39,
+          "snippet": "Production capacity 12,000 tons/year"
+        }
+      ]
+    },
+    {
+      "id": "elvalhalcor-halcor-ntt-oinofyta",
+      "company_id": "elhalcor",
+      "name": "Halcor NTT finned-tube plant, Oinofyta",
+      "location": "Oinofyta, Viotia, Greece",
+      "asset_type": "Finned copper tube plant (enhanced inner and outer surfaces)",
+      "source": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+      "source_note": "ElvalHalcor 2025 Annual Report, Copper Segment 'Our facilities' (PDF p.39), lists Halcor NTT, Oinofyta, Viotia for tubes with enhanced inner and outer surfaces with production capacity 1,200 tons/year. The group composition table lists Halcor NTT as a 50% joint venture. The report gives the site and municipality but no coordinates; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+          "page": 39,
+          "pdf_page": 39,
+          "snippet": "Production capacity 1,200 tons/year"
+        }
+      ]
+    },
+    {
+      "id": "elvalhalcor-hc-isitma-gebze",
+      "company_id": "elhalcor",
+      "name": "HC Isitma coated copper tube plant, Gebze",
+      "location": "Gebze, Turkey",
+      "asset_type": "Coated copper tube and HVAC tube insulation plant",
+      "source": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+      "source_note": "ElvalHalcor 2025 Annual Report, Copper Segment 'Our facilities' (PDF p.39), lists HC Isitma, Gebze (Turkey), for Ecutherm, coated copper tubes and polypropylene A/C drain hoses with production capacity 10,000,000 meters/year (around 2,000 tons/year). The group composition table lists HC Isitma as a 50% joint venture with Cantas A.S. The report gives the district and country but no coordinates; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+          "page": 39,
+          "pdf_page": 39,
+          "snippet": "Production capacity 10,000,000 meters/year"
+        }
+      ]
+    },
+    {
+      "id": "elvalhalcor-nedzink-budel-dorplein",
+      "company_id": "elhalcor",
+      "name": "NedZink titanium zinc rolling plant, Budel-Dorplein",
+      "location": "Budel-Dorplein, The Netherlands",
+      "asset_type": "Titanium zinc rolling plant",
+      "source": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+      "source_note": "ElvalHalcor 2025 Annual Report, Copper Segment 'Our facilities' (PDF p.39), lists NedZink, Budel-Dorplein (The Netherlands), for titanium zinc rolling products with production capacity 36,000 tons/year. The group composition table lists NedZink as a 50% joint venture. The report gives the town and country but no coordinates; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+          "page": 39,
+          "pdf_page": 39,
+          "snippet": "Production capacity 36,000 tons/year"
+        }
+      ]
     }
   ]
 }

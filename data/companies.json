@@ -1766,6 +1766,91 @@
           "snippet": "Zawarcie umowy objęcia Akcji oznaczonych jako akcje emisji nr 16"
         }
       ]
+    },
+    {
+      "id": "elhalcor",
+      "name": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A.",
+      "local_name": "ΕΛΒΑΛΧΑΛΚΟΡ ΕΛΛΗΝΙΚΗ ΒΙΟΜΗΧΑΝΙΑ ΧΑΛΚΟΥ ΚΑΙ ΑΛΟΥΜΙΝΙΟΥ Α.Ε.",
+      "ticker": "ELHA",
+      "exchange": "Euronext Athens",
+      "country": "Greece",
+      "region": "Europe",
+      "sector": "Aluminium and copper rolling, extrusion and recycling",
+      "lifecycle": "Mature / cyclical",
+      "market_cap": {
+        "value": "1,315.17",
+        "unit": "EUR m",
+        "as_of": "2026-12-23",
+        "source": "https://athens.euronext.com/sites/default/files/2026-12/DOL-2026-244%20%2823%20Dec%29.pdf",
+        "note": "Euronext Athens Daily Official List for Wednesday 23 December 2026 (Trading Day No. 244), Section 2 ELVALHALCOR (CR) row: closing price EUR 3.025, change -2.10%, volume 684,799 shares, 1,551 trades, turnover EUR 2,093,943.04 and Company Market Value EUR 1,315,165.32 thousand. Official exchange bulletin, no third-party page. Market cap 434,765,396 shares x EUR 3.025 = EUR 1,315.1653229m, stated 1,315.17m rounded to 0.01m; the Daily Official List market value matches. Euronext Athens had no trading session on 24 December 2026 (Christmas Eve) and 25 December 2026, so 23 December 2026 is the last session before 2026-12-26 and the price date is 3 days before 2026-12-26; the next session is 28 December 2026. Own shares are not deducted, matching the Daily Official List market value, which uses 434,765,396 shares.",
+        "value_check": {
+          "price_local": 3.025,
+          "price_as_of": "2026-12-23",
+          "share_count": 434765396,
+          "rounding_m": 0.01
+        }
+      },
+      "share_count": {
+        "value": 434765396,
+        "unit": "shares",
+        "as_of": "2026-07-22",
+        "source": "https://www.elvalhalcor.com/media/p14hokxm/elvalhalcor_interim_financial_statements_6m_2026_en.pdf",
+        "note": "Interim financial report for the period ended 30 June 2026, note 17 (events after the balance sheet date): 59,523,810 new ordinary shares were issued at EUR 4.20 per share in July 2026, raising EUR 250 million; after completion the total paid-in share capital is 434,765,396 shares and trading of the new shares on Euronext Athens began on 22 July 2026. The 2025 annual report reported 375,241,586 shares at 31 December 2025. The Euronext Athens Daily Official List for 23 December 2026 lists 434,765,396 shares for ELVALHALCOR (CR)."
+      },
+      "controlling_holder": {
+        "name": "Viohalco S.A./NV (Belgium)",
+        "stake_pct": "73.17%",
+        "as_of": "2026-07-22",
+        "source": "https://www.elvalhalcor.com/media/iuebprxc/2026-07-29-symmetoxi-viohalco-orthi-epanalipsi-en.pdf",
+        "note": "Viohalco announcement dated 24 July 2026 (corrected repetition published 29 July 2026): as of 22 July 2026 Viohalco directly holds 318,111,475 ordinary registered dematerialised shares with voting rights out of a total of 434,765,396 shares, corresponding to 73.17% of voting rights, down from 84.78% before the July 2026 capital increase. 318,111,475 / 434,765,396 = 73.17% (derived). ElvalHalcor's 2025 annual report identifies Viohalco as the parent company. No other holder above 5% was found in the filings read."
+      },
+      "free_float": {
+        "value": "26.46%",
+        "as_of": "2026-12-21",
+        "source": "https://athens.euronext.com/sites/default/files/hermes_3/2026-12/en/1a87053b-dbe3-4c34-8705-3bdbe3ac3418/377_8957_2026_English_2.pdf",
+        "note": "(derived) No published free-float percentage was found in the filings read. Total shares 434,765,396 minus Viohalco 318,111,475 shares (73.17%) minus own shares 1,625,714 (0.3739%, held after purchases on 14-18 December 2026 per the announcement dated 21 December 2026) = 115,028,207 shares = 26.46%. Non-public block = 318,111,475 + 1,625,714 = 319,737,189 shares = 73.54%. Check: 115,028,207 + 319,737,189 = 434,765,396; 26.46% + 73.54% = 100.00% within 0.01pp. Own shares are excluded from free float. The 2025 annual report reported 853,035 own shares (0.2273%) at 31 December 2025."
+      },
+      "ownership_check": {
+        "free_float_shares": 115028207,
+        "non_public_shares": 319737189,
+        "total_shares": 434765396,
+        "non_public_pct": 73.54,
+        "controlling_holder_shares": 318111475,
+        "controlling_holder_pct": 73.17,
+        "rounding_pp": 0.01
+      },
+      "listing_check": {
+        "status": "Listed and trading on Euronext Athens (ELHA, ISIN GRS281003004); no suspension, delisting notice or active takeover offer found",
+        "as_of": "2026-12-26",
+        "source": "https://athens.euronext.com/en/market-data/instruments/stocks/ELHA",
+        "note": "The Euronext Athens instrument page shows ELVALHALCOR HELLENIC COPPER AND ALUMINIUM INDUSTRY S.A. traded on Euronext Athens under ELHA (Greek ΕΛΧΑ, written ELXA in the brief) with ISIN GRS281003004. The official Daily Official List for 23 December 2026 shows the ELVALHALCOR (CR) share row trading with closing price EUR 3.025 and volume 684,799 shares. Latest company announcements checked on 26 December 2026 (9M 2026 results on 18 November 2026; own-share purchases announced 30 November, 7 December, 14 December and 21 December 2026) show no suspension, delisting notice or takeover offer. The July 2026 EUR 250m capital increase was a cash share issue, not a control offer."
+      },
+      "thesis": "ElvalHalcor is a vertically integrated aluminium and copper processor with 15 production plants in Greece, Bulgaria, Turkey and the Netherlands; 9M 2026 sales rose 21.2% to EUR 3.32bn, a-EBITDA rose to EUR 209.1m and net profit attributable reached EUR 168.3m, while the July 2026 EUR 250m equity raise lowered net debt and Viohalco holds 73.17%.",
+      "kill_criteria": [
+        "Aluminium or copper prices, energy costs or scrap availability move against the group and keep a-EBITDA below the 2025 level or squeeze the 9M 2026 margin.",
+        "European packaging, automotive, construction or HVAC demand weakens and the new rolling and recycling capacity cannot earn its cost of capital.",
+        "Sofia Med, the Halcor copper tube and extrusion plants, or the NedZink and HC Isitma joint ventures suffer operational, trade or regulatory setbacks.",
+        "Further share issues, buybacks or related-party transactions with Viohalco, or a 2027 market downturn, weaken per-share value for minorities."
+      ],
+      "assets": [
+        "elvalhalcor-elval-oinofyta-rolling",
+        "elvalhalcor-symetal-oinofyta-foil",
+        "elvalhalcor-symetal-mandra-converting",
+        "elvalhalcor-elval-colour-agios-thomas",
+        "elvalhalcor-anoxal-agios-thomas",
+        "elvalhalcor-viomal-nea-artaki",
+        "elvalhalcor-vepal-thiva",
+        "elvalhalcor-halcor-oinofyta-casting",
+        "elvalhalcor-halcor-oinofyta-tubes",
+        "elvalhalcor-halcor-oinofyta-extrusion",
+        "elvalhalcor-sofia-med-sofia",
+        "elvalhalcor-epirus-metalworks-pogoni",
+        "elvalhalcor-halcor-ntt-oinofyta",
+        "elvalhalcor-hc-isitma-gebze",
+        "elvalhalcor-nedzink-budel-dorplein"
+      ],
+      "not_verified": "All 15 production-plant assets are recorded at the site or municipality named in the 2025 annual report; no filing read gives coordinates, so all are recorded without coordinates and not geocoded. NedZink (50%), HC Isitma (50%) and Halcor NTT (50%) are joint ventures, and three Halcor production units share the Oinofyta site; the annual report counts these 15 production plants in four countries. Individual plant street addresses, land areas and current 2026 capacities are not verified. The exact number of own shares after 18 December 2026 and Viohalco's stake after that date are not verified. No independent published free-float percentage was found; the 26.46% free float is derived from total shares, Viohalco's 24 July 2026 notification and the 21 December 2026 own-share announcement. Ticker ELXA in the brief is written ΕΛΧΑ in Greek and ELHA in English on Euronext Athens; ELHA is used here. FY2025 revenue by plant and any post-June 2026 share-count changes other than the July capital increase are not verified.",
+      "pdf_citations": []
     }
   ]
 }

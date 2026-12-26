@@ -163,6 +163,34 @@
     {
       "view": "changed",
       "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[81].event_type",
+      "tokens": [
+        "2026",
+        "250",
+        "59,523,810",
+        "4.20",
+        "434,765,396",
+        "318,111,475",
+        "73.17%",
+        "1,625,714",
+        "0.3739%",
+        "21",
+        "2026",
+        "115,028,207",
+        "26.46%"
+      ],
+      "text": "July 2026 EUR 250m capital increase: 59,523,810 new shares at EUR 4.20, total 434,765,396 shares; Viohalco 318,111,475 (73.17%); own shares 1,625,714 (0.3739%) at 21 Dec 2026; derived free float 115,028,207 (26.46%)"
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
       "field": "companies[32].ticker",
       "tokens": [],
       "text": "COG"
@@ -222,6 +250,30 @@
         "629"
       ],
       "text": "H1 FY2027 interim results: revenue up 20%; underlying profit up; order book £629m"
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[79].event_type",
+      "tokens": [
+        "9",
+        "2026",
+        "3,322,727",
+        "+21.2%",
+        "290,823",
+        "209,121",
+        "211,299",
+        "168,276",
+        "0.4314"
+      ],
+      "text": "9M 2026 results: sales EUR 3,322,727k (+21.2%), EBITDA EUR 290,823k, a-EBITDA EUR 209,121k, profit before tax EUR 211,299k, profit attributable EUR 168,276k, EPS EUR 0.4314"
     },
     {
       "view": "changed",
@@ -985,6 +1037,34 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[81].event_type",
+      "tokens": [
+        "2026",
+        "250",
+        "59,523,810",
+        "4.20",
+        "434,765,396",
+        "318,111,475",
+        "73.17%",
+        "1,625,714",
+        "0.3739%",
+        "21",
+        "2026",
+        "115,028,207",
+        "26.46%"
+      ],
+      "text": "July 2026 EUR 250m capital increase: 59,523,810 new shares at EUR 4.20, total 434,765,396 shares; Viohalco 318,111,475 (73.17%); own shares 1,625,714 (0.3739%) at 21 Dec 2026; derived free float 115,028,207 (26.46%)"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[32].ticker",
       "tokens": [],
       "text": "COG"
@@ -1044,6 +1124,30 @@
         "629"
       ],
       "text": "H1 FY2027 interim results: revenue up 20%; underlying profit up; order book £629m"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[79].event_type",
+      "tokens": [
+        "9",
+        "2026",
+        "3,322,727",
+        "+21.2%",
+        "290,823",
+        "209,121",
+        "211,299",
+        "168,276",
+        "0.4314"
+      ],
+      "text": "9M 2026 results: sales EUR 3,322,727k (+21.2%), EBITDA EUR 290,823k, a-EBITDA EUR 209,121k, profit before tax EUR 211,299k, profit attributable EUR 168,276k, EPS EUR 0.4314"
     },
     {
       "view": "dec-Hold",
@@ -1266,6 +1370,29 @@
         "25"
       ],
       "text": "H1 2026 results: statutory loss after £25m impairment; dividend cut"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[80].event_type",
+      "tokens": [
+        "2025",
+        "3,614,517",
+        "156,811",
+        "103,437",
+        "15",
+        "4",
+        "12",
+        "1"
+      ],
+      "text": "FY2025 annual report: revenue EUR 3,614,517k, operating profit EUR 156,811k, net profit attributable EUR 103,437k; 15 production plants in 4 countries (12 Greece, 1 each Turkey, Bulgaria, Netherlands)"
     },
     {
       "view": "dec-Hold",
@@ -2072,6 +2199,13 @@
       "field": "companies[31].ticker",
       "tokens": [],
       "text": "KRDMD"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
     },
     {
       "view": "dec-Hold",
@@ -3268,6 +3402,206 @@
     {
       "view": "ledger",
       "file": "data/evidence.json",
+      "field": "rows[81].date",
+      "tokens": [
+        "2026-12-21"
+      ],
+      "text": "2026-12-21NEW"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[33].exchange",
+      "tokens": [],
+      "text": "Euronext Athens"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[81].event_type",
+      "tokens": [
+        "2026",
+        "250",
+        "59,523,810",
+        "4.20",
+        "434,765,396",
+        "318,111,475",
+        "73.17%",
+        "1,625,714",
+        "0.3739%",
+        "21",
+        "2026",
+        "115,028,207",
+        "26.46%"
+      ],
+      "text": "July 2026 EUR 250m capital increase: 59,523,810 new shares at EUR 4.20, total 434,765,396 shares; Viohalco 318,111,475 (73.17%); own shares 1,625,714 (0.3739%) at 21 Dec 2026; derived free float 115,028,207 (26.46%)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[81].title_original",
+      "tokens": [
+        "21",
+        "2026",
+        "24",
+        "2026",
+        "30",
+        "2026"
+      ],
+      "text": "Announcement – Purchase of Own Shares (21 December 2026); Announcement – Viohalco major holdings (24 July 2026); Interim Financial Report for the period ending 30 June 2026"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[81].summary_en",
+      "tokens": [
+        "30",
+        "2026",
+        "4",
+        "2026",
+        "2026",
+        "59,523,810",
+        "4.20",
+        "250",
+        "434,765,396",
+        "22",
+        "2026",
+        "24",
+        "2026",
+        "22",
+        "2026,",
+        "318,111,475",
+        "434,765,396,",
+        "73.17%",
+        "84.78%",
+        "21",
+        "2026",
+        "4,500",
+        "14",
+        "18",
+        "2026",
+        "1,625,714,",
+        "0.3739%",
+        "1,625,714",
+        "318,111,475",
+        "319,737,189",
+        "73.54%",
+        "434,765,396",
+        "319,737,189",
+        "115,028,207",
+        "26.46%",
+        "26.46%",
+        "73.54%",
+        "100.00%"
+      ],
+      "text": "ElvalHalcor's interim financial report for the period ended 30 June 2026 (published 4 September 2026) reports that a July 2026 cash capital increase issued 59,523,810 new ordinary shares at EUR 4.20 per share, raising EUR 250 million, and that total paid-in share capital became 434,765,396 shares; trading of the new shares began on 22 July 2026. Viohalco's announcement dated 24 July 2026 reports that, as of 22 July 2026, it directly holds 318,111,475 shares out of 434,765,396, or 73.17% of voting rights, down from 84.78% before the issue. ElvalHalcor's own-share announcement dated 21 December 2026 reports 4,500 shares bought on 14-18 December 2026 and aggregate own shares of 1,625,714, or 0.3739% of total shares. Derived: own shares 1,625,714 plus Viohalco 318,111,475 = 319,737,189 non-public shares (73.54%); free float = 434,765,396 - 319,737,189 = 115,028,207 shares (26.46%); 26.46% + 73.54% = 100.00%."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[81].magnitude_text",
+      "tokens": [
+        "434,765,396",
+        "318,111,475",
+        "73.17%",
+        "1,625,714",
+        "0.3739%",
+        "21",
+        "2026",
+        "115,028,207",
+        "26.46%",
+        "319,737,189",
+        "73.54%"
+      ],
+      "text": "Post-offer total shares 434,765,396; Viohalco 318,111,475 shares (73.17%); own shares 1,625,714 (0.3739%) at 21 December 2026; derived free float 115,028,207 shares (26.46%) and non-public block 319,737,189 shares (73.54%)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[81].confidence_note",
+      "tokens": [
+        "21",
+        "2026",
+        "24",
+        "2026",
+        "6",
+        "2026"
+      ],
+      "text": "Own-share announcement dated 21 December 2026 read; Viohalco announcement dated 24 July 2026 read; interim financial report for 6M 2026 read; PDF metadata dates match the cited dates within one day."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[81].source_type",
+      "tokens": [
+        "6",
+        "2026"
+      ],
+      "text": "Own-share purchase announcement (English, PDF) with Viohalco ownership announcement and 6M 2026 interim report"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[81].extra_sources[0].label",
+      "tokens": [
+        "24",
+        "2026"
+      ],
+      "text": "Viohalco announcement on major holdings after the capital increase, 24 July 2026 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[81].extra_sources[1].label",
+      "tokens": [
+        "30",
+        "2026"
+      ],
+      "text": "ElvalHalcor interim financial report for the period ending 30 June 2026 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[81].extra_sources[2].label",
+      "tokens": [
+        "2025"
+      ],
+      "text": "ElvalHalcor Annual Report 2025 PDF version (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[81].source_url",
+      "tokens": [
+        "3",
+        "2026",
+        "12",
+        "1",
+        "87053",
+        "3",
+        "4",
+        "34",
+        "8705",
+        "3",
+        "3",
+        "3418",
+        "377",
+        "8957",
+        "2026",
+        "2"
+      ],
+      "text": "https://athens.euronext.com/sites/default/files/hermes_3/2026-12/en/1a87053b-dbe3-4c34-8705-3bdbe3ac3418/377_8957_2026_English_2.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
       "field": "rows[78].date",
       "tokens": [
         "2026-12-18"
@@ -3858,6 +4192,199 @@
         "1795525553"
       ],
       "text": "https://cultured-aardwolf.files.svdcdn.com/production/FY27-Interim-Statement.pdf?dm=1795525553"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[79].date",
+      "tokens": [
+        "2026-11-18"
+      ],
+      "text": "2026-11-18NEW"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[33].exchange",
+      "tokens": [],
+      "text": "Euronext Athens"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[79].event_type",
+      "tokens": [
+        "9",
+        "2026",
+        "3,322,727",
+        "+21.2%",
+        "290,823",
+        "209,121",
+        "211,299",
+        "168,276",
+        "0.4314"
+      ],
+      "text": "9M 2026 results: sales EUR 3,322,727k (+21.2%), EBITDA EUR 290,823k, a-EBITDA EUR 209,121k, profit before tax EUR 211,299k, profit attributable EUR 168,276k, EPS EUR 0.4314"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[79].title_original",
+      "tokens": [
+        "9",
+        "26",
+        "18",
+        "2026"
+      ],
+      "text": "9M’26 ΟΙΚΟΝΟΜΙΚΑ ΑΠΟΤΕΛΕΣΜΑΤΑ – ΔΕΛΤΙΟ ΤΥΠΟΥ (Αθήνα, 18 Νοεμβρίου 2026)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[79].summary_en",
+      "tokens": [
+        "9",
+        "2026",
+        "3,322,727",
+        "9",
+        "2025",
+        "2,741,542",
+        "290,823",
+        "191,032",
+        "209,121",
+        "189,165",
+        "211,299",
+        "115,837",
+        "168,276",
+        "93,644",
+        "0.4314",
+        "0.2500",
+        "1.642",
+        "186",
+        "1.401",
+        "721",
+        "1.680",
+        "541",
+        "1.339",
+        "822",
+        "3.322",
+        "727",
+        "2.741",
+        "542",
+        "1,642,186",
+        "1,401,721",
+        "1,680,541",
+        "1,339,822",
+        "3,322,727",
+        "2,741,542,",
+        "177.441",
+        "123.421",
+        "113.382",
+        "67.611",
+        "290.823",
+        "191.032",
+        "177,441",
+        "123,421",
+        "113,382",
+        "67,611",
+        "290,823",
+        "191,032,",
+        "138.090",
+        "116.314",
+        "71.031",
+        "72.852",
+        "209.121",
+        "189.165",
+        "138,090",
+        "116,314",
+        "71,031",
+        "72,852",
+        "209,121",
+        "189,165,",
+        "211,3",
+        "115,8",
+        "211.3",
+        "115.8",
+        "168,3",
+        "0,4314",
+        "93,6",
+        "0,2500",
+        "168.3",
+        "0.4314",
+        "93.6",
+        "0.2500"
+      ],
+      "text": "ElvalHalcor's Greek 9M 2026 trading update reports consolidated sales of EUR 3,322,727 thousand (9M 2025: EUR 2,741,542 thousand), EBITDA of EUR 290,823 thousand (EUR 191,032 thousand), a-EBITDA of EUR 209,121 thousand (EUR 189,165 thousand), profit before tax of EUR 211,299 thousand (EUR 115,837 thousand) and profit after tax attributable to the company's shareholders of EUR 168,276 thousand (EUR 93,644 thousand), or EUR 0.4314 per share (EUR 0.2500). Original Greek wording: \"Πωλήσεις 1.642.186 1.401.721 1.680.541 1.339.822 3.322.727 2.741.542\" (translation: Sales, aluminium 1,642,186 and 1,401,721; copper 1,680,541 and 1,339,822; total 3,322,727 and 2,741,542, EUR thousand); \"EBITDA 177.441 123.421 113.382 67.611 290.823 191.032\" (translation: EBITDA, aluminium 177,441 and 123,421; copper 113,382 and 67,611; total 290,823 and 191,032, EUR thousand); \"a-EBITDA* 138.090 116.314 71.031 72.852 209.121 189.165\" (translation: a-EBITDA, aluminium 138,090 and 116,314; copper 71,031 and 72,852; total 209,121 and 189,165, EUR thousand); \"Τα κέρδη προ φόρων ανήλθαν στα 211,3 εκατ. ευρώ, έναντι 115,8 εκατ. ευρώ την αντίστοιχη περίοδο του προηγούμενου έτους\" (translation: profit before tax amounted to EUR 211.3 million, against EUR 115.8 million in the corresponding period last year); \"τα κέρδη που αναλογούν στους μετόχους της εταιρείας ανήλθαν σε 168,3 εκατ. ευρώ, ή 0,4314 ευρώ ανά μετοχή, έναντι 93,6 εκατ. ευρώ και 0,2500 ευρώ\" (translation: profit attributable to the company's shareholders amounted to EUR 168.3 million, or EUR 0.4314 per share, against EUR 93.6 million and EUR 0.2500)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[79].magnitude_text",
+      "tokens": [
+        "9",
+        "2026",
+        "3,322,727",
+        "9",
+        "2025",
+        "2,741,542",
+        "+21.2%",
+        "290,823",
+        "209,121",
+        "168,276",
+        "0.4314"
+      ],
+      "text": "9M 2026 sales EUR 3,322,727 thousand (9M 2025: EUR 2,741,542 thousand; +21.2%), EBITDA EUR 290,823 thousand, a-EBITDA EUR 209,121 thousand and profit attributable to shareholders EUR 168,276 thousand, or EUR 0.4314 per share."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[79].confidence_note",
+      "tokens": [
+        "9",
+        "2026",
+        "18",
+        "2026",
+        "2026-11-18"
+      ],
+      "text": "Greek 9M 2026 press release checked; English version dated 18 November 2026 cross-checked; PDF metadata date 2026-11-18."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[79].source_type",
+      "tokens": [
+        "9",
+        "2026"
+      ],
+      "text": "9M 2026 trading update press release (Greek, PDF; English version cross-checked)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[79].extra_sources[0].label",
+      "tokens": [
+        "9",
+        "2026"
+      ],
+      "text": "English 9M 2026 trading update press release (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[79].source_url",
+      "tokens": [
+        "2",
+        "9",
+        "26"
+      ],
+      "text": "https://www.elvalhalcor.com/media/uyelr2px/press-release-gr_9m26.pdf"
     },
     {
       "view": "ledger",
@@ -6134,6 +6661,131 @@
         "26"
       ],
       "text": "https://assets.ctfassets.net/eta2vegx3yuv/2rWEEA1Jczf9OVifP1MPsn/b7fcc19a76324c3ee5d6125fa8b3cf2b/Ibstock-HY26-Results.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[80].date",
+      "tokens": [
+        "2026-08-04"
+      ],
+      "text": "2026-08-04"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[33].exchange",
+      "tokens": [],
+      "text": "Euronext Athens"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[80].event_type",
+      "tokens": [
+        "2025",
+        "3,614,517",
+        "156,811",
+        "103,437",
+        "15",
+        "4",
+        "12",
+        "1"
+      ],
+      "text": "FY2025 annual report: revenue EUR 3,614,517k, operating profit EUR 156,811k, net profit attributable EUR 103,437k; 15 production plants in 4 countries (12 Greece, 1 each Turkey, Bulgaria, Netherlands)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[80].title_original",
+      "tokens": [
+        "2025"
+      ],
+      "text": "ElvalHalcor Annual Report 2025 – Beyond Metals Shaping Tomorrow"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[80].summary_en",
+      "tokens": [
+        "2025",
+        "3,614,517",
+        "2024",
+        "3,438,452",
+        "156,811",
+        "2024",
+        "176,595",
+        "103,437",
+        "2024",
+        "103,209",
+        "15",
+        "4",
+        "12",
+        "428",
+        "2025,",
+        "3.4%",
+        "2024",
+        "148.7",
+        "87.3"
+      ],
+      "text": "ElvalHalcor's 2025 annual report reports consolidated revenue of EUR 3,614,517 thousand (2024: EUR 3,438,452 thousand), operating profit of EUR 156,811 thousand (2024: EUR 176,595 thousand) and profit after tax attributable to owners of the company of EUR 103,437 thousand (2024: EUR 103,209 thousand). It reports 15 production plants in 4 countries: 12 in Greece, one in Turkey (HC Isitma, a joint venture), one in Bulgaria (Sofia Med) and one in the Netherlands (NedZink, a joint venture). Aluminium sales volumes reached 428 thousand tonnes in 2025, up 3.4% from 2024; aluminium segment adjusted EBITDA was EUR 148.7 million and copper segment adjusted EBITDA was EUR 87.3 million."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[80].magnitude_text",
+      "tokens": [
+        "2025",
+        "3,614,517",
+        "156,811",
+        "103,437",
+        "15",
+        "12",
+        "1",
+        "1",
+        "1",
+        "428",
+        "+3.4%"
+      ],
+      "text": "FY2025 revenue EUR 3,614,517 thousand; operating profit EUR 156,811 thousand; net profit attributable EUR 103,437 thousand; 15 production plants in four countries (12 Greece, 1 Turkey, 1 Bulgaria, 1 Netherlands); aluminium sales volume 428 thousand tonnes (+3.4%)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[80].confidence_note",
+      "tokens": [
+        "2025",
+        "30",
+        "2026",
+        "2026-08-04"
+      ],
+      "text": "English 2025 annual report checked; financial statements approved for publication on 30 March 2026; PDF metadata date 2026-08-04."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[80].source_type",
+      "tokens": [],
+      "text": "Annual report and consolidated financial statements (English, PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[80].source_url",
+      "tokens": [
+        "1",
+        "1",
+        "2025",
+        "5%"
+      ],
+      "text": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf"
     },
     {
       "view": "ledger",
@@ -19417,6 +20069,469 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[33].exchange",
+      "tokens": [],
+      "text": "Euronext Athens"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[33].thesis",
+      "tokens": [
+        "15",
+        "9",
+        "2026",
+        "21.2%",
+        "3.32",
+        "209.1",
+        "168.3",
+        "2026",
+        "250",
+        "73.17%"
+      ],
+      "text": "ElvalHalcor is a vertically integrated aluminium and copper processor with 15 production plants in Greece, Bulgaria, Turkey and the Netherlands; 9M 2026 sales rose 21.2% to EUR 3.32bn, a-EBITDA rose to EUR 209.1m and net profit attributable reached EUR 168.3m, while the July 2026 EUR 250m equity raise lowered net debt and Viohalco holds 73.17%."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[33].kill_criteria[0]",
+      "tokens": [
+        "2025",
+        "9",
+        "2026"
+      ],
+      "text": "Aluminium or copper prices, energy costs or scrap availability move against the group and keep a-EBITDA below the 2025 level or squeeze the 9M 2026 margin."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[33].kill_criteria[1]",
+      "tokens": [],
+      "text": "European packaging, automotive, construction or HVAC demand weakens and the new rolling and recycling capacity cannot earn its cost of capital."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[33].kill_criteria[2]",
+      "tokens": [],
+      "text": "Sofia Med, the Halcor copper tube and extrusion plants, or the NedZink and HC Isitma joint ventures suffer operational, trade or regulatory setbacks."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[33].kill_criteria[3]",
+      "tokens": [
+        "2027"
+      ],
+      "text": "Further share issues, buybacks or related-party transactions with Viohalco, or a 2027 market downturn, weaken per-share value for minorities."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[81].date",
+      "tokens": [
+        "2026-12-21"
+      ],
+      "text": "2026-12-21"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[81].event_type",
+      "tokens": [
+        "2026",
+        "250",
+        "59,523,810",
+        "4.20",
+        "434,765,396",
+        "318,111,475",
+        "73.17%",
+        "1,625,714",
+        "0.3739%",
+        "21",
+        "2026",
+        "115,028,207",
+        "26.46%"
+      ],
+      "text": "July 2026 EUR 250m capital increase: 59,523,810 new shares at EUR 4.20, total 434,765,396 shares; Viohalco 318,111,475 (73.17%); own shares 1,625,714 (0.3739%) at 21 Dec 2026; derived free float 115,028,207 (26.46%)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[81].magnitude_text",
+      "tokens": [
+        "434,765,396",
+        "318,111,475",
+        "73.17%",
+        "1,625,714",
+        "0.3739%",
+        "21",
+        "2026",
+        "115,028,207",
+        "26.46%",
+        "319,737,189",
+        "73.54%"
+      ],
+      "text": "Post-offer total shares 434,765,396; Viohalco 318,111,475 shares (73.17%); own shares 1,625,714 (0.3739%) at 21 December 2026; derived free float 115,028,207 shares (26.46%) and non-public block 319,737,189 shares (73.54%)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[81].extra_sources[0].label",
+      "tokens": [
+        "24",
+        "2026"
+      ],
+      "text": "Viohalco announcement on major holdings after the capital increase, 24 July 2026 (PDF)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[81].extra_sources[1].label",
+      "tokens": [
+        "30",
+        "2026"
+      ],
+      "text": "ElvalHalcor interim financial report for the period ending 30 June 2026 (PDF)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[81].extra_sources[2].label",
+      "tokens": [
+        "2025"
+      ],
+      "text": "ElvalHalcor Annual Report 2025 PDF version (PDF)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[79].date",
+      "tokens": [
+        "2026-11-18"
+      ],
+      "text": "2026-11-18"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[79].event_type",
+      "tokens": [
+        "9",
+        "2026",
+        "3,322,727",
+        "+21.2%",
+        "290,823",
+        "209,121",
+        "211,299",
+        "168,276",
+        "0.4314"
+      ],
+      "text": "9M 2026 results: sales EUR 3,322,727k (+21.2%), EBITDA EUR 290,823k, a-EBITDA EUR 209,121k, profit before tax EUR 211,299k, profit attributable EUR 168,276k, EPS EUR 0.4314"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[79].magnitude_text",
+      "tokens": [
+        "9",
+        "2026",
+        "3,322,727",
+        "9",
+        "2025",
+        "2,741,542",
+        "+21.2%",
+        "290,823",
+        "209,121",
+        "168,276",
+        "0.4314"
+      ],
+      "text": "9M 2026 sales EUR 3,322,727 thousand (9M 2025: EUR 2,741,542 thousand; +21.2%), EBITDA EUR 290,823 thousand, a-EBITDA EUR 209,121 thousand and profit attributable to shareholders EUR 168,276 thousand, or EUR 0.4314 per share."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[79].extra_sources[0].label",
+      "tokens": [
+        "9",
+        "2026"
+      ],
+      "text": "English 9M 2026 trading update press release (PDF)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[80].date",
+      "tokens": [
+        "2026-08-04"
+      ],
+      "text": "2026-08-04"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[80].event_type",
+      "tokens": [
+        "2025",
+        "3,614,517",
+        "156,811",
+        "103,437",
+        "15",
+        "4",
+        "12",
+        "1"
+      ],
+      "text": "FY2025 annual report: revenue EUR 3,614,517k, operating profit EUR 156,811k, net profit attributable EUR 103,437k; 15 production plants in 4 countries (12 Greece, 1 each Turkey, Bulgaria, Netherlands)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[80].magnitude_text",
+      "tokens": [
+        "2025",
+        "3,614,517",
+        "156,811",
+        "103,437",
+        "15",
+        "12",
+        "1",
+        "1",
+        "1",
+        "428",
+        "+3.4%"
+      ],
+      "text": "FY2025 revenue EUR 3,614,517 thousand; operating profit EUR 156,811 thousand; net profit attributable EUR 103,437 thousand; 15 production plants in four countries (12 Greece, 1 Turkey, 1 Bulgaria, 1 Netherlands); aluminium sales volume 428 thousand tonnes (+3.4%)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[33].market_cap.value",
+      "tokens": [
+        "1,315.17"
+      ],
+      "text": "1,315.17"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[33].market_cap.unit",
+      "tokens": [],
+      "text": "EUR m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[33].market_cap.as_of",
+      "tokens": [
+        "2026-12-23"
+      ],
+      "text": "2026-12-23"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[33].market_cap.note",
+      "tokens": [
+        "23",
+        "2026",
+        "244",
+        "2",
+        "3.025",
+        "-2.10%",
+        "684,799",
+        "1,551",
+        "2,093,943.04",
+        "1,315,165.32",
+        "434,765,396",
+        "3.025",
+        "1,315.1653229",
+        "1,315.17",
+        "0.01",
+        "24",
+        "2026",
+        "25",
+        "2026,",
+        "23",
+        "2026",
+        "2026-12-26",
+        "3",
+        "2026-12-26",
+        "28",
+        "2026",
+        "434,765,396"
+      ],
+      "text": "Euronext Athens Daily Official List for Wednesday 23 December 2026 (Trading Day No. 244), Section 2 ELVALHALCOR (CR) row: closing price EUR 3.025, change -2.10%, volume 684,799 shares, 1,551 trades, turnover EUR 2,093,943.04 and Company Market Value EUR 1,315,165.32 thousand. Official exchange bulletin, no third-party page. Market cap 434,765,396 shares x EUR 3.025 = EUR 1,315.1653229m, stated 1,315.17m rounded to 0.01m; the Daily Official List market value matches. Euronext Athens had no trading session on 24 December 2026 (Christmas Eve) and 25 December 2026, so 23 December 2026 is the last session before 2026-12-26 and the price date is 3 days before 2026-12-26; the next session is 28 December 2026. Own shares are not deducted, matching the Daily Official List market value, which uses 434,765,396 shares."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[33].free_float.value",
+      "tokens": [
+        "26.46%"
+      ],
+      "text": "26.46%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[33].free_float.note",
+      "tokens": [
+        "434,765,396",
+        "318,111,475",
+        "73.17%",
+        "1,625,714",
+        "0.3739%",
+        "14",
+        "18",
+        "2026",
+        "21",
+        "2026",
+        "115,028,207",
+        "26.46%",
+        "318,111,475",
+        "1,625,714",
+        "319,737,189",
+        "73.54%",
+        "115,028,207",
+        "319,737,189",
+        "434,765,396",
+        "26.46%",
+        "73.54%",
+        "100.00%",
+        "0.01",
+        "2025",
+        "853,035",
+        "0.2273%",
+        "31",
+        "2025"
+      ],
+      "text": "(derived) No published free-float percentage was found in the filings read. Total shares 434,765,396 minus Viohalco 318,111,475 shares (73.17%) minus own shares 1,625,714 (0.3739%, held after purchases on 14-18 December 2026 per the announcement dated 21 December 2026) = 115,028,207 shares = 26.46%. Non-public block = 318,111,475 + 1,625,714 = 319,737,189 shares = 73.54%. Check: 115,028,207 + 319,737,189 = 434,765,396; 26.46% + 73.54% = 100.00% within 0.01pp. Own shares are excluded from free float. The 2025 annual report reported 853,035 own shares (0.2273%) at 31 December 2025."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[74].name",
+      "tokens": [],
+      "text": "Elval aluminium rolling plant, Oinofyta"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[75].name",
+      "tokens": [],
+      "text": "Symetal aluminium foil plant, Oinofyta"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[76].name",
+      "tokens": [],
+      "text": "Symetal aluminium foil converting and lacquer plant, Mandra"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[77].name",
+      "tokens": [],
+      "text": "Elval Colour aluminium composite panels and coated products plant, Agios Thomas"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[78].name",
+      "tokens": [],
+      "text": "Anoxal aluminium recycling and casting plant, Agios Thomas"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[79].name",
+      "tokens": [],
+      "text": "Viomal aluminium coil and roller-shutter plant, Nea Artaki"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[80].name",
+      "tokens": [],
+      "text": "Vepal aluminium coil and sheet coating plant, Thiva"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[81].name",
+      "tokens": [],
+      "text": "Halcor copper casting and recycling plant, Oinofyta"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[82].name",
+      "tokens": [],
+      "text": "Halcor copper tubes plant, Oinofyta"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[83].name",
+      "tokens": [],
+      "text": "Halcor brass and copper alloys extrusion plant, Oinofyta"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[84].name",
+      "tokens": [],
+      "text": "Sofia Med copper and copper alloys rolling and extrusion plant, Sofia"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[85].name",
+      "tokens": [],
+      "text": "Epirus Metalworks coin-blank plant, Pogoni"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[86].name",
+      "tokens": [],
+      "text": "Halcor NTT finned-tube plant, Oinofyta"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[87].name",
+      "tokens": [],
+      "text": "HC Isitma coated copper tube plant, Gebze"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[88].name",
+      "tokens": [],
+      "text": "NedZink titanium zinc rolling plant, Budel-Dorplein"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -19584,6 +20699,34 @@
     {
       "view": "monday",
       "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[81].event_type",
+      "tokens": [
+        "2026",
+        "250",
+        "59,523,810",
+        "4.20",
+        "434,765,396",
+        "318,111,475",
+        "73.17%",
+        "1,625,714",
+        "0.3739%",
+        "21",
+        "2026",
+        "115,028,207",
+        "26.46%"
+      ],
+      "text": "July 2026 EUR 250m capital increase: 59,523,810 new shares at EUR 4.20, total 434,765,396 shares; Viohalco 318,111,475 (73.17%); own shares 1,625,714 (0.3739%) at 21 Dec 2026; derived free float 115,028,207 (26.46%)"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
       "field": "companies[32].ticker",
       "tokens": [],
       "text": "COG"
@@ -19643,6 +20786,30 @@
         "629"
       ],
       "text": "H1 FY2027 interim results: revenue up 20%; underlying profit up; order book £629m"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[79].event_type",
+      "tokens": [
+        "9",
+        "2026",
+        "3,322,727",
+        "+21.2%",
+        "290,823",
+        "209,121",
+        "211,299",
+        "168,276",
+        "0.4314"
+      ],
+      "text": "9M 2026 results: sales EUR 3,322,727k (+21.2%), EBITDA EUR 290,823k, a-EBITDA EUR 209,121k, profit before tax EUR 211,299k, profit attributable EUR 168,276k, EPS EUR 0.4314"
     },
     {
       "view": "monday",
@@ -20882,6 +22049,166 @@
     {
       "view": "exceptions",
       "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
+      "field": "companies[33].country",
+      "tokens": [],
+      "text": "Greece"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[81].event_type",
+      "tokens": [
+        "2026",
+        "250",
+        "59,523,810",
+        "4.20",
+        "434,765,396",
+        "318,111,475",
+        "73.17%",
+        "1,625,714",
+        "0.3739%",
+        "21",
+        "2026",
+        "115,028,207",
+        "26.46%"
+      ],
+      "text": "July 2026 EUR 250m capital increase: 59,523,810 new shares at EUR 4.20, total 434,765,396 shares; Viohalco 318,111,475 (73.17%); own shares 1,625,714 (0.3739%) at 21 Dec 2026; derived free float 115,028,207 (26.46%)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[81].summary_en",
+      "tokens": [
+        "30",
+        "2026",
+        "4",
+        "2026",
+        "2026",
+        "59,523,810",
+        "4.20",
+        "250",
+        "434,765,396",
+        "22",
+        "2026",
+        "24",
+        "2026",
+        "22",
+        "2026,",
+        "318,111,475",
+        "434,765,396,",
+        "73.17%",
+        "84.78%",
+        "21",
+        "2026",
+        "4,500",
+        "14",
+        "18",
+        "2026",
+        "1,625,714,",
+        "0.3739%",
+        "1,625,714",
+        "318,111,475",
+        "319,737,189",
+        "73.54%",
+        "434,765,396",
+        "319,737,189",
+        "115,028,207",
+        "26.46%",
+        "26.46%",
+        "73.54%",
+        "100.00%"
+      ],
+      "text": "ElvalHalcor's interim financial report for the period ended 30 June 2026 (published 4 September 2026) reports that a July 2026 cash capital increase issued 59,523,810 new ordinary shares at EUR 4.20 per share, raising EUR 250 million, and that total paid-in share capital became 434,765,396 shares; trading of the new shares began on 22 July 2026. Viohalco's announcement dated 24 July 2026 reports that, as of 22 July 2026, it directly holds 318,111,475 shares out of 434,765,396, or 73.17% of voting rights, down from 84.78% before the issue. ElvalHalcor's own-share announcement dated 21 December 2026 reports 4,500 shares bought on 14-18 December 2026 and aggregate own shares of 1,625,714, or 0.3739% of total shares. Derived: own shares 1,625,714 plus Viohalco 318,111,475 = 319,737,189 non-public shares (73.54%); free float = 434,765,396 - 319,737,189 = 115,028,207 shares (26.46%); 26.46% + 73.54% = 100.00%."
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[81].magnitude_text",
+      "tokens": [
+        "434,765,396",
+        "318,111,475",
+        "73.17%",
+        "1,625,714",
+        "0.3739%",
+        "21",
+        "2026",
+        "115,028,207",
+        "26.46%",
+        "319,737,189",
+        "73.54%"
+      ],
+      "text": "Post-offer total shares 434,765,396; Viohalco 318,111,475 shares (73.17%); own shares 1,625,714 (0.3739%) at 21 December 2026; derived free float 115,028,207 shares (26.46%) and non-public block 319,737,189 shares (73.54%)."
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[81].date",
+      "tokens": [
+        "2026-12-21"
+      ],
+      "text": "2026-12-21"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[81].date_as_of",
+      "tokens": [
+        "2026-12-21",
+        "2026-07-24",
+        "2026-07-29",
+        "2026-09-04"
+      ],
+      "text": "Own-share buyback announcement dated 2026-12-21; Viohalco announcement dated 2026-07-24 (corrected repetition published 2026-07-29); interim financial report dated 2026-09-04"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[81].source_type",
+      "tokens": [
+        "6",
+        "2026"
+      ],
+      "text": "Own-share purchase announcement (English, PDF) with Viohalco ownership announcement and 6M 2026 interim report"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[81].extra_sources[0].label",
+      "tokens": [
+        "24",
+        "2026"
+      ],
+      "text": "Viohalco announcement on major holdings after the capital increase, 24 July 2026 (PDF)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[81].extra_sources[1].label",
+      "tokens": [
+        "30",
+        "2026"
+      ],
+      "text": "ElvalHalcor interim financial report for the period ending 30 June 2026 (PDF)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[81].extra_sources[2].label",
+      "tokens": [
+        "2025"
+      ],
+      "text": "ElvalHalcor Annual Report 2025 PDF version (PDF)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
       "field": "companies[32].ticker",
       "tokens": [],
       "text": "COG"
@@ -21234,101 +22561,6 @@
       "field": "rows[37].source_type",
       "tokens": [],
       "text": "Company interim results"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/companies.json",
-      "field": "companies[29].ticker",
-      "tokens": [],
-      "text": "PPC"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/companies.json",
-      "field": "companies[29].country",
-      "tokens": [],
-      "text": "South Africa"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[69].event_type",
-      "tokens": [
-        "1",
-        "2027",
-        "5,473",
-        "1,216",
-        "+23.7%",
-        "32"
-      ],
-      "text": "H1 FY2027 results: revenue R5,473m, EBITDA R1,216m (+23.7%), EPS/HEPS 32 cents"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[69].summary_en",
-      "tokens": [
-        "2026",
-        "5,473",
-        "2026",
-        "5,382",
-        "1,216",
-        "2026",
-        "983",
-        "22.2%",
-        "2026",
-        "18.3%",
-        "906",
-        "2026",
-        "688",
-        "32",
-        "2026",
-        "25",
-        "38",
-        "2026",
-        "30"
-      ],
-      "text": "PPC's JSE SENS short-form announcement for the six months ended September 2026 reports revenue of R 5,473m (first half FY2026: R 5,382m), EBITDA of R 1,216m (first half FY2026: R 983m), EBITDA margin of 22.2% (first half FY2026: 18.3%), trading profit of R 906m (first half FY2026: R 688m), EPS and HEPS of 32 cents (first half FY2026: 25 cents), and pro forma HEPS of 38 cents (first half FY2026: 30 cents)."
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[69].magnitude_text",
-      "tokens": [
-        "5,473",
-        "1,216",
-        "+23.7%",
-        "22.2%",
-        "32",
-        "38"
-      ],
-      "text": "Revenue R 5,473m, EBITDA R 1,216m (+23.7%) at a 22.2% margin and EPS/HEPS 32 cents; pro forma HEPS 38 cents."
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[69].date",
-      "tokens": [
-        "2026-11-16"
-      ],
-      "text": "2026-11-16"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[69].date_as_of",
-      "tokens": [
-        "2026-11-16",
-        "2026-09-30"
-      ],
-      "text": "SENS release date 2026-11-16; six months ended 2026-09-30"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[69].source_type",
-      "tokens": [],
-      "text": "JSE SENS short-form announcement (HTML)"
     },
     {
       "view": "exceptions",
@@ -27141,6 +28373,911 @@
     },
     {
       "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[74].name",
+      "tokens": [],
+      "text": "Elval aluminium rolling plant, Oinofyta"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].name",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].country",
+      "tokens": [],
+      "text": "Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[74].asset_type",
+      "tokens": [],
+      "text": "Aluminium rolling mill (coils, sheets, strips, circles and brazing alloys)"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[74].location",
+      "tokens": [],
+      "text": "Oinofyta, Viotia, Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.elvalhalcor-elval-oinofyta-rolling.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[74].source_note",
+      "tokens": [
+        "2025",
+        "24",
+        "450,000"
+      ],
+      "text": "ElvalHalcor 2025 Annual Report, Aluminium Segment 'Our facilities' (PDF p.24), lists Elval, Oinofyta, Viotia for aluminium rolling with production capacity 450,000 tons/year. The report gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[75].name",
+      "tokens": [],
+      "text": "Symetal aluminium foil plant, Oinofyta"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].name",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].country",
+      "tokens": [],
+      "text": "Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[75].asset_type",
+      "tokens": [],
+      "text": "Aluminium foil rolling plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[75].location",
+      "tokens": [],
+      "text": "Oinofyta, Viotia, Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.elvalhalcor-symetal-oinofyta-foil.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[75].source_note",
+      "tokens": [
+        "2025",
+        "24",
+        "52,000"
+      ],
+      "text": "ElvalHalcor 2025 Annual Report, Aluminium Segment 'Our facilities' (PDF p.24), lists Symetal, Oinofyta, Viotia for aluminium foil rolling with production capacity 52,000 tons/year. The report gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[76].name",
+      "tokens": [],
+      "text": "Symetal aluminium foil converting and lacquer plant, Mandra"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].name",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].country",
+      "tokens": [],
+      "text": "Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[76].asset_type",
+      "tokens": [],
+      "text": "Aluminium foil converting and lacquer production plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[76].location",
+      "tokens": [],
+      "text": "Mandra, Attica, Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.elvalhalcor-symetal-mandra-converting.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[76].source_note",
+      "tokens": [
+        "2025",
+        "24",
+        "31,500"
+      ],
+      "text": "ElvalHalcor 2025 Annual Report, Aluminium Segment 'Our facilities' (PDF p.24), lists Symetal, Mandra, Attica for aluminium foil converting and lacquer production with production capacity 31,500 tons/year. The report gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[77].name",
+      "tokens": [],
+      "text": "Elval Colour aluminium composite panels and coated products plant, Agios Thomas"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].name",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].country",
+      "tokens": [],
+      "text": "Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[77].asset_type",
+      "tokens": [],
+      "text": "Aluminium composite panels and coated aluminium products plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[77].location",
+      "tokens": [],
+      "text": "Agios Thomas, Viotia, Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.elvalhalcor-elval-colour-agios-thomas.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[77].source_note",
+      "tokens": [
+        "2025",
+        "24"
+      ],
+      "text": "ElvalHalcor 2025 Annual Report, Aluminium Segment 'Our facilities' (PDF p.24), lists Elval Colour, Agios Thomas, Viotia for aluminium composite panels and coated products. The page gives no production capacity for this facility. The report gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[78].name",
+      "tokens": [],
+      "text": "Anoxal aluminium recycling and casting plant, Agios Thomas"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].name",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].country",
+      "tokens": [],
+      "text": "Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[78].asset_type",
+      "tokens": [],
+      "text": "Aluminium recycling and casting plant (billets and slabs)"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[78].location",
+      "tokens": [],
+      "text": "Agios Thomas, Viotia, Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.elvalhalcor-anoxal-agios-thomas.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[78].source_note",
+      "tokens": [
+        "2025",
+        "25",
+        "50,500"
+      ],
+      "text": "ElvalHalcor 2025 Annual Report, Aluminium Segment 'Our facilities' (PDF p.25), lists Anoxal, Agios Thomas, Viotia for aluminium recycling and casting with production capacity 50,500 tons/year. The report gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[79].name",
+      "tokens": [],
+      "text": "Viomal aluminium coil and roller-shutter plant, Nea Artaki"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].name",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].country",
+      "tokens": [],
+      "text": "Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[79].asset_type",
+      "tokens": [],
+      "text": "Aluminium coil and roller-shutter products plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[79].location",
+      "tokens": [],
+      "text": "Nea Artaki, Evia, Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.elvalhalcor-viomal-nea-artaki.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[79].source_note",
+      "tokens": [
+        "2025",
+        "25",
+        "36,500,000"
+      ],
+      "text": "ElvalHalcor 2025 Annual Report, Aluminium Segment 'Our facilities' (PDF p.25), lists Viomal, Nea Artaki, Evia for aluminium coil production and roller-shutter products with production capacity 36,500,000 meter long products. The report gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[80].name",
+      "tokens": [],
+      "text": "Vepal aluminium coil and sheet coating plant, Thiva"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].name",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].country",
+      "tokens": [],
+      "text": "Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[80].asset_type",
+      "tokens": [],
+      "text": "Aluminium coil and sheet painting and coating plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[80].location",
+      "tokens": [],
+      "text": "Thiva, Viotia, Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.elvalhalcor-vepal-thiva.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[80].source_note",
+      "tokens": [
+        "2025",
+        "25",
+        "65,000"
+      ],
+      "text": "ElvalHalcor 2025 Annual Report, Aluminium Segment 'Our facilities' (PDF p.25), lists Vepal, Thiva, Viotia for aluminium sheet painting with production capacity 65,000 MT/year. The report gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[81].name",
+      "tokens": [],
+      "text": "Halcor copper casting and recycling plant, Oinofyta"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].name",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].country",
+      "tokens": [],
+      "text": "Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[81].asset_type",
+      "tokens": [],
+      "text": "Copper, brass and alloy casting and recycling plant (billets and slabs)"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[81].location",
+      "tokens": [],
+      "text": "Oinofyta, Viotia, Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.elvalhalcor-halcor-oinofyta-casting.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[81].source_note",
+      "tokens": [
+        "2025",
+        "38",
+        "180,000"
+      ],
+      "text": "ElvalHalcor 2025 Annual Report, Copper Segment 'Our facilities' (PDF p.38), lists Halcor, Oinofyta, Viotia for casting and recycling of copper, brass and other alloy billets and slabs with production capacity 180,000 tons/year. The report gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[82].name",
+      "tokens": [],
+      "text": "Halcor copper tubes plant, Oinofyta"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].name",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].country",
+      "tokens": [],
+      "text": "Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[82].asset_type",
+      "tokens": [],
+      "text": "Copper tube plant (inner-grooved, insulated, clad and plain tubes)"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[82].location",
+      "tokens": [],
+      "text": "Oinofyta, Viotia, Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.elvalhalcor-halcor-oinofyta-tubes.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[82].source_note",
+      "tokens": [
+        "2025",
+        "38",
+        "80,000"
+      ],
+      "text": "ElvalHalcor 2025 Annual Report, Copper Segment 'Our facilities' (PDF p.38), lists Halcor, Oinofyta, Viotia for copper tube production with production capacity 80,000 tons/year. The report gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[83].name",
+      "tokens": [],
+      "text": "Halcor brass and copper alloys extrusion plant, Oinofyta"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].name",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].country",
+      "tokens": [],
+      "text": "Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[83].asset_type",
+      "tokens": [],
+      "text": "Brass and copper alloys extrusion plant (rods, tubes, bars, profiles and wire)"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[83].location",
+      "tokens": [],
+      "text": "Oinofyta, Viotia, Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.elvalhalcor-halcor-oinofyta-extrusion.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[83].source_note",
+      "tokens": [
+        "2025",
+        "38",
+        "40,000"
+      ],
+      "text": "ElvalHalcor 2025 Annual Report, Copper Segment 'Our facilities' (PDF p.38), lists Halcor, Oinofyta, Viotia for brass and copper alloys extrusion with production capacity 40,000 tons/year. The report gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[84].name",
+      "tokens": [],
+      "text": "Sofia Med copper and copper alloys rolling and extrusion plant, Sofia"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].name",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].country",
+      "tokens": [],
+      "text": "Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[84].asset_type",
+      "tokens": [],
+      "text": "Copper and copper alloy rolling and extrusion plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[84].location",
+      "tokens": [],
+      "text": "Sofia, Bulgaria"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.elvalhalcor-sofia-med-sofia.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[84].source_note",
+      "tokens": [
+        "2025",
+        "38",
+        "145,000",
+        "89.56%"
+      ],
+      "text": "ElvalHalcor 2025 Annual Report, Copper Segment 'Our facilities' (PDF p.38), lists Sofia Med, Sofia, Bulgaria for copper and copper alloys rolling and extrusion with production capacity 145,000 tons/year. The group composition table lists Sofia Med as an 89.56% industrial subsidiary. The report gives the city but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[85].name",
+      "tokens": [],
+      "text": "Epirus Metalworks coin-blank plant, Pogoni"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].name",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].country",
+      "tokens": [],
+      "text": "Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[85].asset_type",
+      "tokens": [],
+      "text": "Coin blanks, rings, circles and case and bullet cup plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[85].location",
+      "tokens": [],
+      "text": "Pogoni, Ioannina, Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.elvalhalcor-epirus-metalworks-pogoni.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[85].source_note",
+      "tokens": [
+        "2025",
+        "39",
+        "12,000",
+        "92.73%"
+      ],
+      "text": "ElvalHalcor 2025 Annual Report, Copper Segment 'Our facilities' (PDF p.39), lists Epirus Metalworks, Pogoni, Ioannina for coin blanks, rings, circles and case and bullet cups with production capacity 12,000 tons/year. The group composition table lists Epirus Metalworks as a 92.73% industrial subsidiary. The report gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[86].name",
+      "tokens": [],
+      "text": "Halcor NTT finned-tube plant, Oinofyta"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].name",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].country",
+      "tokens": [],
+      "text": "Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[86].asset_type",
+      "tokens": [],
+      "text": "Finned copper tube plant (enhanced inner and outer surfaces)"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[86].location",
+      "tokens": [],
+      "text": "Oinofyta, Viotia, Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.elvalhalcor-halcor-ntt-oinofyta.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[86].source_note",
+      "tokens": [
+        "2025",
+        "39",
+        "1,200",
+        "50%"
+      ],
+      "text": "ElvalHalcor 2025 Annual Report, Copper Segment 'Our facilities' (PDF p.39), lists Halcor NTT, Oinofyta, Viotia for tubes with enhanced inner and outer surfaces with production capacity 1,200 tons/year. The group composition table lists Halcor NTT as a 50% joint venture. The report gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[87].name",
+      "tokens": [],
+      "text": "HC Isitma coated copper tube plant, Gebze"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].name",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].country",
+      "tokens": [],
+      "text": "Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[87].asset_type",
+      "tokens": [],
+      "text": "Coated copper tube and HVAC tube insulation plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[87].location",
+      "tokens": [],
+      "text": "Gebze, Turkey"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.elvalhalcor-hc-isitma-gebze.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[87].source_note",
+      "tokens": [
+        "2025",
+        "39",
+        "10,000,000",
+        "2,000",
+        "50%"
+      ],
+      "text": "ElvalHalcor 2025 Annual Report, Copper Segment 'Our facilities' (PDF p.39), lists HC Isitma, Gebze (Turkey), for Ecutherm, coated copper tubes and polypropylene A/C drain hoses with production capacity 10,000,000 meters/year (around 2,000 tons/year). The group composition table lists HC Isitma as a 50% joint venture with Cantas A.S. The report gives the district and country but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[88].name",
+      "tokens": [],
+      "text": "NedZink titanium zinc rolling plant, Budel-Dorplein"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].name",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[33].country",
+      "tokens": [],
+      "text": "Greece"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[88].asset_type",
+      "tokens": [],
+      "text": "Titanium zinc rolling plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[88].location",
+      "tokens": [],
+      "text": "Budel-Dorplein, The Netherlands"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.elvalhalcor-nedzink-budel-dorplein.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[88].source_note",
+      "tokens": [
+        "2025",
+        "39",
+        "36,000",
+        "50%"
+      ],
+      "text": "ElvalHalcor 2025 Annual Report, Copper Segment 'Our facilities' (PDF p.39), lists NedZink, Budel-Dorplein (The Netherlands), for titanium zinc rolling products with production capacity 36,000 tons/year. The group composition table lists NedZink as a 50% joint venture. The report gives the town and country but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -31695,7 +33832,7 @@
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
       "provId": "fig-8a571e21ab90cd6f",
-      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 d000466583f063454808480b8e22e9951bf3893c57320f70270c7d2fe0b3a2a8 · id fig-8a571e21ab90cd6f"
+      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 9c563de2202f4e5b19a3a42e7ae0fcbd4cefc9a96ec94ef0dd325c2df6954f49 · id fig-8a571e21ab90cd6f"
     },
     {
       "name": "country",
@@ -31718,7 +33855,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 d000466583f063454808480b8e22e9951bf3893c57320f70270c7d2fe0b3a2a8 · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 9c563de2202f4e5b19a3a42e7ae0fcbd4cefc9a96ec94ef0dd325c2df6954f49 · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -31739,7 +33876,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 d000466583f063454808480b8e22e9951bf3893c57320f70270c7d2fe0b3a2a8 · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 9c563de2202f4e5b19a3a42e7ae0fcbd4cefc9a96ec94ef0dd325c2df6954f49 · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -31761,7 +33898,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 d000466583f063454808480b8e22e9951bf3893c57320f70270c7d2fe0b3a2a8 · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 9c563de2202f4e5b19a3a42e7ae0fcbd4cefc9a96ec94ef0dd325c2df6954f49 · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -31783,7 +33920,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 d000466583f063454808480b8e22e9951bf3893c57320f70270c7d2fe0b3a2a8 · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 9c563de2202f4e5b19a3a42e7ae0fcbd4cefc9a96ec94ef0dd325c2df6954f49 · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -31804,7 +33941,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 d000466583f063454808480b8e22e9951bf3893c57320f70270c7d2fe0b3a2a8 · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 9c563de2202f4e5b19a3a42e7ae0fcbd4cefc9a96ec94ef0dd325c2df6954f49 · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -31823,7 +33960,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 d000466583f063454808480b8e22e9951bf3893c57320f70270c7d2fe0b3a2a8 · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 9c563de2202f4e5b19a3a42e7ae0fcbd4cefc9a96ec94ef0dd325c2df6954f49 · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -32064,6 +34201,13 @@
       "marketCap": "Market cap: 1,240.82 PLN m at 2026-12-23 (Warsaw Stock Exchange (GPW) official Archiwum notowań archived quote table for 23 December 2026, ISIN PLCNTSL00014, instrument COGNOR: opening 4.672 PLN, high 4.82 PLN, low 4.62 PLN, closing 4.786 PLN, change +2.92%, volume 1,290,448 shares, 2,185 transactions and turnover PLN 6,132.9 thousand. Official exchange archive, no third-party page. GPW was not open for trading on 24 December 2026, so 23 December 2026 is the last session and the price date is 3 days before 2026-12-26. Market cap uses 259,260,663 shares after the December 2026 series 16 issue x 4.7860 PLN = PLN 1,240.82m (1,240.8215m before rounding).)",
       "freeFloat": "Free float: 49.69% ((derived) Free float is derived, not published as a percentage: post-offering total 259,260,663 shares minus PS Holdco 130,435,462 shares = 128,825,201 shares = 49.69%; PS Holdco block 130,435,462 shares = 50.31%; 49.69% + 50.31% = 100.00%. PS Holdco sold 13,920,000 shares on 9 December 2026 (holding shown as 116,515,462 or 50.35% after the sale) and subscribed 13,920,000 new series 16 shares at PLN 4.00 on 10 December 2026, restoring its holding to 130,435,462 shares; 27,840,000 new series 16 shares were subscribed in total. PS Holdco held 129,463,583 shares (55.94%) at 31 December 2025; the 971,879-share increase to 130,435,462 before the December 2026 sale is not reconciled. Free float is calculated from filed holdings and the offering result; no independent free-float publication was found.)",
       "physicalAssets": "Physical assets: Cognor HSJ Stalowa Wola steelworks and rolling mill (Huta Stalowa Wola): asset registered, no free image check yet; Cognor Ferrostal Gliwice steelworks (Ferrostal Łabędy): asset registered, no free image check yet; Cognor Ferrostal Kraków rebar rolling mill (PROFIL): asset registered, no free image check yet; Cognor Ferrostal Siemianowice Śląskie light-sections mill: asset registered, no free image check yet; Cognor OM Szopienice non-ferrous metals plant (Katowice): asset registered, no free image check yet; Cognor Złomrex Wrocław scrap processing and trading yard: asset registered, no free image check yet; JAP Industries Bystřice graphite products and refractories plant: free Sentinel-2 scenes available (75 in 90 days); JAP Industries Třinec-Konská graphite electrode plant: free Sentinel-2 scenes available (50 in 90 days)",
+      "derivedLabels": []
+    },
+    {
+      "name": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A.",
+      "marketCap": "Market cap: 1,315.17 EUR m at 2026-12-23 (Euronext Athens Daily Official List for Wednesday 23 December 2026 (Trading Day No. 244), Section 2 ELVALHALCOR (CR) row: closing price EUR 3.025, change -2.10%, volume 684,799 shares, 1,551 trades, turnover EUR 2,093,943.04 and Company Market Value EUR 1,315,165.32 thousand. Official exchange bulletin, no third-party page. Market cap 434,765,396 shares x EUR 3.025 = EUR 1,315.1653229m, stated 1,315.17m rounded to 0.01m; the Daily Official List market value matches. Euronext Athens had no trading session on 24 December 2026 (Christmas Eve) and 25 December 2026, so 23 December 2026 is the last session before 2026-12-26 and the price date is 3 days before 2026-12-26; the next session is 28 December 2026. Own shares are not deducted, matching the Daily Official List market value, which uses 434,765,396 shares.)",
+      "freeFloat": "Free float: 26.46% ((derived) No published free-float percentage was found in the filings read. Total shares 434,765,396 minus Viohalco 318,111,475 shares (73.17%) minus own shares 1,625,714 (0.3739%, held after purchases on 14-18 December 2026 per the announcement dated 21 December 2026) = 115,028,207 shares = 26.46%. Non-public block = 318,111,475 + 1,625,714 = 319,737,189 shares = 73.54%. Check: 115,028,207 + 319,737,189 = 434,765,396; 26.46% + 73.54% = 100.00% within 0.01pp. Own shares are excluded from free float. The 2025 annual report reported 853,035 own shares (0.2273%) at 31 December 2025.)",
+      "physicalAssets": "Physical assets: Elval aluminium rolling plant, Oinofyta: asset registered, no free image check yet; Symetal aluminium foil plant, Oinofyta: asset registered, no free image check yet; Symetal aluminium foil converting and lacquer plant, Mandra: asset registered, no free image check yet; Elval Colour aluminium composite panels and coated products plant, Agios Thomas: asset registered, no free image check yet; Anoxal aluminium recycling and casting plant, Agios Thomas: asset registered, no free image check yet; Viomal aluminium coil and roller-shutter plant, Nea Artaki: asset registered, no free image check yet; Vepal aluminium coil and sheet coating plant, Thiva: asset registered, no free image check yet; Halcor copper casting and recycling plant, Oinofyta: asset registered, no free image check yet; Halcor copper tubes plant, Oinofyta: asset registered, no free image check yet; Halcor brass and copper alloys extrusion plant, Oinofyta: asset registered, no free image check yet; Sofia Med copper and copper alloys rolling and extrusion plant, Sofia: asset registered, no free image check yet; Epirus Metalworks coin-blank plant, Pogoni: asset registered, no free image check yet; Halcor NTT finned-tube plant, Oinofyta: asset registered, no free image check yet; HC Isitma coated copper tube plant, Gebze: asset registered, no free image check yet; NedZink titanium zinc rolling plant, Budel-Dorplein: asset registered, no free image check yet",
       "derivedLabels": []
     }
   ]

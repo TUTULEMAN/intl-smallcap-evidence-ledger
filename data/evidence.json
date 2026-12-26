@@ -3530,6 +3530,299 @@
           "snippet": "Zawarcie umowy objęcia Akcji oznaczonych jako akcje emisji nr 16"
         }
       ]
+    },
+    {
+      "id": "E80",
+      "company_id": "elhalcor",
+      "event_type": "9M 2026 results: sales EUR 3,322,727k (+21.2%), EBITDA EUR 290,823k, a-EBITDA EUR 209,121k, profit before tax EUR 211,299k, profit attributable EUR 168,276k, EPS EUR 0.4314",
+      "category": "Operating results",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-11-18",
+      "date_as_of": "9M 2026 trading update press release dated 2026-11-18; period ended 2026-09-30",
+      "filing_date": "2026-11-18",
+      "fiscal_year_end": "2026-12-31",
+      "period_end_date": "2026-09-30",
+      "title_original": "9M’26 ΟΙΚΟΝΟΜΙΚΑ ΑΠΟΤΕΛΕΣΜΑΤΑ – ΔΕΛΤΙΟ ΤΥΠΟΥ (Αθήνα, 18 Νοεμβρίου 2026)",
+      "summary_en": "ElvalHalcor's Greek 9M 2026 trading update reports consolidated sales of EUR 3,322,727 thousand (9M 2025: EUR 2,741,542 thousand), EBITDA of EUR 290,823 thousand (EUR 191,032 thousand), a-EBITDA of EUR 209,121 thousand (EUR 189,165 thousand), profit before tax of EUR 211,299 thousand (EUR 115,837 thousand) and profit after tax attributable to the company's shareholders of EUR 168,276 thousand (EUR 93,644 thousand), or EUR 0.4314 per share (EUR 0.2500). Original Greek wording: \"Πωλήσεις 1.642.186 1.401.721 1.680.541 1.339.822 3.322.727 2.741.542\" (translation: Sales, aluminium 1,642,186 and 1,401,721; copper 1,680,541 and 1,339,822; total 3,322,727 and 2,741,542, EUR thousand); \"EBITDA 177.441 123.421 113.382 67.611 290.823 191.032\" (translation: EBITDA, aluminium 177,441 and 123,421; copper 113,382 and 67,611; total 290,823 and 191,032, EUR thousand); \"a-EBITDA* 138.090 116.314 71.031 72.852 209.121 189.165\" (translation: a-EBITDA, aluminium 138,090 and 116,314; copper 71,031 and 72,852; total 209,121 and 189,165, EUR thousand); \"Τα κέρδη προ φόρων ανήλθαν στα 211,3 εκατ. ευρώ, έναντι 115,8 εκατ. ευρώ την αντίστοιχη περίοδο του προηγούμενου έτους\" (translation: profit before tax amounted to EUR 211.3 million, against EUR 115.8 million in the corresponding period last year); \"τα κέρδη που αναλογούν στους μετόχους της εταιρείας ανήλθαν σε 168,3 εκατ. ευρώ, ή 0,4314 ευρώ ανά μετοχή, έναντι 93,6 εκατ. ευρώ και 0,2500 ευρώ\" (translation: profit attributable to the company's shareholders amounted to EUR 168.3 million, or EUR 0.4314 per share, against EUR 93.6 million and EUR 0.2500).",
+      "magnitude_text": "9M 2026 sales EUR 3,322,727 thousand (9M 2025: EUR 2,741,542 thousand; +21.2%), EBITDA EUR 290,823 thousand, a-EBITDA EUR 209,121 thousand and profit attributable to shareholders EUR 168,276 thousand, or EUR 0.4314 per share.",
+      "magnitude_pct": 21.2,
+      "magnitude_basis": "9M 2026 sales growth as stated in the press release",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Greek 9M 2026 press release checked; English version dated 18 November 2026 cross-checked; PDF metadata date 2026-11-18.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.elvalhalcor.com/media/uyelr2px/press-release-gr_9m26.pdf",
+      "source_type": "9M 2026 trading update press release (Greek, PDF; English version cross-checked)",
+      "extra_sources": [
+        {
+          "label": "English 9M 2026 trading update press release (PDF)",
+          "url": "https://www.elvalhalcor.com/media/hc0okfyd/press-release-%CE%B5%CE%BD_9m26.pdf",
+          "date": "2026-11-18"
+        }
+      ],
+      "structured_fields": {
+        "fiscal_year": 2026,
+        "prior_year": 2025,
+        "period_months": 9,
+        "period_end_date": "2026-09-30",
+        "sales_eur_k": 3322727,
+        "prior_sales_eur_k": 2741542,
+        "sales_growth_pct": 21.2,
+        "ebitda_eur_k": 290823,
+        "prior_ebitda_eur_k": 191032,
+        "a_ebitda_eur_k": 209121,
+        "prior_a_ebitda_eur_k": 189165,
+        "ebt_eur_k": 211299,
+        "prior_ebt_eur_k": 115837,
+        "net_profit_attributable_eur_k": 168276,
+        "prior_net_profit_attributable_eur_k": 93644,
+        "eps_eur": 0.4314,
+        "prior_eps_eur": 0.25,
+        "ebt_eur_m_quoted": 211.3,
+        "prior_ebt_eur_m_quoted": 115.8,
+        "net_profit_attributable_eur_m_quoted": 168.3,
+        "prior_net_profit_attributable_eur_m_quoted": 93.6,
+        "aluminium_sales_eur_k": 1642186,
+        "prior_aluminium_sales_eur_k": 1401721,
+        "copper_sales_eur_k": 1680541,
+        "prior_copper_sales_eur_k": 1339822,
+        "aluminium_ebitda_eur_k": 177441,
+        "prior_aluminium_ebitda_eur_k": 123421,
+        "copper_ebitda_eur_k": 113382,
+        "prior_copper_ebitda_eur_k": 67611,
+        "aluminium_a_ebitda_eur_k": 138090,
+        "prior_aluminium_a_ebitda_eur_k": 116314,
+        "copper_a_ebitda_eur_k": 71031,
+        "prior_copper_a_ebitda_eur_k": 72852
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.elvalhalcor.com/media/uyelr2px/press-release-gr_9m26.pdf",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "Πωλήσεις 1.642.186 1.401.721 1.680.541 1.339.822 3.322.727 2.741.542"
+        },
+        {
+          "url": "https://www.elvalhalcor.com/media/uyelr2px/press-release-gr_9m26.pdf",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "EBITDA 177.441 123.421 113.382 67.611 290.823 191.032"
+        },
+        {
+          "url": "https://www.elvalhalcor.com/media/uyelr2px/press-release-gr_9m26.pdf",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "a-EBITDA* 138.090 116.314 71.031 72.852 209.121 189.165"
+        },
+        {
+          "url": "https://www.elvalhalcor.com/media/uyelr2px/press-release-gr_9m26.pdf",
+          "page": 4,
+          "pdf_page": 4,
+          "snippet": "Τα κέρδη προ φόρων ανήλθαν στα 211,3 εκατ. ευρώ, έναντι 115,8 εκατ. ευρώ την αντίστοιχη περίοδο του προηγούμενου έτους."
+        },
+        {
+          "url": "https://www.elvalhalcor.com/media/uyelr2px/press-release-gr_9m26.pdf",
+          "page": 4,
+          "pdf_page": 4,
+          "snippet": "τα κέρδη που αναλογούν στους μετόχους της εταιρείας ανήλθαν σε 168,3 εκατ. ευρώ, ή 0,4314 ευρώ ανά μετοχή, έναντι 93,6 εκατ. ευρώ και 0,2500 ευρώ"
+        }
+      ]
+    },
+    {
+      "id": "E81",
+      "company_id": "elhalcor",
+      "event_type": "FY2025 annual report: revenue EUR 3,614,517k, operating profit EUR 156,811k, net profit attributable EUR 103,437k; 15 production plants in 4 countries (12 Greece, 1 each Turkey, Bulgaria, Netherlands)",
+      "category": "Operations and assets",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-08-04",
+      "date_as_of": "2025 annual report PDF metadata date 2026-08-04; financial statements approved for publication 2026-03-30; year ended 2025-12-31",
+      "filing_date": "2026-03-30",
+      "fiscal_year_end": "2025-12-31",
+      "period_end_date": "2025-12-31",
+      "title_original": "ElvalHalcor Annual Report 2025 – Beyond Metals Shaping Tomorrow",
+      "summary_en": "ElvalHalcor's 2025 annual report reports consolidated revenue of EUR 3,614,517 thousand (2024: EUR 3,438,452 thousand), operating profit of EUR 156,811 thousand (2024: EUR 176,595 thousand) and profit after tax attributable to owners of the company of EUR 103,437 thousand (2024: EUR 103,209 thousand). It reports 15 production plants in 4 countries: 12 in Greece, one in Turkey (HC Isitma, a joint venture), one in Bulgaria (Sofia Med) and one in the Netherlands (NedZink, a joint venture). Aluminium sales volumes reached 428 thousand tonnes in 2025, up 3.4% from 2024; aluminium segment adjusted EBITDA was EUR 148.7 million and copper segment adjusted EBITDA was EUR 87.3 million.",
+      "magnitude_text": "FY2025 revenue EUR 3,614,517 thousand; operating profit EUR 156,811 thousand; net profit attributable EUR 103,437 thousand; 15 production plants in four countries (12 Greece, 1 Turkey, 1 Bulgaria, 1 Netherlands); aluminium sales volume 428 thousand tonnes (+3.4%).",
+      "magnitude_pct": 3.4,
+      "magnitude_basis": "2025 aluminium sales volume growth as stated in the annual report",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English 2025 annual report checked; financial statements approved for publication on 30 March 2026; PDF metadata date 2026-08-04.",
+      "thesis_effect": "watch",
+      "source_url": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+      "source_type": "Annual report and consolidated financial statements (English, PDF)",
+      "structured_fields": {
+        "fiscal_year": 2025,
+        "prior_year": 2024,
+        "period_end_date": "2025-12-31",
+        "revenue_eur_k": 3614517,
+        "prior_revenue_eur_k": 3438452,
+        "operating_profit_eur_k": 156811,
+        "prior_operating_profit_eur_k": 176595,
+        "net_profit_attributable_eur_k": 103437,
+        "prior_net_profit_attributable_eur_k": 103209,
+        "aluminium_volume_k_t": 428,
+        "aluminium_volume_growth_pct": 3.4,
+        "aluminium_adjusted_ebitda_eur_m": 148.7,
+        "copper_adjusted_ebitda_eur_m": 87.3,
+        "production_plants": 15,
+        "plants_greece": 12,
+        "plants_turkey": 1,
+        "plants_bulgaria": 1,
+        "plants_netherlands": 1
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "15 state-of-the-art production plants in 4 countries"
+        },
+        {
+          "url": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+          "page": 8,
+          "pdf_page": 8,
+          "snippet": "Greece (12 production plants) Turkey (1) (1 production plant) Bulgaria (1 production plant) The Netherlands (1) (1 production plant)"
+        },
+        {
+          "url": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+          "page": 51,
+          "pdf_page": 51,
+          "snippet": "sales volumes reaching 428 thousand tons, this marking a 3.4%"
+        },
+        {
+          "url": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+          "page": 51,
+          "pdf_page": 51,
+          "snippet": "operating profitability (adjusted EBITDA) amounted to EUR 148.7 million"
+        },
+        {
+          "url": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+          "page": 52,
+          "pdf_page": 52,
+          "snippet": "Revenue 3,293,421 3,438,452 3,614,517"
+        },
+        {
+          "url": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+          "page": 52,
+          "pdf_page": 52,
+          "snippet": "Earnings after taxes and non-controlling interests 28,498 103,209 103,437"
+        },
+        {
+          "url": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+          "page": 52,
+          "pdf_page": 52,
+          "snippet": "Adjusted EBITDA amounted to EUR 87.3 million"
+        }
+      ]
+    },
+    {
+      "id": "E82",
+      "company_id": "elhalcor",
+      "event_type": "July 2026 EUR 250m capital increase: 59,523,810 new shares at EUR 4.20, total 434,765,396 shares; Viohalco 318,111,475 (73.17%); own shares 1,625,714 (0.3739%) at 21 Dec 2026; derived free float 115,028,207 (26.46%)",
+      "category": "Ownership and capital",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-12-21",
+      "date_as_of": "Own-share buyback announcement dated 2026-12-21; Viohalco announcement dated 2026-07-24 (corrected repetition published 2026-07-29); interim financial report dated 2026-09-04",
+      "filing_date": "2026-12-21",
+      "fiscal_year_end": "2026-12-31",
+      "period_end_date": "2026-06-30",
+      "title_original": "Announcement – Purchase of Own Shares (21 December 2026); Announcement – Viohalco major holdings (24 July 2026); Interim Financial Report for the period ending 30 June 2026",
+      "summary_en": "ElvalHalcor's interim financial report for the period ended 30 June 2026 (published 4 September 2026) reports that a July 2026 cash capital increase issued 59,523,810 new ordinary shares at EUR 4.20 per share, raising EUR 250 million, and that total paid-in share capital became 434,765,396 shares; trading of the new shares began on 22 July 2026. Viohalco's announcement dated 24 July 2026 reports that, as of 22 July 2026, it directly holds 318,111,475 shares out of 434,765,396, or 73.17% of voting rights, down from 84.78% before the issue. ElvalHalcor's own-share announcement dated 21 December 2026 reports 4,500 shares bought on 14-18 December 2026 and aggregate own shares of 1,625,714, or 0.3739% of total shares. Derived: own shares 1,625,714 plus Viohalco 318,111,475 = 319,737,189 non-public shares (73.54%); free float = 434,765,396 - 319,737,189 = 115,028,207 shares (26.46%); 26.46% + 73.54% = 100.00%.",
+      "magnitude_text": "Post-offer total shares 434,765,396; Viohalco 318,111,475 shares (73.17%); own shares 1,625,714 (0.3739%) at 21 December 2026; derived free float 115,028,207 shares (26.46%) and non-public block 319,737,189 shares (73.54%).",
+      "magnitude_pct": 73.17,
+      "magnitude_basis": "Viohalco shares / total shares as stated in the 24 July 2026 announcement (free float and non-public block derived from filed share counts)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Own-share announcement dated 21 December 2026 read; Viohalco announcement dated 24 July 2026 read; interim financial report for 6M 2026 read; PDF metadata dates match the cited dates within one day.",
+      "thesis_effect": "confirms",
+      "source_url": "https://athens.euronext.com/sites/default/files/hermes_3/2026-12/en/1a87053b-dbe3-4c34-8705-3bdbe3ac3418/377_8957_2026_English_2.pdf",
+      "source_type": "Own-share purchase announcement (English, PDF) with Viohalco ownership announcement and 6M 2026 interim report",
+      "extra_sources": [
+        {
+          "label": "Viohalco announcement on major holdings after the capital increase, 24 July 2026 (PDF)",
+          "url": "https://www.elvalhalcor.com/media/iuebprxc/2026-07-29-symmetoxi-viohalco-orthi-epanalipsi-en.pdf",
+          "date": "2026-07-24"
+        },
+        {
+          "label": "ElvalHalcor interim financial report for the period ending 30 June 2026 (PDF)",
+          "url": "https://www.elvalhalcor.com/media/p14hokxm/elvalhalcor_interim_financial_statements_6m_2026_en.pdf",
+          "date": "2026-09-04"
+        },
+        {
+          "label": "ElvalHalcor Annual Report 2025 PDF version (PDF)",
+          "url": "https://www.elvalhalcor.com/media/lq1dijwn/elval_halcor_%CE%B1r_report_2025_%CE%B5%CE%BD_f.pdf",
+          "date": "2026-08-04"
+        }
+      ],
+      "structured_fields": {
+        "fiscal_year": 2026,
+        "prior_year": 2025,
+        "period_end_date": "2026-06-30",
+        "interim_report_date": "2026-09-04",
+        "capital_increase_trading_start_date": "2026-07-22",
+        "viohalco_notification_date": "2026-07-24",
+        "treasury_announcement_date": "2026-12-21",
+        "buyback_period_start_date": "2026-12-14",
+        "buyback_period_end_date": "2026-12-18",
+        "new_shares": 59523810,
+        "issue_price_eur": 4.2,
+        "gross_proceeds_eur_m": 250,
+        "total_shares": 434765396,
+        "prior_total_shares": 375241586,
+        "viohalco_shares": 318111475,
+        "viohalco_pct": 73.17,
+        "prior_viohalco_pct": 84.78,
+        "buyback_shares": 4500,
+        "buyback_week_average_price_eur": 2.9501,
+        "own_shares": 1625714,
+        "own_shares_pct": 0.3739,
+        "non_public_shares": 319737189,
+        "non_public_pct": 73.54,
+        "free_float_shares": 115028207,
+        "free_float_pct": 26.46,
+        "ownership_sum_pct": 100.0
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.elvalhalcor.com/media/p14hokxm/elvalhalcor_interim_financial_statements_6m_2026_en.pdf",
+          "page": 50,
+          "pdf_page": 50,
+          "snippet": "59,523,810 new common registered shares were issued, raising a total of 250 million euros"
+        },
+        {
+          "url": "https://www.elvalhalcor.com/media/p14hokxm/elvalhalcor_interim_financial_statements_6m_2026_en.pdf",
+          "page": 50,
+          "pdf_page": 50,
+          "snippet": "the Company’s total paid-in share capital amounts to 434,765,396 shares"
+        },
+        {
+          "url": "https://www.elvalhalcor.com/media/iuebprxc/2026-07-29-symmetoxi-viohalco-orthi-epanalipsi-en.pdf",
+          "page": 1,
+          "pdf_page": 1,
+          "snippet": "directly holds 318,111,475 ordinary, registered, dematerialised shares of the Issuer with voting rights"
+        },
+        {
+          "url": "https://www.elvalhalcor.com/media/iuebprxc/2026-07-29-symmetoxi-viohalco-orthi-epanalipsi-en.pdf",
+          "page": 1,
+          "pdf_page": 1,
+          "snippet": "corresponding to a percentage of 73.17% of the total of 434,765,396 voting rights of the Issuer"
+        },
+        {
+          "url": "https://athens.euronext.com/sites/default/files/hermes_3/2026-12/en/1a87053b-dbe3-4c34-8705-3bdbe3ac3418/377_8957_2026_English_2.pdf",
+          "page": 1,
+          "pdf_page": 1,
+          "snippet": "Following the aforementioned acquisitions, ELVALHALCOR holds in aggregate 1,625,714 own shares, i.e. a percentage of 0.3739% of the total number of shares of ELVALHALCOR."
+        }
+      ]
     }
   ]
 }
