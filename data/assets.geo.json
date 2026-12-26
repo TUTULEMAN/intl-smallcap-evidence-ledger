@@ -1023,6 +1023,102 @@
           "snippet": "The new integrated plant (RK3) in the Western Cape will be built on the current Riebeeck site."
         }
       ]
+    },
+    {
+      "id": "afrimat-demaneng-mine",
+      "company_id": "afrimat",
+      "name": "Afrimat Demaneng iron ore mine",
+      "location": "Northern Cape, South Africa",
+      "asset_type": "Iron ore mine",
+      "source": "https://www.afrimat.co.za/wp-content/uploads/wpfd/preview_files/Integrated-Annual-Report-2026%28239608097faba986099105ae99a8e63b%29.pdf",
+      "source_note": "Afrimat Integrated Annual Report 2026 PDF p.68 states that security of tenure for the Demaneng property is held under Mining Right NC 270 MR issued on 28 May 2011, valid until 27 May 2028. No coordinates are given; asset recorded with no coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.afrimat.co.za/wp-content/uploads/wpfd/preview_files/Integrated-Annual-Report-2026%28239608097faba986099105ae99a8e63b%29.pdf",
+          "page": 68,
+          "pdf_page": 68,
+          "snippet": "Security of tenure for the Demaneng property is held in the form of Mining Right NC 270 MR issued on 28 May 2011."
+        }
+      ]
+    },
+    {
+      "id": "afrimat-jenkins-mine",
+      "company_id": "afrimat",
+      "name": "Afrimat Jenkins iron ore mine",
+      "location": "Northern Cape, South Africa",
+      "asset_type": "Iron ore mine",
+      "source": "https://www.afrimat.co.za/wp-content/uploads/wpfd/preview_files/Integrated-Annual-Report-2026%28239608097faba986099105ae99a8e63b%29.pdf",
+      "source_note": "Afrimat Integrated Annual Report 2026 PDF p.68 states that security of tenure for the Jenkins property is held under Mining Right NC-10094 MR issued on 24 March 2021. No coordinates are given; asset recorded with no coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.afrimat.co.za/wp-content/uploads/wpfd/preview_files/Integrated-Annual-Report-2026%28239608097faba986099105ae99a8e63b%29.pdf",
+          "page": 68,
+          "pdf_page": 68,
+          "snippet": "Security of tenure for the Jenkins property is held in the form of Mining Right"
+        }
+      ]
+    },
+    {
+      "id": "afrimat-nkomati-anthracite-mine",
+      "company_id": "afrimat",
+      "name": "Nkomati Anthracite Mine",
+      "location": "Mpumalanga, South Africa",
+      "asset_type": "Anthracite mine",
+      "source": "https://www.afrimat.co.za/wp-content/uploads/wpfd/preview_files/Integrated-Annual-Report-2026%28239608097faba986099105ae99a8e63b%29.pdf",
+      "source_note": "Afrimat Integrated Annual Report 2026 PDF p.5 lists one anthracite mine in Mpumalanga; the report names Nkomati Anthracite Mine on other pages. No coordinates are given; asset recorded with no coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.afrimat.co.za/wp-content/uploads/wpfd/preview_files/Integrated-Annual-Report-2026%28239608097faba986099105ae99a8e63b%29.pdf",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "Mpumalanga 7 Readymix Batching Plants 5 Quarries 1 Fly-Ash Operation 1 Anthracite Mine"
+        }
+      ]
+    },
+    {
+      "id": "afrimat-glenover-project",
+      "company_id": "afrimat",
+      "name": "Glenover phosphate and rare earth project",
+      "location": "Limpopo, South Africa",
+      "asset_type": "Phosphate and rare earth project (old phosphate mine)",
+      "source": "https://www.afrimat.co.za/wp-content/uploads/wpfd/preview_files/Integrated-Annual-Report-2026%28239608097faba986099105ae99a8e63b%29.pdf",
+      "source_note": "Afrimat Integrated Annual Report 2026 PDF p.70 describes the old phosphate mine and current rare earth target in the central part of the Glenover Complex; p.5 lists one phosphate stockpile and one limestone mine in Limpopo. No coordinates are given; asset recorded with no coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.afrimat.co.za/wp-content/uploads/wpfd/preview_files/Integrated-Annual-Report-2026%28239608097faba986099105ae99a8e63b%29.pdf",
+          "page": 70,
+          "pdf_page": 70,
+          "snippet": "The old phosphate mine (and current REE target) is situated in the central part of the Glenover Complex."
+        },
+        {
+          "url": "https://www.afrimat.co.za/wp-content/uploads/wpfd/preview_files/Integrated-Annual-Report-2026%28239608097faba986099105ae99a8e63b%29.pdf",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "1 Phosphate Stockpiles 1 Limestone Mine"
+        }
+      ]
+    },
+    {
+      "id": "afrimat-integrated-cement-plant",
+      "company_id": "afrimat",
+      "name": "Afrimat integrated cement plant (North West)",
+      "location": "North West, South Africa",
+      "asset_type": "Integrated cement plant",
+      "source": "https://www.afrimat.co.za/wp-content/uploads/wpfd/preview_files/Integrated-Annual-Report-2026%28239608097faba986099105ae99a8e63b%29.pdf",
+      "source_note": "Afrimat Integrated Annual Report 2026 PDF p.5 lists one integrated cement plant and one lime quarry in North West. The filing does not name the plant site and gives no coordinates; asset recorded with no coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.afrimat.co.za/wp-content/uploads/wpfd/preview_files/Integrated-Annual-Report-2026%28239608097faba986099105ae99a8e63b%29.pdf",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "North West 1 Integrated Cement Plant 1 Lime Quarry"
+        }
+      ]
     }
   ]
 }

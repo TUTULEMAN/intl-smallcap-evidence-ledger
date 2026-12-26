@@ -564,6 +564,26 @@
     "ppc-riebeeck-plant": {
       "status": "not_geocoded",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    "afrimat-demaneng-mine": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    "afrimat-jenkins-mine": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    "afrimat-nkomati-anthracite-mine": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    "afrimat-glenover-project": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    "afrimat-integrated-cement-plant": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     }
   }
 }

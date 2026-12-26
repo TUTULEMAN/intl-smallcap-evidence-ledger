@@ -117,14 +117,23 @@ def main():
                 f"older company id {old.get('id')!r} expected unchanged from {BASE}, actual changed (id={cur_id!r})",
             )
 
-    extra_ids = [c.get("id") for c in cur_comp[len(base_comp):]]
-    if not extra_ids:
+    extra_all = [c.get("id") for c in cur_comp[len(base_comp):]]
+    if not extra_all:
         fail("data/companies.json:companies", "no new slice-3 company found after the 26 base companies")
-    if extra_ids != NEW_ORDER[: len(extra_ids)]:
-        fail(
-            "data/companies.json:companies",
-            f"new company ids expected prefix of {NEW_ORDER}, actual {extra_ids}",
-        )
+    if len(extra_all) > len(NEW_ORDER):
+        if extra_all[: len(NEW_ORDER)] != NEW_ORDER:
+            fail(
+                "data/companies.json:companies",
+                f"slice-3 company ids expected {NEW_ORDER}, actual prefix {extra_all[: len(NEW_ORDER)]}",
+            )
+        extra_ids = NEW_ORDER
+    else:
+        extra_ids = extra_all
+        if extra_ids != NEW_ORDER[: len(extra_ids)]:
+            fail(
+                "data/companies.json:companies",
+                f"new company ids expected prefix of {NEW_ORDER}, actual {extra_ids}",
+            )
     if args.all and extra_ids != NEW_ORDER:
         fail("data/companies.json:companies", f"--all expected {NEW_ORDER}, actual {extra_ids}")
 
@@ -142,7 +151,8 @@ def main():
     expected_new_row_ids = []
     for cid in extra_ids:
         expected_new_row_ids.extend(EXPECTED_ROWS.get(cid, []))
-    actual_new_rows = cur_rows[len(base_rows):]
+    all_new_rows = cur_rows[len(base_rows):]
+    actual_new_rows = all_new_rows[: len(expected_new_row_ids)]
     actual_new_row_ids = [r.get("id") for r in actual_new_rows]
     if actual_new_row_ids != expected_new_row_ids:
         fail(
@@ -157,10 +167,10 @@ def main():
                 f"data/evidence.json:rows[company_id={cid}]",
                 f"expected row ids {want}, actual {got}",
             )
-    if len(cur_rows) - len(base_rows) != len(expected_new_row_ids):
+    if len(all_new_rows) < len(expected_new_row_ids):
         fail(
             "data/evidence.json:rows.length",
-            f"expected +{len(expected_new_row_ids)} rows over {BASE}, actual +{len(cur_rows) - len(base_rows)}",
+            f"expected at least +{len(expected_new_row_ids)} rows over {BASE}, actual +{len(all_new_rows)}",
         )
 
     # Older assets unchanged and new assets exact.
@@ -177,17 +187,18 @@ def main():
     expected_asset_ids = []
     for cid in extra_ids:
         expected_asset_ids.extend(EXPECTED_ASSETS.get(cid, []))
-    actual_new_assets = cur_assets[len(base_assets):]
+    all_new_assets = cur_assets[len(base_assets):]
+    actual_new_assets = all_new_assets[: len(expected_asset_ids)]
     actual_new_asset_ids = [a.get("id") for a in actual_new_assets]
     if actual_new_asset_ids != expected_asset_ids:
         fail(
             "data/assets.geo.json:assets",
             f"new asset ids expected {expected_asset_ids}, actual {actual_new_asset_ids}",
         )
-    if len(cur_assets) - len(base_assets) != len(expected_asset_ids):
+    if len(all_new_assets) < len(expected_asset_ids):
         fail(
             "data/assets.geo.json:assets.length",
-            f"expected +{len(expected_asset_ids)} assets over {BASE}, actual +{len(cur_assets) - len(base_assets)}",
+            f"expected at least +{len(expected_asset_ids)} assets over {BASE}, actual +{len(all_new_assets)}",
         )
     assets_by_id = {a.get("id"): a for a in cur_assets}
     for cid in extra_ids:
@@ -216,11 +227,11 @@ def main():
                     f"expected 'not_geocoded', actual {ch.get('status')!r}",
                 )
 
-    # Company count delta.
-    if len(cur_comp) - len(base_comp) != len(extra_ids):
+    # Company count delta (later slice additions are allowed after the slice-3 segment).
+    if len(cur_comp) - len(base_comp) < len(extra_ids):
         fail(
             "data/companies.json:companies.length",
-            f"expected +{len(extra_ids)} companies over {BASE}, actual +{len(cur_comp) - len(base_comp)}",
+            f"expected at least +{len(extra_ids)} companies over {BASE}, actual +{len(cur_comp) - len(base_comp)}",
         )
 
     comp_by_id = {c.get("id"): c for c in cur_comp}
@@ -374,10 +385,9 @@ def main():
     added_rows = len(actual_new_rows)
     added_assets = len(actual_new_assets)
     print(
-        f"PASS structure: companies {len(base_comp)}->{len(cur_comp)} (+{added_companies}), "
-        f"rows {len(base_rows)}->{len(cur_rows)} (+{added_rows}), "
-        f"assets {len(base_assets)}->{len(cur_assets)} (+{added_assets}); "
-        f"older companies/rows/assets unchanged from {BASE}; new rows {actual_new_row_ids}; new assets {actual_new_asset_ids}"
+        f"PASS structure: slice-3 additions +{added_companies} companies, +{added_rows} rows, +{added_assets} assets "
+        f"(base {len(base_comp)}/{len(base_rows)}/{len(base_assets)}; current {len(cur_comp)}/{len(cur_rows)}/{len(cur_assets)} with later slices); "
+        f"older companies/rows/assets unchanged from {BASE}; slice-3 rows {actual_new_row_ids}; slice-3 assets {actual_new_asset_ids}"
     )
     for line in passes:
         print(line)

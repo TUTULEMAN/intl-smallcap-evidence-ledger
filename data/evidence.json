@@ -3021,6 +3021,146 @@
         "pro_forma_heps_cents": 38,
         "prior_pro_forma_heps_cents": 30
       }
+    },
+    {
+      "id": "E71",
+      "company_id": "afrimat",
+      "event_type": "FY2026 annual report: 160,297,456 shares in issue; public shareholders 143,997,842 (89.83%)",
+      "category": "Ownership and capital",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-05-25",
+      "date_as_of": "Integrated annual report FY2026 PDF metadata date 2026-05-25; distributed 2026-05-21; year ended 2026-02-28",
+      "filing_date": "2026-05-21",
+      "fiscal_year_end": "2026-02-28",
+      "title_original": "Afrimat Integrated Annual Report 2026: Analysis of shareholders",
+      "summary_en": "Afrimat's integrated annual report for the 2026 financial year reports 160,297,456 ordinary shares in issue and an analysis of holdings at the 2026 financial year-end: public shareholders hold 143,997,842 shares (89.83%) and non-public shareholders hold 16,299,614 shares (10.17%), including directors and their associates 9,408,220 (5.87%), treasury shares held through Afrimat Empowerment Investments/Afrimat BEE Trust 6,888,304 (4.30%) and Afrimat Management Services 3,090 (0.00%).",
+      "magnitude_text": "Issued ordinary shares 160,297,456; public shareholding 143,997,842 shares (89.83%); non-public 16,299,614 shares (10.17%).",
+      "magnitude_pct": 89.83,
+      "magnitude_basis": "public shareholding / total issued shares (as stated)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English integrated annual report FY2026 PDF p.153 checked; PDF page 153 (printed page 151).",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.afrimat.co.za/wp-content/uploads/wpfd/preview_files/Integrated-Annual-Report-2026%28239608097faba986099105ae99a8e63b%29.pdf",
+      "source_type": "JSE-listed company integrated annual report (English, PDF)",
+      "structured_fields": {
+        "fiscal_year": 2026,
+        "fiscal_year_end": "2026-02-28",
+        "issued_shares": 160297456,
+        "public_shares": 143997842,
+        "public_pct": 89.83,
+        "non_public_shares": 16299614,
+        "non_public_pct": 10.17,
+        "director_shares": 9408220,
+        "director_pct": 5.87,
+        "bee_trust_shares": 6888304,
+        "bee_trust_pct": 4.3,
+        "ams_treasury_shares": 3090,
+        "ams_treasury_pct": 0.0
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.afrimat.co.za/wp-content/uploads/wpfd/preview_files/Integrated-Annual-Report-2026%28239608097faba986099105ae99a8e63b%29.pdf",
+          "page": 153,
+          "pdf_page": 153,
+          "snippet": "Public shareholding 18 331 99,93 143 997 842 89,83"
+        }
+      ]
+    },
+    {
+      "id": "E72",
+      "company_id": "afrimat",
+      "event_type": "FY2026 operations footprint: 3 iron ore mines and 1 manganese source in Northern Cape, 1 integrated cement plant in North West, 1 anthracite mine in Mpumalanga",
+      "category": "Operations and assets",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-05-25",
+      "date_as_of": "Integrated annual report FY2026 PDF metadata date 2026-05-25; distributed 2026-05-21; year ended 2026-02-28",
+      "filing_date": "2026-05-21",
+      "fiscal_year_end": "2026-02-28",
+      "title_original": "Afrimat Integrated Annual Report 2026: Business overview and national footprint",
+      "summary_en": "Afrimat's FY2026 integrated annual report business overview lists its national footprint: Northern Cape 3 iron ore mines, 1 iron ore source and 1 manganese source; North West 1 integrated cement plant and 1 lime quarry; Mpumalanga 1 anthracite mine; and Limpopo 1 phosphate stockpile and 1 limestone mine.",
+      "magnitude_text": "Northern Cape: 3 iron ore mines and 1 manganese source; North West: 1 integrated cement plant; Mpumalanga: 1 anthracite mine.",
+      "magnitude_pct": 3,
+      "magnitude_basis": "count of iron ore mines in Northern Cape (as stated)",
+      "magnitude_derived": false,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "English integrated annual report FY2026 PDF p.5 checked.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.afrimat.co.za/wp-content/uploads/wpfd/preview_files/Integrated-Annual-Report-2026%28239608097faba986099105ae99a8e63b%29.pdf",
+      "source_type": "JSE-listed company integrated annual report (English, PDF)",
+      "structured_fields": {
+        "fiscal_year": 2026,
+        "northern_cape_iron_ore_mines": 3,
+        "northern_cape_iron_ore_sources": 1,
+        "northern_cape_manganese_sources": 1,
+        "north_west_integrated_cement_plants": 1,
+        "north_west_lime_quarries": 1,
+        "mpumalanga_anthracite_mines": 1,
+        "limpopo_phosphate_stockpiles": 1,
+        "limpopo_limestone_mines": 1
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.afrimat.co.za/wp-content/uploads/wpfd/preview_files/Integrated-Annual-Report-2026%28239608097faba986099105ae99a8e63b%29.pdf",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "North West 1 Integrated Cement Plant 1 Lime Quarry"
+        }
+      ]
+    },
+    {
+      "id": "E73",
+      "company_id": "afrimat",
+      "event_type": "H1 FY2027 results: revenue R 5,099.3m, operating profit R 255.2m, headline loss per share 58.0 cents, no interim dividend",
+      "category": "Operating results",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-10-22",
+      "date_as_of": "SENS release date 2026-10-22; six months ended 2026-08-31",
+      "filing_date": "2026-10-22",
+      "fiscal_year_end": "2027-02-28",
+      "period_end_date": "2026-08-31",
+      "title_original": "Unaudited condensed consolidated interim financial results for the six months ended 31 August 2026",
+      "summary_en": "Afrimat's unaudited condensed consolidated interim results for the six months ended 31 August 2026 report group revenue of R 5,099.3m (the prior-year period: R 5,330.1m), operating profit of R 255.2m (the prior-year period: R 379.8m), a headline loss per share of 58.0 cents (the prior-year period: headline earnings per share of 101.9 cents), basic earnings per share of 2.6 cents (the prior-year period: 102.7 cents) and no interim dividend (the prior-year period: 20.0 cents).",
+      "magnitude_text": "Revenue R 5,099.3m (fell 4.3%), operating profit R 255.2m (fell 32.8%), headline loss per share 58.0 cents; no interim dividend.",
+      "magnitude_pct": -32.8,
+      "magnitude_basis": "operating profit decline (as stated)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English Sharenet SENS short-form announcement HTML dated 22 October 2026 read directly; no PDF page reference.",
+      "thesis_effect": "breaks",
+      "source_url": "https://sharenet.co.za/sens/202610220001A",
+      "source_type": "JSE SENS short-form announcement (HTML)",
+      "structured_fields": {
+        "fiscal_year": 2027,
+        "prior_fiscal_year": 2026,
+        "period_end_date": "2026-08-31",
+        "revenue_zar_m": 5099.3,
+        "prior_revenue_zar_m": 5330.1,
+        "revenue_growth_pct": -4.3,
+        "operating_profit_zar_m": 255.2,
+        "prior_operating_profit_zar_m": 379.8,
+        "operating_profit_change_pct": -32.8,
+        "operating_profit_margin_pct": 5.0,
+        "prior_operating_profit_margin_pct": 7.1,
+        "eps_cents": 2.6,
+        "prior_eps_cents": 102.7,
+        "heps_cents": -58.0,
+        "prior_heps_cents": 101.9,
+        "interim_dividend_cents": 0.0,
+        "prior_interim_dividend_cents": 20.0,
+        "prior_period_year": 2025,
+        "revenue_decline_pct": 4.3,
+        "operating_profit_decline_pct": 32.8
+      }
     }
   ]
 }

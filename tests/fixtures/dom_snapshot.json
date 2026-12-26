@@ -911,6 +911,26 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[30].ticker",
+      "tokens": [],
+      "text": "AFT"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[72].event_type",
+      "tokens": [
+        "1",
+        "2027",
+        "5,099.3",
+        "255.2",
+        "58.0"
+      ],
+      "text": "H1 FY2027 results: revenue R 5,099.3m, operating profit R 255.2m, headline loss per share 58.0 cents, no interim dividend"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[14].ticker",
       "tokens": [],
       "text": "MOIL"
@@ -1254,6 +1274,25 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[30].ticker",
+      "tokens": [],
+      "text": "AFT"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[70].event_type",
+      "tokens": [
+        "2026",
+        "160,297,456",
+        "143,997,842",
+        "89.83%"
+      ],
+      "text": "FY2026 annual report: 160,297,456 shares in issue; public shareholders 143,997,842 (89.83%)"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[19].ticker",
       "tokens": [
         "2015"
@@ -1527,6 +1566,26 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[30].ticker",
+      "tokens": [],
+      "text": "AFT"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[71].event_type",
+      "tokens": [
+        "2026",
+        "3",
+        "1",
+        "1",
+        "1"
+      ],
+      "text": "FY2026 operations footprint: 3 iron ore mines and 1 manganese source in Northern Cape, 1 integrated cement plant in North West, 1 anthracite mine in Mpumalanga"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[19].ticker",
       "tokens": [
         "2015"
@@ -1793,6 +1852,13 @@
       "field": "companies[29].ticker",
       "tokens": [],
       "text": "PPC"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[30].ticker",
+      "tokens": [],
+      "text": "AFT"
     },
     {
       "view": "dec-Hold",
@@ -4016,6 +4082,110 @@
         "6469"
       ],
       "text": "https://filemanager-cdn.mziq.com/published/4eecf609-719e-4c7f-971f-b02a8a05c7b1/935e4330-15d2-4b8f-8b72-b788c26f6469"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[72].date",
+      "tokens": [
+        "2026-10-22"
+      ],
+      "text": "2026-10-22"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[30].ticker",
+      "tokens": [],
+      "text": "AFT"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[30].exchange",
+      "tokens": [],
+      "text": "Johannesburg Stock Exchange (JSE)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[72].event_type",
+      "tokens": [
+        "1",
+        "2027",
+        "5,099.3",
+        "255.2",
+        "58.0"
+      ],
+      "text": "H1 FY2027 results: revenue R 5,099.3m, operating profit R 255.2m, headline loss per share 58.0 cents, no interim dividend"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[72].title_original",
+      "tokens": [
+        "31",
+        "2026"
+      ],
+      "text": "Unaudited condensed consolidated interim financial results for the six months ended 31 August 2026"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[72].summary_en",
+      "tokens": [
+        "31",
+        "2026",
+        "5,099.3",
+        "5,330.1",
+        "255.2",
+        "379.8",
+        "58.0",
+        "101.9",
+        "2.6",
+        "102.7",
+        "20.0"
+      ],
+      "text": "Afrimat's unaudited condensed consolidated interim results for the six months ended 31 August 2026 report group revenue of R 5,099.3m (the prior-year period: R 5,330.1m), operating profit of R 255.2m (the prior-year period: R 379.8m), a headline loss per share of 58.0 cents (the prior-year period: headline earnings per share of 101.9 cents), basic earnings per share of 2.6 cents (the prior-year period: 102.7 cents) and no interim dividend (the prior-year period: 20.0 cents)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[72].magnitude_text",
+      "tokens": [
+        "5,099.3",
+        "4.3%",
+        "255.2",
+        "32.8%",
+        "58.0"
+      ],
+      "text": "Revenue R 5,099.3m (fell 4.3%), operating profit R 255.2m (fell 32.8%), headline loss per share 58.0 cents; no interim dividend."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[72].confidence_note",
+      "tokens": [
+        "22",
+        "2026"
+      ],
+      "text": "English Sharenet SENS short-form announcement HTML dated 22 October 2026 read directly; no PDF page reference."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[72].source_type",
+      "tokens": [],
+      "text": "JSE SENS short-form announcement (HTML)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[72].source_url",
+      "tokens": [
+        "202610220001"
+      ],
+      "text": "https://sharenet.co.za/sens/202610220001A"
     },
     {
       "view": "ledger",
@@ -6391,6 +6561,224 @@
         "2026"
       ],
       "text": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[70].date",
+      "tokens": [
+        "2026-05-25"
+      ],
+      "text": "2026-05-25"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[30].ticker",
+      "tokens": [],
+      "text": "AFT"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[30].exchange",
+      "tokens": [],
+      "text": "Johannesburg Stock Exchange (JSE)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[70].event_type",
+      "tokens": [
+        "2026",
+        "160,297,456",
+        "143,997,842",
+        "89.83%"
+      ],
+      "text": "FY2026 annual report: 160,297,456 shares in issue; public shareholders 143,997,842 (89.83%)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[70].title_original",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Afrimat Integrated Annual Report 2026: Analysis of shareholders"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[70].summary_en",
+      "tokens": [
+        "2026",
+        "160,297,456",
+        "2026",
+        "143,997,842",
+        "89.83%",
+        "16,299,614",
+        "10.17%",
+        "9,408,220",
+        "5.87%",
+        "6,888,304",
+        "4.30%",
+        "3,090",
+        "0.00%"
+      ],
+      "text": "Afrimat's integrated annual report for the 2026 financial year reports 160,297,456 ordinary shares in issue and an analysis of holdings at the 2026 financial year-end: public shareholders hold 143,997,842 shares (89.83%) and non-public shareholders hold 16,299,614 shares (10.17%), including directors and their associates 9,408,220 (5.87%), treasury shares held through Afrimat Empowerment Investments/Afrimat BEE Trust 6,888,304 (4.30%) and Afrimat Management Services 3,090 (0.00%)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[70].magnitude_text",
+      "tokens": [
+        "160,297,456",
+        "143,997,842",
+        "89.83%",
+        "16,299,614",
+        "10.17%"
+      ],
+      "text": "Issued ordinary shares 160,297,456; public shareholding 143,997,842 shares (89.83%); non-public 16,299,614 shares (10.17%)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[70].confidence_note",
+      "tokens": [
+        "2026",
+        "153",
+        "153",
+        "151"
+      ],
+      "text": "English integrated annual report FY2026 PDF p.153 checked; PDF page 153 (printed page 151)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[70].source_type",
+      "tokens": [],
+      "text": "JSE-listed company integrated annual report (English, PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[70].source_url",
+      "tokens": [
+        "2026%",
+        "28239608097",
+        "986099105",
+        "99",
+        "8",
+        "63",
+        "29"
+      ],
+      "text": "https://www.afrimat.co.za/wp-content/uploads/wpfd/preview_files/Integrated-Annual-Report-2026%28239608097faba986099105ae99a8e63b%29.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[71].date",
+      "tokens": [
+        "2026-05-25"
+      ],
+      "text": "2026-05-25"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[30].ticker",
+      "tokens": [],
+      "text": "AFT"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[30].exchange",
+      "tokens": [],
+      "text": "Johannesburg Stock Exchange (JSE)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[71].event_type",
+      "tokens": [
+        "2026",
+        "3",
+        "1",
+        "1",
+        "1"
+      ],
+      "text": "FY2026 operations footprint: 3 iron ore mines and 1 manganese source in Northern Cape, 1 integrated cement plant in North West, 1 anthracite mine in Mpumalanga"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[71].title_original",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Afrimat Integrated Annual Report 2026: Business overview and national footprint"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[71].summary_en",
+      "tokens": [
+        "2026",
+        "3",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "text": "Afrimat's FY2026 integrated annual report business overview lists its national footprint: Northern Cape 3 iron ore mines, 1 iron ore source and 1 manganese source; North West 1 integrated cement plant and 1 lime quarry; Mpumalanga 1 anthracite mine; and Limpopo 1 phosphate stockpile and 1 limestone mine."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[71].magnitude_text",
+      "tokens": [
+        "3",
+        "1",
+        "1",
+        "1"
+      ],
+      "text": "Northern Cape: 3 iron ore mines and 1 manganese source; North West: 1 integrated cement plant; Mpumalanga: 1 anthracite mine."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[71].confidence_note",
+      "tokens": [
+        "2026",
+        "5"
+      ],
+      "text": "English integrated annual report FY2026 PDF p.5 checked."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[71].source_type",
+      "tokens": [],
+      "text": "JSE-listed company integrated annual report (English, PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[71].source_url",
+      "tokens": [
+        "2026%",
+        "28239608097",
+        "986099105",
+        "99",
+        "8",
+        "63",
+        "29"
+      ],
+      "text": "https://www.afrimat.co.za/wp-content/uploads/wpfd/preview_files/Integrated-Annual-Report-2026%28239608097faba986099105ae99a8e63b%29.pdf"
     },
     {
       "view": "ledger",
@@ -17032,6 +17420,307 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[30].ticker",
+      "tokens": [],
+      "text": "AFT"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[30].exchange",
+      "tokens": [],
+      "text": "Johannesburg Stock Exchange (JSE)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[30].thesis",
+      "tokens": [
+        "2026",
+        "20.3%",
+        "10.0",
+        "1",
+        "2027"
+      ],
+      "text": "Afrimat is a South African open-pit miner and materials group spanning iron ore, anthracite, phosphate and rare earths, aggregates and cement; FY2026 revenue rose 20.3% to R10.0 billion but H1 FY2027 swung to a headline loss as iron ore and cement struggled."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[30].kill_criteria[0]",
+      "tokens": [],
+      "text": "Iron ore prices, export rail performance or the Demaneng end-of-life transition to Doornfontein keep Bulk Commodities profit near zero."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[30].kill_criteria[1]",
+      "tokens": [],
+      "text": "Cement losses or the cost of remedial work at the cement business continue without a sale or equity partner."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[30].kill_criteria[2]",
+      "tokens": [],
+      "text": "Aggregates margins fall as construction demand or quarry input costs move against the group."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[30].kill_criteria[3]",
+      "tokens": [],
+      "text": "Net debt and the net debt:equity ratio rise further, limiting capital allocation or requiring a dilutive equity raise."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[71].date",
+      "tokens": [
+        "2026-05-25"
+      ],
+      "text": "2026-05-25"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[71].event_type",
+      "tokens": [
+        "2026",
+        "3",
+        "1",
+        "1",
+        "1"
+      ],
+      "text": "FY2026 operations footprint: 3 iron ore mines and 1 manganese source in Northern Cape, 1 integrated cement plant in North West, 1 anthracite mine in Mpumalanga"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[71].magnitude_text",
+      "tokens": [
+        "3",
+        "1",
+        "1",
+        "1"
+      ],
+      "text": "Northern Cape: 3 iron ore mines and 1 manganese source; North West: 1 integrated cement plant; Mpumalanga: 1 anthracite mine."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[70].date",
+      "tokens": [
+        "2026-05-25"
+      ],
+      "text": "2026-05-25"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[70].event_type",
+      "tokens": [
+        "2026",
+        "160,297,456",
+        "143,997,842",
+        "89.83%"
+      ],
+      "text": "FY2026 annual report: 160,297,456 shares in issue; public shareholders 143,997,842 (89.83%)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[70].magnitude_text",
+      "tokens": [
+        "160,297,456",
+        "143,997,842",
+        "89.83%",
+        "16,299,614",
+        "10.17%"
+      ],
+      "text": "Issued ordinary shares 160,297,456; public shareholding 143,997,842 shares (89.83%); non-public 16,299,614 shares (10.17%)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[72].date",
+      "tokens": [
+        "2026-10-22"
+      ],
+      "text": "2026-10-22"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[72].event_type",
+      "tokens": [
+        "1",
+        "2027",
+        "5,099.3",
+        "255.2",
+        "58.0"
+      ],
+      "text": "H1 FY2027 results: revenue R 5,099.3m, operating profit R 255.2m, headline loss per share 58.0 cents, no interim dividend"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[72].magnitude_text",
+      "tokens": [
+        "5,099.3",
+        "4.3%",
+        "255.2",
+        "32.8%",
+        "58.0"
+      ],
+      "text": "Revenue R 5,099.3m (fell 4.3%), operating profit R 255.2m (fell 32.8%), headline loss per share 58.0 cents; no interim dividend."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[30].market_cap.value",
+      "tokens": [
+        "5,339.51"
+      ],
+      "text": "5,339.51"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[30].market_cap.unit",
+      "tokens": [],
+      "text": "ZAR m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[30].market_cap.as_of",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[30].market_cap.note",
+      "tokens": [
+        "15",
+        "24",
+        "2026",
+        "33.31",
+        "+0.29",
+        "+0.88%",
+        "33.02",
+        "24",
+        "12",
+        "26",
+        "33.31",
+        "5,339.51",
+        "160,297,456",
+        "33.31",
+        "5,339,508,259.36",
+        "5,339.51",
+        "2",
+        "2026-12-26",
+        "2026",
+        "153",
+        "160,297,456",
+        "8.2",
+        "8,196,641"
+      ],
+      "text": "Sharenet JSE third-party quote page for Afrimat (15-minute delayed, market closing 24 Dec 2026): last price R33.31 (+0.29, +0.88%), previous close R33.02; the share-history table shows 24/12/26 closing price R33.31. Market cap ZAR 5,339.51m = 160,297,456 issued shares x R33.31 = R5,339,508,259.36 (5,339.51m); the price date is 2 days before 2026-12-26. Shares from the Integrated Annual Report 2026 PDF p.153 analysis of shareholders (160,297,456 issued; note 8.2 reports 8,196,641 treasury shares; market cap uses issued shares, not net of treasury). The JSE has no free public daily closing-price file, so the Sharenet quote page is labelled third-party."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[30].free_float.value",
+      "tokens": [
+        "89.83%"
+      ],
+      "text": "89.83%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[30].free_float.note",
+      "tokens": [
+        "2026",
+        "153",
+        "28",
+        "2026",
+        "143,997,842",
+        "89.83%",
+        "16,299,614",
+        "10.17%",
+        "9,408,220",
+        "5.87%",
+        "3,090",
+        "0.00%",
+        "6,888,304",
+        "4.30%",
+        "143,997,842",
+        "16,299,614",
+        "160,297,456",
+        "89.83%",
+        "10.17%",
+        "100.00%",
+        "8.2",
+        "8,196,641,",
+        "153",
+        "6,891,394",
+        "1,305,247"
+      ],
+      "text": "Afrimat Integrated Annual Report 2026 PDF p.153 analysis of holdings at 28 February 2026: public shareholding 143,997,842 shares = 89.83%; non-public shareholding 16,299,614 shares = 10.17% (directors and associates 9,408,220 = 5.87%, AMS treasury 3,090 = 0.00%, Afrimat BEE Trust 6,888,304 = 4.30%). Check: 143,997,842 + 16,299,614 = 160,297,456; 89.83% + 10.17% = 100.00%. Note 8.2 reports total treasury shares 8,196,641, which exceeds the p.153 treasury lines (6,891,394) by 1,305,247 AMS FSP nominee shares; that difference is not reconciled in the analysis of shareholders (not verified)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[57].name",
+      "tokens": [],
+      "text": "Afrimat Demaneng iron ore mine"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[58].name",
+      "tokens": [],
+      "text": "Afrimat Jenkins iron ore mine"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[59].name",
+      "tokens": [],
+      "text": "Nkomati Anthracite Mine"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[60].name",
+      "tokens": [],
+      "text": "Glenover phosphate and rare earth project"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[61].name",
+      "tokens": [],
+      "text": "Afrimat integrated cement plant (North West)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -23283,6 +23972,310 @@
     },
     {
       "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[57].name",
+      "tokens": [],
+      "text": "Afrimat Demaneng iron ore mine"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[30].name",
+      "tokens": [],
+      "text": "Afrimat Limited"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[30].ticker",
+      "tokens": [],
+      "text": "AFT"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[30].country",
+      "tokens": [],
+      "text": "South Africa"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[57].asset_type",
+      "tokens": [],
+      "text": "Iron ore mine"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[57].location",
+      "tokens": [],
+      "text": "Northern Cape, South Africa"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.afrimat-demaneng-mine.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[57].source_note",
+      "tokens": [
+        "2026",
+        "68",
+        "270",
+        "28",
+        "2011,",
+        "27",
+        "2028"
+      ],
+      "text": "Afrimat Integrated Annual Report 2026 PDF p.68 states that security of tenure for the Demaneng property is held under Mining Right NC 270 MR issued on 28 May 2011, valid until 27 May 2028. No coordinates are given; asset recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[58].name",
+      "tokens": [],
+      "text": "Afrimat Jenkins iron ore mine"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[30].name",
+      "tokens": [],
+      "text": "Afrimat Limited"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[30].ticker",
+      "tokens": [],
+      "text": "AFT"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[30].country",
+      "tokens": [],
+      "text": "South Africa"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[58].asset_type",
+      "tokens": [],
+      "text": "Iron ore mine"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[58].location",
+      "tokens": [],
+      "text": "Northern Cape, South Africa"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.afrimat-jenkins-mine.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[58].source_note",
+      "tokens": [
+        "2026",
+        "68",
+        "10094",
+        "24",
+        "2021"
+      ],
+      "text": "Afrimat Integrated Annual Report 2026 PDF p.68 states that security of tenure for the Jenkins property is held under Mining Right NC-10094 MR issued on 24 March 2021. No coordinates are given; asset recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[59].name",
+      "tokens": [],
+      "text": "Nkomati Anthracite Mine"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[30].name",
+      "tokens": [],
+      "text": "Afrimat Limited"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[30].ticker",
+      "tokens": [],
+      "text": "AFT"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[30].country",
+      "tokens": [],
+      "text": "South Africa"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[59].asset_type",
+      "tokens": [],
+      "text": "Anthracite mine"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[59].location",
+      "tokens": [],
+      "text": "Mpumalanga, South Africa"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.afrimat-nkomati-anthracite-mine.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[59].source_note",
+      "tokens": [
+        "2026",
+        "5"
+      ],
+      "text": "Afrimat Integrated Annual Report 2026 PDF p.5 lists one anthracite mine in Mpumalanga; the report names Nkomati Anthracite Mine on other pages. No coordinates are given; asset recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[60].name",
+      "tokens": [],
+      "text": "Glenover phosphate and rare earth project"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[30].name",
+      "tokens": [],
+      "text": "Afrimat Limited"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[30].ticker",
+      "tokens": [],
+      "text": "AFT"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[30].country",
+      "tokens": [],
+      "text": "South Africa"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[60].asset_type",
+      "tokens": [],
+      "text": "Phosphate and rare earth project (old phosphate mine)"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[60].location",
+      "tokens": [],
+      "text": "Limpopo, South Africa"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.afrimat-glenover-project.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[60].source_note",
+      "tokens": [
+        "2026",
+        "70",
+        "5"
+      ],
+      "text": "Afrimat Integrated Annual Report 2026 PDF p.70 describes the old phosphate mine and current rare earth target in the central part of the Glenover Complex; p.5 lists one phosphate stockpile and one limestone mine in Limpopo. No coordinates are given; asset recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[61].name",
+      "tokens": [],
+      "text": "Afrimat integrated cement plant (North West)"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[30].name",
+      "tokens": [],
+      "text": "Afrimat Limited"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[30].ticker",
+      "tokens": [],
+      "text": "AFT"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[30].country",
+      "tokens": [],
+      "text": "South Africa"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[61].asset_type",
+      "tokens": [],
+      "text": "Integrated cement plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[61].location",
+      "tokens": [],
+      "text": "North West, South Africa"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.afrimat-integrated-cement-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[61].source_note",
+      "tokens": [
+        "2026",
+        "5"
+      ],
+      "text": "Afrimat Integrated Annual Report 2026 PDF p.5 lists one integrated cement plant and one lime quarry in North West. The filing does not name the plant site and gives no coordinates; asset recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -27837,7 +28830,7 @@
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
       "provId": "fig-8a571e21ab90cd6f",
-      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 6810e10f359834bc212b438aae62f5582e7f8b45766cfb6fdf9519f46edacb95 · id fig-8a571e21ab90cd6f"
+      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 87c4a387db41a48429cff673940ee303a08b7f1d7410a0ea9a9e2fd167175af3 · id fig-8a571e21ab90cd6f"
     },
     {
       "name": "country",
@@ -27860,7 +28853,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 6810e10f359834bc212b438aae62f5582e7f8b45766cfb6fdf9519f46edacb95 · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 87c4a387db41a48429cff673940ee303a08b7f1d7410a0ea9a9e2fd167175af3 · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -27881,7 +28874,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 6810e10f359834bc212b438aae62f5582e7f8b45766cfb6fdf9519f46edacb95 · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 87c4a387db41a48429cff673940ee303a08b7f1d7410a0ea9a9e2fd167175af3 · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -27903,7 +28896,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 6810e10f359834bc212b438aae62f5582e7f8b45766cfb6fdf9519f46edacb95 · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 87c4a387db41a48429cff673940ee303a08b7f1d7410a0ea9a9e2fd167175af3 · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -27925,7 +28918,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 6810e10f359834bc212b438aae62f5582e7f8b45766cfb6fdf9519f46edacb95 · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 87c4a387db41a48429cff673940ee303a08b7f1d7410a0ea9a9e2fd167175af3 · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -27946,7 +28939,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 6810e10f359834bc212b438aae62f5582e7f8b45766cfb6fdf9519f46edacb95 · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 87c4a387db41a48429cff673940ee303a08b7f1d7410a0ea9a9e2fd167175af3 · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -27965,7 +28958,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 6810e10f359834bc212b438aae62f5582e7f8b45766cfb6fdf9519f46edacb95 · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 87c4a387db41a48429cff673940ee303a08b7f1d7410a0ea9a9e2fd167175af3 · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -28185,6 +29178,13 @@
       "marketCap": "Market cap: 12,771.95 ZAR m at 2026-12-24 (Sharenet JSE third-party quote page for PPC (15-minute delayed, market closing 24 Dec 2026 19:15): last price R8.22 (+0.05, +0.61%), previous close R8.17; the share-history table shows 24/12/26 closing price R8.22. Market cap ZAR 12,771.95m = 1,553,764,624 shares x R8.22 = R12,771,945,209.28 (12,771.95m); the price date is 2 days before 2026-12-26. Shares from the audited annual financial statements 2026 shareholder analysis at 31 March 2026 (issued share capital 1,553,764,624).)",
       "freeFloat": "Free float: 78.61% (PPC audited annual financial statements 2026 PDF p.115 shareholder analysis at 31 March 2026: issued share capital 1,553,764,624; public shareholders 1,221,416,032 = 78.61%; non-public shareholders 332,348,592 = 21.39% (directors and prescribed officers 246,300,866 = 15.85%, own holdings 64,638,471 = 4.16%, treasury shares 19,644,837 = 1.26%, empowerment holdings 1,764,418 = 0.11%). Check: 1,221,416,032 + 332,348,592 = 1,553,764,624; 78.61% + 21.39% = 100.00% within 0.01pp.)",
       "physicalAssets": "Physical assets: PPC Slurry cement plant: asset registered, no free image check yet; PPC Dwaalboom cement plant: asset registered, no free image check yet; PPC De Hoek cement plant: asset registered, no free image check yet; PPC Riebeeck cement plant site: asset registered, no free image check yet",
+      "derivedLabels": []
+    },
+    {
+      "name": "Afrimat Limited",
+      "marketCap": "Market cap: 5,339.51 ZAR m at 2026-12-24 (Sharenet JSE third-party quote page for Afrimat (15-minute delayed, market closing 24 Dec 2026): last price R33.31 (+0.29, +0.88%), previous close R33.02; the share-history table shows 24/12/26 closing price R33.31. Market cap ZAR 5,339.51m = 160,297,456 issued shares x R33.31 = R5,339,508,259.36 (5,339.51m); the price date is 2 days before 2026-12-26. Shares from the Integrated Annual Report 2026 PDF p.153 analysis of shareholders (160,297,456 issued; note 8.2 reports 8,196,641 treasury shares; market cap uses issued shares, not net of treasury). The JSE has no free public daily closing-price file, so the Sharenet quote page is labelled third-party.)",
+      "freeFloat": "Free float: 89.83% (Afrimat Integrated Annual Report 2026 PDF p.153 analysis of holdings at 28 February 2026: public shareholding 143,997,842 shares = 89.83%; non-public shareholding 16,299,614 shares = 10.17% (directors and associates 9,408,220 = 5.87%, AMS treasury 3,090 = 0.00%, Afrimat BEE Trust 6,888,304 = 4.30%). Check: 143,997,842 + 16,299,614 = 160,297,456; 89.83% + 10.17% = 100.00%. Note 8.2 reports total treasury shares 8,196,641, which exceeds the p.153 treasury lines (6,891,394) by 1,305,247 AMS FSP nominee shares; that difference is not reconciled in the analysis of shareholders (not verified).)",
+      "physicalAssets": "Physical assets: Afrimat Demaneng iron ore mine: asset registered, no free image check yet; Afrimat Jenkins iron ore mine: asset registered, no free image check yet; Nkomati Anthracite Mine: asset registered, no free image check yet; Glenover phosphate and rare earth project: asset registered, no free image check yet; Afrimat integrated cement plant (North West): asset registered, no free image check yet",
       "derivedLabels": []
     }
   ]

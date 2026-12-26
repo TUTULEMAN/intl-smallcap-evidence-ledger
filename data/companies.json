@@ -1494,6 +1494,87 @@
           "snippet": "Non-public shareholders 21 0,05 332 348 592 21,39"
         }
       ]
+    },
+    {
+      "id": "afrimat",
+      "name": "Afrimat Limited",
+      "local_name": "Afrimat Limited",
+      "ticker": "AFT",
+      "exchange": "Johannesburg Stock Exchange (JSE)",
+      "country": "South Africa",
+      "region": "South Africa",
+      "sector": "Open-pit mining and materials: iron ore, manganese, anthracite, industrial minerals, aggregates and cement",
+      "lifecycle": "Mature / cyclical",
+      "market_cap": {
+        "value": "5,339.51",
+        "unit": "ZAR m",
+        "as_of": "2026-12-24",
+        "source": "https://www.sharenet.co.za/jse/AFT",
+        "note": "Sharenet JSE third-party quote page for Afrimat (15-minute delayed, market closing 24 Dec 2026): last price R33.31 (+0.29, +0.88%), previous close R33.02; the share-history table shows 24/12/26 closing price R33.31. Market cap ZAR 5,339.51m = 160,297,456 issued shares x R33.31 = R5,339,508,259.36 (5,339.51m); the price date is 2 days before 2026-12-26. Shares from the Integrated Annual Report 2026 PDF p.153 analysis of shareholders (160,297,456 issued; note 8.2 reports 8,196,641 treasury shares; market cap uses issued shares, not net of treasury). The JSE has no free public daily closing-price file, so the Sharenet quote page is labelled third-party.",
+        "value_check": {
+          "price_as_of": "2026-12-24",
+          "price_local": 33.31,
+          "share_count": 160297456,
+          "rounding_m": 0.01
+        }
+      },
+      "share_count": {
+        "value": 160297456,
+        "unit": "shares",
+        "as_of": "2026-02-28",
+        "source": "https://www.afrimat.co.za/wp-content/uploads/wpfd/preview_files/Integrated-Annual-Report-2026%28239608097faba986099105ae99a8e63b%29.pdf",
+        "note": "Afrimat Integrated Annual Report 2026 PDF p.153 (printed page 151), analysis of shareholders as at 28 February 2026: 160,297,456 ordinary shares in issue. Note 8.2 reports 8,196,641 treasury shares at the same date, including 6,888,304 held through the Afrimat BEE Trust, 1,305,247 AMS shares held for the FSP and 3,090 AMS shares held for the SAR scheme."
+      },
+      "controlling_holder": {
+        "name": "No single controlling holder; largest disclosed holders are Frans du Toit Trust 10.61%, PSG Asset Management 8.69% and GEPF 8.61%",
+        "stake_pct": "None (no single controlling holder; non-public block 10.17%)",
+        "as_of": "2026-02-28",
+        "source": "https://www.afrimat.co.za/wp-content/uploads/wpfd/preview_files/Integrated-Annual-Report-2026%28239608097faba986099105ae99a8e63b%29.pdf",
+        "note": "Afrimat Integrated Annual Report 2026 PDF p.153 analysis of shareholders at 28 February 2026 lists no controlling shareholder. Largest disclosed holders: Frans du Toit Trust 17,009,800 shares (10.61%), PSG Asset Management 13,921,880 (8.69%), Government Employees Pension Fund 13,801,368 (8.61%), Korum Trust 8,930,000 (5.57%) and CEO Andries J van Heerden 4,674,081 (2.92%). Directors and their associates hold 9,408,220 (5.87%); the Afrimat BEE Trust holds 6,888,304 (4.30%)."
+      },
+      "free_float": {
+        "value": "89.83%",
+        "as_of": "2026-02-28",
+        "source": "https://www.afrimat.co.za/wp-content/uploads/wpfd/preview_files/Integrated-Annual-Report-2026%28239608097faba986099105ae99a8e63b%29.pdf",
+        "note": "Afrimat Integrated Annual Report 2026 PDF p.153 analysis of holdings at 28 February 2026: public shareholding 143,997,842 shares = 89.83%; non-public shareholding 16,299,614 shares = 10.17% (directors and associates 9,408,220 = 5.87%, AMS treasury 3,090 = 0.00%, Afrimat BEE Trust 6,888,304 = 4.30%). Check: 143,997,842 + 16,299,614 = 160,297,456; 89.83% + 10.17% = 100.00%. Note 8.2 reports total treasury shares 8,196,641, which exceeds the p.153 treasury lines (6,891,394) by 1,305,247 AMS FSP nominee shares; that difference is not reconciled in the analysis of shareholders (not verified)."
+      },
+      "ownership_check": {
+        "free_float_shares": 143997842,
+        "non_public_shares": 16299614,
+        "total_shares": 160297456,
+        "non_public_pct": 10.17,
+        "no_controlling_holder": true,
+        "rounding_pp": 0.01
+      },
+      "listing_check": {
+        "status": "Listed and trading on JSE; no suspension, delisting notice or active takeover or scheme offer found",
+        "as_of": "2026-12-26",
+        "source": "https://www.sharenet.co.za/jse/AFT",
+        "note": "Sharenet JSE quote page shows Afrimat trading at R33.31 at the 24 Dec 2026 market closing. JSE SENS announcements and Sharenet SENS checked 2026-12-26; latest SENS are 22 October 2026 (H1 FY2027 interim results and board committee change). The 10 June 2026 SENS covers completion of the disposal of divestiture businesses required by Competition Tribunal conditions tied to the Lafarge acquisition. The FY2026 annual report says a sale of the cement business or investment by an equity partner is being considered; no named buyer, scheme of arrangement, active takeover offer, suspension or delisting notice was found."
+      },
+      "thesis": "Afrimat is a South African open-pit miner and materials group spanning iron ore, anthracite, phosphate and rare earths, aggregates and cement; FY2026 revenue rose 20.3% to R10.0 billion but H1 FY2027 swung to a headline loss as iron ore and cement struggled.",
+      "kill_criteria": [
+        "Iron ore prices, export rail performance or the Demaneng end-of-life transition to Doornfontein keep Bulk Commodities profit near zero.",
+        "Cement losses or the cost of remedial work at the cement business continue without a sale or equity partner.",
+        "Aggregates margins fall as construction demand or quarry input costs move against the group.",
+        "Net debt and the net debt:equity ratio rise further, limiting capital allocation or requiring a dilutive equity raise."
+      ],
+      "assets": [
+        "afrimat-demaneng-mine",
+        "afrimat-jenkins-mine",
+        "afrimat-nkomati-anthracite-mine",
+        "afrimat-glenover-project",
+        "afrimat-integrated-cement-plant"
+      ],
+      "not_verified": "No source read gives coordinates for any recorded asset; all five are recorded without coordinates and not geocoded. The annual report gives a count of one manganese source in the Northern Cape but names no manganese mine site; the many quarries and readymix plants are given only as provincial counts, not named individually. The 1,305,247 AMS treasury shares difference between the note 8.2 total treasury count (8,196,641) and the p.153 analysis of shareholders treasury lines (6,891,394) is not reconciled. Current December 2026 free float and any post-February 2026 share-count change are not verified. The exact status and timing of the Demaneng end-of-life transition and Doornfontein replacement are not verified beyond the October 2026 interim statement.",
+      "pdf_citations": [
+        {
+          "url": "https://www.afrimat.co.za/wp-content/uploads/wpfd/preview_files/Integrated-Annual-Report-2026%28239608097faba986099105ae99a8e63b%29.pdf",
+          "page": 153,
+          "pdf_page": 153,
+          "snippet": "Public shareholding 18 331 99,93 143 997 842 89,83"
+        }
+      ]
     }
   ]
 }

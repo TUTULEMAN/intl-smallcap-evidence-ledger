@@ -1,10 +1,10 @@
 # Coverage expansion: the missing international small-cap firms
 
 Open-source research tool, not investment advice. As of 26 December 2026 the
-ledger covers 30 companies: Japan 4 (Nittetsu Mining, Nippon Soda, Nihon
+ledger covers 34 companies: Japan 4 (Nittetsu Mining, Nippon Soda, Nihon
 Yamamura Glass, Toho Zinc), Korea 3 (Young Poong, Taekwang Industrial,
 Dongkuk Steel), Europe 10 (Salzgitter, Bekaert, Heidelberger Druckmaschinen,
-Wacker Neuson, Ponsse, Bulten, Danieli, Severfield, Ibstock, Forterra), India 2 (MOIL, Sandur Manganese & Iron Ores), Taiwan 2 (Feng Hsin Steel, Tung Ho Steel Enterprise), Thailand 2 (TPI Polene, Tata Steel (Thailand)), Malaysia 1 (Cahya Mata Sarawak), Philippines 2 (Philex Mining, Atlas Consolidated Mining), Brazil 2 (Ferbasa, Kepler Weber), Peru 1 (Cementos Pacasmayo), South Africa 1 (PPC). That is a starter universe, not
+Wacker Neuson, Ponsse, Bulten, Danieli, Severfield, Ibstock, Forterra), India 2 (MOIL, Sandur Manganese & Iron Ores), Taiwan 2 (Feng Hsin Steel, Tung Ho Steel Enterprise), Thailand 2 (TPI Polene, Tata Steel (Thailand)), Malaysia 1 (Cahya Mata Sarawak), Philippines 2 (Philex Mining, Atlas Consolidated Mining), Brazil 2 (Ferbasa, Kepler Weber), Peru 1 (Cementos Pacasmayo), South Africa 2 (Afrimat, PPC). That is a starter universe, not
 coverage. The full international small-cap pond is roughly 2,007 MSCI EAFE
 Small Cap constituents plus 1,742 MSCI Emerging Markets Small Cap
 constituents at 30 November 2026, before Canada, frontier markets and the
