@@ -1130,10 +1130,83 @@
       "magnitude_derived": true,
       "materiality": "high",
       "confidence": "High",
-      "confidence_note": "Annual Report 2025 PDF p.126 (printed p.125) substantial shareholdings table at 2025-12-31 and 2026-03-10; p.125 shares in issue; p.12 buyback. Share-count sum 92,414,593 is 43.43% of 212,803,389, matching the stated percentages. Only notified holdings above 3% are disclosed; free float not checked.",
+      "confidence_note": "Annual Report 2025 PDF p.126 (printed p.125) substantial shareholdings table at 2025-12-31 and 2026-03-10; p.125 shares in issue 212,803,389; p.12 buyback. Every holder percentage was recomputed from the stated base 212,803,389: all seven 31 December 2025 percentages match and the shares sum to 92,414,593 = 43.43% of 212,803,389. At 10 March 2026 six rows match and imply bases from 212.71m to 213.00m shares, so the other 10 March rows imply about 212.7m shares. Mismatch flagged: Cobas Asset Management 10 March 2026 shows 14,454,764 shares and stated 7.14%, which is 6.79% of 212,803,389 (14,454,764 / 212,803,389 = 6.79%); the stated 7.14% fails and the row uses the recomputed 6.79%. Only notified holdings above 3% are disclosed; free float not checked.",
       "thesis_effect": "watch",
       "source_url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
-      "source_type": "Company annual report"
+      "source_type": "Company annual report",
+      "share_base": {
+        "date": "2025-12-31",
+        "issued_shares": 212803389,
+        "source_page": "PDF p.125",
+        "basis": "Ordinary Shares in issue at 31 December 2025; all holder percentages are recomputed on this base"
+      },
+      "holders": [
+        {
+          "name": "Lansdowne Partners",
+          "shares_2025_12_31": 22802737,
+          "stated_pct_2025_12_31": 10.72,
+          "recomputed_pct_2025_12_31": 10.72,
+          "shares_2026_03_10": 22802737,
+          "stated_pct_2026_03_10": 10.72,
+          "recomputed_pct_2026_03_10": 10.72
+        },
+        {
+          "name": "Vulcan Value Partners",
+          "shares_2025_12_31": 20379023,
+          "stated_pct_2025_12_31": 9.58,
+          "recomputed_pct_2025_12_31": 9.58,
+          "shares_2026_03_10": 20379023,
+          "stated_pct_2026_03_10": 9.58,
+          "recomputed_pct_2026_03_10": 9.58
+        },
+        {
+          "name": "Cobas Asset Management",
+          "shares_2025_12_31": 10731743,
+          "stated_pct_2025_12_31": 5.04,
+          "recomputed_pct_2025_12_31": 5.04,
+          "shares_2026_03_10": 14454764,
+          "stated_pct_2026_03_10": 7.14,
+          "recomputed_pct_2026_03_10": 6.79,
+          "pct_mismatch": true,
+          "mismatch_note": "Stated 7.14% for 10 March 2026 fails: 14,454,764 / 212,803,389 = 6.79%. The row flags the source mismatch and uses the recomputed 6.79%."
+        },
+        {
+          "name": "Aberforth Partners",
+          "shares_2025_12_31": 10870862,
+          "stated_pct_2025_12_31": 5.11,
+          "recomputed_pct_2025_12_31": 5.11,
+          "shares_2026_03_10": 10870862,
+          "stated_pct_2026_03_10": 5.11,
+          "recomputed_pct_2026_03_10": 5.11
+        },
+        {
+          "name": "JO Hambro Capital Management",
+          "shares_2025_12_31": 10647332,
+          "stated_pct_2025_12_31": 5.0,
+          "recomputed_pct_2025_12_31": 5.0,
+          "shares_2026_03_10": 10647332,
+          "stated_pct_2026_03_10": 5.0,
+          "recomputed_pct_2026_03_10": 5.0
+        },
+        {
+          "name": "MFS Investment Management",
+          "shares_2025_12_31": 10550158,
+          "stated_pct_2025_12_31": 4.96,
+          "recomputed_pct_2025_12_31": 4.96,
+          "shares_2026_03_10": 10550158,
+          "stated_pct_2026_03_10": 4.96,
+          "recomputed_pct_2026_03_10": 4.96
+        },
+        {
+          "name": "Kayne Anderson Rudnick",
+          "shares_2025_12_31": 6432738,
+          "stated_pct_2025_12_31": 3.02,
+          "recomputed_pct_2025_12_31": 3.02,
+          "shares_2026_03_10": 6432738,
+          "stated_pct_2026_03_10": 3.02,
+          "recomputed_pct_2026_03_10": 3.02
+        }
+      ]
     },
     {
       "id": "E44",

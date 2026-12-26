@@ -317,6 +317,91 @@ def honesty_22_check(rows):
         ok("Ibstock E40 stores the source holder base, matches every holder percentage and flags the 5,526,819 unexplained shares")
 
 
+def honesty_23_check(rows):
+    """Class 23: Forterra E43 must recompute every holder percentage and flag Cobas 7.14%."""
+    row = next((r for r in rows if r.get("id") == "E43"), None)
+    if row is None:
+        err("[honesty 23] Forterra E43 missing expected=\"E43 row\" actual=\"row not found\"")
+        return
+    issues = []
+    base = 212803389
+    sb = row.get("share_base")
+    if not isinstance(sb, dict):
+        issues.append("share_base is missing")
+        sb = {}
+    if sb.get("issued_shares") != base:
+        issues.append(f"share_base.issued_shares={sb.get('issued_shares')!r} expected {base}")
+    holders = row.get("holders")
+    if not isinstance(holders, list) or not holders:
+        issues.append("holders is missing")
+        holders = []
+    mismatches = []
+    if holders:
+        if len(holders) != 7:
+            issues.append(f"holders count={len(holders)} expected 7")
+        total_dec = 0
+        for h in holders:
+            if not isinstance(h, dict):
+                issues.append("holder entry is not an object")
+                continue
+            name = str(h.get("name") or "holder")
+            for suffix, date_label in (("2025_12_31", "2025-12-31"), ("2026_03_10", "2026-03-10")):
+                shares = h.get(f"shares_{suffix}")
+                stated = h.get(f"stated_pct_{suffix}")
+                stored = h.get(f"recomputed_pct_{suffix}")
+                if not isinstance(shares, int) or isinstance(shares, bool) or not isinstance(stated, (int, float)):
+                    issues.append(f"holder {name} {date_label} missing numeric shares or stated_pct")
+                    continue
+                actual = round(shares / base * 100, 2)
+                if stored != actual:
+                    issues.append(f"holder {name} {date_label} recomputed_pct={stored!r} expected {actual}")
+                if abs(float(stated) - actual) > 0.001:
+                    mismatches.append((name, date_label, float(stated), actual))
+                if suffix == "2025_12_31":
+                    total_dec += shares
+            if h.get("pct_mismatch") and name != "Cobas Asset Management":
+                issues.append(f"holder {name} has pct_mismatch true unexpectedly")
+        if total_dec != 92414593:
+            issues.append(f"31 December 2025 holder share total={total_dec} expected 92414593")
+        if round(total_dec / base * 100, 2) != 43.43:
+            issues.append("31 December 2025 holder total as pct of base does not equal 43.43")
+        for h in holders:
+            if not isinstance(h, dict) or h.get("name") == "Cobas Asset Management":
+                continue
+            shares = h.get("shares_2026_03_10")
+            stated = h.get("stated_pct_2026_03_10")
+            if isinstance(shares, int) and isinstance(stated, (int, float)) and stated:
+                implied = shares / (float(stated) / 100.0)
+                if not (212_500_000 <= implied <= 213_100_000):
+                    issues.append(f"other 10 March row {h.get('name')} implies {implied / 1e6:.2f}m shares, expected about 212.7m")
+    expected_mismatch = [("Cobas Asset Management", "2026-03-10", 7.14, 6.79)]
+    if mismatches != expected_mismatch:
+        issues.append(f"stated percentage mismatches={mismatches} expected {expected_mismatch}")
+    cobas = next((h for h in holders if isinstance(h, dict) and h.get("name") == "Cobas Asset Management"), None)
+    if not isinstance(cobas, dict) or cobas.get("pct_mismatch") is not True:
+        issues.append("Cobas 10 March 2026 pct_mismatch flag is not true")
+    elif not str(cobas.get("mismatch_note") or "").strip():
+        issues.append("Cobas mismatch_note is empty")
+    note = str(row.get("confidence_note") or "")
+    for label, rx in [
+        ("base 212,803,389", r"212,803,389"),
+        ("every holder recomputed", r"every holder percentage was recomputed"),
+        ("Cobas 10 March 2026 14,454,764 stated 7.14% recomputed 6.79%", r"Cobas[^.]*10 March 2026[^.]*14,454,764[^.]*7\.14%[^.]*6\.79%"),
+        ("mismatch flagged", r"mismatch flagged"),
+        ("other 10 March rows about 212.7m", r"other 10 March rows imply about 212\.7m"),
+    ]:
+        if not re.search(rx, note, re.I):
+            issues.append(label + " missing from confidence_note")
+    if issues:
+        err(
+            "[honesty 23] Forterra E43 holder percentages expected=\"every holder percentage recomputed from 212,803,389; "
+            "Cobas 10 March 2026 14,454,764 stated 7.14% recomputed 6.79% mismatch named in note\" "
+            "actual=\"" + "; ".join(issues) + "\""
+        )
+    else:
+        ok("Forterra E43 recomputes all holder percentages from 212,803,389 and flags Cobas 10 March 2026 7.14% as 6.79%")
+
+
 def main():
     site = load("site.json")
     comp = load("companies.json")["companies"]
@@ -609,6 +694,7 @@ def main():
 
     honesty_21_check(rows)
     honesty_22_check(rows)
+    honesty_23_check(rows)
 
     print(f"validate_data.py: {len(passed)} checks passed, {len(warnings)} warnings, {len(errors)} errors")
     for w in warnings:
