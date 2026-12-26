@@ -1,0 +1,665 @@
+{
+  "note": "Reviewed declarations for row prose numeric tokens that have no direct structured-field or cited-snippet binding. Each token names a figure record in data/provenance.json with a complete provenance stamp (id, file, field, value, sha256 and fetched date). A prose number change needs a reviewed declaration update.",
+  "bindings": {
+    "rows[0].magnitude_text": {
+      "5,000,000": "fig-b9e48ac9e3126b2d",
+      "10.0": "fig-43be1e1313558665"
+    },
+    "rows[0].summary_en": {
+      "5,000,000": "fig-794f68f6f483f6df",
+      "10,000": "fig-a337fc5f88dd7555",
+      "04": "fig-734eb91a316253ff",
+      "01": "fig-734eb91a316253ff",
+      "2027": "fig-1cad6111372ff55c",
+      "29": "fig-7c6de501763570bb",
+      "03": "fig-1cad6111372ff55c",
+      "31": "fig-1cad6111372ff55c"
+    },
+    "rows[10].magnitude_text": {
+      "3,000,000": "fig-694d1eca3021bf48",
+      "1,000": "fig-9c276b9ab86a8f12",
+      "3,000,000,000": "fig-3a3e0445f50d0454",
+      "17,537,026": "fig-af89041ed770384e",
+      "256.60": "fig-bfc63aaffa2d2f28",
+      "4,500,000,875": "fig-d4efe12e7fa463d6",
+      "13,585,521": "fig-12634cff925d26b5"
+    },
+    "rows[10].summary_en": {
+      "27": "fig-e9a9910efaee3641"
+    },
+    "rows[11].magnitude_text": {
+      "3,500,000": "fig-446f50f306dd7174",
+      "13,585,521": "fig-606fa3ea8aae2764",
+      "6,136,760,000": "fig-b1ce88ae8db74755",
+      "1,736": "fig-106cba6c083e0eb5",
+      "03": "fig-263f582501e195f9",
+      "17": "fig-263f582501e195f9",
+      "2028": "fig-f552872c39c5183b"
+    },
+    "rows[11].summary_en": {
+      "35,000": "fig-00311280dd3792f0",
+      "100": "fig-9cb4dd261b325623"
+    },
+    "rows[12].magnitude_text": {
+      "1,030,500": "fig-251d6bc3e9fb24c4",
+      "19,108,450": "fig-37ce1b20421ae981",
+      "15,191,373,114": "fig-734a9e919c6cc087"
+    },
+    "rows[12].summary_en": {
+      "1,030,500": "fig-1599c884ece96766",
+      "26": "fig-52517ddd724ee34f",
+      "18,077,950": "fig-0e003380a3f9aace"
+    },
+    "rows[13].magnitude_text": {
+      "18,614,183": "fig-0e338c04085041b4"
+    },
+    "rows[13].summary_en": {
+      "18,410,683": "fig-0ca0bb6ca3d29f65"
+    },
+    "rows[14].magnitude_text": {
+      "271,769": "fig-212b73d9d4f61983",
+      "21.07%": "fig-2866fede0e5eb93c",
+      "1,113,400": "fig-ff3f270a7812a621",
+      "607,102": "fig-3c4077d25510c193",
+      "1,172,251": "fig-8816fef48f2e3514"
+    },
+    "rows[14].summary_en": {
+      "318,581,482,019": "fig-2051c01b461e8fcf",
+      "271,769": "fig-acb55fecac8f182d"
+    },
+    "rows[15].magnitude_text": {
+      "1,839,008": "fig-8963a078a81d2801"
+    },
+    "rows[15].summary_en": {
+      "1,839,008": "fig-5e72b0695e1da87f",
+      "9,030": "fig-f713b8e52c6834b4",
+      "16,614,545,360": "fig-9e239a49066e0cef",
+      "33.71%": "fig-5470056650055a67",
+      "37.41%": "fig-4e7b8179c2bcaa5e"
+    },
+    "rows[16].magnitude_text": {
+      "600": "fig-506a595bb36e29c9",
+      "400": "fig-3eaa835ba94190f3"
+    },
+    "rows[16].summary_en": {
+      "700": "fig-41f0b2dfed9ddf68",
+      "2023": "fig-c95ef3aa71f90102",
+      "600": "fig-4b06cddff2e20cd3",
+      "2024": "fig-c95eeeaa71f8f883",
+      "400": "fig-5cc6a3dffd0ea5a9",
+      "2025": "fig-c95eedaa71f8f6d0",
+      "19.82": "fig-0ec0989993434c3f",
+      "29.73": "fig-9ed39dd8f1b9e366"
+    },
+    "rows[17].magnitude_text": {
+      "01": "fig-c67d3adcb9612d77"
+    },
+    "rows[17].summary_en": {
+      "45%": "fig-c826b23d0a2bae14"
+    },
+    "rows[18].magnitude_text": {
+      "500": "fig-cec75a281fb81822",
+      "250": "fig-a3820528073891e6",
+      "856.9": "fig-71d632ec27b7e77b",
+      "2024": "fig-66321c81b01138b0",
+      "12": "fig-66321c81b01138b0",
+      "31": "fig-66321c81b01138b0"
+    },
+    "rows[18].summary_en": {
+      "500": "fig-eb1a0ca05ca1a9cc",
+      "130": "fig-c87e72a0490a8efb",
+      "2024": "fig-6a28fc7473d447bd"
+    },
+    "rows[19].magnitude_text": {
+      "1.9": "fig-6a338c9344ad783c",
+      "2025": "fig-9ac4f5df1833c342",
+      "12": "fig-9ac4f5df1833c342",
+      "31": "fig-9ac4f5df1833c342",
+      "20%": "fig-50aaa5933657a447"
+    },
+    "rows[19].summary_en": {
+      "24": "fig-573bee0991094b66",
+      "2025": "fig-33fb84f264d3727a",
+      "02": "fig-33fb84f264d3727a",
+      "21": "fig-33fb84f264d3727a"
+    },
+    "rows[1].magnitude_text": {
+      "1,955,400": "fig-8395a44e3720c62f",
+      "80,000,000": "fig-fcc26d15db94f0e3",
+      "39.1%": "fig-f97d0a71ec27db5d",
+      "52.3%": "fig-3d9c14218b44bbca"
+    },
+    "rows[1].summary_en": {
+      "27": "fig-9cd08168c724d840",
+      "1,955,400": "fig-d63dc4597bc428f9",
+      "5,231,379,600": "fig-1cbbc9b50bf45f15",
+      "08": "fig-22b34b36e9877e65",
+      "31": "fig-22b34b36e9877e65"
+    },
+    "rows[20].magnitude_text": {
+      "750,093": "fig-6c37258ce3defd02",
+      "1.38%": "fig-a8608fb831472da9",
+      "54,286,986": "fig-1493e67d9618dcbe",
+      "2024": "fig-987d1aafcc1c61ed",
+      "12": "fig-987d1aafcc1c61ed",
+      "31": "fig-987d1aafcc1c61ed",
+      "2,707,682": "fig-946309629fce1f04"
+    },
+    "rows[20].summary_en": {
+      "750,093": "fig-9ae90d22ddc9d7c4",
+      "25": "fig-9dbd1e3fb1ae1a89",
+      "2,707,682": "fig-9672a1cfd1f42042",
+      "2,917,118": "fig-0dfbafca7464fe63"
+    },
+    "rows[21].magnitude_text": {
+      "100": "fig-15612c208e6ce8e6",
+      "408": "fig-40b08b20a6f4d4a5",
+      "25": "fig-77907990d8e389c2"
+    },
+    "rows[21].summary_en": {
+      "100": "fig-19716f30714e02d0",
+      "3,500": "fig-22f79de78db084e9",
+      "2028": "fig-a8cd3f6b60cd2909"
+    },
+    "rows[22].magnitude_text": {
+      "0.5": "fig-34449fe46a2b3b15",
+      "7.1%": "fig-40b0235bd59c2df7"
+    },
+    "rows[22].summary_en": {
+      "26": "fig-9848bc9d2facd162",
+      "6.6%": "fig-162372ed3eb2d82f",
+      "7.1%": "fig-bec168f6bc0f7149"
+    },
+    "rows[23].magnitude_text": {
+      "5.6": "fig-62a06db134d3c8e0",
+      "6.1%": "fig-ffc79b374f6a338f",
+      "26": "fig-5b3d3cb131010a93"
+    },
+    "rows[23].summary_en": {
+      "5.6": "fig-6b25a743e080413e"
+    },
+    "rows[24].magnitude_text": {
+      "6.0%": "fig-8e1e74be5c279ac9",
+      "2,500": "fig-af3f843c7fbf73ef",
+      "2,350": "fig-9ed0403c76b0ea54",
+      "8.5%": "fig-8b4574acb037cf42",
+      "6.5%": "fig-8e2f70be5c360730"
+    },
+    "rows[24].summary_en": {
+      "2,300": "fig-8dff4706c26f6b8b",
+      "2,400": "fig-b94f0e06daf80802",
+      "2,600": "fig-a78f3806d0cb6f2c",
+      "6.0": "fig-fdcf35eefe277b00",
+      "8.0": "fig-cabdcbeee17c7d02",
+      "9.0%": "fig-4f1b2bf02e65f2c4",
+      "100": "fig-189ebaef0d931e0f",
+      "120": "fig-1897ceef0d8d215d",
+      "11.8%": "fig-4ab75d70683baef3",
+      "52.6%": "fig-edd5e7c895ed2a5a"
+    },
+    "rows[25].magnitude_text": {
+      "7.5%": "fig-fc62932b0d4884a8",
+      "6.8%": "fig-78e7c5334f2db908"
+    },
+    "rows[25].summary_en": {
+      "2,150": "fig-7c5bc7c2e710dc5b",
+      "2,250": "fig-735990c2e1dd2866",
+      "2,100": "fig-7c65b9c2e7191916",
+      "2,300": "fig-6bec63c2de021c60",
+      "6.5": "fig-7965276de999e198",
+      "6.8%": "fig-e0b940c3f0716cee",
+      "7.5%": "fig-4fa7cebb1216fade",
+      "80": "fig-32a25e837d3b8cad"
+    },
+    "rows[26].magnitude_text": {
+      "2023": "fig-f78cb0416e3896c5",
+      "47.2": "fig-5ece340eee093581"
+    },
+    "rows[26].summary_en": {
+      "2023": "fig-68b4cf58c18b009b",
+      "47.2": "fig-e9353f4760676437"
+    },
+    "rows[27].magnitude_text": {
+      "0.50": "fig-c32ab55344af2826",
+      "0.55": "fig-c32aba5344af30a5",
+      "250,000": "fig-a3c2e89809cdce2c",
+      "0.89%": "fig-7c21987dce3da6e7"
+    },
+    "rows[27].summary_en": {
+      "749.9": "fig-0614a7f659197fde",
+      "41.6": "fig-823491af0840684c",
+      "2024": "fig-a0b8b6be7fce20bb",
+      "36.8": "fig-d9cee0b5826c0a58",
+      "5.6%": "fig-71f049a67288292d",
+      "0.55": "fig-b54b07d035e5376b",
+      "0.50": "fig-b54b0ad035e53c84",
+      "250,000": "fig-0b6abcb705e14d06",
+      "0.89%": "fig-1ef0d1cbacf40279"
+    },
+    "rows[28].magnitude_text": {
+      "53.3%": "fig-5e98a57dd3b80440",
+      "907.7": "fig-045204139469a613",
+      "06": "fig-f61a2b02f3432287",
+      "30": "fig-f61a2b02f3432287",
+      "1,060": "fig-2b34b62f13e44c13",
+      "2025": "fig-35e3a9ef0f1a8899"
+    },
+    "rows[28].summary_en": {
+      "10": "fig-4ce457e301f0fd70",
+      "1,060": "fig-e8dc216a8edffa41"
+    },
+    "rows[29].magnitude_text": {
+      "0": "fig-b8ed2b1fc115e007",
+      "10%": "fig-47d7cff512f3139d",
+      "2,104,020": "fig-cef7438434dce2de"
+    },
+    "rows[29].summary_en": {
+      "10%": "fig-9654b5769cd3e527"
+    },
+    "rows[2].magnitude_text": {
+      "700,000": "fig-ab017e255af3a869",
+      "53,820,840": "fig-a3b48a20b0760d9a",
+      "09": "fig-9cc36cd9a9c4c03e",
+      "30": "fig-9cc36cd9a9c4c03e",
+      "2.0": "fig-edcb50ff8b54b7e0",
+      "1,473,694": "fig-96f2e5c892c106a2"
+    },
+    "rows[2].summary_en": {
+      "700,000": "fig-2fd90cc396b5b3db",
+      "2,000,000,000": "fig-06975bea0290283c",
+      "13": "fig-e492171f797420bc",
+      "2027": "fig-72c540559a0519e9",
+      "02": "fig-72c540559a0519e9",
+      "28": "fig-72c540559a0519e9"
+    },
+    "rows[30].magnitude_text": {
+      "0.3100": "fig-49462e373f15566b",
+      "0.3146": "fig-4953a4373f20a949",
+      "22,915,397.16": "fig-48640d40ef25f11e",
+      "9.9%": "fig-4ba03e9dba322880",
+      "230.4": "fig-a690d58b65218fd4"
+    },
+    "rows[30].summary_en": {
+      "0.3146": "fig-928bd5515997697f",
+      "0.3353": "fig-827c165150da5667",
+      "22,915,397.16": "fig-b78730cf3ab66454",
+      "30": "fig-61fd519d3d39ecd4",
+      "230.4": "fig-7dea89dc8f1c3da6",
+      "2,973.8": "fig-7bcb84abb581fad4",
+      "20%": "fig-c474d82f0eb1fde8"
+    },
+    "rows[31].magnitude_text": {
+      "20.75%": "fig-1ff7c9bee154f8af",
+      "100": "fig-83b63dbe81b5a43f",
+      "68.216": "fig-c77853b782933f4d",
+      "11.03": "fig-e4d8b2eb831dae9d"
+    },
+    "rows[31].summary_en": {
+      "68.216%": "fig-3b83bf819712d826",
+      "4,511,571": "fig-adc9f295af53bdec",
+      "11.03%": "fig-b57356a5cd221fca",
+      "5,220,254": "fig-b5cae8d960faf1ba",
+      "12.91%": "fig-799f96898ac70972"
+    },
+    "rows[32].magnitude_text": {
+      "19.07": "fig-9007dcc9a0e36bb0",
+      "15.89": "fig-ca7fc2a8208734d6",
+      "0.13%": "fig-af1c835fe625d484",
+      "8,645": "fig-04e11b1e6d36661c",
+      "5.66%": "fig-02e0d46903cf8a63",
+      "9,164": "fig-b0da101f37fe756b",
+      "1,472.84": "fig-31ab586ca9e0e25f",
+      "1,584.94": "fig-cc0bec00f5be73f8",
+      "267.48": "fig-917c34ef61bad082",
+      "381.64": "fig-e357800cf499add9",
+      "27": "fig-b6b23456c974eeb8",
+      "800": "fig-3c740f7882d579e5",
+      "325.79": "fig-503dbad5be10a379",
+      "321.95": "fig-9f2d42b4da17f4cb"
+    },
+    "rows[32].summary_en": {
+      "1,472.84": "fig-65a2316c38d714d1",
+      "25": "fig-633d29a41dcb4538",
+      "1,584.94": "fig-b28bf42ecfab4ab2",
+      "267.48": "fig-737bce1ba3600ea8",
+      "381.64": "fig-135a8578b0032643",
+      "19.07": "fig-ceb8c8af5e118902",
+      "15.89": "fig-bd77d24cb3cd814c",
+      "5.66%": "fig-472c610f111e3761",
+      "8,645": "fig-030bd751dc7c474a",
+      "27": "fig-633d2ba41dcb489e",
+      "800": "fig-15a539de6f653677",
+      "505": "fig-2ec82fde7d6470b7",
+      "425": "fig-37d75cde82a29e0a",
+      "408": "fig-37de4dde82a8a33b"
+    },
+    "rows[33].magnitude_text": {
+      "53.35%": "fig-5372ee53dbf3f25b",
+      "11.34%": "fig-df3cb8eaa43eeaa4"
+    },
+    "rows[33].summary_en": {
+      "108,552,846": "fig-a95fb0f34f512bdd",
+      "53.35%": "fig-86065cfa69086b45",
+      "23,071,242": "fig-970031617f3da6c3",
+      "11.34%": "fig-745a946e363139e2"
+    },
+    "rows[34].magnitude_text": {
+      "740.01": "fig-c1843610ea8b6a4b",
+      "680.8": "fig-26a9c61ab2d48bfb",
+      "149.39": "fig-968d40aa72739c6b",
+      "121.94": "fig-00146b81c33b6a44",
+      "9.61": "fig-1bfcc42eca75f1f7",
+      "9.44": "fig-1c03b32eca7bf3c2",
+      "7.78": "fig-1923351d1e853373",
+      "7.10": "fig-192a491d1e8b741d",
+      "369.13": "fig-eb11d73812381c3b",
+      "332.74": "fig-8ef264bbbe172fe0",
+      "61.78": "fig-7bc259cdf1cc6e11",
+      "70.44": "fig-77c90fa13ef53c90",
+      "2.20": "fig-fad107051a53dbaf"
+    },
+    "rows[34].summary_en": {
+      "740.01": "fig-6ec042d119a7d34d",
+      "26": "fig-3fdd92e343506e47",
+      "680.8": "fig-96ab4eb4aae01739",
+      "149.39": "fig-a485f6e24ac5138d",
+      "121.94": "fig-0fe539845bba801e",
+      "9.61": "fig-6fa5ac7d85c74501",
+      "9.44": "fig-6f9e9b7d85c10970",
+      "7.78": "fig-d2ca25d0f81928c9",
+      "7.10": "fig-d2deb1d0f82abfb7",
+      "2.20": "fig-5fba77b67fe87b85",
+      "10": "fig-3fe116e34353846a"
+    },
+    "rows[35].magnitude_text": {
+      "50.3": "fig-3ffe04e163b15056",
+      "17.0": "fig-892e8ebe38c2a48a",
+      "296,181,987": "fig-066e2ddf1c420ef7",
+      "39.9": "fig-130ac1cfa0401811",
+      "13.5": "fig-674757be25c50675",
+      "10.5": "fig-80a05ebe33f1ed08",
+      "18.1": "fig-3bf78abe0d3c5fcc",
+      "28.2": "fig-f07101c6ffdc08e2",
+      "43.1": "fig-a5aa07d87fecb7a0",
+      "507": "fig-ec609dd916977ce6",
+      "344": "fig-da41ded90c1a76a1"
+    },
+    "rows[35].summary_en": {
+      "10.5": "fig-679bf97c811a5f6e",
+      "18.1": "fig-2286a57c5a08d9d2",
+      "39.9": "fig-8f661c6d31a8507b",
+      "17.5": "fig-92eb427c99a225cb",
+      "50.3": "fig-d23c1b9d3cda6670",
+      "22.2": "fig-af22e2642618b57e",
+      "12.6": "fig-7932ca7c8b23eab1",
+      "16": "fig-8a5d59cd57d9bd2d",
+      "28.2": "fig-e234c86442c48630",
+      "43.1": "fig-6a510696b9ba0e72",
+      "507": "fig-188155ec5a2e5898",
+      "344": "fig-e5dc4eec3ddf21b3"
+    },
+    "rows[36].magnitude_text": {
+      "129,678,871": "fig-e9daa69236663526",
+      "39,767,398": "fig-a55429ded6a62a01",
+      "28,233,497": "fig-da6b197e549988f1",
+      "23,107,972": "fig-f6faba8483740214",
+      "20,170,004": "fig-a632af9ce0cc6095",
+      "18,400,000": "fig-97da4bd80a1aa8ce",
+      "13.43%": "fig-56807c131311b945",
+      "9.53%": "fig-159fddc6e2afc793",
+      "7.80%": "fig-4ec3bbd32f42b061",
+      "6.81%": "fig-05d4d2f31c3cbe0f",
+      "6.21%": "fig-af35bcf2eb2c5109"
+    },
+    "rows[36].summary_en": {
+      "39,767,398": "fig-ae7b4ed2f588996b",
+      "13.43%": "fig-e64c69e7f81b734f",
+      "28,233,497": "fig-1498086769cb6edb",
+      "9.53%": "fig-61eb738d0cd470b5",
+      "23,107,972": "fig-e6769afb8590ec6e",
+      "7.80%": "fig-cb5562b11b81fafb",
+      "20,170,004": "fig-b6fe2442c4a81053",
+      "6.81%": "fig-8274efbb79f73ab1",
+      "18,400,000": "fig-80ff6b5e6dbbefd4",
+      "6.21%": "fig-4e0f95bb5c2b57e7"
+    },
+    "rows[37].magnitude_text": {
+      "03": "fig-7834702cfff252e7",
+      "239.1": "fig-420c5836da925ca9",
+      "199.3": "fig-6cb93decf38099dc",
+      "1.8": "fig-ec9c2982b465060f",
+      "289%": "fig-1f237afd90c9eeda",
+      "2.1": "fig-d18fa182a4c5afc9",
+      "6.3": "fig-f52a5b82b935c0f7",
+      "44.8": "fig-5ae172306cd938cc",
+      "21.7": "fig-6caf59fdbc9834b8"
+    },
+    "rows[37].summary_en": {
+      "239.1": "fig-ac13ea1878bdfebf",
+      "199.3": "fig-9bfb4425532a2536",
+      "1.8": "fig-1ce8e9732050f25d",
+      "2.1": "fig-26508d7325da5fbb",
+      "6.3": "fig-48382b7338d8acd5",
+      "16": "fig-9b3e05311c52a12f",
+      "44.8": "fig-4cdf41b8590ee3ce",
+      "21.7": "fig-62b31da8ff41ec92",
+      "85": "fig-9b5612311c674927",
+      "48": "fig-9b480d311c5b034c",
+      "200": "fig-2613807325a69b86",
+      "6": "fig-f55d43a3b7add522",
+      "80": "fig-9b560d311c6740a8",
+      "190": "fig-1d14ef732076377a",
+      "400": "fig-368cd6732ebd983c"
+    },
+    "rows[38].magnitude_text": {
+      "12": "fig-08e69872cf29578d",
+      "366.2": "fig-4af20f322687074e",
+      "71.0": "fig-a9d63fa5b010624b",
+      "79.4": "fig-63e76ba58846126f",
+      "120": "fig-afd91481e2e41b66",
+      "122": "fig-afd91281e2e41800"
+    },
+    "rows[38].summary_en": {
+      "366.2": "fig-08646a7b4caf74f8",
+      "71.0": "fig-c2a9919738643b0d",
+      "79.4": "fig-7d93b5971151ce59",
+      "3.8": "fig-2eb5659423853fc2",
+      "5.7": "fig-1c45069418c2d275",
+      "7.7": "fig-0bf434940fce081f",
+      "120": "fig-3edd33942c56fe38",
+      "122": "fig-3edd35942c57019e",
+      "44.8": "fig-91423eaf0eed48f1"
+    },
+    "rows[39].magnitude_text": {
+      "12": "fig-895881db08ee728c"
+    },
+    "rows[39].summary_en": {
+      "26,074.875": "fig-853ba279e1fa1267",
+      "5%": "fig-dfb00e46a23fd9e4"
+    },
+    "rows[3].magnitude_text": {
+      "90,600": "fig-6566ca3b1ab15f9e",
+      "12.94%": "fig-577e633af763f460",
+      "17.23%": "fig-3a5fe62fb4e79dc1"
+    },
+    "rows[3].summary_en": {
+      "90,600": "fig-4e8f2fde20fb4584",
+      "344,585,500": "fig-eba96149a6aac7f7",
+      "13": "fig-9adf2d1b1d1b0149",
+      "30": "fig-9ae6361b1d212f42"
+    },
+    "rows[40].magnitude_text": {
+      "12": "fig-7eff2cae56ab80f4",
+      "31": "fig-7eff2cae56ab80f4",
+      "6.59": "fig-3a46d6bd18bf3b82",
+      "164": "fig-998f16e14e2651b5",
+      "193": "fig-99bb1fe14e4b9beb",
+      "36": "fig-1fa14fed18eafb21",
+      "151": "fig-999219e14e288ca5",
+      "145": "fig-9995a1e14e2ba994",
+      "2.5": "fig-a1284ae15226a48b",
+      "1.9": "fig-997399e14e0eb596",
+      "0.5": "fig-90d7fce14932ba81",
+      "1.5": "fig-9973a5e14e0ec9fa"
+    },
+    "rows[40].summary_en": {
+      "164": "fig-70cda149a276f32f",
+      "193": "fig-70b5b649a26284fd",
+      "15.1%": "fig-740ff1b030ad1654",
+      "10%": "fig-70d49449a27cfbc6",
+      "36": "fig-e66c8d741ad5d243",
+      "15.7%": "fig-7416f5b030b33bce",
+      "18.4%": "fig-01001395b87c1780",
+      "5.1": "fig-4e2790498ed6b9a4",
+      "1.4": "fig-707c3149a231ddb7",
+      "0.7": "fig-67e009499d54f671",
+      "151": "fig-70c3ac49a26eb15b",
+      "145": "fig-70c6b449a270f4ca",
+      "2.5": "fig-578fb94994610901",
+      "1.9": "fig-707c2449a231c7a0",
+      "0.5": "fig-67e007499d54f30b",
+      "1.5": "fig-707c3049a231dc04"
+    },
+    "rows[41].magnitude_text": {
+      "394.54": "fig-4597ebf92ff84062",
+      "12": "fig-b2ed36c4aeef0bd5",
+      "386.0": "fig-76e6c27bdf8221b6",
+      "344.3": "fig-4cea0b5ab724cc85",
+      "12.1%": "fig-50736416bc2113d6",
+      "61.6": "fig-d207d074fb7915bc",
+      "52.0": "fig-2151735ca49ba768",
+      "18.5%": "fig-ed1befc349a3def4",
+      "36.0": "fig-a254138cd374b702",
+      "22.1": "fig-57b47e95c6d879d0",
+      "62.9%": "fig-f1f7a1e1da79f25b",
+      "23.3": "fig-4e3edf95c142d795",
+      "24.8": "fig-22ef9d95a8bb1d1d",
+      "55.7": "fig-3bf0e55cb3de066c",
+      "84.9": "fig-f7d63cc84adab644",
+      "6.2": "fig-0fb2bbacb3a71865"
+    },
+    "rows[41].summary_en": {
+      "386.0": "fig-c29e1d135d90b740",
+      "344.3": "fig-b653e636ab111587",
+      "61.6": "fig-0e678fbfc459728a",
+      "52.0": "fig-babf52c8b28455b2",
+      "36.0": "fig-cf6f32d8242c7050",
+      "22.1": "fig-84cf3de1178f8ffe",
+      "23.3": "fig-7d0d1ae1136c54f7",
+      "24.8": "fig-747ee8e10e9b9a0f",
+      "8.1": "fig-bc55df9212042748",
+      "8.3": "fig-bc55e19212042aae",
+      "12.6": "fig-24f314e96de89ab4",
+      "7.6": "fig-39dffd91c7f92eb4",
+      "6.7": "fig-43551791cd8deef0",
+      "55.7": "fig-b157a4c8acfad756",
+      "84.9": "fig-b32bc8346bc1c972",
+      "6.2": "fig-43551c91cd8df76f"
+    },
+    "rows[43].magnitude_text": {
+      "5.6": "fig-e202db9b0fc2e4ca",
+      "31": "fig-0582be9be1166e7f",
+      "2.15%": "fig-f08cc350e950bc34",
+      "394.54": "fig-6966294d855f8244",
+      "195.1": "fig-6aab4ab538d21b55",
+      "27.0": "fig-d53e1394503b1856",
+      "29.9": "fig-c4ed4e9447466417",
+      "14.5": "fig-d5832d9cdd43faf3",
+      "16.6": "fig-c312dc9cd281a570",
+      "11.5": "fig-ba84b29ccdb0f820",
+      "8.4": "fig-5275709b4f686087",
+      "69.4": "fig-cf48f9733caa74ec",
+      "1.47": "fig-92d4b59d482528b5",
+      "1.05": "fig-92e2439d4830a45b",
+      "1.7": "fig-04c3f09b2379ecd9",
+      "1.9": "fig-04c3fa9b2379fdd7"
+    },
+    "rows[43].summary_en": {
+      "195.1": "fig-dee3c1472d2c8fbb",
+      "13.5%": "fig-f31484150eda547b",
+      "27.0": "fig-6527ca35c1f4d2e0",
+      "29.9": "fig-3062e935a3d7762d",
+      "16.0%": "fig-b15891eb4cddd957",
+      "15.3%": "fig-7fb843e456ca432b",
+      "14.5": "fig-921cd81d57bc54dd",
+      "16.6": "fig-a26da71d60b11a1a",
+      "11.5": "fig-bd0d151d6ff37252",
+      "8.4": "fig-b6da2b41419c6875",
+      "4.1": "fig-d8c16241549a068a",
+      "2.9": "fig-0d86444172b764f0",
+      "5.1": "fig-d025a1414fbdce49",
+      "5.8": "fig-d025a8414fbdda2e",
+      "69.4": "fig-3b2b141499977f62",
+      "1.47": "fig-5db0601d39ea206b",
+      "1.05": "fig-5dbde21d39f587ad",
+      "31": "fig-8a074001ea7a0d61",
+      "1.7": "fig-f3c05741642dd8ab",
+      "1.9": "fig-f3c05541642dd545",
+      "20": "fig-8a0ac501ea7d2537",
+      "5.6": "fig-d025a2414fbdcffc"
+    },
+    "rows[4].magnitude_text": {
+      "10": "fig-7e12e9815eb8c397",
+      "160": "fig-f2df61d3f3ee41b3",
+      "170": "fig-f2dbfbd3f3eb5e8a",
+      "14,200": "fig-fa977cc3fbf476fd",
+      "16,300": "fig-ea7f7a88b4b1649c",
+      "14.8%": "fig-13f4976bfce320fb",
+      "15,800": "fig-82876b98b0f2166c",
+      "17,300": "fig-da73ec958f283e37",
+      "9.5%": "fig-3cfdc4eab344f732",
+      "6,873": "fig-bae51d7cc2925056",
+      "4,800": "fig-605d9679cc96e87a",
+      "43.2%": "fig-52bb3ede70681331",
+      "50%": "fig-d04054d3e0542da2"
+    },
+    "rows[4].summary_en": {
+      "170": "fig-d297651d1ad85070",
+      "85": "fig-56111485a846169b"
+    },
+    "rows[6].magnitude_text": {
+      "587,700": "fig-090304ef2f2f6ba7",
+      "11,145,249": "fig-bd13af36501a59c3"
+    },
+    "rows[6].summary_en": {
+      "5.27%": "fig-44ec05a8187f1471",
+      "6.97%": "fig-85d5b2ba27cc2fc5",
+      "01": "fig-12ac33d03ccd8649",
+      "06": "fig-12ac33d03ccd8649"
+    },
+    "rows[7].magnitude_text": {
+      "1.50": "fig-8d74ef0504b3334b",
+      "463,200": "fig-d168fce3d111047e",
+      "11,145,249": "fig-8f0af88e5380eace"
+    },
+    "rows[7].summary_en": {
+      "3.77%": "fig-4a1e94425682280b",
+      "5.27%": "fig-d61dbf6678c1c1ba",
+      "463,200": "fig-eb9b0f9458f53db0",
+      "24": "fig-610dde5aac7a4733",
+      "04": "fig-a1205f28a72c873c",
+      "23": "fig-a1205f28a72c873c"
+    },
+    "rows[8].magnitude_text": {
+      "2.1": "fig-b767b3d76c6a3bf1"
+    },
+    "rows[8].summary_en": {
+      "50%": "fig-6add24f481d5a4d0",
+      "15": "fig-8b676db24a67eeaa",
+      "2.1": "fig-515415f4737f8ce3",
+      "2019": "fig-b5b77260d548c9f8"
+    },
+    "rows[9].magnitude_text": {
+      "7.5": "fig-cb82a0958533d231",
+      "3.0": "fig-58e7031903516098",
+      "4.5": "fig-e549179593be48f4",
+      "27.0%": "fig-5a88226931599a6d",
+      "46": "fig-62027380a35b0371",
+      "2.5%": "fig-e618d7f9543fe381"
+    },
+    "rows[9].summary_en": {
+      "7.5": "fig-c7a91d9effbaa09b",
+      "160": "fig-93a2a69ee23f210e"
+    }
+  }
+}

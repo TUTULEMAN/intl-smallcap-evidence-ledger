@@ -11,6 +11,7 @@ Checks:
   * required public labels are present in index.html
 Exit code 0 = all checks passed.
 """
+import hashlib
 import json
 import re
 import sys
@@ -547,6 +548,170 @@ def honesty_24_check(rows, assets, comp, render_fields):
         ok(f"PDF citations and snippets checked ({n_cites} citations; corrected severfield-dalton p.212/p.217/p.218 and ibstock-atlas p.23)")
 
 
+NUMBER_TOKEN_RE = re.compile(r"(?<![A-Za-z0-9])\d[\d,]*(?:\.\d+)?%?")
+PROSE_NUMBER_FIELDS = ("summary_en", "magnitude_text")
+ROW_PROSE_KEYS = {
+    "summary_en", "magnitude_text", "confidence_note", "event_type", "title_original",
+    "magnitude_basis", "date_as_of", "source_url", "extra_sources", "pdf_citations",
+}
+FIGURE_STAMP_FIELDS = ("id", "file", "field", "value", "sha256", "fetched")
+DATE_ONLY_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def number_tokens(text):
+    """Return (raw token, numeric value) for every number in text."""
+    out = []
+    for m in NUMBER_TOKEN_RE.finditer(str(text or "")):
+        raw = m.group(0).rstrip(",")
+        if not raw:
+            continue
+        try:
+            value = float(raw.replace(",", "").rstrip("%"))
+        except ValueError:
+            continue
+        out.append((raw, value))
+    return out
+
+
+def structured_row_numbers(row):
+    """Return numeric values in structured row fields and date fields."""
+    nums = set()
+
+    def walk(node, key=None):
+        if isinstance(node, dict):
+            for k, v in node.items():
+                if k in ROW_PROSE_KEYS:
+                    continue
+                walk(v, k)
+        elif isinstance(node, list):
+            for item in node:
+                walk(item, key)
+        elif isinstance(node, (int, float)) and not isinstance(node, bool):
+            nums.add(round(float(node), 6))
+        elif isinstance(node, str) and (key == "date" or (key or "").endswith("_date")):
+            for _raw, value in number_tokens(node):
+                nums.add(round(value, 6))
+
+    for k, v in row.items():
+        if k in ROW_PROSE_KEYS:
+            continue
+        walk(v, k)
+    return nums
+
+
+def figure_stamp_valid(fid, rec, ev_sha):
+    """A figure record has a complete provenance stamp for the current data file."""
+    if not isinstance(rec, dict):
+        return False
+    if not all(k in rec and rec.get(k) not in (None, "") for k in FIGURE_STAMP_FIELDS):
+        return False
+    if rec.get("id") != fid or rec.get("file") != "data/evidence.json":
+        return False
+    if rec.get("sha256") != ev_sha or not DATE_ONLY_RE.match(str(rec.get("fetched"))):
+        return False
+    return True
+
+
+def honesty_25_check(rows, prov):
+    """Honesty 25: every number in row summary_en and magnitude_text has a binding."""
+    issues = []
+    fixture_path = ROOT / "tests" / "fixtures" / "prose_number_bindings.json"
+    declarations = {}
+    try:
+        doc = json.loads(fixture_path.read_text(encoding="utf-8"))
+        raw_decls = doc.get("bindings") if isinstance(doc, dict) else None
+        if not isinstance(raw_decls, dict):
+            raise ValueError("bindings object missing")
+        for path, mapping in raw_decls.items():
+            if not isinstance(path, str) or not isinstance(mapping, dict):
+                raise ValueError(f"binding entry for {path!r} is not an object")
+            declarations[path] = mapping
+    except Exception as e:  # noqa: BLE001
+        err(
+            "[honesty 25] row prose number bindings expected=\"tests/fixtures/prose_number_bindings.json "
+            "with declared figure records\" actual=\"" + str(e) + "\""
+        )
+        return
+    figures = prov.get("figures") if isinstance(prov, dict) else None
+    if not isinstance(figures, dict):
+        err("[honesty 25] row prose number bindings expected=\"data/provenance.json figures object\" actual=\"missing\"")
+        return
+    try:
+        ev_sha = hashlib.sha256((ROOT / "data" / "evidence.json").read_bytes()).hexdigest()
+    except Exception as e:  # noqa: BLE001
+        err(f"[honesty 25] row prose number bindings cannot hash data/evidence.json: {e}")
+        return
+    # Figure records for fields other than the checked prose field count as a
+    # stamped figure binding. Self-prose records count only when declared in
+    # the reviewed fixture and the record still has a valid stamp.
+    other_field_numbers = {}
+    for fid, rec in figures.items():
+        if not figure_stamp_valid(fid, rec, ev_sha):
+            continue
+        field = str(rec.get("field") or "")
+        m = re.match(r"^rows\[(\d+)\]\.(.+)$", field)
+        if not m or m.group(2) in PROSE_NUMBER_FIELDS:
+            continue
+        vals = {round(value, 6) for _raw, value in number_tokens(rec.get("value"))}
+        other_field_numbers.setdefault(int(m.group(1)), set()).update(vals)
+    total_numbers = 0
+    unbound = []
+    for idx, row in enumerate(rows):
+        rid = str(row.get("id") or f"row {idx}")
+        base = structured_row_numbers(row)
+        base |= other_field_numbers.get(idx, set())
+        for cite in row.get("pdf_citations") or []:
+            if isinstance(cite, dict):
+                for _raw, value in number_tokens(cite.get("snippet")):
+                    base.add(round(value, 6))
+        for field in PROSE_NUMBER_FIELDS:
+            text = str(row.get(field) or "")
+            tokens = number_tokens(text)
+            total_numbers += len(tokens)
+            field_path = f"rows[{idx}].{field}"
+            declared = declarations.get(field_path) or {}
+            for raw, value in tokens:
+                key = round(value, 6)
+                if key in base:
+                    continue
+                fig_id = declared.get(raw)
+                rec = figures.get(fig_id) if isinstance(fig_id, str) else None
+                if rec is None or not figure_stamp_valid(fig_id, rec, ev_sha):
+                    unbound.append((rid, field, raw))
+                    continue
+                if rec.get("field") != field_path:
+                    unbound.append((rid, field, raw))
+                    continue
+                rec_vals = {round(v, 6) for _r, v in number_tokens(rec.get("value"))}
+                if key not in rec_vals:
+                    unbound.append((rid, field, raw))
+    # Fail closed on declarations that no longer name a stamped figure record.
+    for field_path, mapping in declarations.items():
+        for raw, fig_id in mapping.items():
+            rec = figures.get(fig_id) if isinstance(fig_id, str) else None
+            if rec is None or not figure_stamp_valid(fig_id, rec, ev_sha):
+                issues.append(f"declared figure record {fig_id!r} for {field_path} {raw} is missing or has no valid provenance stamp")
+                continue
+            if rec.get("field") != field_path:
+                issues.append(f"declared figure record {fig_id!r} field={rec.get('field')!r} expected {field_path!r}")
+            rec_vals = {round(v, 6) for _r, v in number_tokens(rec.get("value"))}
+            if not any(round(v, 6) in rec_vals for _r, v in number_tokens(raw)):
+                issues.append(f"declared figure record {fig_id!r} value={rec.get('value')!r} does not match {raw!r}")
+    if unbound:
+        first = unbound[0]
+        detail = "; ".join(f"{rid}.{field} unbound number {raw}" for rid, field, raw in unbound[:12])
+        if len(unbound) > 12:
+            detail += f"; ... and {len(unbound) - 12} more"
+        issues.insert(0, detail)
+    if issues:
+        err(
+            "[honesty 25] row prose numbers expected=\"every number in summary_en and magnitude_text bound to structured fields, "
+            "a cited PDF snippet, or a declared figure record with a provenance stamp\" actual=\"" + "; ".join(issues) + "\""
+        )
+    else:
+        ok(f"row prose numbers bound ({total_numbers} numbers in summary_en and magnitude_text)")
+
+
 def main():
     site = load("site.json")
     comp = load("companies.json")["companies"]
@@ -841,6 +1006,7 @@ def main():
     honesty_22_check(rows)
     honesty_23_check(rows)
     honesty_24_check(rows, assets, comp, render_fields)
+    honesty_25_check(rows, load("provenance.json"))
 
     print(f"validate_data.py: {len(passed)} checks passed, {len(warnings)} warnings, {len(errors)} errors")
     for w in warnings:
