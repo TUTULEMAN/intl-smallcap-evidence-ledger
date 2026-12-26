@@ -1,5 +1,5 @@
 {
-  "note": "Evidence Ledger starter set. Every row links to a primary filing, notice or company regulatory release that was opened during research on 2026-12-24 and 2026-12-25. Magnitudes marked 'derived' use only figures stated in the cited sources and show the inputs. 'not enough data' means no traceable magnitude was found.",
+  "note": "Evidence Ledger starter set. Every row links to a primary filing, notice or company regulatory release that was opened during research on 2026-12-24, 2026-12-25 and 2026-12-26. Magnitudes marked 'derived' use only figures stated in the cited sources and show the inputs. 'not enough data' means no traceable magnitude was found.",
   "last_review_date": "2026-11-01",
   "next_review_date": "2026-12-28",
   "rows": [
@@ -1526,6 +1526,98 @@
           "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
           "page": 116,
           "snippet": "This is based on a closing share price of £1.854"
+        }
+      ]
+    },
+    {
+      "id": "E45",
+      "company_id": "sandur",
+      "event_type": "FY2025-26 annual report: record manganese ore output; promoter group holds 74.22%",
+      "category": "Operating results",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2026-07-27",
+      "date_as_of": "Annual report filed with BSE/NSE on 2026-07-27; financial year ended 2026-03-31; shareholding at 2026-03-31",
+      "title_original": "The Sandur Manganese & Iron Ores Limited Annual Report 2025-26",
+      "summary_en": "FY26 consolidated revenue from operations was INR 5,088 crore and PAT INR 658 crore. Manganese ore production reached a record 5.89 lakh tonnes and sales 3.38 lakh tonnes. At the year-end the promoter group held 74.22%, the public 25.78%, and Skand Private Limited held 52.37%.",
+      "magnitude_text": "Promoter group 74.22% of 48,61,04,814 shares; public 25.78% and Skand Private Limited 52.37% (all stated in the annual report).",
+      "magnitude_pct": 74.22,
+      "magnitude_basis": "issued shares (promoter group holding, stated)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Annual Report 2025-26 filed with BSE/NSE on 2026-07-27, PDF pp.11, 115 and 203 checked; page references are PDF pages.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf",
+      "source_type": "NSE/BSE annual report",
+      "structured_fields": {
+        "fy26_revenue_inr_crore": 5088,
+        "fy26_pat_inr_crore": 658,
+        "manganese_production_lakh_tonnes": 5.89,
+        "manganese_sales_lakh_tonnes": 3.38,
+        "promoter_pct": 74.22,
+        "public_pct": 25.78,
+        "skand_pct": 52.37,
+        "shares_outstanding": 486104814
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf",
+          "page": 11,
+          "snippet": "REVENUE FROM OPERATIONS"
+        },
+        {
+          "url": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf",
+          "page": 115,
+          "snippet": "Promoter and Promoter Group 36,07,76,274 74.22"
+        },
+        {
+          "url": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf",
+          "page": 203,
+          "snippet": "Skand Private Limited 25,45,61,910 52.37%"
+        }
+      ]
+    },
+    {
+      "id": "E46",
+      "company_id": "sandur",
+      "event_type": "Q4 FY26 investor presentation: price INR 217 and 48.61 crore shares at 7 May 2026",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold",
+        "Add"
+      ],
+      "date": "2026-05-07",
+      "date_as_of": "Investor presentation dated 2026-05-07; NSE market price as on 2026-05-07; shareholding as on 2026-03-31",
+      "title_original": "Investor Presentation for the quarter and year ended 31 March 2026",
+      "summary_en": "Q4 FY26 earnings presentation listed an NSE market price of INR 217 on 7 May 2026, 48.61 crore shares outstanding and a stated market capitalisation of INR 10,548 crore; the presentation shows promoters at 74.22%, public at 23.49% and FII plus DII at 2.29%.",
+      "magnitude_text": "Stated market cap INR 10,548 crore = INR 105,480m; 48.61 crore shares x INR 217 = INR 10,548 crore at presentation rounding (derived), so the inputs agree.",
+      "magnitude_pct": 23.49,
+      "magnitude_basis": "public shareholding (stated); market cap arithmetic checked",
+      "magnitude_derived": true,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "Investor presentation filed with BSE/NSE on 2026-05-07, PDF p.24 checked.",
+      "thesis_effect": "neutral",
+      "source_url": "https://www.sandurgroup.com/downloads/financial-results-and-presentations/quarterly-results/2025-26/Q4/investor_presentation.pdf",
+      "source_type": "NSE/BSE investor presentation",
+      "structured_fields": {
+        "price_inr": 217,
+        "price_date": "2026-05-07",
+        "shares_crore": 48.61,
+        "market_cap_inr_crore": 10548,
+        "market_cap_inr_m": 105480,
+        "promoters_pct": 74.22,
+        "public_pct": 23.49,
+        "fii_dii_pct": 2.29
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.sandurgroup.com/downloads/financial-results-and-presentations/quarterly-results/2025-26/Q4/investor_presentation.pdf",
+          "page": 24,
+          "snippet": "Market Price Data (NSE) as on 7 May 2026"
         }
       ]
     }

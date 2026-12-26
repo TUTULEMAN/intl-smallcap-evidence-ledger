@@ -440,6 +440,14 @@
     "forterra-accrington": {
       "status": "not_geocoded",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "sandur-deogiri-mines": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    "sandur-vyasanakere-plant": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     }
   }
 }

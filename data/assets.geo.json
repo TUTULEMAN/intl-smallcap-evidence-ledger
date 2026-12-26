@@ -1,5 +1,5 @@
 {
-  "note": "Registered physical assets for the Physical Reality view. Coordinates are used only to ask the free Sentinel-2 archive whether scenes exist within about 650 m of the point. Where coordinates are recorded they come from the source named on the card (official site map, public map place data, Global Energy Monitor wiki or GLEIF); otherwise the published address is geocoded once with OpenStreetMap Nominatim. The point is not the plant polygon for every asset. Availability check only; no change detection.",
+  "note": "Registered physical assets for the Physical Reality view. Coordinates are used only to ask the free Sentinel-2 archive whether scenes exist within about 650 m of the point. Where coordinates are recorded they come from the source named on the card (official site map, public map place data, Global Energy Monitor wiki or GLEIF); otherwise, when coordinates from a source are unavailable, the asset is recorded without coordinates and marked not geocoded. The point is not the plant polygon for every asset. Availability check only; no change detection.",
   "assets": [
     {
       "id": "nittetsu-torigatayama",
@@ -426,6 +426,40 @@
           "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
           "page": 16,
           "snippet": "We operate eight brick factories in seven locations across the country with a total installed production capacity of approximately 600 million bricks per annum"
+        }
+      ]
+    },
+    {
+      "id": "sandur-deogiri-mines",
+      "company_id": "sandur",
+      "name": "Deogiri, Kammathuru, Subbarayanahalli and Ramghad mines",
+      "location": "Sandur Taluk, Ballari District, Karnataka, India",
+      "asset_type": "Manganese and iron ore mines",
+      "source": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf",
+      "source_note": "Annual Report 2025-26, PDF p.126: mines located at Deogiri, Subbarayanahalli, Kammathuru and Ramghad, Sandur Taluk, Ballari District, Karnataka. The filing gives no coordinates; asset recorded with no coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf",
+          "page": 126,
+          "snippet": "Mines located at Deogiri, Subbarayanahalli, Kammathuru and Ramghad, Sandur Taluk, Ballari District"
+        }
+      ]
+    },
+    {
+      "id": "sandur-vyasanakere-plant",
+      "company_id": "sandur",
+      "name": "Vyasanakere ferroalloy, coke and power plant",
+      "location": "Vyasanakere, Mariyammanahalli, Hosapete Taluk, Vijayanagara District, Karnataka, India",
+      "asset_type": "Ferroalloy furnaces, coke ovens and captive power",
+      "source": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf",
+      "source_note": "Annual Report 2025-26, PDF p.126: plant located at Vyasanakere, Mariyammanahalli, Hosapete, Vijayanagara District, Karnataka. The filing gives no coordinates; asset recorded with no coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf",
+          "page": 126,
+          "snippet": "Plant located at Vyasanakere, Mariyammanahalli, Hosapete, Vijayanagara District, Karnataka"
         }
       ]
     }

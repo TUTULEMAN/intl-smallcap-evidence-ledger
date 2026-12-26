@@ -352,6 +352,24 @@
     {
       "view": "dec-Enter",
       "file": "data/companies.json",
+      "field": "companies[18].ticker",
+      "tokens": [],
+      "text": "SANDUMA"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[44].event_type",
+      "tokens": [
+        "2025",
+        "26",
+        "74.22%"
+      ],
+      "text": "FY2025-26 annual report: record manganese ore output; promoter group holds 74.22%"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
       "field": "companies[1].ticker",
       "tokens": [
         "4041"
@@ -509,6 +527,13 @@
       "field": "companies[17].ticker",
       "tokens": [],
       "text": "FORT"
+    },
+    {
+      "view": "dec-Enter",
+      "file": "data/companies.json",
+      "field": "companies[18].ticker",
+      "tokens": [],
+      "text": "SANDUMA"
     },
     {
       "view": "dec-Enter",
@@ -697,6 +722,24 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[18].ticker",
+      "tokens": [],
+      "text": "SANDUMA"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[44].event_type",
+      "tokens": [
+        "2025",
+        "26",
+        "74.22%"
+      ],
+      "text": "FY2025-26 annual report: record manganese ore output; promoter group holds 74.22%"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[1].ticker",
       "tokens": [
         "4041"
@@ -857,6 +900,27 @@
         "19.5"
       ],
       "text": "FY2025 annual report: revenue stable, profit down and £19.5m exceptional charge"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[18].ticker",
+      "tokens": [],
+      "text": "SANDUMA"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[45].event_type",
+      "tokens": [
+        "4",
+        "26",
+        "217",
+        "48.61",
+        "7",
+        "2026"
+      ],
+      "text": "Q4 FY26 investor presentation: price INR 217 and 48.61 crore shares at 7 May 2026"
     },
     {
       "view": "dec-Hold",
@@ -1040,6 +1104,13 @@
       "field": "companies[17].ticker",
       "tokens": [],
       "text": "FORT"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[18].ticker",
+      "tokens": [],
+      "text": "SANDUMA"
     },
     {
       "view": "dec-Hold",
@@ -1269,6 +1340,27 @@
     {
       "view": "dec-Add",
       "file": "data/companies.json",
+      "field": "companies[18].ticker",
+      "tokens": [],
+      "text": "SANDUMA"
+    },
+    {
+      "view": "dec-Add",
+      "file": "data/evidence.json",
+      "field": "rows[45].event_type",
+      "tokens": [
+        "4",
+        "26",
+        "217",
+        "48.61",
+        "7",
+        "2026"
+      ],
+      "text": "Q4 FY26 investor presentation: price INR 217 and 48.61 crore shares at 7 May 2026"
+    },
+    {
+      "view": "dec-Add",
+      "file": "data/companies.json",
       "field": "companies[8].ticker",
       "tokens": [],
       "text": "BEKB"
@@ -1361,6 +1453,13 @@
       "field": "companies[17].ticker",
       "tokens": [],
       "text": "FORT"
+    },
+    {
+      "view": "dec-Add",
+      "file": "data/companies.json",
+      "field": "companies[18].ticker",
+      "tokens": [],
+      "text": "SANDUMA"
     },
     {
       "view": "dec-Add",
@@ -3490,6 +3589,114 @@
     {
       "view": "ledger",
       "file": "data/evidence.json",
+      "field": "rows[44].date",
+      "tokens": [
+        "2026-07-27"
+      ],
+      "text": "2026-07-27"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[18].ticker",
+      "tokens": [],
+      "text": "SANDUMA"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[18].exchange",
+      "tokens": [],
+      "text": "NSE / BSE"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[44].event_type",
+      "tokens": [
+        "2025",
+        "26",
+        "74.22%"
+      ],
+      "text": "FY2025-26 annual report: record manganese ore output; promoter group holds 74.22%"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[44].title_original",
+      "tokens": [
+        "2025",
+        "26"
+      ],
+      "text": "The Sandur Manganese & Iron Ores Limited Annual Report 2025-26"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[44].summary_en",
+      "tokens": [
+        "26",
+        "5,088",
+        "658",
+        "5.89",
+        "3.38",
+        "74.22%",
+        "25.78%",
+        "52.37%"
+      ],
+      "text": "FY26 consolidated revenue from operations was INR 5,088 crore and PAT INR 658 crore. Manganese ore production reached a record 5.89 lakh tonnes and sales 3.38 lakh tonnes. At the year-end the promoter group held 74.22%, the public 25.78%, and Skand Private Limited held 52.37%."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[44].magnitude_text",
+      "tokens": [
+        "74.22%",
+        "48,61,04,814",
+        "25.78%",
+        "52.37%"
+      ],
+      "text": "Promoter group 74.22% of 48,61,04,814 shares; public 25.78% and Skand Private Limited 52.37% (all stated in the annual report)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[44].confidence_note",
+      "tokens": [
+        "2025",
+        "26",
+        "2026-07-27",
+        "11,",
+        "115",
+        "203"
+      ],
+      "text": "Annual Report 2025-26 filed with BSE/NSE on 2026-07-27, PDF pp.11, 115 and 203 checked; page references are PDF pages."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[44].source_type",
+      "tokens": [],
+      "text": "NSE/BSE annual report"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[44].source_url",
+      "tokens": [
+        "5",
+        "2026",
+        "27",
+        "2",
+        "9",
+        "2025",
+        "26"
+      ],
+      "text": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
       "field": "rows[28].date",
       "tokens": [
         "2026-07-09"
@@ -3874,6 +4081,112 @@
         "1783323781"
       ],
       "text": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[45].date",
+      "tokens": [
+        "2026-05-07"
+      ],
+      "text": "2026-05-07"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[18].ticker",
+      "tokens": [],
+      "text": "SANDUMA"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[18].exchange",
+      "tokens": [],
+      "text": "NSE / BSE"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[45].event_type",
+      "tokens": [
+        "4",
+        "26",
+        "217",
+        "48.61",
+        "7",
+        "2026"
+      ],
+      "text": "Q4 FY26 investor presentation: price INR 217 and 48.61 crore shares at 7 May 2026"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[45].title_original",
+      "tokens": [
+        "31",
+        "2026"
+      ],
+      "text": "Investor Presentation for the quarter and year ended 31 March 2026"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[45].summary_en",
+      "tokens": [
+        "4",
+        "26",
+        "217",
+        "7",
+        "2026,",
+        "48.61",
+        "10,548",
+        "74.22%",
+        "23.49%",
+        "2.29%"
+      ],
+      "text": "Q4 FY26 earnings presentation listed an NSE market price of INR 217 on 7 May 2026, 48.61 crore shares outstanding and a stated market capitalisation of INR 10,548 crore; the presentation shows promoters at 74.22%, public at 23.49% and FII plus DII at 2.29%."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[45].magnitude_text",
+      "tokens": [
+        "10,548",
+        "105,480",
+        "48.61",
+        "217",
+        "10,548"
+      ],
+      "text": "Stated market cap INR 10,548 crore = INR 105,480m; 48.61 crore shares x INR 217 = INR 10,548 crore at presentation rounding (derived), so the inputs agree."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[45].confidence_note",
+      "tokens": [
+        "2026-05-07",
+        "24"
+      ],
+      "text": "Investor presentation filed with BSE/NSE on 2026-05-07, PDF p.24 checked."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[45].source_type",
+      "tokens": [],
+      "text": "NSE/BSE investor presentation"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[45].source_url",
+      "tokens": [
+        "2025",
+        "26",
+        "4"
+      ],
+      "text": "https://www.sandurgroup.com/downloads/financial-results-and-presentations/quarterly-results/2025-26/Q4/investor_presentation.pdf"
     },
     {
       "view": "ledger",
@@ -10158,6 +10471,185 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[18].ticker",
+      "tokens": [],
+      "text": "SANDUMA"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[18].thesis",
+      "tokens": [
+        "26"
+      ],
+      "text": "Family-controlled manganese and iron-ore miner with mining leases in Sandur and a growing ferroalloy and steel complex; the case depends on approved output limits and ferroalloy spreads after FY26 profit fell."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[18].kill_criteria[0]",
+      "tokens": [],
+      "text": "Mining clearance or a court or committee output limit cuts production at the Deogiri, Kammathuru, Subbarayanahalli or Ramghad leases."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[18].kill_criteria[1]",
+      "tokens": [
+        "26"
+      ],
+      "text": "Manganese ore or iron ore realisations weaken again and ferroalloy spreads fail to recover after the FY26 profit decline."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[18].kill_criteria[2]",
+      "tokens": [],
+      "text": "Ferroalloy furnace or coke oven availability stays weak, or Arjas Steel integration does not lift returns on the larger asset base."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[18].kill_criteria[3]",
+      "tokens": [],
+      "text": "Any related-party, royalty or state-directed capital allocation shifts value away from minority shareholders."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[44].date",
+      "tokens": [
+        "2026-07-27"
+      ],
+      "text": "2026-07-27"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[44].event_type",
+      "tokens": [
+        "2025",
+        "26",
+        "74.22%"
+      ],
+      "text": "FY2025-26 annual report: record manganese ore output; promoter group holds 74.22%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[44].magnitude_text",
+      "tokens": [
+        "74.22%",
+        "48,61,04,814",
+        "25.78%",
+        "52.37%"
+      ],
+      "text": "Promoter group 74.22% of 48,61,04,814 shares; public 25.78% and Skand Private Limited 52.37% (all stated in the annual report)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[18].market_cap.value",
+      "tokens": [
+        "105,480"
+      ],
+      "text": "105,480"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[18].market_cap.unit",
+      "tokens": [],
+      "text": "INR m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[18].market_cap.as_of",
+      "tokens": [
+        "2026-05-07"
+      ],
+      "text": "2026-05-07"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[18].market_cap.note",
+      "tokens": [
+        "4",
+        "26",
+        "24",
+        "2026-05-07",
+        "217,",
+        "48.61",
+        "10,548",
+        "105,480",
+        "31",
+        "2026",
+        "486,104,814",
+        "217",
+        "105,484.7",
+        "4.7",
+        "0.004%",
+        "26",
+        "2",
+        "1",
+        "24",
+        "2025"
+      ],
+      "text": "Q4 FY26 earnings presentation, PDF p.24 (NSE price data as on 2026-05-07): price INR 217, 48.61 crore shares, stated market cap INR 10,548 crore = INR 105,480m. Exact 31 March 2026 share count 486,104,814 x INR 217 = INR 105,484.7m; the INR 4.7m (0.004%) gap is presentation rounding. No buyback in FY26; 2:1 bonus shares credited 24 September 2025."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[18].free_float.value",
+      "tokens": [
+        "25.78%"
+      ],
+      "text": "25.78%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[18].free_float.note",
+      "tokens": [
+        "2025",
+        "26,",
+        "115",
+        "12,53,28,540",
+        "25.78%",
+        "74.22%",
+        "48,61,04,814"
+      ],
+      "text": "Annual Report 2025-26, PDF p.115: non-promoter holding 12,53,28,540 shares = 25.78% against promoter group 74.22%; checked that promoter and public rows sum to 48,61,04,814 shares."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[26].name",
+      "tokens": [],
+      "text": "Deogiri, Kammathuru, Subbarayanahalli and Ramghad mines"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[27].name",
+      "tokens": [],
+      "text": "Vyasanakere ferroalloy, coke and power plant"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -10489,6 +10981,33 @@
         "2026-07-28"
       ],
       "text": "2026-07-28"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[18].ticker",
+      "tokens": [],
+      "text": "SANDUMA"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[44].event_type",
+      "tokens": [
+        "2025",
+        "26",
+        "74.22%"
+      ],
+      "text": "FY2025-26 annual report: record manganese ore output; promoter group holds 74.22%"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[44].date",
+      "tokens": [
+        "2026-07-27"
+      ],
+      "text": "2026-07-27"
     },
     {
       "view": "monday",
@@ -14170,6 +14689,126 @@
     },
     {
       "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[26].name",
+      "tokens": [],
+      "text": "Deogiri, Kammathuru, Subbarayanahalli and Ramghad mines"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[18].name",
+      "tokens": [],
+      "text": "Sandur Manganese & Iron Ores Limited"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[18].ticker",
+      "tokens": [],
+      "text": "SANDUMA"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[18].country",
+      "tokens": [],
+      "text": "India"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[26].asset_type",
+      "tokens": [],
+      "text": "Manganese and iron ore mines"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[26].location",
+      "tokens": [],
+      "text": "Sandur Taluk, Ballari District, Karnataka, India"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.sandur-deogiri-mines.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[26].source_note",
+      "tokens": [
+        "2025",
+        "26,",
+        "126"
+      ],
+      "text": "Annual Report 2025-26, PDF p.126: mines located at Deogiri, Subbarayanahalli, Kammathuru and Ramghad, Sandur Taluk, Ballari District, Karnataka. The filing gives no coordinates; asset recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[27].name",
+      "tokens": [],
+      "text": "Vyasanakere ferroalloy, coke and power plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[18].name",
+      "tokens": [],
+      "text": "Sandur Manganese & Iron Ores Limited"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[18].ticker",
+      "tokens": [],
+      "text": "SANDUMA"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[18].country",
+      "tokens": [],
+      "text": "India"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[27].asset_type",
+      "tokens": [],
+      "text": "Ferroalloy furnaces, coke ovens and captive power"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[27].location",
+      "tokens": [],
+      "text": "Vyasanakere, Mariyammanahalli, Hosapete Taluk, Vijayanagara District, Karnataka, India"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.sandur-vyasanakere-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[27].source_note",
+      "tokens": [
+        "2025",
+        "26,",
+        "126"
+      ],
+      "text": "Annual Report 2025-26, PDF p.126: plant located at Vyasanakere, Mariyammanahalli, Hosapete, Vijayanagara District, Karnataka. The filing gives no coordinates; asset recorded with no coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -14670,6 +15309,114 @@
         "2026"
       ],
       "text": "https://forterra.cdn.cloud-infra.co.uk/media/2026/07/28061453/Forterra-Statement-Interim-Results-2026-Final.pdf"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[44].date",
+      "tokens": [
+        "2026-07-27"
+      ],
+      "text": "2026-07-27"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[18].ticker",
+      "tokens": [],
+      "text": "SANDUMA"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/companies.json",
+      "field": "companies[18].exchange",
+      "tokens": [],
+      "text": "NSE / BSE"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[44].event_type",
+      "tokens": [
+        "2025",
+        "26",
+        "74.22%"
+      ],
+      "text": "FY2025-26 annual report: record manganese ore output; promoter group holds 74.22%"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[44].title_original",
+      "tokens": [
+        "2025",
+        "26"
+      ],
+      "text": "The Sandur Manganese & Iron Ores Limited Annual Report 2025-26"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[44].summary_en",
+      "tokens": [
+        "26",
+        "5,088",
+        "658",
+        "5.89",
+        "3.38",
+        "74.22%",
+        "25.78%",
+        "52.37%"
+      ],
+      "text": "FY26 consolidated revenue from operations was INR 5,088 crore and PAT INR 658 crore. Manganese ore production reached a record 5.89 lakh tonnes and sales 3.38 lakh tonnes. At the year-end the promoter group held 74.22%, the public 25.78%, and Skand Private Limited held 52.37%."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[44].magnitude_text",
+      "tokens": [
+        "74.22%",
+        "48,61,04,814",
+        "25.78%",
+        "52.37%"
+      ],
+      "text": "Promoter group 74.22% of 48,61,04,814 shares; public 25.78% and Skand Private Limited 52.37% (all stated in the annual report)."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[44].confidence_note",
+      "tokens": [
+        "2025",
+        "26",
+        "2026-07-27",
+        "11,",
+        "115",
+        "203"
+      ],
+      "text": "Annual Report 2025-26 filed with BSE/NSE on 2026-07-27, PDF pp.11, 115 and 203 checked; page references are PDF pages."
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[44].source_type",
+      "tokens": [],
+      "text": "NSE/BSE annual report"
+    },
+    {
+      "view": "ledger-filtered-Enter",
+      "file": "data/evidence.json",
+      "field": "rows[44].source_url",
+      "tokens": [
+        "5",
+        "2026",
+        "27",
+        "2",
+        "9",
+        "2025",
+        "26"
+      ],
+      "text": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -15814,6 +16561,220 @@
         "26"
       ],
       "text": "https://backend.moil.nic.in/getFiles/public/document/69c3c544f0-annual-return-2025-26.pdf"
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[44].date",
+      "tokens": [
+        "2026-07-27"
+      ],
+      "text": "2026-07-27"
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/companies.json",
+      "field": "companies[18].ticker",
+      "tokens": [],
+      "text": "SANDUMA"
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/companies.json",
+      "field": "companies[18].exchange",
+      "tokens": [],
+      "text": "NSE / BSE"
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[44].event_type",
+      "tokens": [
+        "2025",
+        "26",
+        "74.22%"
+      ],
+      "text": "FY2025-26 annual report: record manganese ore output; promoter group holds 74.22%"
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[44].title_original",
+      "tokens": [
+        "2025",
+        "26"
+      ],
+      "text": "The Sandur Manganese & Iron Ores Limited Annual Report 2025-26"
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[44].summary_en",
+      "tokens": [
+        "26",
+        "5,088",
+        "658",
+        "5.89",
+        "3.38",
+        "74.22%",
+        "25.78%",
+        "52.37%"
+      ],
+      "text": "FY26 consolidated revenue from operations was INR 5,088 crore and PAT INR 658 crore. Manganese ore production reached a record 5.89 lakh tonnes and sales 3.38 lakh tonnes. At the year-end the promoter group held 74.22%, the public 25.78%, and Skand Private Limited held 52.37%."
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[44].magnitude_text",
+      "tokens": [
+        "74.22%",
+        "48,61,04,814",
+        "25.78%",
+        "52.37%"
+      ],
+      "text": "Promoter group 74.22% of 48,61,04,814 shares; public 25.78% and Skand Private Limited 52.37% (all stated in the annual report)."
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[44].confidence_note",
+      "tokens": [
+        "2025",
+        "26",
+        "2026-07-27",
+        "11,",
+        "115",
+        "203"
+      ],
+      "text": "Annual Report 2025-26 filed with BSE/NSE on 2026-07-27, PDF pp.11, 115 and 203 checked; page references are PDF pages."
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[44].source_type",
+      "tokens": [],
+      "text": "NSE/BSE annual report"
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[44].source_url",
+      "tokens": [
+        "5",
+        "2026",
+        "27",
+        "2",
+        "9",
+        "2025",
+        "26"
+      ],
+      "text": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf"
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[45].date",
+      "tokens": [
+        "2026-05-07"
+      ],
+      "text": "2026-05-07"
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/companies.json",
+      "field": "companies[18].ticker",
+      "tokens": [],
+      "text": "SANDUMA"
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/companies.json",
+      "field": "companies[18].exchange",
+      "tokens": [],
+      "text": "NSE / BSE"
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[45].event_type",
+      "tokens": [
+        "4",
+        "26",
+        "217",
+        "48.61",
+        "7",
+        "2026"
+      ],
+      "text": "Q4 FY26 investor presentation: price INR 217 and 48.61 crore shares at 7 May 2026"
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[45].title_original",
+      "tokens": [
+        "31",
+        "2026"
+      ],
+      "text": "Investor Presentation for the quarter and year ended 31 March 2026"
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[45].summary_en",
+      "tokens": [
+        "4",
+        "26",
+        "217",
+        "7",
+        "2026,",
+        "48.61",
+        "10,548",
+        "74.22%",
+        "23.49%",
+        "2.29%"
+      ],
+      "text": "Q4 FY26 earnings presentation listed an NSE market price of INR 217 on 7 May 2026, 48.61 crore shares outstanding and a stated market capitalisation of INR 10,548 crore; the presentation shows promoters at 74.22%, public at 23.49% and FII plus DII at 2.29%."
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[45].magnitude_text",
+      "tokens": [
+        "10,548",
+        "105,480",
+        "48.61",
+        "217",
+        "10,548"
+      ],
+      "text": "Stated market cap INR 10,548 crore = INR 105,480m; 48.61 crore shares x INR 217 = INR 10,548 crore at presentation rounding (derived), so the inputs agree."
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[45].confidence_note",
+      "tokens": [
+        "2026-05-07",
+        "24"
+      ],
+      "text": "Investor presentation filed with BSE/NSE on 2026-05-07, PDF p.24 checked."
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[45].source_type",
+      "tokens": [],
+      "text": "NSE/BSE investor presentation"
+    },
+    {
+      "view": "ledger-filtered-country",
+      "file": "data/evidence.json",
+      "field": "rows[45].source_url",
+      "tokens": [
+        "2025",
+        "26",
+        "4"
+      ],
+      "text": "https://www.sandurgroup.com/downloads/financial-results-and-presentations/quarterly-results/2025-26/Q4/investor_presentation.pdf"
     },
     {
       "view": "ledger-filtered-country",
@@ -17409,8 +18370,8 @@
         "country": "All",
         "text": ""
       },
-      "shown": "11",
-      "rowCount": 11,
+      "shown": "12",
+      "rowCount": 12,
       "visibleRowIds": [
         "E01",
         "E03",
@@ -17422,12 +18383,13 @@
         "E33",
         "E36",
         "E39",
-        "E44"
+        "E44",
+        "E45"
       ],
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
-      "provId": "fig-8a4d2d21ab889267",
-      "modalText": "11 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 eeb6e46a8f423b7f010d77ccfd10ae01971d35521673f9779c41e7a854aeb80b · id fig-8a4d2d21ab889267"
+      "provId": "fig-8a4d2e21ab88941a",
+      "modalText": "12 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 227c5dd35a5da96262de7beb8a6fdc8c24269a5213233c1993ee31b752c88ac7 · id fig-8a4d2e21ab88941a"
     },
     {
       "name": "country",
@@ -17438,17 +18400,19 @@
         "country": "India",
         "text": ""
       },
-      "shown": "3",
-      "rowCount": 3,
+      "shown": "5",
+      "rowCount": 5,
       "visibleRowIds": [
         "E33",
         "E34",
-        "E35"
+        "E35",
+        "E45",
+        "E46"
       ],
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
-      "provId": "fig-d9d20636200a21a1",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 eeb6e46a8f423b7f010d77ccfd10ae01971d35521673f9779c41e7a854aeb80b · id fig-d9d20636200a21a1"
+      "provId": "fig-d9d20836200a2507",
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 227c5dd35a5da96262de7beb8a6fdc8c24269a5213233c1993ee31b752c88ac7 · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -17469,7 +18433,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 eeb6e46a8f423b7f010d77ccfd10ae01971d35521673f9779c41e7a854aeb80b · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 227c5dd35a5da96262de7beb8a6fdc8c24269a5213233c1993ee31b752c88ac7 · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -17491,7 +18455,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 eeb6e46a8f423b7f010d77ccfd10ae01971d35521673f9779c41e7a854aeb80b · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 227c5dd35a5da96262de7beb8a6fdc8c24269a5213233c1993ee31b752c88ac7 · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -17513,7 +18477,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 eeb6e46a8f423b7f010d77ccfd10ae01971d35521673f9779c41e7a854aeb80b · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 227c5dd35a5da96262de7beb8a6fdc8c24269a5213233c1993ee31b752c88ac7 · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -17534,7 +18498,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 eeb6e46a8f423b7f010d77ccfd10ae01971d35521673f9779c41e7a854aeb80b · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 227c5dd35a5da96262de7beb8a6fdc8c24269a5213233c1993ee31b752c88ac7 · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -17553,7 +18517,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 eeb6e46a8f423b7f010d77ccfd10ae01971d35521673f9779c41e7a854aeb80b · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 227c5dd35a5da96262de7beb8a6fdc8c24269a5213233c1993ee31b752c88ac7 · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -17687,6 +18651,13 @@
       "marketCap": "Market cap: 288.19 GBP m at 2026-12-24 (third-party quote page (S&P Global Market Intelligence data), not a filing; price 144.40p at 2026-12-24 close)",
       "freeFloat": "Free float: not checked (not checked)",
       "physicalAssets": "Physical assets: Desford Brick Factory: asset registered, no free image check yet; Wilnecote Brick Factory: asset registered, no free image check yet; Accrington Brick Factory: asset registered, no free image check yet",
+      "derivedLabels": []
+    },
+    {
+      "name": "Sandur Manganese & Iron Ores Limited",
+      "marketCap": "Market cap: 105,480 INR m at 2026-05-07 (Q4 FY26 earnings presentation, PDF p.24 (NSE price data as on 2026-05-07): price INR 217, 48.61 crore shares, stated market cap INR 10,548 crore = INR 105,480m. Exact 31 March 2026 share count 486,104,814 x INR 217 = INR 105,484.7m; the INR 4.7m (0.004%) gap is presentation rounding. No buyback in FY26; 2:1 bonus shares credited 24 September 2025.)",
+      "freeFloat": "Free float: 25.78% (Annual Report 2025-26, PDF p.115: non-promoter holding 12,53,28,540 shares = 25.78% against promoter group 74.22%; checked that promoter and public rows sum to 48,61,04,814 shares.)",
+      "physicalAssets": "Physical assets: Deogiri, Kammathuru, Subbarayanahalli and Ramghad mines: asset registered, no free image check yet; Vyasanakere ferroalloy, coke and power plant: asset registered, no free image check yet",
       "derivedLabels": []
     }
   ]

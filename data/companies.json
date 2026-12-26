@@ -1,5 +1,5 @@
 {
-  "note": "Starter universe for the open-source research tool. 18 international small-cap asset-heavy / orphan names. Every figure states its source and as-of date, or is marked missing as 'not checked' or 'not enough data'.",
+  "note": "Starter universe for the open-source research tool. 19 international small-cap asset-heavy / orphan names. Every figure states its source and as-of date, or is marked missing as 'not checked' or 'not enough data'.",
   "companies": [
     {
       "id": "nittetsu-mining",
@@ -11,15 +11,27 @@
       "region": "Japan",
       "sector": "Limestone quarrying and copper mining",
       "lifecycle": "Cash generator",
-      "market_cap": {"value": "196.7", "unit": "JPY bn", "as_of": "2026-12-24", "source": "https://s.kabutan.jp/stocks/1515/", "note": "third-party quote page, not a filing"},
-      "free_float": {"value": null, "note": "not checked"},
+      "market_cap": {
+        "value": "196.7",
+        "unit": "JPY bn",
+        "as_of": "2026-12-24",
+        "source": "https://s.kabutan.jp/stocks/1515/",
+        "note": "third-party quote page, not a filing"
+      },
+      "free_float": {
+        "value": null,
+        "note": "not checked"
+      },
       "thesis": "Low-coverage limestone and copper extractor with a dominant domestic quarry and a new Chilean copper mine that could shift the earnings mix.",
       "kill_criteria": [
         "Arqueros commissioning slips materially beyond the guided FY3/2027 window with no funding or permit explanation.",
         "Domestic limestone volumes or pricing fall enough to break the dividend floor commitment.",
         "Buyback execution stalls far below the authorised amount while cash is redirected without disclosure."
       ],
-      "assets": ["nittetsu-torigatayama", "nittetsu-arqueros"]
+      "assets": [
+        "nittetsu-torigatayama",
+        "nittetsu-arqueros"
+      ]
     },
     {
       "id": "nippon-soda",
@@ -31,15 +43,26 @@
       "region": "Japan",
       "sector": "Industrial chemicals and agrochemicals",
       "lifecycle": "Cash generator",
-      "market_cap": {"value": "221.7", "unit": "JPY bn", "as_of": "2026-12-23", "source": "https://s.kabutan.jp/stocks/4041/", "note": "third-party quote page, not a filing; 55,294,534 issued shares at 2026-11-30 per TDnet"},
-      "free_float": {"value": null, "note": "not checked"},
+      "market_cap": {
+        "value": "221.7",
+        "unit": "JPY bn",
+        "as_of": "2026-12-23",
+        "source": "https://s.kabutan.jp/stocks/4041/",
+        "note": "third-party quote page, not a filing; 55,294,534 issued shares at 2026-11-30 per TDnet"
+      },
+      "free_float": {
+        "value": null,
+        "note": "not checked"
+      },
       "thesis": "Basic-chemicals and agrochemical producer with a stated progressive-dividend and total-payout policy of at least 50 percent, trading on modest expectations.",
       "kill_criteria": [
         "Payout policy weakened or special returns cut without a capital-allocation reason.",
         "Margins or volumes fall sharply in chemical materials or agrochemicals so the raised forecast is reversed.",
         "Repeated safety incidents at a plant with no disclosed corrective capital plan."
       ],
-      "assets": ["nippon-soda-takaoka"]
+      "assets": [
+        "nippon-soda-takaoka"
+      ]
     },
     {
       "id": "nihon-yamamura-glass",
@@ -51,15 +74,28 @@
       "region": "Japan",
       "sector": "Glass bottles, plastic closures, logistics",
       "lifecycle": "Mature",
-      "market_cap": {"value": "31.73", "unit": "JPY bn", "as_of": "2026-12-24", "source": "https://my.kabumap.com/", "note": "third-party quote page; stockanalysis.com shows JPY 28.78bn at 2026-12-21"},
-      "free_float": {"value": "8.99m shares", "as_of": "2026-12-24", "source": "https://www.ft.com/quote/equity/5210:TYO", "note": "third-party quote page, not a filing"},
+      "market_cap": {
+        "value": "31.73",
+        "unit": "JPY bn",
+        "as_of": "2026-12-24",
+        "source": "https://my.kabumap.com/",
+        "note": "third-party quote page; stockanalysis.com shows JPY 28.78bn at 2026-12-21"
+      },
+      "free_float": {
+        "value": "8.99m shares",
+        "as_of": "2026-12-24",
+        "source": "https://www.ft.com/quote/equity/5210:TYO",
+        "note": "third-party quote page, not a filing"
+      },
       "thesis": "Domestic glass-bottle leader with high book equity and a 5 percent-plus yield policy, where a known activist and event-driven holder base is now exiting.",
       "kill_criteria": [
         "Core domestic glass-bottle volumes or price fail to offset input costs, cutting operating profit toward the guided 52 percent drop.",
         "The liquid shareholder base exits fully and the stock trades at a discount with no return catalyst.",
         "Management reverses the dividend floor of JPY 50 or the payout policy."
       ],
-      "assets": ["yamamura-harima"]
+      "assets": [
+        "yamamura-harima"
+      ]
     },
     {
       "id": "toho-zinc",
@@ -71,8 +107,17 @@
       "region": "Japan",
       "sector": "Non-ferrous metals and recycling",
       "lifecycle": "Mature / restructuring",
-      "market_cap": {"value": "10.66", "unit": "JPY bn", "as_of": "2026-12-24", "source": "https://web.fisco.jp/platform/companies/0570700", "note": "third-party quote page, common equity only; preferred and subordinated shares are additional claims"},
-      "free_float": {"value": null, "note": "not checked"},
+      "market_cap": {
+        "value": "10.66",
+        "unit": "JPY bn",
+        "as_of": "2026-12-24",
+        "source": "https://web.fisco.jp/platform/companies/0570700",
+        "note": "third-party quote page, common equity only; preferred and subordinated shares are additional claims"
+      },
+      "free_float": {
+        "value": null,
+        "note": "not checked"
+      },
       "thesis": "Distressed zinc smelter mid-reorganisation into metal recycling under private-equity control, with heavy dilution and low equity ratio; a special-situation recovery case, not a quality compounder.",
       "kill_criteria": [
         "Equity ratio fails to keep improving or a further rescue raise occurs on worse terms.",
@@ -80,7 +125,9 @@
         "Share acquisition right exercises dilute faster than earnings recover.",
         "Renewed going-concern doubt or debt covenant stress."
       ],
-      "assets": ["toho-onahama"]
+      "assets": [
+        "toho-onahama"
+      ]
     },
     {
       "id": "young-poong",
@@ -92,15 +139,26 @@
       "region": "Korea",
       "sector": "Non-ferrous metals smelting",
       "lifecycle": "Mature",
-      "market_cap": {"value": "534.75", "unit": "KRW bn", "as_of": "2026-12-18", "source": "https://stockanalysis.com/quote/krx/000670/market-cap/", "note": "third-party quote page (S&P Global Market Intelligence data)"},
-      "free_float": {"value": null, "note": "not checked"},
+      "market_cap": {
+        "value": "534.75",
+        "unit": "KRW bn",
+        "as_of": "2026-12-18",
+        "source": "https://stockanalysis.com/quote/krx/000670/market-cap/",
+        "note": "third-party quote page (S&P Global Market Intelligence data)"
+      },
+      "free_float": {
+        "value": null,
+        "note": "not checked"
+      },
       "thesis": "Asset-heavy zinc smelter trading below tangible asset value; return hinge on smelter normalisation, environmental capex completion and the value of its Korea Zinc stake.",
       "kill_criteria": [
         "Continuing soil or environmental orders, or an operating suspension, at Seokpo.",
         "A governance action that transfers value to a related party.",
         "Balance-sheet deterioration that forces dilution."
       ],
-      "assets": ["youngpoong-seokpo"]
+      "assets": [
+        "youngpoong-seokpo"
+      ]
     },
     {
       "id": "taekwang-industrial",
@@ -112,15 +170,28 @@
       "region": "Korea",
       "sector": "Petrochemicals, synthetic fibres",
       "lifecycle": "Mature",
-      "market_cap": {"value": "831.53", "unit": "KRW bn", "as_of": "2026-12-22", "source": "https://stockanalysis.com/quote/krx/003240/market-cap/", "note": "third-party quote page (S&P Global Market Intelligence data)"},
-      "free_float": {"value": "about 21.07% (derived)", "as_of": "2026-03-31", "source": "http://taekwang.co.kr/ir/2026%EB%85%84_1%EB%B6%84%EA%B8%B0_%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf", "note": "derived: 1,113,400 issued minus 271,769 treasury minus 607,102 related-party shares = 234,529 shares (per Q1 2026 report)"},
+      "market_cap": {
+        "value": "831.53",
+        "unit": "KRW bn",
+        "as_of": "2026-12-22",
+        "source": "https://stockanalysis.com/quote/krx/003240/market-cap/",
+        "note": "third-party quote page (S&P Global Market Intelligence data)"
+      },
+      "free_float": {
+        "value": "about 21.07% (derived)",
+        "as_of": "2026-03-31",
+        "source": "http://taekwang.co.kr/ir/2026%EB%85%84_1%EB%B6%84%EA%B8%B0_%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf",
+        "note": "derived: 1,113,400 issued minus 271,769 treasury minus 607,102 related-party shares = 234,529 shares (per Q1 2026 report)"
+      },
       "thesis": "Deep-asset petrochemical and fibre producer with a cash-rich balance sheet; value is protected only if treasury shares are cancelled rather than used for control or related-party transactions.",
       "kill_criteria": [
         "Treasury shares sold or exchanged to a friendly party below fair value.",
         "Continued indefinite plant shutdowns without asset write-down or restructuring.",
         "A related-party or governance sanction."
       ],
-      "assets": ["taekwang-ulsan"]
+      "assets": [
+        "taekwang-ulsan"
+      ]
     },
     {
       "id": "dongkuk-steel",
@@ -132,15 +203,28 @@
       "region": "Korea",
       "sector": "Steel (plate, rebar, sections)",
       "lifecycle": "Mature",
-      "market_cap": {"value": "465.82", "unit": "KRW bn", "as_of": "2026-12-21", "source": "https://stockanalysis.com/quote/krx/460860/market-cap/", "note": "third-party quote page (S&P Global Market Intelligence data)"},
-      "free_float": {"value": "57.46%", "as_of": "2026-12-23", "source": "https://www.marketscreener.com/quote/stock/DONGKUK-STEEL-MILL-CO-LTD-6496689/", "note": "third-party quote page, not a filing"},
+      "market_cap": {
+        "value": "465.82",
+        "unit": "KRW bn",
+        "as_of": "2026-12-21",
+        "source": "https://stockanalysis.com/quote/krx/460860/market-cap/",
+        "note": "third-party quote page (S&P Global Market Intelligence data)"
+      },
+      "free_float": {
+        "value": "57.46%",
+        "as_of": "2026-12-23",
+        "source": "https://www.marketscreener.com/quote/stock/DONGKUK-STEEL-MILL-CO-LTD-6496689/",
+        "note": "third-party quote page, not a filing"
+      },
       "thesis": "Cyclical steel plate and rebar producer whose controlling shareholder keeps buying stock; thesis rests on plate spread recovery and disciplined capital allocation after the 2023 three-way spin-off.",
       "kill_criteria": [
         "Major holder keeps raising its stake at rising prices while dividends fall.",
         "Steel spread and earnings stay below cost of capital for several quarters.",
         "Related-party transactions shift value away from minorities."
       ],
-      "assets": ["dongkuk-dangjin"]
+      "assets": [
+        "dongkuk-dangjin"
+      ]
     },
     {
       "id": "salzgitter",
@@ -152,15 +236,26 @@
       "region": "Europe",
       "sector": "Steel",
       "lifecycle": "Mature / reinventing",
-      "market_cap": {"value": "2,171.6", "unit": "EUR m", "as_of": "2025-12-31", "source": "https://www.salzgitter-ag.com/en/investor-relations/shares/profile.html", "note": "company share profile; EUR 856.9m at 2024-12-31"},
-      "free_float": {"value": null, "note": "not checked"},
+      "market_cap": {
+        "value": "2,171.6",
+        "unit": "EUR m",
+        "as_of": "2025-12-31",
+        "source": "https://www.salzgitter-ag.com/en/investor-relations/shares/profile.html",
+        "note": "company share profile; EUR 856.9m at 2024-12-31"
+      },
+      "free_float": {
+        "value": null,
+        "note": "not checked"
+      },
       "thesis": "Integrated German steel producer whose asset base and SALCOS low-carbon conversion are not reflected in a small-cap valuation; P28 cost self-help and portfolio pruning are the value test.",
       "kill_criteria": [
         "P28 savings delivery misses the EUR 500m target materially.",
         "SALCOS stage-1 capex stalls or overruns without funding.",
         "Steel spreads and guidance deteriorate again."
       ],
-      "assets": ["salzgitter-flachstahl"]
+      "assets": [
+        "salzgitter-flachstahl"
+      ]
     },
     {
       "id": "bekaert",
@@ -172,15 +267,28 @@
       "region": "Europe",
       "sector": "Steel wire and wire products",
       "lifecycle": "Cash generator",
-      "market_cap": {"value": "1.9", "unit": "EUR bn", "as_of": "2025-12-31", "source": "https://www.bekaert.com/content/dam/corporate/investors/ar25/Bekaert%20Annual%20Report%202025%20Document%20%2819%29.pdf", "note": "Annual Report 2025"},
-      "free_float": {"value": "58.7%", "as_of": "2025-12-31", "source": "https://www.bekaert.com/content/dam/corporate/investors/ar25/Bekaert%20Annual%20Report%202025%20Document%20%2819%29.pdf", "note": "Annual Report 2025"},
+      "market_cap": {
+        "value": "1.9",
+        "unit": "EUR bn",
+        "as_of": "2025-12-31",
+        "source": "https://www.bekaert.com/content/dam/corporate/investors/ar25/Bekaert%20Annual%20Report%202025%20Document%20%2819%29.pdf",
+        "note": "Annual Report 2025"
+      },
+      "free_float": {
+        "value": "58.7%",
+        "as_of": "2025-12-31",
+        "source": "https://www.bekaert.com/content/dam/corporate/investors/ar25/Bekaert%20Annual%20Report%202025%20Document%20%2819%29.pdf",
+        "note": "Annual Report 2025"
+      },
       "thesis": "Global steel-wire leader with a EUR 200m cancellation buyback and low net debt; capital discipline plus restructuring is the case.",
       "kill_criteria": [
         "Buyback pace falls materially below the EUR 200m programme.",
         "Net debt to EBITDA rises above about 1.5x.",
         "Margin recovery reverses."
       ],
-      "assets": ["bekaert-zwevegem"]
+      "assets": [
+        "bekaert-zwevegem"
+      ]
     },
     {
       "id": "heidelberger-druckmaschinen",
@@ -192,16 +300,36 @@
       "region": "Europe",
       "sector": "Printing machinery",
       "lifecycle": "Mature / reinventing",
-      "market_cap": {"value": "338", "unit": "EUR m", "as_of": "2026-03-31", "source": "https://cdn.financialreports.eu/financialreports/media/filings/204/2026/10-K/204_10-k_2026-06-10_f3dd74d1-4abc-49aa-9690-269a2f673b15.pdf", "note": "Annual Report 2025/26, p.17 (prior year EUR 408m)"},
-      "free_float": {"value": null, "note": "not checked"},
+      "market_cap": {
+        "value": "338",
+        "unit": "EUR m",
+        "as_of": "2026-03-31",
+        "source": "https://cdn.financialreports.eu/financialreports/media/filings/204/2026/10-K/204_10-k_2026-06-10_f3dd74d1-4abc-49aa-9690-269a2f673b15.pdf",
+        "note": "Annual Report 2025/26, p.17 (prior year EUR 408m)"
+      },
+      "free_float": {
+        "value": null,
+        "note": "not checked"
+      },
       "thesis": "Restructuring of a 175-year-old press maker into packaging, digital, automation and defence-adjacent segments; more than EUR 100m cost savings against a EUR 338m market cap.",
       "kill_criteria": [
         "Adjusted EBITDA margin falls again after FY2025/26.",
         "Operating cash flow stays weak.",
         "Savings programme fails to reach more than EUR 100m."
       ],
-      "assets": ["heidelberg-wiesloch"],
-      "pdf_citations": [{"url": "https://cdn.financialreports.eu/financialreports/media/filings/204/2026/10-K/204_10-k_2026-06-10_f3dd74d1-4abc-49aa-9690-269a2f673b15.pdf", "page": 17, "snippet": "Market capitalization – financial year-end in € millions 338 408", "pdf_page": 21, "printed_page": 17, "page_kind": "printed"}]
+      "assets": [
+        "heidelberg-wiesloch"
+      ],
+      "pdf_citations": [
+        {
+          "url": "https://cdn.financialreports.eu/financialreports/media/filings/204/2026/10-K/204_10-k_2026-06-10_f3dd74d1-4abc-49aa-9690-269a2f673b15.pdf",
+          "page": 17,
+          "snippet": "Market capitalization – financial year-end in € millions 338 408",
+          "pdf_page": 21,
+          "printed_page": 17,
+          "page_kind": "printed"
+        }
+      ]
     },
     {
       "id": "wacker-neuson",
@@ -213,15 +341,26 @@
       "region": "Europe",
       "sector": "Compact construction equipment",
       "lifecycle": "Grower / cyclical",
-      "market_cap": {"value": "1,721.9", "unit": "EUR m", "as_of": "2025-12-31", "source": "https://wackerneusongroup.com/fileadmin/general/downloads-en/03_ir/01_annual-reports/2025/wns_gb_2025_en.pdf", "note": "Annual Report 2025 (prior year EUR 1,026.8m)"},
-      "free_float": {"value": null, "note": "not checked"},
+      "market_cap": {
+        "value": "1,721.9",
+        "unit": "EUR m",
+        "as_of": "2025-12-31",
+        "source": "https://wackerneusongroup.com/fileadmin/general/downloads-en/03_ir/01_annual-reports/2025/wns_gb_2025_en.pdf",
+        "note": "Annual Report 2025 (prior year EUR 1,026.8m)"
+      },
+      "free_float": {
+        "value": null,
+        "note": "not checked"
+      },
       "thesis": "Family-controlled compact-equipment maker at about EUR 1.7bn market cap; margin recovery from cost actions after the 2024-25 downcycle.",
       "kill_criteria": [
         "EBIT margin stays below 6.5% through 2026.",
         "Dealer inventories stay elevated.",
         "Free cash flow turns negative or net debt to EBITDA rises above the covenant level."
       ],
-      "assets": ["wackerneuson-reichertshofen"]
+      "assets": [
+        "wackerneuson-reichertshofen"
+      ]
     },
     {
       "id": "ponsse",
@@ -233,15 +372,23 @@
       "region": "Europe",
       "sector": "Cut-to-length forest machines",
       "lifecycle": "Grower / cyclical",
-      "market_cap": {"value": null, "note": "not verified (no live price checked); about 28.0m shares derived from FY2025 dividend note"},
-      "free_float": {"value": null, "note": "not checked"},
+      "market_cap": {
+        "value": null,
+        "note": "not verified (no live price checked); about 28.0m shares derived from FY2025 dividend note"
+      },
+      "free_float": {
+        "value": null,
+        "note": "not checked"
+      },
       "thesis": "Family-founded maker of cut-to-length forest machines with a fully owned Vierema factory; mid-cycle profitability near the 12 percent target against 5.6 percent delivered in 2025 is a margin-recovery orphan case.",
       "kill_criteria": [
         "Operating margin fails to recover toward the target while 2026 guidance is cut again.",
         "Order book keeps falling below about EUR 120m.",
         "Further losses or provisions from the Brazilian full-service contract."
       ],
-      "assets": ["ponsse-vierema"]
+      "assets": [
+        "ponsse-vierema"
+      ]
     },
     {
       "id": "bulten",
@@ -253,15 +400,26 @@
       "region": "Europe",
       "sector": "Fasteners and C-parts",
       "lifecycle": "Mature / restructuring",
-      "market_cap": {"value": "907.7", "unit": "SEK m", "as_of": "2026-06-30", "source": "https://storage.mfn.se/364c95f2-b4d8-4ef7-8b23-a7ecc1b9f4d3/bulten-q2-report-2026.pdf", "note": "derived: 20,988,000 shares x SEK 43.25 close, both in Q2 2026 report"},
-      "free_float": {"value": null, "note": "not checked (largest holder Volito AB 24.8% at 2026-06-30 per Q2 2026 report)"},
+      "market_cap": {
+        "value": "907.7",
+        "unit": "SEK m",
+        "as_of": "2026-06-30",
+        "source": "https://storage.mfn.se/364c95f2-b4d8-4ef7-8b23-a7ecc1b9f4d3/bulten-q2-report-2026.pdf",
+        "note": "derived: 20,988,000 shares x SEK 43.25 close, both in Q2 2026 report"
+      },
+      "free_float": {
+        "value": null,
+        "note": "not checked (largest holder Volito AB 24.8% at 2026-06-30 per Q2 2026 report)"
+      },
       "thesis": "Post-divestment Bulten is a smaller, higher-margin C-parts and precision-fastener group with net cash after a SEK ~1.06bn write-down.",
       "kill_criteria": [
         "Continuing operations' margin falls back below about 6 percent.",
         "Remaining net cash is spent without a clear return.",
         "Quality problems or customer losses in the retained operations."
       ],
-      "assets": ["bulten-hallstahammar"]
+      "assets": [
+        "bulten-hallstahammar"
+      ]
     },
     {
       "id": "danieli",
@@ -273,15 +431,25 @@
       "region": "Europe",
       "sector": "Steel plant engineering and steelmaking",
       "lifecycle": "Mature",
-      "market_cap": {"value": null, "note": "not verified (no live price checked); 40,879,533 ordinary + 40,425,033 savings shares per 2026-10-07 governance report"},
-      "free_float": {"value": "about 20.75% of ordinary shares (derived)", "as_of": "2026-06-30", "source": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-10/20261007_190283.pdf", "note": "derived: 100 minus Sind International 68.216% minus treasury 11.03%, both stated in governance report"},
+      "market_cap": {
+        "value": null,
+        "note": "not verified (no live price checked); 40,879,533 ordinary + 40,425,033 savings shares per 2026-10-07 governance report"
+      },
+      "free_float": {
+        "value": "about 20.75% of ordinary shares (derived)",
+        "as_of": "2026-06-30",
+        "source": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-10/20261007_190283.pdf",
+        "note": "derived: 100 minus Sind International 68.216% minus treasury 11.03%, both stated in governance report"
+      },
       "thesis": "Founder-family-controlled, vertically integrated steel-plant builder and steelmaker with net equity of EUR 2.97bn and a consistent small dividend, where minorities own a thin slice of the ordinary shares and most of the non-voting savings line.",
       "kill_criteria": [
         "Controlling holder increases voting control further or proposes an unfair squeeze-out or conversion of savings shares.",
         "Consolidated net profit or equity falls materially.",
         "Buyback authorisation is used for transactions that dilute or disadvantage minorities."
       ],
-      "assets": ["danieli-buttrio"]
+      "assets": [
+        "danieli-buttrio"
+      ]
     },
     {
       "id": "moil",
@@ -293,16 +461,41 @@
       "region": "India",
       "sector": "Manganese ore mining and processing",
       "lifecycle": "Grower / cyclical",
-      "market_cap": {"value": "48.42", "unit": "INR bn", "as_of": "2026-12-24", "source": "https://stockanalysis.com/quote/nse/MOIL/market-cap/", "note": "third-party quote page (S&P Global Market Intelligence data), not a filing; BSE scrip code 533286"},
-      "free_float": {"value": "35.31%", "as_of": "2026-03-31", "source": "https://backend.moil.nic.in/getFiles/public/document/69c3c544f0-annual-return-2025-26.pdf", "note": "Annual Return FY2025-26, pp.6-7: public/other than promoters 71,861,123 shares; promoters 64.69% (Central Government 53.35%, State Government 11.34%)"},
+      "market_cap": {
+        "value": "48.42",
+        "unit": "INR bn",
+        "as_of": "2026-12-24",
+        "source": "https://stockanalysis.com/quote/nse/MOIL/market-cap/",
+        "note": "third-party quote page (S&P Global Market Intelligence data), not a filing; BSE scrip code 533286"
+      },
+      "free_float": {
+        "value": "35.31%",
+        "as_of": "2026-03-31",
+        "source": "https://backend.moil.nic.in/getFiles/public/document/69c3c544f0-annual-return-2025-26.pdf",
+        "note": "Annual Return FY2025-26, pp.6-7: public/other than promoters 71,861,123 shares; promoters 64.69% (Central Government 53.35%, State Government 11.34%)"
+      },
       "thesis": "India's largest manganese ore producer, a debt-free central public sector undertaking with ten named mines in Maharashtra and Madhya Pradesh and a large shaft-and-mine expansion programme. The case depends on whether added volumes offset imported-ore-linked pricing and state control.",
       "kill_criteria": [
         "Shaft or mine expansion at Balaghat, Gumgaon, Dongri Buzurg, Kandri or Chikla slips further without a disclosed schedule or funding update, keeping production below the 3.50 million MT 2030 target.",
         "Manganese ore volumes or average sales realisation fall again, extending the FY2025-26 profit decline and weakening the dividend.",
         "A state-directed capital-allocation, joint-venture or related-party decision transfers value away from minority shareholders."
       ],
-      "assets": ["moil-balaghat", "moil-dongri-buzurg"],
-      "pdf_citations": [{"url": "https://backend.moil.nic.in/getFiles/public/document/69c3c544f0-annual-return-2025-26.pdf", "page": 6, "snippet": "Total 131624088 64.69"}, {"url": "https://backend.moil.nic.in/getFiles/public/document/69c3c544f0-annual-return-2025-26.pdf", "page": 7, "snippet": "Total 71861123 35.31"}]
+      "assets": [
+        "moil-balaghat",
+        "moil-dongri-buzurg"
+      ],
+      "pdf_citations": [
+        {
+          "url": "https://backend.moil.nic.in/getFiles/public/document/69c3c544f0-annual-return-2025-26.pdf",
+          "page": 6,
+          "snippet": "Total 131624088 64.69"
+        },
+        {
+          "url": "https://backend.moil.nic.in/getFiles/public/document/69c3c544f0-annual-return-2025-26.pdf",
+          "page": 7,
+          "snippet": "Total 71861123 35.31"
+        }
+      ]
     },
     {
       "id": "severfield",
@@ -314,16 +507,35 @@
       "region": "Europe",
       "sector": "Structural steel fabrication and construction",
       "lifecycle": "Mature / restructuring",
-      "market_cap": {"value": "155.2", "unit": "GBP m", "as_of": "2026-12-24", "source": "https://stockanalysis.com/quote/lon/SFR/market-cap/", "note": "third-party quote page (S&P Global Market Intelligence data), not a filing; price 52.40p at 2026-12-24 close; 296,181,987 shares in issue per Annual Report 2026 p.121"},
-      "free_float": {"value": null, "note": "not checked"},
+      "market_cap": {
+        "value": "155.2",
+        "unit": "GBP m",
+        "as_of": "2026-12-24",
+        "source": "https://stockanalysis.com/quote/lon/SFR/market-cap/",
+        "note": "third-party quote page (S&P Global Market Intelligence data), not a filing; price 52.40p at 2026-12-24 close; 296,181,987 shares in issue per Annual Report 2026 p.121"
+      },
+      "free_float": {
+        "value": null,
+        "note": "not checked"
+      },
       "thesis": "UK structural steel market leader with fabrication sites in the UK, the Netherlands and an Indian joint venture with JSW Steel. The case depends on whether a refreshed strategy and cost reductions rebuild margins after FY2026 non-underlying charges and a suspended dividend.",
       "kill_criteria": [
         "Underlying profit before tax fails to recover towards the £12m to £15m FY2027 guidance or net debt moves away from the c.£28m year-end target without a credible funding explanation.",
         "Bridge remedial costs, insurance recoveries, impairments or restructuring charges worsen again and erase the benefit of the c.£6m annualised cost savings.",
         "JSSL capacity work at Gujarat or Odisha slips, or Indian order intake weakens, without a disclosed schedule or funding update."
       ],
-      "assets": ["severfield-dalton", "severfield-lostock", "severfield-bellary"],
-      "pdf_citations": [{"url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781", "page": 121, "snippet": "At 28 March 2026, there were 296,181,987 ordinary shares in issue and fully paid"}]
+      "assets": [
+        "severfield-dalton",
+        "severfield-lostock",
+        "severfield-bellary"
+      ],
+      "pdf_citations": [
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 121,
+          "snippet": "At 28 March 2026, there were 296,181,987 ordinary shares in issue and fully paid"
+        }
+      ]
     },
     {
       "id": "ibstock",
@@ -335,15 +547,28 @@
       "region": "Europe",
       "sector": "Clay bricks, concrete products and quarries",
       "lifecycle": "Mature / cyclical",
-      "market_cap": {"value": "278.68", "unit": "GBP m", "as_of": "2026-12-24", "source": "https://stockanalysis.com/quote/lon/IBST/market-cap/", "note": "third-party quote page (S&P Global Market Intelligence data), not a filing; price 70.55p at 2026-12-24 close"},
-      "free_float": {"value": null, "note": "not checked"},
+      "market_cap": {
+        "value": "278.68",
+        "unit": "GBP m",
+        "as_of": "2026-12-24",
+        "source": "https://stockanalysis.com/quote/lon/IBST/market-cap/",
+        "note": "third-party quote page (S&P Global Market Intelligence data), not a filing; price 70.55p at 2026-12-24 close"
+      },
+      "free_float": {
+        "value": null,
+        "note": "not checked"
+      },
       "thesis": "UK clay brick and concrete products manufacturer with a network of factories, quarries and distribution sites, whose earnings track UK housing and repair, maintenance and improvement demand. The case depends on whether the Atlas and Nostell investments and cost actions lift returns as the market recovers and net debt falls.",
       "kill_criteria": [
         "UK housing and RMI demand stays weak into 2027 and adjusted EBITDA fails to recover from the H1 2026 decline, leaving leverage near 2.5x and net debt above £150m.",
         "Further non-cash impairments or restructuring charges arise at soft mud or other facilities, or the Atlas and Nostell investments fail to deliver planned output and unit-cost benefits.",
         "The dividend is cut again or covenant headroom narrows without a credible funding or asset-sale plan."
       ],
-      "assets": ["ibstock-atlas", "ibstock-nostell", "ibstock-eclipse-cebastone"]
+      "assets": [
+        "ibstock-atlas",
+        "ibstock-nostell",
+        "ibstock-eclipse-cebastone"
+      ]
     },
     {
       "id": "forterra",
@@ -355,15 +580,95 @@
       "region": "Europe",
       "sector": "Clay bricks, concrete blocks and precast concrete",
       "lifecycle": "Mature / cyclical",
-      "market_cap": {"value": "288.19", "unit": "GBP m", "as_of": "2026-12-24", "source": "https://stockanalysis.com/quote/lon/FORT/market-cap/", "note": "third-party quote page (S&P Global Market Intelligence data), not a filing; price 144.40p at 2026-12-24 close"},
-      "free_float": {"value": null, "note": "not checked"},
+      "market_cap": {
+        "value": "288.19",
+        "unit": "GBP m",
+        "as_of": "2026-12-24",
+        "source": "https://stockanalysis.com/quote/lon/FORT/market-cap/",
+        "note": "third-party quote page (S&P Global Market Intelligence data), not a filing; price 144.40p at 2026-12-24 close"
+      },
+      "free_float": {
+        "value": null,
+        "note": "not checked"
+      },
       "thesis": "UK manufacturer of clay bricks, concrete blocks and precast concrete products, with eight brick factories in seven locations and a £20m share buyback announced with FY2025 results. The case depends on whether housing and RMI demand recovers, the Desford, Wilnecote and Accrington projects lift output and cost efficiency, and capital returns continue.",
       "kill_criteria": [
         "UK brick market despatches remain weak into 2027 and adjusted EBITDA fails to meet the £55.6m company-compiled consensus, keeping leverage above 1.5x and net debt elevated.",
         "Desford, Wilnecote or Accrington fails to deliver planned production and cost benefits, or restructuring actions do not hold the £2m annual cost saving.",
         "The £20m buyback is paused, the dividend is cut, or covenant headroom narrows without a credible funding plan."
       ],
-      "assets": ["forterra-desford", "forterra-wilnecote", "forterra-accrington"]
+      "assets": [
+        "forterra-desford",
+        "forterra-wilnecote",
+        "forterra-accrington"
+      ]
+    },
+    {
+      "id": "sandur",
+      "name": "Sandur Manganese & Iron Ores Limited",
+      "local_name": "The Sandur Manganese & Iron Ores Limited",
+      "ticker": "SANDUMA",
+      "exchange": "NSE / BSE",
+      "country": "India",
+      "region": "India",
+      "sector": "Manganese and iron ore mining, ferroalloys",
+      "lifecycle": "Mature / cyclical",
+      "market_cap": {
+        "value": "105,480",
+        "unit": "INR m",
+        "as_of": "2026-05-07",
+        "source": "https://www.sandurgroup.com/downloads/financial-results-and-presentations/quarterly-results/2025-26/Q4/investor_presentation.pdf",
+        "note": "Q4 FY26 earnings presentation, PDF p.24 (NSE price data as on 2026-05-07): price INR 217, 48.61 crore shares, stated market cap INR 10,548 crore = INR 105,480m. Exact 31 March 2026 share count 486,104,814 x INR 217 = INR 105,484.7m; the INR 4.7m (0.004%) gap is presentation rounding. No buyback in FY26; 2:1 bonus shares credited 24 September 2025."
+      },
+      "share_count": {
+        "value": 486104814,
+        "unit": "shares",
+        "as_of": "2026-03-31",
+        "source": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf",
+        "note": "Annual Report 2025-26, PDF p.115: 48,61,04,814 equity shares of INR 10 each; 2:1 bonus shares credited 24 September 2025; no buyback during FY26."
+      },
+      "controlling_holder": {
+        "name": "Skand Private Limited (promoter group 74.22%)",
+        "stake_pct": "52.37",
+        "as_of": "2026-03-31",
+        "source": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf",
+        "note": "Annual Report 2025-26, PDF p.203: Skand Private Limited holds 25,45,61,910 shares = 52.37%; PDF p.115: promoter and promoter group hold 36,07,76,274 shares = 74.22%."
+      },
+      "free_float": {
+        "value": "25.78%",
+        "as_of": "2026-03-31",
+        "source": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf",
+        "note": "Annual Report 2025-26, PDF p.115: non-promoter holding 12,53,28,540 shares = 25.78% against promoter group 74.22%; checked that promoter and public rows sum to 48,61,04,814 shares."
+      },
+      "listing_check": {
+        "status": "Listed; no takeover, suspension or alert notice found",
+        "as_of": "2026-12-26",
+        "source": "https://www.bseindia.com/stock-share-price/sandur-manganese--iron-ores-ltd/sanduma/504918/",
+        "note": "Checked BSE scrip 504918 and NSE symbol SANDUMA listing pages, BSE/NSE filings and the annual report listing section on 2026-12-26; securities listed on both exchanges and no takeover, suspension or surveillance notice found."
+      },
+      "thesis": "Family-controlled manganese and iron-ore miner with mining leases in Sandur and a growing ferroalloy and steel complex; the case depends on approved output limits and ferroalloy spreads after FY26 profit fell.",
+      "kill_criteria": [
+        "Mining clearance or a court or committee output limit cuts production at the Deogiri, Kammathuru, Subbarayanahalli or Ramghad leases.",
+        "Manganese ore or iron ore realisations weaken again and ferroalloy spreads fail to recover after the FY26 profit decline.",
+        "Ferroalloy furnace or coke oven availability stays weak, or Arjas Steel integration does not lift returns on the larger asset base.",
+        "Any related-party, royalty or state-directed capital allocation shifts value away from minority shareholders."
+      ],
+      "assets": [
+        "sandur-deogiri-mines",
+        "sandur-vyasanakere-plant"
+      ],
+      "pdf_citations": [
+        {
+          "url": "https://www.sandurgroup.com/downloads/financial-results-and-presentations/quarterly-results/2025-26/Q4/investor_presentation.pdf",
+          "page": 24,
+          "snippet": "Market Price Data (NSE) as on 7 May 2026"
+        },
+        {
+          "url": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf",
+          "page": 115,
+          "snippet": "Promoter and Promoter Group 36,07,76,274 74.22"
+        }
+      ]
     }
   ]
 }
