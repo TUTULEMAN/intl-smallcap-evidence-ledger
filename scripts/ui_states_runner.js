@@ -250,6 +250,51 @@ async function verify(page, watcher, before, state, view, h1, sentences, extra) 
       return { ok, expected: `reload keeps hash #ledger?decision=Enter&text=buyback, filters Enter/All/buyback and rows ${wantChanged.join(" ")}`, actual: `hash=${r.hash} dec=${r.dec} country=${r.country} text=${r.text} rows=${r.ids.join(" ")}`, why: "reload dropped the ledger filter state" };
     });
 
+    /* ---------- ledger hashchange to a second filtered URL and history back/forward ---------- */
+    const hashA = "#ledger?decision=Add&country=India&text=MOIL";
+    const hashB = "#ledger?decision=Hold&country=India";
+    const wantA = expectedLedgerIds("Add", "India", "MOIL");
+    const wantB = expectedLedgerIds("Hold", "India", "");
+    await page.goto(base + "?hashhist=1" + hashA, { waitUntil: "networkidle" });
+    await page.waitForSelector("#tabs button");
+    before = watcher.errors.length;
+    watcher.tag.state = "ledger hashchange initial filtered URL"; watcher.tag.view = "ledger";
+    await verify(page, watcher, before, "ledger hashchange initial filtered URL", "ledger", H1.ledger, SENTENCE.ledger, async (p) => {
+      const r = await ledgerState(p);
+      const ok = r.dec === "Add" && r.country === "India" && r.text === "MOIL" && r.ids.join(",") === wantA.join(",") && r.hash === hashA;
+      return { ok, expected: `initial hash ${hashA} shows rows ${wantA.join(" ")}`, actual: `hash=${r.hash} dec=${r.dec} country=${r.country} text=${r.text} rows=${r.ids.join(" ")}`, why: "initial filtered ledger URL did not apply" };
+    });
+
+    before = watcher.errors.length;
+    watcher.tag.state = "ledger hashchange second filtered URL"; watcher.tag.view = "ledger";
+    await page.evaluate((h) => { location.hash = h; }, hashB);
+    await page.waitForTimeout(120);
+    await verify(page, watcher, before, "ledger hashchange second filtered URL", "ledger", H1.ledger, SENTENCE.ledger, async (p) => {
+      const r = await ledgerState(p);
+      const ok = r.dec === "Hold" && r.country === "India" && r.text === "" && r.ids.join(",") === wantB.join(",") && r.hash === hashB && wantB.join(",") !== wantA.join(",");
+      return { ok, expected: `hashchange to ${hashB} changes filters and rows to ${wantB.join(" ")}`, actual: `hash=${r.hash} dec=${r.dec} country=${r.country} text=${r.text} rows=${r.ids.join(" ")}`, why: "hashchange did not apply a second filtered ledger URL" };
+    });
+
+    before = watcher.errors.length;
+    watcher.tag.state = "ledger history back"; watcher.tag.view = "ledger";
+    await page.goBack({ waitUntil: "networkidle" });
+    await page.waitForTimeout(120);
+    await verify(page, watcher, before, "ledger history back", "ledger", H1.ledger, SENTENCE.ledger, async (p) => {
+      const r = await ledgerState(p);
+      const ok = r.dec === "Add" && r.country === "India" && r.text === "MOIL" && r.ids.join(",") === wantA.join(",") && r.hash === hashA;
+      return { ok, expected: `history back restores ${hashA} and rows ${wantA.join(" ")}`, actual: `hash=${r.hash} dec=${r.dec} country=${r.country} text=${r.text} rows=${r.ids.join(" ")}`, why: "history back did not restore the first filtered ledger state" };
+    });
+
+    before = watcher.errors.length;
+    watcher.tag.state = "ledger history forward"; watcher.tag.view = "ledger";
+    await page.goForward({ waitUntil: "networkidle" });
+    await page.waitForTimeout(120);
+    await verify(page, watcher, before, "ledger history forward", "ledger", H1.ledger, SENTENCE.ledger, async (p) => {
+      const r = await ledgerState(p);
+      const ok = r.dec === "Hold" && r.country === "India" && r.text === "" && r.ids.join(",") === wantB.join(",") && r.hash === hashB;
+      return { ok, expected: `history forward restores ${hashB} and rows ${wantB.join(" ")}`, actual: `hash=${r.hash} dec=${r.dec} country=${r.country} text=${r.text} rows=${r.ids.join(" ")}`, why: "history forward did not restore the second filtered ledger state" };
+    });
+
     /* ---------- ledger filter/search with no matches ---------- */
     await page.goto(base + "?nomatch=1#ledger", { waitUntil: "networkidle" });
     await page.waitForSelector("#tabs button");

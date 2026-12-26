@@ -196,12 +196,27 @@ def static_deep_link_check():
                             f'node parseHash({fixture_hash}) expected={json.dumps(want, sort_keys=True)} '
                             f'actual={json.dumps(got, sort_keys=True)} - exact keys and values required'
                         )
+    # Hashchange listener must not return early for ledger hashes before applyHash.
+    m_list = re.search(r'window\.addEventListener\("hashchange"[\s\S]*?applyHash\(raw\);', app_src)
+    if not m_list:
+        findings.append('app.js hashchange listener expected="applyHash(raw) reachable" actual="missing"')
+    else:
+        segment = m_list.group(0)
+        prefix = segment[:segment.find("applyHash(raw);")]
+        allowed_returns = {"!D", '!raw || raw === "#"', "raw === current && !STATE.unknownHash"}
+        for cond in re.findall(r"if\s*\(((?:[^()]|\([^()]*\))*)\)\s*\{?\s*return\b", prefix):
+            norm = re.sub(r"\s+", " ", cond.strip())
+            if norm not in allowed_returns:
+                findings.append(
+                    f'app.js hashchange listener early return before applyHash expected="no extra early return" '
+                    f'actual="if ({norm}) return"'
+                )
     if findings:
         for f in findings:
             print(f"check_ui_states.py: FAIL [deep link] {f}")
         print(f"check_ui_states.py: FAIL [deep link] ({len(findings)} problem(s))")
         return 1
-    print("check_ui_states.py: PASS --static [deep link] (ledger filters are encoded in the hash, parsed on boot and hashchange, restored by applyHash and synced by every ledger filter handler; Node parseHash fixture returns exact decision/country/text keys and values)")
+    print("check_ui_states.py: PASS --static [deep link] (ledger filters are encoded in the hash, parsed on boot and hashchange, restored by applyHash and synced by every ledger filter handler; Node parseHash fixture returns exact decision/country/text keys and values; hashchange has no early return before applyHash)")
     return 0
 
 
