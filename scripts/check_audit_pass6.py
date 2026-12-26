@@ -502,8 +502,8 @@ def proof_11():
     dst, _td = copy_repo()
     mutate(
         dst / "scripts" / "provenance_derived.py",
-        "0.35 x materiality + ",
-        "0.35 x size + ",
+        'f"rank score = {RANK_WEIGHTS[\'recency\']:.2f} x recency + {RANK_WEIGHTS[\'materiality\']:.2f} x materiality + "',
+        'f"rank score = {RANK_WEIGHTS[\'recency\']:.2f} x recency + "',
     )
     mutate(
         dst / "scripts" / "provenance_derived.py",
