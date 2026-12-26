@@ -228,6 +228,95 @@ def honesty_21_check(rows):
         ok("Ibstock E39 confidence_note records every contradictory annual report line and the chosen audited p.126 set")
 
 
+def honesty_22_check(rows):
+    """Class 22: Ibstock E40 must store and explain the share base the source uses."""
+    row = next((r for r in rows if r.get("id") == "E40"), None)
+    if row is None:
+        err("[honesty 22] Ibstock E40 missing expected=\"E40 row\" actual=\"row not found\"")
+        return
+    issues = []
+    sb = row.get("share_base")
+    holders = row.get("holders")
+    if not isinstance(sb, dict):
+        issues.append("share_base is missing")
+        sb = {}
+    if not isinstance(holders, list) or not holders:
+        issues.append("holders is missing")
+        holders = []
+    expected = {
+        "issued_shares": 409631594,
+        "treasury_shares": 14961918,
+        "source_holder_base": 394669676,
+        "holder_shares_total": 295290737,
+        "holder_pct_of_issued": 72.09,
+        "holder_pct_of_source_base": 74.82,
+        "closing_price_pence": 140,
+        "closing_market_cap_gbp_m": 544.8,
+        "market_cap_implied_shares": 389142857,
+        "market_cap_gap_to_issued_shares": 20488737,
+        "unexplained_shares_after_treasury": 5526819,
+    }
+    for key, want in expected.items():
+        if sb.get(key) != want:
+            issues.append(f"share_base.{key}={sb.get(key)!r} expected {want}")
+    basis = str(sb.get("source_holder_base_basis") or "")
+    for label, rx in [
+        ("basis names treasury shares", r"treasury"),
+        ("basis names voting or dividend rights", r"voting|dividend"),
+    ]:
+        if not re.search(rx, basis, re.I):
+            issues.append(label + " missing from source_holder_base_basis")
+    if sb.get("issued_shares") == expected["issued_shares"] and sb.get("treasury_shares") == expected["treasury_shares"]:
+        if expected["issued_shares"] - expected["treasury_shares"] != expected["source_holder_base"]:
+            issues.append("source holder base arithmetic does not equal issued less treasury")
+    if holders:
+        if len(holders) != 13:
+            issues.append(f"holders count={len(holders)} expected 13")
+        total = 0
+        for h in holders:
+            if not isinstance(h, dict):
+                issues.append("holder entry is not an object")
+                continue
+            name = str(h.get("name") or "holder")
+            shares = h.get("shares")
+            stated = h.get("stated_pct")
+            if not isinstance(shares, int) or isinstance(shares, bool) or not isinstance(stated, (int, float)):
+                issues.append(f"holder {name} missing numeric shares or stated_pct")
+                continue
+            total += shares
+            actual = round(shares / expected["source_holder_base"] * 100, 2)
+            if abs(float(stated) - actual) > 0.001:
+                issues.append(f"holder {name} stated_pct={stated} expected {actual} on source base 394,669,676")
+        if total != expected["holder_shares_total"]:
+            issues.append(f"holder share total={total} expected {expected['holder_shares_total']}")
+        if round(total / expected["issued_shares"] * 100, 2) != expected["holder_pct_of_issued"]:
+            issues.append("holder share total as pct of issued shares does not equal 72.09")
+        if round(total / expected["source_holder_base"] * 100, 2) != expected["holder_pct_of_source_base"]:
+            issues.append("holder share total as pct of source base does not equal 74.82")
+    note = str(row.get("confidence_note") or "")
+    for label, rx in [
+        ("source base 394,669,676", r"394,669,676"),
+        ("treasury 14,961,918", r"14,961,918"),
+        ("voting or dividend rights", r"voting|dividend"),
+        ("issued shares 409,631,594", r"409,631,594"),
+        ("issued base percentage 72.09%", r"72\.09%"),
+        ("source base percentage 74.82%", r"74\.82%"),
+        ("market cap implied 389,142,857 shares", r"389,142,857"),
+        ("unexplained residual 5,526,819 shares", r"5,526,819"),
+        ("unexplained gap labelled", r"unexplained"),
+    ]:
+        if not re.search(rx, note, re.I):
+            issues.append(label + " missing from confidence_note")
+    if issues:
+        err(
+            "[honesty 22] Ibstock E40 share base expected=\"source holder base 394,669,676 = 409,631,594 issued less 14,961,918 treasury shares; "
+            "every holder percentage matches the base; treasury and voting rights explained; unexplained residual flagged\" "
+            "actual=\"" + "; ".join(issues) + "\""
+        )
+    else:
+        ok("Ibstock E40 stores the source holder base, matches every holder percentage and flags the 5,526,819 unexplained shares")
+
+
 def main():
     site = load("site.json")
     comp = load("companies.json")["companies"]
@@ -519,6 +608,7 @@ def main():
             err(f"site.json missing {k}")
 
     honesty_21_check(rows)
+    honesty_22_check(rows)
 
     print(f"validate_data.py: {len(passed)} checks passed, {len(warnings)} warnings, {len(errors)} errors")
     for w in warnings:

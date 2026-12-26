@@ -975,10 +975,93 @@
       "magnitude_derived": true,
       "materiality": "high",
       "confidence": "Medium",
-      "confidence_note": "Annual Report 2025 PDF p.114 (printed p.112) substantial shareholdings; p.160 share capital; p.175 total dividend and stated market capitalisation. Disclosed share counts do not reconcile with the stated percentages or with the stated £544.8m closing market cap (409,631,594 shares × 140p = £573.5m derived). Free float not checked.",
+      "confidence_note": "Annual Report 2025 PDF p.114 (printed p.112) substantial shareholdings lists 13 holders with shares disclosed and percentages; p.113 (printed p.111) reports 14,961,918 shares purchased held in treasury at 31 December 2025, exclusive of voting and dividend rights; p.160 (printed p.158) reports 409,631,594 issued Ordinary Shares; p.175 reports total dividend and closing market capitalisation £544.8m at 140p. The source holder percentage column sums to 74.82% because the source uses 394,669,676 shares, being 409,631,594 issued shares less 14,961,918 treasury shares with no voting or dividend rights; each holder percentage equals disclosed shares / 394,669,676 and the 13 disclosed shares sum to 295,290,737 / 394,669,676 = 74.82%. By the 409,631,594 issued base the same shares are 72.09%. The p.175 £544.8m closing market cap at 140p implies 389,142,857 shares, 20,488,737 below issued shares; 14,961,918 treasury shares explain part, leaving 5,526,819 shares unexplained by the report. Free float not checked.",
       "thesis_effect": "watch",
       "source_url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
-      "source_type": "Company annual report"
+      "source_type": "Company annual report",
+      "share_base": {
+        "issued_shares": 409631594,
+        "treasury_shares": 14961918,
+        "source_holder_base": 394669676,
+        "source_holder_base_basis": "409,631,594 issued shares less 14,961,918 treasury shares held at 2025-12-31 with no voting or dividend rights (PDF p.113)",
+        "holder_shares_total": 295290737,
+        "holder_pct_of_issued": 72.09,
+        "holder_pct_of_source_base": 74.82,
+        "closing_price_pence": 140,
+        "closing_market_cap_gbp_m": 544.8,
+        "market_cap_implied_shares": 389142857,
+        "market_cap_gap_to_issued_shares": 20488737,
+        "unexplained_shares_after_treasury": 5526819,
+        "unexplained_difference": "The report explains 14,961,918 treasury shares with no voting or dividend rights but does not explain the remaining 5,526,819 share gap between the 394,669,676 treasury-adjusted base and the 389,142,857 shares implied by the £544.8m market cap at 140p."
+      },
+      "holders": [
+        {
+          "name": "Lansdowne Partners",
+          "shares": 39282856,
+          "stated_pct": 9.95
+        },
+        {
+          "name": "Janus Henderson Investors",
+          "shares": 29574270,
+          "stated_pct": 7.49
+        },
+        {
+          "name": "Vulcan Value Partners, LLC",
+          "shares": 26074875,
+          "stated_pct": 6.61,
+          "table_share_text": "26,074.875"
+        },
+        {
+          "name": "JO Hambro Capital Management Limited",
+          "shares": 26041631,
+          "stated_pct": 6.6
+        },
+        {
+          "name": "Cobas Asset Management",
+          "shares": 23798177,
+          "stated_pct": 6.03
+        },
+        {
+          "name": "Jupiter Asset Management",
+          "shares": 22849013,
+          "stated_pct": 5.79
+        },
+        {
+          "name": "Vanguard Group",
+          "shares": 21573860,
+          "stated_pct": 5.47
+        },
+        {
+          "name": "Hargreaves Lansdown",
+          "shares": 21253753,
+          "stated_pct": 5.39
+        },
+        {
+          "name": "Perpetual Limited",
+          "shares": 20316541,
+          "stated_pct": 5.15
+        },
+        {
+          "name": "Ameriprise Financial, Inc",
+          "shares": 19329707,
+          "stated_pct": 4.9
+        },
+        {
+          "name": "Man GLG",
+          "shares": 16352946,
+          "stated_pct": 4.14
+        },
+        {
+          "name": "Columbia Threadneedle Investments",
+          "shares": 16196889,
+          "stated_pct": 4.1
+        },
+        {
+          "name": "Lancaster Investment Management",
+          "shares": 12646219,
+          "stated_pct": 3.2
+        }
+      ]
     },
     {
       "id": "E41",
