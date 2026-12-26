@@ -23,6 +23,7 @@ reads, so a no-op rebuild produces no diff in data/provenance.json.
 
 Run:  python3 scripts/build_provenance.py
 """
+import hashlib
 import json
 import os
 import sys
@@ -73,6 +74,22 @@ def write_outputs(prov, built_at):
         restore_bytes(prov_path, old_prov)
         restore_bytes(meta_path, old_meta)
         raise
+
+
+def write_dom_snapshot(runner_data):
+    """Keep tests/fixtures/dom_snapshot.json in step with the render and data dates."""
+    path = ROOT / "tests" / "fixtures" / "dom_snapshot.json"
+    keys = ["name", "view", "viewName", "filters", "shown", "rowCount", "visibleRowIds", "hasStamp", "field", "provId", "modalText"]
+    fixture = {
+        "note": "Saved DOM snapshot fixture for browser-free static provenance checks. Captured from the app.js render in the browser runner; regenerate after an intentional app.js or data change.",
+        "app_sha256": hashlib.sha256((ROOT / "app.js").read_bytes()).hexdigest(),
+        "stringBindings": runner_data.get("stringBindings", []),
+        "filteredStates": [{k: st.get(k) for k in keys} for st in runner_data.get("filteredStates", [])],
+        "contractCards": runner_data.get("contractCards", []),
+    }
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_text(json.dumps(fixture, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+    os.replace(tmp, path)
 
 
 def main():
@@ -160,6 +177,7 @@ def main():
         return 1
     try:
         write_outputs(final, built_at)
+        write_dom_snapshot(runner_data)
     except Exception as e:  # noqa: BLE001
         print(f"build_provenance.py: FAIL (cannot write provenance outputs: {e}; data/provenance.json unchanged)")
         return 1

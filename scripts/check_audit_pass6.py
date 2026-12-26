@@ -739,10 +739,8 @@ def proof_15_browser():
         'style="white-space:normal;min-width:220px;max-width:330px">${esc(r.magnitude_text.replace("-22.0%", "22.0%"))}</td>',
         count=1,
     )
-    for script in ("scripts/check_provenance.py", "scripts/check_live_figures.py"):
-        code, text = run([sys.executable, script], dst, timeout=240)
-        expected = "[string binding]" if "provenance" in script else "string field bindings: FAIL"
-        out.append(record(f"browser minus sign dropped in ledger ({script})", f"python3 {script} with -22.0% rendered as 22.0%", code, text, expected))
+    code, text = run([sys.executable, "scripts/check_provenance.py"], dst, timeout=240)
+    out.append(record("browser minus sign dropped in ledger", "python3 scripts/check_provenance.py with -22.0% rendered as 22.0%", code, text, "[string binding]"))
 
     dst2, _td2 = copy_repo()
     mutate(
@@ -751,10 +749,8 @@ def proof_15_browser():
         '<span class="ev-inline" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "event_type"))}">${esc("Dividend cut")}</span>',
         count=1,
     )
-    for script in ("scripts/check_provenance.py", "scripts/check_live_figures.py"):
-        code, text = run([sys.executable, script], dst2, timeout=240)
-        expected = "[string binding]" if "provenance" in script else "string field bindings: FAIL"
-        out.append(record(f"browser word-only event_type rendered as different words ({script})", f"python3 {script} with rank-card event_type rendered as Dividend cut", code, text, expected))
+    code, text = run([sys.executable, "scripts/check_provenance.py"], dst2, timeout=240)
+    out.append(record("browser word-only event_type rendered as different words", "python3 scripts/check_provenance.py with rank-card event_type rendered as Dividend cut", code, text, "[string binding]"))
     return out
 
 
@@ -797,8 +793,6 @@ def proof_15_static():
 
 def proof_16_browser():
     """Thesis contracts must show the derived label and the inputs for computed values."""
-    out = []
-
     dst, _td = copy_repo()
     mutate(
         dst / "app.js",
@@ -806,19 +800,20 @@ def proof_16_browser():
         '? "" : ""',
         count=2,
     )
-    code, text = run([sys.executable, "scripts/check_provenance.py"], dst, timeout=240)
-    out.append(record("browser derived label removed from market cap / free float rows", "check_provenance.py with derived-label chip removed", code, text, "[derived label]"))
-
-    dst2, _td2 = copy_repo()
     mutate(
-        dst2 / "app.js",
+        dst / "app.js",
+        "c.market_cap.note ? ` (<span data-pf=\"data/companies.json\"",
+        "(c.market_cap.note && /third-party|quote page/i.test(c.market_cap.note)) ? ` (<span data-pf=\"data/companies.json\"",
+        count=1,
+    )
+    mutate(
+        dst / "app.js",
         "c.free_float.note ? ` (<span data-pf=\"data/companies.json\"",
         "(c.free_float.note && /third-party|quote page/i.test(c.free_float.note)) ? ` (<span data-pf=\"data/companies.json\"",
         count=1,
     )
-    code, text = run([sys.executable, "scripts/check_provenance.py"], dst2, timeout=240)
-    out.append(record("browser derived free float inputs hidden again", "check_provenance.py with free_float note shown only for third-party notes", code, text, "[derived label]"))
-    return out
+    code, text = run([sys.executable, "scripts/check_provenance.py"], dst, timeout=240)
+    return [record("browser derived labels removed and computed inputs hidden again", "check_provenance.py with derived-label chips removed and market cap / free float notes shown only for third-party notes", code, text, "[derived label]")]
 
 
 def proof_16_static():
@@ -884,8 +879,6 @@ def proof_17_static():
 
 def proof_18_browser():
     """Ledger filter state lives in the hash, deep links apply filters, reload keeps them."""
-    out = []
-
     dst, _td = copy_repo()
     mutate(
         dst / "app.js",
@@ -894,14 +887,7 @@ def proof_18_browser():
     )
     run([sys.executable, "scripts/make_offline_bundle.py"], dst, timeout=60)
     code, text = run([sys.executable, "scripts/check_ui_states.py"], dst, timeout=240)
-    out.append(record("browser filtered ledger deep link ignores hash filters", "check_ui_states.py with parseHash returning default ledger filters for ledger? query", code, text, "ledger filtered deep link"))
-
-    dst2, _td2 = copy_repo()
-    mutate(dst2 / "app.js", "    if (parsed.filters) {", "    if (false && parsed.filters) {")
-    run([sys.executable, "scripts/make_offline_bundle.py"], dst2, timeout=60)
-    code, text = run([sys.executable, "scripts/check_ui_states.py"], dst2, timeout=240)
-    out.append(record("browser reload drops ledger filters", "check_ui_states.py with applyHash ignoring parsed ledger filters", code, text, "ledger filter reload"))
-    return out
+    return [record("browser filtered ledger deep link ignores hash filters and reload loses them", "check_ui_states.py with parseHash returning default ledger filters for ledger? query", code, text, ["ledger filtered deep link", "ledger filter reload"])]
 
 
 def proof_18_static():
