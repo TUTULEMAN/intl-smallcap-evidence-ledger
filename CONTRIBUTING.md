@@ -54,11 +54,12 @@ to buy, sell, or hold any security.
    the 12-calendar-month monthly series, or `status: "not_geocoded"` with a
    named `reason_code` and a `note`. Do not assert plant states without an
    observation record.
-5. **Rebuild provenance** with `python3 scripts/refresh.py` (or run
-   `python3 scripts/build_provenance.py` after data edits) so the figures in
-   `data/provenance.json`, the footer build commit and the static fixtures match.
-   If `docs/WALKTHROUGH.md` figures moved, use
-   `python3 scripts/refresh.py --update-doc`.
+5. **Rebuild derived data** with `python3 scripts/refresh.py` (or run
+   `python3 scripts/build_provenance.py`, `python3 scripts/build_freshness.py --today <site as_of>`
+   and `python3 scripts/build_exports.py` after data edits) so the figures in
+   `data/provenance.json`, `data/freshness.json`, the 46 company exports, `data/index.json`,
+   the footer build commit and the static fixtures match. If `docs/WALKTHROUGH.md`
+   figures moved, use `python3 scripts/refresh.py --update-doc`.
 
 ### The free/primary/dated source rule
 
@@ -94,9 +95,9 @@ python3 scripts/check_links.py --slow    # fetch every cited link; slow, non-gat
 
 The first is the single fast-gate runner used locally and by GitHub Actions. It
 runs `validate_data.py`, `check_doc_numbers.py`, `check_universe.py`,
-`check_ipo_pipeline.py`, `check_physical_layer.py`, `check_site.py`,
-`check_provenance.py --static`, every `check_slice*_values.py`, and
-`check_links.py --blocking`. Every gate blocks;
+`check_ipo_pipeline.py`, `check_physical_layer.py`, `check_product_surface.py`,
+`check_freshness.py`, `check_site.py`, `check_provenance.py --static`, every
+`check_slice*_values.py`, and `check_links.py --blocking`. Every gate blocks;
 the summary prints each exit code and repeats the failing gate's own line. Run
 it until it exits 0.
 

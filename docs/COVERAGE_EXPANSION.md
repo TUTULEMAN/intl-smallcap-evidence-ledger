@@ -115,7 +115,7 @@ Primary filing map, developed: UK FCA NSM + LSE RNS + Companies House (AIM needs
 
 Implication for the ledger: a 50-name expansion is still only about 2-3% of the index-provider EM small-cap universe. Prioritise by (1) a named physical asset that can be checked (kiln, mine, smelter, mill, plant, port, quarry), (2) a primary filing source with English or machine-translatable disclosure, (3) state/family control or a thin float that explains orphan status, and (4) a governance or capital-allocation hinge. Cement, steel, mining and glass dominate below because they score highest on physical checkability; that is a deliberate bias to correct later with consumer, healthcare and industrial-services names.
 
-## Task A: 41 candidate additions
+## Task A: 44 candidate rows
 
 Citation keys refer to the verification sources listed after the table. “Primary filing source” is where the ledger should pull financials and announcements, not the verification source.
 
@@ -183,7 +183,7 @@ Citation keys refer to the verification sources listed after the table. “Prima
 | East African Portland Cement | PORT | Nairobi SE | Kenya | Cement | Athi River plant; state stakes, land value and plant reliability are the ledger story [C19] | NSE Kenya / CMA |
 | Crown Paints Kenya | CRWN | Nairobi SE | Kenya | Paints, coatings | Paint factories in Kenya/Tanzania/Uganda/Rwanda; frontier consumer-industrial orphan [C19] | NSE Kenya / CMA |
 
-Count check: 10 + 5 + 10 + 19 = 44 rows, of which Pomina, Vitro and National Cement are flagged event/status-risk, leaving 41 clean candidates. MOIL (India) was added to the ledger on 25 December 2026, Sandur Manganese & Iron Ores (India) on 26 December 2026, Feng Hsin Steel (Taiwan) on 26 December 2026, Tung Ho Steel Enterprise (Taiwan) on 26 December 2026, TPI Polene (Thailand) on 26 December 2026, Tata Steel (Thailand) on 26 December 2026, Cahya Mata Sarawak (Malaysia) on 26 December 2026, Philex Mining (Philippines) on 26 December 2026 and Atlas Consolidated Mining (Philippines) on 26 December 2026; Conpet S.A. (Romania), Kakuzi Plc (Kenya) and Fauji Cement Company Limited (Pakistan) were added on 26 December 2026; none is a candidate.
+Count check: 8 + 7 + 10 + 19 = 44 table rows. Of these, 11 names are now in the ledger (Ferbasa, Kepler Weber, Cementos Pacasmayo, PPC, Afrimat, Kardemir Karabük, Cognor Holding, ElvalHalcor, Najran Cement, Sinai Cement and Beta Glass); Pomina Steel, Vitro and National Cement Co. are flagged event/status-risk and are not covered; 30 unflagged rows remain outside the ledger. MOIL (India) was added to the ledger on 25 December 2026, Sandur Manganese & Iron Ores (India) on 26 December 2026, Feng Hsin Steel (Taiwan) on 26 December 2026, Tung Ho Steel Enterprise (Taiwan) on 26 December 2026, TPI Polene (Thailand) on 26 December 2026, Tata Steel (Thailand) on 26 December 2026, Cahya Mata Sarawak (Malaysia) on 26 December 2026, Philex Mining (Philippines) on 26 December 2026 and Atlas Consolidated Mining (Philippines) on 26 December 2026; Conpet S.A. (Romania), Kakuzi Plc (Kenya) and Fauji Cement Company Limited (Pakistan) were added on 26 December 2026; none is in these tables.
 
 ### Excluded or deferred, with reasons
 

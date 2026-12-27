@@ -4,9 +4,13 @@ Open the live site from the GitHub Pages link on the repository home page, or se
 
 **What this is:** an open-source research tool for anyone interested in international small-cap stocks. It is not investment advice. It uses free data only. No physical change is claimed.
 
-## Minute 0: What changed (opens first)
+## Minute 0: Overview (opens first)
 
-The site opens on **What changed**. The data as-of date is **2026-12-27**, the last review date is **2026-11-01**, and the next Monday pack date is **2026-12-28**. Click any figure to open its provenance note: source file, field, file hash, fetched date and stable id. Counts and rank scores are declared derived values; their note also shows the formula in plain words. The same stamps are in `data/provenance.json`.
+The site opens on **Overview** (root and `#overview`). The data as-of date is **2026-12-27**, the last review date is **2026-11-01**, and the next Monday pack date is **2026-12-28**. Click any figure to open its provenance note: source file, field, file hash, fetched date and stable id. Counts and rank scores are declared derived values; their note also shows the formula in plain words. The same stamps are in `data/provenance.json`.
+
+Overview shows the one-sentence tool description, four counts (**46** companies, **115** evidence rows, **9** pipeline rows and **32/115** checked assets), the as-of date, the build commit, a company search box and the 46-company directory. The **What changed** view lists the evidence rows filed since the last review.
+
+### What changed
 
 Read the stat cards across the top:
 - **29** new evidence rows since the last review.
@@ -16,6 +20,12 @@ Read the stat cards across the top:
 - **0** physical changes claimed.
 
 Below the cards, the 29 new rows are ranked. They touch 18 companies, Nippon Soda Co., Ltd., Heidelberger Druckmaschinen AG, MOIL Limited, Severfield plc, Cementos Pacasmayo S.A.A., PPC Ltd, Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş., Cognor Holding S.A., ElvalHalcor Hellenic Copper and Aluminium Industry S.A., Najran Cement Company, Sinai Cement Company, Beta Glass Plc, Vetropack Holding AG, Tubacex, S.A., Cembre S.p.A., Conpet S.A., Kakuzi Plc and Fauji Cement Company Limited, in 18 countries, Egypt, Germany, Greece, India, Italy, Japan, Kenya, Nigeria, Pakistan, Peru, Poland, Romania, Saudi Arabia, South Africa, Spain, Switzerland, Turkey and United Kingdom. Each card names the source, the as-of date and the rank score.
+
+## Freshness view
+
+Open **Freshness** from `#freshness`. At today **2026-12-27** it has **239** rows: **126** fresh, **30** stale and **83** unknown. Rows by age band are **52** at 0-30 days, **25** at 31-90 days, **19** at 91-180 days, **60** over 180 days and **83** unknown. The view lists the 30 stale rows, the 83 unknown rows and the 20 oldest rows with company, date, age, window, status and source link.
+
+The refresh windows are: annual report 365 days; interim report 180 days; quote or market cap 30 days; production figure 180 days; physical check 90 days; IPO rows 180 days. Rows past their own window are stale. Rows with no date are unknown, and unknown is not stale. The pinned no-stale scenario at **2024-05-22** shows the named nothing-stale sentence and **0** stale rows.
 
 ## Minutes 1 and 2: the five decision views
 
@@ -82,6 +92,6 @@ open dist/smallcap-codex-offline.html
 On Linux use `xdg-open dist/smallcap-codex-offline.html`; on Windows use `start dist\smallcap-codex-offline.html`. The file works from `file://` and makes no network requests.
 
 ## Refresh and publish
-Run `python3 scripts/refresh.py` and read the PASS line. This fetches fresh physical checks, rebuilds `data/provenance.json` and `dist/smallcap-codex-offline.html`, runs the blocking check set, and runs the slow `check_links.py --slow` network lane. The blocking check set must be green for a merge. The `check_links.py --slow` network lane is a slow lane: it reports every URL, retries each failing URL once with fetch time, HTTP code and retry code, records a batch timeout that answers on retry as network drift, and does not gate a merge.
+Run `python3 scripts/refresh.py` and read the PASS line. This fetches fresh physical checks, rebuilds `data/site.json` as_of, `data/provenance.json`, `data/provenance_build.json`, the saved DOM fixtures, `data/freshness.json` for the site `as_of`, the 46 company exports, `data/index.json`, `sitemap.xml`, `robots.txt` and `dist/smallcap-codex-offline.html`, runs the blocking check set (including `check_freshness.py`, `check_product_surface.py`, `check_freshness_ui.py`, `check_product_ui.py` and `check_search_fields.py`), and runs the slow `check_links.py --slow` network lane. The blocking check set must be green for a merge. The `check_links.py --slow` network lane is a slow lane: it reports every URL, retries each failing URL once with fetch time, HTTP code and retry code, records a batch timeout that answers on retry as network drift, and does not gate a merge.
 If a figure moved, run `python3 scripts/refresh.py --update-doc`, then read the PASS line again.
 The refresh writes local files only. It does not commit or push. The live URL shows the last published commit; the fresh copy is `dist/smallcap-codex-offline.html` until you publish. To publish, commit the changed files under `data/` and `docs/WALKTHROUGH.md`, push them to `main`, wait for GitHub Pages, and check that the live `data/physical_checks.json` as-of timestamp matches the local one.
