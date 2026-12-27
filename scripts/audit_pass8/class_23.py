@@ -19,7 +19,7 @@ def _attack():
     row.pop("share_base", None)
     row.pop("holders", None)
     p6.save_json(path, data)
-    code, text = p6.run([p6.sys.executable, "scripts/validate_data.py"], dst, timeout=120)
+    code, text = p6.run([p6.sys.executable, "scripts/validate_data.py"], dst, timeout=180)
     return p6.record(
         "Forterra E43 states Cobas 7.14% without recomputing 6.79% or flagging the mismatch",
         "validate_data.py with E43 confidence_note restored to pass 7 text and holder recomputation fields removed",

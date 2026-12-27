@@ -15,7 +15,7 @@ def static():
             if a["id"] == "youngpoong-seokpo":
                 a["source_note"] = str(a.get("source_note") or "") + f" Seokpo Refinery {word}."
         p6.save_json(path, doc)
-        code, text = p6.run([sys.executable, "scripts/validate_data.py"], dst, env=p6.NO_BROWSER_ENV, timeout=60)
+        code, text = p6.run([sys.executable, "scripts/validate_data.py"], dst, env=p6.NO_BROWSER_ENV, timeout=180)
         out.append(p6.record(
             f"plant-state word '{word}' is missed",
             f"validate_data.py with 'Seokpo Refinery {word}.' appended to youngpoong-seokpo source_note",

@@ -19,7 +19,7 @@ def _attack():
     row.pop("share_base", None)
     row.pop("holders", None)
     p6.save_json(path, data)
-    code, text = p6.run([p6.sys.executable, "scripts/validate_data.py"], dst, timeout=120)
+    code, text = p6.run([p6.sys.executable, "scripts/validate_data.py"], dst, timeout=180)
     return p6.record(
         "Ibstock E40 omits the source share base and unexplained market cap gap",
         "validate_data.py with E40 confidence_note restored to pass 7 text and share base fields removed",

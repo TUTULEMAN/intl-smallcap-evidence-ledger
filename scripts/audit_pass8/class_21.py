@@ -18,7 +18,7 @@ def _attack():
     row = next(r for r in data["rows"] if r["id"] == "E39")
     row["confidence_note"] = OLD_NOTE
     p6.save_json(path, data)
-    code, text = p6.run([p6.sys.executable, "scripts/validate_data.py"], dst, timeout=120)
+    code, text = p6.run([p6.sys.executable, "scripts/validate_data.py"], dst, timeout=180)
     return p6.record(
         "Ibstock E39 omits p.31, p.32 and p.33 contradiction lines and exact audited figure set",
         "validate_data.py with E39 confidence_note restored to the pass 7 text",

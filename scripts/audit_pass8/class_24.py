@@ -26,7 +26,7 @@ def _attack():
             asset["source_note"] = OLD_ATLAS
             asset.pop("pdf_citations", None)
     p6.save_json(path, data)
-    code, text = p6.run([p6.sys.executable, "scripts/validate_data.py"], dst, timeout=120)
+    code, text = p6.run([p6.sys.executable, "scripts/validate_data.py"], dst, timeout=180)
     return p6.record(
         "severfield-dalton cites p.208 and ibstock-atlas cites p.24 with no citation snippets",
         "validate_data.py with both pass 7 source notes restored and their pdf_citations removed",

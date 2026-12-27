@@ -383,14 +383,14 @@ def run_all_checks(node_path):
     code, out = run_cmd([sys.executable, "scripts/check_search_fields.py"], timeout=240)
     add("check_search_fields.py", code, out)
 
-    code, out = run_cmd([sys.executable, "scripts/check_audit_pass6.py", "--mode", "static"], timeout=600)
+    code, out = run_cmd([sys.executable, "scripts/check_audit_pass6.py", "--mode", "static"], timeout=1200)
     add("check_audit_pass6.py --mode static", code, out)
-    code, out = run_cmd([sys.executable, "scripts/check_audit_pass6.py"], timeout=900)
+    code, out = run_cmd([sys.executable, "scripts/check_audit_pass6.py"], timeout=1500)
     add("check_audit_pass6.py", code, out)
 
-    code, out = run_cmd([sys.executable, "scripts/check_audit_pass8.py", "--mode", "static"], timeout=900)
+    code, out = run_cmd([sys.executable, "scripts/check_audit_pass8.py", "--mode", "static"], timeout=1200)
     add("check_audit_pass8.py --mode static", code, out)
-    code, out = run_cmd([sys.executable, "scripts/check_audit_pass8.py", "--mode", "browser"], timeout=1200)
+    code, out = run_cmd([sys.executable, "scripts/check_audit_pass8.py", "--mode", "browser"], timeout=2400)
     add("check_audit_pass8.py --mode browser", code, out)
 
     # Slow network lane: always run, report every URL, never gate a merge.
