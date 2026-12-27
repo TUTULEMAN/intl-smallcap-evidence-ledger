@@ -1255968,6 +1255968,125 @@
       "to": "0",
       "commit": "universe-plumbing",
       "reason": "Universe plumbing declares the derived Exited count (0 companies marked exited today); new derived counter only."
+    },
+    {
+      "field": "assets.checked_count",
+      "from": "14",
+      "to": "32",
+      "commit": "6fc86b0",
+      "reason": "Physical Reality step 1 raised checked assets honestly from 14 to 32 with 13 Nominatim geocodes of published addresses and 5 named-source coordinate records; derived checked count only; no existing check value changed."
+    },
+    {
+      "field": "rows[108].rank_score",
+      "from": "0.78",
+      "to": "0.77",
+      "commit": "44d588d",
+      "reason": "44d588d refresh: site as_of moved from 2026-12-26 to 2026-12-27, recency weight 0.45 makes the rank score fall by 0.01"
+    },
+    {
+      "field": "rows[22].rank_score",
+      "from": "0.62",
+      "to": "0.61",
+      "commit": "44d588d",
+      "reason": "44d588d refresh: site as_of moved from 2026-12-26 to 2026-12-27, recency weight 0.45 makes the rank score fall by 0.01"
+    },
+    {
+      "field": "rows[23].rank_score",
+      "from": "0.74",
+      "to": "0.73",
+      "commit": "44d588d",
+      "reason": "44d588d refresh: site as_of moved from 2026-12-26 to 2026-12-27, recency weight 0.45 makes the rank score fall by 0.01"
+    },
+    {
+      "field": "rows[27].rank_score",
+      "from": "0.39",
+      "to": "0.38",
+      "commit": "44d588d",
+      "reason": "44d588d refresh: site as_of moved from 2026-12-26 to 2026-12-27, recency weight 0.45 makes the rank score fall by 0.01"
+    },
+    {
+      "field": "rows[29].rank_score",
+      "from": "0.49",
+      "to": "0.48",
+      "commit": "44d588d",
+      "reason": "44d588d refresh: site as_of moved from 2026-12-26 to 2026-12-27, recency weight 0.45 makes the rank score fall by 0.01"
+    },
+    {
+      "field": "rows[2].rank_score",
+      "from": "0.72",
+      "to": "0.71",
+      "commit": "44d588d",
+      "reason": "44d588d refresh: site as_of moved from 2026-12-26 to 2026-12-27, recency weight 0.45 makes the rank score fall by 0.01"
+    },
+    {
+      "field": "rows[32].rank_score",
+      "from": "0.83",
+      "to": "0.82",
+      "commit": "44d588d",
+      "reason": "44d588d refresh: site as_of moved from 2026-12-26 to 2026-12-27, recency weight 0.45 makes the rank score fall by 0.01"
+    },
+    {
+      "field": "rows[35].rank_score",
+      "from": "0.70",
+      "to": "0.69",
+      "commit": "44d588d",
+      "reason": "44d588d refresh: site as_of moved from 2026-12-26 to 2026-12-27, recency weight 0.45 makes the rank score fall by 0.01"
+    },
+    {
+      "field": "rows[36].rank_score",
+      "from": "0.70",
+      "to": "0.69",
+      "commit": "44d588d",
+      "reason": "44d588d refresh: site as_of moved from 2026-12-26 to 2026-12-27, recency weight 0.45 makes the rank score fall by 0.01"
+    },
+    {
+      "field": "rows[4].rank_score",
+      "from": "0.72",
+      "to": "0.71",
+      "commit": "44d588d",
+      "reason": "44d588d refresh: site as_of moved from 2026-12-26 to 2026-12-27, recency weight 0.45 makes the rank score fall by 0.01"
+    },
+    {
+      "field": "rows[64].rank_score",
+      "from": "0.70",
+      "to": "0.69",
+      "commit": "44d588d",
+      "reason": "44d588d refresh: site as_of moved from 2026-12-26 to 2026-12-27, recency weight 0.45 makes the rank score fall by 0.01"
+    },
+    {
+      "field": "rows[73].rank_score",
+      "from": "0.85",
+      "to": "0.84",
+      "commit": "44d588d",
+      "reason": "44d588d refresh: site as_of moved from 2026-12-26 to 2026-12-27, recency weight 0.45 makes the rank score fall by 0.01"
+    },
+    {
+      "field": "rows[74].rank_score",
+      "from": "0.71",
+      "to": "0.70",
+      "commit": "44d588d",
+      "reason": "44d588d refresh: site as_of moved from 2026-12-26 to 2026-12-27, recency weight 0.45 makes the rank score fall by 0.01"
+    },
+    {
+      "field": "rows[7].rank_score",
+      "from": "0.64",
+      "to": "0.63",
+      "commit": "44d588d",
+      "reason": "44d588d refresh: site as_of moved from 2026-12-26 to 2026-12-27, recency weight 0.45 makes the rank score fall by 0.01"
+    },
+    {
+      "field": "rows[87].rank_score",
+      "from": "0.42",
+      "to": "0.41",
+      "commit": "44d588d",
+      "reason": "44d588d refresh: site as_of moved from 2026-12-26 to 2026-12-27, recency weight 0.45 makes the rank score fall by 0.01"
+    },
+    {
+      "field": "rows[98].rank_score",
+      "from": "0.86",
+      "to": "0.85",
+      "commit": "44d588d",
+      "reason": "44d588d refresh: site as_of moved from 2026-12-26 to 2026-12-27, recency weight 0.45 makes the rank score fall by 0.01"
     }
   ]
 }
