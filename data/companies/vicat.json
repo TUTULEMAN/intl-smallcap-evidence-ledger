@@ -106,17 +106,139 @@
         "id": "vicat-montalieu-cement-plant",
         "company_id": "vicat",
         "name": "Montalieu cement plant",
-        "location": "Montalieu-Vercieu, Isère, France",
+        "location": "Route des Usines, 38390 Montalieu-Vercieu, France",
         "asset_type": "Cement plant",
-        "source": "https://www.vicat.com/sites/default/files/2026-03/Universal%20Registration%20Document%202025.pdf",
-        "source_note": "Vicat Universal Registration Document 2025 describes Montalieu as the Group's main cement plant in France, with one dry-process kiln, first built in 1922 in the Isère department. No coordinates are published in the report; the plant is recorded without coordinates and not geocoded.",
-        "geocode_query": null,
-        "unchecked_reason": "locality_only"
+        "source": "https://www.isere.gouv.fr/contenu/telechargement/75671/592640/file/AP%20n%C2%B0DDPP-DREAL%20UD38-2024-11-01.pdf",
+        "source_note": "Isère prefectural order AP n°DDPP-DREAL UD38-2024-11-01 (13 November 2024; read 2026-12-27) places l’établissement de Montalieu de la société VICAT route des usines à Montalieu-Vercieu; the SICODEI impact study (11 December 2019; https://sicodei.projets-environnement.gouv.fr/2025/06/18/2783238/2783238_FEI.pdf) gives Adresse du site : Route des Usines, 38 390 Montalieu-Vercieu. OpenStreetMap Nominatim (ODbL) query 'Cimenterie Vicat, Montalieu-Vercieu, France' returned 45.8049801, 5.419374, matching the industrial landuse named 'cimenterie Vicat' (site centroid, not the plant boundary). Vicat Universal Registration Document 2025 describes Montalieu as the Group's main cement plant in France, with one dry-process kiln, first built in 1922 in the Isère department.",
+        "geocode_query": "Cimenterie Vicat, Montalieu-Vercieu, France",
+        "coord_source_url": "https://www.isere.gouv.fr/contenu/telechargement/75671/592640/file/AP%20n%C2%B0DDPP-DREAL%20UD38-2024-11-01.pdf",
+        "coord_read_date": "2026-12-27"
       },
       "check": {
-        "status": "not_geocoded",
-        "reason_code": "locality_only",
-        "note": "Asset registered, no free image check yet: no verified address or coordinates."
+        "status": "checked",
+        "geocoded": {
+          "lat": 45.8049801,
+          "lon": 5.419374,
+          "matched": "cimenterie Vicat, Montalieu-Vercieu, La Tour-du-Pin, Isère, Auvergne-Rhône-Alpes, France métropolitaine, 38390, France",
+          "source": "OpenStreetMap Nominatim (ODbL)",
+          "query": "Cimenterie Vicat, Montalieu-Vercieu, France"
+        },
+        "lat": 45.8049801,
+        "lon": 5.419374,
+        "point_source": "OpenStreetMap Nominatim (ODbL)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 52,
+          "scenes_under_30pct_cloud": 8,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2B_31TFL_20261227_0_L2A",
+            "datetime": "2026-12-27T10:48:23.865000Z",
+            "cloud_cover": 97.66525,
+            "platform": "sentinel-2b"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2A_31TFL_20261012_0_L2A",
+            "datetime": "2026-10-12T10:38:36.617000Z",
+            "cloud_cover": 0.004425,
+            "platform": "sentinel-2a"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 210,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 3,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 14,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-01-11"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 15,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-02-27"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 17,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-03-19"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 20,
+              "clear_scenes": 12,
+              "latest_clear_date": "2026-04-26"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 19,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-05-28"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 17,
+              "clear_scenes": 9,
+              "latest_clear_date": "2026-06-27"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 18,
+              "clear_scenes": 13,
+              "latest_clear_date": "2026-07-24"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 20,
+              "clear_scenes": 13,
+              "latest_clear_date": "2026-08-31"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 20,
+              "clear_scenes": 15,
+              "latest_clear_date": "2026-09-25"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 16,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-10-30"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 17,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-11-21"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 17,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            }
+          ],
+          "latest_clear_date": "2026-11-21",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 19,
+            "our_scenes_in_window": 19,
+            "our_clear_scenes": 0,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
       }
     },
     {
@@ -124,17 +246,135 @@
         "id": "vicat-enieu-quarry",
         "company_id": "vicat",
         "name": "Enieu quarry",
-        "location": "Bouvesse-Quirieu, Charette and Montalieu-Vercieu, Isère, France",
+        "location": "Enieu, Bouvesse-Quirieu, Isère, France",
         "asset_type": "Hard-rock quarry",
         "source": "https://data.geopf.fr/annexes/gpu/documents/DU_38054/f29850f8cdeb88473234dea34ae8858a/38054_info_surf_10_20260303.pdf",
-        "source_note": "Isère prefectoral order published on data.geopf.fr names the quarry dite d'Enieu, Société VICAT, in the communes of Bouvesse-Quirieu, Charette and Montalieu-Vercieu, and authorises VICAT to work a hard-rock quarry there. The document is dated 19 December 2018 in Grenoble. No coordinates are given; the quarry is recorded without coordinates and not geocoded.",
+        "source_note": "Isère prefectoral order published on data.geopf.fr names the quarry dite d'Enieu, Société VICAT, in the communes of Bouvesse-Quirieu, Charette and Montalieu-Vercieu, and authorises VICAT to work a hard-rock quarry there (dated 19 December 2018 in Grenoble). Géorisques ICPE record AIOT 0006100833 (VICAT SA, ENIEU, 38390 Bouvesse-Quirieu; official record https://www.georisques.gouv.fr/risques/installations/donnees/details/0006100833) gives X=887957 m, Y=6522855 m in EPSG:2154 (integer metres); the public Géorisques ICPE ArcGIS layer converts this to WGS84 45.77939355892027 N, 5.419287783307505 E (read 2026-12-27), recorded as 45.77939 N, 5.41929 E (about 1 m, the source precision). Point is the regulator establishment point, not the quarry perimeter.",
         "geocode_query": null,
-        "unchecked_reason": "locality_only"
+        "coord_source": "Official Géorisques ICPE record",
+        "coord_source_url": "https://www.georisques.gouv.fr/risques/installations/donnees/details/0006100833",
+        "coord_read_date": "2026-12-27",
+        "lat": 45.77939,
+        "lon": 5.41929
       },
       "check": {
-        "status": "not_geocoded",
-        "reason_code": "locality_only",
-        "note": "Asset registered, no free image check yet: no verified address or coordinates."
+        "status": "checked",
+        "lat": 45.77939,
+        "lon": 5.41929,
+        "point_source": "Official Géorisques ICPE record",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 52,
+          "scenes_under_30pct_cloud": 8,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2B_31TFL_20261227_0_L2A",
+            "datetime": "2026-12-27T10:48:23.865000Z",
+            "cloud_cover": 97.66525,
+            "platform": "sentinel-2b"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2A_31TFL_20261012_0_L2A",
+            "datetime": "2026-10-12T10:38:36.617000Z",
+            "cloud_cover": 0.004425,
+            "platform": "sentinel-2a"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 210,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 3,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 14,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-01-11"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 15,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-02-27"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 17,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-03-19"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 20,
+              "clear_scenes": 12,
+              "latest_clear_date": "2026-04-26"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 19,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-05-28"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 17,
+              "clear_scenes": 9,
+              "latest_clear_date": "2026-06-27"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 18,
+              "clear_scenes": 13,
+              "latest_clear_date": "2026-07-24"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 20,
+              "clear_scenes": 13,
+              "latest_clear_date": "2026-08-31"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 20,
+              "clear_scenes": 15,
+              "latest_clear_date": "2026-09-25"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 16,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-10-30"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 17,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-11-21"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 17,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            }
+          ],
+          "latest_clear_date": "2026-11-21",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 19,
+            "our_scenes_in_window": 19,
+            "our_clear_scenes": 0,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
       }
     }
   ],

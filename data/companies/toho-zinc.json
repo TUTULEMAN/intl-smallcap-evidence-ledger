@@ -132,14 +132,14 @@
           "provider": "Element 84 Earth Search STAC (AWS), free open data",
           "window_start": "2026-09-28",
           "window_end": "2026-12-27",
-          "scenes_in_window": 44,
-          "scenes_under_30pct_cloud": 19,
+          "scenes_in_window": 45,
+          "scenes_under_30pct_cloud": 20,
           "count_capped": false,
           "pages_fetched": 1,
           "latest_scene": {
-            "id": "S2C_54SVF_20261224_0_L2A",
-            "datetime": "2026-12-24T01:27:08.333000Z",
-            "cloud_cover": 1.640826,
+            "id": "S2C_54SVF_20261227_0_L2A",
+            "datetime": "2026-12-27T01:37:05.153000Z",
+            "cloud_cover": 12.120474,
             "platform": "sentinel-2c"
           },
           "lowest_cloud_scene": {
@@ -150,7 +150,7 @@
           },
           "monthly_window_start": "2026-01",
           "monthly_window_end": "2026-12",
-          "monthly_scenes_in_window": 172,
+          "monthly_scenes_in_window": 173,
           "monthly_count_capped": false,
           "monthly_pages_fetched": 2,
           "monthly": [
@@ -222,18 +222,18 @@
             },
             {
               "month": "2026-12",
-              "scenes": 12,
-              "clear_scenes": 4,
-              "latest_clear_date": "2026-12-24"
+              "scenes": 13,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-12-27"
             }
           ],
-          "latest_clear_date": "2026-12-24",
+          "latest_clear_date": "2026-12-27",
           "window_30d": {
             "window_start": "2026-11-27",
             "window_end": "2026-12-27",
-            "service_reported_scenes": 14,
-            "our_scenes_in_window": 14,
-            "our_clear_scenes": 5,
+            "service_reported_scenes": 15,
+            "our_scenes_in_window": 15,
+            "our_clear_scenes": 6,
             "count_capped": false,
             "pages_fetched": 1,
             "difference_pct": 0.0,

@@ -114,15 +114,15 @@
           "provider": "Element 84 Earth Search STAC (AWS), free open data",
           "window_start": "2026-09-28",
           "window_end": "2026-12-27",
-          "scenes_in_window": 52,
-          "scenes_under_30pct_cloud": 9,
+          "scenes_in_window": 53,
+          "scenes_under_30pct_cloud": 10,
           "count_capped": false,
           "pages_fetched": 1,
           "latest_scene": {
-            "id": "S2C_31UES_20261225_0_L2A",
-            "datetime": "2026-12-25T10:56:56.832000Z",
-            "cloud_cover": 99.530578,
-            "platform": "sentinel-2c"
+            "id": "S2A_31UES_20261227_1_L2A",
+            "datetime": "2026-12-27T10:56:53.770000Z",
+            "cloud_cover": 29.552266,
+            "platform": "sentinel-2a"
           },
           "lowest_cloud_scene": {
             "id": "S2B_31UES_20261004_0_L2A",
@@ -132,7 +132,7 @@
           },
           "monthly_window_start": "2026-01",
           "monthly_window_end": "2026-12",
-          "monthly_scenes_in_window": 207,
+          "monthly_scenes_in_window": 208,
           "monthly_count_capped": false,
           "monthly_pages_fetched": 3,
           "monthly": [
@@ -204,18 +204,18 @@
             },
             {
               "month": "2026-12",
-              "scenes": 14,
-              "clear_scenes": 0,
-              "latest_clear_date": null
+              "scenes": 15,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-12-27"
             }
           ],
-          "latest_clear_date": "2026-11-27",
+          "latest_clear_date": "2026-12-27",
           "window_30d": {
             "window_start": "2026-11-27",
             "window_end": "2026-12-27",
-            "service_reported_scenes": 18,
-            "our_scenes_in_window": 18,
-            "our_clear_scenes": 1,
+            "service_reported_scenes": 19,
+            "our_scenes_in_window": 19,
+            "our_clear_scenes": 2,
             "count_capped": false,
             "pages_fetched": 1,
             "difference_pct": 0.0,

@@ -1,6 +1,6 @@
 {
   "note": "Saved DOM snapshot fixture for browser-free static provenance checks. Captured from the app.js render in the browser runner; regenerate after an intentional app.js or data change.",
-  "app_sha256": "604d1747cbd17611cd8068ce07d29212de775ad998bbfb89eaed694035e0bf1f",
+  "app_sha256": "59b8197db2acd8f591c186a31e693c6c16555f4aa1836ddfec8b3e015cab76db",
   "styles_sha256": "c84d460501422e396f92a16b32a0fd0781e86e4884654afab14bda12715bbc59",
   "stringBindings": [
     {
@@ -752,16 +752,16 @@
         "30",
         "20"
       ],
-      "text": "Use recorded coordinates where present (from an official site map, public map place data, Global Energy Monitor wiki or GLEIF, named per asset); otherwise geocode the published address once with OpenStreetMap Nominatim (ODbL). Then query Earth Search STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last 90 days; follow STAC next links so counts are complete. Query the same search for each calendar month of the last 12 months to record monthly scene counts, clear-scene counts and the latest clear scene date. For the last 30 days, quote the STAC service numberMatched count beside our unique-scene count for the same search; state and explain any gap over 20 percent without picking one. Records availability only. No change detection was run and no physical change is claimed."
+      "text": "Use recorded coordinates where present (from an official site map, public map place data, Global Energy Monitor wiki, GLEIF or a Géorisques regulator record, named per asset); otherwise geocode the published address once with OpenStreetMap Nominatim (ODbL). Then query Earth Search STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last 90 days; follow STAC next links so counts are complete. Query the same search for each calendar month of the last 12 months to record monthly scene counts, clear-scene counts and the latest clear scene date. For the last 30 days, quote the STAC service numberMatched count beside our unique-scene count for the same search; state and explain any gap over 20 percent without picking one. Records availability only. No change detection was run and no physical change is claimed."
     },
     {
       "view": "changed",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "dec-Enter",
@@ -1283,9 +1283,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "dec-Hold",
@@ -3482,9 +3482,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "dec-Add",
@@ -3772,9 +3772,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "dec-Trim",
@@ -3874,9 +3874,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "dec-Exit",
@@ -4321,9 +4321,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "ledger",
@@ -18555,9 +18555,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "universe",
@@ -20857,9 +20857,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "pipeline",
@@ -21352,9 +21352,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "exited",
@@ -21370,9 +21370,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "contracts",
@@ -33320,9 +33320,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "monday",
@@ -34688,9 +34688,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "monday",
@@ -34831,9 +34831,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "monday",
@@ -34980,9 +34980,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "monday",
@@ -35031,9 +35031,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "exceptions",
@@ -35666,9 +35666,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -35684,9 +35684,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -35701,7 +35701,7 @@
         "30",
         "20"
       ],
-      "text": "Use recorded coordinates where present (from an official site map, public map place data, Global Energy Monitor wiki or GLEIF, named per asset); otherwise geocode the published address once with OpenStreetMap Nominatim (ODbL). Then query Earth Search STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last 90 days; follow STAC next links so counts are complete. Query the same search for each calendar month of the last 12 months to record monthly scene counts, clear-scene counts and the latest clear scene date. For the last 30 days, quote the STAC service numberMatched count beside our unique-scene count for the same search; state and explain any gap over 20 percent without picking one. Records availability only. No change detection was run and no physical change is claimed."
+      "text": "Use recorded coordinates where present (from an official site map, public map place data, Global Energy Monitor wiki, GLEIF or a Géorisques regulator record, named per asset); otherwise geocode the published address once with OpenStreetMap Nominatim (ODbL). Then query Earth Search STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last 90 days; follow STAC next links so counts are complete. Query the same search for each calendar month of the last 12 months to record monthly scene counts, clear-scene counts and the latest clear scene date. For the last 30 days, quote the STAC service numberMatched count beside our unique-scene count for the same search; state and explain any gap over 20 percent without picking one. Records availability only. No change detection was run and no physical change is claimed."
     },
     {
       "view": "physical",
@@ -35715,30 +35715,30 @@
       "file": "data/physical_checks.json",
       "field": "coverage.classification.reason",
       "tokens": [
-        "20",
-        "32",
-        "62.5%",
-        "32",
+        "22",
+        "35",
+        "62.9%",
+        "35",
         "115",
-        "27.8%",
-        "83"
+        "30.4%",
+        "80"
       ],
-      "text": "Low diversity: 20 of 32 checked assets (62.5%) use one point source, OpenStreetMap Nominatim (ODbL), above half; only 32 of 115 registered assets (27.8%) are checked at all and 83 are ungeocoded."
+      "text": "Low diversity: 22 of 35 checked assets (62.9%) use one point source, OpenStreetMap Nominatim (ODbL), above half; only 35 of 115 registered assets (30.4%) are checked at all and 80 are ungeocoded."
     },
     {
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "denominator_30d.note",
       "tokens": [
-        "590",
+        "663",
         "2",
         "30",
-        "32",
-        "590",
+        "35",
+        "663",
         "0.0%",
         "20%"
       ],
-      "text": "STAC service numberMatched reports 590 Sentinel-2 scenes for the last 30 days across 32 checked assets; our paginated deduplicated search collected 590 (0.0% difference, within 20%). Both counts are quoted; the service count is the external denominator and ours is not substituted for it."
+      "text": "STAC service numberMatched reports 663 Sentinel-2 scenes for the last 30 days across 35 checked assets; our paginated deduplicated search collected 663 (0.0% difference, within 20%). Both counts are quoted; the service count is the external denominator and ours is not substituted for it."
     },
     {
       "view": "physical",
@@ -35973,9 +35973,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -36118,9 +36118,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -36223,9 +36223,9 @@
       "file": "data/physical_checks.json",
       "field": "assets.toho-onahama.stac.latest_scene.datetime",
       "tokens": [
-        "2026-12-24"
+        "2026-12-27"
       ],
-      "text": "2026-12-24"
+      "text": "2026-12-27"
     },
     {
       "view": "physical",
@@ -36234,11 +36234,11 @@
       "tokens": [
         "2",
         "54",
-        "20261224",
+        "20261227",
         "0",
         "2"
       ],
-      "text": "S2C_54SVF_20261224_0_L2A"
+      "text": "S2C_54SVF_20261227_0_L2A"
     },
     {
       "view": "physical",
@@ -36267,18 +36267,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.toho-onahama.stac.latest_clear_date",
       "tokens": [
-        "2026-12-24"
+        "2026-12-27"
       ],
-      "text": "2026-12-24"
+      "text": "2026-12-27"
     },
     {
       "view": "physical",
@@ -36410,9 +36410,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -36552,9 +36552,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -36658,9 +36658,9 @@
       "file": "data/physical_checks.json",
       "field": "assets.dongkuk-dangjin.stac.latest_scene.datetime",
       "tokens": [
-        "2026-12-22"
+        "2026-12-27"
       ],
-      "text": "2026-12-22"
+      "text": "2026-12-27"
     },
     {
       "view": "physical",
@@ -36669,11 +36669,11 @@
       "tokens": [
         "2",
         "52",
-        "20261222",
+        "20261227",
         "0",
         "2"
       ],
-      "text": "S2C_52SBF_20261222_0_L2A"
+      "text": "S2B_52SBF_20261227_0_L2A"
     },
     {
       "view": "physical",
@@ -36702,9 +36702,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -36850,9 +36850,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -36948,9 +36948,9 @@
       "file": "data/physical_checks.json",
       "field": "assets.bekaert-zwevegem.stac.latest_scene.datetime",
       "tokens": [
-        "2026-12-25"
+        "2026-12-27"
       ],
-      "text": "2026-12-25"
+      "text": "2026-12-27"
     },
     {
       "view": "physical",
@@ -36959,11 +36959,11 @@
       "tokens": [
         "2",
         "31",
-        "20261225",
-        "0",
+        "20261227",
+        "1",
         "2"
       ],
-      "text": "S2C_31UES_20261225_0_L2A"
+      "text": "S2A_31UES_20261227_1_L2A"
     },
     {
       "view": "physical",
@@ -36992,18 +36992,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.bekaert-zwevegem.stac.latest_clear_date",
       "tokens": [
-        "2026-11-27"
+        "2026-12-27"
       ],
-      "text": "2026-11-27"
+      "text": "2026-12-27"
     },
     {
       "view": "physical",
@@ -37142,9 +37142,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -37290,9 +37290,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -37441,9 +37441,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -37643,9 +37643,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -37793,9 +37793,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -37952,9 +37952,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -38110,9 +38110,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -38511,9 +38511,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -40563,9 +40563,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -40707,9 +40707,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -40850,9 +40850,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -40995,9 +40995,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -41704,9 +41704,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -41896,9 +41896,9 @@
       "file": "data/physical_checks.json",
       "field": "assets.cognor-krakow-rolling-mill.stac.latest_scene.datetime",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "physical",
@@ -41907,11 +41907,11 @@
       "tokens": [
         "2",
         "34",
-        "20261226",
-        "1",
+        "20261227",
+        "0",
         "2"
       ],
-      "text": "S2A_34UDA_20261226_1_L2A"
+      "text": "S2C_34UDA_20261227_0_L2A"
     },
     {
       "view": "physical",
@@ -41940,9 +41940,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -42063,9 +42063,9 @@
       "file": "data/physical_checks.json",
       "field": "assets.cognor-siemianowice-rolling-mill.stac.latest_scene.datetime",
       "tokens": [
-        "2026-12-22"
+        "2026-12-27"
       ],
-      "text": "2026-12-22"
+      "text": "2026-12-27"
     },
     {
       "view": "physical",
@@ -42074,11 +42074,11 @@
       "tokens": [
         "2",
         "33",
-        "20261222",
+        "20261227",
         "0",
         "2"
       ],
-      "text": "S2B_33UYR_20261222_0_L2A"
+      "text": "S2C_33UYR_20261227_0_L2A"
     },
     {
       "view": "physical",
@@ -42107,9 +42107,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -42232,9 +42232,9 @@
       "file": "data/physical_checks.json",
       "field": "assets.cognor-katowice-om-szopienice-nonferrous-plant.stac.latest_scene.datetime",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "physical",
@@ -42243,11 +42243,11 @@
       "tokens": [
         "2",
         "33",
-        "20261226",
-        "1",
+        "20261227",
+        "0",
         "2"
       ],
-      "text": "S2A_33UYR_20261226_1_L2A"
+      "text": "S2C_33UYR_20261227_0_L2A"
     },
     {
       "view": "physical",
@@ -42276,9 +42276,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -42396,9 +42396,9 @@
       "file": "data/physical_checks.json",
       "field": "assets.cognor-wroclaw-zlomrex-scrap-yard.stac.latest_scene.datetime",
       "tokens": [
-        "2026-12-25"
+        "2026-12-27"
       ],
-      "text": "2026-12-25"
+      "text": "2026-12-27"
     },
     {
       "view": "physical",
@@ -42407,11 +42407,11 @@
       "tokens": [
         "2",
         "33",
-        "20261225",
+        "20261227",
         "0",
         "2"
       ],
-      "text": "S2B_33UXS_20261225_0_L2A"
+      "text": "S2C_33UXS_20261227_0_L2A"
     },
     {
       "view": "physical",
@@ -42440,9 +42440,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -42562,9 +42562,9 @@
       "file": "data/physical_checks.json",
       "field": "assets.cognor-jap-bystrice-graphite-plant.stac.latest_scene.datetime",
       "tokens": [
-        "2026-12-22"
+        "2026-12-27"
       ],
-      "text": "2026-12-22"
+      "text": "2026-12-27"
     },
     {
       "view": "physical",
@@ -42573,11 +42573,11 @@
       "tokens": [
         "2",
         "34",
-        "20261222",
+        "20261227",
         "0",
         "2"
       ],
-      "text": "S2B_34UCV_20261222_0_L2A"
+      "text": "S2C_34UCV_20261227_0_L2A"
     },
     {
       "view": "physical",
@@ -42606,9 +42606,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -42718,9 +42718,9 @@
       "file": "data/physical_checks.json",
       "field": "assets.cognor-jap-trinec-graphite-plant.stac.latest_scene.datetime",
       "tokens": [
-        "2026-12-22"
+        "2026-12-27"
       ],
-      "text": "2026-12-22"
+      "text": "2026-12-27"
     },
     {
       "view": "physical",
@@ -42729,11 +42729,11 @@
       "tokens": [
         "2",
         "33",
-        "20261222",
+        "20261227",
         "0",
         "2"
       ],
-      "text": "S2B_33UYR_20261222_0_L2A"
+      "text": "S2C_33UYR_20261227_0_L2A"
     },
     {
       "view": "physical",
@@ -42762,9 +42762,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -44144,9 +44144,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -44249,9 +44249,9 @@
       "file": "data/physical_checks.json",
       "field": "assets.vetropack-hum-na-sutli-glassworks.stac.latest_scene.datetime",
       "tokens": [
-        "2026-12-25"
+        "2026-12-27"
       ],
-      "text": "2026-12-25"
+      "text": "2026-12-27"
     },
     {
       "view": "physical",
@@ -44260,11 +44260,11 @@
       "tokens": [
         "2",
         "33",
-        "20261225",
+        "20261227",
         "0",
         "2"
       ],
-      "text": "S2B_33TWM_20261225_0_L2A"
+      "text": "S2C_33TWM_20261227_0_L2A"
     },
     {
       "view": "physical",
@@ -44293,9 +44293,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -44441,9 +44441,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -44591,9 +44591,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -44877,9 +44877,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "physical",
@@ -45512,25 +45512,132 @@
       "view": "physical",
       "file": "data/assets.geo.json",
       "field": "assets[110].location",
-      "tokens": [],
-      "text": "Montalieu-Vercieu, Isère, France"
+      "tokens": [
+        "38390"
+      ],
+      "text": "Route des Usines, 38390 Montalieu-Vercieu, France"
     },
     {
       "view": "physical",
       "file": "data/physical_checks.json",
-      "field": "assets.vicat-montalieu-cement-plant.note",
+      "field": "assets.vicat-montalieu-cement-plant.stac.window_start",
+      "tokens": [
+        "2026-09-28"
+      ],
+      "text": "2026-09-28"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vicat-montalieu-cement-plant.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vicat-montalieu-cement-plant.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vicat-montalieu-cement-plant.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "31",
+        "20261227",
+        "0",
+        "2"
+      ],
+      "text": "S2B_31TFL_20261227_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vicat-montalieu-cement-plant.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-10-12"
+      ],
+      "text": "2026-10-12"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vicat-montalieu-cement-plant.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "31",
+        "20261012",
+        "0",
+        "2"
+      ],
+      "text": "S2A_31TFL_20261012_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27T18:32:39Z"
+      ],
+      "text": "2026-12-27T18:32:39Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vicat-montalieu-cement-plant.stac.latest_clear_date",
+      "tokens": [
+        "2026-11-21"
+      ],
+      "text": "2026-11-21"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vicat-montalieu-cement-plant.point_source",
       "tokens": [],
-      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+      "text": "OpenStreetMap Nominatim (ODbL)"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vicat-montalieu-cement-plant.geocoded.matched",
+      "tokens": [
+        "38390,"
+      ],
+      "text": "cimenterie Vicat, Montalieu-Vercieu, La Tour-du-Pin, Isère, Auvergne-Rhône-Alpes, France métropolitaine, 38390, France"
     },
     {
       "view": "physical",
       "file": "data/assets.geo.json",
       "field": "assets[110].source_note",
       "tokens": [
+        "38",
+        "2024-11-01",
+        "13",
+        "2024",
+        "2026-12-27",
+        "11",
+        "2019",
+        "2025",
+        "06",
+        "18",
+        "2783238",
+        "2783238",
+        "38",
+        "390",
+        "45.8049801",
+        "5.419374",
         "2025",
         "1922"
       ],
-      "text": "Vicat Universal Registration Document 2025 describes Montalieu as the Group's main cement plant in France, with one dry-process kiln, first built in 1922 in the Isère department. No coordinates are published in the report; the plant is recorded without coordinates and not geocoded."
+      "text": "Isère prefectural order AP n°DDPP-DREAL UD38-2024-11-01 (13 November 2024; read 2026-12-27) places l’établissement de Montalieu de la société VICAT route des usines à Montalieu-Vercieu; the SICODEI impact study (11 December 2019; https://sicodei.projets-environnement.gouv.fr/2025/06/18/2783238/2783238_FEI.pdf) gives Adresse du site : Route des Usines, 38 390 Montalieu-Vercieu. OpenStreetMap Nominatim (ODbL) query 'Cimenterie Vicat, Montalieu-Vercieu, France' returned 45.8049801, 5.419374, matching the industrial landuse named 'cimenterie Vicat' (site centroid, not the plant boundary). Vicat Universal Registration Document 2025 describes Montalieu as the Group's main cement plant in France, with one dry-process kiln, first built in 1922 in the Isère department."
     },
     {
       "view": "physical",
@@ -45572,14 +45679,94 @@
       "file": "data/assets.geo.json",
       "field": "assets[111].location",
       "tokens": [],
-      "text": "Bouvesse-Quirieu, Charette and Montalieu-Vercieu, Isère, France"
+      "text": "Enieu, Bouvesse-Quirieu, Isère, France"
     },
     {
       "view": "physical",
       "file": "data/physical_checks.json",
-      "field": "assets.vicat-enieu-quarry.note",
+      "field": "assets.vicat-enieu-quarry.stac.window_start",
+      "tokens": [
+        "2026-09-28"
+      ],
+      "text": "2026-09-28"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vicat-enieu-quarry.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vicat-enieu-quarry.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vicat-enieu-quarry.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "31",
+        "20261227",
+        "0",
+        "2"
+      ],
+      "text": "S2B_31TFL_20261227_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vicat-enieu-quarry.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-10-12"
+      ],
+      "text": "2026-10-12"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vicat-enieu-quarry.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "31",
+        "20261012",
+        "0",
+        "2"
+      ],
+      "text": "S2A_31TFL_20261012_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27T18:32:39Z"
+      ],
+      "text": "2026-12-27T18:32:39Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vicat-enieu-quarry.stac.latest_clear_date",
+      "tokens": [
+        "2026-11-21"
+      ],
+      "text": "2026-11-21"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vicat-enieu-quarry.point_source",
       "tokens": [],
-      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+      "text": "Official Géorisques ICPE record"
     },
     {
       "view": "physical",
@@ -45587,9 +45774,22 @@
       "field": "assets[111].source_note",
       "tokens": [
         "19",
-        "2018"
+        "2018",
+        "0006100833",
+        "38390",
+        "0006100833",
+        "887957",
+        "6522855",
+        "2154",
+        "84",
+        "45.77939355892027",
+        "5.419287783307505",
+        "2026-12-27",
+        "45.77939",
+        "5.41929",
+        "1"
       ],
-      "text": "Isère prefectoral order published on data.geopf.fr names the quarry dite d'Enieu, Société VICAT, in the communes of Bouvesse-Quirieu, Charette and Montalieu-Vercieu, and authorises VICAT to work a hard-rock quarry there. The document is dated 19 December 2018 in Grenoble. No coordinates are given; the quarry is recorded without coordinates and not geocoded."
+      "text": "Isère prefectoral order published on data.geopf.fr names the quarry dite d'Enieu, Société VICAT, in the communes of Bouvesse-Quirieu, Charette and Montalieu-Vercieu, and authorises VICAT to work a hard-rock quarry there (dated 19 December 2018 in Grenoble). Géorisques ICPE record AIOT 0006100833 (VICAT SA, ENIEU, 38390 Bouvesse-Quirieu; official record https://www.georisques.gouv.fr/risques/installations/donnees/details/0006100833) gives X=887957 m, Y=6522855 m in EPSG:2154 (integer metres); the public Géorisques ICPE ArcGIS layer converts this to WGS84 45.77939355892027 N, 5.419287783307505 E (read 2026-12-27), recorded as 45.77939 N, 5.41929 E (about 1 m, the source precision). Point is the regulator establishment point, not the quarry perimeter."
     },
     {
       "view": "physical",
@@ -45630,24 +45830,135 @@
       "view": "physical",
       "file": "data/assets.geo.json",
       "field": "assets[112].location",
-      "tokens": [],
-      "text": "Veghel, North Brabant, Netherlands"
+      "tokens": [
+        "3,",
+        "5466"
+      ],
+      "text": "Corridor 3, 5466 RB Veghel, Netherlands"
     },
     {
       "view": "physical",
       "file": "data/physical_checks.json",
-      "field": "assets.sligro-veghel-distribution-centre.note",
+      "field": "assets.sligro-veghel-distribution-centre.stac.window_start",
+      "tokens": [
+        "2026-09-28"
+      ],
+      "text": "2026-09-28"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.sligro-veghel-distribution-centre.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.sligro-veghel-distribution-centre.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.sligro-veghel-distribution-centre.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "31",
+        "20261227",
+        "1",
+        "2"
+      ],
+      "text": "S2A_31UFT_20261227_1_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.sligro-veghel-distribution-centre.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-11-05"
+      ],
+      "text": "2026-11-05"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.sligro-veghel-distribution-centre.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "31",
+        "20261105",
+        "0",
+        "2"
+      ],
+      "text": "S2C_31UFT_20261105_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27T18:32:39Z"
+      ],
+      "text": "2026-12-27T18:32:39Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.sligro-veghel-distribution-centre.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.sligro-veghel-distribution-centre.point_source",
       "tokens": [],
-      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+      "text": "OpenStreetMap Nominatim (ODbL)"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.sligro-veghel-distribution-centre.geocoded.matched",
+      "tokens": [
+        "3,",
+        "5466"
+      ],
+      "text": "3, Corridor, Eikelkamp, Doornhoek, Zijtaart, Veghel, Meierijstad, Noord-Brabant, Nederland, 5466 RB, Nederland"
     },
     {
       "view": "physical",
       "file": "data/assets.geo.json",
       "field": "assets[112].source_note",
       "tokens": [
+        "2026",
+        "2026-12-27",
+        "2",
+        "3",
+        "5466",
+        "22000",
+        "4",
+        "2027",
+        "22000",
+        "2025%",
+        "20",
+        "3,",
+        "5466",
+        "3,",
+        "51.6083395",
+        "5.5285118",
+        "3,",
+        "5466",
         "2025"
       ],
-      "text": "Sligro Food Group Annual Report 2025 identifies the central distribution centre in Veghel as important to the Group's logistics and describes a new slow-mover distribution centre at the central complex in Veghel. No coordinates are published in the report; the site is recorded without coordinates and not geocoded."
+      "text": "Sligro Food Group Leveranciershandboek (January 2026 edition; read 2026-12-27), Appendix 2 Adressenlijst DC, lists CDC Totaal Corridor 3 5466 RB Veghel; the FSSC 22000 certificate (valid to 4 December 2027; https://www.sligrofoodgroup.nl/sites/default/files/pdf/Certificaten/FSSC_22000_2025%20HK-BS-NL.pdf) lists Sligro Centraal Distributiecentrum Corridor 3, 5466 RB Veghel, Netherlands. OpenStreetMap Nominatim (ODbL) query 'Corridor 3, Veghel, Netherlands' returned 51.6083395, 5.5285118, matched '3, Corridor, Eikelkamp, Doornhoek, Zijtaart, Veghel, Meierijstad, Noord-Brabant, Nederland, 5466 RB, Nederland' (address point, not the full distribution-centre boundary). Sligro Food Group Annual Report 2025 identifies the central distribution centre in Veghel as important to the Group's logistics and describes a new slow-mover distribution centre at the central complex in Veghel."
     },
     {
       "view": "physical",
@@ -45688,24 +45999,43 @@
       "view": "physical",
       "file": "data/assets.geo.json",
       "field": "assets[113].location",
-      "tokens": [],
-      "text": "Port of Tyne, North East England, United Kingdom"
+      "tokens": [
+        "28",
+        "33",
+        "5"
+      ],
+      "text": "Site 28a, Enterprise Way, Tyne Dock, South Shields, NE33 5SW, United Kingdom"
     },
     {
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.origin-port-of-tyne-blending-plant.note",
-      "tokens": [],
-      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+      "tokens": [
+        "2026-12-27",
+        "28",
+        "33",
+        "5",
+        "33",
+        "5"
+      ],
+      "text": "Official contact address read 2026-12-27 (Site 28a, Enterprise Way, Tyne Dock, South Shields, NE33 5SW); OpenStreetMap Nominatim and Overpass returned no Enterprise Way or site point (only the NE33 5SW postcode centroid), and the Port of Tyne premises plan and Tyne Dock Enterprise Park brochure gave no plot coordinates."
     },
     {
       "view": "physical",
       "file": "data/assets.geo.json",
       "field": "assets[113].source_note",
       "tokens": [
-        "2025"
+        "2026-12-27",
+        "26",
+        "2026",
+        "28",
+        "33",
+        "5",
+        "2025",
+        "33",
+        "5"
       ],
-      "text": "Origin Enterprises Annual Report 2025 states that Origin Soil Nutrition UK opened a new blending plant and warehouse at the Port of Tyne, and that the Soil Nutrition business completed the opening of the new facility. No coordinates are published in the report; the site is recorded without coordinates and not geocoded."
+      "text": "Origin Soil Nutrition contact page (read 2026-12-27; page metadata modified 26 February 2026) prints 'Origin Soil Nutrition, Site 28a, Enterprise Way, East Side, Tyne Dock, South Shields, Tyne & Wear, NE33 5SW'. Origin Enterprises Annual Report 2025 states that Origin Soil Nutrition UK has a blending plant and warehouse at the Port of Tyne. No coordinates are published in either source. OpenStreetMap Nominatim and Overpass returned no Enterprise Way or site point (only the NE33 5SW postcode centroid); the Port of Tyne premises plan and Tyne Dock Enterprise Park brochure gave no plot coordinates."
     },
     {
       "view": "physical",
@@ -45746,31 +46076,44 @@
       "view": "physical",
       "file": "data/assets.geo.json",
       "field": "assets[114].location",
-      "tokens": [],
-      "text": "Askeaton, Ireland"
+      "tokens": [
+        "94",
+        "10,"
+      ],
+      "text": "Morgans South, Askeaton, County Limerick, V94 EY10, Ireland"
     },
     {
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.origin-goulding-askeaton-facility.note",
-      "tokens": [],
-      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+      "tokens": [
+        "2026-12-27",
+        "94",
+        "10"
+      ],
+      "text": "Official contact address read 2026-12-27 (Morgans South, Askeaton, County Limerick, V94 EY10); OpenStreetMap Nominatim and Overpass resolve only Askeaton town and the Morgans South townland boundary (no facility point), and planning, EPA and Ordnance Survey pages gave address only."
     },
     {
       "view": "physical",
       "file": "data/assets.geo.json",
       "field": "assets[114].source_note",
-      "tokens": [],
-      "text": "Origin Enterprises' agriculture business page states that Goulding Soil Nutrition supplies mainline and customised blended products from four production facilities in Askeaton, Cork, New Ross and Ardee. No coordinates are published on the page; the Askeaton facility is recorded without coordinates and not geocoded."
+      "tokens": [
+        "2026-12-27",
+        "17",
+        "2025",
+        "94",
+        "10"
+      ],
+      "text": "Goulding contact page (read 2026-12-27; page metadata modified 17 October 2025) prints 'Goulding Soil Nutrition, Morgans South, Askeaton, County Limerick, Ireland, V94 EY10'. Origin Enterprises' agriculture business page lists Goulding Soil Nutrition production facilities in Askeaton, Cork, New Ross and Ardee. No coordinates are published in either source. OpenStreetMap Nominatim and Overpass resolve only Askeaton town and the Morgans South townland boundary (no facility point); planning, EPA and Ordnance Survey pages gave address only."
     },
     {
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "ipo-pipeline",
@@ -46791,9 +47134,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "freshness",
@@ -48650,48 +48993,6 @@
     {
       "view": "freshness",
       "file": "data/freshness.json",
-      "field": "rows[225].company",
-      "tokens": [],
-      "text": "Vicat"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[225].source_title",
-      "tokens": [],
-      "text": "Asset source"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[226].company",
-      "tokens": [],
-      "text": "Vicat"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[226].source_title",
-      "tokens": [],
-      "text": "Asset source"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[227].company",
-      "tokens": [],
-      "text": "Sligro Food Group N.V."
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[227].source_title",
-      "tokens": [],
-      "text": "Asset source"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
       "field": "rows[228].company",
       "tokens": [],
       "text": "Origin Enterprises plc"
@@ -49271,9 +49572,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -51598,9 +51899,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "ledger-filtered-country",
@@ -52206,9 +52507,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "ledger-filtered-text",
@@ -52505,9 +52806,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "ledger-filtered-decision-country",
@@ -52896,9 +53197,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "ledger-filtered-decision-text",
@@ -53338,9 +53639,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "ledger-filtered-country-text",
@@ -53627,9 +53928,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     },
     {
       "view": "ledger-filtered-combined",
@@ -53780,9 +54081,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-27T05:11:50Z"
+        "2026-12-27T18:32:39Z"
       ],
-      "text": "2026-12-27T05:11:50Z"
+      "text": "2026-12-27T18:32:39Z"
     }
   ],
   "filteredStates": [
@@ -53979,7 +54280,7 @@
       "name": "Toho Zinc Co., Ltd.",
       "marketCap": "Market cap: 10.66 JPY bn at 2026-12-24 (third-party quote page, common equity only; preferred and subordinated shares are additional claims)",
       "freeFloat": "Free float: not checked (not checked)",
-      "physicalAssets": "Physical assets: Onahama Refinery: free Sentinel-2 scenes available (44 in 90 days)",
+      "physicalAssets": "Physical assets: Onahama Refinery: free Sentinel-2 scenes available (45 in 90 days)",
       "derivedLabels": []
     },
     {
@@ -54002,7 +54303,7 @@
       "name": "Dongkuk Steel Mill Co., Ltd.",
       "marketCap": "Market cap: 465.82 KRW bn at 2026-12-21 (third-party quote page (S&P Global Market Intelligence data))",
       "freeFloat": "Free float: 57.46% (third-party quote page, not a filing)",
-      "physicalAssets": "Physical assets: Dangjin Steel Works: free Sentinel-2 scenes available (22 in 90 days)",
+      "physicalAssets": "Physical assets: Dangjin Steel Works: free Sentinel-2 scenes available (23 in 90 days)",
       "derivedLabels": []
     },
     {
@@ -54016,7 +54317,7 @@
       "name": "Bekaert",
       "marketCap": "Market cap: 1.9 EUR bn at 2025-12-31 (Annual Report 2025)",
       "freeFloat": "Free float: 58.7% (Annual Report 2025)",
-      "physicalAssets": "Physical assets: Bekaert Zwevegem site (registered office): free Sentinel-2 scenes available (52 in 90 days)",
+      "physicalAssets": "Physical assets: Bekaert Zwevegem site (registered office): free Sentinel-2 scenes available (53 in 90 days)",
       "derivedLabels": []
     },
     {
@@ -54190,7 +54491,7 @@
       "name": "Cognor Holding S.A.",
       "marketCap": "Market cap: 1,240.82 PLN m at 2026-12-23 (Warsaw Stock Exchange (GPW) official Archiwum notowań archived quote table for 23 December 2026, ISIN PLCNTSL00014, instrument COGNOR: opening 4.672 PLN, high 4.82 PLN, low 4.62 PLN, closing 4.786 PLN, change +2.92%, volume 1,290,448 shares, 2,185 transactions and turnover PLN 6,132.9 thousand. Official exchange archive, no third-party page. GPW was not open for trading on 24 December 2026, so 23 December 2026 is the last session and the price date is 3 days before 2026-12-26. Market cap uses 259,260,663 shares after the December 2026 series 16 issue x 4.7860 PLN = PLN 1,240.82m (1,240.8215m before rounding).)",
       "freeFloat": "Free float: 49.69% ((derived) Free float is derived, not published as a percentage: post-offering total 259,260,663 shares minus PS Holdco 130,435,462 shares = 128,825,201 shares = 49.69%; PS Holdco block 130,435,462 shares = 50.31%; 49.69% + 50.31% = 100.00%. PS Holdco sold 13,920,000 shares on 9 December 2026 (holding shown as 116,515,462 or 50.35% after the sale) and subscribed 13,920,000 new series 16 shares at PLN 4.00 on 10 December 2026, restoring its holding to 130,435,462 shares; 27,840,000 new series 16 shares were subscribed in total. PS Holdco held 129,463,583 shares (55.94%) at 31 December 2025; the 971,879-share increase to 130,435,462 before the December 2026 sale is not reconciled. Free float is calculated from filed holdings and the offering result; no independent free-float publication was found.)",
-      "physicalAssets": "Physical assets: Cognor HSJ Stalowa Wola steelworks and rolling mill (Huta Stalowa Wola): free Sentinel-2 scenes available (54 in 90 days); Cognor Ferrostal Gliwice steelworks (Ferrostal Łabędy): asset registered, no free image check yet; Cognor Ferrostal Kraków rebar rolling mill (PROFIL): free Sentinel-2 scenes available (52 in 90 days); Cognor Ferrostal Siemianowice Śląskie light-sections mill: free Sentinel-2 scenes available (50 in 90 days); Cognor OM Szopienice non-ferrous metals plant (Katowice): free Sentinel-2 scenes available (86 in 90 days); Cognor Złomrex Wrocław scrap processing and trading yard: free Sentinel-2 scenes available (52 in 90 days); JAP Industries Bystřice graphite products and refractories plant: free Sentinel-2 scenes available (75 in 90 days); JAP Industries Třinec-Konská graphite electrode plant: free Sentinel-2 scenes available (50 in 90 days)",
+      "physicalAssets": "Physical assets: Cognor HSJ Stalowa Wola steelworks and rolling mill (Huta Stalowa Wola): free Sentinel-2 scenes available (54 in 90 days); Cognor Ferrostal Gliwice steelworks (Ferrostal Łabędy): asset registered, no free image check yet; Cognor Ferrostal Kraków rebar rolling mill (PROFIL): free Sentinel-2 scenes available (53 in 90 days); Cognor Ferrostal Siemianowice Śląskie light-sections mill: free Sentinel-2 scenes available (52 in 90 days); Cognor OM Szopienice non-ferrous metals plant (Katowice): free Sentinel-2 scenes available (88 in 90 days); Cognor Złomrex Wrocław scrap processing and trading yard: free Sentinel-2 scenes available (53 in 90 days); JAP Industries Bystřice graphite products and refractories plant: free Sentinel-2 scenes available (78 in 90 days); JAP Industries Třinec-Konská graphite electrode plant: free Sentinel-2 scenes available (52 in 90 days)",
       "derivedLabels": []
     },
     {
@@ -54225,7 +54526,7 @@
       "name": "Vetropack Holding AG",
       "marketCap": "Market cap: 393.31 CHF m at 2026-12-23 (SIX Swiss Exchange official daily closing-price file for 23 December 2026 lists VETROPACK N registered share A (ISIN CH0530235594, Valor 53023559) with closing price CHF 19.84 per registered share A, trading base currency CHF and total volume 11,651 shares. SIX reference data lists 13,774,000 listed A shares. The SIX trading calendar has no trading session on 24 December 2026 or 25 December 2026, and 26 December 2026 is a Saturday, so 23 December 2026 is the last session before 26 December 2026. SIX publishes no market-capitalisation column in that file. Vetropack's own capital-structure page and Annual report 2025 note 12 (PDF p.156) use 19,824,000 nominal-equivalent units for total market capitalisation: 13,774,000 registered shares A at CHF 1.00 nominal plus 30,250,000 unlisted registered shares B at CHF 0.20 nominal = CHF 19.824 million nominal, equal to 19,824,000 CHF 1 units; at the closing price of CHF 22.00 on 31 December 2025 the company shows CHF 436.1 million (19,824,000 x CHF 22.00 = CHF 436.128 million). Using the SIX close of CHF 19.84 per A share, 19,824,000 nominal-equivalent units x CHF 19.84 = CHF 393,308,160 = CHF 393.31 million. This is a computed extension of the company's convention because SIX publishes no official market-capitalisation figure; it is not a SIX-published value. The 30,250,000 B shares are not listed and have one-fifth nominal and economic entitlement of A; both share classes are recorded in share_count.)",
       "freeFloat": "Free float: 28.39% derived (Derived from Vetropack Annual report 2025 note 12 (PDF p.156): total 44,024,000 shares minus Cornaz shareholder group 31,526,110 shares = 12,497,890 listed A shares = 28.39% of total shares and voting rights. Non-public block = 31,526,110 / 44,024,000 = 71.61%. Check: 12,497,890 + 31,526,110 = 44,024,000; 28.39% + 71.61% = 100.00%. On the company's 19,824,000 nominal-equivalent units the free float is 63.04% of capital, consistent with the 7 September 2021 ad hoc statement that free float would be about 63.1% of capital after the placement (36.9% Cornaz capital, 71.6% votes). The 2025 report does not restate a free-float percentage; the share count residual is used.)",
-      "physicalAssets": "Physical assets: Boffalora sopra Ticino glassworks: free Sentinel-2 scenes available (26 in 90 days); Hum na Sutli glassworks: free Sentinel-2 scenes available (53 in 90 days); Kremsmünster glassworks: free Sentinel-2 scenes available (54 in 90 days)",
+      "physicalAssets": "Physical assets: Boffalora sopra Ticino glassworks: free Sentinel-2 scenes available (26 in 90 days); Hum na Sutli glassworks: free Sentinel-2 scenes available (54 in 90 days); Kremsmünster glassworks: free Sentinel-2 scenes available (54 in 90 days)",
       "derivedLabels": [
         "derived"
       ]
@@ -54275,7 +54576,7 @@
       "name": "Vicat",
       "marketCap": "Market cap: 2,956.57 EUR m at 2026-12-24 derived (Derived from the Vicat Half Year Financial Report 2026 share capital note and a 24 December 2026 quote: 44,900,000 issued shares less 373,353 treasury shares at 30 June 2026 = 44,526,647 shares; 44,526,647 x EUR 66.40 = EUR 2,956,569,360.80 = EUR 2,956.57 million (rounded). Quote from stockanalysis.com/quote/epa/VCT/ read on 27 December 2026: third-party delayed quote page showing 66.40 EUR at Dec 24, 2026, 2:00 PM CET and previous close 66.20. No official Euronext market-capitalisation figure was used.)",
       "freeFloat": "Free float: not checked (not found in free filing: the Universal Registration Document 2025 and Half Year Financial Report 2026 do not state a free-float percentage; the URD shareholding table reports the family-controlled block and public shareholders separately but no free-float figure is published.)",
-      "physicalAssets": "Physical assets: Montalieu cement plant: asset registered, no free image check yet; Enieu quarry: asset registered, no free image check yet",
+      "physicalAssets": "Physical assets: Montalieu cement plant: free Sentinel-2 scenes available (52 in 90 days); Enieu quarry: free Sentinel-2 scenes available (52 in 90 days)",
       "derivedLabels": [
         "derived"
       ]
@@ -54284,7 +54585,7 @@
       "name": "Sligro Food Group N.V.",
       "marketCap": "Market cap: 418.16 EUR m at 2026-12-24 derived (Derived from Sligro Food Group Annual Report 2025 share capital data and a 24 December 2026 quote: 44,255,015 issued and paid-up shares less 238,200 own shares at 31 December 2025 = 44,016,815 shares in issue; 44,016,815 x EUR 9.50 = EUR 418,159,742.50 = EUR 418.16 million (rounded). Quote from stockanalysis.com/quote/ams/SLIGR/ read on 27 December 2026: third-party delayed quote page showing 9.50 EUR at Dec 24, 2026, 2:00 PM CET and previous close 9.37. No official Euronext market-capitalisation figure was used.)",
       "freeFloat": "Free float: not checked (not found in free filing: Sligro Food Group Annual Report 2025 discloses Stichting Administratiekantoor Slippens at 34.00% but does not state a free-float percentage.)",
-      "physicalAssets": "Physical assets: Veghel central distribution centre: asset registered, no free image check yet",
+      "physicalAssets": "Physical assets: Veghel central distribution centre: free Sentinel-2 scenes available (55 in 90 days)",
       "derivedLabels": [
         "derived"
       ]

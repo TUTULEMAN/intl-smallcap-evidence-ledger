@@ -106,17 +106,18 @@
         "id": "origin-port-of-tyne-blending-plant",
         "company_id": "origin-enterprises",
         "name": "Port of Tyne blending plant and warehouse",
-        "location": "Port of Tyne, North East England, United Kingdom",
+        "location": "Site 28a, Enterprise Way, Tyne Dock, South Shields, NE33 5SW, United Kingdom",
         "asset_type": "Fertiliser blending plant and warehouse",
-        "source": "https://originenterprises.com/wp-content/uploads/2025/10/Origin-Enterprises-Annual-Report-FY25.pdf",
-        "source_note": "Origin Enterprises Annual Report 2025 states that Origin Soil Nutrition UK opened a new blending plant and warehouse at the Port of Tyne, and that the Soil Nutrition business completed the opening of the new facility. No coordinates are published in the report; the site is recorded without coordinates and not geocoded.",
+        "source": "https://www.originsoilnutrition.co.uk/contact",
+        "source_note": "Origin Soil Nutrition contact page (read 2026-12-27; page metadata modified 26 February 2026) prints 'Origin Soil Nutrition, Site 28a, Enterprise Way, East Side, Tyne Dock, South Shields, Tyne & Wear, NE33 5SW'. Origin Enterprises Annual Report 2025 states that Origin Soil Nutrition UK has a blending plant and warehouse at the Port of Tyne. No coordinates are published in either source. OpenStreetMap Nominatim and Overpass returned no Enterprise Way or site point (only the NE33 5SW postcode centroid); the Port of Tyne premises plan and Tyne Dock Enterprise Park brochure gave no plot coordinates.",
         "geocode_query": null,
-        "unchecked_reason": "locality_only"
+        "unchecked_reason": "published_address_not_resolved",
+        "unchecked_note": "Official contact address read 2026-12-27 (Site 28a, Enterprise Way, Tyne Dock, South Shields, NE33 5SW); OpenStreetMap Nominatim and Overpass returned no Enterprise Way or site point (only the NE33 5SW postcode centroid), and the Port of Tyne premises plan and Tyne Dock Enterprise Park brochure gave no plot coordinates."
       },
       "check": {
         "status": "not_geocoded",
-        "reason_code": "locality_only",
-        "note": "Asset registered, no free image check yet: no verified address or coordinates."
+        "reason_code": "published_address_not_resolved",
+        "note": "Official contact address read 2026-12-27 (Site 28a, Enterprise Way, Tyne Dock, South Shields, NE33 5SW); OpenStreetMap Nominatim and Overpass returned no Enterprise Way or site point (only the NE33 5SW postcode centroid), and the Port of Tyne premises plan and Tyne Dock Enterprise Park brochure gave no plot coordinates."
       }
     },
     {
@@ -124,17 +125,18 @@
         "id": "origin-goulding-askeaton-facility",
         "company_id": "origin-enterprises",
         "name": "Goulding Soil Nutrition Askeaton production facility",
-        "location": "Askeaton, Ireland",
+        "location": "Morgans South, Askeaton, County Limerick, V94 EY10, Ireland",
         "asset_type": "Fertiliser blending production facility",
-        "source": "https://originenterprises.com/our-businesses/agriculture",
-        "source_note": "Origin Enterprises' agriculture business page states that Goulding Soil Nutrition supplies mainline and customised blended products from four production facilities in Askeaton, Cork, New Ross and Ardee. No coordinates are published on the page; the Askeaton facility is recorded without coordinates and not geocoded.",
+        "source": "https://www.gouldings.ie/contact",
+        "source_note": "Goulding contact page (read 2026-12-27; page metadata modified 17 October 2025) prints 'Goulding Soil Nutrition, Morgans South, Askeaton, County Limerick, Ireland, V94 EY10'. Origin Enterprises' agriculture business page lists Goulding Soil Nutrition production facilities in Askeaton, Cork, New Ross and Ardee. No coordinates are published in either source. OpenStreetMap Nominatim and Overpass resolve only Askeaton town and the Morgans South townland boundary (no facility point); planning, EPA and Ordnance Survey pages gave address only.",
         "geocode_query": null,
-        "unchecked_reason": "locality_only"
+        "unchecked_reason": "published_address_not_resolved",
+        "unchecked_note": "Official contact address read 2026-12-27 (Morgans South, Askeaton, County Limerick, V94 EY10); OpenStreetMap Nominatim and Overpass resolve only Askeaton town and the Morgans South townland boundary (no facility point), and planning, EPA and Ordnance Survey pages gave address only."
       },
       "check": {
         "status": "not_geocoded",
-        "reason_code": "locality_only",
-        "note": "Asset registered, no free image check yet: no verified address or coordinates."
+        "reason_code": "published_address_not_resolved",
+        "note": "Official contact address read 2026-12-27 (Morgans South, Askeaton, County Limerick, V94 EY10); OpenStreetMap Nominatim and Overpass resolve only Askeaton town and the Morgans South townland boundary (no facility point), and planning, EPA and Ordnance Survey pages gave address only."
       }
     }
   ],

@@ -105,17 +105,139 @@
         "id": "sligro-veghel-distribution-centre",
         "company_id": "sligro-food-group",
         "name": "Veghel central distribution centre",
-        "location": "Veghel, North Brabant, Netherlands",
+        "location": "Corridor 3, 5466 RB Veghel, Netherlands",
         "asset_type": "Distribution centre",
-        "source": "https://www.sligrofoodgroup.nl/sites/default/files/pdf-jaarverslagen/2025/Annual%20Report%202025%20Sligro%20Food%20Group.pdf",
-        "source_note": "Sligro Food Group Annual Report 2025 identifies the central distribution centre in Veghel as important to the Group's logistics and describes a new slow-mover distribution centre at the central complex in Veghel. No coordinates are published in the report; the site is recorded without coordinates and not geocoded.",
-        "geocode_query": null,
-        "unchecked_reason": "locality_only"
+        "source": "https://www.sligrofoodgroup.nl/sites/default/files/pdf/Leveranciers/Leveranciershandboek%2C%20uitgave%20januari%202026.pdf",
+        "source_note": "Sligro Food Group Leveranciershandboek (January 2026 edition; read 2026-12-27), Appendix 2 Adressenlijst DC, lists CDC Totaal Corridor 3 5466 RB Veghel; the FSSC 22000 certificate (valid to 4 December 2027; https://www.sligrofoodgroup.nl/sites/default/files/pdf/Certificaten/FSSC_22000_2025%20HK-BS-NL.pdf) lists Sligro Centraal Distributiecentrum Corridor 3, 5466 RB Veghel, Netherlands. OpenStreetMap Nominatim (ODbL) query 'Corridor 3, Veghel, Netherlands' returned 51.6083395, 5.5285118, matched '3, Corridor, Eikelkamp, Doornhoek, Zijtaart, Veghel, Meierijstad, Noord-Brabant, Nederland, 5466 RB, Nederland' (address point, not the full distribution-centre boundary). Sligro Food Group Annual Report 2025 identifies the central distribution centre in Veghel as important to the Group's logistics and describes a new slow-mover distribution centre at the central complex in Veghel.",
+        "geocode_query": "Corridor 3, Veghel, Netherlands",
+        "coord_source_url": "https://www.sligrofoodgroup.nl/sites/default/files/pdf/Leveranciers/Leveranciershandboek%2C%20uitgave%20januari%202026.pdf",
+        "coord_read_date": "2026-12-27"
       },
       "check": {
-        "status": "not_geocoded",
-        "reason_code": "locality_only",
-        "note": "Asset registered, no free image check yet: no verified address or coordinates."
+        "status": "checked",
+        "geocoded": {
+          "lat": 51.6083395,
+          "lon": 5.5285118,
+          "matched": "3, Corridor, Eikelkamp, Doornhoek, Zijtaart, Veghel, Meierijstad, Noord-Brabant, Nederland, 5466 RB, Nederland",
+          "source": "OpenStreetMap Nominatim (ODbL)",
+          "query": "Corridor 3, Veghel, Netherlands"
+        },
+        "lat": 51.6083395,
+        "lon": 5.5285118,
+        "point_source": "OpenStreetMap Nominatim (ODbL)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 55,
+          "scenes_under_30pct_cloud": 10,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2A_31UFT_20261227_1_L2A",
+            "datetime": "2026-12-27T10:56:35.457000Z",
+            "cloud_cover": 5.814051,
+            "platform": "sentinel-2a"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2C_31UFT_20261105_0_L2A",
+            "datetime": "2026-11-05T10:56:32.417000Z",
+            "cloud_cover": 0.005282,
+            "platform": "sentinel-2c"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 212,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 3,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 15,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-01-14"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 16,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-02-25"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 17,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-03-22"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 19,
+              "clear_scenes": 9,
+              "latest_clear_date": "2026-04-29"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 20,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-05-28"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 18,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-06-25"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 18,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-07-28"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 18,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-08-26"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 18,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-09-25"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 17,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-10-28"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 19,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-11-27"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 17,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-12-27"
+            }
+          ],
+          "latest_clear_date": "2026-12-27",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 20,
+            "our_scenes_in_window": 20,
+            "our_clear_scenes": 4,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
       }
     }
   ],

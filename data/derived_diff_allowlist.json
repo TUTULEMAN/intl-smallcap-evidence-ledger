@@ -1303953,6 +1303953,13 @@
       "to": "0.40",
       "commit": "91ccd04",
       "reason": "91ccd04 data: add Vicat, Sligro Food Group and Origin Enterprises; derived counts, rank scores and closed filter-state counts changed; no existing evidence row value changed"
+    },
+    {
+      "field": "assets.checked_count",
+      "from": "32",
+      "to": "35",
+      "commit": "5a2a050",
+      "reason": "5a2a050 data: geocode Montalieu, Enieu and Sligro; checked assets rise from 32 to 35 with two Nominatim points and one Géorisques regulator point; derived checked count only; no existing check value changed."
     }
   ]
 }

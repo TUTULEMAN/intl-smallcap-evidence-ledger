@@ -7,8 +7,8 @@
   "files": [
     {
       "path": "data/assets.geo.json",
-      "sha256": "5409fbcd5966c2605eae8b7b1fb1139d7e49f692ab7ff46b1e32022a5e1dbb3f",
-      "bytes": 139131,
+      "sha256": "05d8139e2bef4dbe551c6c132c0625fd76edc5d836b0336f5c5269119014da93",
+      "bytes": 142364,
       "as_of": "2026-12-27"
     },
     {
@@ -31,8 +31,8 @@
     },
     {
       "path": "data/companies/bekaert.json",
-      "sha256": "6f573515810a28c174c3d306ee50019e8de305621044b0f6debe2004f5345189",
-      "bytes": 8356,
+      "sha256": "05a8a365ab23cd79d527fe1b31a4914577550a2fde28e89158188d4b49044382",
+      "bytes": 8365,
       "as_of": "2026-12-27"
     },
     {
@@ -67,8 +67,8 @@
     },
     {
       "path": "data/companies/cognor.json",
-      "sha256": "f5ae8a82d4fa09aa7aafc3528ec764ec5c88634ea94483aee75c9eb8555b53aa",
-      "bytes": 65904,
+      "sha256": "b086cdd1adf3410eb6e1197018a7fc322fc8a02ad4192b1a85072a2f41a6f238",
+      "bytes": 65905,
       "as_of": "2026-12-27"
     },
     {
@@ -85,8 +85,8 @@
     },
     {
       "path": "data/companies/dongkuk-steel.json",
-      "sha256": "e6329fd041299b41d4a43b2a34e651e851c00d82c9828c69f4c35fc3bd9c574c",
-      "bytes": 8310,
+      "sha256": "debd024f721c8d7029d801471f6524efaa14e8d83b05e9bd5da956c15e49fb89",
+      "bytes": 8309,
       "as_of": "2026-12-27"
     },
     {
@@ -181,8 +181,8 @@
     },
     {
       "path": "data/companies/origin-enterprises.json",
-      "sha256": "537050e621bedaea2b93c68dcd811d73cab217228b37c1bd5b82683b096579a3",
-      "bytes": 9068,
+      "sha256": "0142f10604752b657152355dd9e9d237cbc701dbadc7bf000e288d2773fb9600",
+      "bytes": 10747,
       "as_of": "2026-12-27"
     },
     {
@@ -229,8 +229,8 @@
     },
     {
       "path": "data/companies/sligro-food-group.json",
-      "sha256": "20c73100303e46862d78a78d10294e719ff746a8e11db5600f6dcf6499b5b838",
-      "bytes": 7862,
+      "sha256": "3674c9a4a07d8f4387825f011ec64f2d10bc8cc36498832803c812fd2cb22831",
+      "bytes": 12454,
       "as_of": "2026-12-27"
     },
     {
@@ -247,8 +247,8 @@
     },
     {
       "path": "data/companies/toho-zinc.json",
-      "sha256": "421b23b7776cf79cc0299f2d3303afe94189d1c34d604435d2c5e8b79fe9e16e",
-      "bytes": 10154,
+      "sha256": "7d20ca2a602ee22e08d4ce043a563a9fa2005dc05fcc6d86b8d8b39567de7b50",
+      "bytes": 10155,
       "as_of": "2026-12-27"
     },
     {
@@ -271,14 +271,14 @@
     },
     {
       "path": "data/companies/vetropack.json",
-      "sha256": "d2e10df8b8a65350b57db8347362e07c8a223ec3646f8f62fe3b60e12fffb18e",
+      "sha256": "be35f1fdf70c182f903c39d598b140079b348a4ee87827f8709a66990e10876a",
       "bytes": 39256,
       "as_of": "2026-12-27"
     },
     {
       "path": "data/companies/vicat.json",
-      "sha256": "029669241c4d7b2c4ecab7765982195bd56a83bdda96f743457e1c83d4aac19f",
-      "bytes": 9094,
+      "sha256": "2b3aa2fc95e2edb3ae10c10561bb2a8eab156e80bca7cb4a1d72a57528bd7423",
+      "bytes": 17750,
       "as_of": "2026-12-27"
     },
     {
@@ -295,8 +295,8 @@
     },
     {
       "path": "data/derived_diff_allowlist.json",
-      "sha256": "e5ce0e80934b56573231151ba5db21deed0465206780a37b91d5d363aa2d26b7",
-      "bytes": 66954516,
+      "sha256": "0bc462a4e19cc900dcb6273976936b5de8c9f555be006e48cd3b976f071fa8ba",
+      "bytes": 66954860,
       "as_of": "2026-12-27"
     },
     {
@@ -307,8 +307,8 @@
     },
     {
       "path": "data/freshness.json",
-      "sha256": "177572013a17c558c3ee8d0e09682d6a36d465319417ed120b32d66366fb0512",
-      "bytes": 416404,
+      "sha256": "412a8d61ae8796076470ac0570fd6e0dd1110f3f0649a1e5038b39fb01172d8d",
+      "bytes": 416342,
       "as_of": "2026-12-27"
     },
     {
@@ -325,19 +325,19 @@
     },
     {
       "path": "data/physical_checks.json",
-      "sha256": "78f731c37413d1224c782b8842c178a11306047a14585c2cd33bd7c49e816dd2",
-      "bytes": 164443,
+      "sha256": "d01e4f292a030b226d3de6b5951e2738de6ac0b20896795bf5687c11400fcf07",
+      "bytes": 175577,
       "as_of": "2026-12-27"
     },
     {
       "path": "data/provenance.json",
-      "sha256": "3818ec5df3602beee114a700a27fab750002d285f0564b7bec0a9b6a3e423358",
-      "bytes": 23045389,
+      "sha256": "1d97f5b36eb852f15da577996a92f15b4de93e3439d3e3188bdf34ac57299e4c",
+      "bytes": 23083746,
       "as_of": "2026-12-27"
     },
     {
       "path": "data/provenance_build.json",
-      "sha256": "713e91d5a9c9b358daac99186223737e1e02aa77dbb89753566dd2aed6b38f11",
+      "sha256": "31300ab5cca20269d5b047b10ef79c9a313a20911b0d072cdd0b87f7ae9a0ef3",
       "bytes": 64,
       "as_of": "2026-12-27"
     },
