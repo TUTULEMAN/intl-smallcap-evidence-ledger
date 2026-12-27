@@ -12,13 +12,14 @@ For each registered asset in data/assets.geo.json:
 
 Output: data/physical_checks.json (as-of timestamp written into the file).
 """
+import calendar
 import json
 import os
 import sys
 import time
 import urllib.parse
 import urllib.request
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -28,6 +29,7 @@ STAC = "https://earth-search.aws.element84.com/v1/search"
 NOMINATIM = "https://nominatim.openstreetmap.org/search"
 UA = "smallcap-codex/1.0 (open-source international small-cap research tool)"
 WINDOW_DAYS = 90
+SERIES_MONTHS = 12
 CLOUD_COVER_THRESHOLD_PCT = 30
 NOMINAL_REVISIT_DAYS = 5
 STAC_PAGE_LIMIT = 100
@@ -131,11 +133,111 @@ def stac_check(lat, lon, start, end):
     }
 
 
+def month_windows(now):
+    """Return the last SERIES_MONTHS calendar months, oldest first, ending today."""
+    out = []
+    for i in range(SERIES_MONTHS - 1, -1, -1):
+        mm = now.month - i
+        yy = now.year
+        while mm <= 0:
+            mm += 12
+            yy -= 1
+        first = date(yy, mm, 1)
+        if yy == now.year and mm == now.month:
+            last = now.date()
+        else:
+            last = date(yy, mm, calendar.monthrange(yy, mm)[1])
+        out.append({"month": f"{yy:04d}-{mm:02d}", "start": first.isoformat(), "end": last.isoformat()})
+    return out
+
+
+def stac_series(lat, lon, start, end, months):
+    """Query the same ~650 m search across the last 12 calendar months and bucket by month."""
+    d = 0.006  # ~650 m half-box around the registered point
+    limit = STAC_PAGE_LIMIT
+    body = {
+        "collections": ["sentinel-2-l2a"],
+        "bbox": [lon - d, lat - d, lon + d, lat + d],
+        "datetime": f"{start}T00:00:00Z/{end}T23:59:59Z",
+        "limit": limit,
+        "sortby": [{"field": "properties.datetime", "direction": "desc"}],
+    }
+    scenes = []
+    seen = set()
+    pages = 0
+    capped = False
+    matched = None
+    while True:
+        res = http_json(STAC, body)
+        pages += 1
+        feats = res.get("features", [])
+        for f in feats:
+            fid = f.get("id")
+            if fid in seen:
+                continue
+            seen.add(fid)
+            p = f.get("properties", {})
+            scenes.append({
+                "id": fid,
+                "datetime": p.get("datetime"),
+                "cloud_cover": p.get("eo:cloud_cover"),
+            })
+        if res.get("numberMatched") is not None:
+            matched = int(res["numberMatched"])
+        elif isinstance(res.get("context"), dict) and res["context"].get("matched") is not None:
+            matched = int(res["context"]["matched"])
+        nxt = next((l.get("body") for l in res.get("links", []) if l.get("rel") == "next"), None)
+        more_expected = matched is not None and len(scenes) < matched
+        if len(feats) == limit and not nxt and not more_expected:
+            raise AmbiguousPageError(
+                f"STAC 12-month query returned exactly the page limit ({limit} features) with no next link and no cap flag; "
+                f"expected next link or count_capped=true, actual next_link=None count_capped=false (pages_fetched={pages})"
+            )
+        if matched is not None and len(scenes) >= matched:
+            break
+        if not feats:
+            break
+        if not nxt:
+            break
+        if pages >= 100:
+            capped = True
+            break
+        body = nxt
+    if matched is not None and len(scenes) < matched:
+        capped = True
+    monthly = []
+    latest_clear = None
+    for w in months:
+        in_month = [s for s in scenes if str(s.get("datetime") or "")[:7] == w["month"]]
+        clear = [s for s in in_month if s["cloud_cover"] is not None and s["cloud_cover"] < CLOUD_COVER_THRESHOLD_PCT]
+        dates = [str(s["datetime"])[:10] for s in clear if s.get("datetime")]
+        latest_date = max(dates) if dates else None
+        if latest_date is not None and (latest_clear is None or latest_date > latest_clear):
+            latest_clear = latest_date
+        monthly.append({
+            "month": w["month"],
+            "scenes": len(in_month),
+            "clear_scenes": len(clear),
+            "latest_clear_date": latest_date,
+        })
+    return {
+        "monthly_window_start": months[0]["month"],
+        "monthly_window_end": months[-1]["month"],
+        "monthly_scenes_in_window": len(scenes),
+        "monthly_count_capped": capped,
+        "monthly_pages_fetched": pages,
+        "monthly": monthly,
+        "latest_clear_date": latest_clear,
+    }
+
+
 def main():
     assets = json.loads(GEO_IN.read_text(encoding="utf-8"))
     now = datetime.now(timezone.utc)
     end = now.strftime("%Y-%m-%d")
     start = (now - timedelta(days=WINDOW_DAYS)).strftime("%Y-%m-%d")
+    months = month_windows(now)
+    series_start = months[0]["start"]
     existing = None
     if OUT.is_file():
         try:
@@ -154,8 +256,10 @@ def main():
             "data, Global Energy Monitor wiki or GLEIF, named per asset); otherwise geocode the "
             "published address once with OpenStreetMap Nominatim (ODbL). Then query Earth Search "
             "STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last %d days; "
-            "follow STAC next links so counts are complete. Records availability only. No change "
-            "detection was run and no physical change is claimed." % WINDOW_DAYS
+            "follow STAC next links so counts are complete. Query the same search for each calendar "
+            "month of the last %d months to record monthly scene counts, clear-scene counts and the "
+            "latest clear scene date. Records availability only. No change detection was run and no "
+            "physical change is claimed." % (WINDOW_DAYS, SERIES_MONTHS)
         ),
         "assets": {},
     }
@@ -228,6 +332,7 @@ def main():
         rec["point_source"] = point_source or "Recorded coordinates from the asset source"
         try:
             rec["stac"] = stac_check(lat, lon, start, end)
+            rec["stac"].update(stac_series(lat, lon, series_start, end, months))
             rec["status"] = "checked" if rec["stac"]["scenes_in_window"] else "no_scenes"
         except AmbiguousPageError as e:
             rec["status"] = "check_failed"
@@ -238,7 +343,7 @@ def main():
             rec["error"] = str(e)
         out["assets"][aid] = rec
         s = rec.get("stac") or {}
-        print(f"{aid}: {rec['status']} scenes={s.get('scenes_in_window')} clear={s.get('scenes_under_30pct_cloud')} capped={s.get('count_capped')} pages={s.get('pages_fetched')} latest={(s.get('latest_scene') or {}).get('datetime')}")
+        print(f"{aid}: {rec['status']} scenes={s.get('scenes_in_window')} clear={s.get('scenes_under_30pct_cloud')} monthly={s.get('monthly_scenes_in_window')} latest_clear={s.get('latest_clear_date')} capped={s.get('count_capped')} pages={s.get('pages_fetched')}")
         time.sleep(0.3)
     if fatal_ambiguous:
         for msg in fatal_ambiguous:

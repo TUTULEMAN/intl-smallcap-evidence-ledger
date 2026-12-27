@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-27T05:03:06Z",
+  "as_of": "2026-12-27T05:07:23Z",
   "physical_changes_claimed": 0,
   "constants": {
     "cloud_cover_threshold_pct": 30,
     "nominal_revisit_days": 5
   },
-  "method": "Use recorded coordinates where present (from an official site map, public map place data, Global Energy Monitor wiki or GLEIF, named per asset); otherwise geocode the published address once with OpenStreetMap Nominatim (ODbL). Then query Earth Search STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last 90 days; follow STAC next links so counts are complete. Records availability only. No change detection was run and no physical change is claimed.",
+  "method": "Use recorded coordinates where present (from an official site map, public map place data, Global Energy Monitor wiki or GLEIF, named per asset); otherwise geocode the published address once with OpenStreetMap Nominatim (ODbL). Then query Earth Search STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last 90 days; follow STAC next links so counts are complete. Query the same search for each calendar month of the last 12 months to record monthly scene counts, clear-scene counts and the latest clear scene date. Records availability only. No change detection was run and no physical change is claimed.",
   "assets": {
     "nittetsu-torigatayama": {
       "status": "not_geocoded",
@@ -42,7 +42,87 @@
           "datetime": "2026-10-11T01:47:13.987000Z",
           "cloud_cover": 0.404481,
           "platform": "sentinel-2c"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 87,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 1,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 5,
+            "clear_scenes": 0,
+            "latest_clear_date": null
+          },
+          {
+            "month": "2026-02",
+            "scenes": 6,
+            "clear_scenes": 0,
+            "latest_clear_date": null
+          },
+          {
+            "month": "2026-03",
+            "scenes": 8,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-03-30"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 8,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-04-26"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 7,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-05-16"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 8,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-06-13"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 7,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-07-23"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 8,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-08-24"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 7,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-09-01"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 9,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-10-31"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 7,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-11-30"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 7,
+            "clear_scenes": 0,
+            "latest_clear_date": null
+          }
+        ],
+        "latest_clear_date": "2026-11-30"
       }
     },
     "yamamura-harima": {
@@ -77,7 +157,87 @@
           "datetime": "2026-10-09T01:57:43.878000Z",
           "cloud_cover": 0.537029,
           "platform": "sentinel-2b"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 90,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 1,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 7,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-01-17"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 8,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-02-21"
+          },
+          {
+            "month": "2026-03",
+            "scenes": 8,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-03-28"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 8,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-04-12"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 7,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-05-19"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 8,
+            "clear_scenes": 0,
+            "latest_clear_date": null
+          },
+          {
+            "month": "2026-07",
+            "scenes": 8,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-07-26"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 7,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-08-25"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 8,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-09-19"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 7,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-10-09"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 8,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-11-23"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 6,
+            "clear_scenes": 0,
+            "latest_clear_date": null
+          }
+        ],
+        "latest_clear_date": "2026-11-23"
       }
     },
     "toho-onahama": {
@@ -105,7 +265,87 @@
           "datetime": "2026-11-27T01:37:03.388000Z",
           "cloud_cover": 0.001772,
           "platform": "sentinel-2c"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 172,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 2,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 14,
+            "clear_scenes": 11,
+            "latest_clear_date": "2026-01-31"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 12,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-02-22"
+          },
+          {
+            "month": "2026-03",
+            "scenes": 13,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-03-29"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 15,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-04-11"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 16,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-05-20"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 14,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-06-17"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 15,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-07-25"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 16,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-08-04"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 15,
+            "clear_scenes": 0,
+            "latest_clear_date": null
+          },
+          {
+            "month": "2026-10",
+            "scenes": 15,
+            "clear_scenes": 8,
+            "latest_clear_date": "2026-10-28"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 15,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-11-27"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 12,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-12-24"
+          }
+        ],
+        "latest_clear_date": "2026-12-24"
       }
     },
     "youngpoong-seokpo": {
@@ -133,7 +373,87 @@
           "datetime": "2026-10-10T02:17:13.938000Z",
           "cloud_cover": 0.006054,
           "platform": "sentinel-2c"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 352,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 4,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 28,
+            "clear_scenes": 17,
+            "latest_clear_date": "2026-01-28"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 20,
+            "clear_scenes": 10,
+            "latest_clear_date": "2026-02-22"
+          },
+          {
+            "month": "2026-03",
+            "scenes": 32,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-03-19"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 32,
+            "clear_scenes": 15,
+            "latest_clear_date": "2026-04-25"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 28,
+            "clear_scenes": 14,
+            "latest_clear_date": "2026-05-18"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 32,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-06-17"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 32,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-07-27"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 36,
+            "clear_scenes": 10,
+            "latest_clear_date": "2026-08-23"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 28,
+            "clear_scenes": 11,
+            "latest_clear_date": "2026-09-30"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 32,
+            "clear_scenes": 21,
+            "latest_clear_date": "2026-10-30"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 24,
+            "clear_scenes": 11,
+            "latest_clear_date": "2026-11-29"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 28,
+            "clear_scenes": 14,
+            "latest_clear_date": "2026-12-21"
+          }
+        ],
+        "latest_clear_date": "2026-12-21"
       }
     },
     "taekwang-ulsan": {
@@ -168,7 +488,87 @@
           "datetime": "2026-10-15T02:17:36.561000Z",
           "cloud_cover": 0.017077,
           "platform": "sentinel-2b"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 88,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 1,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 7,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-01-28"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 5,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-02-22"
+          },
+          {
+            "month": "2026-03",
+            "scenes": 8,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-03-19"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 8,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-04-25"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 7,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-05-18"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 8,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-06-12"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 8,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-07-22"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 9,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-08-26"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 7,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-09-30"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 8,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-10-30"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 6,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-11-29"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 7,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-12-21"
+          }
+        ],
+        "latest_clear_date": "2026-12-21"
       }
     },
     "dongkuk-dangjin": {
@@ -203,7 +603,87 @@
           "datetime": "2026-10-08T02:27:30.179000Z",
           "cloud_cover": 0.047405,
           "platform": "sentinel-2b"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 88,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 1,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 8,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-01-31"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 5,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-02-25"
+          },
+          {
+            "month": "2026-03",
+            "scenes": 8,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-03-27"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 8,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-04-26"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 8,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-05-31"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 8,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-06-15"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 7,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-07-30"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 7,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-08-24"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 8,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-09-23"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 6,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-10-28"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 9,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-11-27"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 6,
+            "clear_scenes": 0,
+            "latest_clear_date": null
+          }
+        ],
+        "latest_clear_date": "2026-11-27"
       }
     },
     "salzgitter-flachstahl": {
@@ -231,7 +711,87 @@
           "datetime": "2026-10-07T10:26:34.088000Z",
           "cloud_cover": 1.233072,
           "platform": "sentinel-2c"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 203,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 3,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 13,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-01-20"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 13,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-02-27"
+          },
+          {
+            "month": "2026-03",
+            "scenes": 16,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-03-19"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 18,
+            "clear_scenes": 10,
+            "latest_clear_date": "2026-04-30"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 18,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-05-28"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 18,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-06-27"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 19,
+            "clear_scenes": 8,
+            "latest_clear_date": "2026-07-31"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 19,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-08-16"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 18,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-09-27"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 18,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-10-30"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 17,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-11-24"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 16,
+            "clear_scenes": 0,
+            "latest_clear_date": null
+          }
+        ],
+        "latest_clear_date": "2026-11-24"
       }
     },
     "bekaert-zwevegem": {
@@ -266,7 +826,87 @@
           "datetime": "2026-10-04T11:06:51.611000Z",
           "cloud_cover": 0.009075,
           "platform": "sentinel-2b"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 207,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 3,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 14,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-01-04"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 17,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-02-26"
+          },
+          {
+            "month": "2026-03",
+            "scenes": 15,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-03-28"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 19,
+            "clear_scenes": 9,
+            "latest_clear_date": "2026-04-29"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 19,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-05-27"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 18,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-06-20"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 18,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-07-28"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 18,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-08-12"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 19,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-09-29"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 20,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-10-31"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 16,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-11-27"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 14,
+            "clear_scenes": 0,
+            "latest_clear_date": null
+          }
+        ],
+        "latest_clear_date": "2026-11-27"
       }
     },
     "heidelberg-wiesloch": {
@@ -301,7 +941,87 @@
           "datetime": "2026-11-14T10:37:17.766000Z",
           "cloud_cover": 0.019708,
           "platform": "sentinel-2b"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 198,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 2,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 13,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-01-23"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 12,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-02-27"
+          },
+          {
+            "month": "2026-03",
+            "scenes": 16,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-03-19"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 19,
+            "clear_scenes": 10,
+            "latest_clear_date": "2026-04-30"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 17,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-05-28"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 18,
+            "clear_scenes": 8,
+            "latest_clear_date": "2026-06-27"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 18,
+            "clear_scenes": 9,
+            "latest_clear_date": "2026-07-31"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 19,
+            "clear_scenes": 9,
+            "latest_clear_date": "2026-08-26"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 18,
+            "clear_scenes": 8,
+            "latest_clear_date": "2026-09-30"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 18,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-10-30"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 15,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-11-24"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 15,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-12-11"
+          }
+        ],
+        "latest_clear_date": "2026-12-11"
       }
     },
     "wackerneuson-reichertshofen": {
@@ -336,7 +1056,87 @@
           "datetime": "2026-09-29T10:17:14.817000Z",
           "cloud_cover": 0.003393,
           "platform": "sentinel-2b"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 406,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 5,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 26,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-01-27"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 22,
+            "clear_scenes": 0,
+            "latest_clear_date": null
+          },
+          {
+            "month": "2026-03",
+            "scenes": 34,
+            "clear_scenes": 11,
+            "latest_clear_date": "2026-03-20"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 38,
+            "clear_scenes": 18,
+            "latest_clear_date": "2026-04-30"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 36,
+            "clear_scenes": 17,
+            "latest_clear_date": "2026-05-30"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 36,
+            "clear_scenes": 10,
+            "latest_clear_date": "2026-06-28"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 39,
+            "clear_scenes": 20,
+            "latest_clear_date": "2026-07-31"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 36,
+            "clear_scenes": 19,
+            "latest_clear_date": "2026-08-30"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 36,
+            "clear_scenes": 16,
+            "latest_clear_date": "2026-09-29"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 36,
+            "clear_scenes": 19,
+            "latest_clear_date": "2026-10-29"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 35,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-11-05"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 32,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-12-16"
+          }
+        ],
+        "latest_clear_date": "2026-12-16"
       }
     },
     "ponsse-vierema": {
@@ -364,7 +1164,87 @@
           "datetime": "2026-11-06T09:42:59.232000Z",
           "cloud_cover": 0.113838,
           "platform": "sentinel-2a"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 512,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 6,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 8,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-01-31"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 34,
+            "clear_scenes": 13,
+            "latest_clear_date": "2026-02-23"
+          },
+          {
+            "month": "2026-03",
+            "scenes": 50,
+            "clear_scenes": 10,
+            "latest_clear_date": "2026-03-24"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 54,
+            "clear_scenes": 26,
+            "latest_clear_date": "2026-04-29"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 56,
+            "clear_scenes": 17,
+            "latest_clear_date": "2026-05-31"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 54,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-06-30"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 54,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-07-30"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 58,
+            "clear_scenes": 10,
+            "latest_clear_date": "2026-08-28"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 54,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-09-27"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 54,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-10-18"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 36,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-11-26"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 0,
+            "clear_scenes": 0,
+            "latest_clear_date": null
+          }
+        ],
+        "latest_clear_date": "2026-11-26"
       }
     },
     "bulten-hallstahammar": {
@@ -404,7 +1284,87 @@
           "datetime": "2026-09-29T10:18:06.436000Z",
           "cloud_cover": 0.005648,
           "platform": "sentinel-2b"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 407,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 5,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 22,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-01-27"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 24,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-02-26"
+          },
+          {
+            "month": "2026-03",
+            "scenes": 34,
+            "clear_scenes": 14,
+            "latest_clear_date": "2026-03-28"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 38,
+            "clear_scenes": 13,
+            "latest_clear_date": "2026-04-27"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 35,
+            "clear_scenes": 21,
+            "latest_clear_date": "2026-05-29"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 36,
+            "clear_scenes": 20,
+            "latest_clear_date": "2026-06-28"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 40,
+            "clear_scenes": 22,
+            "latest_clear_date": "2026-07-31"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 36,
+            "clear_scenes": 25,
+            "latest_clear_date": "2026-08-30"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 36,
+            "clear_scenes": 23,
+            "latest_clear_date": "2026-09-29"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 38,
+            "clear_scenes": 23,
+            "latest_clear_date": "2026-10-31"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 36,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-11-28"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 32,
+            "clear_scenes": 12,
+            "latest_clear_date": "2026-12-23"
+          }
+        ],
+        "latest_clear_date": "2026-12-23"
       }
     },
     "moil-balaghat": {
@@ -439,7 +1399,87 @@
           "datetime": "2026-11-13T05:22:40.859000Z",
           "cloud_cover": 0,
           "platform": "sentinel-2c"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 87,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 1,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 7,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-01-27"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 6,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-02-26"
+          },
+          {
+            "month": "2026-03",
+            "scenes": 8,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-03-28"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 8,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-04-29"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 7,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-05-27"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 8,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-06-28"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 8,
+            "clear_scenes": 0,
+            "latest_clear_date": null
+          },
+          {
+            "month": "2026-08",
+            "scenes": 7,
+            "clear_scenes": 0,
+            "latest_clear_date": null
+          },
+          {
+            "month": "2026-09",
+            "scenes": 8,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-09-29"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 6,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-10-19"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 8,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-11-28"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 6,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-12-18"
+          }
+        ],
+        "latest_clear_date": "2026-12-18"
       }
     },
     "moil-dongri-buzurg": {
@@ -474,7 +1514,87 @@
           "datetime": "2026-10-09T05:23:00.551000Z",
           "cloud_cover": 0,
           "platform": "sentinel-2b"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 89,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 1,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 7,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-01-27"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 6,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-02-26"
+          },
+          {
+            "month": "2026-03",
+            "scenes": 9,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-03-28"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 9,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-04-29"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 7,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-05-27"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 8,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-06-16"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 8,
+            "clear_scenes": 0,
+            "latest_clear_date": null
+          },
+          {
+            "month": "2026-08",
+            "scenes": 7,
+            "clear_scenes": 0,
+            "latest_clear_date": null
+          },
+          {
+            "month": "2026-09",
+            "scenes": 8,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-09-29"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 6,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-10-19"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 8,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-11-28"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 6,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-12-18"
+          }
+        ],
+        "latest_clear_date": "2026-12-18"
       }
     },
     "severfield-dalton": {
@@ -509,7 +1629,87 @@
           "datetime": "2026-12-03T11:16:12.780000Z",
           "cloud_cover": 0.064648,
           "platform": "sentinel-2a"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 409,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 5,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 22,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-01-28"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 26,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-02-14"
+          },
+          {
+            "month": "2026-03",
+            "scenes": 38,
+            "clear_scenes": 9,
+            "latest_clear_date": "2026-03-26"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 36,
+            "clear_scenes": 16,
+            "latest_clear_date": "2026-04-30"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 36,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-05-28"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 36,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-06-26"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 33,
+            "clear_scenes": 10,
+            "latest_clear_date": "2026-07-24"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 38,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-08-13"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 36,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-09-22"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 36,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-10-27"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 36,
+            "clear_scenes": 8,
+            "latest_clear_date": "2026-11-29"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 36,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-12-03"
+          }
+        ],
+        "latest_clear_date": "2026-12-03"
       }
     },
     "severfield-lostock": {
@@ -564,7 +1764,87 @@
           "datetime": "2026-11-21T11:16:36.751000Z",
           "cloud_cover": 0.003381,
           "platform": "sentinel-2c"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 408,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 5,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 22,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-01-28"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 26,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-02-14"
+          },
+          {
+            "month": "2026-03",
+            "scenes": 38,
+            "clear_scenes": 9,
+            "latest_clear_date": "2026-03-26"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 38,
+            "clear_scenes": 14,
+            "latest_clear_date": "2026-04-30"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 35,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-05-27"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 36,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-06-26"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 34,
+            "clear_scenes": 12,
+            "latest_clear_date": "2026-07-29"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 38,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-08-23"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 36,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-09-30"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 36,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-10-27"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 35,
+            "clear_scenes": 10,
+            "latest_clear_date": "2026-11-29"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 34,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-12-19"
+          }
+        ],
+        "latest_clear_date": "2026-12-19"
       }
     },
     "forterra-desford": {
@@ -742,7 +2022,87 @@
           "datetime": "2026-10-30T08:27:28.358000Z",
           "cloud_cover": 0,
           "platform": "sentinel-2b"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 93,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 1,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 7,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-01-28"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 9,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-02-12"
+          },
+          {
+            "month": "2026-03",
+            "scenes": 8,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-03-29"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 9,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-04-30"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 7,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-05-28"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 8,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-06-29"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 7,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-07-29"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 9,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-08-18"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 8,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-09-27"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 7,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-10-30"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 8,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-11-29"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 6,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-12-19"
+          }
+        ],
+        "latest_clear_date": "2026-12-19"
       }
     },
     "ppc-dwaalboom-plant": {
@@ -770,7 +2130,87 @@
           "datetime": "2026-11-29T08:27:12.588000Z",
           "cloud_cover": 0,
           "platform": "sentinel-2b"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 93,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 1,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 7,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-01-28"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 9,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-02-22"
+          },
+          {
+            "month": "2026-03",
+            "scenes": 8,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-03-29"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 9,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-04-28"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 7,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-05-28"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 8,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-06-29"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 7,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-07-29"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 9,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-08-21"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 8,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-09-27"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 7,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-10-30"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 8,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-11-29"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 6,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-12-19"
+          }
+        ],
+        "latest_clear_date": "2026-12-19"
       }
     },
     "ppc-de-hoek-plant": {
@@ -798,7 +2238,87 @@
           "datetime": "2026-12-25T08:49:41.013000Z",
           "cloud_cover": 0.022351,
           "platform": "sentinel-2b"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 93,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 1,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 7,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-01-29"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 8,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-02-08"
+          },
+          {
+            "month": "2026-03",
+            "scenes": 7,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-03-15"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 11,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-04-29"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 7,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-05-16"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 8,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-06-25"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 7,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-07-28"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 8,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-08-24"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 7,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-09-21"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 9,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-10-23"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 7,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-11-30"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 7,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-12-25"
+          }
+        ],
+        "latest_clear_date": "2026-12-25"
       }
     },
     "ppc-riebeeck-plant": {
@@ -826,7 +2346,87 @@
           "datetime": "2026-12-05T08:49:38.575000Z",
           "cloud_cover": 0.000299,
           "platform": "sentinel-2b"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 188,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 2,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 14,
+            "clear_scenes": 10,
+            "latest_clear_date": "2026-01-29"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 16,
+            "clear_scenes": 8,
+            "latest_clear_date": "2026-02-28"
+          },
+          {
+            "month": "2026-03",
+            "scenes": 14,
+            "clear_scenes": 8,
+            "latest_clear_date": "2026-03-25"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 20,
+            "clear_scenes": 12,
+            "latest_clear_date": "2026-04-29"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 14,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-05-16"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 18,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-06-25"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 14,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-07-28"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 16,
+            "clear_scenes": 9,
+            "latest_clear_date": "2026-08-24"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 14,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-09-21"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 20,
+            "clear_scenes": 9,
+            "latest_clear_date": "2026-10-26"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 14,
+            "clear_scenes": 10,
+            "latest_clear_date": "2026-11-30"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 14,
+            "clear_scenes": 12,
+            "latest_clear_date": "2026-12-25"
+          }
+        ],
+        "latest_clear_date": "2026-12-25"
       }
     },
     "afrimat-demaneng-mine": {
@@ -899,7 +2499,87 @@
           "datetime": "2026-10-27T09:46:31.786000Z",
           "cloud_cover": 1.43629,
           "platform": "sentinel-2a"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 209,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 3,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 13,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-01-18"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 14,
+            "clear_scenes": 0,
+            "latest_clear_date": null
+          },
+          {
+            "month": "2026-03",
+            "scenes": 19,
+            "clear_scenes": 9,
+            "latest_clear_date": "2026-03-18"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 18,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-04-30"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 18,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-05-23"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 18,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-06-29"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 18,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-07-29"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 19,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-08-26"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 19,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-09-30"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 18,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-10-27"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 18,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-11-29"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 17,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-12-01"
+          }
+        ],
+        "latest_clear_date": "2026-12-01"
       }
     },
     "cognor-gliwice-steelworks": {
@@ -939,7 +2619,87 @@
           "datetime": "2026-10-23T09:56:39.893000Z",
           "cloud_cover": 0.004261,
           "platform": "sentinel-2b"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 202,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 3,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 14,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-01-21"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 11,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-02-12"
+          },
+          {
+            "month": "2026-03",
+            "scenes": 17,
+            "clear_scenes": 9,
+            "latest_clear_date": "2026-03-22"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 18,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-04-30"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 19,
+            "clear_scenes": 8,
+            "latest_clear_date": "2026-05-26"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 18,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-06-30"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 18,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-07-30"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 21,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-08-24"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 17,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-09-30"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 18,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-10-27"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 16,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-11-29"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 15,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-12-02"
+          }
+        ],
+        "latest_clear_date": "2026-12-02"
       }
     },
     "cognor-siemianowice-rolling-mill": {
@@ -974,7 +2734,87 @@
           "datetime": "2026-09-28T09:56:47.731000Z",
           "cloud_cover": 0.772894,
           "platform": "sentinel-2c"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 199,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 2,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 14,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-01-21"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 10,
+            "clear_scenes": 0,
+            "latest_clear_date": null
+          },
+          {
+            "month": "2026-03",
+            "scenes": 16,
+            "clear_scenes": 8,
+            "latest_clear_date": "2026-03-22"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 18,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-04-23"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 20,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-05-26"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 18,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-06-30"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 18,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-07-30"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 22,
+            "clear_scenes": 8,
+            "latest_clear_date": "2026-08-24"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 17,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-09-30"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 18,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-10-28"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 14,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-11-29"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 14,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-12-17"
+          }
+        ],
+        "latest_clear_date": "2026-12-17"
       }
     },
     "cognor-katowice-om-szopienice-nonferrous-plant": {
@@ -1009,7 +2849,87 @@
           "datetime": "2026-10-17T09:47:00.247000Z",
           "cloud_cover": 0.027603,
           "platform": "sentinel-2a"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 363,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 4,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 23,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-01-21"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 18,
+            "clear_scenes": 0,
+            "latest_clear_date": null
+          },
+          {
+            "month": "2026-03",
+            "scenes": 34,
+            "clear_scenes": 16,
+            "latest_clear_date": "2026-03-22"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 36,
+            "clear_scenes": 15,
+            "latest_clear_date": "2026-04-30"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 35,
+            "clear_scenes": 11,
+            "latest_clear_date": "2026-05-28"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 33,
+            "clear_scenes": 11,
+            "latest_clear_date": "2026-06-30"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 31,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-07-30"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 38,
+            "clear_scenes": 13,
+            "latest_clear_date": "2026-08-28"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 35,
+            "clear_scenes": 10,
+            "latest_clear_date": "2026-09-30"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 34,
+            "clear_scenes": 13,
+            "latest_clear_date": "2026-10-28"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 22,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-11-29"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 24,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-12-17"
+          }
+        ],
+        "latest_clear_date": "2026-12-17"
       }
     },
     "cognor-wroclaw-zlomrex-scrap-yard": {
@@ -1044,7 +2964,87 @@
           "datetime": "2026-11-15T10:06:33.196000Z",
           "cloud_cover": 0.028305,
           "platform": "sentinel-2b"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 201,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 3,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 12,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-01-21"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 14,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-02-28"
+          },
+          {
+            "month": "2026-03",
+            "scenes": 16,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-03-22"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 18,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-04-29"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 19,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-05-29"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 18,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-06-30"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 18,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-07-30"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 19,
+            "clear_scenes": 9,
+            "latest_clear_date": "2026-08-27"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 17,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-09-28"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 19,
+            "clear_scenes": 8,
+            "latest_clear_date": "2026-10-26"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 16,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-11-29"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 15,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-12-02"
+          }
+        ],
+        "latest_clear_date": "2026-12-02"
       }
     },
     "cognor-jap-bystrice-graphite-plant": {
@@ -1072,7 +3072,87 @@
           "datetime": "2026-09-30T09:57:12.378000Z",
           "cloud_cover": 0.085945,
           "platform": "sentinel-2a"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 294,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 3,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 21,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-01-21"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 15,
+            "clear_scenes": 0,
+            "latest_clear_date": null
+          },
+          {
+            "month": "2026-03",
+            "scenes": 24,
+            "clear_scenes": 11,
+            "latest_clear_date": "2026-03-22"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 27,
+            "clear_scenes": 8,
+            "latest_clear_date": "2026-04-23"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 30,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-05-26"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 27,
+            "clear_scenes": 10,
+            "latest_clear_date": "2026-06-30"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 26,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-07-30"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 30,
+            "clear_scenes": 12,
+            "latest_clear_date": "2026-08-24"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 25,
+            "clear_scenes": 11,
+            "latest_clear_date": "2026-09-30"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 27,
+            "clear_scenes": 11,
+            "latest_clear_date": "2026-10-28"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 21,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-11-29"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 21,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-12-17"
+          }
+        ],
+        "latest_clear_date": "2026-12-17"
       }
     },
     "cognor-jap-trinec-graphite-plant": {
@@ -1100,7 +3180,87 @@
           "datetime": "2026-09-28T09:56:47.731000Z",
           "cloud_cover": 0.772894,
           "platform": "sentinel-2c"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 199,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 2,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 14,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-01-21"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 10,
+            "clear_scenes": 0,
+            "latest_clear_date": null
+          },
+          {
+            "month": "2026-03",
+            "scenes": 16,
+            "clear_scenes": 8,
+            "latest_clear_date": "2026-03-22"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 18,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-04-23"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 20,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-05-26"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 18,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-06-30"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 18,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-07-30"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 22,
+            "clear_scenes": 8,
+            "latest_clear_date": "2026-08-24"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 17,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-09-30"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 18,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-10-28"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 14,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-11-29"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 14,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-12-17"
+          }
+        ],
+        "latest_clear_date": "2026-12-17"
       }
     },
     "elvalhalcor-elval-oinofyta-rolling": {
@@ -1235,7 +3395,87 @@
           "datetime": "2026-12-06T10:28:17.087000Z",
           "cloud_cover": 0.014954,
           "platform": "sentinel-2c"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 102,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 2,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 7,
+            "clear_scenes": 0,
+            "latest_clear_date": null
+          },
+          {
+            "month": "2026-02",
+            "scenes": 7,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-02-24"
+          },
+          {
+            "month": "2026-03",
+            "scenes": 8,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-03-31"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 9,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-04-25"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 9,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-05-25"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 9,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-06-24"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 10,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-07-29"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 9,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-08-30"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 9,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-09-27"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 9,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-10-29"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 9,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-11-28"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 7,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-12-26"
+          }
+        ],
+        "latest_clear_date": "2026-12-26"
       }
     },
     "vetropack-hum-na-sutli-glassworks": {
@@ -1270,7 +3510,87 @@
           "datetime": "2026-09-30T09:58:05.021000Z",
           "cloud_cover": 0.002227,
           "platform": "sentinel-2a"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 206,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 3,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 13,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-01-11"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 14,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-02-28"
+          },
+          {
+            "month": "2026-03",
+            "scenes": 17,
+            "clear_scenes": 8,
+            "latest_clear_date": "2026-03-24"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 19,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-04-26"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 19,
+            "clear_scenes": 8,
+            "latest_clear_date": "2026-05-31"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 18,
+            "clear_scenes": 9,
+            "latest_clear_date": "2026-06-30"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 18,
+            "clear_scenes": 10,
+            "latest_clear_date": "2026-07-30"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 19,
+            "clear_scenes": 11,
+            "latest_clear_date": "2026-08-31"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 18,
+            "clear_scenes": 11,
+            "latest_clear_date": "2026-09-30"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 20,
+            "clear_scenes": 9,
+            "latest_clear_date": "2026-10-20"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 16,
+            "clear_scenes": 1,
+            "latest_clear_date": "2026-11-09"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 15,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-12-12"
+          }
+        ],
+        "latest_clear_date": "2026-12-12"
       }
     },
     "vetropack-kremsmuenster-glassworks": {
@@ -1305,7 +3625,87 @@
           "datetime": "2026-10-06T10:07:22.978000Z",
           "cloud_cover": 0.015408,
           "platform": "sentinel-2b"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 207,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 3,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 11,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-01-27"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 13,
+            "clear_scenes": 0,
+            "latest_clear_date": null
+          },
+          {
+            "month": "2026-03",
+            "scenes": 17,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-03-23"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 20,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-04-27"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 18,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-05-29"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 20,
+            "clear_scenes": 8,
+            "latest_clear_date": "2026-06-28"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 19,
+            "clear_scenes": 8,
+            "latest_clear_date": "2026-07-31"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 18,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-08-30"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 18,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-09-29"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 19,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-10-06"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 18,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-11-05"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 16,
+            "clear_scenes": 0,
+            "latest_clear_date": null
+          }
+        ],
+        "latest_clear_date": "2026-11-05"
       }
     },
     "tubacex-tti-llodio-plant": {
@@ -1340,7 +3740,87 @@
           "datetime": "2026-10-14T11:19:27.292000Z",
           "cloud_cover": 0.016088,
           "platform": "sentinel-2a"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 405,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 5,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 22,
+            "clear_scenes": 2,
+            "latest_clear_date": "2026-01-22"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 30,
+            "clear_scenes": 4,
+            "latest_clear_date": "2026-02-26"
+          },
+          {
+            "month": "2026-03",
+            "scenes": 34,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-03-21"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 37,
+            "clear_scenes": 12,
+            "latest_clear_date": "2026-04-25"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 36,
+            "clear_scenes": 9,
+            "latest_clear_date": "2026-05-27"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 36,
+            "clear_scenes": 21,
+            "latest_clear_date": "2026-06-26"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 36,
+            "clear_scenes": 21,
+            "latest_clear_date": "2026-07-29"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 36,
+            "clear_scenes": 17,
+            "latest_clear_date": "2026-08-30"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 36,
+            "clear_scenes": 24,
+            "latest_clear_date": "2026-09-24"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 38,
+            "clear_scenes": 7,
+            "latest_clear_date": "2026-10-31"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 32,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-11-30"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 32,
+            "clear_scenes": 6,
+            "latest_clear_date": "2026-12-13"
+          }
+        ],
+        "latest_clear_date": "2026-12-13"
       }
     },
     "tubacex-tti-amurrio-plant": {
@@ -1385,7 +3865,87 @@
           "datetime": "2026-12-06T10:28:13.342000Z",
           "cloud_cover": 0.005657,
           "platform": "sentinel-2c"
-        }
+        },
+        "monthly_window_start": "2026-01",
+        "monthly_window_end": "2026-12",
+        "monthly_scenes_in_window": 411,
+        "monthly_count_capped": false,
+        "monthly_pages_fetched": 5,
+        "monthly": [
+          {
+            "month": "2026-01",
+            "scenes": 26,
+            "clear_scenes": 3,
+            "latest_clear_date": "2026-01-12"
+          },
+          {
+            "month": "2026-02",
+            "scenes": 26,
+            "clear_scenes": 5,
+            "latest_clear_date": "2026-02-26"
+          },
+          {
+            "month": "2026-03",
+            "scenes": 34,
+            "clear_scenes": 12,
+            "latest_clear_date": "2026-03-31"
+          },
+          {
+            "month": "2026-04",
+            "scenes": 38,
+            "clear_scenes": 11,
+            "latest_clear_date": "2026-04-27"
+          },
+          {
+            "month": "2026-05",
+            "scenes": 36,
+            "clear_scenes": 20,
+            "latest_clear_date": "2026-05-27"
+          },
+          {
+            "month": "2026-06",
+            "scenes": 36,
+            "clear_scenes": 15,
+            "latest_clear_date": "2026-06-28"
+          },
+          {
+            "month": "2026-07",
+            "scenes": 39,
+            "clear_scenes": 25,
+            "latest_clear_date": "2026-07-31"
+          },
+          {
+            "month": "2026-08",
+            "scenes": 36,
+            "clear_scenes": 22,
+            "latest_clear_date": "2026-08-30"
+          },
+          {
+            "month": "2026-09",
+            "scenes": 36,
+            "clear_scenes": 22,
+            "latest_clear_date": "2026-09-29"
+          },
+          {
+            "month": "2026-10",
+            "scenes": 36,
+            "clear_scenes": 25,
+            "latest_clear_date": "2026-10-29"
+          },
+          {
+            "month": "2026-11",
+            "scenes": 36,
+            "clear_scenes": 8,
+            "latest_clear_date": "2026-11-28"
+          },
+          {
+            "month": "2026-12",
+            "scenes": 32,
+            "clear_scenes": 11,
+            "latest_clear_date": "2026-12-25"
+          }
+        ],
+        "latest_clear_date": "2026-12-25"
       }
     },
     "cembre-curdworth-factory": {
