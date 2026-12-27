@@ -18,7 +18,7 @@ Checks:
     affirmative physical-change claim while the honest labels remain;
   * every asset_type is a neutral plant type with no change or expansion
     wording (under construction, expansion, raising capacity, completion,
-    line N, new plant).
+    line N, new plant, extension or life extension).
 
 Every per-asset failure line names the asset id and the field it failed on.
 
@@ -31,7 +31,9 @@ the matching sha256:
   * move one checked coordinate outside its country bounding box;
   * claim a physical change in the data field, in a data note, and on the
     page (app.js);
-  * add change or expansion wording to one asset_type in assets.geo.json.
+  * add change or expansion wording to one asset_type in assets.geo.json;
+  * plant the old Padcal asset_type with "mine life extended" wording; the old
+    string must fail the gate and the neutral type must pass.
 
 Run: python3 scripts/check_physical_layer.py [--check-only]
 Exit 0 = every check and proof passes. Exit 1 = at least one failure.
@@ -157,7 +159,15 @@ ASSET_TYPE_CHANGE_PATTERNS = [
     ("completion", re.compile(r"\bcomplet(?:e|es|ed|ing|ion)\b", re.I)),
     ("line N", re.compile(r"\bline\s+(?:\d+|[ivxlcdm]+)\b", re.I)),
     ("new plant", re.compile(r"\bnew\s+(?:plant|plants|kiln|kilns|line|lines|facility|facilities|factory|factories|mill|mills)\b", re.I)),
+    (
+        "extension",
+        re.compile(r"\b(?:extend(?:s|ed|ing)?|extension(?:s)?)\b", re.I),
+    ),
 ]
+
+PADCAL_ID = "px-padcal-mine"
+PADCAL_OLD_ASSET_TYPE = "Underground block-cave copper-gold-silver mine and mill; mine life extended to December 2028"
+PADCAL_NEUTRAL_ASSET_TYPE = "Underground block-cave copper-gold-silver mine and mill"
 
 
 def load_json(path):
@@ -872,6 +882,19 @@ def mutate_asset_type_change(assets):
     return f"asset {aid} field asset_type"
 
 
+def mutate_asset_type_life_extension(assets):
+    asset = next((a for a in assets["assets"] if isinstance(a, dict) and a.get("id") == PADCAL_ID), None)
+    if asset is None:
+        raise RuntimeError(f"asset {PADCAL_ID} not found in assets.geo.json")
+    if asset.get("asset_type") != PADCAL_NEUTRAL_ASSET_TYPE:
+        raise RuntimeError(
+            f"asset {PADCAL_ID} expected neutral asset_type {PADCAL_NEUTRAL_ASSET_TYPE!r}, "
+            f"actual {asset.get('asset_type')!r}"
+        )
+    asset["asset_type"] = PADCAL_OLD_ASSET_TYPE
+    return f"asset {PADCAL_ID} field asset_type"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check-only", action="store_true", help="run checks without mutation proofs")
@@ -897,6 +920,7 @@ def main():
             mutation_proof("honest-label data asset note claims a physical change", CHECKS_REL, mutate_claim_note, proofs)
             mutation_proof("honest-label page app.js claims a physical change", APP_REL, mutate_claim_page, proofs)
             mutation_proof("honest-label asset_type claims change or expansion", ASSETS_REL, mutate_asset_type_change, proofs)
+            mutation_proof("honest-label asset_type life-extension wording", ASSETS_REL, mutate_asset_type_life_extension, proofs)
         except Exception as e:  # noqa: BLE001
             print(f"FAIL: {CHECKS_REL} field mutation_proof: {e}")
             print("check_physical_layer.py: FAIL (mutation proof did not hold)")
