@@ -6229,6 +6229,54 @@
       "source_url": "https://sligrofoodgroup.nl/sites/default/files/pdf/nieuws/Press%20release%202026%20half-year%20figures.pdf",
       "source_type": "Company half-year press release (PDF)",
       "extra_sources": []
+    },
+    {
+      "id": "E114",
+      "company_id": "origin-enterprises",
+      "event_type": "Annual report 2026 publication",
+      "category": "Operations and assets",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-10-23",
+      "date_as_of": "Publication date of the 2026 annual report (RNS, 23 October 2026); PDF fetched and checked 2026-12-27",
+      "title_original": "Annual Report 2026",
+      "summary_en": "Origin Enterprises published its annual report, covering agri-inputs, agronomy and living-landscapes businesses, its share capital and treasury shares, and fertiliser blending subsidiaries Goulding Soil Nutrition and Origin UK Operations.",
+      "magnitude_text": "Annual report publication; no percentage magnitude stated in this row.",
+      "magnitude_pct": null,
+      "magnitude_basis": "No percentage magnitude stated in the annual report row",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "PDF fetched and checked on 2026-12-27. The annual report was published on 23 October 2026; the directors' report states total issued share capital including treasury shares was 119,741,531 ordinary shares and 12,065,853 were held as treasury shares at 31 July 2026, and Note 28 shows the same closing balances. The subsidiary note lists Goulding Soil Nutrition Limited and Origin UK Operations Limited with fertiliser blending and distribution as their business.",
+      "thesis_effect": "confirms",
+      "source_url": "https://originenterprises.com/wp-content/uploads/2026/10/Origin-Enterprises-Annual-Report-FY26.pdf",
+      "source_type": "Company annual report (PDF)",
+      "extra_sources": []
+    },
+    {
+      "id": "E115",
+      "company_id": "origin-enterprises",
+      "event_type": "Interim results statement 2026",
+      "category": "Financial results",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-03-03",
+      "date_as_of": "Date printed at the start of the interim results statement (3 March 2026); PDF fetched and checked 2026-12-27",
+      "title_original": "Interim Results Statement for the half-year ended 31 January 2026",
+      "summary_en": "Origin Enterprises reported interim results with earnings growth driven by Living Landscapes and a solid agriculture performance across its markets.",
+      "magnitude_text": "Interim results statement; no percentage magnitude stated in this row.",
+      "magnitude_pct": null,
+      "magnitude_basis": "No percentage magnitude stated in the interim results row",
+      "magnitude_derived": false,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "PDF fetched and checked on 2026-12-27. The statement is dated 3 March 2026 at the start and covers the interim results for the half-year ended 31 January 2026.",
+      "thesis_effect": "confirms",
+      "source_url": "https://wp-origin-resources-2024.s3.eu-west-2.amazonaws.com/media/2026/03/Origin-Enterprises-plc-Interim-Results-FY26.pdf",
+      "source_type": "Company interim results statement (PDF)",
+      "extra_sources": []
     }
   ]
 }

@@ -2798,6 +2798,54 @@
         "sligro-veghel-distribution-centre"
       ],
       "not_verified": "Sligro Food Group's market capitalisation is derived from the 31 December 2025 share count and a third-party delayed quote, not an official Euronext market-capitalisation figure. The annual report does not state a free-float percentage; it discloses the 34.00% holding of Stichting Administratiekantoor Slippens instead. No coordinates are published for the Veghel distribution centre, so it is not geocoded. No dedicated Euronext suspension or takeover notice was checked for this entry."
+    },
+    {
+      "id": "origin-enterprises",
+      "name": "Origin Enterprises plc",
+      "local_name": "Origin Enterprises plc",
+      "ticker": "OIZ",
+      "exchange": "Euronext Growth Dublin (AIM: OGN)",
+      "country": "Ireland",
+      "region": "Europe",
+      "sector": "Agri-inputs and agronomy",
+      "lifecycle": "Mature / cyclical",
+      "lifecycle_state": "in-universe",
+      "market_cap": {
+        "value": "452.24",
+        "unit": "EUR m",
+        "as_of": "2026-12-24",
+        "source": "https://stockanalysis.com/quote/ise/OIZ/",
+        "note": "Derived from Origin Enterprises Annual Report 2026 share capital data and a 24 December 2026 quote: 119,741,531 ordinary shares in issue including 12,065,853 treasury shares at 31 July 2026 = 107,675,678 shares excluding treasury; 107,675,678 x EUR 4.20 = EUR 452,237,847.60 = EUR 452.24 million (rounded). Quote from stockanalysis.com/quote/ise/OIZ/ read on 27 December 2026: third-party delayed quote page showing 4.200 EUR at Dec 24, 2026, 12:30 PM GMT. No official Euronext market-capitalisation figure was used.",
+        "value_check": {
+          "price_local": 4.2,
+          "price_as_of": "2026-12-24",
+          "share_count": 107675678,
+          "rounding_m": 0.01
+        }
+      },
+      "share_count": {
+        "value": 107675678,
+        "unit": "shares",
+        "as_of": "2026-07-31",
+        "source": "https://originenterprises.com/wp-content/uploads/2026/10/Origin-Enterprises-Annual-Report-FY26.pdf",
+        "note": "Origin Enterprises Annual Report 2026: total issued share capital including treasury shares was 119,741,531 ordinary shares of EUR 0.01 each and 12,065,853 ordinary shares were held as treasury shares at 31 July 2026 (13,017,304 at 1 August 2025); 119,741,531 - 12,065,853 = 107,675,678 shares excluding treasury. Note 28 shows the same closing balances."
+      },
+      "free_float": {
+        "value": null,
+        "source": "https://originenterprises.com/wp-content/uploads/2026/10/Origin-Enterprises-Annual-Report-FY26.pdf",
+        "note": "not found in free filing: Origin Enterprises Annual Report 2026 and the interim results statement do not state a free-float percentage; the annual report discloses substantial holdings but no free-float figure."
+      },
+      "thesis": "Origin Enterprises is an Irish agri-inputs and agronomy group serving growers in Ireland, the United Kingdom and continental Europe through advice, crop inputs and specialist businesses such as Living Landscapes. The case depends on farm margins and crop-input demand, currency and input-price pass-through, and disciplined capital allocation.",
+      "kill_criteria": [
+        "Kill if agronomy and crop-input volumes decline for two consecutive reporting periods or group EBIT margin falls below the prior year's level.",
+        "Kill if net debt exceeds 2.5 times EBITDA or the dividend is omitted or cut without a credible deleveraging plan.",
+        "Kill if the Port of Tyne blending plant or the Goulding Askeaton production facility is permanently sold or its capacity is cut, or a major agronomy contract is lost."
+      ],
+      "assets": [
+        "origin-port-of-tyne-blending-plant",
+        "origin-goulding-askeaton-facility"
+      ],
+      "not_verified": "Origin Enterprises' market capitalisation is derived from the 31 July 2026 share count and a third-party delayed quote, not an official Euronext market-capitalisation figure. The annual report and interim results statement do not state a free-float percentage; the annual report discloses substantial holdings instead. No coordinates are published for the Port of Tyne site or the Askeaton facility, so both assets are not geocoded. No dedicated Euronext Growth or AIM suspension or takeover notice was checked for this entry."
     }
   ]
 }

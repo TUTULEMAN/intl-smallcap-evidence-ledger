@@ -2247,6 +2247,28 @@
       "source_note": "Sligro Food Group Annual Report 2025 identifies the central distribution centre in Veghel as important to the Group's logistics and describes a new slow-mover distribution centre at the central complex in Veghel. No coordinates are published in the report; the site is recorded without coordinates and not geocoded.",
       "geocode_query": null,
       "unchecked_reason": "locality_only"
+    },
+    {
+      "id": "origin-port-of-tyne-blending-plant",
+      "company_id": "origin-enterprises",
+      "name": "Port of Tyne blending plant and warehouse",
+      "location": "Port of Tyne, North East England, United Kingdom",
+      "asset_type": "Fertiliser blending plant and warehouse",
+      "source": "https://originenterprises.com/wp-content/uploads/2025/10/Origin-Enterprises-Annual-Report-FY25.pdf",
+      "source_note": "Origin Enterprises Annual Report 2025 states that Origin Soil Nutrition UK opened a new blending plant and warehouse at the Port of Tyne, and that the Soil Nutrition business completed the opening of the new facility. No coordinates are published in the report; the site is recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "unchecked_reason": "locality_only"
+    },
+    {
+      "id": "origin-goulding-askeaton-facility",
+      "company_id": "origin-enterprises",
+      "name": "Goulding Soil Nutrition Askeaton production facility",
+      "location": "Askeaton, Ireland",
+      "asset_type": "Fertiliser blending production facility",
+      "source": "https://originenterprises.com/our-businesses/agriculture",
+      "source_note": "Origin Enterprises' agriculture business page states that Goulding Soil Nutrition supplies mainline and customised blended products from four production facilities in Askeaton, Cork, New Ross and Ardee. No coordinates are published on the page; the Askeaton facility is recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "unchecked_reason": "locality_only"
     }
   ]
 }

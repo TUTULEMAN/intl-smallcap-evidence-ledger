@@ -4359,13 +4359,23 @@
       "status": "not_geocoded",
       "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "origin-port-of-tyne-blending-plant": {
+      "status": "not_geocoded",
+      "reason_code": "locality_only",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "origin-goulding-askeaton-facility": {
+      "status": "not_geocoded",
+      "reason_code": "locality_only",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
     }
   },
   "coverage": {
-    "total": 113,
+    "total": 115,
     "checked": 32,
-    "unchecked": 81,
-    "checked_share_pct": 28.3,
+    "unchecked": 83,
+    "checked_share_pct": 27.8,
     "failing_checks": 0,
     "by_asset_type": [
       {
@@ -4845,6 +4855,20 @@
         "checked_pct": 0.0
       },
       {
+        "asset_type": "Fertiliser blending plant and warehouse",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Fertiliser blending production facility",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
         "asset_type": "Finned copper tube plant (enhanced inner and outer surfaces)",
         "checked": 0,
         "unchecked": 1,
@@ -5141,6 +5165,13 @@
         "checked_pct": 0.0
       },
       {
+        "country": "Ireland",
+        "checked": 0,
+        "unchecked": 2,
+        "total": 2,
+        "checked_pct": 0.0
+      },
+      {
         "country": "Kenya",
         "checked": 0,
         "unchecked": 2,
@@ -5194,9 +5225,9 @@
       {
         "region": "Europe",
         "checked": 20,
-        "unchecked": 37,
-        "total": 57,
-        "checked_pct": 35.1
+        "unchecked": 39,
+        "total": 59,
+        "checked_pct": 33.9
       },
       {
         "region": "South Africa",
@@ -5319,7 +5350,7 @@
     ],
     "classification": {
       "label": "low diversity",
-      "reason": "Low diversity: 20 of 32 checked assets (62.5%) use one point source, OpenStreetMap Nominatim (ODbL), above half; only 32 of 113 registered assets (28.3%) are checked at all and 81 are ungeocoded.",
+      "reason": "Low diversity: 20 of 32 checked assets (62.5%) use one point source, OpenStreetMap Nominatim (ODbL), above half; only 32 of 115 registered assets (27.8%) are checked at all and 83 are ungeocoded.",
       "dominant_source": {
         "source": "OpenStreetMap Nominatim (ODbL)",
         "checked": 20,
