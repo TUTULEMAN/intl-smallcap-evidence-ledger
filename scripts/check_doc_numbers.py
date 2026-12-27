@@ -89,6 +89,8 @@ def build_facts():
     ipo = load("ipo_pipeline.json")
     ipo_rows = ipo["rows"]
     ipo_countries = sorted({r["country"] for r in ipo_rows})
+    ipo_open_approvals = sum(1 for r in ipo_rows if r.get("approval_date") and r.get("staleness") == "open")
+    ipo_lapsed_approvals = sum(1 for r in ipo_rows if r.get("approval_date") and r.get("staleness") == "lapsed")
 
     countries = sorted({c["country"] for c in comp})
     region_order = [r for r in ("Japan", "Korea", "Europe", "India", "South Asia", "Taiwan", "Thailand", "Malaysia", "Philippines", "Brazil", "Peru", "South Africa", "Middle East", "Africa") if any(c["region"] == r for c in comp)]
@@ -201,6 +203,12 @@ def build_facts():
         ["countries", "country list"],
     )
     add("IPO pipeline as-of date", r"watch as-of date is \*\*(\d{4}-\d{2}-\d{2})\*\*", ipo["as_of"])
+    add(
+        "IPO approval rows open and lapsed",
+        r"At the watch date, \*\*(\d+)\*\* approval rows are open and \*\*(\d+)\*\* is lapsed",
+        (ipo_open_approvals, ipo_lapsed_approvals),
+        ["open", "lapsed"],
+    )
     return chk, data_fails
 
 

@@ -41,7 +41,11 @@ Read the warning on the page: "What this is not: no footprint, yard, stockpile, 
 
 ## IPO pipeline watch
 
-Open **IPO pipeline**. The watch lists **8** companies with a filed or approved IPO in **4** countries: India, Japan, Saudi Arabia and South Korea. Each row shows the company, country, exchange it will list on, the size or raise as filed, filing date, status, and the source with its source date. The watch as-of date is **2026-12-27**. Figures are shown as the filing states them, including ranges; currencies are not converted unless the source gives both figures. A row is added only when a free primary source and its source date exist.
+Open **IPO pipeline**. The watch lists **9** companies with a filed or approved IPO in **4** countries: India, Japan, Saudi Arabia and South Korea. Each row shows the company, country, exchange it will list on, the size or raise as filed, filing date, status, approval date and expiry where the source states an approval, staleness, and the source with its source date. The watch as-of date is **2026-12-27**. Figures are shown as the filing states them, including ranges; currencies are not converted unless the source gives both figures. A row is added only when a free primary source and its source date exist.
+
+The page states the expiry rule above the table in one sentence with its source link: Saudi CMA approval lapses if the offering and listing are not completed within six months of the board resolution ([Saudi CMA approval notice, 30 June 2026](https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_4084.aspx)). At the watch date, **4** approval rows are open and **1** is lapsed. AlManhal Company and Arabian Romoz Company (both CMA board resolution 2026-06-29, expiry 2026-12-29) and the two TSE listing approvals (approval dates 2026-12-24 and 2026-12-25, scheduled listing dates 2027-02-03 and 2027-02-02) are open. BaraSeen Medical Company (CMA board resolution 2026-06-24, expiry 2026-12-24) is lapsed. The JPX outlines state no expiry period, so approval_expiry is empty for the two TSE rows and staleness is open.
+
+BaraSeen Medical is the one Nomu approval still underway in the 30 September 2026 CMA announcement set that the first eight rows missed. It is added as IPO09 with its CMA approval notice (source date 2026-06-25). The other Nomu names in that announcement set (Khairat, Al-Rahden, Hamad M. Aldrees and Sajida International) had already lapsed by 30 September 2026 and are not added.
 
 ## Minute 5: three limits to keep in mind
 
