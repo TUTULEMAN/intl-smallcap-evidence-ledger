@@ -4,7 +4,8 @@
 For each slice-2 company present in the working tree:
   * company, evidence-row and asset counts changed by exactly the added items;
   * every older company, evidence row and asset is byte-for-byte equal in value
-    to the e78f504 JSON record;
+    to the e78f504 JSON record; an older company may only add the later
+    lifecycle_state field, added by the universe plumbing piece;
   * market cap value equals share count x price within the named million-unit rounding;
   * free float plus the controlling/non-public block sums to 100% within the
     named rounding, with the share or public-spread inputs shown.
@@ -112,11 +113,16 @@ def main():
     for i, old in enumerate(base_comp):
         if i >= len(cur_comp):
             break
-        if cur_comp[i] != old:
+        cur_plain = (
+            {k: v for k, v in cur_comp[i].items() if k != "lifecycle_state"}
+            if isinstance(cur_comp[i], dict)
+            else cur_comp[i]
+        )
+        if cur_plain != old:
             cur_id = cur_comp[i].get("id") if isinstance(cur_comp[i], dict) else None
             fail(
                 f"data/companies.json:companies[{i}]",
-                f"older company id {old.get('id')!r} expected unchanged from {BASE}, actual changed (id={cur_id!r})",
+                f"older company id {old.get('id')!r} expected unchanged from {BASE} except the added lifecycle_state field, actual changed (id={cur_id!r})",
             )
 
     extra_all = [c.get("id") for c in cur_comp[len(base_comp):]]

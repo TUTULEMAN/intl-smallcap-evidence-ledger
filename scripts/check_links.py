@@ -194,6 +194,8 @@ def _all_citations():
         ff = c.get("free_float") or {}
         if ff.get("source"):
             out.append({"label": c["id"] + " free_float", "url": ff["source"], "row": None})
+        if c.get("lifecycle_state") == "exited" and c.get("exit_source_url"):
+            out.append({"label": c["id"] + " exit", "url": c["exit_source_url"], "row": None, "title": c.get("exit_source_title"), "kind": "exit"})
     assets = json.loads((ROOT / "data" / "assets.geo.json").read_text(encoding="utf-8"))
     for a in assets["assets"]:
         out.append({"label": a["id"] + " asset", "url": a["source"], "row": None})

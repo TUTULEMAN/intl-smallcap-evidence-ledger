@@ -178,11 +178,16 @@ def main():
     for i, old in enumerate(base_comp):
         if i >= len(cur_comp):
             break
-        if cur_comp[i] != old:
+        cur_plain = (
+            {k: v for k, v in cur_comp[i].items() if k != "lifecycle_state"}
+            if isinstance(cur_comp[i], dict)
+            else cur_comp[i]
+        )
+        if cur_plain != old:
             cur_id = cur_comp[i].get("id") if isinstance(cur_comp[i], dict) else None
             fail(
                 f"data/companies.json:companies[{i}]",
-                f"older company id {old.get('id')!r} expected unchanged from {BASE}, actual changed (id={cur_id!r})",
+                f"older company id {old.get('id')!r} expected unchanged from {BASE} except the added lifecycle_state field, actual changed (id={cur_id!r})",
             )
 
     extra_all = [c.get("id") for c in cur_comp[len(base_comp):]]

@@ -12,10 +12,16 @@ Approval rows must state the approval date, the rule the source gives for its
 expiry, the expiry date that rule produces (null only when the source states no
 expiry period) and a row copy that shows the approval date and expiry. For the
 six-month rule the checker recomputes approval_expiry as six calendar months
-after approval_date. A row whose watch as-of date is on or after its own
-expiry must be lapsed; the checker fails when such a row still shows as open.
-A row with no source, no date, a bad country, a future date, an unparseable
-value or a wrong staleness fails with its exact data path.
+after approval_date. Every row carries scheduled_listing_date: the date the
+source gives for the scheduled listing, or null when the source states none.
+A row with a scheduled listing date after the as-of date is waiting for a known
+day and must be open, not lapsed. A row whose watch as-of date is on or after
+its own expiry must be lapsed unless it is waiting for a future scheduled
+listing date; the checker fails when such a row still shows as open, when a
+future scheduled listing date is marked lapsed, or when a scheduled listing
+date on or before the as-of date still shows as open. A row with no source, no
+date, a bad country, a future date, an unparseable value or a wrong staleness
+fails with its exact data path.
 
 By default the script also plants each bad-row defect, requires checker exit 1
 and the expected FAIL line, restores the file byte-for-byte and prints the
@@ -188,6 +194,24 @@ def validate_rows():
             else:
                 seen_sources[source_url] = rid or f"rows[{i}]"
 
+        scheduled_listing = None
+        if "scheduled_listing_date" not in row:
+            fail(path, "scheduled_listing_date missing (use null only when the source states no scheduled listing date)")
+        else:
+            raw_sched = row.get("scheduled_listing_date")
+            if raw_sched is not None:
+                if not isinstance(raw_sched, str) or not raw_sched.strip():
+                    fail(path, f"scheduled_listing_date {raw_sched!r} must be YYYY-MM-DD or null when the source states no scheduled listing date")
+                else:
+                    sched = parse_iso(raw_sched)
+                    if sched is None:
+                        fail(path, f"scheduled_listing_date {raw_sched!r} does not parse as YYYY-MM-DD")
+                    else:
+                        scheduled_listing = sched
+                        fd = parse_iso(row.get("filing_date")) if isinstance(row.get("filing_date"), str) else None
+                        if fd is not None and sched <= fd:
+                            fail(path, f"scheduled_listing_date {raw_sched} must be after filing_date {fd.isoformat()}")
+
         status_val = row.get("status") if isinstance(row.get("status"), str) else ""
         status_low = status_val.strip().lower()
         is_approval = status_low.startswith("approved")
@@ -225,6 +249,8 @@ def validate_rows():
                         fail(path, f"approval_expiry {raw_exp!r} does not parse as YYYY-MM-DD")
                     else:
                         approval_expiry = exp
+                        if approval_date is not None and scheduled_listing is not None and scheduled_listing <= approval_date:
+                            fail(path, f"scheduled_listing_date {scheduled_listing.isoformat()} must be after approval_date {approval_date.isoformat()}")
                         if approval_date is not None and exp <= approval_date:
                             fail(path, f"approval_expiry {raw_exp} must be after approval_date {approval_date.isoformat()}")
                         if rule == "six_months_from_board_resolution" and approval_date is not None:
@@ -246,6 +272,10 @@ def validate_rows():
                     fail(path, f"approval_note does not show approval_expiry {approval_expiry.isoformat()}")
                 if rule == "no_expiry_stated" and "no expiry period" not in note.lower():
                     fail(path, "approval_note must say the source states no expiry period")
+                if scheduled_listing is not None and scheduled_listing.isoformat() not in note:
+                    fail(path, f"approval_note does not show scheduled_listing_date {scheduled_listing.isoformat()}")
+                if scheduled_listing is None and rule == "no_expiry_stated" and "no scheduled listing date" not in note.lower():
+                    fail(path, "approval_note must say the source states no scheduled listing date when scheduled_listing_date is null")
         elif is_filing:
             for key in ("approval_date", "approval_expiry", "approval_note", "approval_rule"):
                 val = row.get(key)
@@ -261,7 +291,12 @@ def validate_rows():
         elif staleness not in ("open", "lapsed"):
             fail(path, f"staleness {staleness!r} must be open or lapsed")
             staleness = None
-        if staleness == "open" and approval_expiry is not None and as_of_date >= approval_expiry:
+        waiting = scheduled_listing is not None and scheduled_listing > as_of_date
+        if waiting and staleness == "lapsed":
+            fail(path, f"staleness is lapsed but scheduled_listing_date {scheduled_listing.isoformat()} is after as_of {as_of_date.isoformat()} (a row waiting for a known listing day is open)")
+        if scheduled_listing is not None and scheduled_listing <= as_of_date and staleness == "open":
+            fail(path, f"scheduled_listing_date {scheduled_listing.isoformat()} is on or before as_of {as_of_date.isoformat()} and the row still shows as open")
+        if staleness == "open" and approval_expiry is not None and as_of_date >= approval_expiry and not waiting:
             fail(path, f"staleness is open but the row is dated on or after its own expiry and still shows as open (as_of {as_of_date.isoformat()} >= approval_expiry {approval_expiry.isoformat()})")
         if staleness == "lapsed" and approval_expiry is not None and as_of_date < approval_expiry:
             fail(path, f"staleness is lapsed but as_of {as_of_date.isoformat()} is before approval_expiry {approval_expiry.isoformat()}")
@@ -290,7 +325,7 @@ def validate_rows():
         if i == 0 and failures:
             pass
         approval_txt = (
-            f" | approval {row.get('approval_date')} expiry {row.get('approval_expiry') or 'not stated'} ({row.get('staleness')})"
+            f" | approval {row.get('approval_date')} expiry {row.get('approval_expiry') or 'not stated'} scheduled listing {row.get('scheduled_listing_date') or 'not stated'} ({row.get('staleness')})"
             if is_approval else f" | staleness {row.get('staleness')}"
         )
         passes.append(f"PASS {rid or ('rows[' + str(i) + ']')}: {row.get('company')} | {country} | {row.get('exchange')} | {row.get('size_value')} {row.get('size_unit')} | filing {row.get('filing_date')} | source {row.get('source_date')}{approval_txt}")
@@ -384,6 +419,28 @@ def mutate_open_after_expiry(data):
     raise RuntimeError("no row has an approval_expiry on or before as_of to mutate")
 
 
+def mutate_scheduled_listing_past(data):
+    as_of = data.get("as_of")
+    for row in data.get("rows", []):
+        if isinstance(row, dict) and isinstance(row.get("scheduled_listing_date"), str) and row["scheduled_listing_date"] > str(as_of):
+            old = row["scheduled_listing_date"]
+            row["scheduled_listing_date"] = as_of
+            if isinstance(row.get("approval_note"), str):
+                row["approval_note"] = row["approval_note"].replace(old, str(as_of))
+            return
+    raise RuntimeError("no row has a future scheduled_listing_date to mutate")
+
+
+def mutate_lapsed_with_future_listing(data):
+    for row in data.get("rows", []):
+        if isinstance(row, dict) and row.get("staleness") == "lapsed":
+            row["scheduled_listing_date"] = "2027-01-15"
+            if isinstance(row.get("approval_note"), str) and "2027-01-15" not in row["approval_note"]:
+                row["approval_note"] = row["approval_note"].rstrip() + " Scheduled listing date 2027-01-15."
+            return
+    raise RuntimeError("no lapsed row to mutate")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check-only", action="store_true", help="run row checks without mutation proofs")
@@ -408,6 +465,8 @@ def main():
             mutation_proof("country not in existing list", mutate_bad_country, "not in the existing country list", proofs)
             mutation_proof("unparseable size value", mutate_bad_value, "does not parse", proofs)
             mutation_proof("expiry on or before as_of still open", mutate_open_after_expiry, "dated on or after its own expiry and still shows as open", proofs)
+            mutation_proof("scheduled listing date on or before as_of still open", mutate_scheduled_listing_past, "scheduled_listing_date 2026-12-27 is on or before as_of 2026-12-27 and the row still shows as open", proofs)
+            mutation_proof("lapsed row with future scheduled listing date", mutate_lapsed_with_future_listing, "staleness is lapsed but scheduled_listing_date 2027-01-15 is after as_of 2026-12-27", proofs)
         except Exception as e:  # noqa: BLE001
             print(f"FAIL: {DATA_REL}: mutation proof: {e}")
             print("check_ipo_pipeline.py: FAIL (mutation proof did not hold)")
@@ -416,7 +475,7 @@ def main():
     proof_note = "" if args.check_only else f", {len(proofs)} mutation proofs with byte-equal restore"
     print(
         f"check_ipo_pipeline.py: PASS ({len(rows)} rows, {len({r.get('company') for r in rows if isinstance(r, dict)})} companies, "
-        f"{country_count} countries; sources, source dates, filing dates, countries, size values, approval dates, expiry rules and staleness checked{proof_note})"
+        f"{country_count} countries; sources, source dates, filing dates, countries, size values, approval dates, expiry rules, scheduled listing dates and staleness checked{proof_note})"
     )
     return 0
 

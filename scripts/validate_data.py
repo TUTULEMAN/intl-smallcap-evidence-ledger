@@ -845,7 +845,7 @@ def main():
 
     cids = set()
     for c in comp:
-        for f in ["id", "name", "ticker", "exchange", "country", "region", "sector", "lifecycle", "thesis", "kill_criteria", "assets", "market_cap", "free_float"]:
+        for f in ["id", "name", "ticker", "exchange", "country", "region", "sector", "lifecycle", "lifecycle_state", "thesis", "kill_criteria", "assets", "market_cap", "free_float"]:
             if f not in c or c[f] in (None, "", []):
                 err(f"company {c.get('id')} missing {f}")
         if c["id"] in cids:

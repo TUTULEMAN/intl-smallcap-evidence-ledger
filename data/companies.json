@@ -11,6 +11,7 @@
       "region": "Japan",
       "sector": "Limestone quarrying and copper mining",
       "lifecycle": "Cash generator",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "196.7",
         "unit": "JPY bn",
@@ -43,6 +44,7 @@
       "region": "Japan",
       "sector": "Industrial chemicals and agrochemicals",
       "lifecycle": "Cash generator",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "221.7",
         "unit": "JPY bn",
@@ -74,6 +76,7 @@
       "region": "Japan",
       "sector": "Glass bottles, plastic closures, logistics",
       "lifecycle": "Mature",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "31.73",
         "unit": "JPY bn",
@@ -107,6 +110,7 @@
       "region": "Japan",
       "sector": "Non-ferrous metals and recycling",
       "lifecycle": "Mature / restructuring",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "10.66",
         "unit": "JPY bn",
@@ -139,6 +143,7 @@
       "region": "Korea",
       "sector": "Non-ferrous metals smelting",
       "lifecycle": "Mature",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "534.75",
         "unit": "KRW bn",
@@ -170,6 +175,7 @@
       "region": "Korea",
       "sector": "Petrochemicals, synthetic fibres",
       "lifecycle": "Mature",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "831.53",
         "unit": "KRW bn",
@@ -203,6 +209,7 @@
       "region": "Korea",
       "sector": "Steel (plate, rebar, sections)",
       "lifecycle": "Mature",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "465.82",
         "unit": "KRW bn",
@@ -236,6 +243,7 @@
       "region": "Europe",
       "sector": "Steel",
       "lifecycle": "Mature / reinventing",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "2,171.6",
         "unit": "EUR m",
@@ -267,6 +275,7 @@
       "region": "Europe",
       "sector": "Steel wire and wire products",
       "lifecycle": "Cash generator",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "1.9",
         "unit": "EUR bn",
@@ -300,6 +309,7 @@
       "region": "Europe",
       "sector": "Printing machinery",
       "lifecycle": "Mature / reinventing",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "338",
         "unit": "EUR m",
@@ -341,6 +351,7 @@
       "region": "Europe",
       "sector": "Compact construction equipment",
       "lifecycle": "Grower / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "1,721.9",
         "unit": "EUR m",
@@ -372,6 +383,7 @@
       "region": "Europe",
       "sector": "Cut-to-length forest machines",
       "lifecycle": "Grower / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": null,
         "note": "not verified (no live price checked); about 28.0m shares derived from FY2025 dividend note"
@@ -400,6 +412,7 @@
       "region": "Europe",
       "sector": "Fasteners and C-parts",
       "lifecycle": "Mature / restructuring",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "907.7",
         "unit": "SEK m",
@@ -431,6 +444,7 @@
       "region": "Europe",
       "sector": "Steel plant engineering and steelmaking",
       "lifecycle": "Mature",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": null,
         "note": "not verified (no live price checked); 40,879,533 ordinary + 40,425,033 savings shares per 2026-10-07 governance report"
@@ -461,6 +475,7 @@
       "region": "India",
       "sector": "Manganese ore mining and processing",
       "lifecycle": "Grower / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "48.42",
         "unit": "INR bn",
@@ -507,6 +522,7 @@
       "region": "Europe",
       "sector": "Structural steel fabrication and construction",
       "lifecycle": "Mature / restructuring",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "155.2",
         "unit": "GBP m",
@@ -547,6 +563,7 @@
       "region": "Europe",
       "sector": "Clay bricks, concrete products and quarries",
       "lifecycle": "Mature / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "278.68",
         "unit": "GBP m",
@@ -580,6 +597,7 @@
       "region": "Europe",
       "sector": "Clay bricks, concrete blocks and precast concrete",
       "lifecycle": "Mature / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "288.19",
         "unit": "GBP m",
@@ -613,6 +631,7 @@
       "region": "India",
       "sector": "Manganese and iron ore mining, ferroalloys",
       "lifecycle": "Mature / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "105,480",
         "unit": "INR m",
@@ -680,6 +699,7 @@
       "region": "Taiwan",
       "sector": "Electric-arc-furnace steelmaking, rebar and sections",
       "lifecycle": "Mature / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "34,895.97",
         "unit": "TWD m",
@@ -733,6 +753,7 @@
       "region": "Taiwan",
       "sector": "Electric-arc-furnace steelmaking, sections and rebar",
       "lifecycle": "Mature / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "64,916.01",
         "unit": "TWD m",
@@ -789,6 +810,7 @@
       "region": "Thailand",
       "sector": "Cement, construction materials and petrochemicals",
       "lifecycle": "Mature / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "14,580.13",
         "unit": "THB m",
@@ -844,6 +866,7 @@
       "region": "Thailand",
       "sector": "Long steel: EAF billet, rebar, wire rods and sections",
       "lifecycle": "Mature / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "6,737.23",
         "unit": "THB m",
@@ -925,6 +948,7 @@
       "region": "Malaysia",
       "sector": "Cement, clinker, quarry, construction materials and phosphates",
       "lifecycle": "Mature / cyclical with project capex",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "1,204.61",
         "unit": "RM m",
@@ -1016,6 +1040,7 @@
       "region": "Philippines",
       "sector": "Copper-gold-silver mining and exploration (with an oil and gas associate)",
       "lifecycle": "Mature / cyclical with project capex",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "51,752.47",
         "unit": "PHP m",
@@ -1084,6 +1109,7 @@
       "region": "Philippines",
       "sector": "Copper mining and mineral development",
       "lifecycle": "Mature / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "46,772.26",
         "unit": "PHP m",
@@ -1152,6 +1178,7 @@
       "region": "Brazil",
       "sector": "Chromium and silicon ferroalloys, mining and lime",
       "lifecycle": "Mature / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "2,039.00",
         "unit": "BRL m",
@@ -1242,6 +1269,7 @@
       "region": "Brazil",
       "sector": "Grain silos and storage systems",
       "lifecycle": "Mature / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "1,346.10",
         "unit": "BRL m",
@@ -1327,6 +1355,7 @@
       "region": "Peru",
       "sector": "Cement, lime, concrete and prefabricated products",
       "lifecycle": "Mature / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "2,649.18",
         "unit": "PEN m",
@@ -1419,6 +1448,7 @@
       "region": "South Africa",
       "sector": "Cement, lime, aggregates and readymix",
       "lifecycle": "Mature / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "12,771.95",
         "unit": "ZAR m",
@@ -1505,6 +1535,7 @@
       "region": "South Africa",
       "sector": "Open-pit mining and materials: iron ore, manganese, anthracite, industrial minerals, aggregates and cement",
       "lifecycle": "Mature / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "5,339.51",
         "unit": "ZAR m",
@@ -1586,6 +1617,7 @@
       "region": "Europe",
       "sector": "Integrated iron and steel: coke, sinter and blast furnace, steelmaking, rail and profile rolling, railway wheels",
       "lifecycle": "Mature / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "37,035.60",
         "unit": "TRY m",
@@ -1674,6 +1706,7 @@
       "region": "Europe",
       "sector": "Scrap-based electric-arc steelmaking and long steel products, with scrap processing, non-ferrous metals and graphite-electrode operations",
       "lifecycle": "Cyclical / turnaround",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "1,240.82",
         "unit": "PLN m",
@@ -1777,6 +1810,7 @@
       "region": "Europe",
       "sector": "Aluminium and copper rolling, extrusion and recycling",
       "lifecycle": "Mature / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "1,315.17",
         "unit": "EUR m",
@@ -1862,6 +1896,7 @@
       "region": "Middle East",
       "sector": "Cement",
       "lifecycle": "Mature / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "766.70",
         "unit": "SAR m",
@@ -1945,6 +1980,7 @@
       "region": "Middle East",
       "sector": "Cement",
       "lifecycle": "Mature / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "21,282.30",
         "unit": "EGP m",
@@ -2022,6 +2058,7 @@
       "region": "Africa",
       "sector": "Glass packaging",
       "lifecycle": "Mature / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "306,882.81",
         "unit": "NGN m",
@@ -2130,6 +2167,7 @@
       "region": "Europe",
       "sector": "Glass packaging",
       "lifecycle": "Mature / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "393.31",
         "unit": "CHF m",
@@ -2225,6 +2263,7 @@
       "region": "Europe",
       "sector": "Stainless-steel tubes",
       "lifecycle": "Mature / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "335.99",
         "unit": "EUR m",
@@ -2303,6 +2342,7 @@
       "region": "Europe",
       "sector": "Electrical connectors and tools",
       "lifecycle": "Mature / quality compounder",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "1324.30",
         "unit": "EUR m",
@@ -2393,6 +2433,7 @@
       "region": "Europe",
       "sector": "Crude oil pipeline transport",
       "lifecycle": "Mature / regulated utility",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "668.36",
         "unit": "RON m",
@@ -2484,6 +2525,7 @@
       "region": "Africa",
       "sector": "Agricultural estates (avocado, macadamia, tea, blueberries)",
       "lifecycle": "Mature / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "8,491.70",
         "unit": "KES m",
@@ -2586,6 +2628,7 @@
       "region": "South Asia",
       "sector": "Cement manufacturing",
       "lifecycle": "Mature / cyclical",
+      "lifecycle_state": "in-universe",
       "market_cap": {
         "value": "140,695.32",
         "unit": "PKR m",

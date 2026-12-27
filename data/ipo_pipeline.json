@@ -1,5 +1,5 @@
 {
-  "note": "IPO pipeline watch. Free sources only: regulator filing pages, exchange listing outlines and regulator press releases. Each row shows the size or raise as the filing states it, the filing or approval date, and the source with the date that source published it. Approval rows also show the approval date, any approval expiry the source's own rule gives, and staleness: open while the approval is unexpired and no listing has happened, and lapsed when the expiry date is on or before the watch as-of date. Currencies are not converted unless the source gives both figures. A row with no primary source or no source date is not added. Filing date is the date of the filing or approval named by the source. This is a watch list, not investment advice.",
+  "note": "IPO pipeline watch. Free sources only: regulator filing pages, exchange listing outlines and regulator press releases. Each row shows the size or raise as the filing states it, the filing or approval date, and the source with the date that source published it. Approval rows also show the approval date, any approval expiry the source's own rule gives, and staleness: open while the approval is unexpired and no listing has happened, and lapsed when the expiry date is on or before the watch as-of date. Currencies are not converted unless the source gives both figures. A row with no primary source or no source date is not added. Filing date is the date of the filing or approval named by the source. This is a watch list, not investment advice. A row with a scheduled listing date after the as-of date is waiting for a known day and stays open; if the source states no scheduled listing date, the field is null and the row copy says so. Each row has one lifecycle_state: pipeline while it is in the watch; when it lists, the new ledger row names the pipeline row it came from and the pipeline row names the ledger row it became.",
   "as_of": "2026-12-27",
   "approval_rule_note": "Saudi CMA approval lapses if the offering and listing are not completed within six months of the board resolution",
   "approval_rule_source_title": "Saudi CMA approval notice, 30 June 2026",
@@ -20,7 +20,10 @@
       "source_type": "Regulator filing page",
       "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/chandan-steel-limited-udrhp-1_106383.html",
       "source_date": "2026-12-21",
-      "staleness": "open"
+      "staleness": "open",
+      "scheduled_listing_date": null,
+      "lifecycle_state": "pipeline",
+      "became_company_id": null
     },
     {
       "id": "IPO02",
@@ -37,7 +40,10 @@
       "source_type": "Regulator filing page",
       "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/saffron-speciality-papers-limited-drhp_106407.html",
       "source_date": "2026-12-18",
-      "staleness": "open"
+      "staleness": "open",
+      "scheduled_listing_date": null,
+      "lifecycle_state": "pipeline",
+      "became_company_id": null
     },
     {
       "id": "IPO03",
@@ -54,7 +60,10 @@
       "source_type": "Regulator filing page",
       "source_url": "https://englishdart.fss.or.kr/dsbh001/main.do?rcpNo=20261216000283",
       "source_date": "2026-12-16",
-      "staleness": "open"
+      "staleness": "open",
+      "scheduled_listing_date": null,
+      "lifecycle_state": "pipeline",
+      "became_company_id": null
     },
     {
       "id": "IPO04",
@@ -71,7 +80,10 @@
       "source_type": "Regulator filing page",
       "source_url": "https://englishdart.fss.or.kr/dsbh001/main.do?rcpNo=20261224000178",
       "source_date": "2026-12-24",
-      "staleness": "open"
+      "staleness": "open",
+      "scheduled_listing_date": null,
+      "lifecycle_state": "pipeline",
+      "became_company_id": null
     },
     {
       "id": "IPO05",
@@ -92,7 +104,10 @@
       "approval_expiry": null,
       "approval_rule": "no_expiry_stated",
       "approval_note": "JPX outline dated 2026-12-24 gives TSE listing approval, states no expiry period, and gives a scheduled listing date of 2027-02-03.",
-      "staleness": "open"
+      "staleness": "open",
+      "scheduled_listing_date": "2027-02-03",
+      "lifecycle_state": "pipeline",
+      "became_company_id": null
     },
     {
       "id": "IPO06",
@@ -113,7 +128,10 @@
       "approval_expiry": null,
       "approval_rule": "no_expiry_stated",
       "approval_note": "JPX outline dated 2026-12-25 gives TSE listing approval, states no expiry period, and gives a scheduled listing date of 2027-02-02.",
-      "staleness": "open"
+      "staleness": "open",
+      "scheduled_listing_date": "2027-02-02",
+      "lifecycle_state": "pipeline",
+      "became_company_id": null
     },
     {
       "id": "IPO07",
@@ -134,7 +152,10 @@
       "approval_expiry": "2026-12-29",
       "approval_rule": "six_months_from_board_resolution",
       "approval_note": "CMA Board resolution dated 2026-06-29; approval valid for six months from the resolution date; approval expiry 2026-12-29.",
-      "staleness": "open"
+      "staleness": "open",
+      "scheduled_listing_date": null,
+      "lifecycle_state": "pipeline",
+      "became_company_id": null
     },
     {
       "id": "IPO08",
@@ -155,7 +176,10 @@
       "approval_expiry": "2026-12-29",
       "approval_rule": "six_months_from_board_resolution",
       "approval_note": "CMA Board resolution dated 2026-06-29; approval valid for six months from the resolution date; approval expiry 2026-12-29.",
-      "staleness": "open"
+      "staleness": "open",
+      "scheduled_listing_date": null,
+      "lifecycle_state": "pipeline",
+      "became_company_id": null
     },
     {
       "id": "IPO09",
@@ -176,7 +200,10 @@
       "approval_expiry": "2026-12-24",
       "approval_rule": "six_months_from_board_resolution",
       "approval_note": "CMA Board resolution dated 2026-06-24; approval valid for six months from the resolution date; approval expiry 2026-12-24.",
-      "staleness": "lapsed"
+      "staleness": "lapsed",
+      "scheduled_listing_date": null,
+      "lifecycle_state": "pipeline",
+      "became_company_id": null
     }
   ]
 }
