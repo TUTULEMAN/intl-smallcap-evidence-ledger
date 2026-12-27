@@ -15,7 +15,10 @@ Checks:
     the underlying assets and checks, and the low-diversity rule holds when
     one source or one country supplies more than half of checked assets;
   * physical_changes_claimed is 0 and no page or data file makes an
-    affirmative physical-change claim while the honest labels remain.
+    affirmative physical-change claim while the honest labels remain;
+  * every asset_type is a neutral plant type with no change or expansion
+    wording (under construction, expansion, raising capacity, completion,
+    line N, new plant).
 
 Every per-asset failure line names the asset id and the field it failed on.
 
@@ -27,7 +30,8 @@ the matching sha256:
   * remove one ungeocoded asset's reason code;
   * move one checked coordinate outside its country bounding box;
   * claim a physical change in the data field, in a data note, and on the
-    page (app.js).
+    page (app.js);
+  * add change or expansion wording to one asset_type in assets.geo.json.
 
 Run: python3 scripts/check_physical_layer.py [--check-only]
 Exit 0 = every check and proof passes. Exit 1 = at least one failure.
@@ -135,6 +139,25 @@ CLAIM_PATTERNS = [
     ),
 ]
 NEGATION_RE = re.compile(r"\b(?:no|not|never|without|nothing|neither|nor|none)\b", re.I)
+
+# asset_type is a neutral plant type only. Change or expansion wording belongs
+# in the cited source_note, never in the type label beside the honest card note.
+ASSET_TYPE_CHANGE_PATTERNS = [
+    ("under construction", re.compile(r"\bunder\s+construction\b", re.I)),
+    ("expansion", re.compile(r"\bexpans(?:ion|ions|ionary|ive)?\b|\bexpand(?:s|ed|ing)?\b", re.I)),
+    ("raising capacity", re.compile(r"\brais(?:e|es|ed|ing)\b[^.;]{0,80}\bcapacity\b", re.I)),
+    (
+        "capacity increase",
+        re.compile(
+            r"\b(?:increase[sd]?|increasing|boost(?:s|ed)?|boosting|double[sd]?|doubling|grow(?:s|ing)?|grew)\b"
+            r"[^.;]{0,80}\bcapacity\b",
+            re.I,
+        ),
+    ),
+    ("completion", re.compile(r"\bcomplet(?:e|es|ed|ing|ion)\b", re.I)),
+    ("line N", re.compile(r"\bline\s+(?:\d+|[ivxlcdm]+)\b", re.I)),
+    ("new plant", re.compile(r"\bnew\s+(?:plant|plants|kiln|kilns|line|lines|facility|facilities|factory|factories|mill|mills)\b", re.I)),
+]
 
 
 def load_json(path):
@@ -289,6 +312,18 @@ def validate():
         if not isinstance(a, dict):
             continue
         aid = a.get("id") or "?"
+        asset_type = a.get("asset_type")
+        if not isinstance(asset_type, str) or not asset_type.strip():
+            fail_asset(aid, "asset_type", "missing neutral asset_type text")
+        else:
+            for label, rx in ASSET_TYPE_CHANGE_PATTERNS:
+                m = rx.search(asset_type)
+                if m:
+                    fail_asset(
+                        aid,
+                        "asset_type",
+                        f"change or expansion wording ({label}): {m.group(0)!r} in {asset_type!r}",
+                    )
         for path, text in iter_strings(a):
             for hit in claim_violations(text):
                 fail_asset(aid, path, f"affirmative physical-change claim: {hit!r}")
@@ -827,6 +862,16 @@ def mutate_claim_page(text):
     return "page app.js field physical_change_claim", text.replace(old, new, 1)
 
 
+def mutate_asset_type_change(assets):
+    aid = "cmsb-mambong-cement"
+    asset = next((a for a in assets["assets"] if isinstance(a, dict) and a.get("id") == aid), None)
+    if asset is None:
+        asset = assets["assets"][0]
+        aid = asset.get("id") or "?"
+    asset["asset_type"] = str(asset.get("asset_type") or "") + "; new plant under construction for 2027 completion, raising capacity"
+    return f"asset {aid} field asset_type"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check-only", action="store_true", help="run checks without mutation proofs")
@@ -851,6 +896,7 @@ def main():
             mutation_proof("honest-label data field claims a physical change", CHECKS_REL, mutate_claim_flag, proofs)
             mutation_proof("honest-label data asset note claims a physical change", CHECKS_REL, mutate_claim_note, proofs)
             mutation_proof("honest-label page app.js claims a physical change", APP_REL, mutate_claim_page, proofs)
+            mutation_proof("honest-label asset_type claims change or expansion", ASSETS_REL, mutate_asset_type_change, proofs)
         except Exception as e:  # noqa: BLE001
             print(f"FAIL: {CHECKS_REL} field mutation_proof: {e}")
             print("check_physical_layer.py: FAIL (mutation proof did not hold)")

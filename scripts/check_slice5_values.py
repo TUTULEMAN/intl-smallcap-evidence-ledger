@@ -252,7 +252,7 @@ def main():
     for i, old in enumerate(base_assets):
         if i >= len(cur_assets):
             break
-        physical_keys = {"unchecked_reason", "unchecked_note", "geocode_query", "source_note", "coord_source", "coord_source_url", "lat", "lon"}
+        physical_keys = {"asset_type", "unchecked_reason", "unchecked_note", "geocode_query", "source_note", "coord_source", "coord_source_url", "lat", "lon"}
         cur_core = {k: v for k, v in cur_assets[i].items() if k not in physical_keys} if isinstance(cur_assets[i], dict) else cur_assets[i]
         old_core = {k: v for k, v in old.items() if k not in physical_keys}
         if cur_core != old_core:
