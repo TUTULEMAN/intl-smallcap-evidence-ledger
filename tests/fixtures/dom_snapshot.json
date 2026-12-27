@@ -39514,13 +39514,8 @@
       "view": "physical",
       "file": "data/assets.geo.json",
       "field": "assets[38].asset_type",
-      "tokens": [
-        "2",
-        "6,000",
-        "2027",
-        "1.9"
-      ],
-      "text": "Integrated limestone quarry, clinker and cement plant; Clinker Line 2 (6,000 tonnes/day) under construction for 2027 completion, raising clinker capacity to 1.9 million tonnes/year"
+      "tokens": [],
+      "text": "Integrated limestone quarry, clinker and cement plant"
     },
     {
       "view": "physical",

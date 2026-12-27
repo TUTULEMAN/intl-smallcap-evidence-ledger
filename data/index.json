@@ -7,8 +7,8 @@
   "files": [
     {
       "path": "data/assets.geo.json",
-      "sha256": "fe9b9e16d8efdfd8d2089757df7d995aa61300f9ef24154f1424546193319ce3",
-      "bytes": 139295,
+      "sha256": "c6580caf65b1aa8c30b04b43df35c427018b1630bf3ed73385862d0fc5fbc4ab",
+      "bytes": 139168,
       "as_of": "2026-12-27"
     },
     {
@@ -61,8 +61,8 @@
     },
     {
       "path": "data/companies/cmsb.json",
-      "sha256": "983e55fddac631b9272711cdc02421038e79d81292e271ab9b0306d5aeb51fab",
-      "bytes": 21753,
+      "sha256": "65c7eb3c61520f0a45303833af3ac2cf579f83c78887ae0ed819d1dd7f08f142",
+      "bytes": 21626,
       "as_of": "2026-12-27"
     },
     {
@@ -325,19 +325,19 @@
     },
     {
       "path": "data/physical_checks.json",
-      "sha256": "826e4cc88414a93999ece72b6974b834169bc4767bb27b83de731d49d71acef1",
-      "bytes": 164607,
+      "sha256": "8f1232eba66ace175e9948714a4ccd392112dd7b99b8fbeb408d48a58f7a66cc",
+      "bytes": 164480,
       "as_of": "2026-12-27"
     },
     {
       "path": "data/provenance.json",
-      "sha256": "3b8cc78d87279d2d5da9088fd0c81511b0eecc07fab5f230ea3877f104d24f95",
-      "bytes": 23046826,
+      "sha256": "1563a922543cd4c8b1ed3f66e919d447f6f37ee69c5ed3a46603b96837b0ec1c",
+      "bytes": 23045677,
       "as_of": "2026-12-27"
     },
     {
       "path": "data/provenance_build.json",
-      "sha256": "ca91a5168fe3360b33905e07604431cc46db4fcd2cf6be9aa038bdc889032a3b",
+      "sha256": "e0249d57fa4c51e39a9292b2e9bdee800187617904cddeb8dfb417c5d118f1ad",
       "bytes": 64,
       "as_of": "2026-12-27"
     },
