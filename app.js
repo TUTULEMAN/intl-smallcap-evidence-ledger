@@ -15,7 +15,7 @@
     "data/companies.json": ["name", "ticker", "exchange", "country", "sector", "lifecycle", "lifecycle_state", "from_pipeline_id", "exit_reason", "exit_date", "exit_source_title", "exit_source_url", "thesis", "kill_criteria", "market_cap.value", "market_cap.unit", "market_cap.as_of", "market_cap.note", "free_float.value", "free_float.note"],
     "data/assets.geo.json": ["name", "asset_type", "location", "source_note"],
     "data/evidence.json": ["date", "date_as_of", "category", "event_type", "source_type", "title_original", "summary_en", "magnitude_text", "confidence", "confidence_note", "thesis_effect", "decisions", "extra_sources.label", "source_url"],
-    "data/physical_checks.json": ["method", "note", "point_source", "geocoded.matched"],
+    "data/physical_checks.json": ["method", "note", "point_source", "geocoded.matched", "coverage.classification.reason", "denominator_30d.note"],
     "data/ipo_pipeline.json": ["company", "country", "exchange", "status", "filing_date", "size_text", "size_value", "size_unit", "size_note", "source_title", "source_type", "source_url", "source_date", "approval_date", "approval_expiry", "approval_note", "staleness", "scheduled_listing_date", "lifecycle_state", "became_company_id", "approval_rule_note", "approval_rule_source_title", "approval_rule_source_url", "note", "as_of"]
   };
   /* RENDERED_TEXT_FIELDS_END */
@@ -609,6 +609,24 @@
       const pointHtml = pointField ? `<span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, pointField))}">${esc(pointSrc)}</span>` : esc(pointSrc);
       const matchedHtml = ch.geocoded && ch.geocoded.matched ? `<span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "geocoded.matched"))}">${esc(ch.geocoded.matched)}</span>` : "";
       const geoNote = ch.geocoded ? `Point source: ${pointHtml} (town or street centroid, not the plant polygon): ${matchedHtml}.` : `Point source: ${pointHtml} (not the plant polygon for every asset).`;
+      const months = Array.isArray(s.monthly) ? s.monthly : [];
+      const maxScenes = Math.max(1, ...months.map((m) => Number(m.scenes) || 0));
+      const monthNames = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+      const strip = months.map((m, i) => {
+        const total = Number(m.scenes) || 0;
+        const clear = Number(m.clear_scenes) || 0;
+        const totalH = Math.round(total / maxScenes * 100);
+        const clearH = Math.round(clear / maxScenes * 100);
+        const title = `${m.month}: ${total} scenes, ${clear} clear scenes` + (m.latest_clear_date ? `, latest clear ${m.latest_clear_date}` : "");
+        return `<div class="pf-month" data-month="${esc(m.month)}" data-scenes="${esc(total)}" data-clear="${esc(clear)}" title="${esc(title)}"><div class="pf-pair"><i class="pf-total" style="height:${totalH}%"></i><i class="pf-clear" style="height:${clearH}%"></i></div><span class="pf-ml">${esc(monthNames[i] || "")}</span></div>`;
+      }).join("");
+      const latestClear = s.latest_clear_date;
+      const latestClearHtml = latestClear ? `<span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.latest_clear_date"))}">${esc(latestClear)}</span>` : "none in the window";
+      const monthDetails = `<details class="pf-months" data-pf-asset="${esc(a.id)}">
+        <summary>Monthly strip: scenes vs clear scenes · latest clear ${latestClearHtml}</summary>
+        <div class="pf-strip" role="img" aria-label="Monthly Sentinel-2 scenes and clear scenes for ${esc(a.name)}">${strip}</div>
+        <div class="pf-legend"><span><i class="pf-key pf-key-total"></i>scenes</span><span><i class="pf-key pf-key-clear"></i>clear scenes</span><span class="pf-src">Source: <a href="${esc(a.source)}" target="_blank" rel="noopener noreferrer">cited asset source ↗</a> · <a href="https://earth-search.aws.element84.com/v1/search" target="_blank" rel="noopener noreferrer">Earth Search STAC ↗</a></span></div>
+      </details>`;
       obs = `<div class="obs">
         <div><span class="k">STATUS:</span> free Sentinel-2 L2A scenes exist over the registered point</div>
         <div><span class="k">SCENES IN 90-DAY WINDOW:</span> ${s.count_capped === true ? "at least " : ""}<span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.scenes_in_window"))}">${s.scenes_in_window}</span> (${s.count_capped === true ? "at least " : ""}<span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.scenes_under_30pct_cloud"))}">${s.scenes_under_30pct_cloud}</span> with cloud cover under <span data-pf="data/physical_checks.json" data-pd="constants.cloud_cover_threshold_pct">${esc(D.checks.constants.cloud_cover_threshold_pct)}</span>%)</div>
@@ -618,13 +636,14 @@
         <div><span class="k">POINT:</span> ${coords}</div>
         <div><span class="k">CHECK AS-OF:</span> <span data-pf="data/physical_checks.json" data-pd="as_of">${esc(D.checks.as_of)}</span></div>
       </div>
+      ${monthDetails}
       <div class="small">${geoNote} Scenes are counted within about 650 m of this point.</div>
       <div class="claim"><b>No physical change claimed.</b> Change detection (footprint, yard, stockpile, construction stage) was not run. A free image being available is not evidence of activity or idleness.</div>`;
     } else {
-      obs = `<div class="obs"><div><span class="k">STATUS:</span> asset registered, no free image check yet</div><div><span class="k">REASON:</span> <span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "note"))}">${esc(ch.note || "no verified address or coordinates")}</span></div></div>
+      obs = `<div class="obs"><div><span class="k">STATUS:</span> asset registered, no free image check yet</div><div><span class="k">REASON:</span> <span class="pf-reason" data-reason-code="${esc(ch.reason_code || "")}" data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "note"))}">${esc(ch.note || "no verified address or coordinates")}</span></div></div>
       <div class="claim"><b>No physical observation.</b> The asset is registered from the cited source only. No image was checked, so nothing is claimed about the site.</div>`;
     }
-    return `<div class="asset ${cls}">
+    return `<div class="asset ${cls}" data-asset="${esc(a.id)}" data-status="${esc(ch.status || "")}">
       <div class="name"><span data-pf="data/assets.geo.json" data-pd="${esc(asPath(a, "name"))}">${esc(a.name)}</span></div>
       <div class="where"><span data-pf="data/companies.json" data-pd="${esc(coPath(c, "name"))}">${esc(c.name)}</span> (<span data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.ticker)}</span>, <span data-pf="data/companies.json" data-pd="${esc(coPath(c, "country"))}">${esc(c.country)}</span>) · <span data-pf="data/assets.geo.json" data-pd="${esc(asPath(a, "asset_type"))}">${esc(a.asset_type)}</span> · <span data-pf="data/assets.geo.json" data-pd="${esc(asPath(a, "location"))}">${esc(a.location)}</span></div>
       ${obs}
@@ -634,12 +653,17 @@
 
   function viewPhysical() {
     const checked = D.assets.assets.filter((a) => (check(a.id) || {}).status === "checked").length;
+    const cov = D.checks.coverage || {};
+    const covCls = cov.classification || {};
+    const denom = D.checks.denominator_30d || {};
     let h = `<h1>Physical Reality</h1>
     <p class="sub">Asset-heavy names only. This view does one thing with free data: it asks the open Sentinel-2 archive whether scenes exist within about 650 m of the recorded point for each registered asset.
     The point comes from OpenStreetMap Nominatim or from another published source named on the card (official site map, public map place data, Global Energy Monitor wiki or GLEIF). It is not the plant polygon for every asset. That is an <strong>availability check</strong>, not change detection. <strong>No physical change is claimed anywhere on this page.</strong></p>
     <div class="panel">
       <div class="note"><strong>Method (as of <span data-pf="data/physical_checks.json" data-pd="as_of">${esc(D.checks.as_of)}</span>):</strong> <span data-pf="data/physical_checks.json" data-pd="method">${esc(D.checks.method)}</span></div>
-      <div class="note" style="margin-top:6px"><strong>Result:</strong> <span data-pf="data/physical_checks.json" data-pd="assets.checked_count">${checked}</span> of <span data-pf="data/assets.geo.json" data-pd="assets.length">${D.assets.assets.length}</span> registered assets have free Sentinel-2 scenes within about 650 m of the recorded point in the last 90 days; the rest are marked <em>asset registered, no free image check yet</em>. The point is not the plant polygon for every asset; each card names the point source and shows the matched place name where OpenStreetMap Nominatim was used.</div>
+      <div class="note" style="margin-top:6px"><strong>Result:</strong> <span data-pf="data/physical_checks.json" data-pd="assets.checked_count">${checked}</span> of <span data-pf="data/assets.geo.json" data-pd="assets.length">${D.assets.assets.length}</span> registered assets have free Sentinel-2 scenes within about 650 m of the recorded point in the last 90 days; the rest are marked <em>asset registered, no free image check yet</em> and each shows its named reason. The point is not the plant polygon for every asset; each checked card names the point source, shows the matched place name where OpenStreetMap Nominatim was used, and opens a month-by-month bar strip for the last calendar year with scenes, clear scenes and the latest clear scene date.</div>
+      <div class="note" style="margin-top:6px"><strong>Coverage:</strong> <span data-pf="data/physical_checks.json" data-pd="coverage.checked">${esc(cov.checked)}</span> of <span data-pf="data/physical_checks.json" data-pd="coverage.total">${esc(cov.total)}</span> registered assets are checked; classification: <strong><span data-pf="data/physical_checks.json" data-pd="coverage.classification.label">${esc(covCls.label)}</span></strong>. <span data-pf="data/physical_checks.json" data-pd="coverage.classification.reason">${esc(covCls.reason)}</span></div>
+      <div class="note" style="margin-top:6px"><strong>Last 30 days, external denominator:</strong> <span data-pf="data/physical_checks.json" data-pd="denominator_30d.note">${esc(denom.note)}</span></div>
       <div class="note warn" style="margin-top:6px"><strong>What this is not:</strong> no footprint, yard, stockpile, ship or construction measurement was run. No claim is made that a plant is busy, idle, expanding or damaged. Free optical scenes are cloud dependent; the Sentinel-2 revisit is nominal at about <span data-pf="data/physical_checks.json" data-pd="constants.nominal_revisit_days">${esc(D.checks.constants.nominal_revisit_days)}</span> days, and cloud cover and high-latitude winter light can leave gaps. Commercial imagery (Planet, SkySat, SAR) was not bought or used.</div>
     </div>
     <h2>Registered assets <span class="count"><span data-pf="data/assets.geo.json" data-pd="assets.length">${D.assets.assets.length}</span> assets · <span data-pf="data/companies.json" data-pd="companies.length">${D.companies.length}</span> companies</span></h2>

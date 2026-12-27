@@ -50,9 +50,10 @@ to buy, sell, or hold any security.
    asset with `id`, `company_id`, `name`, `location`, `asset_type`, `source` and
    `source_note` (the source that names the location).
 4. **Physical checks** (`data/physical_checks.json`). Every registered asset
-   needs an entry: either a checked record with `point_source` and STAC fields,
-   or `status: "not_geocoded"` with a `note`. Do not assert plant states without
-   an observation record.
+   needs an entry: either a checked record with `point_source`, STAC fields and
+   the 12-calendar-month monthly series, or `status: "not_geocoded"` with a
+   named `reason_code` and a `note`. Do not assert plant states without an
+   observation record.
 5. **Rebuild provenance** with `python3 scripts/refresh.py` (or run
    `python3 scripts/build_provenance.py` after data edits) so the figures in
    `data/provenance.json`, the footer build commit and the static fixtures match.
@@ -93,8 +94,9 @@ python3 scripts/check_links.py --slow    # fetch every cited link; slow, non-gat
 
 The first is the single fast-gate runner used locally and by GitHub Actions. It
 runs `validate_data.py`, `check_doc_numbers.py`, `check_universe.py`,
-`check_ipo_pipeline.py`, `check_site.py`, `check_provenance.py --static`, every
-`check_slice*_values.py`, and `check_links.py --blocking`. Every gate blocks;
+`check_ipo_pipeline.py`, `check_physical_layer.py`, `check_site.py`,
+`check_provenance.py --static`, every `check_slice*_values.py`, and
+`check_links.py --blocking`. Every gate blocks;
 the summary prints each exit code and repeats the failing gate's own line. Run
 it until it exits 0.
 
@@ -118,6 +120,12 @@ so the build that printed the figure can be traced.
 
 ## Pull requests
 
+- **Build-commit check on pull requests.** `check_build_commit.py` compares the
+  footer commit with `git log -1 -- <served input files>`. On a pull request,
+  GitHub checks out a synthetic merge commit rather than the branch head, and a
+  branch that restores an input to main's content resolves to main's commit for
+  that path (the branch has no diff against main there). No special-casing is
+  used; this is how the commit lookup behaves on the PR merge ref.
 - Keep each pull request to one change: one company, one data refresh, or one
   code fix.
 - Describe the free, primary, dated source for every new figure in the pull

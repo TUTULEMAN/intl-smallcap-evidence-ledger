@@ -365,3 +365,23 @@ tr:hover td{background:#1a110c}
   .rank-card>div,.exc .rank-card>div{min-width:0}
   .pack-head{flex-wrap:wrap;gap:8px}
 }
+
+/* Physical Reality month-by-month strip inside each checked asset card. */
+.pf-months{margin:6px 0 2px;background:var(--bg3);border:1px solid var(--line);border-radius:4px;padding:4px 8px}
+.pf-months>summary{cursor:pointer;font-family:var(--mono);font-size:11px;color:var(--accent);list-style-position:inside}
+.pf-months>summary:hover{color:#fff}
+.pf-months[open]>summary{margin-bottom:5px}
+.pf-strip{display:flex;align-items:flex-end;gap:4px;height:42px;padding:2px 0 0}
+.pf-month{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:2px;flex:1 1 0;min-width:0;height:100%}
+.pf-pair{display:flex;align-items:flex-end;justify-content:center;gap:2px;height:30px;width:100%}
+.pf-pair i{display:block;width:5px;border-radius:1px 1px 0 0}
+.pf-total{background:#5a4030}
+.pf-clear{background:var(--accent)}
+.pf-ml{font-family:var(--mono);font-size:9px;color:var(--muted);line-height:1}
+.pf-legend{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:5px;font-family:var(--mono);font-size:10px;color:var(--muted)}
+.pf-legend>span{display:inline-flex;align-items:center;gap:4px}
+.pf-key{display:inline-block;width:6px;height:9px;border-radius:1px}
+.pf-key-total{background:#5a4030}
+.pf-key-clear{background:var(--accent)}
+.pf-legend a{color:var(--accent)}
+.pf-reason{color:var(--text)}

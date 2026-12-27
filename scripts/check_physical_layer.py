@@ -318,6 +318,20 @@ def validate():
                     f"FAIL: page {rel} field physical_change_label: expected the page to say no physical change is claimed and no change detection was run"
                 )
 
+    app_src = (ROOT / APP_REL).read_text(encoding="utf-8") if (ROOT / APP_REL).is_file() else ""
+    for field, needle, what in (
+        ("physical_ui.months", '<details class="pf-months"', "checked asset opens a month-by-month details strip"),
+        ("physical_ui.bars", 'class="pf-month"', "monthly strip renders month bars"),
+        ("physical_ui.clear_bars", 'class="pf-clear"', "monthly strip renders clear-scene bars"),
+        ("physical_ui.latest_clear", "stac.latest_clear_date", "monthly strip shows the latest clear date"),
+        ("physical_ui.row_source", "cited asset source", "monthly strip includes the cited source link"),
+        ("physical_ui.reason", 'class="pf-reason"', "unchecked assets render a reason element"),
+        ("physical_ui.coverage", 'data-pd="coverage.classification.label"', "page shows the coverage classification"),
+        ("physical_ui.denominator", 'data-pd="denominator_30d.note"', "page quotes the 30-day external denominator"),
+    ):
+        if needle not in app_src:
+            failures.append(f"FAIL: page {APP_REL} field {field}: expected {what} (missing {needle!r})")
+
     # --- per-asset checks -------------------------------------------------
     checked_count = 0
     unchecked_count = 0
