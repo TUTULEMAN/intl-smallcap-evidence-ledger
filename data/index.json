@@ -319,8 +319,8 @@
     },
     {
       "path": "data/link_allowlist.json",
-      "sha256": "63b0d72ddadce7ce152822031c96882e2b3f7bfa2bd9d960cd8f8900f327268d",
-      "bytes": 13106,
+      "sha256": "6552b23c97ad1b45a66d71519e8d23bad738cb633a1d5eb34844523ef5e80c4a",
+      "bytes": 13316,
       "as_of": "2026-12-27"
     },
     {
@@ -337,7 +337,7 @@
     },
     {
       "path": "data/provenance_build.json",
-      "sha256": "31300ab5cca20269d5b047b10ef79c9a313a20911b0d072cdd0b87f7ae9a0ef3",
+      "sha256": "2708b2c821017a30ed2cb8a35627073545edef09eb76d614363e1a9e437f4dfb",
       "bytes": 64,
       "as_of": "2026-12-27"
     },
