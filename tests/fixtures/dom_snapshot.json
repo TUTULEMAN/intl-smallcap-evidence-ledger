@@ -1,16 +1,16 @@
 {
   "note": "Saved DOM snapshot fixture for browser-free static provenance checks. Captured from the app.js render in the browser runner; regenerate after an intentional app.js or data change.",
-  "app_sha256": "58ffc3ba1dca64c9cf5a72f73ed3be2c66fd3b5f7d6228676078a9d7fd38516f",
-  "styles_sha256": "7c687417acc4447b07b9dd22cd59689f82ce28c3abc9e1d863a1dbb2c0c46a9e",
+  "app_sha256": "c8e48fd854175030958e64e93986cc4aa9d6bd042fc2e74195ca412fec3d3c14",
+  "styles_sha256": "77f2ccfd1a29979b6c1874eeaf850d82bac3f04fe6e7808ca8dcd0a7aeeaa522",
   "stringBindings": [
     {
       "view": "changed",
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "changed",
@@ -26,9 +26,9 @@
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "changed",
@@ -735,9 +735,9 @@
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "changed",
@@ -747,27 +747,30 @@
         "2",
         "2",
         "650",
-        "90"
+        "90",
+        "12",
+        "30",
+        "20"
       ],
-      "text": "Use recorded coordinates where present (from an official site map, public map place data, Global Energy Monitor wiki or GLEIF, named per asset); otherwise geocode the published address once with OpenStreetMap Nominatim (ODbL). Then query Earth Search STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last 90 days; follow STAC next links so counts are complete. Records availability only. No change detection was run and no physical change is claimed."
+      "text": "Use recorded coordinates where present (from an official site map, public map place data, Global Energy Monitor wiki or GLEIF, named per asset); otherwise geocode the published address once with OpenStreetMap Nominatim (ODbL). Then query Earth Search STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last 90 days; follow STAC next links so counts are complete. Query the same search for each calendar month of the last 12 months to record monthly scene counts, clear-scene counts and the latest clear scene date. For the last 30 days, quote the STAC service numberMatched count beside our unique-scene count for the same search; state and explain any gap over 20 percent without picking one. Records availability only. No change detection was run and no physical change is claimed."
     },
     {
       "view": "changed",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     },
     {
       "view": "dec-Enter",
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "dec-Enter",
@@ -1280,18 +1283,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     },
     {
       "view": "dec-Hold",
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "dec-Hold",
@@ -3362,18 +3365,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     },
     {
       "view": "dec-Add",
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "dec-Add",
@@ -3652,18 +3655,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     },
     {
       "view": "dec-Trim",
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "dec-Trim",
@@ -3754,18 +3757,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     },
     {
       "view": "dec-Exit",
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "dec-Exit",
@@ -4201,18 +4204,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     },
     {
       "view": "ledger",
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "ledger",
@@ -17890,18 +17893,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     },
     {
       "view": "universe",
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "universe",
@@ -20045,18 +20048,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     },
     {
       "view": "pipeline",
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "pipeline",
@@ -20540,36 +20543,36 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     },
     {
       "view": "exited",
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "exited",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     },
     {
       "view": "contracts",
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "contracts",
@@ -31953,18 +31956,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     },
     {
       "view": "monday",
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "monday",
@@ -33215,64 +33218,210 @@
     {
       "view": "monday",
       "file": "data/assets.geo.json",
-      "field": "assets[4].name",
+      "field": "assets[55].name",
       "tokens": [],
-      "text": "Onahama Refinery"
+      "text": "PPC De Hoek cement plant"
     },
     {
       "view": "monday",
       "file": "data/companies.json",
-      "field": "companies[3].name",
+      "field": "companies[29].name",
       "tokens": [],
-      "text": "Toho Zinc Co., Ltd."
+      "text": "PPC Ltd"
     },
     {
       "view": "monday",
       "file": "data/companies.json",
-      "field": "companies[3].ticker",
-      "tokens": [
-        "5707"
-      ],
-      "text": "5707"
+      "field": "companies[29].ticker",
+      "tokens": [],
+      "text": "PPC"
     },
     {
       "view": "monday",
       "file": "data/companies.json",
-      "field": "companies[3].country",
+      "field": "companies[29].country",
       "tokens": [],
-      "text": "Japan"
+      "text": "South Africa"
     },
     {
       "view": "monday",
       "file": "data/assets.geo.json",
-      "field": "assets[4].asset_type",
+      "field": "assets[55].asset_type",
       "tokens": [],
-      "text": "Zinc refinery / recycling"
+      "text": "Cement plant"
     },
     {
       "view": "monday",
       "file": "data/assets.geo.json",
-      "field": "assets[4].location",
-      "tokens": [
-        "10",
-        "971",
-        "8101,"
-      ],
-      "text": "10 Aza Yoshihama, Onahama, Iwaki, Fukushima 971-8101, Japan"
+      "field": "assets[55].location",
+      "tokens": [],
+      "text": "De Hoek, Western Cape, South Africa"
     },
     {
       "view": "monday",
       "file": "data/physical_checks.json",
-      "field": "assets.toho-onahama.stac.window_start",
+      "field": "assets.ppc-de-hoek-plant.stac.window_start",
       "tokens": [
-        "2026-09-27"
+        "2026-09-28"
       ],
-      "text": "2026-09-27"
+      "text": "2026-09-28"
     },
     {
       "view": "monday",
       "file": "data/physical_checks.json",
-      "field": "assets.toho-onahama.stac.window_end",
+      "field": "assets.ppc-de-hoek-plant.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-de-hoek-plant.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-25"
+      ],
+      "text": "2026-12-25"
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-de-hoek-plant.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "34",
+        "20261225",
+        "0",
+        "2"
+      ],
+      "text": "S2B_34HBJ_20261225_0_L2A"
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-de-hoek-plant.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-12-25"
+      ],
+      "text": "2026-12-25"
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-de-hoek-plant.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "34",
+        "20261225",
+        "0",
+        "2"
+      ],
+      "text": "S2B_34HBJ_20261225_0_L2A"
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27T05:11:50Z"
+      ],
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-de-hoek-plant.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-25"
+      ],
+      "text": "2026-12-25"
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-de-hoek-plant.point_source",
+      "tokens": [
+        "84"
+      ],
+      "text": "Global Energy Monitor wiki (exact WGS 84; PPC De Hoek SLP physical address PPC De Hoek Factory, De Hoek)"
+    },
+    {
+      "view": "monday",
+      "file": "data/assets.geo.json",
+      "field": "assets[55].source_note",
+      "tokens": [
+        "1",
+        "2026",
+        "59",
+        "84"
+      ],
+      "text": "PPC/Yellow Door Energy release PDF p.1 places PPC De Hoek in the Western Cape; PPC audited annual financial statements 2026 PDF p.59 refers to the De Hoek plant and the Riebeeck quarry supplying it. Global Energy Monitor wiki gives exact WGS 84 coordinates for the PPC De Hoek cement plant; PPC De Hoek Mine Social and Labour Plan gives the physical address at PPC De Hoek Factory, De Hoek. Point is the plant, not the full site polygon."
+    },
+    {
+      "view": "monday",
+      "file": "data/assets.geo.json",
+      "field": "assets[94].name",
+      "tokens": [],
+      "text": "Boffalora sopra Ticino glassworks"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[37].name",
+      "tokens": [],
+      "text": "Vetropack Holding AG"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[37].ticker",
+      "tokens": [],
+      "text": "VETN"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[37].country",
+      "tokens": [],
+      "text": "Switzerland"
+    },
+    {
+      "view": "monday",
+      "file": "data/assets.geo.json",
+      "field": "assets[94].asset_type",
+      "tokens": [],
+      "text": "Glass container production plant"
+    },
+    {
+      "view": "monday",
+      "file": "data/assets.geo.json",
+      "field": "assets[94].location",
+      "tokens": [],
+      "text": "Boffalora sopra Ticino (Milan), Italy"
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-boffalora-glassworks.stac.window_start",
+      "tokens": [
+        "2026-09-28"
+      ],
+      "text": "2026-09-28"
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-boffalora-glassworks.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-boffalora-glassworks.stac.latest_scene.datetime",
       "tokens": [
         "2026-12-26"
       ],
@@ -33281,130 +33430,51 @@
     {
       "view": "monday",
       "file": "data/physical_checks.json",
-      "field": "assets.toho-onahama.stac.latest_scene.datetime",
-      "tokens": [
-        "2026-12-24"
-      ],
-      "text": "2026-12-24"
-    },
-    {
-      "view": "monday",
-      "file": "data/physical_checks.json",
-      "field": "assets.toho-onahama.stac.latest_scene.id",
+      "field": "assets.vetropack-boffalora-glassworks.stac.latest_scene.id",
       "tokens": [
         "2",
-        "54",
-        "20261224",
+        "32",
+        "20261226",
         "0",
         "2"
       ],
-      "text": "S2C_54SVF_20261224_0_L2A"
+      "text": "S2C_32TMR_20261226_0_L2A"
     },
     {
       "view": "monday",
       "file": "data/physical_checks.json",
-      "field": "assets.toho-onahama.stac.lowest_cloud_scene.datetime",
+      "field": "assets.vetropack-boffalora-glassworks.stac.lowest_cloud_scene.datetime",
       "tokens": [
-        "2026-11-27"
+        "2026-12-06"
       ],
-      "text": "2026-11-27"
+      "text": "2026-12-06"
     },
     {
       "view": "monday",
       "file": "data/physical_checks.json",
-      "field": "assets.toho-onahama.stac.lowest_cloud_scene.id",
+      "field": "assets.vetropack-boffalora-glassworks.stac.lowest_cloud_scene.id",
       "tokens": [
         "2",
-        "54",
-        "20261127",
+        "32",
+        "20261206",
         "0",
         "2"
       ],
-      "text": "S2C_54SVF_20261127_0_L2A"
+      "text": "S2C_32TMR_20261206_0_L2A"
     },
     {
       "view": "monday",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     },
     {
       "view": "monday",
       "file": "data/physical_checks.json",
-      "field": "assets.toho-onahama.point_source",
-      "tokens": [],
-      "text": "Official Toho Zinc Onahama plant page map point"
-    },
-    {
-      "view": "monday",
-      "file": "data/assets.geo.json",
-      "field": "assets[4].source_note",
-      "tokens": [
-        "36.9483958",
-        "140.8738402"
-      ],
-      "text": "Official plant page. Map on the official page is centred on the plant at 36.9483958 N, 140.8738402 E. The earlier Nominatim town query matched the Onahama expressway interchange and was replaced by that point."
-    },
-    {
-      "view": "monday",
-      "file": "data/assets.geo.json",
-      "field": "assets[10].name",
-      "tokens": [],
-      "text": "Wiesloch-Walldorf press factory"
-    },
-    {
-      "view": "monday",
-      "file": "data/companies.json",
-      "field": "companies[9].name",
-      "tokens": [],
-      "text": "Heidelberger Druckmaschinen AG"
-    },
-    {
-      "view": "monday",
-      "file": "data/companies.json",
-      "field": "companies[9].ticker",
-      "tokens": [],
-      "text": "HDD"
-    },
-    {
-      "view": "monday",
-      "file": "data/companies.json",
-      "field": "companies[9].country",
-      "tokens": [],
-      "text": "Germany"
-    },
-    {
-      "view": "monday",
-      "file": "data/assets.geo.json",
-      "field": "assets[10].asset_type",
-      "tokens": [],
-      "text": "Printing press factory"
-    },
-    {
-      "view": "monday",
-      "file": "data/assets.geo.json",
-      "field": "assets[10].location",
-      "tokens": [
-        "69168"
-      ],
-      "text": "Gutenbergring, 69168 Wiesloch, Germany"
-    },
-    {
-      "view": "monday",
-      "file": "data/physical_checks.json",
-      "field": "assets.heidelberg-wiesloch.stac.window_start",
-      "tokens": [
-        "2026-09-27"
-      ],
-      "text": "2026-09-27"
-    },
-    {
-      "view": "monday",
-      "file": "data/physical_checks.json",
-      "field": "assets.heidelberg-wiesloch.stac.window_end",
+      "field": "assets.vetropack-boffalora-glassworks.stac.latest_clear_date",
       "tokens": [
         "2026-12-26"
       ],
@@ -33413,137 +33483,94 @@
     {
       "view": "monday",
       "file": "data/physical_checks.json",
-      "field": "assets.heidelberg-wiesloch.stac.latest_scene.datetime",
-      "tokens": [
-        "2026-12-24"
-      ],
-      "text": "2026-12-24"
-    },
-    {
-      "view": "monday",
-      "file": "data/physical_checks.json",
-      "field": "assets.heidelberg-wiesloch.stac.latest_scene.id",
-      "tokens": [
-        "2",
-        "32",
-        "20261224",
-        "0",
-        "2"
-      ],
-      "text": "S2B_32UMV_20261224_0_L2A"
-    },
-    {
-      "view": "monday",
-      "file": "data/physical_checks.json",
-      "field": "assets.heidelberg-wiesloch.stac.lowest_cloud_scene.datetime",
-      "tokens": [
-        "2026-11-14"
-      ],
-      "text": "2026-11-14"
-    },
-    {
-      "view": "monday",
-      "file": "data/physical_checks.json",
-      "field": "assets.heidelberg-wiesloch.stac.lowest_cloud_scene.id",
-      "tokens": [
-        "2",
-        "32",
-        "20261114",
-        "0",
-        "2"
-      ],
-      "text": "S2B_32UMV_20261114_0_L2A"
-    },
-    {
-      "view": "monday",
-      "file": "data/physical_checks.json",
-      "field": "as_of",
-      "tokens": [
-        "2026-12-26T14:33:17Z"
-      ],
-      "text": "2026-12-26T14:33:17Z"
-    },
-    {
-      "view": "monday",
-      "file": "data/physical_checks.json",
-      "field": "assets.heidelberg-wiesloch.point_source",
+      "field": "assets.vetropack-boffalora-glassworks.point_source",
       "tokens": [],
       "text": "OpenStreetMap Nominatim (ODbL)"
     },
     {
       "view": "monday",
       "file": "data/physical_checks.json",
-      "field": "assets.heidelberg-wiesloch.geocoded.matched",
+      "field": "assets.vetropack-boffalora-glassworks.geocoded.matched",
       "tokens": [
-        "69168,"
+        "20013,"
       ],
-      "text": "Gutenbergring, Wiesloch, Frauenweiler, Wiesloch, VVG der Stadt Wiesloch, Rhein-Neckar-Kreis, Baden-Württemberg, 69168, Deutschland"
+      "text": "Via Magenta, Boffalora sopra Ticino, Milano, Lombardia, 20013, Italia"
     },
     {
       "view": "monday",
       "file": "data/assets.geo.json",
-      "field": "assets[10].source_note",
-      "tokens": [],
-      "text": "Official site page: largest printing press factory."
-    },
-    {
-      "view": "monday",
-      "file": "data/assets.geo.json",
-      "field": "assets[12].name",
-      "tokens": [],
-      "text": "Vierema factory"
-    },
-    {
-      "view": "monday",
-      "file": "data/companies.json",
-      "field": "companies[11].name",
-      "tokens": [],
-      "text": "Ponsse Plc"
-    },
-    {
-      "view": "monday",
-      "file": "data/companies.json",
-      "field": "companies[11].ticker",
-      "tokens": [],
-      "text": "PONSSE"
-    },
-    {
-      "view": "monday",
-      "file": "data/companies.json",
-      "field": "companies[11].country",
-      "tokens": [],
-      "text": "Finland"
-    },
-    {
-      "view": "monday",
-      "file": "data/assets.geo.json",
-      "field": "assets[12].asset_type",
-      "tokens": [],
-      "text": "Forest machine factory"
-    },
-    {
-      "view": "monday",
-      "file": "data/assets.geo.json",
-      "field": "assets[12].location",
+      "field": "assets[94].source_note",
       "tokens": [
-        "22,",
-        "74200"
+        "2025",
+        "94,",
+        "20010"
       ],
-      "text": "Ponssentie 22, FI-74200 Vierema, Finland"
+      "text": "Vetropack official location page for Boffalora lists the Vetropack Italia glassworks at Boffalora sopra Ticino (Milan), Italy, with two furnaces and eight production lines. The 2025 Annual Report names Boffalora among the group's glassworks. Official Vetropack location page gives the address (Via Magenta 94, 20010 Boffalora sopra Ticino); geocoded once with OpenStreetMap Nominatim (ODbL); point is the street centroid, not the plant polygon."
+    },
+    {
+      "view": "monday",
+      "file": "data/assets.geo.json",
+      "field": "assets[100].name",
+      "tokens": [],
+      "text": "Brescia production facility"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[39].name",
+      "tokens": [],
+      "text": "Cembre S.p.A."
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[39].ticker",
+      "tokens": [],
+      "text": "CMB"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[39].country",
+      "tokens": [],
+      "text": "Italy"
+    },
+    {
+      "view": "monday",
+      "file": "data/assets.geo.json",
+      "field": "assets[100].asset_type",
+      "tokens": [],
+      "text": "Electrical connectors and tools plant"
+    },
+    {
+      "view": "monday",
+      "file": "data/assets.geo.json",
+      "field": "assets[100].location",
+      "tokens": [],
+      "text": "Brescia, Italy"
     },
     {
       "view": "monday",
       "file": "data/physical_checks.json",
-      "field": "assets.ponsse-vierema.stac.window_start",
+      "field": "assets.cembre-brescia-plant.stac.window_start",
       "tokens": [
-        "2026-09-27"
+        "2026-09-28"
       ],
-      "text": "2026-09-27"
+      "text": "2026-09-28"
     },
     {
       "view": "monday",
       "file": "data/physical_checks.json",
-      "field": "assets.ponsse-vierema.stac.window_end",
+      "field": "assets.cembre-brescia-plant.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.cembre-brescia-plant.stac.latest_scene.datetime",
       "tokens": [
         "2026-12-26"
       ],
@@ -33552,90 +33579,106 @@
     {
       "view": "monday",
       "file": "data/physical_checks.json",
-      "field": "assets.ponsse-vierema.stac.latest_scene.datetime",
-      "tokens": [
-        "2026-11-26"
-      ],
-      "text": "2026-11-26"
-    },
-    {
-      "view": "monday",
-      "file": "data/physical_checks.json",
-      "field": "assets.ponsse-vierema.stac.latest_scene.id",
+      "field": "assets.cembre-brescia-plant.stac.latest_scene.id",
       "tokens": [
         "2",
-        "35",
-        "20261126",
+        "32",
+        "20261226",
         "0",
         "2"
       ],
-      "text": "S2A_35VML_20261126_0_L2A"
+      "text": "S2C_32TNR_20261226_0_L2A"
     },
     {
       "view": "monday",
       "file": "data/physical_checks.json",
-      "field": "assets.ponsse-vierema.stac.lowest_cloud_scene.datetime",
+      "field": "assets.cembre-brescia-plant.stac.lowest_cloud_scene.datetime",
       "tokens": [
-        "2026-11-06"
+        "2026-12-06"
       ],
-      "text": "2026-11-06"
+      "text": "2026-12-06"
     },
     {
       "view": "monday",
       "file": "data/physical_checks.json",
-      "field": "assets.ponsse-vierema.stac.lowest_cloud_scene.id",
+      "field": "assets.cembre-brescia-plant.stac.lowest_cloud_scene.id",
       "tokens": [
         "2",
-        "35",
-        "20261106",
+        "32",
+        "20261206",
         "0",
         "2"
       ],
-      "text": "S2A_35VML_20261106_0_L2A"
+      "text": "S2C_32TNR_20261206_0_L2A"
     },
     {
       "view": "monday",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     },
     {
       "view": "monday",
       "file": "data/physical_checks.json",
-      "field": "assets.ponsse-vierema.point_source",
+      "field": "assets.cembre-brescia-plant.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-25"
+      ],
+      "text": "2026-12-25"
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.cembre-brescia-plant.point_source",
       "tokens": [],
-      "text": "GLEIF geocode"
+      "text": "OpenStreetMap Nominatim (ODbL)"
+    },
+    {
+      "view": "monday",
+      "file": "data/physical_checks.json",
+      "field": "assets.cembre-brescia-plant.geocoded.matched",
+      "tokens": [
+        "25135,"
+      ],
+      "text": "Via Serenissima, Buffalora - Bettole, Zona Est, Brescia, Lombardia, 25135, Italia"
     },
     {
       "view": "monday",
       "file": "data/assets.geo.json",
-      "field": "assets[12].source_note",
+      "field": "assets[100].source_note",
       "tokens": [
-        "63.7483",
-        "27.0085"
+        "2025",
+        "11",
+        "1969",
+        "155,000",
+        "2",
+        "2025",
+        "48",
+        "9,",
+        "25135"
       ],
-      "text": "Official factory page; coordinates approx. 63.7483 N, 27.0085 E (GLEIF geocode)."
+      "text": "Cembre 2025 results presentation (PDF p.11) states the company was founded in 1969 and manufactures its products at its production facility in Brescia, with production, warehouses and offices on a 155,000 m2 land area; Annual report 2025 (PDF p.48) records the Brescia production site and its expansion. Official Cembre locations page gives the address (Via Serenissima 9, 25135 Brescia); geocoded once with OpenStreetMap Nominatim (ODbL); point is the street centroid, not the plant polygon."
     },
     {
       "view": "monday",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     },
     {
       "view": "exceptions",
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "exceptions",
@@ -34259,27 +34302,27 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     },
     {
       "view": "physical",
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     },
     {
       "view": "physical",
@@ -34289,9 +34332,49 @@
         "2",
         "2",
         "650",
-        "90"
+        "90",
+        "12",
+        "30",
+        "20"
       ],
-      "text": "Use recorded coordinates where present (from an official site map, public map place data, Global Energy Monitor wiki or GLEIF, named per asset); otherwise geocode the published address once with OpenStreetMap Nominatim (ODbL). Then query Earth Search STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last 90 days; follow STAC next links so counts are complete. Records availability only. No change detection was run and no physical change is claimed."
+      "text": "Use recorded coordinates where present (from an official site map, public map place data, Global Energy Monitor wiki or GLEIF, named per asset); otherwise geocode the published address once with OpenStreetMap Nominatim (ODbL). Then query Earth Search STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last 90 days; follow STAC next links so counts are complete. Query the same search for each calendar month of the last 12 months to record monthly scene counts, clear-scene counts and the latest clear scene date. For the last 30 days, quote the STAC service numberMatched count beside our unique-scene count for the same search; state and explain any gap over 20 percent without picking one. Records availability only. No change detection was run and no physical change is claimed."
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "coverage.classification.label",
+      "tokens": [],
+      "text": "low diversity"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "coverage.classification.reason",
+      "tokens": [
+        "20",
+        "32",
+        "62.5%",
+        "32",
+        "110",
+        "29.1%",
+        "78"
+      ],
+      "text": "Low diversity: 20 of 32 checked assets (62.5%) use one point source, OpenStreetMap Nominatim (ODbL), above half; only 32 of 110 registered assets (29.1%) are checked at all and 78 are ungeocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "denominator_30d.note",
+      "tokens": [
+        "590",
+        "2",
+        "30",
+        "32",
+        "590",
+        "0.0%",
+        "20%"
+      ],
+      "text": "STAC service numberMatched reports 590 Sentinel-2 scenes for the last 30 days across 32 checked assets; our paginated deduplicated search collected 590 (0.0% difference, within 20%). Both counts are quoted; the service count is the external denominator and ours is not substituted for it."
     },
     {
       "view": "physical",
@@ -34464,18 +34547,18 @@
       "file": "data/physical_checks.json",
       "field": "assets.nippon-soda-takaoka.stac.window_start",
       "tokens": [
-        "2026-09-27"
+        "2026-09-28"
       ],
-      "text": "2026-09-27"
+      "text": "2026-09-28"
     },
     {
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.nippon-soda-takaoka.stac.window_end",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "physical",
@@ -34526,9 +34609,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.nippon-soda-takaoka.stac.latest_clear_date",
+      "tokens": [
+        "2026-11-30"
+      ],
+      "text": "2026-11-30"
     },
     {
       "view": "physical",
@@ -34600,18 +34692,18 @@
       "file": "data/physical_checks.json",
       "field": "assets.yamamura-harima.stac.window_start",
       "tokens": [
-        "2026-09-27"
+        "2026-09-28"
       ],
-      "text": "2026-09-27"
+      "text": "2026-09-28"
     },
     {
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.yamamura-harima.stac.window_end",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "physical",
@@ -34662,9 +34754,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.yamamura-harima.stac.latest_clear_date",
+      "tokens": [
+        "2026-11-23"
+      ],
+      "text": "2026-11-23"
     },
     {
       "view": "physical",
@@ -34740,18 +34841,18 @@
       "file": "data/physical_checks.json",
       "field": "assets.toho-onahama.stac.window_start",
       "tokens": [
-        "2026-09-27"
+        "2026-09-28"
       ],
-      "text": "2026-09-27"
+      "text": "2026-09-28"
     },
     {
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.toho-onahama.stac.window_end",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "physical",
@@ -34802,9 +34903,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.toho-onahama.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
     },
     {
       "view": "physical",
@@ -34874,18 +34984,18 @@
       "file": "data/physical_checks.json",
       "field": "assets.youngpoong-seokpo.stac.window_start",
       "tokens": [
-        "2026-09-27"
+        "2026-09-28"
       ],
-      "text": "2026-09-27"
+      "text": "2026-09-28"
     },
     {
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.youngpoong-seokpo.stac.window_end",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "physical",
@@ -34936,9 +35046,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.youngpoong-seokpo.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-21"
+      ],
+      "text": "2026-12-21"
     },
     {
       "view": "physical",
@@ -35007,18 +35126,18 @@
       "file": "data/physical_checks.json",
       "field": "assets.taekwang-ulsan.stac.window_start",
       "tokens": [
-        "2026-09-27"
+        "2026-09-28"
       ],
-      "text": "2026-09-27"
+      "text": "2026-09-28"
     },
     {
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.taekwang-ulsan.stac.window_end",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "physical",
@@ -35069,9 +35188,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.taekwang-ulsan.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-21"
+      ],
+      "text": "2026-12-21"
     },
     {
       "view": "physical",
@@ -35148,18 +35276,18 @@
       "file": "data/physical_checks.json",
       "field": "assets.dongkuk-dangjin.stac.window_start",
       "tokens": [
-        "2026-09-27"
+        "2026-09-28"
       ],
-      "text": "2026-09-27"
+      "text": "2026-09-28"
     },
     {
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.dongkuk-dangjin.stac.window_end",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "physical",
@@ -35210,9 +35338,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.dongkuk-dangjin.stac.latest_clear_date",
+      "tokens": [
+        "2026-11-27"
+      ],
+      "text": "2026-11-27"
     },
     {
       "view": "physical",
@@ -35287,14 +35424,23 @@
       "file": "data/physical_checks.json",
       "field": "assets.salzgitter-flachstahl.stac.window_start",
       "tokens": [
-        "2026-09-27"
+        "2026-09-28"
       ],
-      "text": "2026-09-27"
+      "text": "2026-09-28"
     },
     {
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.salzgitter-flachstahl.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.salzgitter-flachstahl.stac.latest_scene.datetime",
       "tokens": [
         "2026-12-26"
       ],
@@ -35303,24 +35449,15 @@
     {
       "view": "physical",
       "file": "data/physical_checks.json",
-      "field": "assets.salzgitter-flachstahl.stac.latest_scene.datetime",
-      "tokens": [
-        "2026-12-24"
-      ],
-      "text": "2026-12-24"
-    },
-    {
-      "view": "physical",
-      "file": "data/physical_checks.json",
       "field": "assets.salzgitter-flachstahl.stac.latest_scene.id",
       "tokens": [
         "2",
         "32",
-        "20261224",
+        "20261226",
         "0",
         "2"
       ],
-      "text": "S2B_32UNC_20261224_0_L2A"
+      "text": "S2C_32UNC_20261226_0_L2A"
     },
     {
       "view": "physical",
@@ -35349,9 +35486,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.salzgitter-flachstahl.stac.latest_clear_date",
+      "tokens": [
+        "2026-11-24"
+      ],
+      "text": "2026-11-24"
     },
     {
       "view": "physical",
@@ -35420,18 +35566,18 @@
       "file": "data/physical_checks.json",
       "field": "assets.bekaert-zwevegem.stac.window_start",
       "tokens": [
-        "2026-09-27"
+        "2026-09-28"
       ],
-      "text": "2026-09-27"
+      "text": "2026-09-28"
     },
     {
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.bekaert-zwevegem.stac.window_end",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "physical",
@@ -35482,9 +35628,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.bekaert-zwevegem.stac.latest_clear_date",
+      "tokens": [
+        "2026-11-27"
+      ],
+      "text": "2026-11-27"
     },
     {
       "view": "physical",
@@ -35561,14 +35716,23 @@
       "file": "data/physical_checks.json",
       "field": "assets.heidelberg-wiesloch.stac.window_start",
       "tokens": [
-        "2026-09-27"
+        "2026-09-28"
       ],
-      "text": "2026-09-27"
+      "text": "2026-09-28"
     },
     {
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.heidelberg-wiesloch.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.heidelberg-wiesloch.stac.latest_scene.datetime",
       "tokens": [
         "2026-12-26"
       ],
@@ -35577,24 +35741,15 @@
     {
       "view": "physical",
       "file": "data/physical_checks.json",
-      "field": "assets.heidelberg-wiesloch.stac.latest_scene.datetime",
-      "tokens": [
-        "2026-12-24"
-      ],
-      "text": "2026-12-24"
-    },
-    {
-      "view": "physical",
-      "file": "data/physical_checks.json",
       "field": "assets.heidelberg-wiesloch.stac.latest_scene.id",
       "tokens": [
         "2",
         "32",
-        "20261224",
+        "20261226",
         "0",
         "2"
       ],
-      "text": "S2B_32UMV_20261224_0_L2A"
+      "text": "S2C_32UMV_20261226_0_L2A"
     },
     {
       "view": "physical",
@@ -35623,9 +35778,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.heidelberg-wiesloch.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-11"
+      ],
+      "text": "2026-12-11"
     },
     {
       "view": "physical",
@@ -35700,14 +35864,23 @@
       "file": "data/physical_checks.json",
       "field": "assets.wackerneuson-reichertshofen.stac.window_start",
       "tokens": [
-        "2026-09-27"
+        "2026-09-28"
       ],
-      "text": "2026-09-27"
+      "text": "2026-09-28"
     },
     {
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.wackerneuson-reichertshofen.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.wackerneuson-reichertshofen.stac.latest_scene.datetime",
       "tokens": [
         "2026-12-26"
       ],
@@ -35716,24 +35889,15 @@
     {
       "view": "physical",
       "file": "data/physical_checks.json",
-      "field": "assets.wackerneuson-reichertshofen.stac.latest_scene.datetime",
-      "tokens": [
-        "2026-12-25"
-      ],
-      "text": "2026-12-25"
-    },
-    {
-      "view": "physical",
-      "file": "data/physical_checks.json",
       "field": "assets.wackerneuson-reichertshofen.stac.latest_scene.id",
       "tokens": [
         "2",
         "32",
-        "20261225",
+        "20261226",
         "0",
         "2"
       ],
-      "text": "S2A_32UPU_20261225_0_L2A"
+      "text": "S2C_32UPU_20261226_0_L2A"
     },
     {
       "view": "physical",
@@ -35762,9 +35926,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.wackerneuson-reichertshofen.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-16"
+      ],
+      "text": "2026-12-16"
     },
     {
       "view": "physical",
@@ -35842,18 +36015,18 @@
       "file": "data/physical_checks.json",
       "field": "assets.ponsse-vierema.stac.window_start",
       "tokens": [
-        "2026-09-27"
+        "2026-09-28"
       ],
-      "text": "2026-09-27"
+      "text": "2026-09-28"
     },
     {
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.ponsse-vierema.stac.window_end",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "physical",
@@ -35904,9 +36077,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ponsse-vierema.stac.latest_clear_date",
+      "tokens": [
+        "2026-11-26"
+      ],
+      "text": "2026-11-26"
     },
     {
       "view": "physical",
@@ -36035,18 +36217,18 @@
       "file": "data/physical_checks.json",
       "field": "assets.danieli-buttrio.stac.window_start",
       "tokens": [
-        "2026-09-27"
+        "2026-09-28"
       ],
-      "text": "2026-09-27"
+      "text": "2026-09-28"
     },
     {
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.danieli-buttrio.stac.window_end",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "physical",
@@ -36097,9 +36279,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.danieli-buttrio.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-23"
+      ],
+      "text": "2026-12-23"
     },
     {
       "view": "physical",
@@ -36174,9 +36365,98 @@
     {
       "view": "physical",
       "file": "data/physical_checks.json",
-      "field": "assets.moil-balaghat.note",
+      "field": "assets.moil-balaghat.stac.window_start",
+      "tokens": [
+        "2026-09-28"
+      ],
+      "text": "2026-09-28"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.moil-balaghat.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.moil-balaghat.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-23"
+      ],
+      "text": "2026-12-23"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.moil-balaghat.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "44",
+        "20261223",
+        "0",
+        "2"
+      ],
+      "text": "S2C_44QMK_20261223_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.moil-balaghat.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-11-13"
+      ],
+      "text": "2026-11-13"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.moil-balaghat.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "44",
+        "20261113",
+        "0",
+        "2"
+      ],
+      "text": "S2C_44QMK_20261113_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27T05:11:50Z"
+      ],
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.moil-balaghat.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-18"
+      ],
+      "text": "2026-12-18"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.moil-balaghat.point_source",
       "tokens": [],
-      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+      "text": "OpenStreetMap Nominatim (ODbL)"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.moil-balaghat.geocoded.matched",
+      "tokens": [
+        "481102,"
+      ],
+      "text": "Bharveli, Bharweli, Balagat Tahsil, Balaghat, Madhya Pradesh, 481102, India"
     },
     {
       "view": "physical",
@@ -36192,9 +36472,10 @@
         "660",
         "3,00,000",
         "8,00,000",
-        "3,00,000"
+        "3,00,000",
+        "481102"
       ],
-      "text": "Annual Report 2025-26, p.14 (Balaghat district mine) and p.81 (address list); pp.37-38: 660 m revised-depth high-speed vertical shaft project, with planned production expansion from 3,00,000 MT to 8,00,000 MT (stated; PDF text has a typo '3,00,000 lakh MT'). Postal address published; no verified mine coordinate."
+      "text": "Annual Report 2025-26, p.14 (Balaghat district mine) and p.81 (address list); pp.37-38: 660 m revised-depth high-speed vertical shaft project, with planned production expansion from 3,00,000 MT to 8,00,000 MT (stated; PDF text has a typo '3,00,000 lakh MT'). Published postal address (P.O. Bharveli, District Balaghat, Madhya Pradesh 481102) geocoded once with OpenStreetMap Nominatim (ODbL); point is the postal locality, not the mine polygon."
     },
     {
       "view": "physical",
@@ -36243,9 +36524,99 @@
     {
       "view": "physical",
       "file": "data/physical_checks.json",
-      "field": "assets.moil-dongri-buzurg.note",
+      "field": "assets.moil-dongri-buzurg.stac.window_start",
+      "tokens": [
+        "2026-09-28"
+      ],
+      "text": "2026-09-28"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.moil-dongri-buzurg.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.moil-dongri-buzurg.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-23"
+      ],
+      "text": "2026-12-23"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.moil-dongri-buzurg.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "44",
+        "20261223",
+        "0",
+        "2"
+      ],
+      "text": "S2C_44QLJ_20261223_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.moil-dongri-buzurg.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-10-09"
+      ],
+      "text": "2026-10-09"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.moil-dongri-buzurg.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "44",
+        "20261009",
+        "0",
+        "2"
+      ],
+      "text": "S2B_44QLJ_20261009_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27T05:11:50Z"
+      ],
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.moil-dongri-buzurg.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-18"
+      ],
+      "text": "2026-12-18"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.moil-dongri-buzurg.point_source",
       "tokens": [],
-      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+      "text": "OpenStreetMap Nominatim (ODbL)"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.moil-dongri-buzurg.geocoded.matched",
+      "tokens": [
+        "272,",
+        "441907,"
+      ],
+      "text": "Dongri Buzurg, SH272, Pathari, Pawanar Khari Hamesha, Tumsar Taluka, Bhandara, Maharashtra, 441907, India"
     },
     {
       "view": "physical",
@@ -36258,9 +36629,10 @@
         "81",
         "1,500",
         "37",
-        "505"
+        "505",
+        "441907"
       ],
-      "text": "Annual Report 2025-26, pp.14 and 81 (address list; also lists a 1,500 TPY EMD plant at Dongri Buzurg); p.37: planned 505 m production shaft and two ventilation shafts, tendering in progress. Postal address published; no verified mine coordinate."
+      "text": "Annual Report 2025-26, pp.14 and 81 (address list; also lists a 1,500 TPY EMD plant at Dongri Buzurg); p.37: planned 505 m production shaft and two ventilation shafts, tendering in progress. Published postal address (P.O. Dongri Buzurg, Tah. Tumsar, District Bhandara, Maharashtra 441907) geocoded once with OpenStreetMap Nominatim (ODbL); point is the postal locality, not the mine polygon."
     },
     {
       "view": "physical",
@@ -36310,9 +36682,96 @@
     {
       "view": "physical",
       "file": "data/physical_checks.json",
-      "field": "assets.severfield-dalton.note",
+      "field": "assets.severfield-dalton.stac.window_start",
+      "tokens": [
+        "2026-09-28"
+      ],
+      "text": "2026-09-28"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.severfield-dalton.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.severfield-dalton.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-26"
+      ],
+      "text": "2026-12-26"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.severfield-dalton.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "30",
+        "20261226",
+        "1",
+        "2"
+      ],
+      "text": "S2A_30UWF_20261226_1_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.severfield-dalton.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-12-03"
+      ],
+      "text": "2026-12-03"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.severfield-dalton.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "30",
+        "20261203",
+        "0",
+        "2"
+      ],
+      "text": "S2A_30UWF_20261203_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27T05:11:50Z"
+      ],
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.severfield-dalton.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-03"
+      ],
+      "text": "2026-12-03"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.severfield-dalton.point_source",
       "tokens": [],
-      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+      "text": "OpenStreetMap Nominatim (ODbL)"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.severfield-dalton.geocoded.matched",
+      "tokens": [],
+      "text": "Dalton Airfield Industrial Estate, Topcliffe, North Yorkshire, York and North Yorkshire, England, United Kingdom"
     },
     {
       "view": "physical",
@@ -36326,9 +36785,11 @@
         "210",
         "217",
         "215",
-        "218"
+        "218",
+        "7",
+        "3"
       ],
-      "text": "Annual Report 2026, PDF p.20 (printed p.18): Commercial and Industrial manufacturing site at Dalton; PDF p.212 (printed p.210), PDF p.217 (printed p.215) and PDF p.218: registered office at Severs House, Dalton Airfield Industrial Estate. Postal address published; no verified site coordinate."
+      "text": "Annual Report 2026, PDF p.20 (printed p.18): Commercial and Industrial manufacturing site at Dalton; PDF p.212 (printed p.210), PDF p.217 (printed p.215) and PDF p.218: registered office at Severs House, Dalton Airfield Industrial Estate. Postal address published; no verified site coordinate. Published postal address (Dalton Airfield Industrial Estate, Dalton, Thirsk, North Yorkshire YO7 3JN) geocoded once with OpenStreetMap Nominatim (ODbL); point is the estate centroid, not the site polygon."
     },
     {
       "view": "physical",
@@ -36622,9 +37083,99 @@
     {
       "view": "physical",
       "file": "data/physical_checks.json",
-      "field": "assets.ibstock-eclipse-cebastone.note",
+      "field": "assets.ibstock-eclipse-cebastone.stac.window_start",
+      "tokens": [
+        "2026-09-28"
+      ],
+      "text": "2026-09-28"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ibstock-eclipse-cebastone.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ibstock-eclipse-cebastone.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-26"
+      ],
+      "text": "2026-12-26"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ibstock-eclipse-cebastone.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "30",
+        "20261226",
+        "1",
+        "2"
+      ],
+      "text": "S2A_30UWD_20261226_1_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ibstock-eclipse-cebastone.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-11-21"
+      ],
+      "text": "2026-11-21"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ibstock-eclipse-cebastone.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "30",
+        "20261121",
+        "0",
+        "2"
+      ],
+      "text": "S2C_30UWD_20261121_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27T05:11:50Z"
+      ],
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ibstock-eclipse-cebastone.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-19"
+      ],
+      "text": "2026-12-19"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ibstock-eclipse-cebastone.point_source",
       "tokens": [],
-      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+      "text": "OpenStreetMap Nominatim (ODbL)"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ibstock-eclipse-cebastone.geocoded.matched",
+      "tokens": [
+        "67",
+        "6"
+      ],
+      "text": "Leicester Road, Ibstock, Ellistown, North West Leicestershire, Leicestershire, England, LE67 6HU, United Kingdom"
     },
     {
       "view": "physical",
@@ -36635,9 +37186,11 @@
         "74",
         "131",
         "67",
+        "6",
+        "67",
         "6"
       ],
-      "text": "Annual Report 2025, PDF p.74: Board site visit to the Eclipse and Cebastone Factories, Ibstock, Leicestershire; PDF p.131 gives registered office at Leicester Road, Ibstock, Leicestershire LE67 6HS. Postal address published for the registered office; no verified factory coordinate."
+      "text": "Annual Report 2025, PDF p.74: Board site visit to the Eclipse and Cebastone Factories, Ibstock, Leicestershire; PDF p.131 gives registered office at Leicester Road, Ibstock, Leicestershire LE67 6HS. Postal address published for the registered office; no verified factory coordinate. Published registered office address (Leicester Road, Ibstock, Leicestershire LE67 6HS) geocoded once with OpenStreetMap Nominatim (ODbL); point is the street centroid, not the factory polygon."
     },
     {
       "view": "physical",
@@ -38589,9 +39142,91 @@
     {
       "view": "physical",
       "file": "data/physical_checks.json",
-      "field": "assets.ppc-slurry-plant.note",
-      "tokens": [],
-      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      "field": "assets.ppc-slurry-plant.stac.window_start",
+      "tokens": [
+        "2026-09-28"
+      ],
+      "text": "2026-09-28"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-slurry-plant.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-slurry-plant.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-slurry-plant.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "35",
+        "20261224",
+        "1",
+        "2"
+      ],
+      "text": "S2C_35JLM_20261224_1_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-slurry-plant.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-10-30"
+      ],
+      "text": "2026-10-30"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-slurry-plant.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "35",
+        "20261030",
+        "0",
+        "2"
+      ],
+      "text": "S2B_35JLM_20261030_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27T05:11:50Z"
+      ],
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-slurry-plant.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-19"
+      ],
+      "text": "2026-12-19"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-slurry-plant.point_source",
+      "tokens": [
+        "84"
+      ],
+      "text": "Global Energy Monitor wiki (exact WGS 84; PPC Slurry SLP physical address PPC Slurry, North West)"
     },
     {
       "view": "physical",
@@ -38601,9 +39236,10 @@
         "1",
         "2026",
         "86",
-        "9"
+        "9",
+        "84"
       ],
-      "text": "PPC/Yellow Door Energy release PDF p.1 places PPC Slurry in the North West Province; PPC audited annual financial statements 2026 PDF p.86 refers to the new SK9 plant at Slurry. No coordinates are given; asset recorded with no coordinates and not geocoded."
+      "text": "PPC/Yellow Door Energy release PDF p.1 places PPC Slurry in the North West Province; PPC audited annual financial statements 2026 PDF p.86 refers to the new SK9 plant at Slurry. Global Energy Monitor wiki gives exact WGS 84 coordinates for the PPC Slurry cement plant; PPC Slurry Social and Labour Plan gives the physical address at Slurry, North West. Point is the plant, not the full site polygon."
     },
     {
       "view": "physical",
@@ -38650,9 +39286,91 @@
     {
       "view": "physical",
       "file": "data/physical_checks.json",
-      "field": "assets.ppc-dwaalboom-plant.note",
-      "tokens": [],
-      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      "field": "assets.ppc-dwaalboom-plant.stac.window_start",
+      "tokens": [
+        "2026-09-28"
+      ],
+      "text": "2026-09-28"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-dwaalboom-plant.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-dwaalboom-plant.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-dwaalboom-plant.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "35",
+        "20261224",
+        "0",
+        "2"
+      ],
+      "text": "S2C_35JMN_20261224_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-dwaalboom-plant.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-11-29"
+      ],
+      "text": "2026-11-29"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-dwaalboom-plant.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "35",
+        "20261129",
+        "0",
+        "2"
+      ],
+      "text": "S2B_35JMN_20261129_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27T05:11:50Z"
+      ],
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-dwaalboom-plant.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-19"
+      ],
+      "text": "2026-12-19"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-dwaalboom-plant.point_source",
+      "tokens": [
+        "84"
+      ],
+      "text": "Global Energy Monitor wiki (exact WGS 84; PPC Dwaalboom SLP physical address PPC Schoongezicht Farm, Dwaalboom)"
     },
     {
       "view": "physical",
@@ -38661,9 +39379,10 @@
       "tokens": [
         "1",
         "2026",
-        "59"
+        "59",
+        "84"
       ],
-      "text": "PPC/Yellow Door Energy release PDF p.1 places PPC Dwaalboom in Limpopo; PPC audited annual financial statements 2026 PDF p.59 names the Dwaalboom plant. No coordinates are given; asset recorded with no coordinates and not geocoded."
+      "text": "PPC/Yellow Door Energy release PDF p.1 places PPC Dwaalboom in Limpopo; PPC audited annual financial statements 2026 PDF p.59 names the Dwaalboom plant. Global Energy Monitor wiki gives exact WGS 84 coordinates for the PPC Dwaalboom cement plant; PPC Dwaalboom Social and Labour Plan gives the physical address at PPC Schoongezicht Farm, Dwaalboom. Point is the plant, not the full site polygon."
     },
     {
       "view": "physical",
@@ -38710,9 +39429,91 @@
     {
       "view": "physical",
       "file": "data/physical_checks.json",
-      "field": "assets.ppc-de-hoek-plant.note",
-      "tokens": [],
-      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      "field": "assets.ppc-de-hoek-plant.stac.window_start",
+      "tokens": [
+        "2026-09-28"
+      ],
+      "text": "2026-09-28"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-de-hoek-plant.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-de-hoek-plant.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-25"
+      ],
+      "text": "2026-12-25"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-de-hoek-plant.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "34",
+        "20261225",
+        "0",
+        "2"
+      ],
+      "text": "S2B_34HBJ_20261225_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-de-hoek-plant.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-12-25"
+      ],
+      "text": "2026-12-25"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-de-hoek-plant.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "34",
+        "20261225",
+        "0",
+        "2"
+      ],
+      "text": "S2B_34HBJ_20261225_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27T05:11:50Z"
+      ],
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-de-hoek-plant.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-25"
+      ],
+      "text": "2026-12-25"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-de-hoek-plant.point_source",
+      "tokens": [
+        "84"
+      ],
+      "text": "Global Energy Monitor wiki (exact WGS 84; PPC De Hoek SLP physical address PPC De Hoek Factory, De Hoek)"
     },
     {
       "view": "physical",
@@ -38721,9 +39522,10 @@
       "tokens": [
         "1",
         "2026",
-        "59"
+        "59",
+        "84"
       ],
-      "text": "PPC/Yellow Door Energy release PDF p.1 places PPC De Hoek in the Western Cape; PPC audited annual financial statements 2026 PDF p.59 refers to the De Hoek plant and the Riebeeck quarry supplying it. No coordinates are given; asset recorded with no coordinates and not geocoded."
+      "text": "PPC/Yellow Door Energy release PDF p.1 places PPC De Hoek in the Western Cape; PPC audited annual financial statements 2026 PDF p.59 refers to the De Hoek plant and the Riebeeck quarry supplying it. Global Energy Monitor wiki gives exact WGS 84 coordinates for the PPC De Hoek cement plant; PPC De Hoek Mine Social and Labour Plan gives the physical address at PPC De Hoek Factory, De Hoek. Point is the plant, not the full site polygon."
     },
     {
       "view": "physical",
@@ -38772,9 +39574,91 @@
     {
       "view": "physical",
       "file": "data/physical_checks.json",
-      "field": "assets.ppc-riebeeck-plant.note",
-      "tokens": [],
-      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      "field": "assets.ppc-riebeeck-plant.stac.window_start",
+      "tokens": [
+        "2026-09-28"
+      ],
+      "text": "2026-09-28"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-riebeeck-plant.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-riebeeck-plant.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-25"
+      ],
+      "text": "2026-12-25"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-riebeeck-plant.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "34",
+        "20261225",
+        "0",
+        "2"
+      ],
+      "text": "S2B_34HBJ_20261225_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-riebeeck-plant.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-12-05"
+      ],
+      "text": "2026-12-05"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-riebeeck-plant.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "34",
+        "20261205",
+        "0",
+        "2"
+      ],
+      "text": "S2B_34HCJ_20261205_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27T05:11:50Z"
+      ],
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-riebeeck-plant.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-25"
+      ],
+      "text": "2026-12-25"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.ppc-riebeeck-plant.point_source",
+      "tokens": [
+        "84"
+      ],
+      "text": "Global Energy Monitor wiki (exact WGS 84; PPC Riebeeck SLP physical address Ongegund Farm, Riebeek-West)"
     },
     {
       "view": "physical",
@@ -38784,9 +39668,10 @@
         "1",
         "2026",
         "59",
-        "3"
+        "3",
+        "84"
       ],
-      "text": "PPC/Yellow Door Energy release PDF p.1 places PPC Riebeek in the Western Cape (spelled Riebeeck in the annual financial statements); PPC audited annual financial statements 2026 PDF p.59 says the new integrated plant (RK3) will be built on the current Riebeeck site. No coordinates are given; asset recorded with no coordinates and not geocoded."
+      "text": "PPC/Yellow Door Energy release PDF p.1 places PPC Riebeek in the Western Cape (spelled Riebeeck in the annual financial statements); PPC audited annual financial statements 2026 PDF p.59 says the new integrated plant (RK3) will be built on the current Riebeeck site. Global Energy Monitor wiki gives exact WGS 84 coordinates for the PPC Riebeek West cement plant; PPC Riebeeck Social and Labour Plan gives the physical address at Ongegund Farm, Riebeek-West. Point is the planned/current plant site, not the full property polygon."
     },
     {
       "view": "physical",
@@ -39138,8 +40023,10 @@
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.kardemir-karabuk-steelworks.note",
-      "tokens": [],
-      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      "tokens": [
+        "78170"
+      ],
+      "text": "Official Kardemir contact page gives the Karabük works address (Fabrika Sahası 78170 Merkez / Karabük); OpenStreetMap Nominatim returned no match, so the asset is not geocoded."
     },
     {
       "view": "physical",
@@ -39150,9 +40037,10 @@
         "2026",
         "10",
         "3,500,000",
-        "4,700,000"
+        "4,700,000",
+        "78170"
       ],
-      "text": "Kardemir 9M 2026 consolidated activity report PDF p.10 capacity table lists Çelikhane (steel shop) liquid steel capacity of 3,500,000 tonnes and Sürekli Dökümler (continuous casters) capacity of 4,700,000 tonnes at the Karabük works. No coordinates are given; asset recorded without coordinates and not geocoded."
+      "text": "Kardemir 9M 2026 consolidated activity report PDF p.10 capacity table lists Çelikhane (steel shop) liquid steel capacity of 3,500,000 tonnes and Sürekli Dökümler (continuous casters) capacity of 4,700,000 tonnes at the Karabük works. Published address found (Fabrika Sahası 78170 Merkez / Karabük, Turkey); OpenStreetMap Nominatim returned no match, so not geocoded."
     },
     {
       "view": "physical",
@@ -39200,8 +40088,10 @@
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.kardemir-karabuk-coke-plant.note",
-      "tokens": [],
-      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      "tokens": [
+        "78170"
+      ],
+      "text": "Official Kardemir contact page gives the Karabük works address (Fabrika Sahası 78170 Merkez / Karabük); OpenStreetMap Nominatim returned no match, so the asset is not geocoded."
     },
     {
       "view": "physical",
@@ -39211,9 +40101,10 @@
         "9",
         "2026",
         "10",
-        "1,170,000"
+        "1,170,000",
+        "78170"
       ],
-      "text": "Kardemir 9M 2026 consolidated activity report PDF p.10 capacity table lists Kok Fırınları (coke ovens) capacity of 1,170,000 tonnes at the Karabük works. No coordinates are given; asset recorded without coordinates and not geocoded."
+      "text": "Kardemir 9M 2026 consolidated activity report PDF p.10 capacity table lists Kok Fırınları (coke ovens) capacity of 1,170,000 tonnes at the Karabük works. Published address found (Fabrika Sahası 78170 Merkez / Karabük, Turkey); OpenStreetMap Nominatim returned no match, so not geocoded."
     },
     {
       "view": "physical",
@@ -39261,8 +40152,10 @@
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.kardemir-karabuk-rail-profile-mill.note",
-      "tokens": [],
-      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      "tokens": [
+        "78170"
+      ],
+      "text": "Official Kardemir contact page gives the Karabük works address (Fabrika Sahası 78170 Merkez / Karabük); OpenStreetMap Nominatim returned no match, so the asset is not geocoded."
     },
     {
       "view": "physical",
@@ -39272,9 +40165,10 @@
         "9",
         "2026",
         "10",
-        "450,000"
+        "450,000",
+        "78170"
       ],
-      "text": "Kardemir 9M 2026 consolidated activity report PDF p.10 capacity table lists Ray Profil Haddehanesi (rail and profile rolling mill) capacity of 450,000 tonnes at the Karabük works. No coordinates are given; asset recorded without coordinates and not geocoded."
+      "text": "Kardemir 9M 2026 consolidated activity report PDF p.10 capacity table lists Ray Profil Haddehanesi (rail and profile rolling mill) capacity of 450,000 tonnes at the Karabük works. Published address found (Fabrika Sahası 78170 Merkez / Karabük, Turkey); OpenStreetMap Nominatim returned no match, so not geocoded."
     },
     {
       "view": "physical",
@@ -39322,8 +40216,10 @@
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.kardemir-karabuk-railway-wheel-plant.note",
-      "tokens": [],
-      "text": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      "tokens": [
+        "78170"
+      ],
+      "text": "Official Kardemir contact page gives the Karabük works address (Fabrika Sahası 78170 Merkez / Karabük); OpenStreetMap Nominatim returned no match, so the asset is not geocoded."
     },
     {
       "view": "physical",
@@ -39333,9 +40229,10 @@
         "9",
         "2026",
         "10",
-        "200,000"
+        "200,000",
+        "78170"
       ],
-      "text": "Kardemir 9M 2026 consolidated activity report PDF p.10 capacity table lists Demir Yolu Tekeri Ürt. Tesisi (railway wheel production plant) capacity of 200,000 wheels at the Karabük works. No coordinates are given; asset recorded without coordinates and not geocoded."
+      "text": "Kardemir 9M 2026 consolidated activity report PDF p.10 capacity table lists Demir Yolu Tekeri Ürt. Tesisi (railway wheel production plant) capacity of 200,000 wheels at the Karabük works. Published address found (Fabrika Sahası 78170 Merkez / Karabük, Turkey); OpenStreetMap Nominatim returned no match, so not geocoded."
     },
     {
       "view": "physical",
@@ -39386,9 +40283,89 @@
     {
       "view": "physical",
       "file": "data/physical_checks.json",
-      "field": "assets.cognor-stalowa-wola-steelworks.note",
+      "field": "assets.cognor-stalowa-wola-steelworks.stac.window_start",
+      "tokens": [
+        "2026-09-28"
+      ],
+      "text": "2026-09-28"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-stalowa-wola-steelworks.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-stalowa-wola-steelworks.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-26"
+      ],
+      "text": "2026-12-26"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-stalowa-wola-steelworks.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "34",
+        "20261226",
+        "1",
+        "2"
+      ],
+      "text": "S2A_34UEB_20261226_1_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-stalowa-wola-steelworks.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-10-27"
+      ],
+      "text": "2026-10-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-stalowa-wola-steelworks.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "34",
+        "20261027",
+        "1",
+        "2"
+      ],
+      "text": "S2A_34UEB_20261027_1_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27T05:11:50Z"
+      ],
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-stalowa-wola-steelworks.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-01"
+      ],
+      "text": "2026-12-01"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-stalowa-wola-steelworks.point_source",
       "tokens": [],
-      "text": "Asset registered, no free image check yet: the filing gives the street address but no coordinates; recorded without coordinates and not geocoded."
+      "text": "Official site map / contact page GPS directions for the HSJ Stalowa Wola works loading yard"
     },
     {
       "view": "physical",
@@ -39407,9 +40384,11 @@
         "178,000",
         "2025",
         "145,575",
-        "81.8%"
+        "81.8%",
+        "50.553025",
+        "22.049997"
       ],
-      "text": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział HSJ w Stalowej Woli, ul. Eugeniusza Kwiatkowskiego 1, 37-450 Stalowa Wola\" (HSJ branch in Stalowa Wola). The 2025 annual report PDF p.20 gives the Stalowa Wola melting shop 300,000 t billet capacity and p.21 gives the Stalowa Wola bars mill 178,000 t capacity (2025 production 145,575 t, 81.8% utilisation). No coordinates are given; recorded without coordinates and not geocoded."
+      "text": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział HSJ w Stalowej Woli, ul. Eugeniusza Kwiatkowskiego 1, 37-450 Stalowa Wola\" (HSJ branch in Stalowa Wola). The 2025 annual report PDF p.20 gives the Stalowa Wola melting shop 300,000 t billet capacity and p.21 gives the Stalowa Wola bars mill 178,000 t capacity (2025 production 145,575 t, 81.8% utilisation). Official HSJ Stalowa Wola contact page gives GPS directions for the works loading yard (50.553025 N, 22.049997 E); recorded as the works point, not the plant polygon."
     },
     {
       "view": "physical",
@@ -39461,8 +40440,13 @@
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.cognor-gliwice-steelworks.note",
-      "tokens": [],
-      "text": "Asset registered, no free image check yet: the filing gives the street address but no coordinates; recorded without coordinates and not geocoded."
+      "tokens": [
+        "2025",
+        "47,",
+        "44",
+        "109"
+      ],
+      "text": "Published street address in the 2025 consolidated financial statements (ul. Anny Jagielonki 47, 44-109 Gliwice); OpenStreetMap Nominatim returned no match, so the asset is not geocoded."
     },
     {
       "view": "physical",
@@ -39479,9 +40463,12 @@
         "530,000",
         "2025",
         "348,036",
-        "65.7%"
+        "65.7%",
+        "47,",
+        "44",
+        "109"
       ],
-      "text": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Ferrostal Łabędy w Gliwicach, ul. Anny Jagielonki 47, 44-109 Gliwice\". The 2025 annual report PDF p.20 gives the Gliwice melting shop 530,000 t billet capacity and 2025 production of 348,036 t (65.7% utilisation). No coordinates are given; recorded without coordinates and not geocoded."
+      "text": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Ferrostal Łabędy w Gliwicach, ul. Anny Jagielonki 47, 44-109 Gliwice\". The 2025 annual report PDF p.20 gives the Gliwice melting shop 530,000 t billet capacity and 2025 production of 348,036 t (65.7% utilisation). Published address found (ul. Anny Jagielonki 47, 44-109 Gliwice, Poland); OpenStreetMap Nominatim returned no match, so not geocoded."
     },
     {
       "view": "physical",
@@ -39532,9 +40519,100 @@
     {
       "view": "physical",
       "file": "data/physical_checks.json",
-      "field": "assets.cognor-krakow-rolling-mill.note",
+      "field": "assets.cognor-krakow-rolling-mill.stac.window_start",
+      "tokens": [
+        "2026-09-28"
+      ],
+      "text": "2026-09-28"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-krakow-rolling-mill.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-krakow-rolling-mill.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-26"
+      ],
+      "text": "2026-12-26"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-krakow-rolling-mill.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "34",
+        "20261226",
+        "1",
+        "2"
+      ],
+      "text": "S2A_34UDA_20261226_1_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-krakow-rolling-mill.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-10-23"
+      ],
+      "text": "2026-10-23"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-krakow-rolling-mill.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "34",
+        "20261023",
+        "0",
+        "2"
+      ],
+      "text": "S2B_34UDA_20261023_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27T05:11:50Z"
+      ],
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-krakow-rolling-mill.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-02"
+      ],
+      "text": "2026-12-02"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-krakow-rolling-mill.point_source",
       "tokens": [],
-      "text": "Asset registered, no free image check yet: the filing gives the street address but no coordinates; recorded without coordinates and not geocoded."
+      "text": "OpenStreetMap Nominatim (ODbL)"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-krakow-rolling-mill.geocoded.matched",
+      "tokens": [
+        "1,",
+        "31",
+        "752,"
+      ],
+      "text": "ArcelorMittal Oddział w Krakowie, 1, Ujastek, Krzesławice, Wzgórza Krzesławickie, Kraków, województwo małopolskie, 31-752, Polska"
     },
     {
       "view": "physical",
@@ -39551,9 +40629,13 @@
         "400,000",
         "2025",
         "297,236",
-        "74.3%"
+        "74.3%",
+        "2025",
+        "1,",
+        "31",
+        "752"
       ],
-      "text": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Ferrostal Łabędy w Krakowie, ul. Ujastek 1, 31-752 Kraków\". The 2025 annual report PDF p.21 gives the Cracow rebar mill 400,000 t capacity and 2025 production of 297,236 t (74.3% utilisation). No coordinates are given; recorded without coordinates and not geocoded."
+      "text": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Ferrostal Łabędy w Krakowie, ul. Ujastek 1, 31-752 Kraków\". The 2025 annual report PDF p.21 gives the Cracow rebar mill 400,000 t capacity and 2025 production of 297,236 t (74.3% utilisation). Published address in the 2025 consolidated financial statements (ul. Ujastek 1, 31-752 Kraków) geocoded once with OpenStreetMap Nominatim (ODbL); point is the street-address centroid, not the plant polygon."
     },
     {
       "view": "physical",
@@ -39604,9 +40686,100 @@
     {
       "view": "physical",
       "file": "data/physical_checks.json",
-      "field": "assets.cognor-siemianowice-rolling-mill.note",
+      "field": "assets.cognor-siemianowice-rolling-mill.stac.window_start",
+      "tokens": [
+        "2026-09-28"
+      ],
+      "text": "2026-09-28"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-siemianowice-rolling-mill.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-siemianowice-rolling-mill.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-22"
+      ],
+      "text": "2026-12-22"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-siemianowice-rolling-mill.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "33",
+        "20261222",
+        "0",
+        "2"
+      ],
+      "text": "S2B_33UYR_20261222_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-siemianowice-rolling-mill.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-09-28"
+      ],
+      "text": "2026-09-28"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-siemianowice-rolling-mill.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "33",
+        "20260928",
+        "0",
+        "2"
+      ],
+      "text": "S2C_33UYR_20260928_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27T05:11:50Z"
+      ],
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-siemianowice-rolling-mill.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-17"
+      ],
+      "text": "2026-12-17"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-siemianowice-rolling-mill.point_source",
       "tokens": [],
-      "text": "Asset registered, no free image check yet: the filing gives the street address but no coordinates; recorded without coordinates and not geocoded."
+      "text": "OpenStreetMap Nominatim (ODbL)"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-siemianowice-rolling-mill.geocoded.matched",
+      "tokens": [
+        "8,",
+        "40",
+        "959,"
+      ],
+      "text": "8, Pawła Stalmacha, Sadzawki, Centrum, Siemianowice Śląskie, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 40-959, Polska"
     },
     {
       "view": "physical",
@@ -39625,9 +40798,13 @@
         "4,541",
         "0.9%",
         "2",
-        "2024"
+        "2024",
+        "2025",
+        "8,",
+        "41",
+        "106"
       ],
-      "text": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Ferrostal w Siemianowicach Śląskich, ul. Pawła Stalmacha 8, 41-106 Siemianowice Śląskie\". The 2025 annual report PDF p.21 gives the Siemianowice Śląskie light-sections mill 450,000 t capacity and 2025 production of 4,541 t (0.9% utilisation; the mill replaced the Zawiercie mill in Q2 2024). No coordinates are given; recorded without coordinates and not geocoded."
+      "text": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Ferrostal w Siemianowicach Śląskich, ul. Pawła Stalmacha 8, 41-106 Siemianowice Śląskie\". The 2025 annual report PDF p.21 gives the Siemianowice Śląskie light-sections mill 450,000 t capacity and 2025 production of 4,541 t (0.9% utilisation; the mill replaced the Zawiercie mill in Q2 2024). Published address in the 2025 consolidated financial statements (ul. Pawła Stalmacha 8, 41-106 Siemianowice Śląskie) geocoded once with OpenStreetMap Nominatim (ODbL); point is the street-address centroid, not the plant polygon."
     },
     {
       "view": "physical",
@@ -39678,9 +40855,100 @@
     {
       "view": "physical",
       "file": "data/physical_checks.json",
-      "field": "assets.cognor-katowice-om-szopienice-nonferrous-plant.note",
+      "field": "assets.cognor-katowice-om-szopienice-nonferrous-plant.stac.window_start",
+      "tokens": [
+        "2026-09-28"
+      ],
+      "text": "2026-09-28"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-katowice-om-szopienice-nonferrous-plant.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-katowice-om-szopienice-nonferrous-plant.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-26"
+      ],
+      "text": "2026-12-26"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-katowice-om-szopienice-nonferrous-plant.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "33",
+        "20261226",
+        "1",
+        "2"
+      ],
+      "text": "S2A_33UYR_20261226_1_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-katowice-om-szopienice-nonferrous-plant.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-10-17"
+      ],
+      "text": "2026-10-17"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-katowice-om-szopienice-nonferrous-plant.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "33",
+        "20261017",
+        "0",
+        "2"
+      ],
+      "text": "S2A_33UYR_20261017_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27T05:11:50Z"
+      ],
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-katowice-om-szopienice-nonferrous-plant.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-17"
+      ],
+      "text": "2026-12-17"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-katowice-om-szopienice-nonferrous-plant.point_source",
       "tokens": [],
-      "text": "Asset registered, no free image check yet: the filing gives the street address but no coordinates; recorded without coordinates and not geocoded."
+      "text": "OpenStreetMap Nominatim (ODbL)"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-katowice-om-szopienice-nonferrous-plant.geocoded.matched",
+      "tokens": [
+        "24,",
+        "40",
+        "389,"
+      ],
+      "text": "24, Księdza majora Karola Woźniaka, Wilhelmina, Szopienice, Szopienice-Burowiec, Katowice, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 40-389, Polska"
     },
     {
       "view": "physical",
@@ -39693,9 +40961,13 @@
         "40",
         "389",
         "2025",
-        "18"
+        "18",
+        "2025",
+        "24,",
+        "40",
+        "389"
       ],
-      "text": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział OM Szopienice w Katowicach, ul. Ks. mjra K. Woźniaka 24, 40-389 Katowice\". The 2025 annual report PDF p.18 describes the non-ferrous metals products division as production of brass bars and aluminium alloys from non-ferrous scrap metal. No coordinates are given; recorded without coordinates and not geocoded."
+      "text": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział OM Szopienice w Katowicach, ul. Ks. mjra K. Woźniaka 24, 40-389 Katowice\". The 2025 annual report PDF p.18 describes the non-ferrous metals products division as production of brass bars and aluminium alloys from non-ferrous scrap metal. Published address in the 2025 consolidated financial statements (ul. Ks. mjra K. Woźniaka 24, 40-389 Katowice) geocoded once with OpenStreetMap Nominatim (ODbL); point is the street-address centroid, not the plant polygon."
     },
     {
       "view": "physical",
@@ -39747,9 +41019,99 @@
     {
       "view": "physical",
       "file": "data/physical_checks.json",
-      "field": "assets.cognor-wroclaw-zlomrex-scrap-yard.note",
+      "field": "assets.cognor-wroclaw-zlomrex-scrap-yard.stac.window_start",
+      "tokens": [
+        "2026-09-28"
+      ],
+      "text": "2026-09-28"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-wroclaw-zlomrex-scrap-yard.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-wroclaw-zlomrex-scrap-yard.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-25"
+      ],
+      "text": "2026-12-25"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-wroclaw-zlomrex-scrap-yard.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "33",
+        "20261225",
+        "0",
+        "2"
+      ],
+      "text": "S2B_33UXS_20261225_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-wroclaw-zlomrex-scrap-yard.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-11-15"
+      ],
+      "text": "2026-11-15"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-wroclaw-zlomrex-scrap-yard.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "33",
+        "20261115",
+        "0",
+        "2"
+      ],
+      "text": "S2B_33UXS_20261115_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27T05:11:50Z"
+      ],
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-wroclaw-zlomrex-scrap-yard.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-02"
+      ],
+      "text": "2026-12-02"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-wroclaw-zlomrex-scrap-yard.point_source",
       "tokens": [],
-      "text": "Asset registered, no free image check yet: the filing gives the street address but no coordinates; recorded without coordinates and not geocoded."
+      "text": "OpenStreetMap Nominatim (ODbL)"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-wroclaw-zlomrex-scrap-yard.geocoded.matched",
+      "tokens": [
+        "50",
+        "049,"
+      ],
+      "text": "Marszałka Józefa Piłsudskiego, Przedmieście Świdnickie, Wrocław, województwo dolnośląskie, 50-049, Polska"
     },
     {
       "view": "physical",
@@ -39765,9 +41127,14 @@
         "14",
         "2025",
         "18",
-        "15"
+        "15",
+        "2025",
+        "49",
+        "57,",
+        "50",
+        "032"
       ],
-      "text": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Złomrex we Wrocławiu, ul. Piłsudskiego 49-57, 50-032 Wrocław\" and says Złomrex operates scrap collection points in 14 listed cities. The 2025 annual report PDF p.18 says scrap operations are conducted by the Złomrex business unit and that the Group owns a network of 15 scrap branches. No coordinates are given; recorded without coordinates and not geocoded."
+      "text": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Złomrex we Wrocławiu, ul. Piłsudskiego 49-57, 50-032 Wrocław\" and says Złomrex operates scrap collection points in 14 listed cities. The 2025 annual report PDF p.18 says scrap operations are conducted by the Złomrex business unit and that the Group owns a network of 15 scrap branches. Published address in the 2025 consolidated financial statements (ul. Piłsudskiego 49-57, 50-032 Wrocław) geocoded once with OpenStreetMap Nominatim (ODbL); point is the street centroid (Nominatim matched the street, not the building), not the plant polygon."
     },
     {
       "view": "physical",
@@ -39820,18 +41187,18 @@
       "file": "data/physical_checks.json",
       "field": "assets.cognor-jap-bystrice-graphite-plant.stac.window_start",
       "tokens": [
-        "2026-09-27"
+        "2026-09-28"
       ],
-      "text": "2026-09-27"
+      "text": "2026-09-28"
     },
     {
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.cognor-jap-bystrice-graphite-plant.stac.window_end",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "physical",
@@ -39882,9 +41249,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-jap-bystrice-graphite-plant.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-17"
+      ],
+      "text": "2026-12-17"
     },
     {
       "view": "physical",
@@ -39967,18 +41343,18 @@
       "file": "data/physical_checks.json",
       "field": "assets.cognor-jap-trinec-graphite-plant.stac.window_start",
       "tokens": [
-        "2026-09-27"
+        "2026-09-28"
       ],
-      "text": "2026-09-27"
+      "text": "2026-09-28"
     },
     {
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.cognor-jap-trinec-graphite-plant.stac.window_end",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "physical",
@@ -40029,9 +41405,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cognor-jap-trinec-graphite-plant.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-17"
+      ],
+      "text": "2026-12-17"
     },
     {
       "view": "physical",
@@ -41209,8 +42594,11 @@
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.beta-glass-agbara-guinea-plant.note",
-      "tokens": [],
-      "text": "Asset registered, no free image check yet: the filing gives Agbara and Ogun State but no coordinates; recorded without coordinates and not geocoded."
+      "tokens": [
+        "2025",
+        "32,"
+      ],
+      "text": "Published plant address in the 2025 annual report (KM 32, Lagos Badagry Express Road, Agbara Industrial Estate, Ogun State); OpenStreetMap Nominatim returned no match, so the plant is not geocoded."
     },
     {
       "view": "physical",
@@ -41220,9 +42608,10 @@
         "2025",
         "6",
         "750",
-        "57"
+        "57",
+        "32,"
       ],
-      "text": "Beta Glass 2025 Annual Report, business review (PDF p.6) lists the 'Guinea plant in Agbara' among two production plants, with three furnaces and daily glass production of 750 tons; PDF p.57 states manufacturing plants in Agbara, Ogun State, and in Ughelli, Delta State. 'Guinea plant' is the plant name used in the report; the location is Agbara, Ogun State. No coordinates or street address are given; recorded without coordinates and not geocoded."
+      "text": "Beta Glass 2025 Annual Report, business review (PDF p.6) lists the 'Guinea plant in Agbara' among two production plants, with three furnaces and daily glass production of 750 tons; PDF p.57 states manufacturing plants in Agbara, Ogun State, and in Ughelli, Delta State. 'Guinea plant' is the plant name used in the report; the location is Agbara, Ogun State. Published address found (KM 32, Lagos Badagry Express Road, Agbara Industrial Estate, Ogun State, Nigeria); OpenStreetMap Nominatim returned no match, so not geocoded."
     },
     {
       "view": "physical",
@@ -41270,8 +42659,11 @@
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.beta-glass-ughelli-delta-plant.note",
-      "tokens": [],
-      "text": "Asset registered, no free image check yet: the filing gives Ughelli and Delta State but no coordinates; recorded without coordinates and not geocoded."
+      "tokens": [
+        "2025",
+        "17,"
+      ],
+      "text": "Published plant address in the 2025 annual report (KM 17, Warri-Patani Road, Ughelli, Delta State); OpenStreetMap Nominatim returned no match, so the plant is not geocoded."
     },
     {
       "view": "physical",
@@ -41281,9 +42673,10 @@
         "2025",
         "6",
         "750",
-        "57"
+        "57",
+        "17,"
       ],
-      "text": "Beta Glass 2025 Annual Report, business review (PDF p.6) lists the 'Delta plant in Ughelli' among two production plants, with three furnaces and daily glass production of 750 tons; PDF p.57 states manufacturing plants in Agbara, Ogun State, and in Ughelli, Delta State. No coordinates or street address are given; recorded without coordinates and not geocoded."
+      "text": "Beta Glass 2025 Annual Report, business review (PDF p.6) lists the 'Delta plant in Ughelli' among two production plants, with three furnaces and daily glass production of 750 tons; PDF p.57 states manufacturing plants in Agbara, Ogun State, and in Ughelli, Delta State. Published address found (KM 17, Warri-Patani Road, Ughelli, Delta State, Nigeria); OpenStreetMap Nominatim returned no match, so not geocoded."
     },
     {
       "view": "physical",
@@ -41330,18 +42723,109 @@
     {
       "view": "physical",
       "file": "data/physical_checks.json",
-      "field": "assets.vetropack-boffalora-glassworks.note",
+      "field": "assets.vetropack-boffalora-glassworks.stac.window_start",
+      "tokens": [
+        "2026-09-28"
+      ],
+      "text": "2026-09-28"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-boffalora-glassworks.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-boffalora-glassworks.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-26"
+      ],
+      "text": "2026-12-26"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-boffalora-glassworks.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "32",
+        "20261226",
+        "0",
+        "2"
+      ],
+      "text": "S2C_32TMR_20261226_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-boffalora-glassworks.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-12-06"
+      ],
+      "text": "2026-12-06"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-boffalora-glassworks.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "32",
+        "20261206",
+        "0",
+        "2"
+      ],
+      "text": "S2C_32TMR_20261206_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27T05:11:50Z"
+      ],
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-boffalora-glassworks.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-26"
+      ],
+      "text": "2026-12-26"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-boffalora-glassworks.point_source",
       "tokens": [],
-      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+      "text": "OpenStreetMap Nominatim (ODbL)"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-boffalora-glassworks.geocoded.matched",
+      "tokens": [
+        "20013,"
+      ],
+      "text": "Via Magenta, Boffalora sopra Ticino, Milano, Lombardia, 20013, Italia"
     },
     {
       "view": "physical",
       "file": "data/assets.geo.json",
       "field": "assets[94].source_note",
       "tokens": [
-        "2025"
+        "2025",
+        "94,",
+        "20010"
       ],
-      "text": "Vetropack official location page for Boffalora lists the Vetropack Italia glassworks at Boffalora sopra Ticino (Milan), Italy, with two furnaces and eight production lines. The 2025 Annual Report names Boffalora among the group's glassworks. No coordinates are published on the page; the plant is recorded without coordinates and not geocoded."
+      "text": "Vetropack official location page for Boffalora lists the Vetropack Italia glassworks at Boffalora sopra Ticino (Milan), Italy, with two furnaces and eight production lines. The 2025 Annual Report names Boffalora among the group's glassworks. Official Vetropack location page gives the address (Via Magenta 94, 20010 Boffalora sopra Ticino); geocoded once with OpenStreetMap Nominatim (ODbL); point is the street centroid, not the plant polygon."
     },
     {
       "view": "physical",
@@ -41388,16 +42872,108 @@
     {
       "view": "physical",
       "file": "data/physical_checks.json",
-      "field": "assets.vetropack-hum-na-sutli-glassworks.note",
+      "field": "assets.vetropack-hum-na-sutli-glassworks.stac.window_start",
+      "tokens": [
+        "2026-09-28"
+      ],
+      "text": "2026-09-28"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-hum-na-sutli-glassworks.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-hum-na-sutli-glassworks.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-25"
+      ],
+      "text": "2026-12-25"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-hum-na-sutli-glassworks.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "33",
+        "20261225",
+        "0",
+        "2"
+      ],
+      "text": "S2B_33TWM_20261225_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-hum-na-sutli-glassworks.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-09-30"
+      ],
+      "text": "2026-09-30"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-hum-na-sutli-glassworks.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "33",
+        "20260930",
+        "0",
+        "2"
+      ],
+      "text": "S2A_33TWM_20260930_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27T05:11:50Z"
+      ],
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-hum-na-sutli-glassworks.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-12"
+      ],
+      "text": "2026-12-12"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-hum-na-sutli-glassworks.point_source",
       "tokens": [],
-      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+      "text": "OpenStreetMap Nominatim (ODbL)"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-hum-na-sutli-glassworks.geocoded.matched",
+      "tokens": [
+        "49231,"
+      ],
+      "text": "Hum na Sutli, Općina Hum na Sutli, Krapinsko-zagorska županija, 49231, Hrvatska"
     },
     {
       "view": "physical",
       "file": "data/assets.geo.json",
       "field": "assets[95].source_note",
-      "tokens": [],
-      "text": "Vetropack official location page for Hum na Sutli lists the Vetropack Straža glassworks in Hum na Sutli, Croatia, with three furnaces and twelve production lines. No coordinates are published on the page; the plant is recorded without coordinates and not geocoded."
+      "tokens": [
+        "203,",
+        "49231"
+      ],
+      "text": "Vetropack official location page for Hum na Sutli lists the Vetropack Straža glassworks in Hum na Sutli, Croatia, with three furnaces and twelve production lines. Official Vetropack location page gives the address (Hum na Sutli 203, HR-49231 Hum na Sutli); geocoded once with OpenStreetMap Nominatim (ODbL); point is the town centroid, not the plant polygon."
     },
     {
       "view": "physical",
@@ -41444,18 +43020,110 @@
     {
       "view": "physical",
       "file": "data/physical_checks.json",
-      "field": "assets.vetropack-kremsmuenster-glassworks.note",
+      "field": "assets.vetropack-kremsmuenster-glassworks.stac.window_start",
+      "tokens": [
+        "2026-09-28"
+      ],
+      "text": "2026-09-28"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-kremsmuenster-glassworks.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-kremsmuenster-glassworks.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-25"
+      ],
+      "text": "2026-12-25"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-kremsmuenster-glassworks.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "33",
+        "20261225",
+        "1",
+        "2"
+      ],
+      "text": "S2A_33UVP_20261225_1_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-kremsmuenster-glassworks.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-10-06"
+      ],
+      "text": "2026-10-06"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-kremsmuenster-glassworks.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "33",
+        "20261006",
+        "0",
+        "2"
+      ],
+      "text": "S2B_33UVP_20261006_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27T05:11:50Z"
+      ],
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-kremsmuenster-glassworks.stac.latest_clear_date",
+      "tokens": [
+        "2026-11-05"
+      ],
+      "text": "2026-11-05"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-kremsmuenster-glassworks.point_source",
       "tokens": [],
-      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+      "text": "OpenStreetMap Nominatim (ODbL)"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-kremsmuenster-glassworks.geocoded.matched",
+      "tokens": [
+        "27,",
+        "4550,"
+      ],
+      "text": "27, Kremsegger Straße, Au, Kremsmünster, Bezirk Kirchdorf, Oberösterreich, 4550, Österreich"
     },
     {
       "view": "physical",
       "file": "data/assets.geo.json",
       "field": "assets[96].source_note",
       "tokens": [
-        "2026"
+        "2026",
+        "27,",
+        "4550"
       ],
-      "text": "Vetropack official location page for Kremsmünster lists the Vetropack Austria glassworks in Kremsmünster, Austria, with three furnaces and seven production lines; the October 2026 investor presentation groups the Austrian sites at Kremsmünster and Pöchlarn as four furnaces. No coordinates are published on the page; the plant is recorded without coordinates and not geocoded."
+      "text": "Vetropack official location page for Kremsmünster lists the Vetropack Austria glassworks in Kremsmünster, Austria, with three furnaces and seven production lines; the October 2026 investor presentation groups the Austrian sites at Kremsmünster and Pöchlarn as four furnaces. Official Vetropack location page gives the address (Kremsegger Strasse 27, AT-4550 Kremsmünster); geocoded once with OpenStreetMap Nominatim (ODbL); point is the address centroid, not the plant polygon."
     },
     {
       "view": "physical",
@@ -41502,9 +43170,99 @@
     {
       "view": "physical",
       "file": "data/physical_checks.json",
-      "field": "assets.tubacex-tti-llodio-plant.note",
+      "field": "assets.tubacex-tti-llodio-plant.stac.window_start",
+      "tokens": [
+        "2026-09-28"
+      ],
+      "text": "2026-09-28"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.tubacex-tti-llodio-plant.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.tubacex-tti-llodio-plant.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-26"
+      ],
+      "text": "2026-12-26"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.tubacex-tti-llodio-plant.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "30",
+        "20261226",
+        "0",
+        "2"
+      ],
+      "text": "S2B_30TVN_20261226_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.tubacex-tti-llodio-plant.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-10-14"
+      ],
+      "text": "2026-10-14"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.tubacex-tti-llodio-plant.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "30",
+        "20261014",
+        "1",
+        "2"
+      ],
+      "text": "S2A_30TWN_20261014_1_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27T05:11:50Z"
+      ],
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.tubacex-tti-llodio-plant.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-13"
+      ],
+      "text": "2026-12-13"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.tubacex-tti-llodio-plant.point_source",
       "tokens": [],
-      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+      "text": "OpenStreetMap Nominatim (ODbL)"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.tubacex-tti-llodio-plant.geocoded.matched",
+      "tokens": [
+        "8,",
+        "01400,"
+      ],
+      "text": "8, Irukurutzeta kalea, Industrialdea, Santa Cruz de Llodio, Larrazabal-Gardea, Laudio / Llodio, Aiarako kuadrilla, Araba / Álava, Euskadi, 01400, España"
     },
     {
       "view": "physical",
@@ -41514,9 +43272,12 @@
         "2025",
         "81",
         "14",
-        "25"
+        "25",
+        "2025",
+        "8,",
+        "01400"
       ],
-      "text": "Tubacex Annual report 2025 manufacturing plants company directory (PDF p.81) lists TTI LLODIO as a production plant in Llodio, Álava, Spain; the group profile (PDF p.14) lists 25 plants. No coordinates are published in the report; the plant is recorded without coordinates and not geocoded."
+      "text": "Tubacex Annual report 2025 manufacturing plants company directory (PDF p.81) lists TTI LLODIO as a production plant in Llodio, Álava, Spain; the group profile (PDF p.14) lists 25 plants. Annual report 2025 company directory gives the address (Tres Cruces 8, 01400 Llodio); geocoded once with OpenStreetMap Nominatim (ODbL); point is the street centroid, not the plant polygon."
     },
     {
       "view": "physical",
@@ -41564,8 +43325,11 @@
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.tubacex-tti-amurrio-plant.note",
-      "tokens": [],
-      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+      "tokens": [
+        "2025",
+        "01470"
+      ],
+      "text": "Published plant address in the 2025 annual report company directory (Polígono Industrial Saratxo, 01470 Amurrio); OpenStreetMap Nominatim returned no match, so the plant is not geocoded."
     },
     {
       "view": "physical",
@@ -41575,9 +43339,10 @@
         "2025",
         "81",
         "14",
-        "25"
+        "25",
+        "01470"
       ],
-      "text": "Tubacex Annual report 2025 manufacturing plants company directory (PDF p.81) lists TTI AMURRIO as a production plant in Amurrio, Álava, Spain; the group profile (PDF p.14) lists 25 plants. No coordinates are published in the report; the plant is recorded without coordinates and not geocoded."
+      "text": "Tubacex Annual report 2025 manufacturing plants company directory (PDF p.81) lists TTI AMURRIO as a production plant in Amurrio, Álava, Spain; the group profile (PDF p.14) lists 25 plants. Published address found (Polígono Industrial Saratxo, 01470 Amurrio, Spain); OpenStreetMap Nominatim returned no match, so not geocoded."
     },
     {
       "view": "physical",
@@ -41625,8 +43390,12 @@
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.tubacex-sber-ternitz-plant.note",
-      "tokens": [],
-      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+      "tokens": [
+        "2025",
+        "1,",
+        "2630"
+      ],
+      "text": "Published plant address in the 2025 annual report company directory (Rohrstrasse 1, A-2630 Ternitz); OpenStreetMap Nominatim returned no match, so the plant is not geocoded."
     },
     {
       "view": "physical",
@@ -41636,9 +43405,11 @@
         "2025",
         "81",
         "14",
-        "25"
+        "25",
+        "1,",
+        "2630"
       ],
-      "text": "Tubacex Annual report 2025 manufacturing plants company directory (PDF p.81) lists SCHOELLER BLECKMAN (SBER) as a production plant in Ternitz, Austria, with a separate SBER PU plant at the same site; the group profile (PDF p.14) lists 25 plants. No coordinates are published in the report; the plant is recorded without coordinates and not geocoded."
+      "text": "Tubacex Annual report 2025 manufacturing plants company directory (PDF p.81) lists SCHOELLER BLECKMAN (SBER) as a production plant in Ternitz, Austria, with a separate SBER PU plant at the same site; the group profile (PDF p.14) lists 25 plants. Published address found (Rohrstrasse 1, A-2630 Ternitz, Austria); OpenStreetMap Nominatim returned no match, so not geocoded."
     },
     {
       "view": "physical",
@@ -41685,9 +43456,98 @@
     {
       "view": "physical",
       "file": "data/physical_checks.json",
-      "field": "assets.cembre-brescia-plant.note",
+      "field": "assets.cembre-brescia-plant.stac.window_start",
+      "tokens": [
+        "2026-09-28"
+      ],
+      "text": "2026-09-28"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cembre-brescia-plant.stac.window_end",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cembre-brescia-plant.stac.latest_scene.datetime",
+      "tokens": [
+        "2026-12-26"
+      ],
+      "text": "2026-12-26"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cembre-brescia-plant.stac.latest_scene.id",
+      "tokens": [
+        "2",
+        "32",
+        "20261226",
+        "0",
+        "2"
+      ],
+      "text": "S2C_32TNR_20261226_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cembre-brescia-plant.stac.lowest_cloud_scene.datetime",
+      "tokens": [
+        "2026-12-06"
+      ],
+      "text": "2026-12-06"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cembre-brescia-plant.stac.lowest_cloud_scene.id",
+      "tokens": [
+        "2",
+        "32",
+        "20261206",
+        "0",
+        "2"
+      ],
+      "text": "S2C_32TNR_20261206_0_L2A"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27T05:11:50Z"
+      ],
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cembre-brescia-plant.stac.latest_clear_date",
+      "tokens": [
+        "2026-12-25"
+      ],
+      "text": "2026-12-25"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cembre-brescia-plant.point_source",
       "tokens": [],
-      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+      "text": "OpenStreetMap Nominatim (ODbL)"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.cembre-brescia-plant.geocoded.matched",
+      "tokens": [
+        "25135,"
+      ],
+      "text": "Via Serenissima, Buffalora - Bettole, Zona Est, Brescia, Lombardia, 25135, Italia"
     },
     {
       "view": "physical",
@@ -41700,9 +43560,11 @@
         "155,000",
         "2",
         "2025",
-        "48"
+        "48",
+        "9,",
+        "25135"
       ],
-      "text": "Cembre 2025 results presentation (PDF p.11) states the company was founded in 1969 and manufactures its products at its production facility in Brescia, with production, warehouses and offices on a 155,000 m2 land area; Annual report 2025 (PDF p.48) records the Brescia production site and its expansion. No coordinates are published in the presentation or report; the plant is recorded without coordinates and not geocoded."
+      "text": "Cembre 2025 results presentation (PDF p.11) states the company was founded in 1969 and manufactures its products at its production facility in Brescia, with production, warehouses and offices on a 155,000 m2 land area; Annual report 2025 (PDF p.48) records the Brescia production site and its expansion. Official Cembre locations page gives the address (Via Serenissima 9, 25135 Brescia); geocoded once with OpenStreetMap Nominatim (ODbL); point is the street centroid, not the plant polygon."
     },
     {
       "view": "physical",
@@ -41750,8 +43612,11 @@
       "view": "physical",
       "file": "data/physical_checks.json",
       "field": "assets.cembre-curdworth-factory.note",
-      "tokens": [],
-      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+      "tokens": [
+        "76",
+        "9"
+      ],
+      "text": "Published site address on Cembre's locations page (Dunton Park, Kingsbury Road, Curdworth B76 9EB); OpenStreetMap Nominatim returned no match, so the plant is not geocoded."
     },
     {
       "view": "physical",
@@ -41761,9 +43626,11 @@
         "2025",
         "39",
         "2025",
-        "12"
+        "12",
+        "76",
+        "9"
       ],
-      "text": "Cembre Annual report 2025 (PDF p.39) states that Cembre Ltd operates a site in Curdworth, near Birmingham, with main office, laboratories and production facility; the 2025 results presentation (PDF p.12) shows the CEMBRE Ltd factory in Curdworth, Birmingham. No coordinates are published in the report or presentation; the plant is recorded without coordinates and not geocoded."
+      "text": "Cembre Annual report 2025 (PDF p.39) states that Cembre Ltd operates a site in Curdworth, near Birmingham, with main office, laboratories and production facility; the 2025 results presentation (PDF p.12) shows the CEMBRE Ltd factory in Curdworth, Birmingham. Published address found (Dunton Park, Kingsbury Road, Curdworth B76 9EB, United Kingdom); OpenStreetMap Nominatim returned no match, so not geocoded."
     },
     {
       "view": "physical",
@@ -41996,7 +43863,7 @@
       "file": "data/physical_checks.json",
       "field": "assets.kakuzi-makuyu-estate.note",
       "tokens": [],
-      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+      "text": "Published registered office in the annual report (Main Office, Punda Milia Road, Makuyu); OpenStreetMap Nominatim returned no match, so the estate is not geocoded."
     },
     {
       "view": "physical",
@@ -42008,7 +43875,7 @@
         "5",
         "77"
       ],
-      "text": "Kakuzi Annual report 2025 (PDF p.58) gives the registered office at Main Office, Punda Milia Road, Makuyu and lists the Group's principal activities; note 5 segment information (PDF p.77) says the Group operates in two geographical areas in Kenya, Makuyu and Nandi Hills. No coordinates are published in the report; the estate is recorded without coordinates and not geocoded."
+      "text": "Kakuzi Annual report 2025 (PDF p.58) gives the registered office at Main Office, Punda Milia Road, Makuyu and lists the Group's principal activities; note 5 segment information (PDF p.77) says the Group operates in two geographical areas in Kenya, Makuyu and Nandi Hills. Published address found (Punda Milia Road, Makuyu, Kenya); OpenStreetMap Nominatim returned no match, so not geocoded."
     },
     {
       "view": "physical",
@@ -42254,18 +44121,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     },
     {
       "view": "ipo-pipeline",
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "ipo-pipeline",
@@ -43277,18 +45144,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     },
     {
       "view": "ledger-filtered-Enter",
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "ledger-filtered-Enter",
@@ -45604,18 +47471,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     },
     {
       "view": "ledger-filtered-country",
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "ledger-filtered-country",
@@ -46212,18 +48079,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     },
     {
       "view": "ledger-filtered-text",
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "ledger-filtered-text",
@@ -46511,18 +48378,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     },
     {
       "view": "ledger-filtered-decision-country",
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "ledger-filtered-decision-country",
@@ -46902,18 +48769,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     },
     {
       "view": "ledger-filtered-decision-text",
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "ledger-filtered-decision-text",
@@ -47344,18 +49211,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     },
     {
       "view": "ledger-filtered-country-text",
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "ledger-filtered-country-text",
@@ -47633,18 +49500,18 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     },
     {
       "view": "ledger-filtered-combined",
       "file": "data/site.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26"
+        "2026-12-27"
       ],
-      "text": "2026-12-26"
+      "text": "2026-12-27"
     },
     {
       "view": "ledger-filtered-combined",
@@ -47786,9 +49653,9 @@
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
-        "2026-12-26T14:33:17Z"
+        "2026-12-27T05:11:50Z"
       ],
-      "text": "2026-12-26T14:33:17Z"
+      "text": "2026-12-27T05:11:50Z"
     }
   ],
   "filteredStates": [
@@ -47985,7 +49852,7 @@
       "name": "Toho Zinc Co., Ltd.",
       "marketCap": "Market cap: 10.66 JPY bn at 2026-12-24 (third-party quote page, common equity only; preferred and subordinated shares are additional claims)",
       "freeFloat": "Free float: not checked (not checked)",
-      "physicalAssets": "Physical assets: Onahama Refinery: free Sentinel-2 scenes available (45 in 90 days)",
+      "physicalAssets": "Physical assets: Onahama Refinery: free Sentinel-2 scenes available (44 in 90 days)",
       "derivedLabels": []
     },
     {
@@ -48043,7 +49910,7 @@
       "name": "Ponsse Plc",
       "marketCap": "Market cap: not verified (not verified (no live price checked); about 28.0m shares derived from FY2025 dividend note)",
       "freeFloat": "Free float: not checked (not checked)",
-      "physicalAssets": "Physical assets: Vierema factory: free Sentinel-2 scenes available (98 in 90 days)",
+      "physicalAssets": "Physical assets: Vierema factory: free Sentinel-2 scenes available (96 in 90 days)",
       "derivedLabels": []
     },
     {
@@ -48068,21 +49935,21 @@
       "name": "MOIL Limited",
       "marketCap": "Market cap: 48.42 INR bn at 2026-12-24 (third-party quote page (S&P Global Market Intelligence data), not a filing; BSE scrip code 533286)",
       "freeFloat": "Free float: 35.31% (Annual Return FY2025-26, pp.6-7: public/other than promoters 71,861,123 shares; promoters 64.69% (Central Government 53.35%, State Government 11.34%))",
-      "physicalAssets": "Physical assets: Balaghat Mine: asset registered, no free image check yet; Dongri Buzurg Mine: asset registered, no free image check yet",
+      "physicalAssets": "Physical assets: Balaghat Mine: free Sentinel-2 scenes available (21 in 90 days); Dongri Buzurg Mine: free Sentinel-2 scenes available (21 in 90 days)",
       "derivedLabels": []
     },
     {
       "name": "Severfield plc",
       "marketCap": "Market cap: 155.2 GBP m at 2026-12-24 (third-party quote page (S&P Global Market Intelligence data), not a filing; price 52.40p at 2026-12-24 close; 296,181,987 shares in issue per Annual Report 2026 p.121)",
       "freeFloat": "Free float: not checked (not checked)",
-      "physicalAssets": "Physical assets: Dalton Fabrication Site: asset registered, no free image check yet; Lostock Fabrication Site: asset registered, no free image check yet; Bellary Fabrication Facility (JSSL): asset registered, no free image check yet",
+      "physicalAssets": "Physical assets: Dalton Fabrication Site: free Sentinel-2 scenes available (110 in 90 days); Lostock Fabrication Site: asset registered, no free image check yet; Bellary Fabrication Facility (JSSL): asset registered, no free image check yet",
       "derivedLabels": []
     },
     {
       "name": "Ibstock plc",
       "marketCap": "Market cap: 278.68 GBP m at 2026-12-24 (third-party quote page (S&P Global Market Intelligence data), not a filing; price 70.55p at 2026-12-24 close)",
       "freeFloat": "Free float: not checked (not checked)",
-      "physicalAssets": "Physical assets: Atlas Factory, Aldridge: asset registered, no free image check yet; Nostell Factory: asset registered, no free image check yet; Eclipse and Cebastone Factories: asset registered, no free image check yet",
+      "physicalAssets": "Physical assets: Atlas Factory, Aldridge: asset registered, no free image check yet; Nostell Factory: asset registered, no free image check yet; Eclipse and Cebastone Factories: free Sentinel-2 scenes available (107 in 90 days)",
       "derivedLabels": []
     },
     {
@@ -48175,7 +50042,7 @@
       "name": "PPC Ltd",
       "marketCap": "Market cap: 12,771.95 ZAR m at 2026-12-24 (Sharenet JSE third-party quote page for PPC (15-minute delayed, market closing 24 Dec 2026 19:15): last price R8.22 (+0.05, +0.61%), previous close R8.17; the share-history table shows 24/12/26 closing price R8.22. Market cap ZAR 12,771.95m = 1,553,764,624 shares x R8.22 = R12,771,945,209.28 (12,771.95m); the price date is 2 days before 2026-12-26. Shares from the audited annual financial statements 2026 shareholder analysis at 31 March 2026 (issued share capital 1,553,764,624).)",
       "freeFloat": "Free float: 78.61% (PPC audited annual financial statements 2026 PDF p.115 shareholder analysis at 31 March 2026: issued share capital 1,553,764,624; public shareholders 1,221,416,032 = 78.61%; non-public shareholders 332,348,592 = 21.39% (directors and prescribed officers 246,300,866 = 15.85%, own holdings 64,638,471 = 4.16%, treasury shares 19,644,837 = 1.26%, empowerment holdings 1,764,418 = 0.11%). Check: 1,221,416,032 + 332,348,592 = 1,553,764,624; 78.61% + 21.39% = 100.00% within 0.01pp.)",
-      "physicalAssets": "Physical assets: PPC Slurry cement plant: asset registered, no free image check yet; PPC Dwaalboom cement plant: asset registered, no free image check yet; PPC De Hoek cement plant: asset registered, no free image check yet; PPC Riebeeck cement plant site: asset registered, no free image check yet",
+      "physicalAssets": "Physical assets: PPC Slurry cement plant: free Sentinel-2 scenes available (22 in 90 days); PPC Dwaalboom cement plant: free Sentinel-2 scenes available (22 in 90 days); PPC De Hoek cement plant: free Sentinel-2 scenes available (23 in 90 days); PPC Riebeeck cement plant site: free Sentinel-2 scenes available (48 in 90 days)",
       "derivedLabels": []
     },
     {
@@ -48196,7 +50063,7 @@
       "name": "Cognor Holding S.A.",
       "marketCap": "Market cap: 1,240.82 PLN m at 2026-12-23 (Warsaw Stock Exchange (GPW) official Archiwum notowań archived quote table for 23 December 2026, ISIN PLCNTSL00014, instrument COGNOR: opening 4.672 PLN, high 4.82 PLN, low 4.62 PLN, closing 4.786 PLN, change +2.92%, volume 1,290,448 shares, 2,185 transactions and turnover PLN 6,132.9 thousand. Official exchange archive, no third-party page. GPW was not open for trading on 24 December 2026, so 23 December 2026 is the last session and the price date is 3 days before 2026-12-26. Market cap uses 259,260,663 shares after the December 2026 series 16 issue x 4.7860 PLN = PLN 1,240.82m (1,240.8215m before rounding).)",
       "freeFloat": "Free float: 49.69% ((derived) Free float is derived, not published as a percentage: post-offering total 259,260,663 shares minus PS Holdco 130,435,462 shares = 128,825,201 shares = 49.69%; PS Holdco block 130,435,462 shares = 50.31%; 49.69% + 50.31% = 100.00%. PS Holdco sold 13,920,000 shares on 9 December 2026 (holding shown as 116,515,462 or 50.35% after the sale) and subscribed 13,920,000 new series 16 shares at PLN 4.00 on 10 December 2026, restoring its holding to 130,435,462 shares; 27,840,000 new series 16 shares were subscribed in total. PS Holdco held 129,463,583 shares (55.94%) at 31 December 2025; the 971,879-share increase to 130,435,462 before the December 2026 sale is not reconciled. Free float is calculated from filed holdings and the offering result; no independent free-float publication was found.)",
-      "physicalAssets": "Physical assets: Cognor HSJ Stalowa Wola steelworks and rolling mill (Huta Stalowa Wola): asset registered, no free image check yet; Cognor Ferrostal Gliwice steelworks (Ferrostal Łabędy): asset registered, no free image check yet; Cognor Ferrostal Kraków rebar rolling mill (PROFIL): asset registered, no free image check yet; Cognor Ferrostal Siemianowice Śląskie light-sections mill: asset registered, no free image check yet; Cognor OM Szopienice non-ferrous metals plant (Katowice): asset registered, no free image check yet; Cognor Złomrex Wrocław scrap processing and trading yard: asset registered, no free image check yet; JAP Industries Bystřice graphite products and refractories plant: free Sentinel-2 scenes available (75 in 90 days); JAP Industries Třinec-Konská graphite electrode plant: free Sentinel-2 scenes available (50 in 90 days)",
+      "physicalAssets": "Physical assets: Cognor HSJ Stalowa Wola steelworks and rolling mill (Huta Stalowa Wola): free Sentinel-2 scenes available (54 in 90 days); Cognor Ferrostal Gliwice steelworks (Ferrostal Łabędy): asset registered, no free image check yet; Cognor Ferrostal Kraków rebar rolling mill (PROFIL): free Sentinel-2 scenes available (52 in 90 days); Cognor Ferrostal Siemianowice Śląskie light-sections mill: free Sentinel-2 scenes available (50 in 90 days); Cognor OM Szopienice non-ferrous metals plant (Katowice): free Sentinel-2 scenes available (86 in 90 days); Cognor Złomrex Wrocław scrap processing and trading yard: free Sentinel-2 scenes available (52 in 90 days); JAP Industries Bystřice graphite products and refractories plant: free Sentinel-2 scenes available (75 in 90 days); JAP Industries Třinec-Konská graphite electrode plant: free Sentinel-2 scenes available (50 in 90 days)",
       "derivedLabels": []
     },
     {
@@ -48231,7 +50098,7 @@
       "name": "Vetropack Holding AG",
       "marketCap": "Market cap: 393.31 CHF m at 2026-12-23 (SIX Swiss Exchange official daily closing-price file for 23 December 2026 lists VETROPACK N registered share A (ISIN CH0530235594, Valor 53023559) with closing price CHF 19.84 per registered share A, trading base currency CHF and total volume 11,651 shares. SIX reference data lists 13,774,000 listed A shares. The SIX trading calendar has no trading session on 24 December 2026 or 25 December 2026, and 26 December 2026 is a Saturday, so 23 December 2026 is the last session before 26 December 2026. SIX publishes no market-capitalisation column in that file. Vetropack's own capital-structure page and Annual report 2025 note 12 (PDF p.156) use 19,824,000 nominal-equivalent units for total market capitalisation: 13,774,000 registered shares A at CHF 1.00 nominal plus 30,250,000 unlisted registered shares B at CHF 0.20 nominal = CHF 19.824 million nominal, equal to 19,824,000 CHF 1 units; at the closing price of CHF 22.00 on 31 December 2025 the company shows CHF 436.1 million (19,824,000 x CHF 22.00 = CHF 436.128 million). Using the SIX close of CHF 19.84 per A share, 19,824,000 nominal-equivalent units x CHF 19.84 = CHF 393,308,160 = CHF 393.31 million. This is a computed extension of the company's convention because SIX publishes no official market-capitalisation figure; it is not a SIX-published value. The 30,250,000 B shares are not listed and have one-fifth nominal and economic entitlement of A; both share classes are recorded in share_count.)",
       "freeFloat": "Free float: 28.39% derived (Derived from Vetropack Annual report 2025 note 12 (PDF p.156): total 44,024,000 shares minus Cornaz shareholder group 31,526,110 shares = 12,497,890 listed A shares = 28.39% of total shares and voting rights. Non-public block = 31,526,110 / 44,024,000 = 71.61%. Check: 12,497,890 + 31,526,110 = 44,024,000; 28.39% + 71.61% = 100.00%. On the company's 19,824,000 nominal-equivalent units the free float is 63.04% of capital, consistent with the 7 September 2021 ad hoc statement that free float would be about 63.1% of capital after the placement (36.9% Cornaz capital, 71.6% votes). The 2025 report does not restate a free-float percentage; the share count residual is used.)",
-      "physicalAssets": "Physical assets: Boffalora sopra Ticino glassworks: asset registered, no free image check yet; Hum na Sutli glassworks: asset registered, no free image check yet; Kremsmünster glassworks: asset registered, no free image check yet",
+      "physicalAssets": "Physical assets: Boffalora sopra Ticino glassworks: free Sentinel-2 scenes available (26 in 90 days); Hum na Sutli glassworks: free Sentinel-2 scenes available (53 in 90 days); Kremsmünster glassworks: free Sentinel-2 scenes available (54 in 90 days)",
       "derivedLabels": [
         "derived"
       ]
@@ -48240,14 +50107,14 @@
       "name": "Tubacex, S.A.",
       "marketCap": "Market cap: 335.99 EUR m at 2026-12-23 (BME official Madrid daily bulletin for 23 December 2026 is the official exchange bulletin; its continuous-market equities section lists TUBACEX (ticker TUB) with previous price EUR 2.5800 (22-12-26), session high EUR 2.6650, session low EUR 2.5650, closing price EUR 2.6550, volume-weighted average price EUR 2.6183, 523,196 shares traded and turnover EUR 1,369,879.66. BME's 2026 market calendar states that 24 December 2026 was a half session (up to 14:00) and that 25 December 2026 had no trading session; 26 December 2026 is a Saturday. The official BME Madrid daily bulletin for 23 December 2026 was the latest bulletin read on 26 December 2026; no official BME closing price for 24 December 2026 was available, and a secondary quote of EUR 2.68 for 24 December 2026 is not used. The bulletin row has no market-capitalisation column: market cap 126,549,251 ordinary shares from the company's H1 2026 statement x EUR 2.6550 per ordinary share = EUR 335,988,261.41 = EUR 335.99 million. Treasury shares are included in the issued count; no separate ex-treasury market cap is used.)",
       "freeFloat": "Free float: 70.1% (Tubacex Annual report 2025 shareholder structure chart (PDF p.79), as of 31 December 2025: Grupo Aristrain 11.0%, Torre Rioja-Madrid 6.6%, Itzarri 3.2%, Victor Urrutia Vallejo 3.1%, Muza 3.1%, Treasury shares 2.9%, Free float / Others 70.1%. Check: 11.0 + 6.6 + 3.2 + 3.1 + 3.1 + 2.9 + 70.1 = 100.0%. Non-public block is 29.9% (significant holders 27.0% plus treasury 2.9%). CNMV publishes no free-float percentage; the 70.1% figure is the company's own disclosure. The 2025 report's IAGC states treasury was 3.03% at 31 December 2025, while the chart shows 2.9%. Applying 70.1% to the unchanged 126,549,251 shares gives 88,711,025 free-float shares (70.10%) and 37,838,226 non-public shares (29.90%).)",
-      "physicalAssets": "Physical assets: TTI Llodio tube mill: asset registered, no free image check yet; TTI Amurrio tube mill: asset registered, no free image check yet; SBER Ternitz tube mill: asset registered, no free image check yet",
+      "physicalAssets": "Physical assets: TTI Llodio tube mill: free Sentinel-2 scenes available (104 in 90 days); TTI Amurrio tube mill: asset registered, no free image check yet; SBER Ternitz tube mill: asset registered, no free image check yet",
       "derivedLabels": []
     },
     {
       "name": "Cembre S.p.A.",
       "marketCap": "Market cap: 1324.30 EUR m at 2026-12-23 (Borsa Italiana official stock page for Cembre (CMB; ISIN IT0001128047; Euronext STAR Milan), read on 26 December 2026, shows 23 December 2026 closing price EUR 77.90 and official market capitalisation EUR 1,324,300,000. The Borsa Italiana page is the exchange's own page; no aggregator or third-party quote page is used. The page's latest contract was 23 December 2026 at 17:35:29 and 26 December 2026 is a Saturday; no later session was shown on the official page when read. Multiplication: 17,000,000 ordinary shares x EUR 77.90 = EUR 1,324,300,000 = EUR 1,324.30 million, equal to the official market capitalisation. The page shows the ordinary shares as 17,000,000 and the official market capitalisation matches the multiplication.)",
       "freeFloat": "Free float: 30.17% (Cembre corporate governance report 2025 (PDF p.5-6): Lysne S.p.A. 51.5696%, Giovanni Rosani 8.5294%, Sara Rosani 8.6471% of ordinary capital and voting capital. Annual report 2025 (PDF p.19) reports 185,041 treasury shares (1.09%) at 31 December 2025. Non-public block = Lysne 8,766,832 + Giovanni Rosani 1,449,998 + Sara Rosani 1,470,007 + treasury 185,041 = 11,871,878 shares = 69.83% of 17,000,000. Free float = 17,000,000 - 11,871,878 = 5,128,122 shares = 30.17%. Check: 69.83% + 30.17% = 100.00%. The Rosani family controls Lysne S.p.A., so the three family-related holdings are counted in the non-public block; no separate free-float percentage is published.)",
-      "physicalAssets": "Physical assets: Brescia production facility: asset registered, no free image check yet; Curdworth factory: asset registered, no free image check yet",
+      "physicalAssets": "Physical assets: Brescia production facility: free Sentinel-2 scenes available (108 in 90 days); Curdworth factory: asset registered, no free image check yet",
       "derivedLabels": []
     },
     {
