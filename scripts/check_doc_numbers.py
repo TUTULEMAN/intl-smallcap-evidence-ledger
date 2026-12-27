@@ -91,6 +91,9 @@ def build_facts():
     ipo_countries = sorted({r["country"] for r in ipo_rows})
     ipo_open_approvals = sum(1 for r in ipo_rows if r.get("approval_date") and r.get("staleness") == "open")
     ipo_lapsed_approvals = sum(1 for r in ipo_rows if r.get("approval_date") and r.get("staleness") == "lapsed")
+    lifecycle_universe = sum(1 for c in comp if c.get("lifecycle_state") == "in-universe")
+    lifecycle_pipeline = sum(1 for r in ipo_rows if r.get("lifecycle_state") == "pipeline")
+    lifecycle_exited = sum(1 for c in comp if c.get("lifecycle_state") == "exited")
 
     countries = sorted({c["country"] for c in comp})
     region_order = [r for r in ("Japan", "Korea", "Europe", "India", "South Asia", "Taiwan", "Thailand", "Malaysia", "Philippines", "Brazil", "Peru", "South Africa", "Middle East", "Africa") if any(c["region"] == r for c in comp)]
@@ -209,6 +212,15 @@ def build_facts():
         (ipo_open_approvals, ipo_lapsed_approvals),
         ["open", "lapsed"],
     )
+    add(
+        "lifecycle counts in footer and docs",
+        r"The footer shows \*\*(\d+)\*\* companies in the Universe, \*\*(\d+)\*\* in the Pipeline and \*\*(\d+)\*\* in Exited",
+        (lifecycle_universe, lifecycle_pipeline, lifecycle_exited),
+        ["Universe", "Pipeline", "Exited"],
+    )
+    add("Universe view count", r"Open \*\*Universe\*\*[^\n]*?it lists \*\*(\d+)\*\* companies with lifecycle state", lifecycle_universe)
+    add("Pipeline view count", r"Open \*\*Pipeline\*\*[^\n]*?it lists \*\*(\d+)\*\* pipeline rows with lifecycle state", lifecycle_pipeline)
+    add("Exited view count", r"Open \*\*Exited\*\*[^\n]*?it lists \*\*(\d+)\*\* companies with lifecycle state", lifecycle_exited)
     return chk, data_fails
 
 
