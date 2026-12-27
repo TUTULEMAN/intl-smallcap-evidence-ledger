@@ -29,6 +29,7 @@ Run: python3 scripts/check_freshness.py
 import argparse
 import hashlib
 import json
+import os
 import re
 import subprocess
 import sys
@@ -394,10 +395,19 @@ def run_today(docs, today_raw, threshold):
     return 0
 
 
+def clear_logic_pycache():
+    cache = SCRIPTS_DIR / "__pycache__"
+    if cache.is_dir():
+        for pyc in cache.glob("freshness_logic.*.pyc"):
+            pyc.unlink()
+
+
 def run_check_only():
+    env = dict(os.environ)
+    env["PYTHONDONTWRITEBYTECODE"] = "1"
     return subprocess.run(
-        [sys.executable, str(Path(__file__).resolve()), "--check-only"],
-        cwd=ROOT, capture_output=True, text=True,
+        [sys.executable, "-B", str(Path(__file__).resolve()), "--check-only"],
+        cwd=ROOT, capture_output=True, text=True, env=env,
     )
 
 
@@ -410,10 +420,14 @@ def mutation_proof(name, target_rel, mutate, proofs):
         raise RuntimeError(f"mutation {name} did not change bytes in {target_rel}")
     proc = None
     try:
+        if target_rel == LOGIC_REL:
+            clear_logic_pycache()
         path.write_bytes(mutated)
         proc = run_check_only()
     finally:
         path.write_bytes(original)
+        if target_rel == LOGIC_REL:
+            clear_logic_pycache()
     after_raw = path.read_bytes()
     after = hashlib.sha256(after_raw).hexdigest()
     if after != before or after_raw != original:
