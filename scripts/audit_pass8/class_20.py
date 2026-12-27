@@ -11,6 +11,19 @@ def _attack_build_unlisted():
     site = p6.load_json(site_path)
     site["as_of"] = "2026-12-25"
     p6.save_json(site_path, site)
+    # copy_repo() excludes .git; build_provenance.py needs a git history for the
+    # footer build commit, so give this proof copy a minimal repository.
+    served = [
+        "index.html", "styles.css", "app.js", "data/site.json",
+        "data/companies.json", "data/evidence.json", "data/assets.geo.json",
+        "data/physical_checks.json", "data/ipo_pipeline.json",
+    ]
+    for cmd in (["git", "init", "-q"], ["git", "add", *served],
+                ["git", "-c", "user.name=Proof Copy", "-c", "user.email=proof@example.invalid",
+                 "commit", "-qm", "proof setup"]):
+        rc, out = p6.run(cmd, dst, timeout=60)
+        if rc != 0:
+            raise RuntimeError(f"proof git setup failed: {cmd}: {out[:200]}")
     code, text = p6.run([sys.executable, "scripts/build_provenance.py"], dst, timeout=300)
     return p6.record(
         "refresh changes derived rank scores without naming them or failing unlisted move",
