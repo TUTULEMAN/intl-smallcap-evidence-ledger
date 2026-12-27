@@ -693,7 +693,7 @@
   function viewUniverse() {
     const rows = D.companies.filter((c) => c.lifecycle_state === "in-universe");
     const total = rows.length;
-    const pipelineTotal = (D.ipo && Array.isArray(D.ipo.rows) ? D.ipo.rows : []).filter((r) => r.lifecycle_state === "pipeline").length;
+    const pipelineTotal = (D.ipo && Array.isArray(D.ipo.rows) ? D.ipo.rows : []).length;
     const exitedTotal = D.companies.filter((c) => c.lifecycle_state === "exited").length;
     const form = (c, field) => `<span data-pf="data/companies.json" data-pd="${esc(coPath(c, field))}">${esc(c[field])}</span>`;
     let h = `<h1>Universe</h1>
@@ -701,7 +701,7 @@
     <div class="panel">
       <div class="stat-strip">
         <div class="stat"><div class="v"><span data-pf="data/companies.json" data-pd="companies.universe.length">${total}</span></div><div class="l">Universe companies</div></div>
-        <div class="stat"><div class="v"><span data-pf="data/ipo_pipeline.json" data-pd="ipo.pipeline.length">${pipelineTotal}</span></div><div class="l">Pipeline rows</div></div>
+        <div class="stat"><div class="v"><span data-pf="data/ipo_pipeline.json" data-pd="ipo.rows.length">${pipelineTotal}</span></div><div class="l">Pipeline rows</div></div>
         <div class="stat"><div class="v"><span data-pf="data/companies.json" data-pd="companies.exited.length">${exitedTotal}</span></div><div class="l">Exited companies</div></div>
       </div>
     </div>
@@ -728,23 +728,23 @@
 
   function viewPipeline() {
     const all = D.ipo && Array.isArray(D.ipo.rows) ? D.ipo.rows : [];
-    const rows = all.filter((r) => r.lifecycle_state === "pipeline");
+    const rows = all;
     const total = rows.length;
     const universeTotal = D.companies.filter((c) => c.lifecycle_state === "in-universe").length;
     const exitedTotal = D.companies.filter((c) => c.lifecycle_state === "exited").length;
     const form = (r, field) => `<span data-pf="data/ipo_pipeline.json" data-pd="${esc(ipoPath(r, field))}">${esc(r[field])}</span>`;
     let h = `<h1>Pipeline</h1>
-    <p class="sub">Companies in the IPO pipeline with lifecycle state pipeline. When one lists, it moves into the ledger: the ledger row names the pipeline row it came from, and the pipeline row names the ledger row it became. A row with a scheduled listing date after the watch as-of date is waiting for a known day and stays open.</p>
+    <p class="sub">The pipeline record: every pipeline row, including listed rows. A listed row stays on this view with a listed label and a link to the ledger row it became; the same company appears in Universe. A row with a scheduled listing date after the watch as-of date is waiting for a known day and stays open.</p>
     <div class="panel">
       <div class="stat-strip">
         <div class="stat"><div class="v"><span data-pf="data/companies.json" data-pd="companies.universe.length">${universeTotal}</span></div><div class="l">Universe companies</div></div>
-        <div class="stat"><div class="v"><span data-pf="data/ipo_pipeline.json" data-pd="ipo.pipeline.length">${total}</span></div><div class="l">Pipeline rows</div></div>
+        <div class="stat"><div class="v"><span data-pf="data/ipo_pipeline.json" data-pd="ipo.rows.length">${total}</span></div><div class="l">Pipeline rows</div></div>
         <div class="stat"><div class="v"><span data-pf="data/companies.json" data-pd="companies.exited.length">${exitedTotal}</span></div><div class="l">Exited companies</div></div>
       </div>
     </div>
-    <h2>Pipeline companies <span class="count"><span data-pf="data/ipo_pipeline.json" data-pd="ipo.pipeline.length">${total}</span> pipeline rows</span></h2>`;
+    <h2>Pipeline rows <span class="count"><span data-pf="data/ipo_pipeline.json" data-pd="ipo.rows.length">${total}</span> pipeline rows</span></h2>`;
     if (!rows.length) {
-      h += `<div class="empty">No pipeline row has lifecycle state pipeline.</div>`;
+      h += `<div class="empty">No pipeline row is recorded.</div>`;
     } else {
       h += `<div class="table-wrap"><table>
       <thead><tr><th>Company</th><th>Country</th><th>Exchange</th><th>Status</th><th>Filing date</th><th>Scheduled listing</th><th>Staleness</th><th>Lifecycle state</th><th>Ledger row</th></tr></thead>
@@ -756,11 +756,11 @@
         <td class="mono">${form(r, "filing_date")}</td>
         <td>${r.scheduled_listing_date ? `<span class="mono">${form(r, "scheduled_listing_date")}</span>` : "No scheduled listing date stated by the source"}</td>
         <td>${form(r, "staleness")}</td>
-        <td>${form(r, "lifecycle_state")}</td>
+        <td>${form(r, "lifecycle_state")}${r.became_company_id ? ` · <span class="chip">listed</span>` : ""}</td>
         <td>${r.became_company_id ? `<a href="#universe">${form(r, "became_company_id")}</a>` : "not listed yet"}</td>
       </tr>`).join("")}</tbody></table></div>`;
     }
-    h += `<div class="panel" style="margin-top:12px"><div class="note">Every pipeline row has one lifecycle_state: pipeline while it is in the watch; when it lists, the new ledger company has from_pipeline_id and the pipeline row has became_company_id. The full filing detail stays on the IPO pipeline view.</div></div>`;
+    h += `<div class="panel" style="margin-top:12px"><div class="note">Every pipeline row stays on this view as its history: lifecycle_state pipeline while it is in the watch; when it lists, the new ledger company has from_pipeline_id and the pipeline row has became_company_id with lifecycle_state in-universe. Listed rows stay here with a listed label and their ledger link. The full filing detail stays on the IPO pipeline view.</div></div>`;
     return h;
   }
 
@@ -768,14 +768,14 @@
     const rows = D.companies.filter((c) => c.lifecycle_state === "exited");
     const total = rows.length;
     const universeTotal = D.companies.filter((c) => c.lifecycle_state === "in-universe").length;
-    const pipelineTotal = (D.ipo && Array.isArray(D.ipo.rows) ? D.ipo.rows : []).filter((r) => r.lifecycle_state === "pipeline").length;
+    const pipelineTotal = (D.ipo && Array.isArray(D.ipo.rows) ? D.ipo.rows : []).length;
     const form = (c, field) => `<span data-pf="data/companies.json" data-pd="${esc(coPath(c, field))}">${esc(c[field])}</span>`;
     let h = `<h1>Exited</h1>
     <p class="sub">Companies that left the universe by delisting, acquisition or going dark, with lifecycle state exited. They drop out of the default Evidence Ledger and stay on this view with the reason, the date and the source link.</p>
     <div class="panel">
       <div class="stat-strip">
         <div class="stat"><div class="v"><span data-pf="data/companies.json" data-pd="companies.universe.length">${universeTotal}</span></div><div class="l">Universe companies</div></div>
-        <div class="stat"><div class="v"><span data-pf="data/ipo_pipeline.json" data-pd="ipo.pipeline.length">${pipelineTotal}</span></div><div class="l">Pipeline rows</div></div>
+        <div class="stat"><div class="v"><span data-pf="data/ipo_pipeline.json" data-pd="ipo.rows.length">${pipelineTotal}</span></div><div class="l">Pipeline rows</div></div>
         <div class="stat"><div class="v"><span data-pf="data/companies.json" data-pd="companies.exited.length">${total}</span></div><div class="l">Exited companies</div></div>
       </div>
     </div>
@@ -1094,7 +1094,9 @@
       asofEl.setAttribute("data-pd", "as_of");
       $("#asof-date").textContent = D.site.as_of;
       $("#owner-line").textContent = `${D.site.owner} · ${D.site.owner_mailing_address}`;
-      $("#foot-meta").innerHTML = `Universe: <span data-pf="data/companies.json" data-pd="companies.universe.length">${D.companies.filter((c) => c.lifecycle_state === "in-universe").length}</span> · Pipeline: <span data-pf="data/ipo_pipeline.json" data-pd="ipo.pipeline.length">${D.ipo.rows.filter((r) => r.lifecycle_state === "pipeline").length}</span> · Exited: <span data-pf="data/companies.json" data-pd="companies.exited.length">${D.companies.filter((c) => c.lifecycle_state === "exited").length}</span> · Evidence rows: <span data-pf="data/evidence.json" data-pd="rows.length">${D.evidence.rows.length}</span> · IPO pipeline rows: <span data-pf="data/ipo_pipeline.json" data-pd="ipo.rows.length">${D.ipo.rows.length}</span> · Physical checks: <span data-pf="data/physical_checks.json" data-pd="as_of">${esc(D.checks.as_of)}</span>`;
+      const commitBase = "https://github.com/TUTULEMAN/intl-smallcap-evidence-ledger/commit/";
+      $("#foot-meta").innerHTML = `Universe: <span data-pf="data/companies.json" data-pd="companies.universe.length">${D.companies.filter((c) => c.lifecycle_state === "in-universe").length}</span> · Pipeline: <span data-pf="data/ipo_pipeline.json" data-pd="ipo.rows.length">${D.ipo.rows.length}</span> · Exited: <span data-pf="data/companies.json" data-pd="companies.exited.length">${D.companies.filter((c) => c.lifecycle_state === "exited").length}</span> · Evidence rows: <span data-pf="data/evidence.json" data-pd="rows.length">${D.evidence.rows.length}</span> · IPO pipeline rows: <span data-pf="data/ipo_pipeline.json" data-pd="ipo.rows.length">${D.ipo.rows.length}</span> · Physical checks: <span data-pf="data/physical_checks.json" data-pd="as_of">${esc(D.checks.as_of)}</span> · Build commit: <a id="foot-build-link" href="${commitBase}${esc(D.provenanceBuild && D.provenanceBuild.commit ? D.provenanceBuild.commit : "")}" target="_blank" rel="noopener noreferrer"><span id="foot-build"></span></a>`;
+      $("#foot-build").textContent = D.provenanceBuild && D.provenanceBuild.commit ? D.provenanceBuild.commit : "unknown";
       applyHash(location.hash);
       $$("[data-zoom]").forEach((b) => { b.onclick = () => setZoom(b.getAttribute("data-zoom")); });
       const zr = $("#zoom-range"); if (zr) zr.oninput = () => setZoom(zr.value);

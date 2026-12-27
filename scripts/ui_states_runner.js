@@ -39,7 +39,7 @@ const SENTENCE = Object.assign({
   changed: "This screen ranks the evidence rows filed after the last review and the physical-reality checks run today.",
   ledger: "Each row: company, country, event, date, magnitude versus shares outstanding / free float / market cap, source link to the primary filing or notice, confidence, and the decision it touches.",
   universe: "Companies in the ledger with lifecycle state in-universe.",
-  pipeline: "Companies in the IPO pipeline with lifecycle state pipeline.",
+  pipeline: "The pipeline record: every pipeline row, including listed rows.",
   exited: "Companies that left the universe by delisting, acquisition or going dark",
   contracts: "One card per company: the thesis in one line, the kill criteria agreed in advance, and the evidence rows that confirm, break or watch the thesis.",
   monday: "No physical change is claimed.",

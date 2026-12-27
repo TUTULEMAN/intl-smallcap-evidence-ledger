@@ -70,6 +70,16 @@ def main():
     except FileNotFoundError:
         err("cannot run scripts/check_doc_numbers.py")
 
+    try:
+        r = subprocess.run([sys.executable, str(ROOT / "scripts" / "check_build_commit.py"), "--check-only"], capture_output=True, text=True)
+        if r.returncode != 0:
+            detail = (r.stdout or r.stderr).strip().splitlines()
+            err("check_build_commit.py failed: " + (detail[0] if detail else "no output"))
+        else:
+            ok("footer build commit matches the latest commit touching the served source files")
+    except FileNotFoundError:
+        err("cannot run scripts/check_build_commit.py")
+
     for d in ["Enter", "Hold", "Add", "Trim", "Exit"]:
         if f'key: "{d}"' not in js:
             err(f"app.js missing decision {d}")

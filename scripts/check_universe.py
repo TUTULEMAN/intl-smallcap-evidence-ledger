@@ -13,7 +13,9 @@ starts as pipeline. The checker fails on:
   * an exited company with no reason, date or source link,
   * a company with no state at all,
   * a one-way pipeline link (the ledger row names the pipeline row it came from
-    and the pipeline row names the ledger row it became).
+    and the pipeline row names the ledger row it became),
+  * a listed pipeline row that does not carry lifecycle_state in-universe: a
+    listed row keeps its pipeline history and stays in the Pipeline view.
 
 By default the script plants each bad case, requires checker exit 1 and the
 expected FAIL line, restores the files byte-for-byte and prints the matching
@@ -222,7 +224,9 @@ def validate():
             continue
         if co.get("from_pipeline_id") != rid:
             fail(path, f"became_company_id {target!r} does not match company from_pipeline_id {co.get('from_pipeline_id')!r} (one lookup both ways)")
-        if state is not None and co.get("lifecycle_state") != state:
+        if state == "pipeline":
+            fail(path, f"became_company_id {target!r} marks a listed row but lifecycle_state is 'pipeline' (a listed pipeline row must carry lifecycle_state 'in-universe' and keep its pipeline history)")
+        elif state is not None and co.get("lifecycle_state") != state:
             fail(path, f"lifecycle_state {state!r} differs from ledger company {target!r} lifecycle_state {co.get('lifecycle_state')!r} (one lookup both ways)")
 
     if not failures:
@@ -245,24 +249,30 @@ def run_check_only():
 def mutation_proof(name, target_rel, mutate, expected_line_part, proofs):
     comp_original = COMP_PATH.read_bytes()
     ipo_original = IPO_PATH.read_bytes()
-    before = {COMP_REL: hashlib.sha256(comp_original).hexdigest(), IPO_REL: hashlib.sha256(ipo_original).hexdigest()}
-    target_path = COMP_PATH if target_rel == COMP_REL else IPO_PATH
+    originals = {COMP_REL: comp_original, IPO_REL: ipo_original}
+    paths = {COMP_REL: COMP_PATH, IPO_REL: IPO_PATH}
+    before = {rel: hashlib.sha256(raw).hexdigest() for rel, raw in originals.items()}
+    targets = (COMP_REL, IPO_REL) if target_rel == "both" else (target_rel,)
     docs = {
         COMP_REL: json.loads(comp_original.decode("utf-8")),
         IPO_REL: json.loads(ipo_original.decode("utf-8")),
     }
     mutate(docs[COMP_REL], docs[IPO_REL])
-    mutated = (json.dumps(docs[target_rel], ensure_ascii=False, indent=2) + "\n").encode("utf-8")
-    if mutated == (comp_original if target_rel == COMP_REL else ipo_original):
-        raise RuntimeError(f"mutation {name} did not change bytes")
+    mutated = {}
+    for rel in targets:
+        raw = (json.dumps(docs[rel], ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+        if raw == originals[rel]:
+            raise RuntimeError(f"mutation {name} did not change bytes in {rel}")
+        mutated[rel] = raw
     proc = None
     try:
-        target_path.write_bytes(mutated)
+        for rel in targets:
+            paths[rel].write_bytes(mutated[rel])
         proc = run_check_only()
     finally:
         COMP_PATH.write_bytes(comp_original)
         IPO_PATH.write_bytes(ipo_original)
-    after = {COMP_REL: hashlib.sha256(COMP_PATH.read_bytes()).hexdigest(), IPO_REL: hashlib.sha256(IPO_PATH.read_bytes()).hexdigest()}
+    after = {rel: hashlib.sha256(paths[rel].read_bytes()).hexdigest() for rel in originals}
     for rel in (COMP_REL, IPO_REL):
         if before[rel] != after[rel]:
             raise RuntimeError(f"mutation {name} restore is not byte-equal for {rel}: {before[rel]} != {after[rel]}")
@@ -274,7 +284,8 @@ def mutation_proof(name, target_rel, mutate, expected_line_part, proofs):
     if not expected_lines:
         raise RuntimeError(f"mutation {name} expected failure containing {expected_line_part!r}, actual FAIL lines: {lines[:8]}")
     print(f"PROOF {name}: checker exit {proc.returncode}; red line: {expected_lines[0]}")
-    print(f"PROOF {name}: restored {target_rel} byte-equal sha256={after[target_rel]}")
+    for rel in targets:
+        print(f"PROOF {name}: restored {rel} byte-equal sha256={after[rel]}")
     proofs.append(name)
 
 
@@ -329,6 +340,14 @@ def mutate_company_one_way(comp, ipo):
     comp["companies"][0]["from_pipeline_id"] = ipo["rows"][0]["id"]
 
 
+def mutate_listed_row_keeps_history(comp, ipo):
+    row = ipo["rows"][0]
+    company = comp["companies"][0]
+    row["became_company_id"] = company["id"]
+    row["lifecycle_state"] = "pipeline"
+    company["from_pipeline_id"] = row["id"]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check-only", action="store_true", help="run record checks without mutation proofs")
@@ -366,6 +385,8 @@ def main():
                            "does not match company from_pipeline_id None (one lookup both ways)", proofs)
             mutation_proof("ledger company names pipeline row but pipeline row does not name it", COMP_REL, mutate_company_one_way,
                            "does not match pipeline row became_company_id None (one lookup both ways)", proofs)
+            mutation_proof("listed pipeline row must carry in-universe", "both", mutate_listed_row_keeps_history,
+                           "marks a listed row but lifecycle_state is 'pipeline' (a listed pipeline row must carry lifecycle_state 'in-universe' and keep its pipeline history)", proofs)
         except Exception as e:  # noqa: BLE001
             print(f"FAIL: {COMP_REL} / {IPO_REL}: mutation proof: {e}")
             print("check_universe.py: FAIL (mutation proof did not hold)")

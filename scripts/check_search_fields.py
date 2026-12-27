@@ -13,7 +13,10 @@ table rows with rows derived from data/evidence.json and data/companies.json:
 
 It then opens the named Universe, Pipeline and Exited views from their URL hash
 (#universe, #pipeline, #exited) and by tab click, and checks the heading, active
-tab, row count, heading count and footer counts against the data.
+tab, row count, heading count and footer counts against the data. It also serves
+a temporary fixture with one listed pipeline row and checks that the listed row
+stays in the Pipeline view with a listed label and its ledger link, and that the
+same company appears in Universe naming the pipeline row it came from.
 
 It calls the real filter through the page input, not a copy of the filter.
 Exit 1 names each query, expected row ids and actual row ids. Browser mode
@@ -80,9 +83,14 @@ def main():
         "ipo": json.loads((ROOT / "data" / "ipo_pipeline.json").read_text(encoding="utf-8")),
     }
     payload = json.dumps([q["query"] for q in QUERIES])
+    ipo_rows = docs["ipo"]["rows"]
+    companies = docs["companies"]["companies"]
+    listed_pipeline = next((r for r in ipo_rows if not r.get("became_company_id")), ipo_rows[0])
+    listed_company = next((c for c in companies if not c.get("from_pipeline_id") and c.get("lifecycle_state") == "in-universe"), companies[0])
+    listed_arg = json.dumps({"companyId": listed_company["id"], "pipelineId": listed_pipeline["id"]})
     try:
         r = subprocess.run(
-            ["node", str(runner), str(ROOT), payload],
+            ["node", str(runner), str(ROOT), payload, listed_arg],
             capture_output=True, text=True, env=env, timeout=180,
         )
     except FileNotFoundError:
@@ -179,18 +187,16 @@ def main():
         if kind == "exchange":
             extra_note = f"; all {len(exchange_ids)} row(s) on an exchange matching {q} shown"
         passes.append(f'[{label}] query="{q}" -> {ids_text(actual)}{extra_note}')
-    companies = docs["companies"]["companies"]
-    ipo_rows = docs["ipo"]["rows"]
     counts = {
         "universe": sum(1 for c in companies if c.get("lifecycle_state") == "in-universe"),
-        "pipeline": sum(1 for r in ipo_rows if r.get("lifecycle_state") == "pipeline"),
+        "pipeline": len(ipo_rows),
         "exited": sum(1 for c in companies if c.get("lifecycle_state") == "exited"),
     }
     labels = {"universe": "Universe", "pipeline": "Pipeline", "exited": "Exited"}
     noun = {"universe": "companies", "pipeline": "pipeline rows", "exited": "companies"}
     empty_sentence = {
         "universe": "No company has lifecycle state in-universe.",
-        "pipeline": "No pipeline row has lifecycle state pipeline.",
+        "pipeline": "No pipeline row is recorded.",
         "exited": "No company is marked exited.",
     }
     footer_want = f"Universe: {counts['universe']} · Pipeline: {counts['pipeline']} · Exited: {counts['exited']}"
@@ -235,6 +241,41 @@ def main():
         passes.append(
             f'[named view] #{v} and tab -> H1 "{want_h1}", {want_rows} row(s), count "{want_count}", footer contains "{footer_want}"'
         )
+    lp = data.get("listedProof") if isinstance(data.get("listedProof"), dict) else None
+    if not lp:
+        failures.append('[listed proof] expected="one listed pipeline row in a temporary fixture" actual="no listed proof result from the page" - listed row proof did not run')
+    else:
+        pipe = lp.get("pipeline") if isinstance(lp.get("pipeline"), dict) else {}
+        uni = lp.get("universe") if isinstance(lp.get("universe"), dict) else {}
+        p_links = pipe.get("links") if isinstance(pipe.get("links"), list) else []
+        u_links = uni.get("links") if isinstance(uni.get("links"), list) else []
+        has_ledger_link = any(l.get("href") == "#universe" and l.get("text") == lp.get("companyId") for l in p_links)
+        has_pipeline_link = any(l.get("href") == "#pipeline" and l.get("text") == lp.get("pipelineId") for l in u_links)
+        listed_text = str(pipe.get("rowText") or "").lower()
+        pipe_ok = (
+            pipe.get("rows") == len(ipo_rows)
+            and pipe.get("rowId") == listed_pipeline["id"]
+            and "listed" in listed_text
+            and "in-universe" in listed_text
+            and has_ledger_link
+        )
+        uni_ok = (
+            uni.get("rows") == counts["universe"]
+            and lp.get("pipelineId") in str(uni.get("rowText") or "")
+            and has_pipeline_link
+        )
+        if pipe_ok and uni_ok:
+            passes.append(
+                f'[listed proof] listed row {lp.get("pipelineId")} stays in Pipeline with a listed label and lifecycle_state in-universe, '
+                f'ledger link #universe -> {lp.get("companyId")}; same company in Universe names {lp.get("pipelineId")}'
+            )
+        else:
+            failures.append(
+                f'[listed proof] expected="listed row {lp.get("pipelineId")} stays in Pipeline ({len(ipo_rows)} rows) with a listed label, in-universe and ledger link {lp.get("companyId")}; '
+                f'same company in Universe names {lp.get("pipelineId")}" '
+                f'actual="pipeline rows={pipe.get("rows")} rowId={pipe.get("rowId")!r} rowText={str(pipe.get("rowText"))[:180]!r} links={p_links!r}; universe rows={uni.get("rows")} rowText={str(uni.get("rowText"))[:180]!r} links={u_links!r}" '
+                f'- a listed row must keep its pipeline history and ledger link'
+            )
     errors = data.get("errors") or []
     for e in errors[:10]:
         failures.append(f'[page] expected="no console or page error" actual="{str(e)[:240]}" - browser reported an error')
@@ -248,7 +289,8 @@ def main():
     summary = ", ".join(f"{q['query']} -> {by_query[q['query']]['shown']}" for q in QUERIES)
     print(
         f"check_search_fields.py: PASS ({len(QUERIES)} queries typed into the real ledger search input in headless Chromium; "
-        f"{summary}; named views Universe, Pipeline and Exited opened from #universe, #pipeline and #exited and by tab click with data counts and footer counts; 0 browser errors)"
+        f"{summary}; named views Universe, Pipeline and Exited opened from #universe, #pipeline and #exited and by tab click with data counts and footer counts; "
+        f"listed row {listed_pipeline['id']} stays in Pipeline with a listed label and ledger link and the same company in Universe names it; 0 browser errors)"
     )
     return 0
 

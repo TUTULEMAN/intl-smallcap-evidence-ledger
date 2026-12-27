@@ -1,0 +1,63 @@
+name: Wrong or dead source link
+description: Report a cited source link that is dead, redirects somewhere wrong, or does not prove the figure.
+title: "Wrong or dead source link"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Report one source link per issue. Every field marked required must be filled in.
+        Use a free, primary, dated replacement source when you have one. Do not include
+        personal contact details such as an email address or phone number.
+  - type: input
+    id: page-tab
+    attributes:
+      label: Page and tab
+      description: The page or URL hash and the tab where the link appears (for example Universe, Ledger, Pipeline, Evidence, a company tab, or the Monday pack).
+      placeholder: "Universe, company tab: example-company"
+    validations:
+      required: true
+  - type: input
+    id: source-link
+    attributes:
+      label: Source link as shown
+      description: Copy the cited URL exactly as the site links it.
+      placeholder: "https://example.com/old-release"
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is wrong
+      options:
+        - Link is dead or returns an error
+        - Link goes to the wrong company or document
+        - Link does not prove the cited figure or date
+        - Link is paywalled or not free to read
+        - Link is not a primary source
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What you saw
+      description: What happens when the link opens, and what the page or figure should say.
+      placeholder: "HTTP 404 on 2026-12-27; the filing moved to..."
+    validations:
+      required: true
+  - type: input
+    id: checked-date
+    attributes:
+      label: Date checked
+      description: The date you checked the link (YYYY-MM-DD).
+      placeholder: "2026-12-27"
+    validations:
+      required: true
+  - type: input
+    id: replacement-source
+    attributes:
+      label: Replacement primary source link
+      description: Optional. A free, primary, dated source URL (https) that proves the same figure or document.
+      placeholder: "https://example.com/new-filing.pdf"
+    validations:
+      required: false

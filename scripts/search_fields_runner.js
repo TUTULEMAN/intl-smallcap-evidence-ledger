@@ -2,7 +2,10 @@
    and Exited views for check_search_fields.py. Loads index.html and app.js from
    a local server in headless Chromium, types each query into #f-text, then opens
    each named view from its URL and by tab click and returns the rendered state.
-   Requires playwright in LIVE_PLAYWRIGHT. */
+   With a fourth argument ({companyId, pipelineId}), it also serves a temporary
+   listed-row fixture through page routing and checks that the listed row stays
+   in Pipeline with a listed label and ledger link, and the company in Universe
+   names the pipeline row it came from. Requires playwright in LIVE_PLAYWRIGHT. */
 const fs = require("fs");
 const path = require("path");
 const http = require("http");
@@ -10,6 +13,7 @@ const { chromium } = require(process.env.LIVE_PLAYWRIGHT || "playwright");
 
 const ROOT = path.resolve(process.argv[2] || ".");
 const QUERIES = JSON.parse(process.argv[3] || "[]");
+const LISTED = JSON.parse(process.argv[4] || "null");
 const MIME = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json; charset=utf-8" };
 const clean = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
 
@@ -92,7 +96,49 @@ const clean = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
       });
       namedViews.push(Object.assign({ view: v, viaTab }, deep));
     }
-    console.log(JSON.stringify({ results, namedViews, errors }));
+    let listedProof = null;
+    if (LISTED && LISTED.companyId && LISTED.pipelineId) {
+      const companies = JSON.parse(fs.readFileSync(path.join(ROOT, "data/companies.json"), "utf8"));
+      const ipo = JSON.parse(fs.readFileSync(path.join(ROOT, "data/ipo_pipeline.json"), "utf8"));
+      const co = companies.companies.find((c) => c.id === LISTED.companyId);
+      const row = ipo.rows.find((r) => r.id === LISTED.pipelineId);
+      if (!co || !row) throw new Error("listed fixture target not found in data");
+      co.from_pipeline_id = row.id;
+      row.became_company_id = co.id;
+      row.lifecycle_state = "in-universe";
+      await page.route("**/data/companies.json*", (route) => route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify(companies) }));
+      await page.route("**/data/ipo_pipeline.json*", (route) => route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify(ipo) }));
+      await page.goto(base + "?listedproof=1#pipeline", { waitUntil: "networkidle" });
+      await page.waitForSelector("#view h1");
+      await page.waitForTimeout(80);
+      const pipe = await page.evaluate((ids) => {
+        const cleanText = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
+        const tr = document.querySelector(`#view tbody tr[data-pipeline-row="${ids.pipelineId}"]`);
+        return {
+          rows: document.querySelectorAll("#view tbody tr[data-pipeline-row]").length,
+          rowId: tr ? tr.getAttribute("data-pipeline-row") : "",
+          rowText: tr ? cleanText(tr.innerText) : "",
+          links: tr ? Array.from(tr.querySelectorAll("a")).map((a) => ({ href: a.getAttribute("href"), text: cleanText(a.textContent) })) : [],
+          h2Count: cleanText((document.querySelector("#view h2 .count") || {}).textContent || ""),
+          footer: cleanText((document.querySelector("#foot-meta") || {}).textContent || ""),
+        };
+      }, LISTED);
+      await page.goto(base + "?listedproof=1#universe", { waitUntil: "networkidle" });
+      await page.waitForSelector("#view h1");
+      await page.waitForTimeout(80);
+      const uni = await page.evaluate((ids) => {
+        const cleanText = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
+        const tr = document.querySelector(`#view tbody tr[data-company="${ids.companyId}"]`);
+        return {
+          rows: document.querySelectorAll("#view tbody tr[data-company]").length,
+          rowText: tr ? cleanText(tr.innerText) : "",
+          links: tr ? Array.from(tr.querySelectorAll("a")).map((a) => ({ href: a.getAttribute("href"), text: cleanText(a.textContent) })) : [],
+          footer: cleanText((document.querySelector("#foot-meta") || {}).textContent || ""),
+        };
+      }, LISTED);
+      listedProof = { companyId: LISTED.companyId, pipelineId: LISTED.pipelineId, pipeline: pipe, universe: uni };
+    }
+    console.log(JSON.stringify({ results, namedViews, listedProof, errors }));
   } finally {
     await browser.close();
     server.close();

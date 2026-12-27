@@ -1,0 +1,51 @@
+name: Wrong figure
+description: Report a figure on the site that does not match its primary source.
+title: "Wrong figure"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Report one figure per issue. Every field marked required must be filled in.
+        Use a free, primary, dated source (a filing, exchange notice or regulatory
+        release) that proves the correct value. Do not include personal contact
+        details such as an email address or phone number.
+  - type: input
+    id: page-tab
+    attributes:
+      label: Page and tab
+      description: The page or URL hash and the tab (for example Universe, Ledger, Pipeline, Evidence, a company tab, or the Monday pack).
+      placeholder: "Ledger, Germany filter"
+    validations:
+      required: true
+  - type: textarea
+    id: figure-shown
+    attributes:
+      label: Figure as shown
+      description: Copy the figure and its label exactly as the site prints it, with the build commit from the footer if you have it.
+      placeholder: "Market cap: 1,234.5 — Build commit: abc1234"
+    validations:
+      required: true
+  - type: input
+    id: correct-figure
+    attributes:
+      label: Correct figure
+      description: The value the source shows, with the same unit or date format used on the site.
+      placeholder: "1,456.7"
+    validations:
+      required: true
+  - type: input
+    id: primary-source
+    attributes:
+      label: Primary source link that proves it
+      description: A free, primary, dated source URL (https) that shows the correct figure. No blogs, aggregators or paywalled pages.
+      placeholder: "https://example.com/filing.pdf"
+    validations:
+      required: true
+  - type: input
+    id: source-date
+    attributes:
+      label: Date
+      description: The date the source was published or the date it shows for the figure (YYYY-MM-DD).
+      placeholder: "2026-12-27"
+    validations:
+      required: true

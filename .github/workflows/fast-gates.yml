@@ -1,0 +1,40 @@
+name: Fast gates
+
+# This repository is public, so standard GitHub-hosted runner minutes are free.
+# Every push and pull request to main runs the full fast gate set. Every gate
+# blocks: there is no continue-on-error and no gate is dropped. The slow network
+# lane (scripts/check_links.py --slow) is deliberately left out of CI.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  fast-gates:
+    name: Fast gates
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the full history
+        uses: actions/checkout@v4
+        with:
+          # The slice checks compare against accepted base commits with git show,
+          # and check_build_commit.py reads the commit that last touched app.js
+          # and the data files. A shallow clone would break both.
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run fast gates (same runner locally and in CI)
+        run: python3 scripts/run_fast_gates.py

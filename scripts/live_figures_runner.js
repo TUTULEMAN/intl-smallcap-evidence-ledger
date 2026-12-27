@@ -918,6 +918,9 @@ function escapeRegExp(s) {
     if (t.isSectionNo) {
       ignored.push({ rule: "Section numbers", reason: "Monday pack section number 01 to 09, not a figure", where, view: t.view }); tokenResults.push(tokenBase(t, false, "Section numbers", true, "section number")); continue;
     }
+    if (t.isBuildCommit) {
+      ignored.push({ rule: "Build commit", reason: "short git commit hash in the footer build stamp, checked by check_build_commit.py, not a data figure", where, view: t.view }); tokenResults.push(tokenBase(t, false, "Build commit", true, "build commit hash")); continue;
+    }
     // sourced constants
     if (/650\s*m\b/.test(context) && t.token === "650") {
       const exp = methodNumber(/~?(\d+)\s*m\b/);

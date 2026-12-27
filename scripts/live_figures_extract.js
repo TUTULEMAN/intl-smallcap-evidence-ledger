@@ -43,6 +43,8 @@ module.exports = async function extractView(page, view) {
       const node = textNode || el;
       const header = el.closest(".asof");
       if (header) return { label: "Header / Data as of", assetName: "", around: clean(fullText) };
+      const buildEl = el.closest("#foot-build");
+      if (buildEl) return { label: "Footer / Build commit", assetName: "", around: clean(fullText), isBuildCommit: true };
       const foot = el.closest("#foot-meta");
       if (foot) {
         const before = textBeforeIn(foot, node, matchStart);
@@ -266,6 +268,7 @@ module.exports = async function extractView(page, view) {
           label: info.label || "Unlabelled",
           assetName: info.assetName || "",
           isSectionNo: !!info.isSectionNo,
+          isBuildCommit: !!info.isBuildCommit,
           expr: fi != null ? (reg[fi] || {}).expr || "" : "",
           markerValue: fi != null ? (reg[fi] || {}).value || "" : "",
           markerActual: fi != null && marker ? String(marker.textContent || "") : "",

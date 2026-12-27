@@ -34,6 +34,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SCRIPTS_DIR = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPTS_DIR))
 import check_provenance as cp  # noqa: E402
+import check_build_commit as cbc  # noqa: E402
 import provenance_derived as pder  # noqa: E402
 
 
@@ -44,10 +45,10 @@ def write_prov(prov):
     os.replace(tmp, path)
 
 
-def write_build_meta(built_at):
+def write_build_meta(built_at, commit):
     path = ROOT / "data" / "provenance_build.json"
     tmp = path.with_name(path.name + ".tmp")
-    tmp.write_text(json.dumps({"built_at": built_at}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+    tmp.write_text(json.dumps({"built_at": built_at, "commit": commit}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     os.replace(tmp, path)
 
 
@@ -61,7 +62,7 @@ def restore_bytes(path, data):
     os.replace(tmp, path)
 
 
-def write_outputs(prov, built_at):
+def write_outputs(prov, built_at, commit):
     """Write provenance.json once, then build meta; restore both if the second write fails."""
     prov_path = ROOT / "data" / "provenance.json"
     meta_path = ROOT / "data" / "provenance_build.json"
@@ -69,7 +70,7 @@ def write_outputs(prov, built_at):
     old_meta = meta_path.read_bytes() if meta_path.is_file() else None
     write_prov(prov)
     try:
-        write_build_meta(built_at)
+        write_build_meta(built_at, commit)
     except Exception:
         restore_bytes(prov_path, old_prov)
         restore_bytes(meta_path, old_meta)
@@ -121,6 +122,7 @@ def main():
         docs = {rel: cp.load_data(rel) for rel in cp.ALLOWED_FILES}
         derived = pder.build_derived(docs)
         built_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        build_commit = cbc.expected_build_commit()
         bootstrap = {"schema": cp.SCHEMA, "files": files, "derived": derived, "figures": {}}
         runner_data = cp.run_runner(bootstrap=bootstrap)
     except Exception as e:  # noqa: BLE001
@@ -220,7 +222,7 @@ def main():
                 )
                 return 1
     try:
-        write_outputs(final, built_at)
+        write_outputs(final, built_at, build_commit)
         write_dom_snapshot(runner_data)
         write_expected_bindings(runner_data)
     except Exception as e:  # noqa: BLE001
@@ -229,7 +231,8 @@ def main():
     print(
         f"build_provenance.py: PASS (wrote data/provenance.json; {counts['figures']} rendered figures -> "
         f"{counts['records']} content-derived ids; {counts['derived']} declared derived values; "
-        f"{len(files)} files sha256-matched; build time written to data/provenance_build.json={built_at})"
+        f"{len(files)} files sha256-matched; build time written to data/provenance_build.json={built_at}; "
+        f"build commit {build_commit} written for the footer)"
     )
     return 0
 
