@@ -621,9 +621,8 @@
         return `<div class="pf-month" data-month="${esc(m.month)}" data-scenes="${esc(total)}" data-clear="${esc(clear)}" title="${esc(title)}"><div class="pf-pair"><i class="pf-total" style="height:${totalH}%"></i><i class="pf-clear" style="height:${clearH}%"></i></div><span class="pf-ml">${esc(monthNames[i] || "")}</span></div>`;
       }).join("");
       const latestClear = s.latest_clear_date;
-      const latestClearHtml = latestClear ? `<span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.latest_clear_date"))}">${esc(latestClear)}</span>` : "none in the window";
       const monthDetails = `<details class="pf-months" data-pf-asset="${esc(a.id)}">
-        <summary>Monthly strip: scenes vs clear scenes · latest clear ${latestClearHtml}</summary>
+        <summary>Monthly strip: scenes vs clear scenes · latest clear ${latestClear ? `<span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.latest_clear_date"))}">${esc(latestClear)}</span>` : "none in the window"}</summary>
         <div class="pf-strip" role="img" aria-label="Monthly Sentinel-2 scenes and clear scenes for ${esc(a.name)}">${strip}</div>
         <div class="pf-legend"><span><i class="pf-key pf-key-total"></i>scenes</span><span><i class="pf-key pf-key-clear"></i>clear scenes</span><span class="pf-src">Source: <a href="${esc(a.source)}" target="_blank" rel="noopener noreferrer">cited asset source ↗</a> · <a href="https://earth-search.aws.element84.com/v1/search" target="_blank" rel="noopener noreferrer">Earth Search STAC ↗</a></span></div>
       </details>`;
