@@ -15,6 +15,7 @@ Output: data/physical_checks.json (as-of timestamp written into the file).
 import calendar
 import json
 import os
+import re
 import sys
 import time
 import urllib.parse
@@ -25,6 +26,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 GEO_IN = ROOT / "data" / "assets.geo.json"
 OUT = ROOT / "data" / "physical_checks.json"
+COMPANIES_IN = ROOT / "data" / "companies.json"
 STAC = "https://earth-search.aws.element84.com/v1/search"
 NOMINATIM = "https://nominatim.openstreetmap.org/search"
 UA = "smallcap-codex/1.0 (open-source international small-cap research tool)"
@@ -231,8 +233,118 @@ def stac_series(lat, lon, start, end, months):
     }
 
 
+def point_source_category(source):
+    """Group point_source wording into the source categories used on cards and in coverage."""
+    s = str(source or "")
+    if re.search(r"openstreetmap\s+nominatim", s, re.I):
+        return "OpenStreetMap Nominatim (ODbL)"
+    if re.search(r"global\s+energy\s+monitor", s, re.I):
+        return "Global Energy Monitor wiki"
+    if re.search(r"\bgleif\b", s, re.I):
+        return "GLEIF"
+    if re.search(r"official.*(?:site|plant|domestic).*map|official.*page\s+map\s+point", s, re.I):
+        return "Official site map"
+    if re.search(r"public\s+map\s+place\s+data", s, re.I):
+        return "Public map place data"
+    return s or "Unnamed point source"
+
+
+def build_coverage(assets, companies, checks_assets):
+    """Build checked/unchecked cells by asset type, company country and company region."""
+    comp_by_id = {c["id"]: c for c in companies}
+    checked_total = sum(1 for ch in checks_assets.values() if ch.get("status") == "checked")
+    failing_total = sum(1 for ch in checks_assets.values() if ch.get("status") in ("check_failed", "no_scenes"))
+    cells = {"asset_type": {}, "country": {}, "region": {}}
+
+    def add(axis, key, is_checked):
+        row = cells[axis].setdefault(key, {"checked": 0, "unchecked": 0})
+        row["checked" if is_checked else "unchecked"] += 1
+
+    sources = {}
+    for a in assets:
+        ch = checks_assets.get(a["id"]) or {}
+        ok = ch.get("status") == "checked"
+        comp = comp_by_id.get(a.get("company_id")) or {}
+        add("asset_type", a.get("asset_type") or "(missing)", ok)
+        add("country", comp.get("country") or "(missing)", ok)
+        add("region", comp.get("region") or "(missing)", ok)
+        if ok:
+            cat = point_source_category(ch.get("point_source"))
+            sources[cat] = sources.get(cat, 0) + 1
+
+    def rows(axis, label):
+        out = []
+        for key, v in cells[axis].items():
+            out.append({
+                label: key,
+                "checked": v["checked"],
+                "unchecked": v["unchecked"],
+                "total": v["checked"] + v["unchecked"],
+                "checked_pct": round(100.0 * v["checked"] / (v["checked"] + v["unchecked"]), 1) if (v["checked"] + v["unchecked"]) else 0.0,
+            })
+        return sorted(out, key=lambda r: (-r["checked"], -r["total"], r[label]))
+
+    by_type = rows("asset_type", "asset_type")
+    by_country = rows("country", "country")
+    by_region = rows("region", "region")
+    by_source = sorted(
+        [{"source": k, "checked": v, "share_pct": round(100.0 * v / checked_total, 1) if checked_total else 0.0} for k, v in sources.items()],
+        key=lambda r: (-r["checked"], r["source"]),
+    )
+    total_assets = len(assets)
+    checked_share = round(100.0 * checked_total / total_assets, 1) if total_assets else 0.0
+    dominant_source = by_source[0] if by_source else {"source": None, "checked": 0, "share_pct": 0.0}
+    dominant_country = by_country[0] if by_country else {"country": None, "checked": 0, "checked_pct": 0.0}
+    dominant_country_share = round(100.0 * dominant_country["checked"] / checked_total, 1) if checked_total else 0.0
+    if checked_total == 0:
+        label = "absent"
+        reason = "No registered asset has a checked point."
+    elif dominant_source["share_pct"] > 50.0 or dominant_country_share > 50.0:
+        label = "low diversity"
+        parts = []
+        if dominant_source["share_pct"] > 50.0:
+            parts.append(f"{dominant_source['checked']} of {checked_total} checked assets ({dominant_source['share_pct']}%) use one point source, {dominant_source['source']}")
+        if dominant_country_share > 50.0:
+            parts.append(f"{dominant_country['checked']} of {checked_total} checked assets ({dominant_country_share}%) are in one country, {dominant_country['country']}")
+        reason = (
+            "Low diversity: " + "; ".join(parts) + f", above half; only {checked_total} of {total_assets} registered assets "
+            f"({checked_share}%) are checked at all and {total_assets - checked_total} are ungeocoded."
+        )
+    elif checked_total < total_assets / 2:
+        label = "thin"
+        reason = f"Thin: only {checked_total} of {total_assets} registered assets ({checked_share}%) are checked; no single source or country exceeds half of the checked set."
+    elif failing_total:
+        label = "covered but failing"
+        reason = f"Covered but failing: {checked_total} of {total_assets} assets are checked, but {failing_total} checks failed or returned no scenes."
+    else:
+        label = "covered"
+        reason = f"Covered: {checked_total} of {total_assets} registered assets are checked; no single source or country exceeds half of the checked set."
+    return {
+        "total": total_assets,
+        "checked": checked_total,
+        "unchecked": total_assets - checked_total,
+        "checked_share_pct": checked_share,
+        "failing_checks": failing_total,
+        "by_asset_type": by_type,
+        "by_country": by_country,
+        "by_region": by_region,
+        "by_point_source": by_source,
+        "classification": {
+            "label": label,
+            "reason": reason,
+            "dominant_source": dominant_source,
+            "dominant_country": {
+                "country": dominant_country.get("country"),
+                "checked": dominant_country.get("checked", 0),
+                "share_pct": dominant_country_share,
+            },
+        },
+    }
+
+
 def main():
     assets = json.loads(GEO_IN.read_text(encoding="utf-8"))
+    companies = json.loads(COMPANIES_IN.read_text(encoding="utf-8"))["companies"]
     now = datetime.now(timezone.utc)
     end = now.strftime("%Y-%m-%d")
     start = (now - timedelta(days=WINDOW_DAYS)).strftime("%Y-%m-%d")
@@ -345,6 +457,7 @@ def main():
         s = rec.get("stac") or {}
         print(f"{aid}: {rec['status']} scenes={s.get('scenes_in_window')} clear={s.get('scenes_under_30pct_cloud')} monthly={s.get('monthly_scenes_in_window')} latest_clear={s.get('latest_clear_date')} capped={s.get('count_capped')} pages={s.get('pages_fetched')}")
         time.sleep(0.3)
+    out["coverage"] = build_coverage(assets["assets"], companies, out["assets"])
     if fatal_ambiguous:
         for msg in fatal_ambiguous:
             print(f"FAIL: ambiguous STAC page (expected next link or count_capped=true): {msg}")

@@ -3993,5 +3993,948 @@
       "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
     }
+  },
+  "coverage": {
+    "total": 110,
+    "checked": 32,
+    "unchecked": 78,
+    "checked_share_pct": 29.1,
+    "failing_checks": 0,
+    "by_asset_type": [
+      {
+        "asset_type": "Glass container production plant",
+        "checked": 3,
+        "unchecked": 2,
+        "total": 5,
+        "checked_pct": 60.0
+      },
+      {
+        "asset_type": "Cement plant",
+        "checked": 2,
+        "unchecked": 1,
+        "total": 3,
+        "checked_pct": 66.7
+      },
+      {
+        "asset_type": "Manganese ore mine",
+        "checked": 2,
+        "unchecked": 0,
+        "total": 2,
+        "checked_pct": 100.0
+      },
+      {
+        "asset_type": "Stainless-steel tube mill",
+        "checked": 1,
+        "unchecked": 2,
+        "total": 3,
+        "checked_pct": 33.3
+      },
+      {
+        "asset_type": "Electrical connectors and tools plant",
+        "checked": 1,
+        "unchecked": 1,
+        "total": 2,
+        "checked_pct": 50.0
+      },
+      {
+        "asset_type": "Structural steel fabrication site",
+        "checked": 1,
+        "unchecked": 1,
+        "total": 2,
+        "checked_pct": 50.0
+      },
+      {
+        "asset_type": "Cement plant (SK9)",
+        "checked": 1,
+        "unchecked": 0,
+        "total": 1,
+        "checked_pct": 100.0
+      },
+      {
+        "asset_type": "Chemical plant",
+        "checked": 1,
+        "unchecked": 0,
+        "total": 1,
+        "checked_pct": 100.0
+      },
+      {
+        "asset_type": "Clay brick factories",
+        "checked": 1,
+        "unchecked": 0,
+        "total": 1,
+        "checked_pct": 100.0
+      },
+      {
+        "asset_type": "Compact equipment plant",
+        "checked": 1,
+        "unchecked": 0,
+        "total": 1,
+        "checked_pct": 100.0
+      },
+      {
+        "asset_type": "Electric-arc steelworks and bar/special-plate rolling mill",
+        "checked": 1,
+        "unchecked": 0,
+        "total": 1,
+        "checked_pct": 100.0
+      },
+      {
+        "asset_type": "Forest machine factory",
+        "checked": 1,
+        "unchecked": 0,
+        "total": 1,
+        "checked_pct": 100.0
+      },
+      {
+        "asset_type": "Glass plant",
+        "checked": 1,
+        "unchecked": 0,
+        "total": 1,
+        "checked_pct": 100.0
+      },
+      {
+        "asset_type": "Graphite electrode and graphite products plant",
+        "checked": 1,
+        "unchecked": 0,
+        "total": 1,
+        "checked_pct": 100.0
+      },
+      {
+        "asset_type": "Graphite products, metallurgical briquettes and refractory plant",
+        "checked": 1,
+        "unchecked": 0,
+        "total": 1,
+        "checked_pct": 100.0
+      },
+      {
+        "asset_type": "Integrated cement plant site (RK3)",
+        "checked": 1,
+        "unchecked": 0,
+        "total": 1,
+        "checked_pct": 100.0
+      },
+      {
+        "asset_type": "Integrated steelworks",
+        "checked": 1,
+        "unchecked": 0,
+        "total": 1,
+        "checked_pct": 100.0
+      },
+      {
+        "asset_type": "Light-sections rolling mill",
+        "checked": 1,
+        "unchecked": 0,
+        "total": 1,
+        "checked_pct": 100.0
+      },
+      {
+        "asset_type": "Non-ferrous metals plant (brass bars and aluminium alloys)",
+        "checked": 1,
+        "unchecked": 0,
+        "total": 1,
+        "checked_pct": 100.0
+      },
+      {
+        "asset_type": "Petrochemical / fibre plant",
+        "checked": 1,
+        "unchecked": 0,
+        "total": 1,
+        "checked_pct": 100.0
+      },
+      {
+        "asset_type": "Printing press factory",
+        "checked": 1,
+        "unchecked": 0,
+        "total": 1,
+        "checked_pct": 100.0
+      },
+      {
+        "asset_type": "Rebar rolling mill",
+        "checked": 1,
+        "unchecked": 0,
+        "total": 1,
+        "checked_pct": 100.0
+      },
+      {
+        "asset_type": "Scrap processing and trading yard",
+        "checked": 1,
+        "unchecked": 0,
+        "total": 1,
+        "checked_pct": 100.0
+      },
+      {
+        "asset_type": "Steel plant engineering works",
+        "checked": 1,
+        "unchecked": 0,
+        "total": 1,
+        "checked_pct": 100.0
+      },
+      {
+        "asset_type": "Steel plate mill",
+        "checked": 1,
+        "unchecked": 0,
+        "total": 1,
+        "checked_pct": 100.0
+      },
+      {
+        "asset_type": "Wire products plant / HQ",
+        "checked": 1,
+        "unchecked": 0,
+        "total": 1,
+        "checked_pct": 100.0
+      },
+      {
+        "asset_type": "Zinc refinery / recycling",
+        "checked": 1,
+        "unchecked": 0,
+        "total": 1,
+        "checked_pct": 100.0
+      },
+      {
+        "asset_type": "Zinc smelter",
+        "checked": 1,
+        "unchecked": 0,
+        "total": 1,
+        "checked_pct": 100.0
+      },
+      {
+        "asset_type": "Integrated cement plant",
+        "checked": 0,
+        "unchecked": 5,
+        "total": 5,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Clay brick factory",
+        "checked": 0,
+        "unchecked": 4,
+        "total": 4,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Grain silo and storage systems factory",
+        "checked": 0,
+        "unchecked": 3,
+        "total": 3,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Crude oil pipelines",
+        "checked": 0,
+        "unchecked": 2,
+        "total": 2,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Iron ore mine",
+        "checked": 0,
+        "unchecked": 2,
+        "total": 2,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Steel works",
+        "checked": 0,
+        "unchecked": 2,
+        "total": 2,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Steelmaking and rolling plant",
+        "checked": 0,
+        "unchecked": 2,
+        "total": 2,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Agricultural estate and head office (avocado, macadamia, blueberry, forestry, livestock)",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Aluminium coil and roller-shutter products plant",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Aluminium coil and sheet painting and coating plant",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Aluminium composite panels and coated aluminium products plant",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Aluminium foil converting and lacquer production plant",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Aluminium foil rolling plant",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Aluminium recycling and casting plant (billets and slabs)",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Aluminium rolling mill (coils, sheets, strips, circles and brazing alloys)",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Anthracite mine",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Brass and copper alloys extrusion plant (rods, tubes, bars, profiles and wire)",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Cement grinding unit",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Cement plant with 4 vertical kilns and 3 cement mills",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Cement plant, four production lines, 13.5m tonnes per year capacity",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Chromium mine",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Chromium ore production and mineral processing unit",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Clay brick factory and brick slip line",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Coated copper tube and HVAC tube insulation plant",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Coin blanks, rings, circles and case and bullet cup plant",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Coke plant",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Copper and copper alloy rolling and extrusion plant",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Copper concentrator producing copper metal in concentrate with gold and silver by-products",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Copper mine (development)",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Copper mine with mining claims under Mineral Production Sharing Agreements; produces copper metal in concentrate with gold and silver by-products",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Copper tube plant (inner-grooved, insulated, clad and plain tubes)",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Copper, brass and alloy casting and recycling plant (billets and slabs)",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Copper-gold development project covering the Sta. Barbara I (formerly Boyongan) and Sta. Barbara II (formerly Bayugo) deposits",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Crude oil pipeline pumping station",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Electric-arc steel melting shop (billets)",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Electric-arc-furnace meltshop, rolling lines and rebar production",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Fastener plant / property (sale agreed)",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Ferroalloy furnaces, coke ovens and captive power",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Ferroalloy metallurgy unit with 14 electric furnaces",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Finned copper tube plant (enhanced inner and outer surfaces)",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Integrated cement plant with 4 horizontal kilns (3 clinker, 1 lime) and 3 cement mills",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Integrated cement plant with one horizontal kiln and one cement mill",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Integrated iron and steel works (sinter, blast furnace, steel shop and continuous casters)",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Integrated limestone quarry, clinker and cement plant; Clinker Line 2 (6,000 tonnes/day) under construction for 2027 completion, raising clinker capacity to 1.9 million tonnes/year",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Integrated phosphate complex (yellow phosphorus plant) on 141.64 hectares of leasehold industrial land",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Limestone quarry",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Manganese and iron ore mines",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Phosphate and rare earth project (old phosphate mine)",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Rail and profile rolling mill",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Railway wheel production plant",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Scrap-based EAF billet plant, 300,000 tonnes per year, and rolling mill, 400,000 tonnes per year; wire rods and small sections",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Scrap-based EAF billet plant, 550,000 tonnes per year, and rebar rolling mill, 500,000 tonnes per year",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Scrap-based EAF billet plant, 550,000 tonnes per year, and rolling mill, 800,000 tonnes per year; bars, rebars and wire rods",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Structural steel fabrication facility (JV)",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Tea estate",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Titanium zinc rolling plant",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Two LDPE/EVA resin plants, 158,000 tonnes per year combined capacity",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "asset_type": "Underground block-cave copper-gold-silver mine and mill; mine life extended to December 2028",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      }
+    ],
+    "by_country": [
+      {
+        "country": "Poland",
+        "checked": 7,
+        "unchecked": 1,
+        "total": 8,
+        "checked_pct": 87.5
+      },
+      {
+        "country": "South Africa",
+        "checked": 4,
+        "unchecked": 5,
+        "total": 9,
+        "checked_pct": 44.4
+      },
+      {
+        "country": "Japan",
+        "checked": 3,
+        "unchecked": 2,
+        "total": 5,
+        "checked_pct": 60.0
+      },
+      {
+        "country": "Germany",
+        "checked": 3,
+        "unchecked": 0,
+        "total": 3,
+        "checked_pct": 100.0
+      },
+      {
+        "country": "South Korea",
+        "checked": 3,
+        "unchecked": 0,
+        "total": 3,
+        "checked_pct": 100.0
+      },
+      {
+        "country": "Switzerland",
+        "checked": 3,
+        "unchecked": 0,
+        "total": 3,
+        "checked_pct": 100.0
+      },
+      {
+        "country": "United Kingdom",
+        "checked": 2,
+        "unchecked": 7,
+        "total": 9,
+        "checked_pct": 22.2
+      },
+      {
+        "country": "India",
+        "checked": 2,
+        "unchecked": 2,
+        "total": 4,
+        "checked_pct": 50.0
+      },
+      {
+        "country": "Italy",
+        "checked": 2,
+        "unchecked": 1,
+        "total": 3,
+        "checked_pct": 66.7
+      },
+      {
+        "country": "Spain",
+        "checked": 1,
+        "unchecked": 2,
+        "total": 3,
+        "checked_pct": 33.3
+      },
+      {
+        "country": "Belgium",
+        "checked": 1,
+        "unchecked": 0,
+        "total": 1,
+        "checked_pct": 100.0
+      },
+      {
+        "country": "Finland",
+        "checked": 1,
+        "unchecked": 0,
+        "total": 1,
+        "checked_pct": 100.0
+      },
+      {
+        "country": "Greece",
+        "checked": 0,
+        "unchecked": 15,
+        "total": 15,
+        "checked_pct": 0.0
+      },
+      {
+        "country": "Brazil",
+        "checked": 0,
+        "unchecked": 6,
+        "total": 6,
+        "checked_pct": 0.0
+      },
+      {
+        "country": "Taiwan",
+        "checked": 0,
+        "unchecked": 5,
+        "total": 5,
+        "checked_pct": 0.0
+      },
+      {
+        "country": "Thailand",
+        "checked": 0,
+        "unchecked": 5,
+        "total": 5,
+        "checked_pct": 0.0
+      },
+      {
+        "country": "Philippines",
+        "checked": 0,
+        "unchecked": 4,
+        "total": 4,
+        "checked_pct": 0.0
+      },
+      {
+        "country": "Turkey",
+        "checked": 0,
+        "unchecked": 4,
+        "total": 4,
+        "checked_pct": 0.0
+      },
+      {
+        "country": "Pakistan",
+        "checked": 0,
+        "unchecked": 3,
+        "total": 3,
+        "checked_pct": 0.0
+      },
+      {
+        "country": "Peru",
+        "checked": 0,
+        "unchecked": 3,
+        "total": 3,
+        "checked_pct": 0.0
+      },
+      {
+        "country": "Romania",
+        "checked": 0,
+        "unchecked": 3,
+        "total": 3,
+        "checked_pct": 0.0
+      },
+      {
+        "country": "Kenya",
+        "checked": 0,
+        "unchecked": 2,
+        "total": 2,
+        "checked_pct": 0.0
+      },
+      {
+        "country": "Malaysia",
+        "checked": 0,
+        "unchecked": 2,
+        "total": 2,
+        "checked_pct": 0.0
+      },
+      {
+        "country": "Nigeria",
+        "checked": 0,
+        "unchecked": 2,
+        "total": 2,
+        "checked_pct": 0.0
+      },
+      {
+        "country": "Saudi Arabia",
+        "checked": 0,
+        "unchecked": 2,
+        "total": 2,
+        "checked_pct": 0.0
+      },
+      {
+        "country": "Egypt",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
+        "country": "Sweden",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      }
+    ],
+    "by_region": [
+      {
+        "region": "Europe",
+        "checked": 20,
+        "unchecked": 34,
+        "total": 54,
+        "checked_pct": 37.0
+      },
+      {
+        "region": "South Africa",
+        "checked": 4,
+        "unchecked": 5,
+        "total": 9,
+        "checked_pct": 44.4
+      },
+      {
+        "region": "Japan",
+        "checked": 3,
+        "unchecked": 2,
+        "total": 5,
+        "checked_pct": 60.0
+      },
+      {
+        "region": "Korea",
+        "checked": 3,
+        "unchecked": 0,
+        "total": 3,
+        "checked_pct": 100.0
+      },
+      {
+        "region": "India",
+        "checked": 2,
+        "unchecked": 2,
+        "total": 4,
+        "checked_pct": 50.0
+      },
+      {
+        "region": "Brazil",
+        "checked": 0,
+        "unchecked": 6,
+        "total": 6,
+        "checked_pct": 0.0
+      },
+      {
+        "region": "Taiwan",
+        "checked": 0,
+        "unchecked": 5,
+        "total": 5,
+        "checked_pct": 0.0
+      },
+      {
+        "region": "Thailand",
+        "checked": 0,
+        "unchecked": 5,
+        "total": 5,
+        "checked_pct": 0.0
+      },
+      {
+        "region": "Africa",
+        "checked": 0,
+        "unchecked": 4,
+        "total": 4,
+        "checked_pct": 0.0
+      },
+      {
+        "region": "Philippines",
+        "checked": 0,
+        "unchecked": 4,
+        "total": 4,
+        "checked_pct": 0.0
+      },
+      {
+        "region": "Middle East",
+        "checked": 0,
+        "unchecked": 3,
+        "total": 3,
+        "checked_pct": 0.0
+      },
+      {
+        "region": "Peru",
+        "checked": 0,
+        "unchecked": 3,
+        "total": 3,
+        "checked_pct": 0.0
+      },
+      {
+        "region": "South Asia",
+        "checked": 0,
+        "unchecked": 3,
+        "total": 3,
+        "checked_pct": 0.0
+      },
+      {
+        "region": "Malaysia",
+        "checked": 0,
+        "unchecked": 2,
+        "total": 2,
+        "checked_pct": 0.0
+      }
+    ],
+    "by_point_source": [
+      {
+        "source": "OpenStreetMap Nominatim (ODbL)",
+        "checked": 20,
+        "share_pct": 62.5
+      },
+      {
+        "source": "Global Energy Monitor wiki",
+        "checked": 5,
+        "share_pct": 15.6
+      },
+      {
+        "source": "Official site map",
+        "checked": 5,
+        "share_pct": 15.6
+      },
+      {
+        "source": "GLEIF",
+        "checked": 1,
+        "share_pct": 3.1
+      },
+      {
+        "source": "Public map place data",
+        "checked": 1,
+        "share_pct": 3.1
+      }
+    ],
+    "classification": {
+      "label": "low diversity",
+      "reason": "Low diversity: 20 of 32 checked assets (62.5%) use one point source, OpenStreetMap Nominatim (ODbL), above half; only 32 of 110 registered assets (29.1%) are checked at all and 78 are ungeocoded.",
+      "dominant_source": {
+        "source": "OpenStreetMap Nominatim (ODbL)",
+        "checked": 20,
+        "share_pct": 62.5
+      },
+      "dominant_country": {
+        "country": "Poland",
+        "checked": 7,
+        "share_pct": 21.9
+      }
+    }
   }
 }
