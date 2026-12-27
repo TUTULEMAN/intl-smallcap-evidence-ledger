@@ -4,7 +4,7 @@
 Checks:
   * Overview fields in data/site.json: one-sentence tool sentence and one
     honest limits line, each 40 words or fewer.
-  * Real company route resolution in Node: every one of the 43 company ids in
+  * Real company route resolution in Node: every one of the 46 company ids in
     data/companies.json resolves to the company route with itself as id, and
     no valid id resolves to the not-found route. This executes app.js's
     parseHash/resolveRoute, not a string match on app.js.
@@ -14,11 +14,12 @@ Checks:
     slice rebuilt from the served source data.
   * data/index.json lists every served data/*.json file (except index.json
     itself) with matching sha256, byte count and as_of.
-  * sitemap.xml lists the root and all 43 company URLs (44 URLs total) and
+  * sitemap.xml lists the root and all 46 company URLs (47 URLs total) and
     robots.txt lists the sitemap plus all company URLs.
 
-Normal mode also runs four mutation proofs (red, then byte-equal restore):
-  * delete one company export
+Normal mode also runs five mutation proofs (red, then byte-equal restore):
+  * delete one older company export
+  * delete one new company export (Vicat)
   * corrupt one sha256 in data/index.json
   * break one sitemap URL
   * remove the limits line from data/site.json
@@ -128,8 +129,8 @@ def node_checks(companies, failures, passes):
         return
 
     routes = out.get("routes", [])
-    if len(routes) != len(ids) or len(ids) != 43:
-        fail(failures, "app.js", "resolveRoute", f"expected 43 company routes from data/companies.json field companies, actual {len(routes)} routes for {len(ids)} ids")
+    if len(routes) != len(ids) or len(ids) != 46:
+        fail(failures, "app.js", "resolveRoute", f"expected 46 company routes from data/companies.json field companies, actual {len(routes)} routes for {len(ids)} ids")
     bad_routes = []
     for item in routes:
         cid = item.get("id")
@@ -219,7 +220,7 @@ def validate_exports(site, companies, evidence_doc, assets_doc, checks_doc, ipo_
             fail(failures, rel, "as_of", f"expected {as_of!r} from data/site.json field as_of, actual {doc.get('as_of')!r}")
             continue
         matched += 1
-    if matched == len(expected_ids) and len(expected_ids) == 43:
+    if matched == len(expected_ids) and len(expected_ids) == 46:
         passes.append(f"PASS product surface: {matched} data/companies/<id>.json exports byte-match the exact company slice rebuilt from source data; index expected {len(expected_ids)} exports")
 
 
@@ -394,8 +395,8 @@ def validate():
     if not site or not companies_doc or not evidence_doc or not assets_doc or not checks_doc or not ipo_doc:
         return failures, passes
     companies = companies_doc.get("companies", [])
-    if not isinstance(companies, list) or len(companies) != 43:
-        fail(failures, "data/companies.json", "companies", f"expected 43 companies, actual {len(companies) if isinstance(companies, list) else 'not a list'}")
+    if not isinstance(companies, list) or len(companies) != 46:
+        fail(failures, "data/companies.json", "companies", f"expected 46 companies, actual {len(companies) if isinstance(companies, list) else 'not a list'}")
         return failures, passes
     validate_site(site, failures, passes)
     node_checks(companies, failures, passes)
@@ -454,6 +455,12 @@ def mutate_delete_company_export(raw):
 mutate_delete_company_export.expected_part = "data/companies/nittetsu-mining.json field file"
 
 
+def mutate_delete_new_company_export(raw):
+    return None
+
+mutate_delete_new_company_export.expected_part = "data/companies/vicat.json field file"
+
+
 def mutate_corrupt_index_sha(raw):
     doc = json.loads(raw.decode("utf-8"))
     target = None
@@ -505,6 +512,7 @@ def main():
     if not args.check_only:
         try:
             mutation_proof("delete one company export", "data/companies/nittetsu-mining.json", mutate_delete_company_export, proofs)
+            mutation_proof("delete one new company export", "data/companies/vicat.json", mutate_delete_new_company_export, proofs)
             mutation_proof("corrupt one index sha256", "data/index.json", mutate_corrupt_index_sha, proofs)
             mutation_proof("break one sitemap URL", "sitemap.xml", mutate_break_sitemap_url, proofs)
             mutation_proof("remove the limits line", "data/site.json", mutate_remove_limits_line, proofs)

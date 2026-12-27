@@ -1816,6 +1816,22 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[45].ticker",
+      "tokens": [],
+      "text": "OIZ"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[113].event_type",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Annual report 2026 publication"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[14].ticker",
       "tokens": [],
       "text": "MOIL"
@@ -2509,6 +2525,54 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[44].ticker",
+      "tokens": [],
+      "text": "SLIGR"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[111].event_type",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Annual report 2025 publication"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[43].ticker",
+      "tokens": [],
+      "text": "VCT"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[110].event_type",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Half-year financial report 2026"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[44].ticker",
+      "tokens": [],
+      "text": "SLIGR"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[112].event_type",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Half-year figures 2026 press release"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[20].ticker",
       "tokens": [
         "2006"
@@ -2658,6 +2722,22 @@
         "46,645"
       ],
       "text": "FY2025 results and plants: revenue EUR 244.3m +6.3%, EBITDA EUR 73,864 thousand 30.2% margin, net profit EUR 46,645 thousand; Brescia and Curdworth factories"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[43].ticker",
+      "tokens": [],
+      "text": "VCT"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[109].event_type",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Annual report filing: Universal Registration Document 2025"
     },
     {
       "view": "dec-Hold",
@@ -2932,6 +3012,22 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[45].ticker",
+      "tokens": [],
+      "text": "OIZ"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[114].event_type",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Interim results statement 2026"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[11].ticker",
       "tokens": [],
       "text": "PONSSE"
@@ -3184,6 +3280,13 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[45].ticker",
+      "tokens": [],
+      "text": "OIZ"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[14].ticker",
       "tokens": [],
       "text": "MOIL"
@@ -3295,6 +3398,20 @@
       "field": "companies[21].ticker",
       "tokens": [],
       "text": "TPIPL"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[44].ticker",
+      "tokens": [],
+      "text": "SLIGR"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[43].ticker",
+      "tokens": [],
+      "text": "VCT"
     },
     {
       "view": "dec-Hold",
@@ -8870,6 +8987,95 @@
     {
       "view": "ledger",
       "file": "data/evidence.json",
+      "field": "rows[113].date",
+      "tokens": [
+        "2026-10-23"
+      ],
+      "text": "2026-10-23"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[45].ticker",
+      "tokens": [],
+      "text": "OIZ"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[45].exchange",
+      "tokens": [],
+      "text": "Euronext Growth Dublin (AIM: OGN)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[113].event_type",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Annual report 2026 publication"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[113].title_original",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Annual Report 2026"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[113].summary_en",
+      "tokens": [],
+      "text": "Origin Enterprises published its annual report, covering agri-inputs, agronomy and living-landscapes businesses, its share capital and treasury shares, and fertiliser blending subsidiaries Goulding Soil Nutrition and Origin UK Operations."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[113].magnitude_text",
+      "tokens": [],
+      "text": "Annual report publication; no percentage magnitude stated in this row."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[113].confidence_note",
+      "tokens": [
+        "2026-12-27",
+        "23",
+        "2026",
+        "119,741,531",
+        "12,065,853",
+        "31",
+        "2026,",
+        "28"
+      ],
+      "text": "PDF fetched and checked on 2026-12-27. The annual report was published on 23 October 2026; the directors' report states total issued share capital including treasury shares was 119,741,531 ordinary shares and 12,065,853 were held as treasury shares at 31 July 2026, and Note 28 shows the same closing balances. The subsidiary note lists Goulding Soil Nutrition Limited and Origin UK Operations Limited with fertiliser blending and distribution as their business."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[113].source_type",
+      "tokens": [],
+      "text": "Company annual report (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[113].source_url",
+      "tokens": [
+        "2026",
+        "10",
+        "26"
+      ],
+      "text": "https://originenterprises.com/wp-content/uploads/2026/10/Origin-Enterprises-Annual-Report-FY26.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
       "field": "rows[64].date",
       "tokens": [
         "2026-10-23"
@@ -11007,6 +11213,100 @@
     {
       "view": "ledger",
       "file": "data/evidence.json",
+      "field": "rows[110].date",
+      "tokens": [
+        "2026-07-29"
+      ],
+      "text": "2026-07-29"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[43].ticker",
+      "tokens": [],
+      "text": "VCT"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[43].exchange",
+      "tokens": [],
+      "text": "Euronext Paris"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[110].event_type",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Half-year financial report 2026"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[110].title_original",
+      "tokens": [
+        "30",
+        "2026"
+      ],
+      "text": "Half Year Financial Report 30 June 2026"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[110].summary_en",
+      "tokens": [],
+      "text": "Vicat published its half-year financial report for the first half of the year, reporting sales growth and confirming its full-year guidance; the report also sets out the shares in issue and treasury shares."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[110].magnitude_text",
+      "tokens": [],
+      "text": "Half-year report publication; no percentage magnitude stated in this row."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[110].confidence_note",
+      "tokens": [
+        "2026-12-27",
+        "29",
+        "2026",
+        "44,900,000",
+        "4",
+        "373,353",
+        "30",
+        "2026",
+        "369,612",
+        "31",
+        "2025"
+      ],
+      "text": "PDF fetched and checked on 2026-12-27. The report is dated 29 July 2026 in the results release; the share capital note reports 44,900,000 shares of EUR 4 each including 373,353 treasury shares at 30 June 2026 (369,612 at 31 December 2025), and states that the company is owned and controlled by Parfininco."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[110].source_type",
+      "tokens": [],
+      "text": "Company half-year financial report (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[110].source_url",
+      "tokens": [
+        "2026",
+        "07",
+        "20260729",
+        "2026"
+      ],
+      "text": "https://www.vicat.com/sites/default/files/2026-07/20260729_Half_Year_Financial_Report_2026.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
       "field": "rows[43].date",
       "tokens": [
         "2026-07-28"
@@ -11268,6 +11568,91 @@
         "26"
       ],
       "text": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[112].date",
+      "tokens": [
+        "2026-07-23"
+      ],
+      "text": "2026-07-23"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[44].ticker",
+      "tokens": [],
+      "text": "SLIGR"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[44].exchange",
+      "tokens": [],
+      "text": "Euronext Amsterdam"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[112].event_type",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Half-year figures 2026 press release"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[112].title_original",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Press release 2026 half-year figures"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[112].summary_en",
+      "tokens": [],
+      "text": "Sligro Food Group reported half-year figures with revenue broadly unchanged and earnings lower on cost inflation and soft market volumes; the release covers the first half of the year."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[112].magnitude_text",
+      "tokens": [],
+      "text": "Half-year press release; no percentage magnitude stated in this row."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[112].confidence_note",
+      "tokens": [
+        "2026-12-27",
+        "23",
+        "2026,"
+      ],
+      "text": "PDF fetched and checked on 2026-12-27. The release is dated Veghel, 23 July 2026, and states that the half-year figures are unaudited. Revenue was broadly unchanged and earnings were lower on cost inflation and soft market volumes."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[112].source_type",
+      "tokens": [],
+      "text": "Company half-year press release (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[112].source_url",
+      "tokens": [
+        "20",
+        "202026%",
+        "20",
+        "20"
+      ],
+      "text": "https://sligrofoodgroup.nl/sites/default/files/pdf/nieuws/Press%20release%202026%20half-year%20figures.pdf"
     },
     {
       "view": "ledger",
@@ -14066,6 +14451,101 @@
     {
       "view": "ledger",
       "file": "data/evidence.json",
+      "field": "rows[111].date",
+      "tokens": [
+        "2026-04-07"
+      ],
+      "text": "2026-04-07"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[44].ticker",
+      "tokens": [],
+      "text": "SLIGR"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[44].exchange",
+      "tokens": [],
+      "text": "Euronext Amsterdam"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[111].event_type",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Annual report 2025 publication"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[111].title_original",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Annual Report 2025 Sligro Food Group (English edition)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[111].summary_en",
+      "tokens": [],
+      "text": "Sligro Food Group published its annual report, covering foodservice wholesale in the Netherlands and Belgium, the central distribution centre in Veghel and the company's share capital and own shares."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[111].magnitude_text",
+      "tokens": [],
+      "text": "Annual report publication; no percentage magnitude stated in this row."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[111].confidence_note",
+      "tokens": [
+        "2026-12-27",
+        "7",
+        "2026",
+        "25",
+        "2026",
+        "44,255,015",
+        "238,200",
+        "44,016,815",
+        "31",
+        "2025,",
+        "34.00%"
+      ],
+      "text": "PDF fetched and checked on 2026-12-27. The English edition was published on 7 April 2026 per Sligro's notice; the financial statements were prepared on 25 March 2026. The report states 44,255,015 issued and paid-up shares, 238,200 own shares and 44,016,815 shares in issue at 31 December 2025, lists Stichting Administratiekantoor Slippens at 34.00% and identifies the central distribution centre in Veghel."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[111].source_type",
+      "tokens": [],
+      "text": "Company annual report (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[111].source_url",
+      "tokens": [
+        "2025",
+        "20",
+        "202025%",
+        "20",
+        "20",
+        "20"
+      ],
+      "text": "https://www.sligrofoodgroup.nl/sites/default/files/pdf-jaarverslagen/2025/Annual%20Report%202025%20Sligro%20Food%20Group.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
       "field": "rows[84].date",
       "tokens": [
         "2026-04-06"
@@ -15481,6 +15961,98 @@
     {
       "view": "ledger",
       "file": "data/evidence.json",
+      "field": "rows[109].date",
+      "tokens": [
+        "2026-03-10"
+      ],
+      "text": "2026-03-10"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[43].ticker",
+      "tokens": [],
+      "text": "VCT"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[43].exchange",
+      "tokens": [],
+      "text": "Euronext Paris"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[109].event_type",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Annual report filing: Universal Registration Document 2025"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[109].title_original",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Universal Registration Document 2025 including the Annual Financial Report"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[109].summary_en",
+      "tokens": [],
+      "text": "Vicat filed its annual Universal Registration Document with the AMF, setting out its cement, aggregates and ready-mix businesses, the Montalieu cement plant and a family-controlled shareholding structure headed by Parfininco."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[109].magnitude_text",
+      "tokens": [],
+      "text": "Annual report filing; no percentage magnitude stated in this row."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[109].confidence_note",
+      "tokens": [
+        "2026-12-27",
+        "10",
+        "2026",
+        "44,900,000",
+        "4",
+        "369,612",
+        "31",
+        "2025,",
+        "1922"
+      ],
+      "text": "PDF fetched and checked on 2026-12-27. The document states the French version was filed with the AMF on 10 March 2026; the share capital section reports 44,900,000 shares of EUR 4 each including 369,612 treasury shares at 31 December 2025, and the shareholding table reports the family-controlled block and public shareholders. Montalieu is described as the Group's main cement plant in France, with one dry-process kiln first built in 1922."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[109].source_type",
+      "tokens": [],
+      "text": "Company Universal Registration Document (AMF filing, PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[109].source_url",
+      "tokens": [
+        "2026",
+        "03",
+        "20",
+        "20",
+        "202025"
+      ],
+      "text": "https://www.vicat.com/sites/default/files/2026-03/Universal%20Registration%20Document%202025.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
       "field": "rows[6].date",
       "tokens": [
         "2026-03-10"
@@ -15824,6 +16396,96 @@
         "1225"
       ],
       "text": "https://sinaicement.com/wp-content/uploads/2026/06/SCC-AFS-E-1225.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[114].date",
+      "tokens": [
+        "2026-03-03"
+      ],
+      "text": "2026-03-03"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[45].ticker",
+      "tokens": [],
+      "text": "OIZ"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[45].exchange",
+      "tokens": [],
+      "text": "Euronext Growth Dublin (AIM: OGN)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[114].event_type",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Interim results statement 2026"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[114].title_original",
+      "tokens": [
+        "31",
+        "2026"
+      ],
+      "text": "Interim Results Statement for the half-year ended 31 January 2026"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[114].summary_en",
+      "tokens": [],
+      "text": "Origin Enterprises reported interim results with earnings growth driven by Living Landscapes and a solid agriculture performance across its markets."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[114].magnitude_text",
+      "tokens": [],
+      "text": "Interim results statement; no percentage magnitude stated in this row."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[114].confidence_note",
+      "tokens": [
+        "2026-12-27",
+        "3",
+        "2026",
+        "31",
+        "2026"
+      ],
+      "text": "PDF fetched and checked on 2026-12-27. The statement is dated 3 March 2026 at the start and covers the interim results for the half-year ended 31 January 2026."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[114].source_type",
+      "tokens": [],
+      "text": "Company interim results statement (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[114].source_url",
+      "tokens": [
+        "2024",
+        "3",
+        "2",
+        "2026",
+        "03",
+        "26"
+      ],
+      "text": "https://wp-origin-resources-2024.s3.eu-west-2.amazonaws.com/media/2026/03/Origin-Enterprises-plc-Interim-Results-FY26.pdf"
     },
     {
       "view": "ledger",
@@ -20040,6 +20702,153 @@
       "view": "universe",
       "file": "data/companies.json",
       "field": "companies[42].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[43].name",
+      "tokens": [],
+      "text": "Vicat"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[43].ticker",
+      "tokens": [],
+      "text": "VCT"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[43].exchange",
+      "tokens": [],
+      "text": "Euronext Paris"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[43].country",
+      "tokens": [],
+      "text": "France"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[43].sector",
+      "tokens": [],
+      "text": "Cement and aggregates"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[43].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[43].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[44].name",
+      "tokens": [],
+      "text": "Sligro Food Group N.V."
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[44].ticker",
+      "tokens": [],
+      "text": "SLIGR"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[44].exchange",
+      "tokens": [],
+      "text": "Euronext Amsterdam"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[44].country",
+      "tokens": [],
+      "text": "Netherlands"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[44].sector",
+      "tokens": [],
+      "text": "Foodservice wholesale"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[44].lifecycle",
+      "tokens": [],
+      "text": "Mature"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[44].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[45].name",
+      "tokens": [],
+      "text": "Origin Enterprises plc"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[45].ticker",
+      "tokens": [],
+      "text": "OIZ"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[45].exchange",
+      "tokens": [],
+      "text": "Euronext Growth Dublin (AIM: OGN)"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[45].country",
+      "tokens": [],
+      "text": "Ireland"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[45].sector",
+      "tokens": [],
+      "text": "Agri-inputs and agronomy"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[45].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[45].lifecycle_state",
       "tokens": [],
       "text": "in-universe"
     },
@@ -31953,6 +32762,561 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[43].ticker",
+      "tokens": [],
+      "text": "VCT"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[43].exchange",
+      "tokens": [],
+      "text": "Euronext Paris"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[43].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[43].thesis",
+      "tokens": [],
+      "text": "Vicat is a family-controlled French cement, aggregates and ready-mix group whose French industrial base includes the Montalieu cement plant and the Enieu quarry in Isère. The case depends on French construction demand, energy and clinker costs, and capital discipline under Parfininco control."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[43].kill_criteria[0]",
+      "tokens": [],
+      "text": "Kill if the next annual report reports a second consecutive decline in cement and aggregates volumes or an EBITDA margin below the prior year's level."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[43].kill_criteria[1]",
+      "tokens": [
+        "3.0"
+      ],
+      "text": "Kill if net debt exceeds 3.0 times EBITDA in any annual report, or the dividend is cut without a documented debt-reduction plan."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[43].kill_criteria[2]",
+      "tokens": [],
+      "text": "Kill if the Enieu quarry permit is not renewed, the Montalieu cement plant is permanently sold or its clinker capacity is cut, or a related-party transaction at Parfininco disadvantages minority shareholders."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[110].date",
+      "tokens": [
+        "2026-07-29"
+      ],
+      "text": "2026-07-29"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[110].event_type",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Half-year financial report 2026"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[110].magnitude_text",
+      "tokens": [],
+      "text": "Half-year report publication; no percentage magnitude stated in this row."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[109].date",
+      "tokens": [
+        "2026-03-10"
+      ],
+      "text": "2026-03-10"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[109].event_type",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Annual report filing: Universal Registration Document 2025"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[109].magnitude_text",
+      "tokens": [],
+      "text": "Annual report filing; no percentage magnitude stated in this row."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[43].market_cap.value",
+      "tokens": [
+        "2,956.57"
+      ],
+      "text": "2,956.57"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[43].market_cap.unit",
+      "tokens": [],
+      "text": "EUR m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[43].market_cap.as_of",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[43].market_cap.note",
+      "tokens": [
+        "2026",
+        "24",
+        "2026",
+        "44,900,000",
+        "373,353",
+        "30",
+        "2026",
+        "44,526,647",
+        "44,526,647",
+        "66.40",
+        "2,956,569,360.80",
+        "2,956.57",
+        "27",
+        "2026",
+        "66.40",
+        "24,",
+        "2026,",
+        "2",
+        "00",
+        "66.20"
+      ],
+      "text": "Derived from the Vicat Half Year Financial Report 2026 share capital note and a 24 December 2026 quote: 44,900,000 issued shares less 373,353 treasury shares at 30 June 2026 = 44,526,647 shares; 44,526,647 x EUR 66.40 = EUR 2,956,569,360.80 = EUR 2,956.57 million (rounded). Quote from stockanalysis.com/quote/epa/VCT/ read on 27 December 2026: third-party delayed quote page showing 66.40 EUR at Dec 24, 2026, 2:00 PM CET and previous close 66.20. No official Euronext market-capitalisation figure was used."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[43].free_float.note",
+      "tokens": [
+        "2025",
+        "2026"
+      ],
+      "text": "not found in free filing: the Universal Registration Document 2025 and Half Year Financial Report 2026 do not state a free-float percentage; the URD shareholding table reports the family-controlled block and public shareholders separately but no free-float figure is published."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[110].name",
+      "tokens": [],
+      "text": "Montalieu cement plant"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[111].name",
+      "tokens": [],
+      "text": "Enieu quarry"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[44].ticker",
+      "tokens": [],
+      "text": "SLIGR"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[44].exchange",
+      "tokens": [],
+      "text": "Euronext Amsterdam"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[44].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[44].thesis",
+      "tokens": [],
+      "text": "Sligro Food Group is a Dutch foodservice wholesaler serving hotels, restaurants, cafés and other foodservice customers through cash-and-carry stores and a central distribution centre in Veghel, alongside operations in Belgium. The case depends on foodservice volumes, gross margin and cost control in distribution and store operations, and disciplined capital allocation."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[44].kill_criteria[0]",
+      "tokens": [],
+      "text": "Kill if revenue declines for two consecutive reporting periods or the EBITDA margin falls below the prior year's level."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[44].kill_criteria[1]",
+      "tokens": [
+        "3.0"
+      ],
+      "text": "Kill if net debt exceeds 3.0 times EBITDA or the dividend is omitted or cut without a credible deleveraging plan."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[44].kill_criteria[2]",
+      "tokens": [],
+      "text": "Kill if a logistics disruption at the Veghel distribution centre causes material one-off costs for two consecutive reporting periods, or a major customer contract is lost."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[111].date",
+      "tokens": [
+        "2026-04-07"
+      ],
+      "text": "2026-04-07"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[111].event_type",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Annual report 2025 publication"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[111].magnitude_text",
+      "tokens": [],
+      "text": "Annual report publication; no percentage magnitude stated in this row."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[112].date",
+      "tokens": [
+        "2026-07-23"
+      ],
+      "text": "2026-07-23"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[112].event_type",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Half-year figures 2026 press release"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[112].magnitude_text",
+      "tokens": [],
+      "text": "Half-year press release; no percentage magnitude stated in this row."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[44].market_cap.value",
+      "tokens": [
+        "418.16"
+      ],
+      "text": "418.16"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[44].market_cap.unit",
+      "tokens": [],
+      "text": "EUR m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[44].market_cap.as_of",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[44].market_cap.note",
+      "tokens": [
+        "2025",
+        "24",
+        "2026",
+        "44,255,015",
+        "238,200",
+        "31",
+        "2025",
+        "44,016,815",
+        "44,016,815",
+        "9.50",
+        "418,159,742.50",
+        "418.16",
+        "27",
+        "2026",
+        "9.50",
+        "24,",
+        "2026,",
+        "2",
+        "00",
+        "9.37"
+      ],
+      "text": "Derived from Sligro Food Group Annual Report 2025 share capital data and a 24 December 2026 quote: 44,255,015 issued and paid-up shares less 238,200 own shares at 31 December 2025 = 44,016,815 shares in issue; 44,016,815 x EUR 9.50 = EUR 418,159,742.50 = EUR 418.16 million (rounded). Quote from stockanalysis.com/quote/ams/SLIGR/ read on 27 December 2026: third-party delayed quote page showing 9.50 EUR at Dec 24, 2026, 2:00 PM CET and previous close 9.37. No official Euronext market-capitalisation figure was used."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[44].free_float.note",
+      "tokens": [
+        "2025",
+        "34.00%"
+      ],
+      "text": "not found in free filing: Sligro Food Group Annual Report 2025 discloses Stichting Administratiekantoor Slippens at 34.00% but does not state a free-float percentage."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[112].name",
+      "tokens": [],
+      "text": "Veghel central distribution centre"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[45].ticker",
+      "tokens": [],
+      "text": "OIZ"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[45].exchange",
+      "tokens": [],
+      "text": "Euronext Growth Dublin (AIM: OGN)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[45].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[45].thesis",
+      "tokens": [],
+      "text": "Origin Enterprises is an Irish agri-inputs and agronomy group serving growers in Ireland, the United Kingdom and continental Europe through advice, crop inputs and specialist businesses such as Living Landscapes. The case depends on farm margins and crop-input demand, currency and input-price pass-through, and disciplined capital allocation."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[45].kill_criteria[0]",
+      "tokens": [],
+      "text": "Kill if agronomy and crop-input volumes decline for two consecutive reporting periods or group EBIT margin falls below the prior year's level."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[45].kill_criteria[1]",
+      "tokens": [
+        "2.5"
+      ],
+      "text": "Kill if net debt exceeds 2.5 times EBITDA or the dividend is omitted or cut without a credible deleveraging plan."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[45].kill_criteria[2]",
+      "tokens": [],
+      "text": "Kill if the Port of Tyne blending plant or the Goulding Askeaton production facility is permanently sold or its capacity is cut, or a major agronomy contract is lost."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[113].date",
+      "tokens": [
+        "2026-10-23"
+      ],
+      "text": "2026-10-23"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[113].event_type",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Annual report 2026 publication"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[113].magnitude_text",
+      "tokens": [],
+      "text": "Annual report publication; no percentage magnitude stated in this row."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[114].date",
+      "tokens": [
+        "2026-03-03"
+      ],
+      "text": "2026-03-03"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[114].event_type",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Interim results statement 2026"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[114].magnitude_text",
+      "tokens": [],
+      "text": "Interim results statement; no percentage magnitude stated in this row."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[45].market_cap.value",
+      "tokens": [
+        "452.24"
+      ],
+      "text": "452.24"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[45].market_cap.unit",
+      "tokens": [],
+      "text": "EUR m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[45].market_cap.as_of",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[45].market_cap.note",
+      "tokens": [
+        "2026",
+        "24",
+        "2026",
+        "119,741,531",
+        "12,065,853",
+        "31",
+        "2026",
+        "107,675,678",
+        "107,675,678",
+        "4.20",
+        "452,237,847.60",
+        "452.24",
+        "27",
+        "2026",
+        "4.200",
+        "24,",
+        "2026,",
+        "12",
+        "30"
+      ],
+      "text": "Derived from Origin Enterprises Annual Report 2026 share capital data and a 24 December 2026 quote: 119,741,531 ordinary shares in issue including 12,065,853 treasury shares at 31 July 2026 = 107,675,678 shares excluding treasury; 107,675,678 x EUR 4.20 = EUR 452,237,847.60 = EUR 452.24 million (rounded). Quote from stockanalysis.com/quote/ise/OIZ/ read on 27 December 2026: third-party delayed quote page showing 4.200 EUR at Dec 24, 2026, 12:30 PM GMT. No official Euronext market-capitalisation figure was used."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[45].free_float.note",
+      "tokens": [
+        "2026"
+      ],
+      "text": "not found in free filing: Origin Enterprises Annual Report 2026 and the interim results statement do not state a free-float percentage; the annual report discloses substantial holdings but no free-float figure."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[113].name",
+      "tokens": [],
+      "text": "Port of Tyne blending plant and warehouse"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[114].name",
+      "tokens": [],
+      "text": "Goulding Soil Nutrition Askeaton production facility"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -34355,11 +35719,11 @@
         "32",
         "62.5%",
         "32",
-        "110",
-        "29.1%",
-        "78"
+        "115",
+        "27.8%",
+        "83"
       ],
-      "text": "Low diversity: 20 of 32 checked assets (62.5%) use one point source, OpenStreetMap Nominatim (ODbL), above half; only 32 of 110 registered assets (29.1%) are checked at all and 78 are ungeocoded."
+      "text": "Low diversity: 20 of 32 checked assets (62.5%) use one point source, OpenStreetMap Nominatim (ODbL), above half; only 32 of 115 registered assets (27.8%) are checked at all and 83 are ungeocoded."
     },
     {
       "view": "physical",
@@ -44118,6 +45482,296 @@
     },
     {
       "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[110].name",
+      "tokens": [],
+      "text": "Montalieu cement plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[43].name",
+      "tokens": [],
+      "text": "Vicat"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[43].ticker",
+      "tokens": [],
+      "text": "VCT"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[43].country",
+      "tokens": [],
+      "text": "France"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[110].asset_type",
+      "tokens": [],
+      "text": "Cement plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[110].location",
+      "tokens": [],
+      "text": "Montalieu-Vercieu, Isère, France"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vicat-montalieu-cement-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[110].source_note",
+      "tokens": [
+        "2025",
+        "1922"
+      ],
+      "text": "Vicat Universal Registration Document 2025 describes Montalieu as the Group's main cement plant in France, with one dry-process kiln, first built in 1922 in the Isère department. No coordinates are published in the report; the plant is recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[111].name",
+      "tokens": [],
+      "text": "Enieu quarry"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[43].name",
+      "tokens": [],
+      "text": "Vicat"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[43].ticker",
+      "tokens": [],
+      "text": "VCT"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[43].country",
+      "tokens": [],
+      "text": "France"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[111].asset_type",
+      "tokens": [],
+      "text": "Hard-rock quarry"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[111].location",
+      "tokens": [],
+      "text": "Bouvesse-Quirieu, Charette and Montalieu-Vercieu, Isère, France"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vicat-enieu-quarry.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[111].source_note",
+      "tokens": [
+        "19",
+        "2018"
+      ],
+      "text": "Isère prefectoral order published on data.geopf.fr names the quarry dite d'Enieu, Société VICAT, in the communes of Bouvesse-Quirieu, Charette and Montalieu-Vercieu, and authorises VICAT to work a hard-rock quarry there. The document is dated 19 December 2018 in Grenoble. No coordinates are given; the quarry is recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[112].name",
+      "tokens": [],
+      "text": "Veghel central distribution centre"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[44].name",
+      "tokens": [],
+      "text": "Sligro Food Group N.V."
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[44].ticker",
+      "tokens": [],
+      "text": "SLIGR"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[44].country",
+      "tokens": [],
+      "text": "Netherlands"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[112].asset_type",
+      "tokens": [],
+      "text": "Distribution centre"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[112].location",
+      "tokens": [],
+      "text": "Veghel, North Brabant, Netherlands"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.sligro-veghel-distribution-centre.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[112].source_note",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Sligro Food Group Annual Report 2025 identifies the central distribution centre in Veghel as important to the Group's logistics and describes a new slow-mover distribution centre at the central complex in Veghel. No coordinates are published in the report; the site is recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[113].name",
+      "tokens": [],
+      "text": "Port of Tyne blending plant and warehouse"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[45].name",
+      "tokens": [],
+      "text": "Origin Enterprises plc"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[45].ticker",
+      "tokens": [],
+      "text": "OIZ"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[45].country",
+      "tokens": [],
+      "text": "Ireland"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[113].asset_type",
+      "tokens": [],
+      "text": "Fertiliser blending plant and warehouse"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[113].location",
+      "tokens": [],
+      "text": "Port of Tyne, North East England, United Kingdom"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.origin-port-of-tyne-blending-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[113].source_note",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Origin Enterprises Annual Report 2025 states that Origin Soil Nutrition UK opened a new blending plant and warehouse at the Port of Tyne, and that the Soil Nutrition business completed the opening of the new facility. No coordinates are published in the report; the site is recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[114].name",
+      "tokens": [],
+      "text": "Goulding Soil Nutrition Askeaton production facility"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[45].name",
+      "tokens": [],
+      "text": "Origin Enterprises plc"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[45].ticker",
+      "tokens": [],
+      "text": "OIZ"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[45].country",
+      "tokens": [],
+      "text": "Ireland"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[114].asset_type",
+      "tokens": [],
+      "text": "Fertiliser blending production facility"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[114].location",
+      "tokens": [],
+      "text": "Askeaton, Ireland"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.origin-goulding-askeaton-facility.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[114].source_note",
+      "tokens": [],
+      "text": "Origin Enterprises' agriculture business page states that Goulding Soil Nutrition supplies mainline and customised blended products from four production facilities in Askeaton, Cork, New Ross and Ardee. No coordinates are published on the page; the Askeaton facility is recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -45842,14 +47496,37 @@
     {
       "view": "freshness",
       "file": "data/freshness.json",
-      "field": "rows[226].company",
+      "field": "rows[114].company",
+      "tokens": [],
+      "text": "Origin Enterprises plc"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[114].date",
+      "tokens": [
+        "2026-03-03"
+      ],
+      "text": "2026-03-03"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[114].source_title",
+      "tokens": [],
+      "text": "Company interim results statement (PDF)"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[237].company",
       "tokens": [],
       "text": "Arabian Romoz Company"
     },
     {
       "view": "freshness",
       "file": "data/freshness.json",
-      "field": "rows[226].date",
+      "field": "rows[237].date",
       "tokens": [
         "2026-06-29"
       ],
@@ -45858,21 +47535,21 @@
     {
       "view": "freshness",
       "file": "data/freshness.json",
-      "field": "rows[226].source_title",
+      "field": "rows[237].source_title",
       "tokens": [],
       "text": "Saudi CMA | Approval for registration and offering of Arabian Romoz Company shares in the Parallel Market"
     },
     {
       "view": "freshness",
       "file": "data/freshness.json",
-      "field": "rows[227].company",
+      "field": "rows[238].company",
       "tokens": [],
       "text": "BaraSeen Medical Company"
     },
     {
       "view": "freshness",
       "file": "data/freshness.json",
-      "field": "rows[227].date",
+      "field": "rows[238].date",
       "tokens": [
         "2026-06-25"
       ],
@@ -45881,63 +47558,35 @@
     {
       "view": "freshness",
       "file": "data/freshness.json",
-      "field": "rows[227].source_title",
+      "field": "rows[238].source_title",
       "tokens": [],
       "text": "Saudi CMA | Approval for registration and offering of BaraSeen Medical Company shares in the Parallel Market"
     },
     {
       "view": "freshness",
       "file": "data/freshness.json",
-      "field": "rows[109].company",
+      "field": "rows[115].company",
       "tokens": [],
       "text": "Nittetsu Mining Co., Ltd."
     },
     {
       "view": "freshness",
       "file": "data/freshness.json",
-      "field": "rows[109].source_title",
+      "field": "rows[115].source_title",
       "tokens": [],
       "text": "Asset source"
     },
     {
       "view": "freshness",
       "file": "data/freshness.json",
-      "field": "rows[110].company",
+      "field": "rows[116].company",
       "tokens": [],
       "text": "Nittetsu Mining Co., Ltd."
     },
     {
       "view": "freshness",
       "file": "data/freshness.json",
-      "field": "rows[110].source_title",
-      "tokens": [],
-      "text": "Asset source"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[122].company",
-      "tokens": [],
-      "text": "Bulten AB"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[122].source_title",
-      "tokens": [],
-      "text": "Asset source"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[127].company",
-      "tokens": [],
-      "text": "Severfield plc"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[127].source_title",
+      "field": "rows[116].source_title",
       "tokens": [],
       "text": "Asset source"
     },
@@ -45946,7 +47595,7 @@
       "file": "data/freshness.json",
       "field": "rows[128].company",
       "tokens": [],
-      "text": "Severfield plc"
+      "text": "Bulten AB"
     },
     {
       "view": "freshness",
@@ -45958,51 +47607,9 @@
     {
       "view": "freshness",
       "file": "data/freshness.json",
-      "field": "rows[129].company",
-      "tokens": [],
-      "text": "Ibstock plc"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[129].source_title",
-      "tokens": [],
-      "text": "Asset source"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[130].company",
-      "tokens": [],
-      "text": "Ibstock plc"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[130].source_title",
-      "tokens": [],
-      "text": "Asset source"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[132].company",
-      "tokens": [],
-      "text": "Forterra plc"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[132].source_title",
-      "tokens": [],
-      "text": "Asset source"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
       "field": "rows[133].company",
       "tokens": [],
-      "text": "Forterra plc"
+      "text": "Severfield plc"
     },
     {
       "view": "freshness",
@@ -46016,7 +47623,7 @@
       "file": "data/freshness.json",
       "field": "rows[134].company",
       "tokens": [],
-      "text": "Forterra plc"
+      "text": "Severfield plc"
     },
     {
       "view": "freshness",
@@ -46030,7 +47637,7 @@
       "file": "data/freshness.json",
       "field": "rows[135].company",
       "tokens": [],
-      "text": "Sandur Manganese & Iron Ores Limited"
+      "text": "Ibstock plc"
     },
     {
       "view": "freshness",
@@ -46044,7 +47651,7 @@
       "file": "data/freshness.json",
       "field": "rows[136].company",
       "tokens": [],
-      "text": "Sandur Manganese & Iron Ores Limited"
+      "text": "Ibstock plc"
     },
     {
       "view": "freshness",
@@ -46056,23 +47663,9 @@
     {
       "view": "freshness",
       "file": "data/freshness.json",
-      "field": "rows[137].company",
-      "tokens": [],
-      "text": "Feng Hsin Steel Co., Ltd."
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[137].source_title",
-      "tokens": [],
-      "text": "Asset source"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
       "field": "rows[138].company",
       "tokens": [],
-      "text": "Tung Ho Steel Enterprise Corp."
+      "text": "Forterra plc"
     },
     {
       "view": "freshness",
@@ -46086,7 +47679,7 @@
       "file": "data/freshness.json",
       "field": "rows[139].company",
       "tokens": [],
-      "text": "Tung Ho Steel Enterprise Corp."
+      "text": "Forterra plc"
     },
     {
       "view": "freshness",
@@ -46100,7 +47693,7 @@
       "file": "data/freshness.json",
       "field": "rows[140].company",
       "tokens": [],
-      "text": "Tung Ho Steel Enterprise Corp."
+      "text": "Forterra plc"
     },
     {
       "view": "freshness",
@@ -46114,7 +47707,7 @@
       "file": "data/freshness.json",
       "field": "rows[141].company",
       "tokens": [],
-      "text": "Tung Ho Steel Enterprise Corp."
+      "text": "Sandur Manganese & Iron Ores Limited"
     },
     {
       "view": "freshness",
@@ -46128,7 +47721,7 @@
       "file": "data/freshness.json",
       "field": "rows[142].company",
       "tokens": [],
-      "text": "TPI Polene Public Company Limited"
+      "text": "Sandur Manganese & Iron Ores Limited"
     },
     {
       "view": "freshness",
@@ -46142,7 +47735,7 @@
       "file": "data/freshness.json",
       "field": "rows[143].company",
       "tokens": [],
-      "text": "TPI Polene Public Company Limited"
+      "text": "Feng Hsin Steel Co., Ltd."
     },
     {
       "view": "freshness",
@@ -46156,7 +47749,7 @@
       "file": "data/freshness.json",
       "field": "rows[144].company",
       "tokens": [],
-      "text": "Tata Steel (Thailand) Public Company Limited"
+      "text": "Tung Ho Steel Enterprise Corp."
     },
     {
       "view": "freshness",
@@ -46170,7 +47763,7 @@
       "file": "data/freshness.json",
       "field": "rows[145].company",
       "tokens": [],
-      "text": "Tata Steel (Thailand) Public Company Limited"
+      "text": "Tung Ho Steel Enterprise Corp."
     },
     {
       "view": "freshness",
@@ -46184,7 +47777,7 @@
       "file": "data/freshness.json",
       "field": "rows[146].company",
       "tokens": [],
-      "text": "Tata Steel (Thailand) Public Company Limited"
+      "text": "Tung Ho Steel Enterprise Corp."
     },
     {
       "view": "freshness",
@@ -46198,7 +47791,7 @@
       "file": "data/freshness.json",
       "field": "rows[147].company",
       "tokens": [],
-      "text": "Cahya Mata Sarawak Berhad"
+      "text": "Tung Ho Steel Enterprise Corp."
     },
     {
       "view": "freshness",
@@ -46212,7 +47805,7 @@
       "file": "data/freshness.json",
       "field": "rows[148].company",
       "tokens": [],
-      "text": "Cahya Mata Sarawak Berhad"
+      "text": "TPI Polene Public Company Limited"
     },
     {
       "view": "freshness",
@@ -46226,7 +47819,7 @@
       "file": "data/freshness.json",
       "field": "rows[149].company",
       "tokens": [],
-      "text": "Philex Mining Corporation"
+      "text": "TPI Polene Public Company Limited"
     },
     {
       "view": "freshness",
@@ -46240,7 +47833,7 @@
       "file": "data/freshness.json",
       "field": "rows[150].company",
       "tokens": [],
-      "text": "Philex Mining Corporation"
+      "text": "Tata Steel (Thailand) Public Company Limited"
     },
     {
       "view": "freshness",
@@ -46254,7 +47847,7 @@
       "file": "data/freshness.json",
       "field": "rows[151].company",
       "tokens": [],
-      "text": "Atlas Consolidated Mining and Development Corporation"
+      "text": "Tata Steel (Thailand) Public Company Limited"
     },
     {
       "view": "freshness",
@@ -46268,7 +47861,7 @@
       "file": "data/freshness.json",
       "field": "rows[152].company",
       "tokens": [],
-      "text": "Atlas Consolidated Mining and Development Corporation"
+      "text": "Tata Steel (Thailand) Public Company Limited"
     },
     {
       "view": "freshness",
@@ -46282,7 +47875,7 @@
       "file": "data/freshness.json",
       "field": "rows[153].company",
       "tokens": [],
-      "text": "Companhia Ferro Ligas da Bahia - Ferbasa"
+      "text": "Cahya Mata Sarawak Berhad"
     },
     {
       "view": "freshness",
@@ -46296,7 +47889,7 @@
       "file": "data/freshness.json",
       "field": "rows[154].company",
       "tokens": [],
-      "text": "Companhia Ferro Ligas da Bahia - Ferbasa"
+      "text": "Cahya Mata Sarawak Berhad"
     },
     {
       "view": "freshness",
@@ -46310,7 +47903,7 @@
       "file": "data/freshness.json",
       "field": "rows[155].company",
       "tokens": [],
-      "text": "Companhia Ferro Ligas da Bahia - Ferbasa"
+      "text": "Philex Mining Corporation"
     },
     {
       "view": "freshness",
@@ -46324,7 +47917,7 @@
       "file": "data/freshness.json",
       "field": "rows[156].company",
       "tokens": [],
-      "text": "Kepler Weber S.A."
+      "text": "Philex Mining Corporation"
     },
     {
       "view": "freshness",
@@ -46338,7 +47931,7 @@
       "file": "data/freshness.json",
       "field": "rows[157].company",
       "tokens": [],
-      "text": "Kepler Weber S.A."
+      "text": "Atlas Consolidated Mining and Development Corporation"
     },
     {
       "view": "freshness",
@@ -46352,7 +47945,7 @@
       "file": "data/freshness.json",
       "field": "rows[158].company",
       "tokens": [],
-      "text": "Kepler Weber S.A."
+      "text": "Atlas Consolidated Mining and Development Corporation"
     },
     {
       "view": "freshness",
@@ -46366,7 +47959,7 @@
       "file": "data/freshness.json",
       "field": "rows[159].company",
       "tokens": [],
-      "text": "Cementos Pacasmayo S.A.A."
+      "text": "Companhia Ferro Ligas da Bahia - Ferbasa"
     },
     {
       "view": "freshness",
@@ -46380,7 +47973,7 @@
       "file": "data/freshness.json",
       "field": "rows[160].company",
       "tokens": [],
-      "text": "Cementos Pacasmayo S.A.A."
+      "text": "Companhia Ferro Ligas da Bahia - Ferbasa"
     },
     {
       "view": "freshness",
@@ -46394,7 +47987,7 @@
       "file": "data/freshness.json",
       "field": "rows[161].company",
       "tokens": [],
-      "text": "Cementos Pacasmayo S.A.A."
+      "text": "Companhia Ferro Ligas da Bahia - Ferbasa"
     },
     {
       "view": "freshness",
@@ -46406,9 +47999,65 @@
     {
       "view": "freshness",
       "file": "data/freshness.json",
+      "field": "rows[162].company",
+      "tokens": [],
+      "text": "Kepler Weber S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[162].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[163].company",
+      "tokens": [],
+      "text": "Kepler Weber S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[163].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[164].company",
+      "tokens": [],
+      "text": "Kepler Weber S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[164].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[165].company",
+      "tokens": [],
+      "text": "Cementos Pacasmayo S.A.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[165].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
       "field": "rows[166].company",
       "tokens": [],
-      "text": "Afrimat Limited"
+      "text": "Cementos Pacasmayo S.A.A."
     },
     {
       "view": "freshness",
@@ -46422,7 +48071,7 @@
       "file": "data/freshness.json",
       "field": "rows[167].company",
       "tokens": [],
-      "text": "Afrimat Limited"
+      "text": "Cementos Pacasmayo S.A.A."
     },
     {
       "view": "freshness",
@@ -46434,65 +48083,9 @@
     {
       "view": "freshness",
       "file": "data/freshness.json",
-      "field": "rows[168].company",
-      "tokens": [],
-      "text": "Afrimat Limited"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[168].source_title",
-      "tokens": [],
-      "text": "Asset source"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[169].company",
-      "tokens": [],
-      "text": "Afrimat Limited"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[169].source_title",
-      "tokens": [],
-      "text": "Asset source"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[170].company",
-      "tokens": [],
-      "text": "Afrimat Limited"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[170].source_title",
-      "tokens": [],
-      "text": "Asset source"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[171].company",
-      "tokens": [],
-      "text": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş."
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[171].source_title",
-      "tokens": [],
-      "text": "Asset source"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
       "field": "rows[172].company",
       "tokens": [],
-      "text": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş."
+      "text": "Afrimat Limited"
     },
     {
       "view": "freshness",
@@ -46506,7 +48099,7 @@
       "file": "data/freshness.json",
       "field": "rows[173].company",
       "tokens": [],
-      "text": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş."
+      "text": "Afrimat Limited"
     },
     {
       "view": "freshness",
@@ -46520,7 +48113,7 @@
       "file": "data/freshness.json",
       "field": "rows[174].company",
       "tokens": [],
-      "text": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş."
+      "text": "Afrimat Limited"
     },
     {
       "view": "freshness",
@@ -46532,9 +48125,23 @@
     {
       "view": "freshness",
       "file": "data/freshness.json",
+      "field": "rows[175].company",
+      "tokens": [],
+      "text": "Afrimat Limited"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[175].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
       "field": "rows[176].company",
       "tokens": [],
-      "text": "Cognor Holding S.A."
+      "text": "Afrimat Limited"
     },
     {
       "view": "freshness",
@@ -46546,84 +48153,70 @@
     {
       "view": "freshness",
       "file": "data/freshness.json",
-      "field": "rows[183].company",
+      "field": "rows[177].company",
       "tokens": [],
-      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+      "text": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş."
     },
     {
       "view": "freshness",
       "file": "data/freshness.json",
-      "field": "rows[183].source_title",
-      "tokens": [],
-      "text": "Asset source"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[184].company",
-      "tokens": [],
-      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[184].source_title",
+      "field": "rows[177].source_title",
       "tokens": [],
       "text": "Asset source"
     },
     {
       "view": "freshness",
       "file": "data/freshness.json",
-      "field": "rows[185].company",
+      "field": "rows[178].company",
       "tokens": [],
-      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+      "text": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş."
     },
     {
       "view": "freshness",
       "file": "data/freshness.json",
-      "field": "rows[185].source_title",
-      "tokens": [],
-      "text": "Asset source"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[186].company",
-      "tokens": [],
-      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[186].source_title",
+      "field": "rows[178].source_title",
       "tokens": [],
       "text": "Asset source"
     },
     {
       "view": "freshness",
       "file": "data/freshness.json",
-      "field": "rows[187].company",
+      "field": "rows[179].company",
       "tokens": [],
-      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+      "text": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş."
     },
     {
       "view": "freshness",
       "file": "data/freshness.json",
-      "field": "rows[187].source_title",
+      "field": "rows[179].source_title",
       "tokens": [],
       "text": "Asset source"
     },
     {
       "view": "freshness",
       "file": "data/freshness.json",
-      "field": "rows[188].company",
+      "field": "rows[180].company",
       "tokens": [],
-      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+      "text": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş."
     },
     {
       "view": "freshness",
       "file": "data/freshness.json",
-      "field": "rows[188].source_title",
+      "field": "rows[180].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[182].company",
+      "tokens": [],
+      "text": "Cognor Holding S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[182].source_title",
       "tokens": [],
       "text": "Asset source"
     },
@@ -46758,7 +48351,7 @@
       "file": "data/freshness.json",
       "field": "rows[198].company",
       "tokens": [],
-      "text": "Najran Cement Company"
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
     },
     {
       "view": "freshness",
@@ -46772,7 +48365,7 @@
       "file": "data/freshness.json",
       "field": "rows[199].company",
       "tokens": [],
-      "text": "Najran Cement Company"
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
     },
     {
       "view": "freshness",
@@ -46786,7 +48379,7 @@
       "file": "data/freshness.json",
       "field": "rows[200].company",
       "tokens": [],
-      "text": "Sinai Cement Company"
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
     },
     {
       "view": "freshness",
@@ -46800,7 +48393,7 @@
       "file": "data/freshness.json",
       "field": "rows[201].company",
       "tokens": [],
-      "text": "Beta Glass Plc"
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
     },
     {
       "view": "freshness",
@@ -46814,7 +48407,7 @@
       "file": "data/freshness.json",
       "field": "rows[202].company",
       "tokens": [],
-      "text": "Beta Glass Plc"
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
     },
     {
       "view": "freshness",
@@ -46826,9 +48419,65 @@
     {
       "view": "freshness",
       "file": "data/freshness.json",
+      "field": "rows[203].company",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[203].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[204].company",
+      "tokens": [],
+      "text": "Najran Cement Company"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[204].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[205].company",
+      "tokens": [],
+      "text": "Najran Cement Company"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[205].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[206].company",
+      "tokens": [],
+      "text": "Sinai Cement Company"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[206].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
       "field": "rows[207].company",
       "tokens": [],
-      "text": "Tubacex, S.A."
+      "text": "Beta Glass Plc"
     },
     {
       "view": "freshness",
@@ -46842,7 +48491,7 @@
       "file": "data/freshness.json",
       "field": "rows[208].company",
       "tokens": [],
-      "text": "Tubacex, S.A."
+      "text": "Beta Glass Plc"
     },
     {
       "view": "freshness",
@@ -46854,51 +48503,9 @@
     {
       "view": "freshness",
       "file": "data/freshness.json",
-      "field": "rows[210].company",
-      "tokens": [],
-      "text": "Cembre S.p.A."
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[210].source_title",
-      "tokens": [],
-      "text": "Asset source"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[211].company",
-      "tokens": [],
-      "text": "Conpet S.A."
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[211].source_title",
-      "tokens": [],
-      "text": "Asset source"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[212].company",
-      "tokens": [],
-      "text": "Conpet S.A."
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[212].source_title",
-      "tokens": [],
-      "text": "Asset source"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
       "field": "rows[213].company",
       "tokens": [],
-      "text": "Conpet S.A."
+      "text": "Tubacex, S.A."
     },
     {
       "view": "freshness",
@@ -46912,7 +48519,7 @@
       "file": "data/freshness.json",
       "field": "rows[214].company",
       "tokens": [],
-      "text": "Kakuzi Plc"
+      "text": "Tubacex, S.A."
     },
     {
       "view": "freshness",
@@ -46924,23 +48531,9 @@
     {
       "view": "freshness",
       "file": "data/freshness.json",
-      "field": "rows[215].company",
-      "tokens": [],
-      "text": "Kakuzi Plc"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
-      "field": "rows[215].source_title",
-      "tokens": [],
-      "text": "Asset source"
-    },
-    {
-      "view": "freshness",
-      "file": "data/freshness.json",
       "field": "rows[216].company",
       "tokens": [],
-      "text": "Fauji Cement Company Limited"
+      "text": "Cembre S.p.A."
     },
     {
       "view": "freshness",
@@ -46954,7 +48547,7 @@
       "file": "data/freshness.json",
       "field": "rows[217].company",
       "tokens": [],
-      "text": "Fauji Cement Company Limited"
+      "text": "Conpet S.A."
     },
     {
       "view": "freshness",
@@ -46968,12 +48561,166 @@
       "file": "data/freshness.json",
       "field": "rows[218].company",
       "tokens": [],
-      "text": "Fauji Cement Company Limited"
+      "text": "Conpet S.A."
     },
     {
       "view": "freshness",
       "file": "data/freshness.json",
       "field": "rows[218].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[219].company",
+      "tokens": [],
+      "text": "Conpet S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[219].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[220].company",
+      "tokens": [],
+      "text": "Kakuzi Plc"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[220].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[221].company",
+      "tokens": [],
+      "text": "Kakuzi Plc"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[221].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[222].company",
+      "tokens": [],
+      "text": "Fauji Cement Company Limited"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[222].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[223].company",
+      "tokens": [],
+      "text": "Fauji Cement Company Limited"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[223].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[224].company",
+      "tokens": [],
+      "text": "Fauji Cement Company Limited"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[224].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[225].company",
+      "tokens": [],
+      "text": "Vicat"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[225].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[226].company",
+      "tokens": [],
+      "text": "Vicat"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[226].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[227].company",
+      "tokens": [],
+      "text": "Sligro Food Group N.V."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[227].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[228].company",
+      "tokens": [],
+      "text": "Origin Enterprises plc"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[228].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[229].company",
+      "tokens": [],
+      "text": "Origin Enterprises plc"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[229].source_title",
       "tokens": [],
       "text": "Asset source"
     },
@@ -52082,7 +53829,7 @@
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
       "provId": "fig-8a571e21ab90cd6f",
-      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3 · id fig-8a571e21ab90cd6f"
+      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 dc60a5563e62cd4ff13db1886156269c9af72894abe9b1dd264ea1d21a51535c · id fig-8a571e21ab90cd6f"
     },
     {
       "name": "country",
@@ -52105,7 +53852,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3 · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 dc60a5563e62cd4ff13db1886156269c9af72894abe9b1dd264ea1d21a51535c · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -52126,7 +53873,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3 · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 dc60a5563e62cd4ff13db1886156269c9af72894abe9b1dd264ea1d21a51535c · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -52148,7 +53895,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3 · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 dc60a5563e62cd4ff13db1886156269c9af72894abe9b1dd264ea1d21a51535c · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -52170,7 +53917,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3 · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 dc60a5563e62cd4ff13db1886156269c9af72894abe9b1dd264ea1d21a51535c · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -52191,7 +53938,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3 · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 dc60a5563e62cd4ff13db1886156269c9af72894abe9b1dd264ea1d21a51535c · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -52210,7 +53957,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3 · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 dc60a5563e62cd4ff13db1886156269c9af72894abe9b1dd264ea1d21a51535c · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -52527,6 +54274,33 @@
       "marketCap": "Market cap: 140,695.32 PKR m at 2026-12-24 (PSX official company page for FCCL read on 26 December 2026 shows 'As of Thu, Dec 24, 2026 3:44 PM', price Rs 57.36 and Equity Profile: Market Cap (000's) 140,695,316.54, Shares 2,452,847,220, Face Value 10.00 and Free Float 858,496,527 (35.00%). Product: 2,452,847,220 x PKR 57.36 = PKR 140,695,316,539.20 = PKR 140,695.3165 million; PSX Market Cap (000's) 140,695,316.54 = PKR 140,695.31654 million. The product equals the PSX market cap at two decimals (both PKR 140,695.32 million). No later PSX session appears on the page read on 26 December 2026.)",
       "freeFloat": "Free float: 33.19% derived (Derived from Fauji Cement Annual Report 2026 categories of shareholding (PDF p.333) and total shares (PDF p.329): non-public block = Associated Companies, undertakings and related parties (Parent Company) 1,638,724,338 shares = 66.8091%, rounded 66.81%; free float = 2,452,847,220 - 1,638,724,338 = 814,122,882 shares = 33.1909%, rounded 33.19%. Check 814,122,882 + 1,638,724,338 = 2,452,847,220; 33.19% + 66.81% = 100.00%. No treasury shares are disclosed. The PSX page read on 26 December 2026 displays Free Float 858,496,527 shares = 35.00%; that PSX page figure is separate and is not used for this residual because the annual report discloses the named parent/associated block; the difference is 44,373,645 shares (1.81 percentage points).)",
       "physicalAssets": "Physical assets: Jhang Bahtar cement plant: asset registered, no free image check yet; Wah cement plant: asset registered, no free image check yet; Nizampur cement plant: asset registered, no free image check yet",
+      "derivedLabels": [
+        "derived"
+      ]
+    },
+    {
+      "name": "Vicat",
+      "marketCap": "Market cap: 2,956.57 EUR m at 2026-12-24 derived (Derived from the Vicat Half Year Financial Report 2026 share capital note and a 24 December 2026 quote: 44,900,000 issued shares less 373,353 treasury shares at 30 June 2026 = 44,526,647 shares; 44,526,647 x EUR 66.40 = EUR 2,956,569,360.80 = EUR 2,956.57 million (rounded). Quote from stockanalysis.com/quote/epa/VCT/ read on 27 December 2026: third-party delayed quote page showing 66.40 EUR at Dec 24, 2026, 2:00 PM CET and previous close 66.20. No official Euronext market-capitalisation figure was used.)",
+      "freeFloat": "Free float: not checked (not found in free filing: the Universal Registration Document 2025 and Half Year Financial Report 2026 do not state a free-float percentage; the URD shareholding table reports the family-controlled block and public shareholders separately but no free-float figure is published.)",
+      "physicalAssets": "Physical assets: Montalieu cement plant: asset registered, no free image check yet; Enieu quarry: asset registered, no free image check yet",
+      "derivedLabels": [
+        "derived"
+      ]
+    },
+    {
+      "name": "Sligro Food Group N.V.",
+      "marketCap": "Market cap: 418.16 EUR m at 2026-12-24 derived (Derived from Sligro Food Group Annual Report 2025 share capital data and a 24 December 2026 quote: 44,255,015 issued and paid-up shares less 238,200 own shares at 31 December 2025 = 44,016,815 shares in issue; 44,016,815 x EUR 9.50 = EUR 418,159,742.50 = EUR 418.16 million (rounded). Quote from stockanalysis.com/quote/ams/SLIGR/ read on 27 December 2026: third-party delayed quote page showing 9.50 EUR at Dec 24, 2026, 2:00 PM CET and previous close 9.37. No official Euronext market-capitalisation figure was used.)",
+      "freeFloat": "Free float: not checked (not found in free filing: Sligro Food Group Annual Report 2025 discloses Stichting Administratiekantoor Slippens at 34.00% but does not state a free-float percentage.)",
+      "physicalAssets": "Physical assets: Veghel central distribution centre: asset registered, no free image check yet",
+      "derivedLabels": [
+        "derived"
+      ]
+    },
+    {
+      "name": "Origin Enterprises plc",
+      "marketCap": "Market cap: 452.24 EUR m at 2026-12-24 derived (Derived from Origin Enterprises Annual Report 2026 share capital data and a 24 December 2026 quote: 119,741,531 ordinary shares in issue including 12,065,853 treasury shares at 31 July 2026 = 107,675,678 shares excluding treasury; 107,675,678 x EUR 4.20 = EUR 452,237,847.60 = EUR 452.24 million (rounded). Quote from stockanalysis.com/quote/ise/OIZ/ read on 27 December 2026: third-party delayed quote page showing 4.200 EUR at Dec 24, 2026, 12:30 PM GMT. No official Euronext market-capitalisation figure was used.)",
+      "freeFloat": "Free float: not checked (not found in free filing: Origin Enterprises Annual Report 2026 and the interim results statement do not state a free-float percentage; the annual report discloses substantial holdings but no free-float figure.)",
+      "physicalAssets": "Physical assets: Port of Tyne blending plant and warehouse: asset registered, no free image check yet; Goulding Soil Nutrition Askeaton production facility: asset registered, no free image check yet",
       "derivedLabels": [
         "derived"
       ]

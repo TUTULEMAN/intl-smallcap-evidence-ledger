@@ -1,7 +1,7 @@
 /* Browser proof for the Smallcap Codex product surface at 1440x900 and 390x844.
    Cold-opens #company/nittetsu-mining, clicks a real overview directory link and
    goes back, searches by keyboard only, checks the named no-hit empty state,
-   compares 3 exports with page-rendered data, resolves all 43 company ids in
+   compares 3 exports with page-rendered data, resolves all 46 company ids in
    one viewport, measures horizontal overflow, and reports console errors.
    Requires playwright in LIVE_PLAYWRIGHT. */
 const fs = require("fs");
@@ -335,7 +335,7 @@ function getText(url) {
         };
       }
 
-      /* 6. All 43 company ids resolve in the browser (1440 viewport proof) */
+      /* 6. All 46 company ids resolve in the browser (1440 viewport proof) */
       let allRoutes = null;
       if (checkAllRoutes) {
         const p2 = await ctx.newPage();

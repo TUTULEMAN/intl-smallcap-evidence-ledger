@@ -1,12 +1,12 @@
 # Coverage expansion: the missing international small-cap firms
 
-Open-source research tool, not investment advice. As of 26 December 2026 the
-ledger covers 43 companies in 27 countries and 109 evidence rows: Japan 4 (Nittetsu Mining, Nippon Soda, Nihon
+Open-source research tool, not investment advice. As of 27 December 2026 the
+ledger covers 46 companies in 30 countries and 115 evidence rows: Japan 4 (Nittetsu Mining, Nippon Soda, Nihon
 Yamamura Glass, Toho Zinc), Korea 3 (Young Poong, Taekwang Industrial,
-Dongkuk Steel), Europe 17 (Salzgitter, Bekaert, Heidelberger Druckmaschinen,
+Dongkuk Steel), Europe 20 (Salzgitter, Bekaert, Heidelberger Druckmaschinen,
 Wacker Neuson, Ponsse, Bulten, Danieli, Severfield, Ibstock, Forterra,
 Kardemir Karabük Demir Çelik, Cognor Holding, ElvalHalcor, Vetropack Holding,
-Tubacex, Cembre, Conpet), India 2 (MOIL, Sandur Manganese & Iron Ores), South Asia 1 (Fauji Cement), Taiwan 2 (Feng Hsin Steel, Tung Ho Steel Enterprise), Thailand 2 (TPI Polene, Tata Steel (Thailand)), Malaysia 1 (Cahya Mata Sarawak), Philippines 2 (Philex Mining, Atlas Consolidated Mining), Brazil 2 (Ferbasa, Kepler Weber), Peru 1 (Cementos Pacasmayo), South Africa 2 (Afrimat, PPC), Middle East 2 (Najran Cement, Sinai Cement), Africa 2 (Beta Glass, Kakuzi). That is a starter universe, not
+Tubacex, Cembre, Conpet, Vicat, Sligro Food Group, Origin Enterprises), India 2 (MOIL, Sandur Manganese & Iron Ores), South Asia 1 (Fauji Cement), Taiwan 2 (Feng Hsin Steel, Tung Ho Steel Enterprise), Thailand 2 (TPI Polene, Tata Steel (Thailand)), Malaysia 1 (Cahya Mata Sarawak), Philippines 2 (Philex Mining, Atlas Consolidated Mining), Brazil 2 (Ferbasa, Kepler Weber), Peru 1 (Cementos Pacasmayo), South Africa 2 (Afrimat, PPC), Middle East 2 (Najran Cement, Sinai Cement), Africa 2 (Beta Glass, Kakuzi). That is a starter universe, not
 coverage. The full international small-cap pond is roughly 2,007 MSCI EAFE
 Small Cap constituents plus 1,742 MSCI Emerging Markets Small Cap
 constituents at 30 November 2026, before Canada, frontier markets and the
@@ -23,16 +23,15 @@ first because the ledger can check them; that bias is deliberate and should
 be corrected over time with consumer, healthcare and services names. Rumored
 deals are labelled rumored and are not facts.
 
-## Developed markets ex-US: 42 missing firms
+## Developed markets ex-US: 46 missing firms
 
-As of 26 December 2026 the ledger covers 43 companies in 27 countries and 109 evidence rows (Japan 4, Korea 3, Europe 17, India 2, South Asia 1, Taiwan 2, Thailand 2, Malaysia 1, Philippines 2, Brazil 2, Peru 1, South Africa 2, Middle East 2, Africa 2). The geographic holes are France, the Nordics beyond Finland and Sweden, the Netherlands, Ireland, Australia, New Zealand, Canada, Israel, Singapore and Hong Kong. The 42 firms below are expansion candidates, not covered companies: identity, ticker, exchange and broad business fit were checked in December 2026 research, but market cap, free float, liquidity, controlling holders, debt and filing evidence still need company-level checks before any name enters `data/companies.json`.
+As of 27 December 2026 the ledger covers 46 companies in 30 countries and 115 evidence rows (Japan 4, Korea 3, Europe 20, India 2, South Asia 1, Taiwan 2, Thailand 2, Malaysia 1, Philippines 2, Brazil 2, Peru 1, South Africa 2, Middle East 2, Africa 2). The geographic holes are the Nordics beyond Finland and Sweden, Australia, New Zealand, Canada, Israel, Singapore and Hong Kong. The 46 firms below are expansion candidates, not covered companies: identity, ticker, exchange and broad business fit were checked in December 2026 research, but market cap, free float, liquidity, controlling holders, debt and filing evidence still need company-level checks before any name enters `data/companies.json`. Vicat (VCT), Sligro Food Group (SLIGR) and Origin Enterprises (OIZ / AIM: OGN) were added to the ledger on 27 December 2026 and are no longer candidates.
 
 Classification rule: developed status depends on the provider. Korea is Developed under FTSE Russell and Emerging under MSCI; Taiwan is Emerging (MSCI) / Advanced Emerging (FTSE), so Taiwan names sit in the EM section as an adjacent watchlist. Greece became FTSE Developed on 21 September 2026 with MSCI Developed scheduled at the May 2027 review; Poland is FTSE Developed and MSCI Emerging. The ledger tags classification-sensitive countries instead of hiding the choice. [FTSE vs MSCI classification](https://vwrp.co.uk/ftse-vs-msci-country-classification/)
 
 | Company | Ticker / exchange | Country | Sector | Why it fits | Primary filing source |
 |---|---|---|---|---|---|
 | James Halstead | JHD / AIM | United Kingdom | Flooring manufacturing | Factories, warehouses, export footprint | LSE RNS, Companies House |
-| Vicat | VCT / Euronext Paris | France | Cement, aggregates | Plants, quarries, ready-mix; family control, upper-small-cap flag | AMF, ESEF annual report |
 | Manitou BF | MTU / Euronext Paris | France | Materials-handling equipment | Telehandler factories, dealers, order intake | AMF, ESEF annual report |
 | Samse | SAMS / Euronext Paris | France | Building-materials distribution | Branches, yards, trucks, local construction demand | AMF, ESEF annual report |
 | Deutz | DEZ / Xetra | Germany | Engines, powertrains | Engine plants, test facilities, service network | Bundesanzeiger, BaFin, Deutsche Boerse |
@@ -42,7 +41,6 @@ Classification rule: developed status depends on the provider. Korea is Develope
 | Lindab International | LIAB / Nasdaq Stockholm | Sweden | Ventilation, building systems | Duct/profile plants, branch network | Nasdaq Nordic, Swedish OAM, ESEF |
 | Austevoll Seafood | AUSS / Euronext Oslo | Norway | Fishing, seafood processing | Vessels, quotas, fishmeal/oil plants, landings | Euronext Oslo NewsWeb, Finanstilsynet OAM |
 | Klaveness Combination Carriers | KCC / Euronext Oslo | Norway | Shipping | Combination carriers, fleet and utilization checks | Euronext Oslo NewsWeb, OAM |
-| Sligro Food Group | SLIGR / Euronext Amsterdam | Netherlands | Foodservice wholesale | Cash-and-carry sites, distribution centers, trucks | AFM, ESEF annual report |
 | ForFarmers | FFARM / Euronext Amsterdam | Netherlands | Livestock feed | Feed mills, farm customers, raw-material intake | AFM, ESEF annual report |
 | Recticel | RECT / Euronext Brussels | Belgium | Insulation materials | Board/panel plants, construction and energy link | FSMA, ESEF annual report |
 | Implenia | IMPN / SIX | Switzerland | Construction | Tunnelling, civil sites, equipment, backlog | SIX disclosures |
@@ -51,7 +49,6 @@ Classification rule: developed status depends on the provider. Korea is Develope
 | Cementos Molins | CMO / BME Madrid | Spain | Cement, construction materials | Plants, quarries, aggregates, concrete; size flag | CNMV, BME |
 | Sabaf | SAB / Euronext STAR Milan | Italy | Appliance components | Gas-cooking component plants, customer concentration | CONSOB, eMarket Storage, ESEF |
 | Zignago Vetro | ZV / Euronext Milan | Italy | Glass containers | Furnaces, container output, customer mix | CONSOB, eMarket Storage, ESEF |
-| Origin Enterprises | OIZ / Euronext Growth Dublin (AIM: OGN) | Ireland | Agri-inputs, agronomy | Branches, fertilizer/seed volumes, land use | Central Bank of Ireland OAM, AIM RNS |
 | Mincon Group | MIO / Euronext Growth Dublin (AIM: MCON) | Ireland | Rock-drilling tools | Plants, service centers, mining/construction demand | Central Bank of Ireland OAM, AIM RNS |
 | Daido Steel | 5471 / TSE | Japan | Specialty steel | Mills, product mix, energy costs | EDINET, JPX TDnet |
 | Yamato Kogyo | 5444 / TSE Prime | Japan | Steel sections, rail track | Sections and rail components; size flag | EDINET, JPX TDnet |
@@ -81,7 +78,7 @@ Classification rule: developed status depends on the provider. Korea is Develope
 | Vitasoy International | 345 / HKEX | Hong Kong | Plant-based beverages | Plants, distribution, mainland exposure | HKEXnews |
 | Yue Yuen Industrial | 551 / HKEX | Hong Kong | Footwear manufacturing | Factories, orders, labor, customer concentration | HKEXnews |
 
-Ticker traps verified: Recticel is RECT not REC, Vetropack is VETN not VET, Mincon is MIO in Dublin and MCON on AIM, Origin Enterprises is OIZ in Dublin and OGN on AIM. Severfield, Ibstock and Forterra were added to the ledger on 25 December 2026, and Vetropack, Tubacex and Cembre were added in December 2026; Conpet (COTE), Kakuzi (KUKZ) and Fauji Cement (FCCL) were added on 26 December 2026; they are no longer candidates, and the ticker trap list has no warning for SFR, IBST or FORT.
+Ticker traps verified: Recticel is RECT not REC, Vetropack is VETN not VET, Mincon is MIO in Dublin and MCON on AIM, Origin Enterprises is OIZ in Dublin and OGN on AIM. Severfield, Ibstock and Forterra were added to the ledger on 25 December 2026, and Vetropack, Tubacex and Cembre were added in December 2026; Conpet (COTE), Kakuzi (KUKZ) and Fauji Cement (FCCL) were added on 26 December 2026; Vicat (VCT), Sligro Food Group (SLIGR) and Origin Enterprises (OIZ / AIM: OGN) were added on 27 December 2026; they are no longer candidates, and the ticker trap list has no warning for SFR, IBST or FORT.
 
 Excluded traps: Irish Continental Group delisted 23 November 2026 after take-private; Kloeckner & Co delisted from Frankfurt 12 August 2026 after the Worthington Steel takeover; NS United Kaiun (9110) was designated a Security Under Supervision by TSE from 31 July 2026 on a takeover/delisting path. Do not add any of the three.
 
@@ -106,7 +103,7 @@ Primary filing map, developed: UK FCA NSM + LSE RNS + Companies House (AIM needs
 
 ## Emerging, frontier and the 2027 listing pipeline
 
-*As of 25 December 2026. Screening list for research prioritisation, not investment advice. Ticker/exchange existence was checked against the web sources cited; market capitalisation, free float, liquidity, analyst coverage, foreign-ownership limits and investability were **not** re-verified name-by-name and must be checked in primary filings before adding any name to `companies.json`. Several names are borderline small/mid-cap by index-provider definitions. Current ledger coverage is 26 names: Japan 4, Korea 3, Europe 10, India 2, Taiwan 2, Thailand 2, Malaysia 1, Philippines 2.*
+*As of 27 December 2026. Screening list for research prioritisation, not investment advice. Ticker/exchange existence was checked against the web sources cited; market capitalisation, free float, liquidity, analyst coverage, foreign-ownership limits and investability were **not** re-verified name-by-name and must be checked in primary filings before adding any name to `companies.json`. Several names are borderline small/mid-cap by index-provider definitions. Current ledger coverage is 46 names: Japan 4, Korea 3, Europe 20, India 2, South Asia 1, Taiwan 2, Thailand 2, Malaysia 1, Philippines 2, Brazil 2, Peru 1, South Africa 2, Middle East 2, Africa 2.*
 
 ## Universe context: how big is the pond?
 

@@ -49,3 +49,6 @@ Sitemap: https://tutuleman.github.io/intl-smallcap-evidence-ledger/sitemap.xml
 # https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/conpet
 # https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/kakuzi
 # https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/fauji-cement
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/vicat
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/sligro-food-group
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/origin-enterprises

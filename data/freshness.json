@@ -44,51 +44,51 @@
     {
       "key": "31-90",
       "label": "31-90 days",
-      "count": 24
+      "count": 25
     },
     {
       "key": "91-180",
       "label": "91-180 days",
-      "count": 17
+      "count": 19
     },
     {
       "key": "over 180",
       "label": "over 180 days",
-      "count": 57
+      "count": 60
     },
     {
       "key": "unknown",
       "label": "unknown",
-      "count": 78
+      "count": 83
     }
   ],
   "summary": {
     "today": "2026-12-27",
-    "total_rows": 228,
+    "total_rows": 239,
     "bands": {
       "0-30": 52,
-      "31-90": 24,
-      "91-180": 17,
-      "over 180": 57,
-      "unknown": 78
+      "31-90": 25,
+      "91-180": 19,
+      "over 180": 60,
+      "unknown": 83
     },
     "status": {
-      "fresh": 121,
-      "stale": 29,
-      "unknown": 78
+      "fresh": 126,
+      "stale": 30,
+      "unknown": 83
     },
     "entries": {
       "companies": {
-        "fresh": 25,
-        "stale": 18,
+        "fresh": 27,
+        "stale": 19,
         "unknown": 0,
-        "total": 43
+        "total": 46
       },
       "assets": {
         "fresh": 32,
         "stale": 0,
-        "unknown": 78,
-        "total": 110
+        "unknown": 83,
+        "total": 115
       }
     }
   },
@@ -608,6 +608,42 @@
       "status": "fresh",
       "worst_row_id": "E109",
       "row_count": 3
+    },
+    {
+      "id": "vicat",
+      "name": "Vicat",
+      "newest_date": "2026-07-29",
+      "oldest_date": "2026-03-10",
+      "worst_age_days": 292,
+      "window_kind": "annual report",
+      "window_days": 365,
+      "status": "fresh",
+      "worst_row_id": "E110",
+      "row_count": 2
+    },
+    {
+      "id": "sligro-food-group",
+      "name": "Sligro Food Group N.V.",
+      "newest_date": "2026-07-23",
+      "oldest_date": "2026-04-07",
+      "worst_age_days": 264,
+      "window_kind": "annual report",
+      "window_days": 365,
+      "status": "fresh",
+      "worst_row_id": "E112",
+      "row_count": 2
+    },
+    {
+      "id": "origin-enterprises",
+      "name": "Origin Enterprises plc",
+      "newest_date": "2026-10-23",
+      "oldest_date": "2026-03-03",
+      "worst_age_days": 299,
+      "window_kind": "interim report",
+      "window_days": 180,
+      "status": "stale",
+      "worst_row_id": "E115",
+      "row_count": 2
     }
   ],
   "assets": [
@@ -2149,6 +2185,76 @@
       "window_days": 90,
       "status": "unknown",
       "worst_row_id": "PC:fauji-cement-nizampur-plant",
+      "row_count": 1
+    },
+    {
+      "id": "vicat-montalieu-cement-plant",
+      "name": "Montalieu cement plant",
+      "company_id": "vicat",
+      "company": "Vicat",
+      "newest_date": null,
+      "oldest_date": null,
+      "worst_age_days": null,
+      "window_kind": "physical check",
+      "window_days": 90,
+      "status": "unknown",
+      "worst_row_id": "PC:vicat-montalieu-cement-plant",
+      "row_count": 1
+    },
+    {
+      "id": "vicat-enieu-quarry",
+      "name": "Enieu quarry",
+      "company_id": "vicat",
+      "company": "Vicat",
+      "newest_date": null,
+      "oldest_date": null,
+      "worst_age_days": null,
+      "window_kind": "physical check",
+      "window_days": 90,
+      "status": "unknown",
+      "worst_row_id": "PC:vicat-enieu-quarry",
+      "row_count": 1
+    },
+    {
+      "id": "sligro-veghel-distribution-centre",
+      "name": "Veghel central distribution centre",
+      "company_id": "sligro-food-group",
+      "company": "Sligro Food Group N.V.",
+      "newest_date": null,
+      "oldest_date": null,
+      "worst_age_days": null,
+      "window_kind": "physical check",
+      "window_days": 90,
+      "status": "unknown",
+      "worst_row_id": "PC:sligro-veghel-distribution-centre",
+      "row_count": 1
+    },
+    {
+      "id": "origin-port-of-tyne-blending-plant",
+      "name": "Port of Tyne blending plant and warehouse",
+      "company_id": "origin-enterprises",
+      "company": "Origin Enterprises plc",
+      "newest_date": null,
+      "oldest_date": null,
+      "worst_age_days": null,
+      "window_kind": "physical check",
+      "window_days": 90,
+      "status": "unknown",
+      "worst_row_id": "PC:origin-port-of-tyne-blending-plant",
+      "row_count": 1
+    },
+    {
+      "id": "origin-goulding-askeaton-facility",
+      "name": "Goulding Soil Nutrition Askeaton production facility",
+      "company_id": "origin-enterprises",
+      "company": "Origin Enterprises plc",
+      "newest_date": null,
+      "oldest_date": null,
+      "worst_age_days": null,
+      "window_kind": "physical check",
+      "window_days": 90,
+      "status": "unknown",
+      "worst_row_id": "PC:origin-goulding-askeaton-facility",
       "row_count": 1
     }
   ],
@@ -3787,6 +3893,96 @@
       "status": "fresh",
       "source_url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
       "source_title": "Fauji Cement Annual Report 2026 (PDF)"
+    },
+    {
+      "id": "E110",
+      "row_type": "evidence",
+      "company_id": "vicat",
+      "company": "Vicat",
+      "title": "Annual report filing: Universal Registration Document 2025",
+      "date": "2026-03-10",
+      "age_days": 292,
+      "band": "over 180",
+      "kind": "annual report",
+      "window_days": 365,
+      "status": "fresh",
+      "source_url": "https://www.vicat.com/sites/default/files/2026-03/Universal%20Registration%20Document%202025.pdf",
+      "source_title": "Company Universal Registration Document (AMF filing, PDF)"
+    },
+    {
+      "id": "E111",
+      "row_type": "evidence",
+      "company_id": "vicat",
+      "company": "Vicat",
+      "title": "Half-year financial report 2026",
+      "date": "2026-07-29",
+      "age_days": 151,
+      "band": "91-180",
+      "kind": "interim report",
+      "window_days": 180,
+      "status": "fresh",
+      "source_url": "https://www.vicat.com/sites/default/files/2026-07/20260729_Half_Year_Financial_Report_2026.pdf",
+      "source_title": "Company half-year financial report (PDF)"
+    },
+    {
+      "id": "E112",
+      "row_type": "evidence",
+      "company_id": "sligro-food-group",
+      "company": "Sligro Food Group N.V.",
+      "title": "Annual report 2025 publication",
+      "date": "2026-04-07",
+      "age_days": 264,
+      "band": "over 180",
+      "kind": "annual report",
+      "window_days": 365,
+      "status": "fresh",
+      "source_url": "https://www.sligrofoodgroup.nl/sites/default/files/pdf-jaarverslagen/2025/Annual%20Report%202025%20Sligro%20Food%20Group.pdf",
+      "source_title": "Company annual report (PDF)"
+    },
+    {
+      "id": "E113",
+      "row_type": "evidence",
+      "company_id": "sligro-food-group",
+      "company": "Sligro Food Group N.V.",
+      "title": "Half-year figures 2026 press release",
+      "date": "2026-07-23",
+      "age_days": 157,
+      "band": "91-180",
+      "kind": "interim report",
+      "window_days": 180,
+      "status": "fresh",
+      "source_url": "https://sligrofoodgroup.nl/sites/default/files/pdf/nieuws/Press%20release%202026%20half-year%20figures.pdf",
+      "source_title": "Company half-year press release (PDF)"
+    },
+    {
+      "id": "E114",
+      "row_type": "evidence",
+      "company_id": "origin-enterprises",
+      "company": "Origin Enterprises plc",
+      "title": "Annual report 2026 publication",
+      "date": "2026-10-23",
+      "age_days": 65,
+      "band": "31-90",
+      "kind": "annual report",
+      "window_days": 365,
+      "status": "fresh",
+      "source_url": "https://originenterprises.com/wp-content/uploads/2026/10/Origin-Enterprises-Annual-Report-FY26.pdf",
+      "source_title": "Company annual report (PDF)"
+    },
+    {
+      "id": "E115",
+      "row_type": "evidence",
+      "company_id": "origin-enterprises",
+      "company": "Origin Enterprises plc",
+      "title": "Interim results statement 2026",
+      "date": "2026-03-03",
+      "age_days": 299,
+      "band": "over 180",
+      "kind": "interim report",
+      "window_days": 180,
+      "status": "stale",
+      "source_url": "https://wp-origin-resources-2024.s3.eu-west-2.amazonaws.com/media/2026/03/Origin-Enterprises-plc-Interim-Results-FY26.pdf",
+      "source_title": "Company interim results statement (PDF)"
     },
     {
       "id": "PC:nittetsu-torigatayama",
@@ -5439,6 +5635,81 @@
       "source_title": "Asset source"
     },
     {
+      "id": "PC:vicat-montalieu-cement-plant",
+      "row_type": "physical_check",
+      "company_id": "vicat",
+      "company": "Vicat",
+      "title": "Montalieu cement plant",
+      "date": null,
+      "age_days": null,
+      "band": "unknown",
+      "kind": "physical check",
+      "window_days": 90,
+      "status": "unknown",
+      "source_url": "https://www.vicat.com/sites/default/files/2026-03/Universal%20Registration%20Document%202025.pdf",
+      "source_title": "Asset source"
+    },
+    {
+      "id": "PC:vicat-enieu-quarry",
+      "row_type": "physical_check",
+      "company_id": "vicat",
+      "company": "Vicat",
+      "title": "Enieu quarry",
+      "date": null,
+      "age_days": null,
+      "band": "unknown",
+      "kind": "physical check",
+      "window_days": 90,
+      "status": "unknown",
+      "source_url": "https://data.geopf.fr/annexes/gpu/documents/DU_38054/f29850f8cdeb88473234dea34ae8858a/38054_info_surf_10_20260303.pdf",
+      "source_title": "Asset source"
+    },
+    {
+      "id": "PC:sligro-veghel-distribution-centre",
+      "row_type": "physical_check",
+      "company_id": "sligro-food-group",
+      "company": "Sligro Food Group N.V.",
+      "title": "Veghel central distribution centre",
+      "date": null,
+      "age_days": null,
+      "band": "unknown",
+      "kind": "physical check",
+      "window_days": 90,
+      "status": "unknown",
+      "source_url": "https://www.sligrofoodgroup.nl/sites/default/files/pdf-jaarverslagen/2025/Annual%20Report%202025%20Sligro%20Food%20Group.pdf",
+      "source_title": "Asset source"
+    },
+    {
+      "id": "PC:origin-port-of-tyne-blending-plant",
+      "row_type": "physical_check",
+      "company_id": "origin-enterprises",
+      "company": "Origin Enterprises plc",
+      "title": "Port of Tyne blending plant and warehouse",
+      "date": null,
+      "age_days": null,
+      "band": "unknown",
+      "kind": "physical check",
+      "window_days": 90,
+      "status": "unknown",
+      "source_url": "https://originenterprises.com/wp-content/uploads/2025/10/Origin-Enterprises-Annual-Report-FY25.pdf",
+      "source_title": "Asset source"
+    },
+    {
+      "id": "PC:origin-goulding-askeaton-facility",
+      "row_type": "physical_check",
+      "company_id": "origin-enterprises",
+      "company": "Origin Enterprises plc",
+      "title": "Goulding Soil Nutrition Askeaton production facility",
+      "date": null,
+      "age_days": null,
+      "band": "unknown",
+      "kind": "physical check",
+      "window_days": 90,
+      "status": "unknown",
+      "source_url": "https://originenterprises.com/our-businesses/agriculture",
+      "source_title": "Asset source"
+    },
+    {
       "id": "IPO01",
       "row_type": "ipo",
       "company_id": "",
@@ -5580,7 +5851,7 @@
       {
         "key": "0-30",
         "label": "0-30 days",
-        "count": 149
+        "count": 155
       },
       {
         "key": "31-90",
@@ -5600,36 +5871,36 @@
       {
         "key": "unknown",
         "label": "unknown",
-        "count": 78
+        "count": 83
       }
     ],
     "summary": {
       "today": "2024-05-22",
-      "total_rows": 228,
+      "total_rows": 239,
       "bands": {
-        "0-30": 149,
+        "0-30": 155,
         "31-90": 0,
         "91-180": 1,
         "over 180": 0,
-        "unknown": 78
+        "unknown": 83
       },
       "status": {
-        "fresh": 150,
+        "fresh": 156,
         "stale": 0,
-        "unknown": 78
+        "unknown": 83
       },
       "entries": {
         "companies": {
-          "fresh": 43,
+          "fresh": 46,
           "stale": 0,
           "unknown": 0,
-          "total": 43
+          "total": 46
         },
         "assets": {
           "fresh": 32,
           "stale": 0,
-          "unknown": 78,
-          "total": 110
+          "unknown": 83,
+          "total": 115
         }
       }
     },
@@ -6149,6 +6420,42 @@
         "status": "fresh",
         "worst_row_id": "E109",
         "row_count": 3
+      },
+      {
+        "id": "vicat",
+        "name": "Vicat",
+        "newest_date": "2026-07-29",
+        "oldest_date": "2026-03-10",
+        "worst_age_days": 0,
+        "window_kind": "interim report",
+        "window_days": 180,
+        "status": "fresh",
+        "worst_row_id": "E111",
+        "row_count": 2
+      },
+      {
+        "id": "sligro-food-group",
+        "name": "Sligro Food Group N.V.",
+        "newest_date": "2026-07-23",
+        "oldest_date": "2026-04-07",
+        "worst_age_days": 0,
+        "window_kind": "interim report",
+        "window_days": 180,
+        "status": "fresh",
+        "worst_row_id": "E113",
+        "row_count": 2
+      },
+      {
+        "id": "origin-enterprises",
+        "name": "Origin Enterprises plc",
+        "newest_date": "2026-10-23",
+        "oldest_date": "2026-03-03",
+        "worst_age_days": 0,
+        "window_kind": "interim report",
+        "window_days": 180,
+        "status": "fresh",
+        "worst_row_id": "E115",
+        "row_count": 2
       }
     ],
     "assets": [
@@ -7690,6 +7997,76 @@
         "window_days": 90,
         "status": "unknown",
         "worst_row_id": "PC:fauji-cement-nizampur-plant",
+        "row_count": 1
+      },
+      {
+        "id": "vicat-montalieu-cement-plant",
+        "name": "Montalieu cement plant",
+        "company_id": "vicat",
+        "company": "Vicat",
+        "newest_date": null,
+        "oldest_date": null,
+        "worst_age_days": null,
+        "window_kind": "physical check",
+        "window_days": 90,
+        "status": "unknown",
+        "worst_row_id": "PC:vicat-montalieu-cement-plant",
+        "row_count": 1
+      },
+      {
+        "id": "vicat-enieu-quarry",
+        "name": "Enieu quarry",
+        "company_id": "vicat",
+        "company": "Vicat",
+        "newest_date": null,
+        "oldest_date": null,
+        "worst_age_days": null,
+        "window_kind": "physical check",
+        "window_days": 90,
+        "status": "unknown",
+        "worst_row_id": "PC:vicat-enieu-quarry",
+        "row_count": 1
+      },
+      {
+        "id": "sligro-veghel-distribution-centre",
+        "name": "Veghel central distribution centre",
+        "company_id": "sligro-food-group",
+        "company": "Sligro Food Group N.V.",
+        "newest_date": null,
+        "oldest_date": null,
+        "worst_age_days": null,
+        "window_kind": "physical check",
+        "window_days": 90,
+        "status": "unknown",
+        "worst_row_id": "PC:sligro-veghel-distribution-centre",
+        "row_count": 1
+      },
+      {
+        "id": "origin-port-of-tyne-blending-plant",
+        "name": "Port of Tyne blending plant and warehouse",
+        "company_id": "origin-enterprises",
+        "company": "Origin Enterprises plc",
+        "newest_date": null,
+        "oldest_date": null,
+        "worst_age_days": null,
+        "window_kind": "physical check",
+        "window_days": 90,
+        "status": "unknown",
+        "worst_row_id": "PC:origin-port-of-tyne-blending-plant",
+        "row_count": 1
+      },
+      {
+        "id": "origin-goulding-askeaton-facility",
+        "name": "Goulding Soil Nutrition Askeaton production facility",
+        "company_id": "origin-enterprises",
+        "company": "Origin Enterprises plc",
+        "newest_date": null,
+        "oldest_date": null,
+        "worst_age_days": null,
+        "window_kind": "physical check",
+        "window_days": 90,
+        "status": "unknown",
+        "worst_row_id": "PC:origin-goulding-askeaton-facility",
         "row_count": 1
       }
     ],
@@ -9328,6 +9705,96 @@
         "status": "fresh",
         "source_url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
         "source_title": "Fauji Cement Annual Report 2026 (PDF)"
+      },
+      {
+        "id": "E110",
+        "row_type": "evidence",
+        "company_id": "vicat",
+        "company": "Vicat",
+        "title": "Annual report filing: Universal Registration Document 2025",
+        "date": "2026-03-10",
+        "age_days": 0,
+        "band": "0-30",
+        "kind": "annual report",
+        "window_days": 365,
+        "status": "fresh",
+        "source_url": "https://www.vicat.com/sites/default/files/2026-03/Universal%20Registration%20Document%202025.pdf",
+        "source_title": "Company Universal Registration Document (AMF filing, PDF)"
+      },
+      {
+        "id": "E111",
+        "row_type": "evidence",
+        "company_id": "vicat",
+        "company": "Vicat",
+        "title": "Half-year financial report 2026",
+        "date": "2026-07-29",
+        "age_days": 0,
+        "band": "0-30",
+        "kind": "interim report",
+        "window_days": 180,
+        "status": "fresh",
+        "source_url": "https://www.vicat.com/sites/default/files/2026-07/20260729_Half_Year_Financial_Report_2026.pdf",
+        "source_title": "Company half-year financial report (PDF)"
+      },
+      {
+        "id": "E112",
+        "row_type": "evidence",
+        "company_id": "sligro-food-group",
+        "company": "Sligro Food Group N.V.",
+        "title": "Annual report 2025 publication",
+        "date": "2026-04-07",
+        "age_days": 0,
+        "band": "0-30",
+        "kind": "annual report",
+        "window_days": 365,
+        "status": "fresh",
+        "source_url": "https://www.sligrofoodgroup.nl/sites/default/files/pdf-jaarverslagen/2025/Annual%20Report%202025%20Sligro%20Food%20Group.pdf",
+        "source_title": "Company annual report (PDF)"
+      },
+      {
+        "id": "E113",
+        "row_type": "evidence",
+        "company_id": "sligro-food-group",
+        "company": "Sligro Food Group N.V.",
+        "title": "Half-year figures 2026 press release",
+        "date": "2026-07-23",
+        "age_days": 0,
+        "band": "0-30",
+        "kind": "interim report",
+        "window_days": 180,
+        "status": "fresh",
+        "source_url": "https://sligrofoodgroup.nl/sites/default/files/pdf/nieuws/Press%20release%202026%20half-year%20figures.pdf",
+        "source_title": "Company half-year press release (PDF)"
+      },
+      {
+        "id": "E114",
+        "row_type": "evidence",
+        "company_id": "origin-enterprises",
+        "company": "Origin Enterprises plc",
+        "title": "Annual report 2026 publication",
+        "date": "2026-10-23",
+        "age_days": 0,
+        "band": "0-30",
+        "kind": "annual report",
+        "window_days": 365,
+        "status": "fresh",
+        "source_url": "https://originenterprises.com/wp-content/uploads/2026/10/Origin-Enterprises-Annual-Report-FY26.pdf",
+        "source_title": "Company annual report (PDF)"
+      },
+      {
+        "id": "E115",
+        "row_type": "evidence",
+        "company_id": "origin-enterprises",
+        "company": "Origin Enterprises plc",
+        "title": "Interim results statement 2026",
+        "date": "2026-03-03",
+        "age_days": 0,
+        "band": "0-30",
+        "kind": "interim report",
+        "window_days": 180,
+        "status": "fresh",
+        "source_url": "https://wp-origin-resources-2024.s3.eu-west-2.amazonaws.com/media/2026/03/Origin-Enterprises-plc-Interim-Results-FY26.pdf",
+        "source_title": "Company interim results statement (PDF)"
       },
       {
         "id": "PC:nittetsu-torigatayama",
@@ -10977,6 +11444,81 @@
         "window_days": 90,
         "status": "unknown",
         "source_url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+        "source_title": "Asset source"
+      },
+      {
+        "id": "PC:vicat-montalieu-cement-plant",
+        "row_type": "physical_check",
+        "company_id": "vicat",
+        "company": "Vicat",
+        "title": "Montalieu cement plant",
+        "date": null,
+        "age_days": null,
+        "band": "unknown",
+        "kind": "physical check",
+        "window_days": 90,
+        "status": "unknown",
+        "source_url": "https://www.vicat.com/sites/default/files/2026-03/Universal%20Registration%20Document%202025.pdf",
+        "source_title": "Asset source"
+      },
+      {
+        "id": "PC:vicat-enieu-quarry",
+        "row_type": "physical_check",
+        "company_id": "vicat",
+        "company": "Vicat",
+        "title": "Enieu quarry",
+        "date": null,
+        "age_days": null,
+        "band": "unknown",
+        "kind": "physical check",
+        "window_days": 90,
+        "status": "unknown",
+        "source_url": "https://data.geopf.fr/annexes/gpu/documents/DU_38054/f29850f8cdeb88473234dea34ae8858a/38054_info_surf_10_20260303.pdf",
+        "source_title": "Asset source"
+      },
+      {
+        "id": "PC:sligro-veghel-distribution-centre",
+        "row_type": "physical_check",
+        "company_id": "sligro-food-group",
+        "company": "Sligro Food Group N.V.",
+        "title": "Veghel central distribution centre",
+        "date": null,
+        "age_days": null,
+        "band": "unknown",
+        "kind": "physical check",
+        "window_days": 90,
+        "status": "unknown",
+        "source_url": "https://www.sligrofoodgroup.nl/sites/default/files/pdf-jaarverslagen/2025/Annual%20Report%202025%20Sligro%20Food%20Group.pdf",
+        "source_title": "Asset source"
+      },
+      {
+        "id": "PC:origin-port-of-tyne-blending-plant",
+        "row_type": "physical_check",
+        "company_id": "origin-enterprises",
+        "company": "Origin Enterprises plc",
+        "title": "Port of Tyne blending plant and warehouse",
+        "date": null,
+        "age_days": null,
+        "band": "unknown",
+        "kind": "physical check",
+        "window_days": 90,
+        "status": "unknown",
+        "source_url": "https://originenterprises.com/wp-content/uploads/2025/10/Origin-Enterprises-Annual-Report-FY25.pdf",
+        "source_title": "Asset source"
+      },
+      {
+        "id": "PC:origin-goulding-askeaton-facility",
+        "row_type": "physical_check",
+        "company_id": "origin-enterprises",
+        "company": "Origin Enterprises plc",
+        "title": "Goulding Soil Nutrition Askeaton production facility",
+        "date": null,
+        "age_days": null,
+        "band": "unknown",
+        "kind": "physical check",
+        "window_days": 90,
+        "status": "unknown",
+        "source_url": "https://originenterprises.com/our-businesses/agriculture",
         "source_title": "Asset source"
       },
       {

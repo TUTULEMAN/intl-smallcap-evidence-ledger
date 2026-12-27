@@ -10,7 +10,7 @@ Chromium:
   * keyboard-only search (Tab to the field, type Nittetsu, press Enter) landing on
     #company/nittetsu-mining, and the named no-hit empty state;
   * three company exports byte-match the served files and page-rendered data;
-  * all 43 company ids resolve in the browser at 1440x900 with 0 not-found routes;
+  * all 46 company ids resolve in the browser at 1440x900 with 0 not-found routes;
   * console/page/request errors and horizontal overflow at 390 wide.
 
 Anything that does not work is reported under one of three endings:
@@ -384,18 +384,18 @@ def main():
         else:
             missing(f"{vname}: expected at least 3 exports byte-matching page-rendered data, actual {len(matched_exports)} ({matched_exports})")
 
-        # All 43 company ids in the browser at 1440x900.
+        # All 46 company ids in the browser at 1440x900.
         if vname == "1440x900":
             allr = vp.get("allRoutes") if isinstance(vp.get("allRoutes"), dict) else {}
-            if allr.get("total") != 43 or allr.get("checked") != 43:
-                missing(f"{vname}: all-company browser route count expected 43/43, actual checked={allr.get('checked')} of {allr.get('total')}")
+            if allr.get("total") != 46 or allr.get("checked") != 46:
+                missing(f"{vname}: all-company browser route count expected 46/46, actual checked={allr.get('checked')} of {allr.get('total')}")
             bad_entries = [e for e in (allr.get("entries") or []) if not e.get("ok") or e.get("notFound") or e.get("companyId") != e.get("id") or not e.get("h1")]
             if allr.get("errors"):
                 stuck(f"{vname}: browser route resolution errors for ids {allr.get('errors')[:6]}")
             if allr.get("notFoundCount") != 0 or bad_entries:
                 missing(f"{vname}: {len(bad_entries)} company route(s) did not resolve to their company page; fallback not-found count={allr.get('notFoundCount')}")
-            if allr.get("checked") == 43 and not bad_entries and allr.get("notFoundCount") == 0 and not allr.get("errors"):
-                passes.append(f"{vname}: all 43 company ids resolved in the browser to their own page; 0 fell back to not-found")
+            if allr.get("checked") == 46 and not bad_entries and allr.get("notFoundCount") == 0 and not allr.get("errors"):
+                passes.append(f"{vname}: all 46 company ids resolved in the browser to their own page; 0 fell back to not-found")
 
         # Horizontal overflow at each measured state.
         states = {

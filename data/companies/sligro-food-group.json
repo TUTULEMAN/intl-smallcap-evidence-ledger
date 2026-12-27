@@ -1,0 +1,123 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "sligro-food-group",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "sligro-food-group",
+    "name": "Sligro Food Group N.V.",
+    "local_name": "Sligro Food Group N.V.",
+    "ticker": "SLIGR",
+    "exchange": "Euronext Amsterdam",
+    "country": "Netherlands",
+    "region": "Europe",
+    "sector": "Foodservice wholesale",
+    "lifecycle": "Mature",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "418.16",
+      "unit": "EUR m",
+      "as_of": "2026-12-24",
+      "source": "https://stockanalysis.com/quote/ams/SLIGR/",
+      "note": "Derived from Sligro Food Group Annual Report 2025 share capital data and a 24 December 2026 quote: 44,255,015 issued and paid-up shares less 238,200 own shares at 31 December 2025 = 44,016,815 shares in issue; 44,016,815 x EUR 9.50 = EUR 418,159,742.50 = EUR 418.16 million (rounded). Quote from stockanalysis.com/quote/ams/SLIGR/ read on 27 December 2026: third-party delayed quote page showing 9.50 EUR at Dec 24, 2026, 2:00 PM CET and previous close 9.37. No official Euronext market-capitalisation figure was used.",
+      "value_check": {
+        "price_local": 9.5,
+        "price_as_of": "2026-12-24",
+        "share_count": 44016815,
+        "rounding_m": 0.01
+      }
+    },
+    "share_count": {
+      "value": 44016815,
+      "unit": "shares",
+      "as_of": "2025-12-31",
+      "source": "https://www.sligrofoodgroup.nl/sites/default/files/pdf-jaarverslagen/2025/Annual%20Report%202025%20Sligro%20Food%20Group.pdf",
+      "note": "Sligro Food Group Annual Report 2025: total shares issued and paid up 44,255,015 at 31 December 2025 less purchases of own shares 238,200 = shares in issue 44,016,815; diluted shares in issue 44,016,815."
+    },
+    "free_float": {
+      "value": null,
+      "source": "https://www.sligrofoodgroup.nl/sites/default/files/pdf-jaarverslagen/2025/Annual%20Report%202025%20Sligro%20Food%20Group.pdf",
+      "note": "not found in free filing: Sligro Food Group Annual Report 2025 discloses Stichting Administratiekantoor Slippens at 34.00% but does not state a free-float percentage."
+    },
+    "thesis": "Sligro Food Group is a Dutch foodservice wholesaler serving hotels, restaurants, cafés and other foodservice customers through cash-and-carry stores and a central distribution centre in Veghel, alongside operations in Belgium. The case depends on foodservice volumes, gross margin and cost control in distribution and store operations, and disciplined capital allocation.",
+    "kill_criteria": [
+      "Kill if revenue declines for two consecutive reporting periods or the EBITDA margin falls below the prior year's level.",
+      "Kill if net debt exceeds 3.0 times EBITDA or the dividend is omitted or cut without a credible deleveraging plan.",
+      "Kill if a logistics disruption at the Veghel distribution centre causes material one-off costs for two consecutive reporting periods, or a major customer contract is lost."
+    ],
+    "assets": [
+      "sligro-veghel-distribution-centre"
+    ],
+    "not_verified": "Sligro Food Group's market capitalisation is derived from the 31 December 2025 share count and a third-party delayed quote, not an official Euronext market-capitalisation figure. The annual report does not state a free-float percentage; it discloses the 34.00% holding of Stichting Administratiekantoor Slippens instead. No coordinates are published for the Veghel distribution centre, so it is not geocoded. No dedicated Euronext suspension or takeover notice was checked for this entry."
+  },
+  "evidence_rows": [
+    {
+      "id": "E112",
+      "company_id": "sligro-food-group",
+      "event_type": "Annual report 2025 publication",
+      "category": "Operations and assets",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-04-07",
+      "date_as_of": "Publication date of the English-language annual report in Sligro's publication notice (Veghel, 7 April 2026); PDF fetched and checked 2026-12-27",
+      "title_original": "Annual Report 2025 Sligro Food Group (English edition)",
+      "summary_en": "Sligro Food Group published its annual report, covering foodservice wholesale in the Netherlands and Belgium, the central distribution centre in Veghel and the company's share capital and own shares.",
+      "magnitude_text": "Annual report publication; no percentage magnitude stated in this row.",
+      "magnitude_pct": null,
+      "magnitude_basis": "No percentage magnitude stated in the annual report row",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "PDF fetched and checked on 2026-12-27. The English edition was published on 7 April 2026 per Sligro's notice; the financial statements were prepared on 25 March 2026. The report states 44,255,015 issued and paid-up shares, 238,200 own shares and 44,016,815 shares in issue at 31 December 2025, lists Stichting Administratiekantoor Slippens at 34.00% and identifies the central distribution centre in Veghel.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.sligrofoodgroup.nl/sites/default/files/pdf-jaarverslagen/2025/Annual%20Report%202025%20Sligro%20Food%20Group.pdf",
+      "source_type": "Company annual report (PDF)",
+      "extra_sources": []
+    },
+    {
+      "id": "E113",
+      "company_id": "sligro-food-group",
+      "event_type": "Half-year figures 2026 press release",
+      "category": "Financial results",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-07-23",
+      "date_as_of": "Date printed in the release (Veghel, 23 July 2026); PDF fetched and checked 2026-12-27",
+      "title_original": "Press release 2026 half-year figures",
+      "summary_en": "Sligro Food Group reported half-year figures with revenue broadly unchanged and earnings lower on cost inflation and soft market volumes; the release covers the first half of the year.",
+      "magnitude_text": "Half-year press release; no percentage magnitude stated in this row.",
+      "magnitude_pct": null,
+      "magnitude_basis": "No percentage magnitude stated in the half-year press release row",
+      "magnitude_derived": false,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "PDF fetched and checked on 2026-12-27. The release is dated Veghel, 23 July 2026, and states that the half-year figures are unaudited. Revenue was broadly unchanged and earnings were lower on cost inflation and soft market volumes.",
+      "thesis_effect": "watch",
+      "source_url": "https://sligrofoodgroup.nl/sites/default/files/pdf/nieuws/Press%20release%202026%20half-year%20figures.pdf",
+      "source_type": "Company half-year press release (PDF)",
+      "extra_sources": []
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "sligro-veghel-distribution-centre",
+        "company_id": "sligro-food-group",
+        "name": "Veghel central distribution centre",
+        "location": "Veghel, North Brabant, Netherlands",
+        "asset_type": "Distribution centre",
+        "source": "https://www.sligrofoodgroup.nl/sites/default/files/pdf-jaarverslagen/2025/Annual%20Report%202025%20Sligro%20Food%20Group.pdf",
+        "source_note": "Sligro Food Group Annual Report 2025 identifies the central distribution centre in Veghel as important to the Group's logistics and describes a new slow-mover distribution centre at the central complex in Veghel. No coordinates are published in the report; the site is recorded without coordinates and not geocoded.",
+        "geocode_query": null,
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      }
+    }
+  ],
+  "pipeline_rows": []
+}
