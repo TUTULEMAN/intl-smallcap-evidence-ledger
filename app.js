@@ -21,7 +21,8 @@
   /* RENDERED_TEXT_FIELDS_END */
 
   const STATE = {
-    view: "changed",
+    view: "overview",
+    companyId: "",
     ledger: { decision: "All", country: "All", text: "", sort: "date", dir: -1 },
     triage: {},
     zoom: 1,
@@ -237,6 +238,28 @@
   }
 
   /* ---------- views ---------- */
+
+  function viewOverview() {
+    const checkedCount = D.assets.assets.filter((a) => (check(a.id) || {}).status === "checked").length;
+    const commit = D.provenanceBuild && D.provenanceBuild.commit ? D.provenanceBuild.commit : "unknown";
+    const commitBase = "https://github.com/TUTULEMAN/intl-smallcap-evidence-ledger/commit/";
+    const companies = D.companies || [];
+    return `<section class="overview" data-view-section="overview">
+      <h1>Overview</h1>
+      <p class="lead" id="overview-sentence" data-overview-sentence>${esc(D.site.overview_sentence || "")}</p>
+      <div class="stat-strip">
+        <div class="stat"><div class="v"><span data-pf="data/companies.json" data-pd="companies.length">${D.companies.length}</span></div><div class="l">Companies</div></div>
+        <div class="stat"><div class="v"><span data-pf="data/evidence.json" data-pd="rows.length">${D.evidence.rows.length}</span></div><div class="l">Evidence rows</div></div>
+        <div class="stat"><div class="v"><span data-pf="data/ipo_pipeline.json" data-pd="ipo.rows.length">${(D.ipo.rows || []).length}</span></div><div class="l">Pipeline rows</div></div>
+        <div class="stat good"><div class="v"><span data-pf="data/physical_checks.json" data-pd="assets.checked_count">${checkedCount}</span> / <span data-pf="data/assets.geo.json" data-pd="assets.length">${D.assets.assets.length}</span></div><div class="l">Checked assets of registered total</div></div>
+      </div>
+      <div class="overview-meta">
+        <span>As of <strong data-pf="data/site.json" data-pd="as_of">${esc(D.site.as_of)}</strong></span>
+        <span>Build commit <a id="overview-build-commit-link" href="${commitBase}${esc(commit)}" target="_blank" rel="noopener noreferrer"><span id="overview-build-commit">${esc(commit)}</span></a></span>
+      </div>
+      <p class="limits" id="overview-limits" data-overview-limits>${esc(D.site.limits || "")}</p>
+    </section>`;
+  }
 
   function viewChanged() {
     const news = withScore(newRows());
@@ -937,7 +960,8 @@
   }
 
   function tabsHtml() {
-    let h = `<button data-view="changed" class="${STATE.view === "changed" ? "active" : ""}">What changed</button>`;
+    let h = `<button data-view="overview" class="${STATE.view === "overview" ? "active" : ""}">Overview</button>`;
+    h += `<button data-view="changed" class="${STATE.view === "changed" ? "active" : ""}">What changed</button>`;
     h += `<span class="grp"><span class="grp-label">DECISIONS</span>`;
     DECISIONS.forEach((d) => {
       h += `<button class="dec ${STATE.view === "dec-" + d.key ? "active" : ""}" data-view="dec-${d.key}">${d.key}</button>`;
@@ -964,7 +988,8 @@
     $("#tabs").innerHTML = tabsHtml();
     const v = STATE.view;
     let html;
-    if (v === "changed") html = viewChanged();
+    if (v === "overview") html = viewOverview();
+    else if (v === "changed") html = viewChanged();
     else if (v.startsWith("dec-")) html = viewDecision(v.slice(4));
     else if (v === "ledger") html = viewLedger();
     else if (v === "contracts") html = viewContracts();
@@ -1044,7 +1069,7 @@
   }
 
   function validViews() {
-    return ["changed", "ledger", "universe", "pipeline", "exited", "contracts", "monday", "exceptions", "physical", "ipo-pipeline"].concat(DECISIONS.map((d) => "dec-" + d.key));
+    return ["overview", "changed", "ledger", "universe", "pipeline", "exited", "contracts", "monday", "exceptions", "physical", "ipo-pipeline"].concat(DECISIONS.map((d) => "dec-" + d.key));
   }
 
   function ledgerHash() {
@@ -1064,6 +1089,9 @@
 
   function parseHash(raw) {
     const hash = String(raw || "").replace(/^#/, "");
+    if (hash === "" || hash === "overview") {
+      return { view: "overview", unknown: "", filters: null };
+    }
     if (hash === "ledger") {
       return { view: "ledger", unknown: "", filters: { decision: "All", country: "All", text: "" } };
     }
@@ -1085,11 +1113,13 @@
       STATE.ledger.text = String(parsed.filters.text || "").slice(0, 200);
     }
     STATE.view = parsed.view;
+    STATE.companyId = parsed.companyId || "";
     STATE.unknownHash = parsed.unknown;
   }
 
   function setView(v) {
     STATE.view = v;
+    STATE.companyId = "";
     STATE.unknownHash = "";
     const target = "#" + (v === "ledger" ? ledgerHash() : v);
     if (location.hash !== target) history.replaceState(null, "", target);
@@ -1144,7 +1174,6 @@
   window.addEventListener("hashchange", () => {
     if (!D) return;
     const raw = location.hash;
-    if (!raw || raw === "#") return;
     const current = "#" + (STATE.view === "ledger" ? ledgerHash() : STATE.view);
     if (raw === current && !STATE.unknownHash) return;
     applyHash(raw);

@@ -7,5 +7,7 @@
   "next_review_label": "Monday 28 December 2026",
   "disclaimer": "Open-source research tool, not investment advice.",
   "data_policy": "Free data only. Evidence rows link their primary source and state an as-of date. Derived figures state their inputs; figures from third-party pages are labelled as third-party. Missing data stays marked 'not checked' or 'not enough data'.",
-  "owner_note": "Owner contact shows the name Max Le and a mailing address only. No phone number or email is published on this site."
+  "owner_note": "Owner contact shows the name Max Le and a mailing address only. No phone number or email is published on this site.",
+  "overview_sentence": "Smallcap Codex is a free research ledger that keeps dated, cited evidence for 43 small listed companies and their physical assets.",
+  "limits": "Limits: no live prices, no portfolio positions, no physical change detection, no buy or sell advice, and no phone or email contact."
 }

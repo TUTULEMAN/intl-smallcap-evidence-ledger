@@ -1,7 +1,8 @@
 /* Playwright pass over the states a stranger can reach in Smallcap Codex.
-   Checks all 15 views: deep links, no hash, unknown hashes, reload, filters
-   with no matches, companies/assets with no physical check, and the offline
-   bundle with the browser network off. Requires playwright in LIVE_PLAYWRIGHT. */
+   Checks the overview and all 15 views: deep links, no hash, unknown hashes,
+   reload, filters with no matches, companies/assets with no physical check,
+   and the offline bundle with the browser network off. Requires playwright in
+   LIVE_PLAYWRIGHT. */
 const fs = require("fs");
 const path = require("path");
 const http = require("http");
@@ -12,6 +13,7 @@ const OFFLINE = path.resolve(process.argv[3] || path.join(ROOT, "dist", "smallca
 const MIME = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json; charset=utf-8" };
 const VIEWS = ["changed", "dec-Enter", "dec-Hold", "dec-Add", "dec-Trim", "dec-Exit", "ledger", "universe", "pipeline", "exited", "contracts", "monday", "exceptions", "physical", "ipo-pipeline"];
 const H1 = {
+  overview: "Overview",
   changed: "What changed since the last review",
   "dec-Enter": "Decision view: Enter",
   "dec-Hold": "Decision view: Hold",
@@ -35,7 +37,9 @@ const QUESTION = {
   "dec-Trim": "Question the system answers: Has price run ahead of evidence, local retail euphoria risen, position liquidity risk grown, or lifecycle quality faded?",
   "dec-Exit": "Question the system answers: Did thesis evidence break, guidance credibility collapse, an auditor or governance red flag appear, a controlling holder expropriate minorities, the balance sheet weaken, or a tender or squeeze-out force a decision?",
 };
+const SITE = JSON.parse(fs.readFileSync(path.join(ROOT, "data/site.json"), "utf8"));
 const SENTENCE = Object.assign({
+  overview: SITE.overview_sentence,
   changed: "This screen ranks the evidence rows filed after the last review and the physical-reality checks run today.",
   ledger: "Each row: company, country, event, date, magnitude versus shares outstanding / free float / market cap, source link to the primary filing or notice, confidence, and the decision it touches.",
   universe: "Companies in the ledger with lifecycle state in-universe.",
@@ -175,10 +179,10 @@ async function verify(page, watcher, before, state, view, h1, sentences, extra) 
     const page = await ctx.newPage();
     const watcher = watchPage(page);
     let before = watcher.errors.length;
-    watcher.tag.state = "view opened without a hash"; watcher.tag.view = "changed (no hash)";
+    watcher.tag.state = "view opened without a hash"; watcher.tag.view = "overview (no hash)";
     await page.goto(base + "?nohash=1", { waitUntil: "networkidle" });
     await page.waitForSelector("#tabs button");
-    await verify(page, watcher, before, "view opened without a hash", "changed (no hash)", H1.changed, SENTENCE.changed);
+    await verify(page, watcher, before, "view opened without a hash", "overview (no hash)", H1.overview, SENTENCE.overview);
 
     for (const v of VIEWS) {
       before = watcher.errors.length;
@@ -452,10 +456,10 @@ async function verify(page, watcher, before, state, view, h1, sentences, extra) 
     page3.on("request", (r) => offlineRequests.push(r.url()));
     const offlineUrl = require("url").pathToFileURL(OFFLINE).href;
     before = watcher3.errors.length;
-    watcher3.tag.state = "offline bundle with network off"; watcher3.tag.view = "changed (file://)";
+    watcher3.tag.state = "offline bundle with network off"; watcher3.tag.view = "overview (file://)";
     await page3.goto(offlineUrl, { waitUntil: "load" });
     await page3.waitForSelector("#tabs button");
-    await verify(page3, watcher3, before, "offline bundle with network off", "changed (file://)", H1.changed, SENTENCE.changed);
+    await verify(page3, watcher3, before, "offline bundle with network off", "overview (file://)", H1.overview, SENTENCE.overview);
     for (const v of VIEWS) {
       before = watcher3.errors.length;
       watcher3.tag.state = "offline bundle with network off"; watcher3.tag.view = v;
