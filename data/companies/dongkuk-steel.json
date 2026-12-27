@@ -1,0 +1,229 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "dongkuk-steel",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "dongkuk-steel",
+    "name": "Dongkuk Steel Mill Co., Ltd.",
+    "local_name": "동국제강㈜",
+    "ticker": "460860",
+    "exchange": "KOSPI",
+    "country": "South Korea",
+    "region": "Korea",
+    "sector": "Steel (plate, rebar, sections)",
+    "lifecycle": "Mature",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "465.82",
+      "unit": "KRW bn",
+      "as_of": "2026-12-21",
+      "source": "https://stockanalysis.com/quote/krx/460860/market-cap/",
+      "note": "third-party quote page (S&P Global Market Intelligence data)"
+    },
+    "free_float": {
+      "value": "57.46%",
+      "as_of": "2026-12-23",
+      "source": "https://www.marketscreener.com/quote/stock/DONGKUK-STEEL-MILL-CO-LTD-6496689/",
+      "note": "third-party quote page, not a filing"
+    },
+    "thesis": "Cyclical steel plate and rebar producer whose controlling shareholder keeps buying stock; thesis rests on plate spread recovery and disciplined capital allocation after the 2023 three-way spin-off.",
+    "kill_criteria": [
+      "Major holder keeps raising its stake at rising prices while dividends fall.",
+      "Steel spread and earnings stay below cost of capital for several quarters.",
+      "Related-party transactions shift value away from minorities."
+    ],
+    "assets": [
+      "dongkuk-dangjin"
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E16",
+      "company_id": "dongkuk-steel",
+      "event_type": "Major holder block purchase",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Add"
+      ],
+      "date": "2026-04-09",
+      "date_as_of": "Report date (trade on 2026-04-07)",
+      "title_original": "주식등의대량보유상황보고서(일반)",
+      "summary_en": "Dongkuk Holdings bought 1,839,008 shares in an after-hours block trade at KRW 9,030, total own funds KRW 16,614,545,360. Its stake with related parties rose from 33.71% to 37.41%, with stated purpose 'influence over management'.",
+      "magnitude_text": "1,839,008 shares = 3.70% of voting shares (stated in filing). Free float: not checked.",
+      "magnitude_pct": 3.7,
+      "magnitude_basis": "voting shares",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "DART filing; report text cross-checked in a filing mirror.",
+      "thesis_effect": "confirms",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260409001881",
+      "source_type": "DART filing"
+    },
+    {
+      "id": "E17",
+      "company_id": "dongkuk-steel",
+      "event_type": "Dividend cut (three consecutive years)",
+      "category": "Capital allocation",
+      "decisions": [
+        "Hold",
+        "Trim"
+      ],
+      "date": "2026-03-13",
+      "date_as_of": "Annual report filing date (FY2025 figures)",
+      "title_original": "사업보고서 (2025.12)",
+      "summary_en": "Annual dividend per share fell from KRW 700 (2023) to KRW 600 (2024) to KRW 400 (2025). Total 2025 cash dividend was KRW 19.82bn, down from KRW 29.73bn in 2024.",
+      "magnitude_text": "DPS cut 33.3% year on year (KRW 600 to KRW 400); total cash dividend down 33.3% (derived from stated figures).",
+      "magnitude_pct": 33.3,
+      "magnitude_basis": "dividend per share",
+      "magnitude_derived": true,
+      "materiality": "medium",
+      "confidence": "Medium",
+      "confidence_note": "KIND annual report fetched and checked; DPS series cross-checked on a third-party page that links DART filings.",
+      "thesis_effect": "watch",
+      "source_url": "https://kind.krx.co.kr/external/2026/03/13/000713/20260313002050/11011.htm",
+      "source_type": "KIND annual report (KRX)"
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "dongkuk-dangjin",
+        "company_id": "dongkuk-steel",
+        "name": "Dangjin Steel Works",
+        "location": "25 Godae-gongdan 1-gil, Songak-eup, Dangjin-si, Chungcheongnam-do, South Korea",
+        "asset_type": "Steel plate mill",
+        "source": "https://www.dongkuk.com/ko/company/network",
+        "source_note": "Official plant network page.",
+        "geocode_query": "Songak-eup, Dangjin, Chungcheongnam-do, South Korea"
+      },
+      "check": {
+        "status": "checked",
+        "geocoded": {
+          "lat": 36.91614,
+          "lon": 126.73652,
+          "matched": "송악읍, 당진시, 충청남도, 31746, 대한민국",
+          "source": "OpenStreetMap Nominatim (ODbL)",
+          "query": "Songak-eup, Dangjin, Chungcheongnam-do, South Korea"
+        },
+        "lat": 36.91614,
+        "lon": 126.73652,
+        "point_source": "OpenStreetMap Nominatim (ODbL)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 22,
+          "scenes_under_30pct_cloud": 7,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2C_52SBF_20261222_0_L2A",
+            "datetime": "2026-12-22T02:27:28.657000Z",
+            "cloud_cover": 98.264819,
+            "platform": "sentinel-2c"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2B_52SBF_20261008_0_L2A",
+            "datetime": "2026-10-08T02:27:30.179000Z",
+            "cloud_cover": 0.047405,
+            "platform": "sentinel-2b"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 88,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 1,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 8,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-01-31"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 5,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-02-25"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 8,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-03-27"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 8,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-04-26"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 8,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-05-31"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 8,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-06-15"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 7,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-07-30"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 7,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-08-24"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 8,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-09-23"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 6,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-10-28"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 9,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-11-27"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 6,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            }
+          ],
+          "latest_clear_date": "2026-11-27",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 7,
+            "our_scenes_in_window": 7,
+            "our_clear_scenes": 1,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

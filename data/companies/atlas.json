@@ -1,0 +1,248 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "atlas",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "atlas",
+    "name": "Atlas Consolidated Mining and Development Corporation",
+    "local_name": "Atlas Consolidated Mining and Development Corporation",
+    "ticker": "AT",
+    "exchange": "Philippine Stock Exchange",
+    "country": "Philippines",
+    "region": "Philippines",
+    "sector": "Copper mining and mineral development",
+    "lifecycle": "Mature / cyclical",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "46,772.26",
+      "unit": "PHP m",
+      "as_of": "2026-12-23",
+      "source": "https://edge.pse.com.ph/companyPage/stockData.do?cmpy_id=34",
+      "note": "PSE EDGE stock data page as of 2026-12-23 02:50 PM: stated market capitalization PHP 46,772,260,650.36, which equals 3,559,532,774 outstanding shares x previous close PHP 13.14 (the page states the market cap; the multiplication is a check). Last traded price at that time was PHP 13.40, which gives 3,559,532,774 x 13.40 = PHP 47,697,739,171.60 (difference PHP 925,478,521.24). The stated market cap uses the previous close; both prices are shown and the stated value is recorded.",
+      "value_check": {
+        "price_local": 13.14,
+        "price_as_of": "2026-12-23",
+        "share_count": 3559532774,
+        "rounding_m": 0.01
+      }
+    },
+    "share_count": {
+      "value": 3559532774,
+      "unit": "shares",
+      "as_of": "2026-09-30",
+      "source": "https://edge.pse.com.ph/downloadHtml.do?file_id=1980001",
+      "note": "PSE Public Ownership Report (POR-1) at 30 September 2026: number of issued common shares 3,559,532,774, treasury shares 0, number of outstanding common shares 3,559,532,774, number of listed common shares 2,087,032,774, which leaves 1,472,500,000 outstanding shares not listed (difference derived; the reason is not stated in the filing and is not verified). PSE stock data page as of 2026-12-23 02:50 PM also lists outstanding and issued shares each 3,559,532,774 and listed shares 2,087,032,774."
+    },
+    "controlling_holder": {
+      "name": "Sy family group (SM Investments Corporation and Dominion Holdings, Inc.); no single holder above 50%",
+      "stake_pct": "73.97 (non-public block; SM Investments 34.05, Dominion Holdings 28.64 per POR, Alakor 8.29; combined SMIC and DHI 54.48 on DHI's filed 20.43% or 62.69 on the POR DHI figure, not reconciled)",
+      "as_of": "2026-09-30",
+      "source": "https://edge.pse.com.ph/downloadHtml.do?file_id=1980001",
+      "note": "POR-1 at 30 September 2026, section C: SM Investments Corporation 1,212,028,143 shares (34.05%); Dominion Holdings, Incorporated 1,019,570,792 shares (28.64%); Alakor Corporation 295,215,100 shares (8.29%); principal holders total 2,526,814,035 shares (70.98%). Directors hold 106,303,317 shares (2.98%). Total non-public shares are 2,633,117,352 (73.97%) and public shares 926,415,422 (26.03%). SMIC is the largest holder and no single holder is above 50%. DHI's 7 August 2026 Form 4-2 and Atlas's 10 August 2026 reply refer to DHI acquiring subscription rights to 727,200,292 shares (20.43%), which puts SMIC and DHI together at 54.48% (derived); the 30 September 2026 POR instead reports DHI at 1,019,570,792 shares, 292,370,500 more, which puts the two together at 62.69% (derived). The filing does not reconcile the DHI figures (not verified). SMIC's 12 August 2026 clarification says SMIC's president and CEO also heads DHI and that SMIC plans to move its roughly 34% Atlas stake to DHI in 2027; the PSE filings read here do not state that DHI is a subsidiary of SMIC, so the Sy-family group label relies on that clarification and press reports (not verified)."
+    },
+    "free_float": {
+      "value": "26.03%",
+      "as_of": "2026-09-30",
+      "source": "https://edge.pse.com.ph/downloadHtml.do?file_id=1980001",
+      "note": "POR-1 at 30 September 2026: public ownership percentage 26.03%, total number of shares owned by the public 926,415,422, total number of non-public shares 2,633,117,352, total outstanding shares 3,559,532,774 (treasury 0). PSE stock data page as of 2026-12-23 02:50 PM also lists free float level 26.03%. Check: 926,415,422 + 2,633,117,352 = 3,559,532,774; 26.03% + 73.97% = 100.00% within 0.02pp (share-derived percentages rounded to two decimals)."
+    },
+    "ownership_check": {
+      "free_float_shares": 926415422,
+      "non_public_shares": 2633117352,
+      "total_shares": 3559532774,
+      "rounding_pp": 0.02
+    },
+    "listing_check": {
+      "status": "Listed on the Philippine Stock Exchange; status Open as of 2026-12-23; no suspension or delisting notice found; acquisition did not trigger mandatory tender offer",
+      "as_of": "2026-12-26",
+      "source": "https://edge.pse.com.ph/companyPage/stockData.do?cmpy_id=34",
+      "note": "PSE EDGE stock data page as of 2026-12-23 02:50 PM shows status Open, issue type Common, listing date 17 November 1970, outstanding shares 3,559,532,774 and listed shares 2,087,032,774. PSE EDGE company disclosures, halts and suspensions, exchange notices and listing notices for AT checked on 2026-12-26; no suspension or delisting notice found. DHI's acquisition of subscription rights to 727,200,292 shares (20.43%) was confirmed by Atlas on 10 August 2026 as not triggering the mandatory tender offer requirement because it did not breach the 35% threshold."
+    },
+    "thesis": "Atlas Consolidated Mining owns the Toledo copper mine and Carmen concentrator in Cebu through Carmen Copper Corporation; DHI's August 2026 acquisition of subscription rights to a 20.43% stake from Anglo and SMIC's stated plan to move its Atlas stake to DHI make control a live question while the FY2025 accounts show a loss.",
+    "kill_criteria": [
+      "Copper or gold prices fall far enough to push the Toledo mine and Carmen concentrator back into losses.",
+      "Ore grades, throughput or recovery at Toledo or Carmen deteriorate, or site costs rise faster than metal prices.",
+      "The 2027 plan to move SMIC's Atlas stake to DHI, or the unreconciled DHI share count, creates governance or minority-shareholder risk.",
+      "Environmental, regulatory or tailings problems at Toledo or Carmen require heavy spending or stop output."
+    ],
+    "assets": [
+      "at-toledo-mine",
+      "at-carmen-concentrator"
+    ],
+    "not_verified": "The sources give no asset coordinates; both assets are recorded without coordinates and not geocoded. The reason 1,472,500,000 outstanding shares are not listed in the 30 September 2026 report is not stated (not verified). DHI's 30 September 2026 POR holding of 1,019,570,792 shares is 292,370,500 shares above the 727,200,292 shares in its 7 August 2026 filing and is not reconciled (not verified). Whether DHI is a subsidiary of SMIC and the reported Sy-family group stake (54.48% on the filed DHI stake or 62.69% on the POR DHI figure) are not verified from the PSE filings read here. Current December 2026 free float and any post-September 2026 share count change are not verified."
+  },
+  "evidence_rows": [
+    {
+      "id": "E59",
+      "company_id": "atlas",
+      "event_type": "Sep 30 2026 public ownership report: public 26.03%, SM Investments largest holder at 34.05%",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-09-30",
+      "date_as_of": "Report date 2026-09-30; PSE EDGE filing date 2026-10-15",
+      "report_date": "2026-09-30",
+      "filed_date": "2026-10-15",
+      "title_original": "Atlas Consolidated Mining and Development Corporation PSE Disclosure Form POR-1 - Public Ownership Report",
+      "summary_en": "At the 30 September 2026 report date, Atlas had 3,559,532,774 issued and outstanding common shares and 0 treasury shares; the report lists 2,087,032,774 listed common shares, so 1,472,500,000 outstanding shares are not listed (difference derived; reason not stated, not verified). Principal stockholders were SM Investments Corporation with 1,212,028,143 shares (34.05%), Dominion Holdings, Inc. with 1,019,570,792 shares (28.64%) and Alakor Corporation with 295,215,100 shares (8.29%), together 2,526,814,035 shares (70.98%). The report states public ownership of 26.03% (926,415,422 shares) and 2,633,117,352 non-public shares (73.97%).",
+      "magnitude_text": "Public ownership 26.03% (926,415,422 shares) and non-public 73.97% (2,633,117,352 shares) of 3,559,532,774 outstanding shares; SM Investments Corporation is the largest holder at 34.05% and no single holder is above 50%.",
+      "magnitude_pct": 26.03,
+      "magnitude_basis": "public ownership percentage (POR stated)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English PSE EDGE POR-1 HTML page read directly from the filing; no PDF page reference.",
+      "thesis_effect": "watch",
+      "source_url": "https://edge.pse.com.ph/downloadHtml.do?file_id=1980001",
+      "source_type": "PSE EDGE disclosure form POR-1 (Public Ownership Report)",
+      "structured_fields": {
+        "issued_shares": 3559532774,
+        "treasury_shares": 0,
+        "outstanding_shares": 3559532774,
+        "listed_shares": 2087032774,
+        "unlisted_outstanding_shares": 1472500000,
+        "smic_shares": 1212028143,
+        "smic_pct": 34.05,
+        "dhi_shares": 1019570792,
+        "dhi_pct": 28.64,
+        "alakor_shares": 295215100,
+        "alakor_pct": 8.29,
+        "principal_holders_shares": 2526814035,
+        "principal_holders_pct": 70.98,
+        "public_shares": 926415422,
+        "public_pct": 26.03,
+        "non_public_shares": 2633117352,
+        "non_public_pct": 73.97,
+        "single_holder_control_threshold_pct": 50
+      }
+    },
+    {
+      "id": "E60",
+      "company_id": "atlas",
+      "event_type": "FY2025 annual results: gross revenue PHP 17,192,348k, net loss PHP 246,218k, loss per share PHP 0.06",
+      "category": "Operating results",
+      "decisions": [
+        "Hold",
+        "Exit"
+      ],
+      "date": "2025-12-31",
+      "date_as_of": "Fiscal year ended 2025-12-31; annual financial statements filed 2026-05-25",
+      "fiscal_year_end": "2025-12-31",
+      "filed_date": "2026-05-25",
+      "title_original": "Atlas Consolidated Mining and Development Corporation Annual Financial Statements for the fiscal year ended December 31, 2025",
+      "summary_en": "For FY2025 Atlas reported gross revenue of PHP 17,192,348 thousand (FY2024: PHP 18,634,220 thousand) and gross expense of PHP 16,496,255 thousand (FY2024: PHP 18,508,243 thousand). Loss before tax was PHP 76,410 thousand, net loss after tax PHP 246,218 thousand and net loss attributable to parent PHP 248,150 thousand. Basic and diluted loss per share were PHP 0.06 (FY2024: PHP 0.06). Total assets were PHP 68,372,825 thousand, total liabilities PHP 21,846,066 thousand and current liabilities PHP 19,318,409 thousand (FY2024: PHP 5,112,311 thousand).",
+      "magnitude_text": "Gross revenue PHP 17,192,348 thousand; net loss after tax PHP 246,218 thousand; net loss margin 1.43% (derived: 246,218 / 17,192,348). Loss per share PHP 0.06; total assets PHP 68,372,825 thousand and total liabilities PHP 21,846,066 thousand.",
+      "magnitude_pct": 1.43,
+      "magnitude_basis": "net loss after tax / gross revenue (derived)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English PSE EDGE financial reports HTML page read directly; currency and units stated as in thousands, Php; no PDF page reference.",
+      "thesis_effect": "watch",
+      "source_url": "https://edge.pse.com.ph/companyPage/financial_reports_view.do?cmpy_id=34",
+      "source_type": "PSE EDGE financial reports page (annual statements)",
+      "structured_fields": {
+        "fiscal_year": 2025,
+        "prior_fiscal_year": 2024,
+        "gross_revenue_fy2025_php_thousand": 17192348,
+        "gross_revenue_fy2024_php_thousand": 18634220,
+        "gross_expense_fy2025_php_thousand": 16496255,
+        "gross_expense_fy2024_php_thousand": 18508243,
+        "loss_before_tax_fy2025_php_thousand": 76410,
+        "net_loss_fy2025_php_thousand": 246218,
+        "net_loss_parent_fy2025_php_thousand": 248150,
+        "loss_per_share_basic_fy2025_php": 0.06,
+        "loss_per_share_basic_fy2024_php": 0.06,
+        "loss_per_share_diluted_fy2025_php": 0.06,
+        "total_assets_fy2025_php_thousand": 68372825,
+        "total_liabilities_fy2025_php_thousand": 21846066,
+        "current_liabilities_fy2025_php_thousand": 19318409,
+        "current_liabilities_fy2024_php_thousand": 5112311,
+        "net_loss_margin_pct": 1.43
+      }
+    },
+    {
+      "id": "E61",
+      "company_id": "atlas",
+      "event_type": "DHI acquisition of Atlas subscription rights: 727,200,292 shares (20.43%), PHP 857m cash plus assumed subscription payable; tender offer not triggered",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-08-07",
+      "date_as_of": "DHI deed and Form 4-2 dated 2026-08-07; Atlas reply dated 2026-08-10; POR holding at 2026-09-30",
+      "filing_date": "2026-08-07",
+      "reply_date": "2026-08-10",
+      "por_date": "2026-09-30",
+      "title_original": "Dominion Holdings, Inc. PSE Disclosure Form 4-2 - Acquisition/Disposition of Shares of Another Corporation",
+      "summary_en": "Dominion Holdings, Inc. (DHI) disclosed on 7 August 2026 a deed of assignment to acquire subscription rights to 727,200,292 Atlas common shares, approximately 20.43% of Atlas, from Anglo Philippine Holdings Corporation. DHI is to pay PHP 857 million in cash and assume the remaining subscription payable of PHP 2,391,143,640.14. Atlas replied to the PSE on 10 August 2026 that the transaction does not trigger the mandatory tender offer requirement under the SRC Rules because the approximately 20.43% acquisition did not breach the 35% threshold, and that management and the board did not change. Atlas's 30 September 2026 POR later lists DHI at 1,019,570,792 shares (28.64%), which is 292,370,500 shares more than the 727,200,292 shares in the DHI filing and is not reconciled here (not verified).",
+      "magnitude_text": "Subscription rights to 727,200,292 Atlas shares (approximately 20.43%) for PHP 857 million cash plus PHP 2,391,143,640.14 of assumed subscription payable; Atlas said the acquisition did not breach the 35% mandatory-tender-offer threshold. The 30 September 2026 POR later shows DHI at 1,019,570,792 shares (28.64%), 292,370,500 more than filed (not reconciled).",
+      "magnitude_pct": 20.43,
+      "magnitude_basis": "shares to be acquired / total outstanding shares (as stated in DHI filing)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English DHI PSE Form 4-2 and Atlas letter attachment read directly; no PDF page reference.",
+      "thesis_effect": "watch",
+      "source_url": "https://edge.pse.com.ph/downloadHtml.do?file_id=1953881",
+      "source_type": "PSE EDGE disclosure form 4-2 (Dominion Holdings) with Atlas reply and attachment",
+      "extra_sources": [
+        {
+          "label": "Atlas letter attachment to PSE reply, 10 Aug 2026",
+          "url": "https://edge.pse.com.ph/downloadFile.do?file_id=1954823",
+          "date": "2026-08-10"
+        }
+      ],
+      "structured_fields": {
+        "shares_acquired": 727200292,
+        "acquired_pct": 20.43,
+        "cash_consideration_php_million": 857,
+        "assumed_subscription_payable_php": 2391143640.14,
+        "mandatory_tender_threshold_pct": 35,
+        "por_dhi_shares": 1019570792,
+        "por_dhi_pct": 28.64,
+        "dhi_share_difference": 292370500
+      }
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "at-toledo-mine",
+        "company_id": "atlas",
+        "name": "Toledo copper mine (Carmen Copper Corporation)",
+        "location": "City of Toledo, Cebu, Philippines",
+        "asset_type": "Copper mine with mining claims under Mineral Production Sharing Agreements; produces copper metal in concentrate with gold and silver by-products",
+        "source": "https://edge.pse.com.ph/companyInformation/form.do?cmpy_id=34",
+        "source_note": "PSE company information page (Source: SEC Form 17-A (2024)): significant subsidiary Carmen Copper Corporation (CCC) is the operator of the Company's copper mines in Toledo, Cebu, primarily produces and exports copper metal in concentrate with gold and silver as the principal by-products, and Atlas currently has three approved MPSAs in Cebu and one in South Cotabato and Sultan Kudarat. DHI PSE Form 4-2 dated 7 August 2026 also describes CCC as the operator of Atlas' copper mines in the City of Toledo, Province of Cebu. The sources give no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified.",
+        "geocode_query": null,
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      }
+    },
+    {
+      "asset": {
+        "id": "at-carmen-concentrator",
+        "company_id": "atlas",
+        "name": "Carmen Copper concentrator (Toledo, Cebu)",
+        "location": "City of Toledo, Cebu, Philippines",
+        "asset_type": "Copper concentrator producing copper metal in concentrate with gold and silver by-products",
+        "source": "https://edge.pse.com.ph/companyInformation/form.do?cmpy_id=34",
+        "source_note": "PSE company information page (Source: SEC Form 17-A (2024)): Carmen Copper Corporation is the operator of Atlas' copper mines in Toledo, Cebu and produces copper metal in concentrate with gold and silver as the principal by-products; the profile states CCC exports 100% of its copper production and is pursuing pyrite, magnetite and molybdenum as marketable by-products. The page does not separately describe the concentrator circuit and gives no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified.",
+        "geocode_query": null,
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

@@ -1,0 +1,1423 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "cognor",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "cognor",
+    "name": "Cognor Holding S.A.",
+    "local_name": "Cognor Holding S.A.",
+    "ticker": "COG",
+    "exchange": "Warsaw Stock Exchange (GPW)",
+    "country": "Poland",
+    "region": "Europe",
+    "sector": "Scrap-based electric-arc steelmaking and long steel products, with scrap processing, non-ferrous metals and graphite-electrode operations",
+    "lifecycle": "Cyclical / turnaround",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "1,240.82",
+      "unit": "PLN m",
+      "as_of": "2026-12-23",
+      "source": "https://www.gpw.pl/archiwum-notowan?date=2026-12-23&fetch=1&instrument=COGNOR&show_x=Poka%C5%BC+wyniki&type=10",
+      "note": "Warsaw Stock Exchange (GPW) official Archiwum notowań archived quote table for 23 December 2026, ISIN PLCNTSL00014, instrument COGNOR: opening 4.672 PLN, high 4.82 PLN, low 4.62 PLN, closing 4.786 PLN, change +2.92%, volume 1,290,448 shares, 2,185 transactions and turnover PLN 6,132.9 thousand. Official exchange archive, no third-party page. GPW was not open for trading on 24 December 2026, so 23 December 2026 is the last session and the price date is 3 days before 2026-12-26. Market cap uses 259,260,663 shares after the December 2026 series 16 issue x 4.7860 PLN = PLN 1,240.82m (1,240.8215m before rounding).",
+      "value_check": {
+        "price_as_of": "2026-12-23",
+        "price_local": 4.786,
+        "share_count": 259260663,
+        "rounding_m": 0.01
+      }
+    },
+    "share_count": {
+      "value": 259260663,
+      "unit": "shares",
+      "as_of": "2026-12-18",
+      "source": "https://www.gpw.pl/komunikat?geru_id=502916&title=Podsumowanie+subskrypcji+akcji+emisji+nr+16",
+      "note": "Post-offering share count derived from the 231,420,663 shares shown at 31 December 2025 in the Cognor Group 2025 Annual Report p.17 plus 27,840,000 series 16 new shares subscribed and allotted under the ESPI 24/2026 subscription summary dated 2026-12-18: 231,420,663 + 27,840,000 = 259,260,663. The 2025 annual report p.17 also notes 20,000,000 conditionally issuable shares under PLN 100,000,000 convertible notes, not included unless issued. Admission of the series 16 shares to trading is not verified."
+    },
+    "controlling_holder": {
+      "name": "PS Holdco Sp. z o.o. (100% owned by Przemysław Sztuczkowski, President of the Management Board)",
+      "stake_pct": "50.31%",
+      "as_of": "2026-12-18",
+      "source": "https://bonnier.pl/static/att/emitent/2026-12/20261210_223127_0643922611_FormularzA.pdf",
+      "note": "PS Holdco Form A notification dated 2026-12-10 reports PS Holdco sold 13,920,000 shares on 2026-12-09 (settled 2026-12-10), reducing its holding from 130,435,462 shares (56.36%) to 116,515,462 shares (50.35%). PS Holdco MAR notification dated 2026-12-10 reports subscription of 13,920,000 series 16 shares at PLN 4.00 per share, taking its holding to 130,435,462 shares. With 259,260,663 total shares after the 27,840,000-share series 16 issue, the stake is 130,435,462 / 259,260,663 = 50.31%. Cognor 2025 consolidated FS PDF p.88 states \"100% udziałów w podmiocie PS HoldCo Sp. z o.o. posiada Przemysław Sztuczkowski\" (translation: Przemysław Sztuczkowski holds 100% of PS HoldCo Sp. z o.o.). No other holder above 5% was found in the Form A or 2025 annual report shareholding table."
+    },
+    "free_float": {
+      "value": "49.69%",
+      "as_of": "2026-12-18",
+      "source": "https://bonnier.pl/static/att/emitent/2026-12/20261210_223127_0643922611_FormularzA.pdf",
+      "note": "(derived) Free float is derived, not published as a percentage: post-offering total 259,260,663 shares minus PS Holdco 130,435,462 shares = 128,825,201 shares = 49.69%; PS Holdco block 130,435,462 shares = 50.31%; 49.69% + 50.31% = 100.00%. PS Holdco sold 13,920,000 shares on 9 December 2026 (holding shown as 116,515,462 or 50.35% after the sale) and subscribed 13,920,000 new series 16 shares at PLN 4.00 on 10 December 2026, restoring its holding to 130,435,462 shares; 27,840,000 new series 16 shares were subscribed in total. PS Holdco held 129,463,583 shares (55.94%) at 31 December 2025; the 971,879-share increase to 130,435,462 before the December 2026 sale is not reconciled. Free float is calculated from filed holdings and the offering result; no independent free-float publication was found."
+    },
+    "ownership_check": {
+      "free_float_shares": 128825201,
+      "non_public_shares": 130435462,
+      "total_shares": 259260663,
+      "non_public_pct": 50.31,
+      "controlling_holder_shares": 130435462,
+      "controlling_holder_pct": 50.31,
+      "rounding_pp": 0.01
+    },
+    "listing_check": {
+      "status": "Listed and trading on the GPW main market (COG); no suspension, delisting notice or active takeover offer found",
+      "as_of": "2026-12-26",
+      "source": "https://www.gpw.pl/archiwum-notowan?date=2026-12-23&fetch=1&instrument=COGNOR&show_x=Poka%C5%BC+wyniki&type=10",
+      "note": "GPW official archived quote table shows COGNOR (ISIN PLCNTSL00014) trading on 23 December 2026: close PLN 4.786, volume 1,290,448 shares, 2,185 transactions; GPW was not open for trading on 24 December 2026. Latest ESPI disclosures checked 2026-12-26 include 18 December 2026 report 24/2026 (series 16 subscription summary), 10 December 2026 reports 22/2026 and 23/2026 (shareholding and MAR notifications) and 13 November 2026 9M 2026 results. No suspension, delisting notice or takeover offer found; admission to trading of the new series 16 shares is not verified."
+    },
+    "thesis": "Cognor is a scrap-based electric-arc steel group in southern Poland with two melting shops (Gliwice and Stalowa Wola), three rolling mills including the 450,000 t light-sections mill at Siemianowice Śląskie, scrap processing through Złomrex and a Czech graphite-electrode subsidiary; first nine months of 2026 revenue rose 13.75% to PLN 1,859.2m and operating profit turned positive at PLN 50.5m while net loss narrowed to PLN 3.4m, and PS Holdco remains in control with 50.31% after the December 2026 equity raise and sell-down.",
+    "kill_criteria": [
+      "European long-steel demand and rebar or merchant-bar spreads stay weak, or Chinese imports and EU energy costs keep margins below the cost of capital.",
+      "Ramp-up of the Siemianowice Śląskie light-sections mill or reliability at Gliwice and Kraków disappoints, leaving fixed costs underabsorbed.",
+      "Debt covenant breaches recur or liquidity tightens, forcing further equity issuance or asset sales.",
+      "PS Holdco sells more shares or a related-party or governance conflict hurts minorities, or the 9M 2026 profit recovery turns back to losses."
+    ],
+    "assets": [
+      "cognor-stalowa-wola-steelworks",
+      "cognor-gliwice-steelworks",
+      "cognor-krakow-rolling-mill",
+      "cognor-siemianowice-rolling-mill",
+      "cognor-katowice-om-szopienice-nonferrous-plant",
+      "cognor-wroclaw-zlomrex-scrap-yard",
+      "cognor-jap-bystrice-graphite-plant",
+      "cognor-jap-trinec-graphite-plant"
+    ],
+    "not_verified": "No coordinates for the six Polish assets: the filings give street addresses but no coordinates, so they are recorded without coordinates and not geocoded. Coordinates for the two JAP Industries Czech plants come from the official JAP contact page GPS addresses and passed a Sentinel-2 availability check. Admission to trading, lock-up arrangements and any standstill for the 27,840,000 series 16 shares, and the final post-offering register after settlement, are not verified. The reason for the 971,879-share increase in PS Holdco's holding between 31 December 2025 (129,463,583 shares) and the 9 December 2026 Form A pre-sale holding (130,435,462 shares) is not reconciled. The 20,000,000 conditionally issuable shares under convertible notes are excluded from the share count. Service branches PTS Kraków (transport) and BSS Poraj (shared services/headquarters) are not recorded as plants, and the Zawiercie mill replaced in 2024 is not recorded as an operating asset. No independent published free-float percentage was found; the 49.69% free float is derived from filed holdings and the offering result.",
+    "pdf_citations": [
+      {
+        "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+        "page": 17,
+        "pdf_page": 17,
+        "snippet": "PS Holdco Sp. z o.o. (formerly 4 Workers Sp. z o.o.) 129 463 583 55.94 Others 101 957 080 44.06 Total 231 420 663 100.00"
+      },
+      {
+        "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+        "page": 88,
+        "pdf_page": 88,
+        "snippet": "100% udziałów w podmiocie PS HoldCo Sp. z o.o. posiada Przemysław Sztuczkowski"
+      },
+      {
+        "url": "https://bonnier.pl/static/att/emitent/2026-12/20261210_223127_0643922611_FormularzA.pdf",
+        "page": 2,
+        "pdf_page": 2,
+        "snippet": "Zbycie przez PS Holdco Spółka z o.o. 13 920 000 akcji Cognor Holding SA"
+      },
+      {
+        "url": "https://money2.wpcdn.pl/gielda/gpw/espi/65/7360268882068033_1.pdf",
+        "page": 1,
+        "pdf_page": 1,
+        "snippet": "Zawarcie umowy objęcia Akcji oznaczonych jako akcje emisji nr 16"
+      }
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E77",
+      "company_id": "cognor",
+      "event_type": "First nine months 2026 results: revenue PLN 1,859,206k, gross profit PLN 149,758k, operating profit PLN 50,494k, net loss PLN 3,842k, attributable net loss PLN 3,416k",
+      "category": "Operating results",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-11-13",
+      "date_as_of": "Interim financial statements dated 2026-11-13; PDF metadata date 2026-11-12; period ended 2026-09-30",
+      "filing_date": "2026-11-13",
+      "fiscal_year_end": "2026-12-31",
+      "period_end_date": "2026-09-30",
+      "title_original": "Cognor Holding S.A. Skrócone śródroczne skonsolidowane sprawozdanie finansowe na dzień 30 września 2026 r.",
+      "summary_en": "Cognor's unaudited condensed consolidated interim financial statements for the first nine months of 2026 report \"Przychody\" (revenue) of PLN 1,859,206 thousand (prior-year period: PLN 1,634,534 thousand), \"Zysk brutto ze sprzedaży\" (gross profit on sales) of PLN 149,758 thousand (prior: PLN 69,964 thousand), \"Zysk na działalności operacyjnej\" (operating profit) of PLN 50,494 thousand (prior: operating loss PLN 19,675 thousand) and \"(Strata)/zysk netto za okres sprawozdawczy\" (net loss for the reporting period) of PLN 3,842 thousand (prior: net loss PLN 52,860 thousand). \"Zysk/(strata) netto przypadający na: Właścicieli jednostki dominującej\" (net loss attributable to owners of the parent) was PLN 3,416 thousand (prior: PLN 49,970 thousand).",
+      "magnitude_text": "9M 2026 revenue PLN 1,859,206 thousand (up 13.75%), operating profit PLN 50,494 thousand and net loss PLN 3,842 thousand (attributable PLN 3,416 thousand; prior 9M 2025 net loss PLN 52,860 thousand, reduced 92.73%).",
+      "magnitude_pct": 13.75,
+      "magnitude_basis": "9M 2026 revenue growth calculated from stated 9M 2026 and 9M 2025 revenue",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Polish consolidated interim financial statements PDF p.4 checked; title date 2026-11-13, PDF metadata date 2026-11-12.",
+      "thesis_effect": "confirms",
+      "source_url": "https://money2.wpcdn.pl/gielda/gpw/espi/65/7350640030908993_1.pdf",
+      "source_type": "Consolidated interim financial statements (Polish, PDF)",
+      "structured_fields": {
+        "fiscal_year": 2026,
+        "prior_year": 2025,
+        "period_months": 9,
+        "period_end_date": "2026-09-30",
+        "revenue_pln_k": 1859206,
+        "prior_revenue_pln_k": 1634534,
+        "revenue_growth_pct": 13.75,
+        "gross_profit_pln_k": 149758,
+        "prior_gross_profit_pln_k": 69964,
+        "operating_profit_pln_k": 50494,
+        "prior_operating_loss_pln_k": 19675,
+        "net_loss_pln_k": 3842,
+        "prior_net_loss_pln_k": 52860,
+        "net_loss_reduction_pct": 92.73,
+        "attributable_net_loss_pln_k": 3416,
+        "prior_attributable_net_loss_pln_k": 49970
+      },
+      "pdf_citations": [
+        {
+          "url": "https://money2.wpcdn.pl/gielda/gpw/espi/65/7350640030908993_1.pdf",
+          "page": 4,
+          "pdf_page": 4,
+          "snippet": "Przychody 5 617 971 496 330 1 859 206 1 634 534"
+        },
+        {
+          "url": "https://money2.wpcdn.pl/gielda/gpw/espi/65/7350640030908993_1.pdf",
+          "page": 4,
+          "pdf_page": 4,
+          "snippet": "(Strata)/zysk netto za okres sprawozdawczy (9 575) (26 353) (3 842) (52 860)"
+        }
+      ]
+    },
+    {
+      "id": "E78",
+      "company_id": "cognor",
+      "event_type": "FY2025 operations and capacities: 536,215 t crude steel, two melting shops, three rolling mills; 31 Dec 2025 share capital 231,420,663 shares (PS Holdco 129,463,583, 55.94%)",
+      "category": "Operations and assets",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-04-30",
+      "date_as_of": "2025 annual report dated 2026-04-30; PDF metadata date 2026-05-04; financial year ended 2025-12-31",
+      "filing_date": "2026-04-30",
+      "fiscal_year_end": "2025-12-31",
+      "period_end_date": "2025-12-31",
+      "title_original": "Cognor Group 2025 Annual Report and Management Discussion and Analysis: Share Capital, Semi-Finished Steel Products Segment and Finished Steel Products Segment",
+      "summary_en": "Cognor's 2025 annual report states that the Group produced 536,215 tonnes of crude steel in 2025 and owns two steel melting shops in Poland, in Gliwice (Ferrostal) and Stalowa Wola (HSJ), with capacities of 530,000 and 300,000 tonnes (64.6% combined utilisation). It operates three rolling mills in Poland: Cracow (Ferrostal) rebars capacity 400,000 tonnes, Siemianowice Śląskie (Ferrostal) light sections capacity 450,000 tonnes and Stalowa Wola (HSJ) bars capacity 178,000 tonnes; the Zawiercie mill was replaced in Q2 2024. The share capital table at 31 December 2025 shows 231,420,663 shares, of which PS Holdco Sp. z o.o. held 129,463,583 (55.94%) and others 101,957,080 (44.06%); the company also issued 20,000,000 conditionally issuable shares under PLN 100,000,000 convertible notes.",
+      "magnitude_text": "2025 crude steel production 536,215 tonnes; two melting shops (Gliwice 530,000 t, Stalowa Wola 300,000 t; 64.6% combined utilisation); rolling mills Kraków 400,000 t, Siemianowice 450,000 t and Stalowa Wola 178,000 t; 231,420,663 shares at 31 December 2025 with PS Holdco 129,463,583 (55.94%).",
+      "magnitude_pct": 55.94,
+      "magnitude_basis": "PS Holdco shareholding at 31 December 2025 as stated",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English 2025 annual report PDF pp.17, 20 and 21 checked; PDF metadata date 2026-05-04.",
+      "thesis_effect": "watch",
+      "source_url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+      "source_type": "Annual report and management discussion and analysis (English, PDF)",
+      "structured_fields": {
+        "fiscal_year": 2025,
+        "period_end_date": "2025-12-31",
+        "crude_steel_production_t": 536215,
+        "gliwice_capacity_t": 530000,
+        "stalowa_wola_melting_capacity_t": 300000,
+        "combined_melting_utilisation_pct": 64.6,
+        "krakow_rebar_capacity_t": 400000,
+        "siemianowice_light_sections_capacity_t": 450000,
+        "stalowa_wola_bars_capacity_t": 178000,
+        "zawiercie_shutdown_quarter": 2,
+        "zawiercie_shutdown_year": 2024,
+        "total_shares": 231420663,
+        "ps_holdco_shares": 129463583,
+        "ps_holdco_pct": 55.94,
+        "other_shares": 101957080,
+        "other_pct": 44.06,
+        "conditional_shares": 20000000,
+        "convertible_notes_pln": 100000000
+      },
+      "pdf_citations": [
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+          "page": 17,
+          "pdf_page": 17,
+          "snippet": "PS Holdco Sp. z o.o. (formerly 4 Workers Sp. z o.o.) 129 463 583 55.94 Others 101 957 080 44.06 Total 231 420 663 100.00"
+        },
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+          "page": 20,
+          "pdf_page": 20,
+          "snippet": "GLIWICE 530 000 348036 65.7% STALOWA WOLA 300 000 188 178 62.7% Total 830 000 536215 64.6%"
+        },
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+          "page": 21,
+          "pdf_page": 21,
+          "snippet": "SIEMIANOWICE ŚLĄSKIE–light sections 450 000 4 541 0.9% CRACOW–rebars 400 000 297 236 74.3% STALOWA WOLA– bars 178 000 145575 81.8%"
+        }
+      ]
+    },
+    {
+      "id": "E79",
+      "company_id": "cognor",
+      "event_type": "December 2026 equity offering and PS Holdco stake: 27,840,000 new series 16 shares at PLN 4.00 (PLN 111.36m); post-offering 259,260,663 shares, PS Holdco 130,435,462 (50.31%), free float 128,825,201 (49.69%)",
+      "category": "Ownership and capital",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-12-18",
+      "date_as_of": "ESPI 24/2026 subscription summary dated 2026-12-18; Form A and MAR notification dated 2026-12-10; PS Holdco pre-offering total from 2025 annual report p.17",
+      "filing_date": "2026-12-18",
+      "title_original": "GPW ESPI 24/2026 – Podsumowanie subskrypcji akcji emisji nr 16; Formularz A – Zawiadomienie o zmianie stanu posiadania (PS Holdco); Notyfikacja MAR – objęcie akcji emisji nr 16",
+      "summary_en": "Cognor's ESPI 24/2026 subscription summary reports that under the private subscription 27,840,000 series 16 new shares were subscribed at an issue price of PLN 4.00 each, for a total issue value of PLN 111,360,000, with subscription agreements signed on 10-12 December 2026 and a share-capital update statement filed on 14 December 2026. The Polish wording is \"W ramach subskrypcji prywatnej zostało objętych 27.840.000 Akcji Nowej Emisji\" (translation: under the private subscription, 27,840,000 New Issue Shares were subscribed) and \"Cena emisyjna jednej Akcji Nowej Emisji wynosiła 4,00 PLN, a zatem łączna cena emisyjna wszystkich Akcji Nowej Emisji objętych przez inwestorów wyniosła 111.360.000 PLN\" (translation: the issue price of one New Issue Share was PLN 4.00, so the total issue price of all New Issue Shares subscribed by investors was PLN 111,360,000). PS Holdco's Form A notification reports \"Zbycie przez PS Holdco Spółka z o.o. 13 920 000 akcji Cognor Holding SA\" (translation: sale by PS Holdco Sp. z o.o. of 13,920,000 Cognor Holding S.A. shares), reducing its holding from 130,435,462 shares (56.36%) to 116,515,462 shares (50.35%). PS Holdco's MAR notification reports \"Zawarcie umowy objęcia Akcji oznaczonych jako akcje emisji nr 16\" (translation: conclusion of an agreement to subscribe for shares designated as series 16 shares) at \"Cena Wolumen 4 PLN 13920000\" (price PLN 4, volume 13,920,000), restoring PS Holdco's holding to 130,435,462 shares. With the 31 December 2025 total of 231,420,663 shares plus 27,840,000 new shares, post-offering total shares are 259,260,663; PS Holdco holds 130,435,462 (50.31%) and free float is 128,825,201 shares (49.69%).",
+      "magnitude_text": "New series 16 shares 27,840,000 at PLN 4.00 (PLN 111,360,000); post-offering total 259,260,663 shares; PS Holdco 130,435,462 (50.31%); free float 128,825,201 (49.69%).",
+      "magnitude_pct": 50.31,
+      "magnitude_basis": "PS Holdco post-offering shares / post-offering total shares (derived)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "GPW ESPI 24/2026 HTML read 2026-12-26; Form A PDF p.2 and MAR notification PDF p.1 read; PS Holdco 100% owner confirmed in 2025 consolidated financial statements PDF p.88; PS pre-offering total from 2025 annual report p.17.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.gpw.pl/komunikat?geru_id=502916&title=Podsumowanie+subskrypcji+akcji+emisji+nr+16",
+      "source_type": "GPW ESPI 24/2026 subscription summary (Polish, HTML) with Form A and MAR notification PDFs",
+      "extra_sources": [
+        {
+          "label": "PS Holdco Form A shareholding notification, 10 December 2026 (PDF)",
+          "url": "https://bonnier.pl/static/att/emitent/2026-12/20261210_223127_0643922611_FormularzA.pdf",
+          "date": "2026-12-10"
+        },
+        {
+          "label": "PS Holdco MAR management transaction notification, 10 December 2026 (PDF)",
+          "url": "https://money2.wpcdn.pl/gielda/gpw/espi/65/7360268882068033_1.pdf",
+          "date": "2026-12-10"
+        },
+        {
+          "label": "Cognor Group 2025 Annual Report share capital table (PDF)",
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+          "date": "2026-04-30"
+        }
+      ],
+      "structured_fields": {
+        "report_no": 24,
+        "report_year": 2026,
+        "series_number": 16,
+        "new_shares": 27840000,
+        "issue_price_pln": 4.0,
+        "gross_proceeds_pln": 111360000,
+        "subscription_start_day": 10,
+        "subscription_end_day": 12,
+        "capital_statement_day": 14,
+        "sale_shares": 13920000,
+        "ps_shares_before_sale": 130435462,
+        "ps_pct_before_sale": 56.36,
+        "ps_shares_after_sale": 116515462,
+        "ps_pct_after_sale": 50.35,
+        "ps_subscribed_shares": 13920000,
+        "ps_shares_post_offering": 130435462,
+        "pre_offering_total_shares": 231420663,
+        "post_offering_total_shares": 259260663,
+        "ps_pct_post_offering": 50.31,
+        "free_float_shares": 128825201,
+        "free_float_pct": 49.69,
+        "prior_year_end_date": "2025-12-31",
+        "quoted_share_count_millions": 27.84,
+        "quoted_issue_price_groszy": 400
+      },
+      "pdf_citations": [
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+          "page": 17,
+          "pdf_page": 17,
+          "snippet": "PS Holdco Sp. z o.o. (formerly 4 Workers Sp. z o.o.) 129 463 583 55.94 Others 101 957 080 44.06 Total 231 420 663 100.00"
+        },
+        {
+          "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+          "page": 88,
+          "pdf_page": 88,
+          "snippet": "100% udziałów w podmiocie PS HoldCo Sp. z o.o. posiada Przemysław Sztuczkowski"
+        },
+        {
+          "url": "https://bonnier.pl/static/att/emitent/2026-12/20261210_223127_0643922611_FormularzA.pdf",
+          "page": 2,
+          "pdf_page": 2,
+          "snippet": "Zbycie przez PS Holdco Spółka z o.o. 13 920 000 akcji Cognor Holding SA"
+        },
+        {
+          "url": "https://money2.wpcdn.pl/gielda/gpw/espi/65/7360268882068033_1.pdf",
+          "page": 1,
+          "pdf_page": 1,
+          "snippet": "Zawarcie umowy objęcia Akcji oznaczonych jako akcje emisji nr 16"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "cognor-stalowa-wola-steelworks",
+        "company_id": "cognor",
+        "name": "Cognor HSJ Stalowa Wola steelworks and rolling mill (Huta Stalowa Wola)",
+        "location": "ul. Eugeniusza Kwiatkowskiego 1, 37-450 Stalowa Wola, Poland",
+        "asset_type": "Electric-arc steelworks and bar/special-plate rolling mill",
+        "source": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+        "source_note": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział HSJ w Stalowej Woli, ul. Eugeniusza Kwiatkowskiego 1, 37-450 Stalowa Wola\" (HSJ branch in Stalowa Wola). The 2025 annual report PDF p.20 gives the Stalowa Wola melting shop 300,000 t billet capacity and p.21 gives the Stalowa Wola bars mill 178,000 t capacity (2025 production 145,575 t, 81.8% utilisation). Official HSJ Stalowa Wola contact page gives GPS directions for the works loading yard (50.553025 N, 22.049997 E); recorded as the works point, not the plant polygon.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+            "page": 10,
+            "pdf_page": 10,
+            "snippet": "Oddział HSJ w Stalowej Woli, ul. Eugeniusza Kwiatkowskiego 1, 37-450 Stalowa Wola"
+          },
+          {
+            "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+            "page": 20,
+            "pdf_page": 20,
+            "snippet": "STALOWA WOLA 300 000 188 178 62.7%"
+          },
+          {
+            "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+            "page": 21,
+            "pdf_page": 21,
+            "snippet": "STALOWA WOLA– bars 178 000 145575 81.8%"
+          }
+        ],
+        "lat": 50.553025,
+        "lon": 22.049997,
+        "coord_source": "Official site map / contact page GPS directions for the HSJ Stalowa Wola works loading yard",
+        "coord_source_url": "https://www.hsjsa.pl/en/contacts"
+      },
+      "check": {
+        "status": "checked",
+        "lat": 50.553025,
+        "lon": 22.049997,
+        "point_source": "Official site map / contact page GPS directions for the HSJ Stalowa Wola works loading yard",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 54,
+          "scenes_under_30pct_cloud": 10,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2A_34UEB_20261226_1_L2A",
+            "datetime": "2026-12-26T09:46:23.552000Z",
+            "cloud_cover": 99.999547,
+            "platform": "sentinel-2a"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2A_34UEB_20261027_1_L2A",
+            "datetime": "2026-10-27T09:46:31.786000Z",
+            "cloud_cover": 1.43629,
+            "platform": "sentinel-2a"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 209,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 3,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 13,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-01-18"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 14,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            },
+            {
+              "month": "2026-03",
+              "scenes": 19,
+              "clear_scenes": 9,
+              "latest_clear_date": "2026-03-18"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 18,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-04-30"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 18,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-05-23"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 18,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-06-29"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 18,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-07-29"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 19,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-08-26"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 19,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-09-30"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 18,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-10-27"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 18,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-11-29"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 17,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-12-01"
+            }
+          ],
+          "latest_clear_date": "2026-12-01",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 18,
+            "our_scenes_in_window": 18,
+            "our_clear_scenes": 2,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    },
+    {
+      "asset": {
+        "id": "cognor-gliwice-steelworks",
+        "company_id": "cognor",
+        "name": "Cognor Ferrostal Gliwice steelworks (Ferrostal Łabędy)",
+        "location": "ul. Anny Jagielonki 47, 44-109 Gliwice, Poland",
+        "asset_type": "Electric-arc steel melting shop (billets)",
+        "source": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+        "source_note": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Ferrostal Łabędy w Gliwicach, ul. Anny Jagielonki 47, 44-109 Gliwice\". The 2025 annual report PDF p.20 gives the Gliwice melting shop 530,000 t billet capacity and 2025 production of 348,036 t (65.7% utilisation). Published address found (ul. Anny Jagielonki 47, 44-109 Gliwice, Poland); OpenStreetMap Nominatim returned no match, so not geocoded.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+            "page": 10,
+            "pdf_page": 10,
+            "snippet": "Oddział Ferrostal Łabędy w Gliwicach, ul. Anny Jagielonki 47, 44-109 Gliwice"
+          },
+          {
+            "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+            "page": 20,
+            "pdf_page": 20,
+            "snippet": "GLIWICE 530 000 348036 65.7%"
+          }
+        ],
+        "unchecked_reason": "published_address_not_resolved",
+        "unchecked_note": "Published street address in the 2025 consolidated financial statements (ul. Anny Jagielonki 47, 44-109 Gliwice); OpenStreetMap Nominatim returned no match, so the asset is not geocoded."
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "published_address_not_resolved",
+        "note": "Published street address in the 2025 consolidated financial statements (ul. Anny Jagielonki 47, 44-109 Gliwice); OpenStreetMap Nominatim returned no match, so the asset is not geocoded."
+      }
+    },
+    {
+      "asset": {
+        "id": "cognor-krakow-rolling-mill",
+        "company_id": "cognor",
+        "name": "Cognor Ferrostal Kraków rebar rolling mill (PROFIL)",
+        "location": "ul. Ujastek 1, 31-752 Kraków, Poland",
+        "asset_type": "Rebar rolling mill",
+        "source": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+        "source_note": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Ferrostal Łabędy w Krakowie, ul. Ujastek 1, 31-752 Kraków\". The 2025 annual report PDF p.21 gives the Cracow rebar mill 400,000 t capacity and 2025 production of 297,236 t (74.3% utilisation). Published address in the 2025 consolidated financial statements (ul. Ujastek 1, 31-752 Kraków) geocoded once with OpenStreetMap Nominatim (ODbL); point is the street-address centroid, not the plant polygon.",
+        "geocode_query": "Ujastek 1, Kraków, Poland",
+        "pdf_citations": [
+          {
+            "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+            "page": 10,
+            "pdf_page": 10,
+            "snippet": "Oddział Ferrostal Łabędy w Krakowie, ul. Ujastek 1, 31-752 Kraków"
+          },
+          {
+            "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+            "page": 21,
+            "pdf_page": 21,
+            "snippet": "CRACOW–rebars 400 000 297 236 74.3%"
+          }
+        ]
+      },
+      "check": {
+        "status": "checked",
+        "geocoded": {
+          "lat": 50.0786698,
+          "lon": 20.0902189,
+          "matched": "ArcelorMittal Oddział w Krakowie, 1, Ujastek, Krzesławice, Wzgórza Krzesławickie, Kraków, województwo małopolskie, 31-752, Polska",
+          "source": "OpenStreetMap Nominatim (ODbL)",
+          "query": "Ujastek 1, Kraków, Poland"
+        },
+        "lat": 50.0786698,
+        "lon": 20.0902189,
+        "point_source": "OpenStreetMap Nominatim (ODbL)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 52,
+          "scenes_under_30pct_cloud": 15,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2A_34UDA_20261226_1_L2A",
+            "datetime": "2026-12-26T09:46:43.748000Z",
+            "cloud_cover": 99.96677,
+            "platform": "sentinel-2a"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2B_34UDA_20261023_0_L2A",
+            "datetime": "2026-10-23T09:56:39.893000Z",
+            "cloud_cover": 0.004261,
+            "platform": "sentinel-2b"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 202,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 3,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 14,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-01-21"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 11,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-02-12"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 17,
+              "clear_scenes": 9,
+              "latest_clear_date": "2026-03-22"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 18,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-04-30"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 19,
+              "clear_scenes": 8,
+              "latest_clear_date": "2026-05-26"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 18,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-06-30"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 18,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-07-30"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 21,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-08-24"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 17,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-09-30"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 18,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-10-27"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 16,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-11-29"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 15,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-12-02"
+            }
+          ],
+          "latest_clear_date": "2026-12-02",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 18,
+            "our_scenes_in_window": 18,
+            "our_clear_scenes": 3,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    },
+    {
+      "asset": {
+        "id": "cognor-siemianowice-rolling-mill",
+        "company_id": "cognor",
+        "name": "Cognor Ferrostal Siemianowice Śląskie light-sections mill",
+        "location": "ul. Pawła Stalmacha 8, 41-106 Siemianowice Śląskie, Poland",
+        "asset_type": "Light-sections rolling mill",
+        "source": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+        "source_note": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Ferrostal w Siemianowicach Śląskich, ul. Pawła Stalmacha 8, 41-106 Siemianowice Śląskie\". The 2025 annual report PDF p.21 gives the Siemianowice Śląskie light-sections mill 450,000 t capacity and 2025 production of 4,541 t (0.9% utilisation; the mill replaced the Zawiercie mill in Q2 2024). Published address in the 2025 consolidated financial statements (ul. Pawła Stalmacha 8, 41-106 Siemianowice Śląskie) geocoded once with OpenStreetMap Nominatim (ODbL); point is the street-address centroid, not the plant polygon.",
+        "geocode_query": "Pawła Stalmacha 8, Siemianowice Śląskie, Poland",
+        "pdf_citations": [
+          {
+            "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+            "page": 10,
+            "pdf_page": 10,
+            "snippet": "Oddział Ferrostal w Siemianowicach Śląskich, ul. Pawła Stalmacha 8, 41-106 Siemianowice Śląskie"
+          },
+          {
+            "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+            "page": 21,
+            "pdf_page": 21,
+            "snippet": "SIEMIANOWICE ŚLĄSKIE–light sections 450 000 4 541 0.9%"
+          }
+        ]
+      },
+      "check": {
+        "status": "checked",
+        "geocoded": {
+          "lat": 50.2897754,
+          "lon": 19.0423626,
+          "matched": "8, Pawła Stalmacha, Sadzawki, Centrum, Siemianowice Śląskie, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 40-959, Polska",
+          "source": "OpenStreetMap Nominatim (ODbL)",
+          "query": "Pawła Stalmacha 8, Siemianowice Śląskie, Poland"
+        },
+        "lat": 50.2897754,
+        "lon": 19.0423626,
+        "point_source": "OpenStreetMap Nominatim (ODbL)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 50,
+          "scenes_under_30pct_cloud": 19,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2B_33UYR_20261222_0_L2A",
+            "datetime": "2026-12-22T09:56:48.310000Z",
+            "cloud_cover": 99.926978,
+            "platform": "sentinel-2b"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2C_33UYR_20260928_0_L2A",
+            "datetime": "2026-09-28T09:56:47.731000Z",
+            "cloud_cover": 0.772894,
+            "platform": "sentinel-2c"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 199,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 2,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 14,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-01-21"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 10,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            },
+            {
+              "month": "2026-03",
+              "scenes": 16,
+              "clear_scenes": 8,
+              "latest_clear_date": "2026-03-22"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 18,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-04-23"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 20,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-05-26"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 18,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-06-30"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 18,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-07-30"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 22,
+              "clear_scenes": 8,
+              "latest_clear_date": "2026-08-24"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 17,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-09-30"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 18,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-10-28"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 14,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-11-29"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 14,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-12-17"
+            }
+          ],
+          "latest_clear_date": "2026-12-17",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 18,
+            "our_scenes_in_window": 18,
+            "our_clear_scenes": 6,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    },
+    {
+      "asset": {
+        "id": "cognor-katowice-om-szopienice-nonferrous-plant",
+        "company_id": "cognor",
+        "name": "Cognor OM Szopienice non-ferrous metals plant (Katowice)",
+        "location": "ul. Ks. mjra K. Woźniaka 24, 40-389 Katowice, Poland",
+        "asset_type": "Non-ferrous metals plant (brass bars and aluminium alloys)",
+        "source": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+        "source_note": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział OM Szopienice w Katowicach, ul. Ks. mjra K. Woźniaka 24, 40-389 Katowice\". The 2025 annual report PDF p.18 describes the non-ferrous metals products division as production of brass bars and aluminium alloys from non-ferrous scrap metal. Published address in the 2025 consolidated financial statements (ul. Ks. mjra K. Woźniaka 24, 40-389 Katowice) geocoded once with OpenStreetMap Nominatim (ODbL); point is the street-address centroid, not the plant polygon.",
+        "geocode_query": "Księdza Karola Woźniaka 24, Katowice, Poland",
+        "pdf_citations": [
+          {
+            "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+            "page": 10,
+            "pdf_page": 10,
+            "snippet": "Oddział OM Szopienice w Katowicach, ul. Ks. mjra K. Woźniaka 24, 40-389 Katowice"
+          },
+          {
+            "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+            "page": 18,
+            "pdf_page": 18,
+            "snippet": "production of non-ferrous metals products division – including the production of brass bars and aluminium alloys from non-ferrous scrap metal"
+          }
+        ]
+      },
+      "check": {
+        "status": "checked",
+        "geocoded": {
+          "lat": 50.2572437,
+          "lon": 19.1013529,
+          "matched": "24, Księdza majora Karola Woźniaka, Wilhelmina, Szopienice, Szopienice-Burowiec, Katowice, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 40-389, Polska",
+          "source": "OpenStreetMap Nominatim (ODbL)",
+          "query": "Księdza Karola Woźniaka 24, Katowice, Poland"
+        },
+        "lat": 50.2572437,
+        "lon": 19.1013529,
+        "point_source": "OpenStreetMap Nominatim (ODbL)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 86,
+          "scenes_under_30pct_cloud": 30,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2A_33UYR_20261226_1_L2A",
+            "datetime": "2026-12-26T09:46:48.165000Z",
+            "cloud_cover": 99.076629,
+            "platform": "sentinel-2a"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2A_33UYR_20261017_0_L2A",
+            "datetime": "2026-10-17T09:47:00.247000Z",
+            "cloud_cover": 0.027603,
+            "platform": "sentinel-2a"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 363,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 4,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 23,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-01-21"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 18,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            },
+            {
+              "month": "2026-03",
+              "scenes": 34,
+              "clear_scenes": 16,
+              "latest_clear_date": "2026-03-22"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 36,
+              "clear_scenes": 15,
+              "latest_clear_date": "2026-04-30"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 35,
+              "clear_scenes": 11,
+              "latest_clear_date": "2026-05-28"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 33,
+              "clear_scenes": 11,
+              "latest_clear_date": "2026-06-30"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 31,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-07-30"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 38,
+              "clear_scenes": 13,
+              "latest_clear_date": "2026-08-28"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 35,
+              "clear_scenes": 10,
+              "latest_clear_date": "2026-09-30"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 34,
+              "clear_scenes": 13,
+              "latest_clear_date": "2026-10-28"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 22,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-11-29"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 24,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-12-17"
+            }
+          ],
+          "latest_clear_date": "2026-12-17",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 30,
+            "our_scenes_in_window": 30,
+            "our_clear_scenes": 9,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    },
+    {
+      "asset": {
+        "id": "cognor-wroclaw-zlomrex-scrap-yard",
+        "company_id": "cognor",
+        "name": "Cognor Złomrex Wrocław scrap processing and trading yard",
+        "location": "ul. Piłsudskiego 49-57, 50-032 Wrocław, Poland",
+        "asset_type": "Scrap processing and trading yard",
+        "source": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+        "source_note": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Złomrex we Wrocławiu, ul. Piłsudskiego 49-57, 50-032 Wrocław\" and says Złomrex operates scrap collection points in 14 listed cities. The 2025 annual report PDF p.18 says scrap operations are conducted by the Złomrex business unit and that the Group owns a network of 15 scrap branches. Published address in the 2025 consolidated financial statements (ul. Piłsudskiego 49-57, 50-032 Wrocław) geocoded once with OpenStreetMap Nominatim (ODbL); point is the street centroid (Nominatim matched the street, not the building), not the plant polygon.",
+        "geocode_query": "Piłsudskiego 49-57, Wrocław, Poland",
+        "pdf_citations": [
+          {
+            "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+            "page": 10,
+            "pdf_page": 10,
+            "snippet": "Oddział Złomrex we Wrocławiu, ul. Piłsudskiego 49-57, 50-032 Wrocław"
+          },
+          {
+            "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-Group-2025-Annual-Report-and-Management-Discussion-and-Analysis.pdf",
+            "page": 18,
+            "pdf_page": 18,
+            "snippet": "Scrap operations are conducted by Złomrex business unit (branch)."
+          }
+        ]
+      },
+      "check": {
+        "status": "checked",
+        "geocoded": {
+          "lat": 51.1056939,
+          "lon": 17.0216585,
+          "matched": "Marszałka Józefa Piłsudskiego, Przedmieście Świdnickie, Wrocław, województwo dolnośląskie, 50-049, Polska",
+          "source": "OpenStreetMap Nominatim (ODbL)",
+          "query": "Piłsudskiego 49-57, Wrocław, Poland"
+        },
+        "lat": 51.1056939,
+        "lon": 17.0216585,
+        "point_source": "OpenStreetMap Nominatim (ODbL)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 52,
+          "scenes_under_30pct_cloud": 14,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2B_33UXS_20261225_0_L2A",
+            "datetime": "2026-12-25T10:06:34.468000Z",
+            "cloud_cover": 98.581737,
+            "platform": "sentinel-2b"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2B_33UXS_20261115_0_L2A",
+            "datetime": "2026-11-15T10:06:33.196000Z",
+            "cloud_cover": 0.028305,
+            "platform": "sentinel-2b"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 201,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 3,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 12,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-01-21"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 14,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-02-28"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 16,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-03-22"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 18,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-04-29"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 19,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-05-29"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 18,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-06-30"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 18,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-07-30"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 19,
+              "clear_scenes": 9,
+              "latest_clear_date": "2026-08-27"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 17,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-09-28"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 19,
+              "clear_scenes": 8,
+              "latest_clear_date": "2026-10-26"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 16,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-11-29"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 15,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-12-02"
+            }
+          ],
+          "latest_clear_date": "2026-12-02",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 18,
+            "our_scenes_in_window": 18,
+            "our_clear_scenes": 3,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    },
+    {
+      "asset": {
+        "id": "cognor-jap-bystrice-graphite-plant",
+        "company_id": "cognor",
+        "name": "JAP Industries Bystřice graphite products and refractories plant",
+        "location": "Bystřice 1260, 739 95 Bystřice, Czech Republic",
+        "asset_type": "Graphite products, metallurgical briquettes and refractory plant",
+        "source": "https://www.jap.cz/kontakt",
+        "source_note": "Official JAP INDUSTRIES s.r.o. contact page read 2026-12-26 gives the Bystřice premises at Bystřice 1260, 739 95, Czech Republic and the GPS address 49°37'48.624\" N, 18°43'19.194\" E = 49.630173 N, 18.721998 E. The official company page says the Bystřice premises contain production of metallurgical briquettes, graphite carburizers, graphite products and refractory prefabricated products. Cognor 2025 consolidated financial statements PDF p.10 lists JAP Industries s.r.o. as a 100%-owned Czech subsidiary.",
+        "geocode_query": null,
+        "coord_source": "Official JAP INDUSTRIES s.r.o. contact page GPS coordinates (official site map)",
+        "lat": 49.630173,
+        "lon": 18.721998,
+        "pdf_citations": [
+          {
+            "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+            "page": 10,
+            "pdf_page": 10,
+            "snippet": "JAP INDUSTRIES s.r.o."
+          },
+          {
+            "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+            "page": 10,
+            "pdf_page": 10,
+            "snippet": "Czechy 100% 2023-01-01"
+          }
+        ]
+      },
+      "check": {
+        "status": "checked",
+        "lat": 49.630173,
+        "lon": 18.721998,
+        "point_source": "Official JAP INDUSTRIES s.r.o. contact page GPS coordinates (official site map)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 75,
+          "scenes_under_30pct_cloud": 27,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2B_34UCV_20261222_0_L2A",
+            "datetime": "2026-12-22T09:57:00.661000Z",
+            "cloud_cover": 99.425483,
+            "platform": "sentinel-2b"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2A_34UCV_20260930_1_L2A",
+            "datetime": "2026-09-30T09:57:12.378000Z",
+            "cloud_cover": 0.085945,
+            "platform": "sentinel-2a"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 294,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 3,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 21,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-01-21"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 15,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            },
+            {
+              "month": "2026-03",
+              "scenes": 24,
+              "clear_scenes": 11,
+              "latest_clear_date": "2026-03-22"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 27,
+              "clear_scenes": 8,
+              "latest_clear_date": "2026-04-23"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 30,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-05-26"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 27,
+              "clear_scenes": 10,
+              "latest_clear_date": "2026-06-30"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 26,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-07-30"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 30,
+              "clear_scenes": 12,
+              "latest_clear_date": "2026-08-24"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 25,
+              "clear_scenes": 11,
+              "latest_clear_date": "2026-09-30"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 27,
+              "clear_scenes": 11,
+              "latest_clear_date": "2026-10-28"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 21,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-11-29"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 21,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-12-17"
+            }
+          ],
+          "latest_clear_date": "2026-12-17",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 27,
+            "our_scenes_in_window": 27,
+            "our_clear_scenes": 7,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    },
+    {
+      "asset": {
+        "id": "cognor-jap-trinec-graphite-plant",
+        "company_id": "cognor",
+        "name": "JAP Industries Třinec-Konská graphite electrode plant",
+        "location": "Konská 744, 739 61 Třinec-Konská, Czech Republic",
+        "asset_type": "Graphite electrode and graphite products plant",
+        "source": "https://www.jap.cz/kontakt",
+        "source_note": "Official JAP INDUSTRIES s.r.o. contact page read 2026-12-26 gives the Třinec-Konská premises at Třinec, Konská 744, 739 61, Czech Republic and the GPS address 49°42'17.826\" N, 18°38'2.505\" E = 49.704952 N, 18.634029 E. The official company page says the Třinec-Konská premises concentrate production of impregnated graphite electrodes, metallurgical briquettes and graphite pellets. Cognor 2025 consolidated financial statements PDF p.10 lists JAP Industries s.r.o. as a 100%-owned Czech subsidiary.",
+        "geocode_query": null,
+        "coord_source": "Official JAP INDUSTRIES s.r.o. contact page GPS coordinates (official site map)",
+        "lat": 49.704952,
+        "lon": 18.634029,
+        "pdf_citations": [
+          {
+            "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+            "page": 10,
+            "pdf_page": 10,
+            "snippet": "JAP INDUSTRIES s.r.o."
+          },
+          {
+            "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
+            "page": 10,
+            "pdf_page": 10,
+            "snippet": "Czechy 100% 2023-01-01"
+          }
+        ]
+      },
+      "check": {
+        "status": "checked",
+        "lat": 49.704952,
+        "lon": 18.634029,
+        "point_source": "Official JAP INDUSTRIES s.r.o. contact page GPS coordinates (official site map)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 50,
+          "scenes_under_30pct_cloud": 19,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2B_33UYR_20261222_0_L2A",
+            "datetime": "2026-12-22T09:56:48.310000Z",
+            "cloud_cover": 99.926978,
+            "platform": "sentinel-2b"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2C_33UYR_20260928_0_L2A",
+            "datetime": "2026-09-28T09:56:47.731000Z",
+            "cloud_cover": 0.772894,
+            "platform": "sentinel-2c"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 199,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 2,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 14,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-01-21"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 10,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            },
+            {
+              "month": "2026-03",
+              "scenes": 16,
+              "clear_scenes": 8,
+              "latest_clear_date": "2026-03-22"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 18,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-04-23"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 20,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-05-26"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 18,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-06-30"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 18,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-07-30"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 22,
+              "clear_scenes": 8,
+              "latest_clear_date": "2026-08-24"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 17,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-09-30"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 18,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-10-28"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 14,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-11-29"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 14,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-12-17"
+            }
+          ],
+          "latest_clear_date": "2026-12-17",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 18,
+            "our_scenes_in_window": 18,
+            "our_clear_scenes": 6,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

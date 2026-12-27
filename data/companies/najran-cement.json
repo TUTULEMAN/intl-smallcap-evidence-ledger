@@ -1,0 +1,418 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "najran-cement",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "najran-cement",
+    "name": "Najran Cement Company",
+    "local_name": "شركة أسمنت نجران",
+    "ticker": "3002",
+    "exchange": "Tadawul",
+    "country": "Saudi Arabia",
+    "region": "Middle East",
+    "sector": "Cement",
+    "lifecycle": "Mature / cyclical",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "766.70",
+      "unit": "SAR m",
+      "as_of": "2026-12-24",
+      "source": "https://www.saudiexchange.sa/Resources/Reports-v2/DetailedDaily_en.html",
+      "note": "Saudi Exchange Detailed Daily report for 24 December 2026, row '3002 NAJRAN CEMENT 4.45 4.53 4.45 4.51 0.22 % 66,337 298,526.11 265 766,700,000.00': closing price SAR 4.51 per ordinary share and official market value SAR 766,700,000.00. 24 December 2026 is the last session before 26 December 2026 (2 days before); the next session is 27 December 2026. Market cap 170,000,000 ordinary shares x SAR 4.51 = SAR 766.70 million, matched by the exchange's SAR 766,700,000.00 rounded to SAR 0.01 million; ordinary shares of SAR 10 each per the 9M 2026 share capital note. The scripted fetch received an HTTP 403 page; the report was saved and read in a browser session.",
+      "value_check": {
+        "price_local": 4.51,
+        "price_as_of": "2026-12-24",
+        "share_count": 170000000,
+        "rounding_m": 0.01
+      }
+    },
+    "share_count": {
+      "value": 170000000,
+      "unit": "shares",
+      "as_of": "2026-09-30",
+      "source": "https://ir.feedgfm.com/filecontent//77F2F5B8-C8BD-4AC7-8FED-E436602914B3.pdf",
+      "note": "Interim condensed consolidated financial information for the period ended 30 September 2026, share capital note 10.1 (PDF p.14): authorized share capital comprised 170 million ordinary shares of SAR 10 each, all issued and fully paid. Note 10.2 (PDF p.14) reports 5,240,000 treasury shares bought for SAR 43.8 million and held as treasury shares. The Saudi Exchange share buy-back page (last update 30 September 2026, settled 4 October 2026) reports 5,240,000 treasury shares (3.08%) and free float of 164,760,000 shares (96.92%); the detailed daily report lists 170,000,000 shares and market value SAR 766,700,000.00, which uses total shares including treasury shares."
+    },
+    "controlling_holder": {
+      "name": "No single controlling holder; largest disclosed holder خالد محمد عبدالله البراك (Khalid Mohammed Abdullah Al-Barak) 9.18%",
+      "stake_pct": "None (no controlling holder; largest disclosed holder 9.18%)",
+      "as_of": "2026-12-09",
+      "source": "https://www.saudiexchange.sa/Resources/Reports-v2/MajorStakeHoldersPage_en.html",
+      "note": "Saudi Exchange major shareholders page (last update 9 December 2026, شركة أسمنت نجران / Najran Cement Company) lists one holder above the 5% threshold: خالد محمد عبدالله البراك (Khalid Mohammed Abdullah Al-Barak) with 9.18%. No controlling shareholder is reported on the page. The largest holder's 9.18% sits inside the free float; no controlling holder is disclosed in the free filings read. Scripted fetch received HTTP 403; the page was saved and read in a browser session."
+    },
+    "free_float": {
+      "value": "96.92%",
+      "as_of": "2026-09-30",
+      "source": "https://www.saudiexchange.sa/Resources/Reports-v2/ShareBuyback_en.html",
+      "note": "(derived) Total ordinary shares 170,000,000 minus treasury shares 5,240,000 = free float 164,760,000 shares = 96.92%; non-public block is the 5,240,000 treasury shares (3.08%, stated on the Saudi Exchange share buy-back page last updated 30 September 2026 and settled 4 October 2026). Check: 164,760,000 + 5,240,000 = 170,000,000; 96.92% + 3.08% = 100.00%. No controlling holder is reported, so treasury shares are the only non-public block. The 9M 2026 statement reports 5.24 million treasury shares bought for SAR 43.8 million and held at 30 September 2026. Scripted fetch of the buy-back page received HTTP 403; the page was saved and read in a browser session."
+    },
+    "ownership_check": {
+      "free_float_shares": 164760000,
+      "non_public_shares": 5240000,
+      "total_shares": 170000000,
+      "non_public_pct": 3.08,
+      "no_controlling_holder": true,
+      "rounding_pp": 0.01
+    },
+    "listing_check": {
+      "status": "Listed and trading on Tadawul (3002); no suspension, delisting notice or active takeover offer found",
+      "as_of": "2026-12-26",
+      "source": "https://www.saudiexchange.sa/Resources/Reports-v2/MajorStakeHoldersPage_en.html",
+      "note": "Saudi Exchange Detailed Daily report for 24 December 2026 is the last session before 26 December 2026 and shows symbol 3002 NAJRAN CEMENT trading at SAR 4.51 per ordinary share with volume 66,337 shares. The Saudi Exchange major shareholders page (last update 9 December 2026) lists one holder above 5%, خالد محمد عبدالله البراك (Khalid Mohammed Abdullah Al-Barak), at 9.18%, with no controlling shareholder. The issuer announcements page read on 26 December 2026 shows the latest announcement dated 24 November 2026: the board approved signing a non-binding memorandum of understanding to acquire Meyar Alassasat Ready-Mix Concrete; this is an acquisition target for Najran, not an offer for Najran shares. No suspension, delisting notice or active offer for Najran was found on the exchange pages checked."
+    },
+    "thesis": "Najran Cement is a Saudi cement producer with an integrated plant near Najran and a grinding unit at Aakfah; 9M 2026 sales fell 6.6% to SAR 357.5 million and swung to a net loss of SAR 2.4 million on a Q3 loss of SAR 14.4 million, while the balance sheet at 30 September 2026 remains equity-funded (total equity SAR 2,032.6 million) and the only non-public block is 5,240,000 treasury ordinary shares (3.08%), leaving free float at 96.92%.",
+    "kill_criteria": [
+      "Cement demand or prices in southern Saudi Arabia weaken further and 9M 2026 losses continue into FY2026, with Q4 2026 and FY2026 results confirming negative net profit.",
+      "The 24 November 2026 non-binding MoU to acquire Meyar Alassasat Ready-Mix Concrete becomes a large debt-funded or dilutive transaction, or related-party terms consume the SAR 2.03 billion equity base at 30 September 2026.",
+      "Zakat, finance costs or working-capital needs reduce cash of SAR 12.6 million at 30 September 2026 or force borrowing that undermines the balance sheet, or the treasury-share holding changes the free float materially."
+    ],
+    "assets": [
+      "najran-cement-sultana-plant",
+      "najran-cement-akfah-grinding-unit"
+    ],
+    "not_verified": "No controlling shareholder is reported on the Saudi Exchange major shareholders page; the largest holder is 9.18%. No coordinates or street addresses are published for the Sulttana integrated plant or the Akfah grinding unit, so both assets are recorded without coordinates and not geocoded. FY2025 revenue by plant, current plant-level utilisation and the status of the 24 November 2026 non-binding acquisition MoU after 26 December 2026 are not verified. The scripted fetch of Saudi Exchange pages received HTTP 403; those pages were read from saved browser copies. Plant-level or segment profit for 9M 2026 is not disclosed in the interim statement read.",
+    "pdf_citations": [
+      {
+        "url": "https://ir.feedgfm.com/filecontent//77F2F5B8-C8BD-4AC7-8FED-E436602914B3.pdf",
+        "page": 14,
+        "pdf_page": 14,
+        "snippet": "The authorized share capital of the Company comprised 170 million ordinary shares"
+      },
+      {
+        "url": "https://ir.feedgfm.com/filecontent//77F2F5B8-C8BD-4AC7-8FED-E436602914B3.pdf",
+        "page": 14,
+        "pdf_page": 14,
+        "snippet": "The Company purchased 5.24 million shares worth"
+      }
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E83",
+      "company_id": "najran-cement",
+      "event_type": "Listing check, major shareholders update, share buy-back and issuer announcement: listed and trading, largest holder 9.18%, no controlling shareholder, 5,240,000 treasury shares (3.08%), free float 164,760,000 shares (96.92%)",
+      "category": "Listing and ownership",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-12-09",
+      "date_as_of": "Saudi Exchange major shareholders page last updated 2026-12-09; Detailed Daily report for 2026-12-24 and issuer announcement page read 2026-12-26",
+      "filing_date": "2026-12-09",
+      "fiscal_year_end": "2026-12-31",
+      "period_end_date": "2026-12-09",
+      "title_original": "شركة أسمنت نجران (Najran Cement Company) - Tadawul major shareholders page, share buy-back page, Detailed Daily report and issuer announcement page",
+      "summary_en": "Listing check first: Najran Cement Company (Tadawul: 3002) is listed and trading. The Saudi Exchange Detailed Daily report for 24 December 2026 is the last session before 26 December 2026 (next session 27 December 2026) and shows NAJRAN CEMENT closing at SAR 4.51 per ordinary share with 66,337 shares traded. The issuer announcement page shows a board decision on 24 November 2026 to sign a non-binding memorandum of understanding to acquire Meyar Alassasat Ready-Mix Concrete, a target acquisition rather than an offer for Najran. The Saudi Exchange major shareholders page (last update 9 December 2026) lists one holder above 5%: Khalid Mohammed Abdullah Al-Barak (خالد محمد عبدالله البراك) with 9.18%; no controlling shareholder is reported. The share buy-back page (last update 30 September 2026, settled 4 October 2026) reports 5,240,000 treasury ordinary shares (3.08%), leaving free float of 164,760,000 ordinary shares (96.92%) out of 170,000,000 ordinary shares.",
+      "magnitude_text": "Listed and trading; close SAR 4.51 per ordinary share on 24 December 2026; largest holder 9.18%; treasury shares 5,240,000 (3.08%); free float 164,760,000 ordinary shares (96.92%).",
+      "magnitude_pct": 96.92,
+      "magnitude_basis": "Free float 164,760,000 shares / total 170,000,000 shares = 96.92%; treasury 5,240,000 / 170,000,000 = 3.08%",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Saudi Exchange major shareholders page last updated 9 December 2026 read; share buy-back page last updated 30 September 2026 read; Detailed Daily report for 24 December 2026 read; issuer announcement page read for the 24 November 2026 board decision. No suspension, delisting notice or offer for Najran was found on the exchange pages checked. The 24 November 2026 announcement is a target acquisition MoU by Najran, not an offer for Najran shares.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.saudiexchange.sa/Resources/Reports-v2/MajorStakeHoldersPage_en.html",
+      "source_type": "Saudi Exchange major shareholders page (HTML) with share buy-back page, Detailed Daily report and issuer announcement",
+      "extra_sources": [
+        {
+          "label": "Saudi Exchange Detailed Daily report for 24 December 2026 (HTML)",
+          "url": "https://www.saudiexchange.sa/Resources/Reports-v2/DetailedDaily_en.html",
+          "date": "2026-12-24"
+        },
+        {
+          "label": "Saudi Exchange share buy-back page, last update 30 September 2026 (HTML)",
+          "url": "https://www.saudiexchange.sa/Resources/Reports-v2/ShareBuyback_en.html",
+          "date": "2026-09-30"
+        },
+        {
+          "label": "Najran Cement issuer announcement on the 24 November 2026 board decision (HTML)",
+          "url": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details?anCat=1&anId=99404&cs=3002&locale=en",
+          "date": "2026-11-24"
+        }
+      ],
+      "structured_fields": {
+        "ticker": 3002,
+        "ownership_threshold_pct": 5,
+        "market_date": "2026-12-24",
+        "report_date": "2026-12-26",
+        "next_session_date": "2026-12-27",
+        "close_price_sar": 4.51,
+        "shares_traded": 66337,
+        "mou_announcement_date": "2026-11-24",
+        "major_holders_update_date": "2026-12-09",
+        "largest_holder_pct": 9.18,
+        "buyback_update_date": "2026-09-30",
+        "buyback_settlement_date": "2026-10-04",
+        "treasury_shares": 5240000,
+        "treasury_pct": 3.08,
+        "free_float_shares": 164760000,
+        "free_float_pct": 96.92,
+        "total_shares": 170000000
+      },
+      "pdf_citations": []
+    },
+    {
+      "id": "E84",
+      "company_id": "najran-cement",
+      "event_type": "9M 2026 results: sales SAR 357.5m, net loss SAR 2.4m, Q3 loss SAR 14.4m, basic and diluted loss per ordinary share SAR 0.01",
+      "category": "Financial results",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-11-11",
+      "date_as_of": "Board authorized the interim information for issue on 2026-11-10; auditor report dated 2026-11-18; Tadawul filing date 2026-11-11",
+      "filing_date": "2026-11-11",
+      "fiscal_year_end": "2026-12-31",
+      "period_end_date": "2026-09-30",
+      "title_original": "شركة أسمنت نجران - القوائم المالية المرحلية المختصرة المجمعة للفترة المنتهية في 30 سبتمبر 2026 (Najran Cement Company - Interim condensed consolidated financial information for the period ended 30 September 2026)",
+      "summary_en": "Najran Cement's unaudited interim condensed consolidated financial information for the nine months ended 30 September 2026 reports sales of SAR 357,500 thousand (SAR 357.5 million) versus SAR 382,609 thousand in 9M 2025, gross profit of SAR 49,636 thousand, operating profit of SAR 15,251 thousand and a net loss of SAR 2,402 thousand (SAR 2.4 million) versus net profit of SAR 24,781 thousand in 9M 2025. The third quarter alone shows a net loss of SAR 14,361 thousand (SAR 14.4 million) versus profit of SAR 3,069 thousand (SAR 3.1 million) in Q3 2025. Basic and diluted loss per ordinary share was SAR 0.01 for 9M 2026 versus earnings of SAR 0.15 per ordinary share in 9M 2025. At 30 September 2026 total assets were SAR 2,515,435 thousand and total equity SAR 2,032,576 thousand; cash and cash equivalents were SAR 12,642 thousand. The share capital note states capital of 170,000,000 ordinary shares of SAR 10 each and 5,240,000 treasury ordinary shares shown at a cost of SAR 43.8 million in the 30 September 2026 balance sheet, and the earnings per share note uses a weighted average of 164,760 thousand ordinary shares.",
+      "magnitude_text": "9M 2026 (period ended 30 September 2026): sales SAR 357.5m, net loss SAR 2.4m, Q3 net loss SAR 14.4m (Q3 2025 profit SAR 3.1m), basic and diluted loss per ordinary share SAR 0.01; total equity SAR 2,032.6m at 30 September 2026.",
+      "magnitude_pct": -6.56,
+      "magnitude_basis": "9M 2026 sales SAR 357,500 thousand vs 9M 2025 SAR 382,609 thousand = -6.56%; net loss SAR 2,402 thousand vs profit SAR 24,781 thousand",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Unaudited interim condensed consolidated financial information for the nine months ended 30 September 2026 read: statement of financial position (PDF p.4), profit or loss (PDF p.5), share capital and treasury shares note 10 (PDF p.14) and earnings per share note 14 (PDF p.17). Amounts are SAR'000 unless stated. The board authorized the information for issue on 10 November 2026 and the auditor's report is dated 18 November 2026; the PDF was filed on Tadawul on 11 November 2026. The Q3 2026 loss and 9M loss are stated in the filed PDF.",
+      "thesis_effect": "breaks",
+      "source_url": "https://ir.feedgfm.com/filecontent//77F2F5B8-C8BD-4AC7-8FED-E436602914B3.pdf",
+      "source_type": "Unaudited interim condensed consolidated financial statements (English PDF)",
+      "extra_sources": [],
+      "structured_fields": {
+        "fiscal_year": 2026,
+        "prior_year": 2025,
+        "period_months": 9,
+        "board_authorization_date": "2026-11-10",
+        "auditor_report_date": "2026-11-18",
+        "sales_9m_sar_thousand": 357500,
+        "sales_9m_sar_m": 357.5,
+        "prior_sales_9m_sar_thousand": 382609,
+        "gross_profit_sar_thousand": 49636,
+        "operating_profit_sar_thousand": 15251,
+        "net_loss_9m_sar_thousand": 2402,
+        "net_loss_9m_sar_m": 2.4,
+        "prior_net_profit_9m_sar_thousand": 24781,
+        "q3_net_loss_sar_thousand": 14361,
+        "q3_net_loss_sar_m": 14.4,
+        "q3_prior_net_profit_sar_thousand": 3069,
+        "q3_prior_net_profit_sar_m": 3.1,
+        "eps_loss_9m_sar": 0.01,
+        "prior_eps_9m_sar": 0.15,
+        "total_assets_sar_thousand": 2515435,
+        "total_equity_sar_thousand": 2032576,
+        "total_equity_sar_m": 2032.6,
+        "cash_sar_thousand": 12642,
+        "total_shares": 170000000,
+        "par_value_sar": 10,
+        "treasury_shares": 5240000,
+        "treasury_cost_sar_m": 43.8,
+        "weighted_average_shares_thousand": 164760
+      },
+      "pdf_citations": [
+        {
+          "url": "https://ir.feedgfm.com/filecontent//77F2F5B8-C8BD-4AC7-8FED-E436602914B3.pdf",
+          "page": 4,
+          "pdf_page": 4,
+          "snippet": "TOTAL ASSETS 2,515,435 2,435,207"
+        },
+        {
+          "url": "https://ir.feedgfm.com/filecontent//77F2F5B8-C8BD-4AC7-8FED-E436602914B3.pdf",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "Net (loss) / profit for the period (14,361) 3,069 (2,402) 24,781"
+        },
+        {
+          "url": "https://ir.feedgfm.com/filecontent//77F2F5B8-C8BD-4AC7-8FED-E436602914B3.pdf",
+          "page": 14,
+          "pdf_page": 14,
+          "snippet": "The authorized share capital of the Company comprised 170 million ordinary shares"
+        },
+        {
+          "url": "https://ir.feedgfm.com/filecontent//77F2F5B8-C8BD-4AC7-8FED-E436602914B3.pdf",
+          "page": 14,
+          "pdf_page": 14,
+          "snippet": "The Company purchased 5.24 million shares worth"
+        },
+        {
+          "url": "https://ir.feedgfm.com/filecontent//77F2F5B8-C8BD-4AC7-8FED-E436602914B3.pdf",
+          "page": 17,
+          "pdf_page": 17,
+          "snippet": "Weighted average number of ordinary shares for the purposes of basic and diluted earning"
+        }
+      ]
+    },
+    {
+      "id": "E85",
+      "company_id": "najran-cement",
+      "event_type": "FY2025 results and 2025 ESG report: revenue SAR 516.1m, net profit SAR 36.7m, EPS SAR 0.22, three production lines, 5.1 Mt clinker and 6.3 Mt cement capacity, 27.5 MW waste heat recovery; Sulttana and Akfah leased sites",
+      "category": "Financial results and assets",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-04-06",
+      "date_as_of": "Consolidated financial statements PDF creation date 2026-04-06; ESG report PDF creation date 2026-09-29",
+      "filing_date": "2026-04-06",
+      "fiscal_year_end": "2025-12-31",
+      "period_end_date": "2025-12-31",
+      "title_original": "شركة أسمنت نجران - القوائم المالية السنوية المجمعة للسنة المنتهية في 31 ديسمبر 2025 (Najran Cement Company - Consolidated financial statements for the year ended 31 December 2025) and 2025 Sustainability Report",
+      "summary_en": "Najran Cement's consolidated financial statements for the year ended 31 December 2025 report revenue of SAR 516,125 thousand (SAR 516.1 million), gross profit of SAR 110,075 thousand, operating profit of SAR 63,889 thousand, finance costs of SAR 21,095 thousand and net profit of SAR 36,746 thousand (SAR 36.7 million), with basic and diluted earnings per ordinary share of SAR 0.22. At 31 December 2025 total assets were SAR 2,435,207 thousand and total equity SAR 2,034,978 thousand, with capital of 170,000,000 ordinary shares of SAR 10 each. The 2025 ESG report says the company operates three production lines with annual clinker capacity of 5.1 million tonnes and cement grinding capacity of 6.3 million tonnes, plus a 27.5 MW waste heat recovery plant, and places the integrated plant about 240 kilometers northeast of Najran City in Al Mandafin Centre, Yadamah Governorate and the grinding unit about 70 kilometers northwest at Aakfah Centre. The financial statements state the plants are on land leased in Sulttana and Akfah.",
+      "magnitude_text": "FY2025 (year ended 31 December 2025): revenue SAR 516.1m, net profit SAR 36.7m, basic and diluted EPS SAR 0.22 per ordinary share; three production lines, 5.1 Mt clinker and 6.3 Mt cement capacity, 27.5 MW waste heat recovery; total assets SAR 2,435.2m and total equity SAR 2,035.0m at 31 December 2025.",
+      "magnitude_pct": 7.12,
+      "magnitude_basis": "Net profit SAR 36,746 thousand / revenue SAR 516,125 thousand = 7.12% net margin (derived)",
+      "magnitude_derived": true,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "Consolidated financial statements for the year ended 31 December 2025 read: statement of financial position (PDF p.8), profit or loss (PDF p.9), property, plant and equipment note 10.2 (PDF p.31) and share capital note 18.1 (PDF p.34). The 2025 ESG report read at the overview page (PDF p.8) for capacity and plant sites and the CEO/energy page (PDF p.5) for the 27.5 MW waste heat recovery facility. The financial statements PDF creation date is 6 April 2026 and the ESG report PDF creation date is 29 September 2026. Amounts in the financial statements are SAR'000 unless stated.",
+      "thesis_effect": "watch",
+      "source_url": "https://ir.feedgfm.com/filecontent//B82672C6-5B9B-4018-9C48-91B2FBF70093.pdf",
+      "source_type": "Consolidated financial statements (English PDF) with 2025 Sustainability Report (English PDF)",
+      "extra_sources": [
+        {
+          "label": "Najran Cement 2025 Sustainability Report (PDF)",
+          "url": "https://najrancement.com/wp-content/uploads/2026/10/Najran-Cement-Sustainability-Report.pdf",
+          "date": "2026-09-29"
+        }
+      ],
+      "structured_fields": {
+        "fiscal_year": 2025,
+        "period_end_date": "2025-12-31",
+        "esg_report_date": "2026-09-29",
+        "revenue_sar_thousand": 516125,
+        "revenue_sar_m": 516.1,
+        "gross_profit_sar_thousand": 110075,
+        "operating_profit_sar_thousand": 63889,
+        "finance_costs_sar_thousand": 21095,
+        "net_profit_sar_thousand": 36746,
+        "net_profit_sar_m": 36.7,
+        "eps_sar": 0.22,
+        "total_assets_sar_thousand": 2435207,
+        "total_assets_sar_m": 2435.2,
+        "total_equity_sar_thousand": 2034978,
+        "total_equity_sar_m": 2035.0,
+        "total_shares": 170000000,
+        "par_value_sar": 10,
+        "production_lines": 3,
+        "clinker_capacity_mt": 5.1,
+        "cement_capacity_mt": 6.3,
+        "whr_mw": 27.5,
+        "plant_distance_km": 240,
+        "grinding_unit_distance_km": 70
+      },
+      "pdf_citations": [
+        {
+          "url": "https://ir.feedgfm.com/filecontent//B82672C6-5B9B-4018-9C48-91B2FBF70093.pdf",
+          "page": 8,
+          "pdf_page": 8,
+          "snippet": "TOTAL ASSETS 2,435,207 2,476,693"
+        },
+        {
+          "url": "https://ir.feedgfm.com/filecontent//B82672C6-5B9B-4018-9C48-91B2FBF70093.pdf",
+          "page": 9,
+          "pdf_page": 9,
+          "snippet": "Net profit for the year 36,746 68,429"
+        },
+        {
+          "url": "https://ir.feedgfm.com/filecontent//B82672C6-5B9B-4018-9C48-91B2FBF70093.pdf",
+          "page": 31,
+          "pdf_page": 31,
+          "snippet": "The plants are situated on land leased in Sulttana from Ministry of industry and Mineral Resources"
+        },
+        {
+          "url": "https://ir.feedgfm.com/filecontent//B82672C6-5B9B-4018-9C48-91B2FBF70093.pdf",
+          "page": 34,
+          "pdf_page": 34,
+          "snippet": "The authorized share capital of the Group comprised 170 million ordinary shares"
+        },
+        {
+          "url": "https://najrancement.com/wp-content/uploads/2026/10/Najran-Cement-Sustainability-Report.pdf",
+          "page": 8,
+          "pdf_page": 8,
+          "snippet": "integrated cement manufacturing plant located approximately 240 kilometers northeast of Najran City"
+        },
+        {
+          "url": "https://najrancement.com/wp-content/uploads/2026/10/Najran-Cement-Sustainability-Report.pdf",
+          "page": 8,
+          "pdf_page": 8,
+          "snippet": "operates three production lines with an annual clinker production capacity of 5.1 million tonnes and cement grinding capacity of 6.3 million tonnes"
+        },
+        {
+          "url": "https://najrancement.com/wp-content/uploads/2026/10/Najran-Cement-Sustainability-Report.pdf",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "27.5 MW waste heat recovery facility"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "najran-cement-sultana-plant",
+        "company_id": "najran-cement",
+        "name": "Sulttana integrated cement plant",
+        "location": "Al Mandafin Centre, Yadamah Governorate, Saudi Arabia (approximately 240 km northeast of Najran City)",
+        "asset_type": "Integrated cement plant",
+        "source": "https://najrancement.com/wp-content/uploads/2026/10/Najran-Cement-Sustainability-Report.pdf",
+        "source_note": "Najran Cement 2025 Sustainability Report (PDF p.8) describes an integrated cement manufacturing plant located approximately 240 kilometers northeast of Najran City in Al Mandafin Centre, Yadamah Governorate, with three production lines, annual clinker capacity of 5.1 million tonnes and cement grinding capacity of 6.3 million tonnes. The 2025 consolidated financial statements, note 10.2 (PDF p.31), state the plants are on land leased in Sulttana from the Ministry of Industry and Mineral Resources. The report gives no coordinates or street address; recorded without coordinates and not geocoded.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://najrancement.com/wp-content/uploads/2026/10/Najran-Cement-Sustainability-Report.pdf",
+            "page": 8,
+            "pdf_page": 8,
+            "snippet": "integrated cement manufacturing plant located approximately 240 kilometers northeast of Najran City"
+          },
+          {
+            "url": "https://najrancement.com/wp-content/uploads/2026/10/Najran-Cement-Sustainability-Report.pdf",
+            "page": 8,
+            "pdf_page": 8,
+            "snippet": "annual clinker production capacity of 5.1 million tonnes and cement grinding capacity of 6.3 million tonnes"
+          },
+          {
+            "url": "https://ir.feedgfm.com/filecontent//B82672C6-5B9B-4018-9C48-91B2FBF70093.pdf",
+            "page": 31,
+            "pdf_page": 31,
+            "snippet": "The plants are situated on land leased in Sulttana from Ministry of industry and Mineral Resources"
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: the filing gives Al Mandafin Centre and Yadamah Governorate but no coordinates; recorded without coordinates and not geocoded."
+      }
+    },
+    {
+      "asset": {
+        "id": "najran-cement-akfah-grinding-unit",
+        "company_id": "najran-cement",
+        "name": "Akfah cement grinding unit",
+        "location": "Aakfah Centre, Najran region, Saudi Arabia (approximately 70 km northwest of Najran)",
+        "asset_type": "Cement grinding unit",
+        "source": "https://najrancement.com/wp-content/uploads/2026/10/Najran-Cement-Sustainability-Report.pdf",
+        "source_note": "Najran Cement 2025 Sustainability Report (PDF p.8) describes a dedicated cement grinding unit situated in Aakfah Centre, approximately 70 kilometers northwest of Najran on the route to the Asir region. The 2025 consolidated financial statements, note 10.2 (PDF p.31), state the land is leased in Akfah from Najran Municipal. The report gives no coordinates or street address; recorded without coordinates and not geocoded.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://najrancement.com/wp-content/uploads/2026/10/Najran-Cement-Sustainability-Report.pdf",
+            "page": 8,
+            "pdf_page": 8,
+            "snippet": "dedicated cement grinding unit situated in Aakfah Centre, approximately 70 kilometers northwest of Najran"
+          },
+          {
+            "url": "https://ir.feedgfm.com/filecontent//B82672C6-5B9B-4018-9C48-91B2FBF70093.pdf",
+            "page": 31,
+            "pdf_page": 31,
+            "snippet": "land leased in Akfah from Najran Municipal"
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: the filing gives Aakfah Centre but no coordinates; recorded without coordinates and not geocoded."
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

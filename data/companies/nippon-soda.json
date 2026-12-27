@@ -1,0 +1,269 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "nippon-soda",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "nippon-soda",
+    "name": "Nippon Soda Co., Ltd.",
+    "local_name": "日本曹達株式会社",
+    "ticker": "4041",
+    "exchange": "Tokyo Stock Exchange Prime",
+    "country": "Japan",
+    "region": "Japan",
+    "sector": "Industrial chemicals and agrochemicals",
+    "lifecycle": "Cash generator",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "221.7",
+      "unit": "JPY bn",
+      "as_of": "2026-12-23",
+      "source": "https://s.kabutan.jp/stocks/4041/",
+      "note": "third-party quote page, not a filing; 55,294,534 issued shares at 2026-11-30 per TDnet"
+    },
+    "free_float": {
+      "value": null,
+      "note": "not checked"
+    },
+    "thesis": "Basic-chemicals and agrochemical producer with a stated progressive-dividend and total-payout policy of at least 50 percent, trading on modest expectations.",
+    "kill_criteria": [
+      "Payout policy weakened or special returns cut without a capital-allocation reason.",
+      "Margins or volumes fall sharply in chemical materials or agrochemicals so the raised forecast is reversed.",
+      "Repeated safety incidents at a plant with no disclosed corrective capital plan."
+    ],
+    "assets": [
+      "nippon-soda-takaoka"
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E03",
+      "company_id": "nippon-soda",
+      "event_type": "Buyback resolution",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Enter",
+        "Add"
+      ],
+      "date": "2026-11-12",
+      "date_as_of": "Board resolution and announcement date",
+      "title_original": "自己株式取得に係る事項の決定に関するお知らせ",
+      "summary_en": "Board resolved to buy back up to 700,000 shares for up to JPY 2,000,000,000 from 2026-11-13 to 2027-02-28 by market purchase.",
+      "magnitude_text": "Up to 700,000 shares = 1.30% of 53,820,840 issued shares excluding treasury at 2026-09-30 (stated in filing). Buyback cap JPY 2.0bn (stated). Treasury shares 1,473,694 (stated).",
+      "magnitude_pct": 1.3,
+      "magnitude_basis": "issued shares excluding treasury (stated in filing)",
+      "magnitude_derived": false,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "Direct TDnet filing PDF, fetched and checked.",
+      "thesis_effect": "confirms",
+      "source_url": "https://ssl4.eir-parts.net/doc/4041/tdnet/2912904/00.pdf",
+      "source_type": "TDnet filing"
+    },
+    {
+      "id": "E04",
+      "company_id": "nippon-soda",
+      "event_type": "Buyback execution status report",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Add"
+      ],
+      "date": "2026-12-11",
+      "date_as_of": "EDINET status report filing date (period 2026-11-13 to 2026-11-30)",
+      "title_original": "自己株券買付状況報告書",
+      "summary_en": "First monthly status report under the November resolution: 90,600 shares bought for JPY 344,585,500 from 2026-11-13 to 2026-11-30.",
+      "magnitude_text": "90,600 shares = 0.16% of issued shares; 12.94% of the share cap and 17.23% of the amount cap (derived from stated figures).",
+      "magnitude_pct": 0.16,
+      "magnitude_basis": "issued shares",
+      "magnitude_derived": true,
+      "materiality": "low",
+      "confidence": "High",
+      "confidence_note": "EDINET report PDF, fetched and checked.",
+      "thesis_effect": "confirms",
+      "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZN6O.pdf",
+      "source_type": "EDINET filing"
+    },
+    {
+      "id": "E05",
+      "company_id": "nippon-soda",
+      "event_type": "Forecast and dividend raise",
+      "category": "Guidance credibility",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2026-11-12",
+      "date_as_of": "Announcement date",
+      "title_original": "2027年3月期第2四半期（中間期）連結業績予想値と実績値との差異および通期連結業績予想値の修正ならびに剰余金の配当（中間配当）および期末配当予想の修正（増配）に関するお知らせ",
+      "summary_en": "H1 net profit beat forecast, full-year forecast raised and annual dividend forecast raised to JPY 170 per share (interim JPY 85, year-end JPY 85).",
+      "magnitude_text": "Annual DPS +JPY 10 (+6.25%): JPY 160 to JPY 170. Operating profit forecast JPY 14,200m to JPY 16,300m (+14.8%); net profit forecast JPY 15,800m to JPY 17,300m (+9.5%); H1 net profit JPY 6,873m vs JPY 4,800m forecast (+43.2%). Stated policy: progressive dividend, total payout ratio 50% or more.",
+      "magnitude_pct": 6.25,
+      "magnitude_basis": "annual dividend per share",
+      "magnitude_derived": false,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "Direct TDnet filing PDF, fetched and checked.",
+      "thesis_effect": "confirms",
+      "source_url": "https://ssl4.eir-parts.net/doc/4041/tdnet/2912902/00.pdf",
+      "source_type": "TDnet filing"
+    },
+    {
+      "id": "E06",
+      "company_id": "nippon-soda",
+      "event_type": "Plant accident notice",
+      "category": "Governance and safety",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-11-30",
+      "date_as_of": "Announcement date (accident on 2026-11-30 around 10:00)",
+      "title_original": "高岡工場における事故の発生について",
+      "summary_en": "At the Takaoka Plant, hydrogen chloride gas generated inside plant equipment was inhaled by one contractor employee, who felt unwell and was taken to hospital. The company says the worker returned to work and there was no impact on the surrounding environment.",
+      "magnitude_text": "Not quantified in the filing. Scope: one contractor worker, Takaoka Plant, no environmental impact reported. Not enough data for a financial magnitude.",
+      "magnitude_pct": null,
+      "magnitude_basis": "not enough data",
+      "magnitude_derived": false,
+      "materiality": "low",
+      "confidence": "High",
+      "confidence_note": "Company release PDF, fetched and checked.",
+      "thesis_effect": "watch",
+      "source_url": "https://ssl4.eir-parts.net/doc/4041/ir_material3/291477/00.pdf",
+      "source_type": "Company IR release"
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "nippon-soda-takaoka",
+        "company_id": "nippon-soda",
+        "name": "Takaoka Plant",
+        "location": "300 Mukainohonmachi, Takaoka, Toyama 933-8507, Japan",
+        "asset_type": "Chemical plant",
+        "source": "https://www.nippon-soda.co.jp/profile/domestic.html",
+        "source_note": "Official domestic sites page; map link gives approx. 36.7659 N, 137.0169 E.",
+        "coord_source": "Official Nippon Soda domestic sites page map link (approximate coordinates)",
+        "lat": 36.7659,
+        "lon": 137.0169
+      },
+      "check": {
+        "status": "checked",
+        "lat": 36.7659,
+        "lon": 137.0169,
+        "point_source": "Official Nippon Soda domestic sites page map link (approximate coordinates)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 23,
+          "scenes_under_30pct_cloud": 8,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2B_53SPA_20261225_0_L2A",
+            "datetime": "2026-12-25T01:47:14.466000Z",
+            "cloud_cover": 99.056739,
+            "platform": "sentinel-2b"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2C_53SPA_20261011_0_L2A",
+            "datetime": "2026-10-11T01:47:13.987000Z",
+            "cloud_cover": 0.404481,
+            "platform": "sentinel-2c"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 87,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 1,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 5,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            },
+            {
+              "month": "2026-02",
+              "scenes": 6,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            },
+            {
+              "month": "2026-03",
+              "scenes": 8,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-03-30"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 8,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-04-26"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 7,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-05-16"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 8,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-06-13"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 7,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-07-23"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 8,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-08-24"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 7,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-09-01"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 9,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-10-31"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 7,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-11-30"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 7,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            }
+          ],
+          "latest_clear_date": "2026-11-30",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 8,
+            "our_scenes_in_window": 8,
+            "our_clear_scenes": 1,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

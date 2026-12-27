@@ -1,0 +1,462 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "beta-glass",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "beta-glass",
+    "name": "Beta Glass Plc",
+    "local_name": "Beta Glass Plc",
+    "ticker": "BETAGLAS",
+    "exchange": "NGX",
+    "country": "Nigeria",
+    "region": "Africa",
+    "sector": "Glass packaging",
+    "lifecycle": "Mature / cyclical",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "306,882.81",
+      "unit": "NGN m",
+      "as_of": "2026-12-24",
+      "source": "https://doclib.ngxgroup.com/DownloadsContent/SHARES%20OUTSTANDING%20FOR%2024-12-2026.pdf",
+      "note": "NGX List of Equities as of 24 December 2026, p.13: 'BETAGLAS BETA GLASS PLC. 0.50 511.50 599,966,400 306,882,813,600.00'. Nominal value NGN 0.50 per ordinary share; closing price NGN 511.50 per ordinary share; shares outstanding 599,966,400; market cap NGN 306,882,813,600.00 = NGN 306.88 billion. The NGX Daily Summary for 24 December 2026, p.10, shows BETA GLASS PLC. market cap NGN 306,882.81 million, price NGN 511.50, 20 trades and 1,074 shares traded. 24 December 2026 is the last session before 26 December 2026 (2 days before); the NGX had no trading session on Friday 25 December 2026 and 26 December 2026 is a Saturday, with the next session on Monday 28 December 2026. Market cap 599,966,400 ordinary shares x NGN 511.50 = NGN 306,882,813,600 = NGN 306,882.81 million, matched by both NGX pages.",
+      "value_check": {
+        "price_local": 511.5,
+        "price_as_of": "2026-12-24",
+        "share_count": 599966400,
+        "rounding_m": 0.01
+      }
+    },
+    "share_count": {
+      "value": 599966400,
+      "unit": "shares",
+      "as_of": "2026-09-30",
+      "source": "https://doclib.ngxgroup.com/Financial_NewsDocs/48314_BETA_GLASS_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+      "note": "Beta Glass unaudited interim financial statements for the nine months ended 30 September 2026, share capital note 25.1 (PDF p.40): 599,966,400 ordinary shares of 50 kobo each allotted, called up and fully paid, share capital NGN 299,983 thousand. The shareholders with 5% and above table at 30 September 2026 also totals 599,966,400 shares. NGX List of Equities as of 24 December 2026, p.13, lists 599,966,400 shares outstanding."
+    },
+    "controlling_holder": {
+      "name": "Packaging Industries (Nigeria) Limited (parent; 61.88%); ultimate controlling party Helios Investors V Holdco Limited (United Kingdom)",
+      "stake_pct": "61.88%",
+      "as_of": "2026-09-30",
+      "source": "https://doclib.ngxgroup.com/Financial_NewsDocs/48314_BETA_GLASS_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+      "note": "Beta Glass Q3 2026 interim financial statements, note 25.1 (PDF p.40), show Packaging Industries (Nigeria) Limited holding 371,269,358 ordinary shares = 61.88% of 599,966,400. The same note's detailed substantial holdings table shows Emerald Nigeria Intermediate Holdings B.V. (formerly Frigoinvest Nigeria Holdings B.V.) holding 60,741,217 ordinary shares = 10.12% and Delta State Ministry of Finance 26,709,740 = 4.45%; the first shareholders table in the note is stale on Emerald (48,999,757 / 8.17%) and is not used. General information (PDF p.8) says the parent is Packaging Industries (Nigeria) Limited (name changed from Frigoglass Industries (Nigeria) Limited on 30 March 2026) and the ultimate controlling party is Helios Investors V Holdco Limited (incorporated in the United Kingdom). The 2025 annual report still names Frigoglass Industries Nigeria Limited and Frigo DebtCo Plc."
+    },
+    "free_float": {
+      "value": "23.54%",
+      "as_of": "2026-09-30",
+      "source": "https://doclib.ngxgroup.com/Financial_NewsDocs/48314_BETA_GLASS_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+      "note": "Beta Glass Q3 2026 interim financial statements, shareholding structure and free float declaration (PDF p.40): free float 141,246,085 ordinary shares = 23.54% at 30 September 2026 (31 December 2025: 152,987,545 = 25.50%). Non-public block = 599,966,400 - 141,246,085 = 458,720,315 shares = 76.46%, equal to Packaging Industries (Nigeria) Limited 371,269,358 (61.88%) + Emerald 60,741,217 (10.12%) + Delta State Ministry of Finance 26,709,740 (4.45%). Check: 141,246,085 + 458,720,315 = 599,966,400; 23.54% + 76.46% = 100.00%. The declaration says Beta Glass remains compliant with the NGX Main Board free-float requirement. The NGX X-Compliance Report dated 24 December 2026 does not list Beta Glass in Schedule 7's ten free-float-deficient companies, nor in its delisting or suspension schedules."
+    },
+    "ownership_check": {
+      "free_float_shares": 141246085,
+      "non_public_shares": 458720315,
+      "total_shares": 599966400,
+      "non_public_pct": 76.46,
+      "controlling_holder_shares": 371269358,
+      "controlling_holder_pct": 61.88,
+      "rounding_pp": 0.01
+    },
+    "listing_check": {
+      "status": "Listed and trading on NGX (BETAGLAS); no suspension, delisting notice or active takeover offer found; Emerald mandatory takeover offer ended 4 August 2026",
+      "as_of": "2026-12-26",
+      "source": "https://doclib.ngxgroup.com/DownloadsContent/SHARES%20OUTSTANDING%20FOR%2024-12-2026.pdf",
+      "note": "NGX List of Equities as of 24 December 2026 (p.13) shows BETAGLAS trading at NGN 511.50 per ordinary share with 599,966,400 ordinary shares outstanding; the NGX Daily Summary for 24 December 2026 (p.10) shows 20 trades and 1,074 shares traded. The NGX X-Compliance Report dated 24 December 2026 does not name Beta Glass in Schedule 7 free-float deficiencies (ten companies), Schedule 8 delisting/restructuring or Schedule 9 regulatory suspensions. The notice of proposed mandatory takeover offer dated 6 July 2026 and the offer document dated 7 July 2026 by Emerald HoldCo B.V. for up to 11,741,509 ordinary shares at NGN 590.94 per ordinary share state the offer ended at 5:00 pm on 4 August 2026; the Q3 2026 statement says the Glass Sale completed on 5 February 2026. No offer is active."
+    },
+    "thesis": "Beta Glass is a Nigerian glass-container maker with plants at Agbara in Ogun State and Ughelli in Delta State; FY2025 revenue rose to NGN 149.12 billion and profit after tax to NGN 33.25 billion, while Q3 2026 revenue grew 5.0% but profit after tax fell 8.4%; Packaging Industries (Nigeria) Limited holds 61.88% of ordinary shares and free float is 23.54% of ordinary shares at 30 September 2026, above the NGX Main Board 20% requirement, and the Emerald offer for 11,741,509 ordinary shares ended on 4 August 2026 with no active offer.",
+    "kill_criteria": [
+      "Nigerian demand or glass packaging prices weaken and Q3 2026's 8.4% profit-after-tax decline continues into FY2026, or energy and furnace costs erode the FY2025 margin.",
+      "Capital expenditure of NGN 40.88 billion in FY2025, or further furnace investment, cannot earn its cost of capital and pushes net debt or finance costs above the FY2025 level.",
+      "Packaging Industries (Nigeria) Limited, Helios or related parties change the free float, terms or governance, or NGX free-float compliance falls below the 20% Main Board threshold; or a new takeover offer for the 11,741,509 ordinary shares not taken up changes control."
+    ],
+    "assets": [
+      "beta-glass-agbara-guinea-plant",
+      "beta-glass-ughelli-delta-plant"
+    ],
+    "not_verified": "The NGX X-Compliance Report gives no per-company free-float number for Beta Glass; the 23.54% free float is taken from the company's Q3 2026 free-float declaration in the NGX-filed statement (p.40). The 'Guinea plant in Agbara' phrase is a plant name; it is not evidence of a plant in Guinea. The annual report's general information still names the former parent and ultimate controlling party; the Q3 2026 statement reflects the 30 March 2026 and 13 April 2026 name changes and Helios Investors V Holdco Limited. No coordinates or street addresses for the plants are used from the filings; both assets are recorded without coordinates and not geocoded. The number of shares tendered into the Emerald offer and the post-offer free float at 26 December 2026 are not disclosed in the filings read; the 30 September 2026 declaration is the latest free-float figure used. The Q3 2026 statement's first shareholders table is stale on Emerald (48,999,757 / 8.17%); the detailed table (60,741,217 / 10.12%) is used.",
+    "pdf_citations": [
+      {
+        "url": "https://doclib.ngxgroup.com/DownloadsContent/SHARES%20OUTSTANDING%20FOR%2024-12-2026.pdf",
+        "page": 13,
+        "pdf_page": 13,
+        "snippet": "BETAGLAS BETA GLASS PLC. 0.50 511.50 599,966,400 306,882,813,600.00"
+      },
+      {
+        "url": "https://doclib.ngxgroup.com/DownloadsContent/DAILY%20SUMMARY%20FOR%2024-12-2026.pdf",
+        "page": 10,
+        "pdf_page": 10,
+        "snippet": "BETA GLASS PLC. 306,882.81 511.50 - 20 1,074"
+      },
+      {
+        "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48314_BETA_GLASS_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+        "page": 40,
+        "pdf_page": 40,
+        "snippet": "599,966,400 ordinary shares of N50k each"
+      },
+      {
+        "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48314_BETA_GLASS_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+        "page": 40,
+        "pdf_page": 40,
+        "snippet": "Packaging Industries (Nigeria) Limited 371,269,358 61.88% 371,269,358 61.88%"
+      },
+      {
+        "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48314_BETA_GLASS_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+        "page": 40,
+        "pdf_page": 40,
+        "snippet": "Emerald Nigeria Intermediate Holdings B.V. 60,741,217 10.12% 48,999,757 8.17%"
+      },
+      {
+        "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48314_BETA_GLASS_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+        "page": 40,
+        "pdf_page": 40,
+        "snippet": "Free Float in Unit and Percentage 141,246,085 23.54% 152,987,545 25.50%"
+      }
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E89",
+      "company_id": "beta-glass",
+      "event_type": "Listing check, market price and takeover-offer status: BETAGLAS listed and trading on NGX, no suspension or delisting; Emerald mandatory takeover completed; no active offer; free float 23.54% at 30 September 2026",
+      "category": "Listing and ownership",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-12-24",
+      "date_as_of": "NGX List of Equities and Daily Summary for 2026-12-24; NGX X-Compliance Report dated 2026-12-24; offer notice dated 2026-07-06 and offer document dated 2026-07-07; checked through 2026-12-26",
+      "filing_date": "2026-12-24",
+      "fiscal_year_end": "2026-12-31",
+      "period_end_date": "2026-12-24",
+      "title_original": "Beta Glass Plc - NGX List of Equities and Daily Summary as of 24 December 2026, NGX X-Compliance Report dated 24 December 2026, Notice of Proposed Mandatory Take-Over Offer dated 6 July 2026 and Mandatory Take-Over Offer Document dated 7 July 2026",
+      "summary_en": "Listing check first: Beta Glass Plc (NGX: BETAGLAS) is listed and trading on the Nigerian Exchange. The Exchange's List of Equities as of 24 December 2026 shows BETA GLASS PLC. with a nominal value of NGN 0.50 per ordinary share, closing price of NGN 511.50 per ordinary share, 599,966,400 ordinary shares outstanding and a market capitalisation of NGN 306,882,813,600.00 (NGN 306.88 billion); the NGX Daily Summary for 24 December 2026 shows the same closing price NGN 511.50 per ordinary share, market capitalisation NGN 306,882.81 million (NGN 306.88 billion), 20 trades and 1,074 shares traded. The NGX X-Compliance Report dated 24 December 2026 does not name Beta Glass in Schedule 7's ten free-float-deficient companies, or in its delisting and suspension schedules. The mandatory takeover offer by Emerald HoldCo B.V. for up to 11,741,509 ordinary shares at NGN 590.94 per ordinary share, announced on 6 July 2026, ended on 4 August 2026; the Q3 2026 statement says the related Glass Sale completed on 5 February 2026, and no active takeover offer is disclosed. Q3 2026 free float was 141,246,085 ordinary shares (23.54%) at 30 September 2026.",
+      "magnitude_text": "Listed and trading on NGX; close NGN 511.50 per ordinary share on 24 December 2026; market cap NGN 306.88bn on 599,966,400 ordinary shares; free float 141,246,085 ordinary shares (23.54%) at 30 September 2026; Emerald offer for up to 11,741,509 ordinary shares at NGN 590.94 per ordinary share ended 4 August 2026; no active offer.",
+      "magnitude_pct": 23.54,
+      "magnitude_basis": "Free float 141,246,085 shares / 599,966,400 total shares = 23.54% (stated in the Q3 2026 free-float declaration); offer ended; market cap 511.50 x 599,966,400 = NGN 306,882,813,600",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "NGX List of Equities as of 24 December 2026 (PDF p.13) read; NGX Daily Summary for 24 December 2026 (PDF p.10) read; NGX X-Compliance Report for 24 December 2026 read; Beta Glass Q3 2026 interim financial statements (PDF p.40) read for the free-float declaration; Beta Glass notice of proposed mandatory takeover offer dated 6 July 2026 and mandatory takeover offer document dated 7 July 2026 read (both PDFs; PDF metadata dates were not detected by the link checker, but the documents state the dates on their face). The Q3 2026 statement says the Glass Sale completed on 5 February 2026. The NGX X-Compliance Report lists ten free-float-deficient companies in Schedule 7 and Beta Glass is not named; Beta Glass is also not named in the delisting or suspension schedules. No suspension, delisting notice or active offer was found.",
+      "thesis_effect": "confirms",
+      "source_url": "https://doclib.ngxgroup.com/DownloadsContent/SHARES%20OUTSTANDING%20FOR%2024-12-2026.pdf",
+      "source_type": "NGX List of Equities (PDF) with NGX Daily Summary, NGX X-Compliance Report and takeover offer documents (PDFs)",
+      "extra_sources": [
+        {
+          "label": "NGX Daily Summary for 24 December 2026 (PDF)",
+          "url": "https://doclib.ngxgroup.com/DownloadsContent/DAILY%20SUMMARY%20FOR%2024-12-2026.pdf",
+          "date": "2026-12-24"
+        },
+        {
+          "label": "NGX X-Compliance Report dated 24 December 2026 (PDF)",
+          "url": "https://ngxgroup.com/ngx-download/x-compliance-report/",
+          "date": "2026-12-24"
+        },
+        {
+          "label": "Beta Glass Notice of Proposed Mandatory Take-Over Offer dated 6 July 2026 (PDF)",
+          "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/47403_BETA_GLASS_PLC-BETA_GLASS_PLC_-_NOTICE_OF_PROPOSED_MANDATORY_TAKEOVER_OFFER_CORPORATE_ACTIONS_JULY_2026.pdf",
+          "date": "2026-07-06"
+        },
+        {
+          "label": "Emerald HoldCo B.V. Mandatory Take-Over Offer Document dated 7 July 2026 (PDF)",
+          "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/47404_BETA_GLASS_PLC-BETA_GLASS_PLC_-_MANDATARY_TAKEOVER_OFFER_CORPORATE_ACTIONS_JULY_2026.pdf",
+          "date": "2026-07-07"
+        }
+      ],
+      "structured_fields": {
+        "list_date": "2026-12-24",
+        "daily_summary_date": "2026-12-24",
+        "xcompliance_report_date": "2026-12-24",
+        "nominal_value_ngn": 0.5,
+        "closing_price_ngn": 511.5,
+        "shares_outstanding": 599966400,
+        "market_cap_ngn": 306882813600,
+        "market_cap_ngn_bn": 306.88,
+        "market_cap_ngn_m": 306882.81,
+        "trades": 20,
+        "volume": 1074,
+        "xcompliance_schedule": 7,
+        "xcompliance_deficient_companies": 10,
+        "offer_notice_date": "2026-07-06",
+        "offer_shares": 11741509,
+        "offer_price_ngn": 590.94,
+        "offer_close_date": "2026-08-04",
+        "glass_sale_completion_date": "2026-02-05",
+        "free_float_shares": 141246085,
+        "free_float_pct": 23.54,
+        "total_shares": 599966400,
+        "free_float_as_of_date": "2026-09-30"
+      },
+      "pdf_citations": [
+        {
+          "url": "https://doclib.ngxgroup.com/DownloadsContent/SHARES%20OUTSTANDING%20FOR%2024-12-2026.pdf",
+          "page": 13,
+          "pdf_page": 13,
+          "snippet": "BETAGLAS BETA GLASS PLC. 0.50 511.50 599,966,400 306,882,813,600.00"
+        },
+        {
+          "url": "https://doclib.ngxgroup.com/DownloadsContent/DAILY%20SUMMARY%20FOR%2024-12-2026.pdf",
+          "page": 10,
+          "pdf_page": 10,
+          "snippet": "BETA GLASS PLC. 306,882.81 511.50 - 20 1,074"
+        },
+        {
+          "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48314_BETA_GLASS_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+          "page": 40,
+          "pdf_page": 40,
+          "snippet": "599,966,400 ordinary shares of N50k each"
+        }
+      ]
+    },
+    {
+      "id": "E90",
+      "company_id": "beta-glass",
+      "event_type": "Q3 2026 results and ownership: revenue NGN 120.08bn (+5.0%), profit after tax NGN 24.93bn (-8.4%), basic EPS N41.55, parent 61.88%, free float 23.54% at 30 September 2026",
+      "category": "Financial results and ownership",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-10-30",
+      "date_as_of": "Q3 2026 interim financial statements PDF creation date 2026-10-30; period ended 2026-09-30; X-Compliance Report dated 2026-12-24",
+      "filing_date": "2026-10-30",
+      "fiscal_year_end": "2026-12-31",
+      "period_end_date": "2026-09-30",
+      "title_original": "Beta Glass Plc - Unaudited Interim Financial Statements for the Nine Months Period Ended 30 September 2026",
+      "summary_en": "Beta Glass's unaudited interim financial statements for the nine months ended 30 September 2026 report revenue of NGN 120,083,285 thousand (NGN 120.08 billion) versus NGN 114,381,890 thousand in 9M 2025, a 5.0% increase, gross profit of NGN 43,254,879 thousand, operating profit of NGN 39,254,843 thousand, profit before tax of NGN 37,640,599 thousand, income tax expense of NGN 12,713,973 thousand and profit after tax of NGN 24,926,626 thousand (NGN 24.93 billion) versus NGN 27,223,943 thousand in 9M 2025, an 8.4% decrease. Basic and diluted earnings per ordinary share were NGN 41.55 versus NGN 45.38. At 30 September 2026 the parent company Packaging Industries (Nigeria) Limited held 371,269,358 ordinary shares (61.88%), Emerald Nigeria Intermediate Holdings B.V. held 60,741,217 ordinary shares (10.12%), Delta State Ministry of Finance held 26,709,740 ordinary shares (4.45%), and free float was 141,246,085 ordinary shares (23.54%) versus 152,987,545 ordinary shares (25.50%) at 31 December 2025, with 599,966,400 ordinary shares in issue. The statement says the Glass Sale completed on 5 February 2026, and the ultimate controlling party is Helios Investors V Holdco Limited (United Kingdom).",
+      "magnitude_text": "9M 2026 (period ended 30 September 2026, unaudited): revenue NGN 120.08bn (+5.0% vs 9M 2025), profit after tax NGN 24.93bn (-8.4%), basic and diluted EPS NGN 41.55 per ordinary share; free float 141,246,085 ordinary shares (23.54%) at 30 September 2026.",
+      "magnitude_pct": 5.0,
+      "magnitude_basis": "Revenue NGN 120,083,285 thousand vs NGN 114,381,890 thousand = +5.0%; net profit after tax NGN 24,926,626 thousand vs NGN 27,223,943 thousand = -8.4% (derived percentages from filed figures)",
+      "magnitude_derived": true,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "Unaudited interim financial statements for the nine months ended 30 September 2026 (PDF creation date 30 October 2026) read: statement of profit or loss (PDF p.4), general information and parent name (PDF p.8), share capital, substantial holdings and free-float declaration (PDF p.40), and Glass Sale completion in the compliance note (PDF p.44). Amounts are N'000 unless stated. Note 25.1 shows 599,966,400 ordinary shares of 50 kobo each. The p.40 first substantial-shareholders table is stale on Emerald (48,999,757 / 8.17%) while the detailed substantial holdings table below it shows Emerald 60,741,217 / 10.12%; the detailed table and 23.54% free-float declaration are used. The 2025 annual report parent names are stale (Frigoglass Industries (Nigeria) Limited and Frigo DebtCo Plc); the Q3 statement reflects the 30 March 2026 and 13 April 2026 name changes and Helios Investors V Holdco Limited as ultimate controlling party.",
+      "thesis_effect": "watch",
+      "source_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48314_BETA_GLASS_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+      "source_type": "Unaudited interim financial statements for 9M 2026 (PDF, filed on NGX) with NGX X-Compliance Report",
+      "extra_sources": [
+        {
+          "label": "NGX X-Compliance Report dated 24 December 2026 (PDF)",
+          "url": "https://ngxgroup.com/ngx-download/x-compliance-report/",
+          "date": "2026-12-24"
+        }
+      ],
+      "structured_fields": {
+        "fiscal_year": 2026,
+        "prior_year": 2025,
+        "period_months": 9,
+        "period_end_date": "2026-09-30",
+        "prior_period_end_date": "2025-12-31",
+        "glass_sale_completion_date": "2026-02-05",
+        "revenue_ngn_thousand": 120083285,
+        "revenue_ngn_bn": 120.08,
+        "prior_revenue_ngn_thousand": 114381890,
+        "revenue_growth_pct": 5.0,
+        "gross_profit_ngn_thousand": 43254879,
+        "operating_profit_ngn_thousand": 39254843,
+        "profit_before_tax_ngn_thousand": 37640599,
+        "tax_expense_ngn_thousand": 12713973,
+        "net_profit_ngn_thousand": 24926626,
+        "net_profit_ngn_bn": 24.93,
+        "prior_net_profit_ngn_thousand": 27223943,
+        "net_profit_change_pct": 8.4,
+        "eps_ngn": 41.55,
+        "prior_eps_ngn": 45.38,
+        "controlling_holder_shares": 371269358,
+        "controlling_holder_pct": 61.88,
+        "emerald_shares": 60741217,
+        "emerald_pct": 10.12,
+        "delta_state_shares": 26709740,
+        "delta_state_pct": 4.45,
+        "free_float_shares": 141246085,
+        "free_float_pct": 23.54,
+        "prior_free_float_shares": 152987545,
+        "prior_free_float_pct": 25.5,
+        "total_shares": 599966400
+      },
+      "pdf_citations": [
+        {
+          "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48314_BETA_GLASS_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+          "page": 4,
+          "pdf_page": 4,
+          "snippet": "Revenue from contracts with customers 6 40,368,602 120,083,285 36,148,983 114,381,890"
+        },
+        {
+          "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48314_BETA_GLASS_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+          "page": 4,
+          "pdf_page": 4,
+          "snippet": "Profit after tax for the period 8,768,999 24,926,626 8,518,597 27,223,943"
+        },
+        {
+          "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48314_BETA_GLASS_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+          "page": 8,
+          "pdf_page": 8,
+          "snippet": "Beta Glass Plc is a subsidiary of Packaging Industries (Nigeria) Limited (the parent company), which holds 61.9% of the ordinary shares of the Company."
+        },
+        {
+          "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48314_BETA_GLASS_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+          "page": 40,
+          "pdf_page": 40,
+          "snippet": "599,966,400 ordinary shares of N50k each"
+        },
+        {
+          "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48314_BETA_GLASS_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+          "page": 40,
+          "pdf_page": 40,
+          "snippet": "Emerald Nigeria Intermediate Holdings B.V. 60,741,217 10.12% 48,999,757 8.17%"
+        },
+        {
+          "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48314_BETA_GLASS_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+          "page": 40,
+          "pdf_page": 40,
+          "snippet": "Free Float in Unit and Percentage 141,246,085 23.54% 152,987,545 25.50%"
+        },
+        {
+          "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48314_BETA_GLASS_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+          "page": 44,
+          "pdf_page": 44,
+          "snippet": "The Glass Sale was completed on 5 February 2026"
+        }
+      ]
+    },
+    {
+      "id": "E91",
+      "company_id": "beta-glass",
+      "event_type": "FY2025 annual results and plants: revenue NGN 149.12bn, profit after tax NGN 33.25bn, basic EPS 5,541 kobo; two production plants at Agbara and Ughelli, three furnaces, 750 tons daily, capex NGN 40.88bn",
+      "category": "Financial results and assets",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-06-10",
+      "date_as_of": "2025 annual report PDF creation date 2026-06-10; year ended 2025-12-31",
+      "filing_date": "2026-06-10",
+      "fiscal_year_end": "2025-12-31",
+      "period_end_date": "2025-12-31",
+      "title_original": "Beta Glass Plc - 2025 Annual Report and Financial Statements for the year ended 31 December 2025",
+      "summary_en": "Beta Glass's 2025 annual report and financial statements for the year ended 31 December 2025 report revenue of NGN 149,122,525 thousand (NGN 149.12 billion) versus NGN 117,580,184 thousand in 2024, profit before tax of NGN 50,541,595 thousand (NGN 50.54 billion), profit after tax of NGN 33,245,317 thousand (NGN 33.25 billion) versus NGN 13,626,830 thousand in 2024, and basic earnings per 50 kobo ordinary share of 5,541 kobo (NGN 55.41) versus 2,271 kobo in 2024. The report says Beta Glass has two production plants at Agbara, Ogun State, and Ughelli, Delta State, with three furnaces, daily glass production of 750 tons, and capital expenditure of NGN 40.88 billion in 2025. The annual report still names Frigoglass Industries Nigeria Limited as parent and Frigo DebtCo Plc as ultimate controlling party; the Q3 2026 statement names Packaging Industries (Nigeria) Limited and Helios Investors V Holdco Limited after the 2026 name changes and sale.",
+      "magnitude_text": "FY2025 (year ended 31 December 2025): revenue NGN 149.12bn, profit after tax NGN 33.25bn, basic EPS 5,541 kobo (NGN 55.41) per 50 kobo ordinary share; two production plants, three furnaces, daily glass production 750 tons; capex NGN 40.88bn.",
+      "magnitude_pct": 144.0,
+      "magnitude_basis": "Profit after tax NGN 33,245,317 thousand vs NGN 13,626,830 thousand = +144.0%; revenue NGN 149,122,525 thousand vs NGN 117,580,184 thousand = +26.9%",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "2025 annual report and financial statements (PDF creation date 10 June 2026) read: financial highlights (PDF p.4), business review with Guinea plant in Agbara, Delta plant in Ughelli, two production plants, three furnaces, 750 tons daily and capex NGN 40.88 billion (PDF p.6, text extracted with PyMuPDF because the pypdf text layer fails on that page), statement of profit or loss (PDF p.51) and general information with plants in Agbara, Ogun State, and Ughelli, Delta State (PDF p.57). Amounts are N'000 unless stated. The annual report's general information still names Frigoglass Industries Nigeria Limited as parent and Frigo DebtCo Plc as ultimate controlling party; the Q3 2026 statement reflects the 30 March 2026 and 13 April 2026 name changes and Helios Investors V Holdco Limited. The 'Guinea plant in Agbara' phrase names the Agbara plant; it does not place the plant in Guinea.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.betaglass.com/media/jw2p5b5p/beta-glass-annual-report-and-financial-statements-2025.pdf",
+      "source_type": "2025 Annual Report and Financial Statements (PDF)",
+      "extra_sources": [],
+      "structured_fields": {
+        "fiscal_year": 2025,
+        "prior_year": 2024,
+        "period_end_date": "2025-12-31",
+        "name_change_year": 2026,
+        "revenue_ngn_thousand": 149122525,
+        "revenue_ngn_bn": 149.12,
+        "prior_revenue_ngn_thousand": 117580184,
+        "profit_before_tax_ngn_thousand": 50541595,
+        "profit_before_tax_ngn_bn": 50.54,
+        "net_profit_ngn_thousand": 33245317,
+        "net_profit_ngn_bn": 33.25,
+        "prior_net_profit_ngn_thousand": 13626830,
+        "par_value_kobo": 50,
+        "eps_kobo": 5541,
+        "eps_ngn": 55.41,
+        "prior_eps_kobo": 2271,
+        "production_plants": 2,
+        "furnaces": 3,
+        "daily_glass_tons": 750,
+        "capex_ngn_bn": 40.88
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.betaglass.com/media/jw2p5b5p/beta-glass-annual-report-and-financial-statements-2025.pdf",
+          "page": 4,
+          "pdf_page": 4,
+          "snippet": "Profit before taxation Profit after taxation 149,122,525 50,541,595 33,245,317 117,580,184 19,903,373 13,626,830"
+        },
+        {
+          "url": "https://www.betaglass.com/media/jw2p5b5p/beta-glass-annual-report-and-financial-statements-2025.pdf",
+          "page": 6,
+          "pdf_page": 6,
+          "snippet": "Guinea plant in Agbara Delta plant in Ughelli 2 production plants Number of furnaces: 3 Daily glass production: 750 tons"
+        },
+        {
+          "url": "https://www.betaglass.com/media/jw2p5b5p/beta-glass-annual-report-and-financial-statements-2025.pdf",
+          "page": 51,
+          "pdf_page": 51,
+          "snippet": "Revenue from contracts with customers 7 149,122,525 117,580,184 Cost of sales 8.1 (96,458,807) (86,822,472)"
+        },
+        {
+          "url": "https://www.betaglass.com/media/jw2p5b5p/beta-glass-annual-report-and-financial-statements-2025.pdf",
+          "page": 57,
+          "pdf_page": 57,
+          "snippet": "manufacturing plants in Agbara, Ogun State, and in Ughelli, Delta State."
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "beta-glass-agbara-guinea-plant",
+        "company_id": "beta-glass",
+        "name": "Agbara (Guinea) glass plant",
+        "location": "Agbara, Ogun State, Nigeria",
+        "asset_type": "Glass container production plant",
+        "source": "https://www.betaglass.com/media/jw2p5b5p/beta-glass-annual-report-and-financial-statements-2025.pdf",
+        "source_note": "Beta Glass 2025 Annual Report, business review (PDF p.6) lists the 'Guinea plant in Agbara' among two production plants, with three furnaces and daily glass production of 750 tons; PDF p.57 states manufacturing plants in Agbara, Ogun State, and in Ughelli, Delta State. 'Guinea plant' is the plant name used in the report; the location is Agbara, Ogun State. Published address found (KM 32, Lagos Badagry Express Road, Agbara Industrial Estate, Ogun State, Nigeria); OpenStreetMap Nominatim returned no match, so not geocoded.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://www.betaglass.com/media/jw2p5b5p/beta-glass-annual-report-and-financial-statements-2025.pdf",
+            "page": 6,
+            "pdf_page": 6,
+            "snippet": "Guinea plant in Agbara Delta plant in Ughelli 2 production plants Number of furnaces: 3 Daily glass production: 750 tons"
+          },
+          {
+            "url": "https://www.betaglass.com/media/jw2p5b5p/beta-glass-annual-report-and-financial-statements-2025.pdf",
+            "page": 57,
+            "pdf_page": 57,
+            "snippet": "manufacturing plants in Agbara, Ogun State, and in Ughelli, Delta State."
+          }
+        ],
+        "unchecked_reason": "published_address_not_resolved",
+        "unchecked_note": "Published plant address in the 2025 annual report (KM 32, Lagos Badagry Express Road, Agbara Industrial Estate, Ogun State); OpenStreetMap Nominatim returned no match, so the plant is not geocoded."
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "published_address_not_resolved",
+        "note": "Published plant address in the 2025 annual report (KM 32, Lagos Badagry Express Road, Agbara Industrial Estate, Ogun State); OpenStreetMap Nominatim returned no match, so the plant is not geocoded."
+      }
+    },
+    {
+      "asset": {
+        "id": "beta-glass-ughelli-delta-plant",
+        "company_id": "beta-glass",
+        "name": "Ughelli (Delta) glass plant",
+        "location": "Ughelli, Delta State, Nigeria",
+        "asset_type": "Glass container production plant",
+        "source": "https://www.betaglass.com/media/jw2p5b5p/beta-glass-annual-report-and-financial-statements-2025.pdf",
+        "source_note": "Beta Glass 2025 Annual Report, business review (PDF p.6) lists the 'Delta plant in Ughelli' among two production plants, with three furnaces and daily glass production of 750 tons; PDF p.57 states manufacturing plants in Agbara, Ogun State, and in Ughelli, Delta State. Published address found (KM 17, Warri-Patani Road, Ughelli, Delta State, Nigeria); OpenStreetMap Nominatim returned no match, so not geocoded.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://www.betaglass.com/media/jw2p5b5p/beta-glass-annual-report-and-financial-statements-2025.pdf",
+            "page": 6,
+            "pdf_page": 6,
+            "snippet": "Guinea plant in Agbara Delta plant in Ughelli 2 production plants Number of furnaces: 3 Daily glass production: 750 tons"
+          },
+          {
+            "url": "https://www.betaglass.com/media/jw2p5b5p/beta-glass-annual-report-and-financial-statements-2025.pdf",
+            "page": 57,
+            "pdf_page": 57,
+            "snippet": "manufacturing plants in Agbara, Ogun State, and in Ughelli, Delta State."
+          }
+        ],
+        "unchecked_reason": "published_address_not_resolved",
+        "unchecked_note": "Published plant address in the 2025 annual report (KM 17, Warri-Patani Road, Ughelli, Delta State); OpenStreetMap Nominatim returned no match, so the plant is not geocoded."
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "published_address_not_resolved",
+        "note": "Published plant address in the 2025 annual report (KM 17, Warri-Patani Road, Ughelli, Delta State); OpenStreetMap Nominatim returned no match, so the plant is not geocoded."
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

@@ -1,0 +1,220 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "sandur",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "sandur",
+    "name": "Sandur Manganese & Iron Ores Limited",
+    "local_name": "The Sandur Manganese & Iron Ores Limited",
+    "ticker": "SANDUMA",
+    "exchange": "NSE / BSE",
+    "country": "India",
+    "region": "India",
+    "sector": "Manganese and iron ore mining, ferroalloys",
+    "lifecycle": "Mature / cyclical",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "105,480",
+      "unit": "INR m",
+      "as_of": "2026-05-07",
+      "source": "https://www.sandurgroup.com/downloads/financial-results-and-presentations/quarterly-results/2025-26/Q4/investor_presentation.pdf",
+      "note": "Q4 FY26 earnings presentation, PDF p.24 (NSE price data as on 2026-05-07): price INR 217, 48.61 crore shares, stated market cap INR 10,548 crore = INR 105,480m. Exact 31 March 2026 share count 486,104,814 x INR 217 = INR 105,484.7m; the INR 4.7m (0.004%) gap is presentation rounding. No buyback in FY26; 2:1 bonus shares credited 24 September 2025."
+    },
+    "share_count": {
+      "value": 486104814,
+      "unit": "shares",
+      "as_of": "2026-03-31",
+      "source": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf",
+      "note": "Annual Report 2025-26, PDF p.115: 48,61,04,814 equity shares of INR 10 each; 2:1 bonus shares credited 24 September 2025; no buyback during FY26."
+    },
+    "controlling_holder": {
+      "name": "Skand Private Limited (promoter group 74.22%)",
+      "stake_pct": "52.37",
+      "as_of": "2026-03-31",
+      "source": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf",
+      "note": "Annual Report 2025-26, PDF p.203: Skand Private Limited holds 25,45,61,910 shares = 52.37%; PDF p.115: promoter and promoter group hold 36,07,76,274 shares = 74.22%."
+    },
+    "free_float": {
+      "value": "25.78%",
+      "as_of": "2026-03-31",
+      "source": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf",
+      "note": "Annual Report 2025-26, PDF p.115: non-promoter holding 12,53,28,540 shares = 25.78% against promoter group 74.22%; checked that promoter and public rows sum to 48,61,04,814 shares."
+    },
+    "listing_check": {
+      "status": "Listed; no takeover, suspension or alert notice found",
+      "as_of": "2026-12-26",
+      "source": "https://www.bseindia.com/stock-share-price/sandur-manganese--iron-ores-ltd/sanduma/504918/",
+      "note": "Checked BSE scrip 504918 and NSE symbol SANDUMA listing pages, BSE/NSE filings and the annual report listing section on 2026-12-26; securities listed on both exchanges and no takeover, suspension or surveillance notice found."
+    },
+    "thesis": "Family-controlled manganese and iron-ore miner with mining leases in Sandur and a growing ferroalloy and steel complex; the case depends on approved output limits and ferroalloy spreads after FY26 profit fell.",
+    "kill_criteria": [
+      "Mining clearance or a court or committee output limit cuts production at the Deogiri, Kammathuru, Subbarayanahalli or Ramghad leases.",
+      "Manganese ore or iron ore realisations weaken again and ferroalloy spreads fail to recover after the FY26 profit decline.",
+      "Ferroalloy furnace or coke oven availability stays weak, or Arjas Steel integration does not lift returns on the larger asset base.",
+      "Any related-party, royalty or state-directed capital allocation shifts value away from minority shareholders."
+    ],
+    "assets": [
+      "sandur-deogiri-mines",
+      "sandur-vyasanakere-plant"
+    ],
+    "pdf_citations": [
+      {
+        "url": "https://www.sandurgroup.com/downloads/financial-results-and-presentations/quarterly-results/2025-26/Q4/investor_presentation.pdf",
+        "page": 24,
+        "snippet": "Market Price Data (NSE) as on 7 May 2026"
+      },
+      {
+        "url": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf",
+        "page": 115,
+        "snippet": "Promoter and Promoter Group 36,07,76,274 74.22"
+      }
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E45",
+      "company_id": "sandur",
+      "event_type": "FY2025-26 annual report: record manganese ore output; promoter group holds 74.22%",
+      "category": "Operating results",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2026-07-27",
+      "date_as_of": "Annual report filed with BSE/NSE on 2026-07-27; financial year ended 2026-03-31; shareholding at 2026-03-31",
+      "title_original": "The Sandur Manganese & Iron Ores Limited Annual Report 2025-26",
+      "summary_en": "FY26 consolidated revenue from operations was INR 5,088 crore and PAT INR 658 crore. Manganese ore production reached a record 5.89 lakh tonnes and sales 3.38 lakh tonnes. At the year-end the promoter group held 74.22%, the public 25.78%, and Skand Private Limited held 52.37%.",
+      "magnitude_text": "Promoter group 74.22% of 48,61,04,814 shares; public 25.78% and Skand Private Limited 52.37% (all stated in the annual report).",
+      "magnitude_pct": 74.22,
+      "magnitude_basis": "issued shares (promoter group holding, stated)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Annual Report 2025-26 filed with BSE/NSE on 2026-07-27, PDF pp.11, 115 and 203 checked; page references are PDF pages.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf",
+      "source_type": "NSE/BSE annual report",
+      "structured_fields": {
+        "fy26_revenue_inr_crore": 5088,
+        "fy26_pat_inr_crore": 658,
+        "manganese_production_lakh_tonnes": 5.89,
+        "manganese_sales_lakh_tonnes": 3.38,
+        "promoter_pct": 74.22,
+        "public_pct": 25.78,
+        "skand_pct": 52.37,
+        "shares_outstanding": 486104814
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf",
+          "page": 11,
+          "snippet": "REVENUE FROM OPERATIONS"
+        },
+        {
+          "url": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf",
+          "page": 115,
+          "snippet": "Promoter and Promoter Group 36,07,76,274 74.22"
+        },
+        {
+          "url": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf",
+          "page": 203,
+          "snippet": "Skand Private Limited 25,45,61,910 52.37%"
+        }
+      ]
+    },
+    {
+      "id": "E46",
+      "company_id": "sandur",
+      "event_type": "Q4 FY26 investor presentation: price INR 217 and 48.61 crore shares at 7 May 2026",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold",
+        "Add"
+      ],
+      "date": "2026-05-07",
+      "date_as_of": "Investor presentation dated 2026-05-07; NSE market price as on 2026-05-07; shareholding as on 2026-03-31",
+      "title_original": "Investor Presentation for the quarter and year ended 31 March 2026",
+      "summary_en": "Q4 FY26 earnings presentation listed an NSE market price of INR 217 on 7 May 2026, 48.61 crore shares outstanding and a stated market capitalisation of INR 10,548 crore; the presentation shows promoters at 74.22%, public at 23.49% and FII plus DII at 2.29%.",
+      "magnitude_text": "Stated market cap INR 10,548 crore = INR 105,480m; 48.61 crore shares x INR 217 = INR 10,548 crore at presentation rounding (derived), so the inputs agree.",
+      "magnitude_pct": 23.49,
+      "magnitude_basis": "public shareholding (stated); market cap arithmetic checked",
+      "magnitude_derived": true,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "Investor presentation filed with BSE/NSE on 2026-05-07, PDF p.24 checked.",
+      "thesis_effect": "neutral",
+      "source_url": "https://www.sandurgroup.com/downloads/financial-results-and-presentations/quarterly-results/2025-26/Q4/investor_presentation.pdf",
+      "source_type": "NSE/BSE investor presentation",
+      "structured_fields": {
+        "price_inr": 217,
+        "price_date": "2026-05-07",
+        "shares_crore": 48.61,
+        "market_cap_inr_crore": 10548,
+        "market_cap_inr_m": 105480,
+        "promoters_pct": 74.22,
+        "public_pct": 23.49,
+        "fii_dii_pct": 2.29
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.sandurgroup.com/downloads/financial-results-and-presentations/quarterly-results/2025-26/Q4/investor_presentation.pdf",
+          "page": 24,
+          "snippet": "Market Price Data (NSE) as on 7 May 2026"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "sandur-deogiri-mines",
+        "company_id": "sandur",
+        "name": "Deogiri, Kammathuru, Subbarayanahalli and Ramghad mines",
+        "location": "Sandur Taluk, Ballari District, Karnataka, India",
+        "asset_type": "Manganese and iron ore mines",
+        "source": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf",
+        "source_note": "Annual Report 2025-26, PDF p.126: mines located at Deogiri, Subbarayanahalli, Kammathuru and Ramghad, Sandur Taluk, Ballari District, Karnataka. The filing gives no coordinates; asset recorded with no coordinates and not geocoded.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf",
+            "page": 126,
+            "snippet": "Mines located at Deogiri, Subbarayanahalli, Kammathuru and Ramghad, Sandur Taluk, Ballari District"
+          }
+        ],
+        "unchecked_reason": "linear_or_multi_site"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "linear_or_multi_site",
+        "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      }
+    },
+    {
+      "asset": {
+        "id": "sandur-vyasanakere-plant",
+        "company_id": "sandur",
+        "name": "Vyasanakere ferroalloy, coke and power plant",
+        "location": "Vyasanakere, Mariyammanahalli, Hosapete Taluk, Vijayanagara District, Karnataka, India",
+        "asset_type": "Ferroalloy furnaces, coke ovens and captive power",
+        "source": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf",
+        "source_note": "Annual Report 2025-26, PDF p.126: plant located at Vyasanakere, Mariyammanahalli, Hosapete, Vijayanagara District, Karnataka. The filing gives no coordinates; asset recorded with no coordinates and not geocoded.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://www.sandurgroup.com/downloads/Shareholder-Information/5-Stock-Exchange-Intimations/2026-27/Q2/9-annual-report-for-the-financial-year-2025-26.pdf",
+            "page": 126,
+            "snippet": "Plant located at Vyasanakere, Mariyammanahalli, Hosapete, Vijayanagara District, Karnataka"
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

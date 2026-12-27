@@ -1,0 +1,354 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "cmsb",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "cmsb",
+    "name": "Cahya Mata Sarawak Berhad",
+    "local_name": "Cahya Mata Sarawak Berhad",
+    "ticker": "CMSB",
+    "exchange": "Bursa Malaysia Main Market",
+    "country": "Malaysia",
+    "region": "Malaysia",
+    "sector": "Cement, clinker, quarry, construction materials and phosphates",
+    "lifecycle": "Mature / cyclical with project capex",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "1,204.61",
+      "unit": "RM m",
+      "as_of": "2026-03-24",
+      "source": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+      "note": "derived: Share Buy-Back Statement dated 2026-04-24 in the Integrated Annual Report 2025, LPD 2026-03-24, PDF pp.204-205: last transacted price RM1.120 and 1,075,544,720 issued shares excluding 200,000 treasury shares. 1,075,544,720 x RM1.120 = RM1,204,610,086.40 = RM1,204.61m (derived; the filing does not state a market cap).",
+      "value_check": {
+        "price_local": 1.12,
+        "price_as_of": "2026-03-24",
+        "share_count": 1075544720,
+        "rounding_m": 0.01
+      }
+    },
+    "share_count": {
+      "value": 1075544720,
+      "unit": "shares",
+      "as_of": "2026-03-24",
+      "source": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+      "note": "Integrated Annual Report 2025, PDF p.204: issued shares 1,075,544,720 excluding 200,000 treasury shares at LPD 24 March 2026; p.193 total issued shares 1,075,744,720 including 200,000 treasury shares."
+    },
+    "controlling_holder": {
+      "name": "No single controlling shareholder; Taib family and connected directors are the largest block",
+      "stake_pct": "24.24 (non-public block implied by the 75.76% public spread; named Taib-family and director holdings 24.12)",
+      "as_of": "2026-03-24",
+      "source": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+      "note": "Share Buy-Back Statement p.205: public shareholding spread 75.76% at LPD 24 March 2026, so the implied non-public block is 24.24%. Register p.194: Hanifah Hajar Taib-Alsree 12.74% (including deemed interest in Majaharta Sdn Bhd's 134,775,306 shares), Jamilah Hamidah Taib 12.53% (deemed interest in the same Majaharta shares, not additive), Lejla Taib 10.32%, Lembaga Tabung Haji 6.66%. Taib-family and director holdings in the register sum to 259,403,306 shares or 24.12% (directors Sulaiman 6,790,400; Mahmud 4,407,100; Umang 200,000); the remaining 0.12 percentage points to 24.24% are not identified in the filing. Lembaga Tabung Haji at 6.66% is a substantial shareholder, so the 75.76% public spread does not reconcile with treating Tabung Haji as non-public (not verified)."
+    },
+    "free_float": {
+      "value": "75.76%",
+      "as_of": "2026-03-24",
+      "source": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+      "note": "Share Buy-Back Statement p.205: public shareholding spread 75.76% at LPD 24 March 2026. This is the filing's public-spread figure used as the free-float proxy; it is not an independently calculated free float and the filing states no exact public share count. Named Taib-family and director holdings sum to 24.12% (PDF p.194) against the 24.24% complement, a 0.12 percentage-point gap not identified in the filing; Lembaga Tabung Haji's 6.66% substantial holding is also not reconciled with the 75.76% spread (not verified). Check: 75.76% + 24.24% = 100.00%."
+    },
+    "ownership_check": {
+      "free_float_pct_input": 75.76,
+      "non_public_pct_input": 24.24,
+      "named_connected_pct": 24.12,
+      "unreconciled_pp": 0.12,
+      "rounding_pp": 0.01
+    },
+    "listing_check": {
+      "status": "Listed on Bursa Malaysia Main Market; no takeover, suspension or delisting notice found for ordinary shares",
+      "as_of": "2026-12-26",
+      "source": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+      "note": "Annual Report 2025 confirms Bursa Malaysia Main Market listing. Bursa Malaysia announcements for 2852 checked on 2026-12-26; no takeover, suspension or delisting notice for the ordinary shares found. Notices found for structured warrants CMSB-C84 concern a scheduled expiry suspension on 28 January 2027 and delisting on 2 February 2027 for the warrants only, not the ordinary shares."
+    },
+    "thesis": "Cahya Mata Sarawak is Sarawak's sole cement producer with integrated limestone quarrying and clinker/cement at Mambong, plus a phosphate complex at Samalaju; the 25% interests in OM Materials (Sarawak) and OM Materials (Samalaju) were disposed of in December 2022, so the ferroalloy and silicon plants are no longer group assets.",
+    "kill_criteria": [
+      "Sarawak construction demand softens or imported clinker and coal costs rise before Mambong Clinker Line 2 finishes.",
+      "Mambong plant reliability problems, quarry constraints or delays and cost overruns on Clinker Line 2 raise cement costs.",
+      "The Samalaju phosphate complex fails to reach commercial production or stays loss-making.",
+      "Cement cash flow weakens enough to pressure the dividend, borrowings or Clinker Line 2 funding."
+    ],
+    "assets": [
+      "cmsb-mambong-cement",
+      "cmsb-samalaju-phosphate"
+    ],
+    "not_verified": "The filing gives no asset coordinates; both assets are recorded without coordinates and not geocoded. Exact public share count, identity of the 0.12 percentage-point gap between named non-public holdings (24.12%) and the non-public block (24.24%), and reconciliation of Lembaga Tabung Haji's 6.66% substantial holding with the 75.76% public spread are not verified. Current December 2026 free float and any current ferroalloy/silicon plant ownership (the 25% OM Materials interests were disposed of on 22 December 2022) are not verified.",
+    "pdf_citations": [
+      {
+        "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+        "page": 194,
+        "snippet": "Majaharta Sdn Bhd 134,775,306 - 12.53"
+      },
+      {
+        "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+        "page": 204,
+        "snippet": "(i) Based on the existing number of issued shares of 1,075,544,720 shares (excluding 200,000 Treasury Shares held by the Company as at LPD)."
+      },
+      {
+        "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+        "page": 205,
+        "snippet": "As at LPD the public shareholding spread of the Company was 75.76%."
+      },
+      {
+        "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+        "page": 205,
+        "snippet": "The last transacted market price of the Company’s Shares on Bursa Securities as at LPD was RM 1.120 per share/unit."
+      }
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E55",
+      "company_id": "cmsb",
+      "event_type": "FY2025 annual report: revenue RM1,109,418k, profit RM39,716k, attributable profit RM65,688k",
+      "category": "Operating results",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2026-04-24",
+      "date_as_of": "Annual report published 2026-04-24; financial year ended 2025-12-31",
+      "title_original": "Cahya Mata Sarawak Berhad Integrated Annual Report 2025",
+      "summary_en": "Cahya Mata Sarawak reported FY2025 revenue of RM 1,109,418 thousand (FY2024: RM 1,196,254 thousand), profit before taxation of RM 108,801 thousand, profit after taxation of RM 39,716 thousand and profit attributable to owners of RM 65,688 thousand. EBITDA was RM 192,477 thousand and basic earnings per share 6.11 sen (FY2024: 11.93 sen).",
+      "magnitude_text": "Revenue RM 1,109,418 thousand, profit before tax RM 108,801 thousand and profit attributable to owners RM 65,688 thousand; attributable margin 5.92% (derived: 65,688 / 1,109,418).",
+      "magnitude_pct": 5.92,
+      "magnitude_basis": "profit attributable to owners / revenue (derived)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English Integrated Annual Report 2025 PDF p.23 checked; page reference is the PDF page.",
+      "thesis_effect": "watch",
+      "source_url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+      "source_type": "Bursa Malaysia annual report (Integrated Annual Report 2025)",
+      "structured_fields": {
+        "fiscal_year": 2025,
+        "prior_fiscal_year": 2024,
+        "fiscal_year_end": "2025-12-31",
+        "revenue_fy2025_rm_thousand": 1109418,
+        "revenue_fy2024_rm_thousand": 1196254,
+        "profit_before_tax_fy2025_rm_thousand": 108801,
+        "profit_after_tax_fy2025_rm_thousand": 39716,
+        "profit_attributable_fy2025_rm_thousand": 65688,
+        "ebitda_fy2025_rm_thousand": 192477,
+        "eps_fy2025_sen": 6.11,
+        "eps_fy2024_sen": 11.93,
+        "attributable_margin_pct": 5.92
+      },
+      "pdf_citations": [
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 23,
+          "snippet": "Revenue (RM’000) 1,109,418 1,196,254 1,200,897 1,010,570 814,550"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 23,
+          "snippet": "Profit before taxation (RM’000) 108,801 190,100 128,241 397,997 234,607"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 23,
+          "snippet": "Profit after tax (RM’000) 39,716 124,923 81,639 289,926 204,748"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 23,
+          "snippet": "EBITDA (RM’000) 192,477 296,268 241,352 494,861 334,332"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 23,
+          "snippet": "Profit attributable to owners of the Company (RM’000) 65,688 128,192 114,443 287,134 204,218"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 23,
+          "snippet": "Basic earnings per share (sen) 6.11 11.93 10.65 26.73 19.06"
+        }
+      ]
+    },
+    {
+      "id": "E56",
+      "company_id": "cmsb",
+      "event_type": "FY2025 annual report: public spread 75.76%; Taib-family linked holdings 24.12%; LPD price RM1.120",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-04-24",
+      "date_as_of": "Annual report published 2026-04-24; Share Buy-Back Statement dated 2026-04-24; shareholdings, public spread and price as of LPD 2026-03-24",
+      "title_original": "Cahya Mata Sarawak Berhad Integrated Annual Report 2025 (including Share Buy-Back Statement dated 24 April 2026)",
+      "summary_en": "At the 24 March 2026 LPD, Cahya Mata had 1,075,544,720 issued ordinary shares excluding 200,000 treasury shares. The register lists Hanifah Hajar Taib-Alsree at 12.74% (including deemed interest in Majaharta Sdn Bhd's 134,775,306 shares), Majaharta at 12.53%, Jamilah Hamidah Taib at 12.53% (deemed interest in the same Majaharta shares), Lejla Taib at 10.32% and Lembaga Tabung Haji at 6.66%. The share buy-back statement reports public shareholding spread of 75.76% and last transacted price RM 1.120 at the LPD, implying a non-public block of 24.24%; named Taib-family and director holdings sum to 24.12%, leaving 0.12 percentage points unidentified in the filing (not verified).",
+      "magnitude_text": "Public shareholding spread 75.76% and last transacted price RM 1.120 at 24 March 2026 (both stated). Non-public block 24.24% is the complement; named Taib-family and director holdings total 24.12% and leave a 0.12 percentage-point gap not identified in the filing (not verified). Lembaga Tabung Haji holds 6.66% as a substantial shareholder; the filing does not reconcile that holding with the 75.76% public spread (not verified).",
+      "magnitude_pct": 75.76,
+      "magnitude_basis": "public shareholding spread (stated free-float proxy)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English Integrated Annual Report 2025 PDF pp.193-194 and 204-205 checked; page references are PDF pages.",
+      "thesis_effect": "watch",
+      "source_url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+      "source_type": "Bursa Malaysia annual report (Integrated Annual Report 2025 including Share Buy-Back Statement)",
+      "structured_fields": {
+        "shareholder_date": "2026-03-24",
+        "statement_date": "2026-04-24",
+        "issued_shares_ex_treasury": 1075544720,
+        "treasury_shares": 200000,
+        "hanifah_pct": 12.74,
+        "majaharta_shares": 134775306,
+        "majaharta_pct": 12.53,
+        "jamilah_pct": 12.53,
+        "lejla_pct": 10.32,
+        "tabung_haji_pct": 6.66,
+        "public_spread_pct": 75.76,
+        "non_public_block_pct": 24.24,
+        "named_connected_pct": 24.12,
+        "unreconciled_pp": 0.12,
+        "lpd_price_rm": 1.12
+      },
+      "pdf_citations": [
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 193,
+          "snippet": "Total number of issued shares 1,075,744,720 ordinary shares (including 200,000 Treasury Shares)"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 193,
+          "snippet": "Total 11,074 100.00 1,075,544,720 100.00"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 194,
+          "snippet": "YB Dato Hajjah Hanifah Hajar Taib-Alsree 2,230,500 134,775,306 2 12.74"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 194,
+          "snippet": "Majaharta Sdn Bhd 134,775,306 - 12.53"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 194,
+          "snippet": "Jamilah Hamidah Taib - 134,775,306 2 12.53"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 194,
+          "snippet": "Lejla Taib @ Datuk Patinggi Dr. Hajjah Lejla Taib (deceased) 111,000,000 - 10.32"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 194,
+          "snippet": "Lembaga Tabung Haji 71,680,000 - 6.66"
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 204,
+          "snippet": "(i) Based on the existing number of issued shares of 1,075,544,720 shares (excluding 200,000 Treasury Shares held by the Company as at LPD)."
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 205,
+          "snippet": "As at LPD the public shareholding spread of the Company was 75.76%."
+        },
+        {
+          "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+          "page": 205,
+          "snippet": "The last transacted market price of the Company’s Shares on Bursa Securities as at LPD was RM 1.120 per share/unit."
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "cmsb-mambong-cement",
+        "company_id": "cmsb",
+        "name": "Mambong integrated cement and clinker plant and limestone quarry",
+        "location": "Mambong, Sarawak, Malaysia",
+        "asset_type": "Integrated limestone quarry, clinker and cement plant; Clinker Line 2 (6,000 tonnes/day) under construction for 2027 completion, raising clinker capacity to 1.9 million tonnes/year",
+        "source": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+        "source_note": "Integrated Annual Report 2025, PDF pp.16, 38, 40 and 166: new 6,000 MT/day Mambong Clinker Line 2 targeted for completion in 2027; integrated clinker and cement production at Mambong with high-quality limestone reserves; Mambong clinker plant commissioned in 1996 and partially upgraded in 2012; groundbreaking ceremony on 18 December 2025; completion expected to more than double annual clinker capacity from 900,000 to 1.9 million metric tonnes. The filing gives no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+            "page": 16,
+            "snippet": "the new 6,000 MT/day Mambong Clinker Line 2 (“Clinker Line 2”) targeted for completion in 2027"
+          },
+          {
+            "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+            "page": 38,
+            "snippet": "integrated clinker and cement production at Mambong"
+          },
+          {
+            "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+            "page": 38,
+            "snippet": "scheduled for completion in 2027, will be more than double clinker capacity to 1.9 million metric tonnes annually"
+          },
+          {
+            "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+            "page": 40,
+            "snippet": "Proximity to high-quality limestone reserves at Mambong"
+          },
+          {
+            "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+            "page": 40,
+            "snippet": "The Mambong clinker plant, commissioned in 1996 and partially upgraded in 2012, continues to face bottlenecks, low reliability and productivity issues stemming from legacy concerns."
+          },
+          {
+            "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+            "page": 166,
+            "snippet": "marked by the groundbreaking ceremony on 18 December 2025"
+          },
+          {
+            "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+            "page": 166,
+            "snippet": "more than double the SBU’s annual clinker production capacity from 900,000 metric tonnes to 1.9 million metric tonnes"
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      }
+    },
+    {
+      "asset": {
+        "id": "cmsb-samalaju-phosphate",
+        "company_id": "cmsb",
+        "name": "Samalaju integrated phosphate complex",
+        "location": "Samalaju Industrial Park, Bintulu, Sarawak, Malaysia",
+        "asset_type": "Integrated phosphate complex (yellow phosphorus plant) on 141.64 hectares of leasehold industrial land",
+        "source": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+        "source_note": "Integrated Annual Report 2025, PDF pp.17 and 195: p.17 describes the Phosphates plant as Malaysia's sole manufacturer of Yellow Phosphorus; p.195 lists the integrated phosphate complex on 141.64 hectares of leasehold land in Samalaju Industrial Park, Bintulu, with net book value RM667,970 thousand. The filing gives no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+            "page": 17,
+            "snippet": "Malaysia’s sole manufacturer of Yellow Phosphorus"
+          },
+          {
+            "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+            "page": 195,
+            "snippet": "Samalaju Industrial Park, Lot 148, Block 1, Kemena Land District, Bintulu."
+          },
+          {
+            "url": "https://cmsb.irplc.com/investor-relations/Annual-report-banner/pdf/annual-report-2025.pdf",
+            "page": 195,
+            "snippet": "Integrated Phosphate Complex Leasehold 48 years (2073) 141.64/ N/A 3 years 667,970"
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

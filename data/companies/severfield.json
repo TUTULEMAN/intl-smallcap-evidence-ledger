@@ -1,0 +1,414 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "severfield",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "severfield",
+    "name": "Severfield plc",
+    "local_name": "Severfield plc",
+    "ticker": "SFR",
+    "exchange": "London Stock Exchange Main Market",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "sector": "Structural steel fabrication and construction",
+    "lifecycle": "Mature / restructuring",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "155.2",
+      "unit": "GBP m",
+      "as_of": "2026-12-24",
+      "source": "https://stockanalysis.com/quote/lon/SFR/market-cap/",
+      "note": "third-party quote page (S&P Global Market Intelligence data), not a filing; price 52.40p at 2026-12-24 close; 296,181,987 shares in issue per Annual Report 2026 p.121"
+    },
+    "free_float": {
+      "value": null,
+      "note": "not checked"
+    },
+    "thesis": "UK structural steel market leader with fabrication sites in the UK, the Netherlands and an Indian joint venture with JSW Steel. The case depends on whether a refreshed strategy and cost reductions rebuild margins after FY2026 non-underlying charges and a suspended dividend.",
+    "kill_criteria": [
+      "Underlying profit before tax fails to recover towards the £12m to £15m FY2027 guidance or net debt moves away from the c.£28m year-end target without a credible funding explanation.",
+      "Bridge remedial costs, insurance recoveries, impairments or restructuring charges worsen again and erase the benefit of the c.£6m annualised cost savings.",
+      "JSSL capacity work at Gujarat or Odisha slips, or Indian order intake weakens, without a disclosed schedule or funding update."
+    ],
+    "assets": [
+      "severfield-dalton",
+      "severfield-lostock",
+      "severfield-bellary"
+    ],
+    "pdf_citations": [
+      {
+        "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+        "page": 121,
+        "snippet": "At 28 March 2026, there were 296,181,987 ordinary shares in issue and fully paid"
+      }
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E36",
+      "company_id": "severfield",
+      "event_type": "FY2026 annual report: statutory loss after non-underlying charges; India order book high",
+      "category": "Operating results",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2026-07-01",
+      "date_as_of": "Annual report published 2026-07-01; 52-week financial year ended 2026-03-28; Board approved 2026-06-23",
+      "title_original": "Severfield plc Annual Report and Accounts for the year ended 28 March 2026",
+      "summary_en": "Severfield is a specialist structural steel group with operations in the UK, Europe and India. FY2026 revenue was £454.3m (FY2025: £450.9m) and underlying profit before tax was £10.5m (£18.1m); statutory loss before tax was £39.9m (£17.5m) after £50.3m of non-underlying items, including £22.2m impairment and £12.6m Modular Solutions closure costs. Net debt pre-IFRS 16 fell to £28.2m from £43.1m. UK and Europe order book was £507m at 1 June 2026 and JSSL India order book £344m; no final dividend was proposed for FY2026.",
+      "magnitude_text": "Non-underlying items £50.3m = 17.0p per issued share (derived: £50.3m / 296,181,987 ordinary shares in issue at 2026-03-28; both inputs stated in Annual Report 2026). Statutory loss before tax £39.9m = 13.5p per issued share (derived: £39.9m / 296,181,987). Revenue £454.3m vs £450.9m; underlying PBT £10.5m vs £18.1m; net debt £28.2m vs £43.1m; order book £507m UK and Europe and £344m India (stated).",
+      "magnitude_pct": 16.98,
+      "magnitude_basis": "issued shares (derived: non-underlying items / shares in issue)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Annual Report 2026 PDF fetched from severfield.com and checked; financial highlights PDF pp.4-5, financial review pp.50-51, five-year summary p.207, registered number p.208 (printed pp.2-3, 48-49, 205, 206). Report cover states Stock Code SFR and p.114 refers to UK Listing Authority rules for companies listed on the London Stock Exchange; the coverage doc lists no ticker trap for Severfield.",
+      "thesis_effect": "watch",
+      "source_url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+      "source_type": "Company annual report",
+      "pdf_citations": [
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 4,
+          "snippet": "Our year in review Revenue (£m)"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 5,
+          "snippet": "Revenue of £454.3m (2025: £450.9m)"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 50,
+          "snippet": "Revenue 454.3 450.9 +1%"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 51,
+          "snippet": "Underlying basic earnings per share decreased by 1.6p to 2.7p"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 114,
+          "snippet": "UK Listing Rules (Listing Authority Rules for companies listed on the London Stock Exchange)"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 207,
+          "snippet": "Dividends per share nil 1.4p 3.70p 3.40p 3.10p"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 208,
+          "snippet": "Registered in England No.1721262"
+        }
+      ]
+    },
+    {
+      "id": "E37",
+      "company_id": "severfield",
+      "event_type": "Annual report: five notified shareholders hold 43.78%; dividend suspended for FY2026",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold",
+        "Exit"
+      ],
+      "date": "2026-07-01",
+      "date_as_of": "Annual report published 2026-07-01; substantial holdings as at 2026-06-01; shares in issue at 2026-03-28",
+      "title_original": "Severfield plc Annual Report and Accounts for the year ended 28 March 2026",
+      "summary_en": "Severfield's annual report lists five notified holdings: JO Hambro Capital Management 39,767,398 shares (13.43%), M&G Investment Management 28,233,497 (9.53%), Artemis Investment Management 23,107,972 (7.80%), Aberforth Partners 20,170,004 (6.81%) and Unicorn Asset Management 18,400,000 (6.21%). At 28 March 2026 there were 296,181,987 ordinary shares in issue. The Board suspended dividend payments for FY2026.",
+      "magnitude_text": "Five notified shareholders held 129,678,871 shares = 43.78% of 296,181,987 issued shares (derived: 39,767,398 + 28,233,497 + 23,107,972 + 20,170,004 + 18,400,000 = 129,678,871; inputs stated in Annual Report 2026). Sum of stated percentages 13.43% + 9.53% + 7.80% + 6.81% + 6.21% = 43.78%. FY2026 dividend nil (FY2025: 1.4p per share).",
+      "magnitude_pct": 43.78,
+      "magnitude_basis": "issued shares (derived: notified holdings / shares in issue)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Annual Report 2026 PDF pp.121-122 (printed pp.119-120) substantial holdings and share capital; p.207 dividends per share nil. Only notified holdings above 3% are disclosed; a complete free float is not checked.",
+      "thesis_effect": "watch",
+      "source_url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+      "source_type": "Company annual report",
+      "pdf_citations": [
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 121,
+          "snippet": "At 28 March 2026, there were 296,181,987 ordinary shares in issue and fully paid"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 122,
+          "snippet": "Howells does not exercise any voting rights in respect of the shares held by"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 207,
+          "snippet": "Dividends per share nil 1.4p 3.70p 3.40p 3.10p"
+        }
+      ]
+    },
+    {
+      "id": "E38",
+      "company_id": "severfield",
+      "event_type": "H1 FY2027 interim results: revenue up 20%; underlying profit up; order book £629m",
+      "category": "Operating results",
+      "decisions": [
+        "Hold",
+        "Add"
+      ],
+      "date": "2026-11-24",
+      "date_as_of": "Interim results dated 2026-11-24; six months ended 2026-09-26",
+      "title_original": "Interim results for the period ended 26 September 2026",
+      "summary_en": "Severfield reported H1 FY2027 revenue of £239.1m (H1 FY2026 restated: £199.3m), underlying profit before tax of £7.0m (£1.8m) and statutory profit before tax of £2.1m (loss £6.3m). Net debt pre-IFRS 16 was £44.8m (£21.7m). UK and Europe order book was £629m at 1 November 2026; JSSL output was 85kt (48kt) with FY2027 output expected above 200kt. Around £6m annualised net cost savings were delivered; no interim dividend was declared. Gujarat Phase 2 (c.80kt) and a new Odisha facility (c.190kt) were approved, targeting JSSL in-house capacity above 400kt.",
+      "magnitude_text": "Underlying profit before tax £7.0m = 2.36p per issued share (derived: £7.0m / 296,181,987 ordinary shares in issue at 2026-03-28; inputs stated in Annual Report 2026 and Interim Results 2026). Revenue £239.1m vs £199.3m, up 20% (stated); underlying PBT £7.0m vs £1.8m, up 289% (stated); statutory PBT £2.1m vs £(6.3)m; net debt £44.8m vs £21.7m (stated).",
+      "magnitude_pct": 2.36,
+      "magnitude_basis": "issued shares (derived: underlying profit before tax / shares in issue)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Interim results PDF fetched from severfield.com and checked; highlights PDF p.2, JSSL and outlook pp.7-8; shares in issue from Annual Report 2026 p.121. The coverage doc lists no ticker trap for Severfield.",
+      "thesis_effect": "confirms",
+      "source_url": "https://cultured-aardwolf.files.svdcdn.com/production/FY27-Interim-Statement.pdf?dm=1795525553",
+      "source_type": "Company interim results",
+      "pdf_citations": [
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/FY27-Interim-Statement.pdf?dm=1795525553",
+          "page": 2,
+          "snippet": "Strong growth in revenue and profit in H1 FY27"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/FY27-Interim-Statement.pdf?dm=1795525553",
+          "page": 7,
+          "snippet": "positioning JSSL for further growth through phased, demand-led capacity expansion"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/FY27-Interim-Statement.pdf?dm=1795525553",
+          "page": 8,
+          "snippet": "Reflecting the strong H1 performance and progress in delivering the refreshed strategy"
+        },
+        {
+          "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+          "page": 121,
+          "snippet": "At 28 March 2026, there were 296,181,987 ordinary shares in issue and fully paid"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "severfield-dalton",
+        "company_id": "severfield",
+        "name": "Dalton Fabrication Site",
+        "location": "Dalton Airfield Industrial Estate, Dalton, Thirsk, North Yorkshire YO7 3JN, United Kingdom",
+        "asset_type": "Structural steel fabrication site",
+        "source": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+        "source_note": "Annual Report 2026, PDF p.20 (printed p.18): Commercial and Industrial manufacturing site at Dalton; PDF p.212 (printed p.210), PDF p.217 (printed p.215) and PDF p.218: registered office at Severs House, Dalton Airfield Industrial Estate. Postal address published; no verified site coordinate. Published postal address (Dalton Airfield Industrial Estate, Dalton, Thirsk, North Yorkshire YO7 3JN) geocoded once with OpenStreetMap Nominatim (ODbL); point is the estate centroid, not the site polygon.",
+        "geocode_query": "Dalton Airfield Industrial Estate, YO7 3JN, United Kingdom",
+        "pdf_citations": [
+          {
+            "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+            "page": 20,
+            "snippet": "manufacturing sites in four locations: Dalton, Lostock, Enniskillen"
+          },
+          {
+            "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+            "page": 212,
+            "snippet": "Unless otherwise stated, the registered office address for each of the above is Severs House, Dalton Airfield Industrial Estate, Dalton, Thirsk, North Yorkshire YO7 3JN"
+          },
+          {
+            "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+            "page": 217,
+            "snippet": "Registered office and headquarters Severfield plc Severs House Dalton Airfield Industrial Estate Dalton, Thirsk North Yorkshire YO7 3JN"
+          },
+          {
+            "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+            "page": 218,
+            "snippet": "Severs House, Dalton Airfield Industrial Estate Dalton, Thirsk, North Yorkshire, YO7 3JN"
+          }
+        ]
+      },
+      "check": {
+        "status": "checked",
+        "geocoded": {
+          "lat": 54.1740901,
+          "lon": -1.3572775,
+          "matched": "Dalton Airfield Industrial Estate, Topcliffe, North Yorkshire, York and North Yorkshire, England, United Kingdom",
+          "source": "OpenStreetMap Nominatim (ODbL)",
+          "query": "Dalton Airfield Industrial Estate, YO7 3JN, United Kingdom"
+        },
+        "lat": 54.1740901,
+        "lon": -1.3572775,
+        "point_source": "OpenStreetMap Nominatim (ODbL)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 110,
+          "scenes_under_30pct_cloud": 16,
+          "count_capped": false,
+          "pages_fetched": 2,
+          "latest_scene": {
+            "id": "S2A_30UWF_20261226_1_L2A",
+            "datetime": "2026-12-26T11:26:04.603000Z",
+            "cloud_cover": 99.999762,
+            "platform": "sentinel-2a"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2A_30UWF_20261203_0_L2A",
+            "datetime": "2026-12-03T11:16:12.780000Z",
+            "cloud_cover": 0.064648,
+            "platform": "sentinel-2a"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 409,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 5,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 22,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-01-28"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 26,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-02-14"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 38,
+              "clear_scenes": 9,
+              "latest_clear_date": "2026-03-26"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 36,
+              "clear_scenes": 16,
+              "latest_clear_date": "2026-04-30"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 36,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-05-28"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 36,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-06-26"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 33,
+              "clear_scenes": 10,
+              "latest_clear_date": "2026-07-24"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 38,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-08-13"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 36,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-09-22"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 36,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-10-27"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 36,
+              "clear_scenes": 8,
+              "latest_clear_date": "2026-11-29"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 36,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-12-03"
+            }
+          ],
+          "latest_clear_date": "2026-12-03",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 38,
+            "our_scenes_in_window": 38,
+            "our_clear_scenes": 3,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    },
+    {
+      "asset": {
+        "id": "severfield-lostock",
+        "company_id": "severfield",
+        "name": "Lostock Fabrication Site",
+        "location": "Lostock, United Kingdom",
+        "asset_type": "Structural steel fabrication site",
+        "source": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+        "source_note": "Annual Report 2026, PDF p.20 (printed p.18): Commercial and Industrial manufacturing location at Lostock. No verified address or coordinate.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+            "page": 20,
+            "snippet": "manufacturing sites in four locations: Dalton, Lostock, Enniskillen"
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      }
+    },
+    {
+      "asset": {
+        "id": "severfield-bellary",
+        "company_id": "severfield",
+        "name": "Bellary Fabrication Facility (JSSL)",
+        "location": "Bellary, Karnataka, India",
+        "asset_type": "Structural steel fabrication facility (JV)",
+        "source": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+        "source_note": "Annual Report 2026, PDF pp.21 and 29 (printed pp.19 and 27): JSW Severfield Structures Limited (50:50 joint venture) fabrication facility at Bellary, Karnataka; approximately 114,000 tonnes annual in-house capacity. No verified coordinate.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+            "page": 21,
+            "snippet": "situated in the district of Bellary, Karnataka, India"
+          },
+          {
+            "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
+            "page": 29,
+            "snippet": "fabrication facility at Bellary, Karnataka"
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

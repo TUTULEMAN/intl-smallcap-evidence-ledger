@@ -1,0 +1,290 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "kepler-weber",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "kepler-weber",
+    "name": "Kepler Weber S.A.",
+    "local_name": "Kepler Weber S.A.",
+    "ticker": "KEPL3",
+    "exchange": "B3",
+    "country": "Brazil",
+    "region": "Brazil",
+    "sector": "Grain silos and storage systems",
+    "lifecycle": "Mature / cyclical",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "1,346.10",
+      "unit": "BRL m",
+      "as_of": "2026-12-23",
+      "source": "https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_D23122026.ZIP",
+      "note": "B3 COTAHIST daily file for 2026-12-23 (latest file available; the 24 December file was not posted at check time): KEPL3 close R$7.49 on 179,720,130 shares = BRL 1,346.1037737m, rounded to 1,346.10m. The price date is 3 days before 2026-12-26. Shares from the FRE 2026 V6 share table (179,720,130 ordinary shares, no preferred shares). The B3 free quote file is in Portuguese (COTAHIST); price fields are numeric close prices.",
+      "value_check": {
+        "price_local": 7.49,
+        "price_as_of": "2026-12-23",
+        "share_count": 179720130,
+        "rounding_m": 0.01
+      }
+    },
+    "share_count": {
+      "value": 179720130,
+      "unit": "shares",
+      "as_of": "2026-10-20",
+      "source": "https://filemanager-cdn.mziq.com/published/4eecf609-719e-4c7f-971f-b02a8a05c7b1/935e4330-15d2-4b8f-8b72-b788c26f6469",
+      "note": "FRE 2026 Versao 6 PDF p.134 share table: 179,720,130 ordinary shares, 0 preferred shares, total 179,720,130 (100.000%); the capital-distribution table last-change date is 20/10/2026 (p.138)."
+    },
+    "controlling_holder": {
+      "name": "No controlling holder or control group; Heller family group 11.59%",
+      "stake_pct": "None (no controlling holder; non-public block 3.76%)",
+      "as_of": "2026-10-20",
+      "source": "https://filemanager-cdn.mziq.com/published/4eecf609-719e-4c7f-971f-b02a8a05c7b1/935e4330-15d2-4b8f-8b72-b788c26f6469",
+      "note": "FRE 2026 V6 PDF p.96 states the company has no controlling shareholder or majority control group. PDF p.141 states the shareholder group 'Família Heller' has 11.59% in aggregate but does not identify it as controller. Free-float table p.138 reports 172,962,285 shares in circulation (96.240% of 179,720,130); the non-public block derived as total less free float is 6,757,845 shares (3.760%) and is not itemized by holder on p.138."
+    },
+    "free_float": {
+      "value": "96.24%",
+      "as_of": "2026-10-20",
+      "source": "https://filemanager-cdn.mziq.com/published/4eecf609-719e-4c7f-971f-b02a8a05c7b1/935e4330-15d2-4b8f-8b72-b788c26f6469",
+      "note": "FRE 2026 V6 PDF p.138 (last change 20/10/2026): shares in circulation 172,962,285 = 96.240% of shares; total shares 179,720,130 per the share table on PDF p.134. Non-public block derived as 179,720,130 - 172,962,285 = 6,757,845 shares = 3.760%; p.138 does not itemize the block by holder. Check: 172,962,285 + 6,757,845 = 179,720,130; 96.24% + 3.76% = 100.00% within 0.01pp."
+    },
+    "ownership_check": {
+      "free_float_shares": 172962285,
+      "non_public_shares": 6757845,
+      "total_shares": 179720130,
+      "non_public_pct": 3.76,
+      "no_controlling_holder": true,
+      "rounding_pp": 0.01
+    },
+    "listing_check": {
+      "status": "Listed and trading on B3; no suspension, delisting notice or active takeover offer found",
+      "as_of": "2026-12-26",
+      "source": "https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_D23122026.ZIP",
+      "note": "B3 COTAHIST 2026-12-23 has KEPL3 trades; B3 and CVM filings checked on 2026-12-26. Disclosure history: the GPT merger lapsed on 2026-03-03; the Mubadala/Brazil Galaxia partial OPA auction scheduled for 2026-12-17 was not held because the 20% minimum was not reached, so the fund stays at 9.32%. No active offer, suspension or delisting notice found."
+    },
+    "thesis": "Kepler Weber is a Brazilian grain silo and storage systems maker with three plants in Brazil (Panambi, Campo Grande and Criciuma); no controlling holder exists, the free float is 96.24%, and 2025 profit fell with lower revenue and EBITDA.",
+    "kill_criteria": [
+      "Brazilian grain harvest or farmer credit weakness cuts silo and grain-storage equipment orders.",
+      "Steel or freight costs rise faster than equipment prices, keeping EBITDA margin below the 2025 level.",
+      "Competition from global grain-handling groups or imports erodes Kepler Weber's Brazilian market position.",
+      "Governance or capital allocation risk rises because no controlling holder exists, including a hostile stake build or value-destructive M&A."
+    ],
+    "assets": [
+      "kepler-panambi-plant",
+      "kepler-campo-grande-plant",
+      "kepler-criciuma-plant"
+    ],
+    "not_verified": "No Argentina plant is named in the DFP 2025 or FRE 2026; Argentina appears only as an export market, so no Argentina plant asset is recorded (not verified). The filings give no coordinates for any of the three Brazilian plants; all are recorded without coordinates and not geocoded. The FRE 2026 free-float table does not itemize the derived 6,757,845-share non-public block (3.76%) by holder, so treasury or director holdings at the free-float date are not verified. Current December 2026 free float and any post-October 2026 share-count change are not verified.",
+    "pdf_citations": [
+      {
+        "url": "https://filemanager-cdn.mziq.com/published/4eecf609-719e-4c7f-971f-b02a8a05c7b1/935e4330-15d2-4b8f-8b72-b788c26f6469",
+        "page": 134,
+        "pdf_page": 134,
+        "snippet": "179.720.130 100,000 % 0 100,000 % Qtde. total de ações"
+      },
+      {
+        "url": "https://filemanager-cdn.mziq.com/published/4eecf609-719e-4c7f-971f-b02a8a05c7b1/935e4330-15d2-4b8f-8b72-b788c26f6469",
+        "page": 138,
+        "pdf_page": 138,
+        "snippet": "Total 172.962.285 96,240%"
+      }
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E64",
+      "company_id": "kepler-weber",
+      "event_type": "FY2025 results: net revenue R$1,490.3m, EBITDA R$231.9m, net income R$156.3m",
+      "category": "Operating results",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2026-02-25",
+      "date_as_of": "DFP 2025 filed 2026-02-25; financial year ended 2025-12-31",
+      "filing_date": "2026-02-25",
+      "fiscal_year_end": "2025-12-31",
+      "title_original": "Demonstrações Financeiras Padronizadas - 31/12/2025 - Kepler Weber S.A.",
+      "summary_en": "Kepler Weber's Portuguese-language DFP 2025 reports net operating revenue of R$ 1,490.3m (2024: R$ 1,607.3m), EBITDA of R$ 231.9m with a 15.6% margin, and net income of R$ 156.3m (2024: R$ 199.2m). The original-language table labels the lines 'Receita Operacional Líquida', 'Lucro Líquido' and 'EBITDA'.",
+      "magnitude_text": "Net operating revenue R$ 1,490.3m, EBITDA R$ 231.9m and net income R$ 156.3m; net margin 10.49% (derived: 156.3 / 1,490.3); EBITDA margin 15.6% as stated.",
+      "magnitude_pct": 10.49,
+      "magnitude_basis": "net income / net operating revenue (derived)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Portuguese DFP 2025 PDF p.39 checked directly; PDF page. Original-language line labels: Receita Operacional Líquida, Lucro Líquido, EBITDA. No English translation filed for this DFP; numbers quoted in original Portuguese.",
+      "thesis_effect": "watch",
+      "source_url": "https://api.mziq.com/mzfilemanager/v2/d/4eecf609-719e-4c7f-971f-b02a8a05c7b1/d2d1fabd-38b2-4ef8-d1c7-75eb982f7058?origin=2",
+      "source_type": "CVM/B3 DFP financial statements (Portuguese, PDF)",
+      "structured_fields": {
+        "fiscal_year": 2025,
+        "prior_fiscal_year": 2024,
+        "fiscal_year_end": "2025-12-31",
+        "net_revenue_brl_m": 1490.3,
+        "prior_net_revenue_brl_m": 1607.3,
+        "ebitda_brl_m": 231.9,
+        "ebitda_margin_pct": 15.6,
+        "net_income_brl_m": 156.3,
+        "prior_net_income_brl_m": 199.2,
+        "net_margin_pct": 10.49
+      },
+      "pdf_citations": [
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/4eecf609-719e-4c7f-971f-b02a8a05c7b1/d2d1fabd-38b2-4ef8-d1c7-75eb982f7058?origin=2",
+          "page": 39,
+          "pdf_page": 39,
+          "snippet": "Receita Operacional Líquida 398,7 460,1 -13,4% 423,3 -5,8% 1.490,3 1.607,3 -7,3% Lucro Líquido 64,8 50,4 28,5% 51,6 25,6% 156,3 199,2 -21,5%"
+        },
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/4eecf609-719e-4c7f-971f-b02a8a05c7b1/d2d1fabd-38b2-4ef8-d1c7-75eb982f7058?origin=2",
+          "page": 39,
+          "pdf_page": 39,
+          "snippet": "No acumulado de 2025, o EBITDA foi de R$231,9 milhões, retração de 29,4% na comparação com 2024, com margem de 15,6%."
+        }
+      ]
+    },
+    {
+      "id": "E65",
+      "company_id": "kepler-weber",
+      "event_type": "FRE 2026: no controlling holder; free float 96.24%, non-public block 3.76%; Heller group 11.59%",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-10-23",
+      "date_as_of": "FRE 2026 Versao 6 filed 2026-10-23; ownership position dated 2026-10-20",
+      "filing_date": "2026-10-23",
+      "ownership_date": "2026-10-20",
+      "title_original": "Formulário de Referência 2026 - Versão 6 - Kepler Weber S.A.",
+      "summary_en": "Kepler Weber's Portuguese-language Formulário de Referência 2026, Versão 6 states that the company has no controlling shareholder or majority control group. The capital-distribution table reports 172,962,285 shares in circulation, 96.240% of 179,720,130 total shares; the derived non-public block is 6,757,845 shares (3.760%). The shareholder group 'Família Heller' holds 11.59% in aggregate.",
+      "magnitude_text": "Free float is 172,962,285 shares (96.240%) of 179,720,130 total shares; the non-public block is 6,757,845 shares (3.760%); no controlling holder exists and the Heller family group holds 11.59%.",
+      "magnitude_pct": 96.24,
+      "magnitude_basis": "free float shares / total shares (derived)",
+      "magnitude_derived": true,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "Portuguese Formulário de Referência 2026 V6 PDF pp.96, 134, 138 and 141 checked directly; PDF pages. Original-language statements: 'A Companhia não possui acionista controlador ou grupo de controle majoritário' and 'Família Heller'; numbers quoted in original Portuguese.",
+      "thesis_effect": "watch",
+      "source_url": "https://filemanager-cdn.mziq.com/published/4eecf609-719e-4c7f-971f-b02a8a05c7b1/935e4330-15d2-4b8f-8b72-b788c26f6469",
+      "source_type": "CVM/B3 Formulário de Referência (Portuguese, PDF)",
+      "structured_fields": {
+        "reference_year": 2026,
+        "reference_version": 6,
+        "ownership_date": "2026-10-20",
+        "free_float_shares": 172962285,
+        "free_float_pct": 96.24,
+        "free_float_pct_2dp": 96.24,
+        "total_shares": 179720130,
+        "non_public_shares": 6757845,
+        "non_public_pct": 3.76,
+        "non_public_pct_2dp": 3.76,
+        "heller_group_pct": 11.59
+      },
+      "pdf_citations": [
+        {
+          "url": "https://filemanager-cdn.mziq.com/published/4eecf609-719e-4c7f-971f-b02a8a05c7b1/935e4330-15d2-4b8f-8b72-b788c26f6469",
+          "page": 96,
+          "pdf_page": 96,
+          "snippet": "A Companhia não possui acionista controlador ou grupo de controle majoritário"
+        },
+        {
+          "url": "https://filemanager-cdn.mziq.com/published/4eecf609-719e-4c7f-971f-b02a8a05c7b1/935e4330-15d2-4b8f-8b72-b788c26f6469",
+          "page": 134,
+          "pdf_page": 134,
+          "snippet": "179.720.130 100,000 % 0 100,000 % Qtde. total de ações"
+        },
+        {
+          "url": "https://filemanager-cdn.mziq.com/published/4eecf609-719e-4c7f-971f-b02a8a05c7b1/935e4330-15d2-4b8f-8b72-b788c26f6469",
+          "page": 138,
+          "pdf_page": 138,
+          "snippet": "Quantidade ordinárias 172.962.285 96,240% Quantidade preferenciais 0 0,000% Total 172.962.285 96,240%"
+        },
+        {
+          "url": "https://filemanager-cdn.mziq.com/published/4eecf609-719e-4c7f-971f-b02a8a05c7b1/935e4330-15d2-4b8f-8b72-b788c26f6469",
+          "page": 141,
+          "pdf_page": 141,
+          "snippet": "cuja participação conjunta, até a data de publicação deste formulário, corresponde a 11,59%."
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "kepler-panambi-plant",
+        "company_id": "kepler-weber",
+        "name": "Kepler Weber Panambi plant",
+        "location": "Panambi, Rio Grande do Sul, Brazil",
+        "asset_type": "Grain silo and storage systems factory",
+        "source": "https://api.mziq.com/mzfilemanager/v2/d/4eecf609-719e-4c7f-971f-b02a8a05c7b1/d2d1fabd-38b2-4ef8-d1c7-75eb982f7058?origin=2",
+        "source_note": "Kepler Weber DFP 2025 PDF p.31 states administrative headquarters in Sao Paulo (SP) and factories in Panambi (RS), Campo Grande (MS) and Criciuma (SC). The filing lists no Argentina plant; Argentina appears only as an export market. No coordinates are given; asset recorded with no coordinates and not geocoded.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://api.mziq.com/mzfilemanager/v2/d/4eecf609-719e-4c7f-971f-b02a8a05c7b1/d2d1fabd-38b2-4ef8-d1c7-75eb982f7058?origin=2",
+            "page": 31,
+            "pdf_page": 31,
+            "snippet": "Com sede administrativa em São Paulo (SP), fábricas em Panambi (RS), em Campo Grande (MS) e em Criciúma (SC)"
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      }
+    },
+    {
+      "asset": {
+        "id": "kepler-campo-grande-plant",
+        "company_id": "kepler-weber",
+        "name": "Kepler Weber Campo Grande plant",
+        "location": "Campo Grande, Mato Grosso do Sul, Brazil",
+        "asset_type": "Grain silo and storage systems factory",
+        "source": "https://api.mziq.com/mzfilemanager/v2/d/4eecf609-719e-4c7f-971f-b02a8a05c7b1/d2d1fabd-38b2-4ef8-d1c7-75eb982f7058?origin=2",
+        "source_note": "Kepler Weber DFP 2025 PDF p.31 states administrative headquarters in Sao Paulo (SP) and factories in Panambi (RS), Campo Grande (MS) and Criciuma (SC). No coordinates are given; asset recorded with no coordinates and not geocoded.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://api.mziq.com/mzfilemanager/v2/d/4eecf609-719e-4c7f-971f-b02a8a05c7b1/d2d1fabd-38b2-4ef8-d1c7-75eb982f7058?origin=2",
+            "page": 31,
+            "pdf_page": 31,
+            "snippet": "Com sede administrativa em São Paulo (SP), fábricas em Panambi (RS), em Campo Grande (MS) e em Criciúma (SC)"
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      }
+    },
+    {
+      "asset": {
+        "id": "kepler-criciuma-plant",
+        "company_id": "kepler-weber",
+        "name": "Kepler Weber Criciuma plant",
+        "location": "Criciuma, Santa Catarina, Brazil",
+        "asset_type": "Grain silo and storage systems factory",
+        "source": "https://api.mziq.com/mzfilemanager/v2/d/4eecf609-719e-4c7f-971f-b02a8a05c7b1/d2d1fabd-38b2-4ef8-d1c7-75eb982f7058?origin=2",
+        "source_note": "Kepler Weber DFP 2025 PDF p.31 states administrative headquarters in Sao Paulo (SP) and factories in Panambi (RS), Campo Grande (MS) and Criciuma (SC). No coordinates are given; asset recorded with no coordinates and not geocoded.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://api.mziq.com/mzfilemanager/v2/d/4eecf609-719e-4c7f-971f-b02a8a05c7b1/d2d1fabd-38b2-4ef8-d1c7-75eb982f7058?origin=2",
+            "page": 31,
+            "pdf_page": 31,
+            "snippet": "Com sede administrativa em São Paulo (SP), fábricas em Panambi (RS), em Campo Grande (MS) e em Criciúma (SC)"
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

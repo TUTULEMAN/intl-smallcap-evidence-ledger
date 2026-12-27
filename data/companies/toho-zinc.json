@@ -1,0 +1,247 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "toho-zinc",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "toho-zinc",
+    "name": "Toho Zinc Co., Ltd.",
+    "local_name": "東邦亜鉛株式会社",
+    "ticker": "5707",
+    "exchange": "Tokyo Stock Exchange Prime",
+    "country": "Japan",
+    "region": "Japan",
+    "sector": "Non-ferrous metals and recycling",
+    "lifecycle": "Mature / restructuring",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "10.66",
+      "unit": "JPY bn",
+      "as_of": "2026-12-24",
+      "source": "https://web.fisco.jp/platform/companies/0570700",
+      "note": "third-party quote page, common equity only; preferred and subordinated shares are additional claims"
+    },
+    "free_float": {
+      "value": null,
+      "note": "not checked"
+    },
+    "thesis": "Distressed zinc smelter mid-reorganisation into metal recycling under private-equity control, with heavy dilution and low equity ratio; a special-situation recovery case, not a quality compounder.",
+    "kill_criteria": [
+      "Equity ratio fails to keep improving or a further rescue raise occurs on worse terms.",
+      "Recycling furnace capex at Annaka or Onahama slips or runs over budget.",
+      "Share acquisition right exercises dilute faster than earnings recover.",
+      "Renewed going-concern doubt or debt covenant stress."
+    ],
+    "assets": [
+      "toho-onahama"
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E10",
+      "company_id": "toho-zinc",
+      "event_type": "Business regeneration plan: smelting shutdown and capital injection",
+      "category": "Corporate action",
+      "decisions": [
+        "Exit"
+      ],
+      "date": "2024-12-18",
+      "date_as_of": "Board resolution and announcement date",
+      "title_original": "第三者割当によるA種優先株式及びB種劣後株式の発行、定款の一部変更、臨時株主総会招集のための基準日設定、事業再編に伴う希望退職者の募集及び配置転換、並びに主要株主である筆頭株主の異動等に関するお知らせ",
+      "summary_en": "Board approved a regeneration plan: stop the main zinc smelting facilities at Onahama and Annaka and move to metal recycling; issue A preferred and B subordinated shares for JPY 7.5bn to Advantage Partners funds and Tatsumi Shokai; recruit up to 160 voluntary retirements; exit the resources business.",
+      "magnitude_text": "JPY 7.5bn new capital (A preferred JPY 3.0bn; B subordinated JPY 4.5bn). Voting dilution from B shares about 129.5% (stated). Zinc smelting was 27.0% of FY3/2024 revenue; FY3/2024 net loss exceeded JPY 46bn; equity ratio 2.5%.",
+      "magnitude_pct": 129.5,
+      "magnitude_basis": "voting rights dilution (stated)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Company release PDF, fetched and checked.",
+      "thesis_effect": "breaks",
+      "source_url": "https://www.toho-zinc.co.jp/news/pdf/news_20241218_1.pdf",
+      "source_type": "Company IR release"
+    },
+    {
+      "id": "E11",
+      "company_id": "toho-zinc",
+      "event_type": "Completion of JPY 7.5bn third-party allotment",
+      "category": "Corporate action",
+      "decisions": [
+        "Exit",
+        "Hold"
+      ],
+      "date": "2025-03-13",
+      "date_as_of": "Announcement date (payment completed)",
+      "title_original": "第三者割当による種類株式発行にかかる払込の完了に関するお知らせ",
+      "summary_en": "Payment completed for the A preferred and B subordinated shares approved by the extraordinary shareholders meeting of 2025-02-27.",
+      "magnitude_text": "3,000,000 A preferred shares at JPY 1,000 = JPY 3,000,000,000; 17,537,026 B subordinated shares at JPY 256.60 = JPY 4,500,000,875. Common shares 13,585,521 before and after.",
+      "magnitude_pct": null,
+      "magnitude_basis": "not enough data (capital raised JPY 7.5bn)",
+      "magnitude_derived": false,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "Direct TDnet filing PDF, fetched and checked.",
+      "thesis_effect": "watch",
+      "source_url": "https://www2.jpx.co.jp/disc/57070/140120250313593548.pdf",
+      "source_type": "TDnet filing"
+    },
+    {
+      "id": "E12",
+      "company_id": "toho-zinc",
+      "event_type": "Share acquisition rights by third-party allotment (potential dilution)",
+      "category": "Capital allocation",
+      "decisions": [
+        "Exit"
+      ],
+      "date": "2026-02-27",
+      "date_as_of": "Board resolution and announcement date",
+      "title_original": "Notice Regarding Issuance of the 1st Series Share Acquisition Rights with Exercise Price Reset Provision by Way of a Third-Party Allotment",
+      "summary_en": "Board resolved to issue 35,000 share acquisition rights (100 shares each) to Apricus Partners LLC by third-party allotment, with an exercise price that resets with the market price.",
+      "magnitude_text": "3,500,000 potential common shares = 25.76% of 13,585,521 issued shares (stated). Proceeds up to JPY 6,136,760,000; initial exercise price JPY 1,736; exercise period 2026-03-17 to 2028-03-17.",
+      "magnitude_pct": 25.76,
+      "magnitude_basis": "issued shares (potential dilution)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Company English release PDF, fetched and checked.",
+      "thesis_effect": "breaks",
+      "source_url": "https://www.toho-zinc.co.jp/eng/news/pdf/news_20260227.pdf",
+      "source_type": "Company IR release (English)"
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "toho-onahama",
+        "company_id": "toho-zinc",
+        "name": "Onahama Refinery",
+        "location": "10 Aza Yoshihama, Onahama, Iwaki, Fukushima 971-8101, Japan",
+        "asset_type": "Zinc refinery / recycling",
+        "source": "http://www.toho-zinc.co.jp/company/map/onahama.html",
+        "source_note": "Official plant page. Map on the official page is centred on the plant at 36.9483958 N, 140.8738402 E. The earlier Nominatim town query matched the Onahama expressway interchange and was replaced by that point.",
+        "coord_source": "Official Toho Zinc Onahama plant page map point",
+        "geocode_query": null,
+        "lat": 36.9483958,
+        "lon": 140.8738402
+      },
+      "check": {
+        "status": "checked",
+        "lat": 36.9483958,
+        "lon": 140.8738402,
+        "point_source": "Official Toho Zinc Onahama plant page map point",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 44,
+          "scenes_under_30pct_cloud": 19,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2C_54SVF_20261224_0_L2A",
+            "datetime": "2026-12-24T01:27:08.333000Z",
+            "cloud_cover": 1.640826,
+            "platform": "sentinel-2c"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2C_54SVF_20261127_0_L2A",
+            "datetime": "2026-11-27T01:37:03.388000Z",
+            "cloud_cover": 0.001772,
+            "platform": "sentinel-2c"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 172,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 2,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 14,
+              "clear_scenes": 11,
+              "latest_clear_date": "2026-01-31"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 12,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-02-22"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 13,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-03-29"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 15,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-04-11"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 16,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-05-20"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 14,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-06-17"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 15,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-07-25"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 16,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-08-04"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 15,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            },
+            {
+              "month": "2026-10",
+              "scenes": 15,
+              "clear_scenes": 8,
+              "latest_clear_date": "2026-10-28"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 15,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-11-27"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 12,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-12-24"
+            }
+          ],
+          "latest_clear_date": "2026-12-24",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 14,
+            "our_scenes_in_window": 14,
+            "our_clear_scenes": 5,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

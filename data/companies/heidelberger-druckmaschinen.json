@@ -1,0 +1,268 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "heidelberger-druckmaschinen",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "heidelberger-druckmaschinen",
+    "name": "Heidelberger Druckmaschinen AG",
+    "local_name": "Heidelberger Druckmaschinen AG",
+    "ticker": "HDD",
+    "exchange": "Xetra",
+    "country": "Germany",
+    "region": "Europe",
+    "sector": "Printing machinery",
+    "lifecycle": "Mature / reinventing",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "338",
+      "unit": "EUR m",
+      "as_of": "2026-03-31",
+      "source": "https://cdn.financialreports.eu/financialreports/media/filings/204/2026/10-K/204_10-k_2026-06-10_f3dd74d1-4abc-49aa-9690-269a2f673b15.pdf",
+      "note": "Annual Report 2025/26, p.17 (prior year EUR 408m)"
+    },
+    "free_float": {
+      "value": null,
+      "note": "not checked"
+    },
+    "thesis": "Restructuring of a 175-year-old press maker into packaging, digital, automation and defence-adjacent segments; more than EUR 100m cost savings against a EUR 338m market cap.",
+    "kill_criteria": [
+      "Adjusted EBITDA margin falls again after FY2025/26.",
+      "Operating cash flow stays weak.",
+      "Savings programme fails to reach more than EUR 100m."
+    ],
+    "assets": [
+      "heidelberg-wiesloch"
+    ],
+    "pdf_citations": [
+      {
+        "url": "https://cdn.financialreports.eu/financialreports/media/filings/204/2026/10-K/204_10-k_2026-06-10_f3dd74d1-4abc-49aa-9690-269a2f673b15.pdf",
+        "page": 17,
+        "snippet": "Market capitalization – financial year-end in € millions 338 408",
+        "pdf_page": 21,
+        "printed_page": 17,
+        "page_kind": "printed"
+      }
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E22",
+      "company_id": "heidelberger-druckmaschinen",
+      "event_type": "Future plan for Wiesloch-Walldorf site: about 450 jobs cut",
+      "category": "Capital allocation",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2024-12-09",
+      "date_as_of": "Company press release date",
+      "title_original": "Zukunftsplan fuer Standort Wiesloch-Walldorf zur Staerkung der Wettbewerbsfaehigkeit als Teil der Wachstumsstrategie",
+      "summary_en": "Employer, works council and IG Metall agreed to cut around 450 jobs and reduce personnel costs by more than EUR 100m over three financial years, with a job guarantee for 3,500 employees until end-2028.",
+      "magnitude_text": "More than EUR 100m over three years = more than 24.5% of market cap of EUR 408m at FY2024/25 year-end (derived, cumulative, not annual).",
+      "magnitude_pct": 24.5,
+      "magnitude_basis": "market cap (derived, cumulative over three years)",
+      "magnitude_derived": true,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "Company press release, fetched and checked.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.heidelberg.com/global/en/about_heidelberg/press_relations/press_release/press_release_details/press_release_232640.jsp",
+      "source_type": "Company press release"
+    },
+    {
+      "id": "E23",
+      "company_id": "heidelberger-druckmaschinen",
+      "event_type": "Guidance cut (ad hoc)",
+      "category": "Guidance credibility",
+      "decisions": [
+        "Exit",
+        "Trim"
+      ],
+      "date": "2026-04-15",
+      "date_as_of": "Ad hoc release date (17:59 CEST)",
+      "title_original": "HEIDELBERG adjusts earnings forecast for the 2025/2026 financial year",
+      "summary_en": "FY2025/26 adjusted EBITDA margin now guided at about 6.6%. The previous forecast had anticipated an improvement over the prior-year 7.1%.",
+      "magnitude_text": "Margin revision only: at least 0.5 percentage points below the prior-year 7.1% and below 'improvement' guidance. Financial magnitude: not enough data.",
+      "magnitude_pct": null,
+      "magnitude_basis": "not enough data (margin guidance only)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Ad hoc release page fetched and checked.",
+      "thesis_effect": "breaks",
+      "source_url": "https://www.heidelberg.com/global/en/about_heidelberg/investor_relations/financial_publications/adhoc_releases/adhoc_news/260415_adhoc.jsp",
+      "source_type": "Ad hoc release (MAR)"
+    },
+    {
+      "id": "E24",
+      "company_id": "heidelberger-druckmaschinen",
+      "event_type": "Guidance adjusted again for FY2026/27",
+      "category": "Guidance credibility",
+      "decisions": [
+        "Exit",
+        "Trim"
+      ],
+      "date": "2026-11-12",
+      "date_as_of": "Q2 FY2026/27 release date",
+      "title_original": "HEIDELBERG press release on Q2 FY2026/27",
+      "summary_en": "Q2 FY2026/27 release shows a further guidance adjustment to an adjusted EBITDA margin of 5.6-6.6% for FY2026/27.",
+      "magnitude_text": "Adjusted EBITDA margin guidance 5.6-6.6%: the midpoint 6.1% is below the 6.6% delivered for FY2025/26, and the top of the range equals it. Financial magnitude: not enough data.",
+      "magnitude_pct": null,
+      "magnitude_basis": "not enough data (margin guidance only)",
+      "magnitude_derived": false,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "Company press release page, fetched and checked.",
+      "thesis_effect": "breaks",
+      "source_url": "https://www.heidelberg.com/global/en/about_heidelberg/press_relations/press_release/press_release_details/press_release_279680.jsp",
+      "source_type": "Company press release",
+      "extra_sources": [
+        {
+          "label": "HEIDELBERG Annual Report 2025/2026, 10 June 2026 (6.6% adjusted EBITDA margin)",
+          "url": "https://www.heidelberg.com/global/media/en/global_media/investor_relations/ir_reports_and_presentations/2025_26/260610_cfs_2526_report.pdf",
+          "date": "2026-06-10"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "heidelberg-wiesloch",
+        "company_id": "heidelberger-druckmaschinen",
+        "name": "Wiesloch-Walldorf press factory",
+        "location": "Gutenbergring, 69168 Wiesloch, Germany",
+        "asset_type": "Printing press factory",
+        "source": "https://www.heidelberg.com/global/en/about_heidelberg/company/production_sites/germany/wiesloch_walldorf/germany___wiesloch_walldorf.jsp",
+        "source_note": "Official site page: largest printing press factory.",
+        "geocode_query": "Gutenbergring, 69168 Wiesloch, Germany"
+      },
+      "check": {
+        "status": "checked",
+        "geocoded": {
+          "lat": 49.2896418,
+          "lon": 8.658901,
+          "matched": "Gutenbergring, Wiesloch, Frauenweiler, Wiesloch, VVG der Stadt Wiesloch, Rhein-Neckar-Kreis, Baden-Württemberg, 69168, Deutschland",
+          "source": "OpenStreetMap Nominatim (ODbL)",
+          "query": "Gutenbergring, 69168 Wiesloch, Germany"
+        },
+        "lat": 49.2896418,
+        "lon": 8.658901,
+        "point_source": "OpenStreetMap Nominatim (ODbL)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 50,
+          "scenes_under_30pct_cloud": 12,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2C_32UMV_20261226_0_L2A",
+            "datetime": "2026-12-26T10:27:20.980000Z",
+            "cloud_cover": 91.929036,
+            "platform": "sentinel-2c"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2B_32UMV_20261114_0_L2A",
+            "datetime": "2026-11-14T10:37:17.766000Z",
+            "cloud_cover": 0.019708,
+            "platform": "sentinel-2b"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 198,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 2,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 13,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-01-23"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 12,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-02-27"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 16,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-03-19"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 19,
+              "clear_scenes": 10,
+              "latest_clear_date": "2026-04-30"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 17,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-05-28"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 18,
+              "clear_scenes": 8,
+              "latest_clear_date": "2026-06-27"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 18,
+              "clear_scenes": 9,
+              "latest_clear_date": "2026-07-31"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 19,
+              "clear_scenes": 9,
+              "latest_clear_date": "2026-08-26"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 18,
+              "clear_scenes": 8,
+              "latest_clear_date": "2026-09-30"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 18,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-10-30"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 15,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-11-24"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 15,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-12-11"
+            }
+          ],
+          "latest_clear_date": "2026-12-11",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 17,
+            "our_scenes_in_window": 17,
+            "our_clear_scenes": 1,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

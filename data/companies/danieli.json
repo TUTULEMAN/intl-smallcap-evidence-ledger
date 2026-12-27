@@ -1,0 +1,226 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "danieli",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "danieli",
+    "name": "Danieli & C. Officine Meccaniche S.p.A.",
+    "local_name": "Danieli & C. S.p.A.",
+    "ticker": "DAN",
+    "exchange": "Borsa Italiana (Milan)",
+    "country": "Italy",
+    "region": "Europe",
+    "sector": "Steel plant engineering and steelmaking",
+    "lifecycle": "Mature",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": null,
+      "note": "not verified (no live price checked); 40,879,533 ordinary + 40,425,033 savings shares per 2026-10-07 governance report"
+    },
+    "free_float": {
+      "value": "about 20.75% of ordinary shares (derived)",
+      "as_of": "2026-06-30",
+      "source": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-10/20261007_190283.pdf",
+      "note": "derived: 100 minus Sind International 68.216% minus treasury 11.03%, both stated in governance report"
+    },
+    "thesis": "Founder-family-controlled, vertically integrated steel-plant builder and steelmaker with net equity of EUR 2.97bn and a consistent small dividend, where minorities own a thin slice of the ordinary shares and most of the non-voting savings line.",
+    "kill_criteria": [
+      "Controlling holder increases voting control further or proposes an unfair squeeze-out or conversion of savings shares.",
+      "Consolidated net profit or equity falls materially.",
+      "Buyback authorisation is used for transactions that dilute or disadvantage minorities."
+    ],
+    "assets": [
+      "danieli-buttrio"
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E31",
+      "company_id": "danieli",
+      "event_type": "AGM: dividend approved and buyback authorisation renewed",
+      "category": "Capital allocation",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-10-28",
+      "date_as_of": "AGM date",
+      "title_original": "Deliberazioni dell'Assemblea Ordinaria dei Soci di Danieli & C. S.p.A.",
+      "summary_en": "AGM approved a dividend of EUR 0.3146 per ordinary share and EUR 0.3353 per savings share (total EUR 22,915,397.16) for the year to 30 June 2026, with consolidated net profit of EUR 230.4m and equity of EUR 2,973.8m. It renewed the buyback authority up to 20% of share capital.",
+      "magnitude_text": "Dividend +1.5% per ordinary share (EUR 0.3100 to EUR 0.3146); total dividend EUR 22,915,397.16 = 9.9% of consolidated net profit EUR 230.4m (derived; both inputs stated in release).",
+      "magnitude_pct": 1.5,
+      "magnitude_basis": "dividend per share",
+      "magnitude_derived": true,
+      "materiality": "low",
+      "confidence": "High",
+      "confidence_note": "Company press release PDF on the authorised storage site (emarketstorage), dated 28 October 2026; the host blocks command-line clients with HTTP 403, so re-check in a browser.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-10/20261028_191096.pdf",
+      "source_type": "Company press release (authorised storage)"
+    },
+    {
+      "id": "E32",
+      "company_id": "danieli",
+      "event_type": "Corporate governance report: controlling holder and treasury shares",
+      "category": "Governance and minority",
+      "decisions": [
+        "Hold",
+        "Exit"
+      ],
+      "date": "2026-10-07",
+      "date_as_of": "Report publication date (ownership at 2026-06-30)",
+      "title_original": "Relazione sul governo societario 2026",
+      "summary_en": "Sind International holds 68.216% of ordinary share capital and 81.35% of voting rights (including enhanced-vote shares). Treasury shares: 4,511,571 ordinary (11.03%) and 5,220,254 savings (12.91%).",
+      "magnitude_text": "Ordinary free float about 20.75%, calculated from stated holdings (100 minus 68.216 minus 11.03). Controlling holder voting rights 81.35% (stated).",
+      "magnitude_pct": 81.35,
+      "magnitude_basis": "voting rights (controlling holder, stated)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "PDF on emarketstorage, opened during research; host blocks command-line clients with HTTP 403.",
+      "thesis_effect": "watch",
+      "source_url": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-10/20261007_190283.pdf",
+      "source_type": "Company governance report"
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "danieli-buttrio",
+        "company_id": "danieli",
+        "name": "Buttrio works (registered office)",
+        "location": "Via Nazionale 41, 33042 Buttrio (Udine), Italy",
+        "asset_type": "Steel plant engineering works",
+        "source": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-10/20261007_190283.pdf",
+        "source_note": "Corporate governance report 2026-10-07 lists registered office.",
+        "geocode_query": "Via Nazionale 41, 33042 Buttrio, Udine, Italy"
+      },
+      "check": {
+        "status": "checked",
+        "geocoded": {
+          "lat": 46.0046039,
+          "lon": 13.338555,
+          "matched": "41, Via Nazionale, Danieli & C. Officine Meccaniche S.p.A., Caminetto, Buttrio, Udine, Friuli-Venezia Giulia, 33042, Italia",
+          "source": "OpenStreetMap Nominatim (ODbL)",
+          "query": "Via Nazionale 41, 33042 Buttrio, Udine, Italy"
+        },
+        "lat": 46.0046039,
+        "lon": 13.338555,
+        "point_source": "OpenStreetMap Nominatim (ODbL)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 108,
+          "scenes_under_30pct_cloud": 40,
+          "count_capped": false,
+          "pages_fetched": 2,
+          "latest_scene": {
+            "id": "S2A_33TUL_20261225_1_L2A",
+            "datetime": "2026-12-25T10:18:05.178000Z",
+            "cloud_cover": 98.199743,
+            "platform": "sentinel-2a"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2B_33TUL_20260929_0_L2A",
+            "datetime": "2026-09-29T10:18:06.436000Z",
+            "cloud_cover": 0.005648,
+            "platform": "sentinel-2b"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 407,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 5,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 22,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-01-27"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 24,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-02-26"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 34,
+              "clear_scenes": 14,
+              "latest_clear_date": "2026-03-28"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 38,
+              "clear_scenes": 13,
+              "latest_clear_date": "2026-04-27"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 35,
+              "clear_scenes": 21,
+              "latest_clear_date": "2026-05-29"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 36,
+              "clear_scenes": 20,
+              "latest_clear_date": "2026-06-28"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 40,
+              "clear_scenes": 22,
+              "latest_clear_date": "2026-07-31"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 36,
+              "clear_scenes": 25,
+              "latest_clear_date": "2026-08-30"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 36,
+              "clear_scenes": 23,
+              "latest_clear_date": "2026-09-29"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 38,
+              "clear_scenes": 23,
+              "latest_clear_date": "2026-10-31"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 36,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-11-28"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 32,
+              "clear_scenes": 12,
+              "latest_clear_date": "2026-12-23"
+            }
+          ],
+          "latest_clear_date": "2026-12-23",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 36,
+            "our_scenes_in_window": 36,
+            "our_clear_scenes": 14,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

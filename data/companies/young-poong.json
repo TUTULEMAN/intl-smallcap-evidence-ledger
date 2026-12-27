@@ -1,0 +1,222 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "young-poong",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "young-poong",
+    "name": "Young Poong Corporation",
+    "local_name": "㈜영풍",
+    "ticker": "000670",
+    "exchange": "KOSPI",
+    "country": "South Korea",
+    "region": "Korea",
+    "sector": "Non-ferrous metals smelting",
+    "lifecycle": "Mature",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "534.75",
+      "unit": "KRW bn",
+      "as_of": "2026-12-18",
+      "source": "https://stockanalysis.com/quote/krx/000670/market-cap/",
+      "note": "third-party quote page (S&P Global Market Intelligence data)"
+    },
+    "free_float": {
+      "value": null,
+      "note": "not checked"
+    },
+    "thesis": "Asset-heavy zinc smelter trading below tangible asset value; return hinge on smelter normalisation, environmental capex completion and the value of its Korea Zinc stake.",
+    "kill_criteria": [
+      "Continuing soil or environmental orders, or an operating suspension, at Seokpo.",
+      "A governance action that transfers value to a related party.",
+      "Balance-sheet deterioration that forces dilution."
+    ],
+    "assets": [
+      "youngpoong-seokpo"
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E13",
+      "company_id": "young-poong",
+      "event_type": "Treasury share cancellation",
+      "category": "Capital allocation",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2025-12-18",
+      "date_as_of": "Board decision date (effective 2025-12-26)",
+      "title_original": "주식소각결정",
+      "summary_en": "Board decided to cancel 1,030,500 treasury common shares on 2025-12-26. Issued shares fall to 18,077,950.",
+      "magnitude_text": "1,030,500 shares = 5.40% of 19,108,450 shares then issued (stated in filing). Book value KRW 15,191,373,114.",
+      "magnitude_pct": 5.4,
+      "magnitude_basis": "issued shares",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "DART filing; confirmed in the 2025 business report.",
+      "thesis_effect": "confirms",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251218800677",
+      "source_type": "DART filing"
+    },
+    {
+      "id": "E14",
+      "company_id": "young-poong",
+      "event_type": "Second treasury share cancellation",
+      "category": "Capital allocation",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-03-25",
+      "date_as_of": "Board decision date (effective 2026-04-15)",
+      "title_original": "주식소각결정",
+      "summary_en": "Board decided to cancel the remaining 203,500 treasury shares on 2026-04-15. Issued shares fall to 18,410,683.",
+      "magnitude_text": "203,500 shares = 1.13% of 18,614,183 shares then issued (stated in the Q3 2026 report; ratio derived). Book value about KRW 3.0bn.",
+      "magnitude_pct": 1.13,
+      "magnitude_basis": "issued shares",
+      "magnitude_derived": true,
+      "materiality": "low",
+      "confidence": "Medium",
+      "confidence_note": "DART receipt number from filing trackers; execution (203,500 shares cancelled 2026-04-15) confirmed in the filed 2026 Q3 report.",
+      "thesis_effect": "confirms",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260325801490",
+      "source_type": "DART filing"
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "youngpoong-seokpo",
+        "company_id": "young-poong",
+        "name": "Seokpo Refinery",
+        "location": "16 Seungbu-gil, Seokpo-myeon, Bonghwa-gun, Gyeongsangbuk-do, South Korea",
+        "asset_type": "Zinc smelter",
+        "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000753",
+        "source_note": "2025 business report; site listed in DART filings. Coordinates from public map place data.",
+        "coord_source": "Public map place data",
+        "lat": 37.0432031,
+        "lon": 129.0580563
+      },
+      "check": {
+        "status": "checked",
+        "lat": 37.0432031,
+        "lon": 129.0580563,
+        "point_source": "Public map place data",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 88,
+          "scenes_under_30pct_cloud": 49,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2B_52SDF_20261224_0_L2A",
+            "datetime": "2026-12-24T02:17:28.817000Z",
+            "cloud_cover": 98.781538,
+            "platform": "sentinel-2b"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2C_52SDG_20261010_0_L2A",
+            "datetime": "2026-10-10T02:17:13.938000Z",
+            "cloud_cover": 0.006054,
+            "platform": "sentinel-2c"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 352,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 4,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 28,
+              "clear_scenes": 17,
+              "latest_clear_date": "2026-01-28"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 20,
+              "clear_scenes": 10,
+              "latest_clear_date": "2026-02-22"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 32,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-03-19"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 32,
+              "clear_scenes": 15,
+              "latest_clear_date": "2026-04-25"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 28,
+              "clear_scenes": 14,
+              "latest_clear_date": "2026-05-18"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 32,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-06-17"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 32,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-07-27"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 36,
+              "clear_scenes": 10,
+              "latest_clear_date": "2026-08-23"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 28,
+              "clear_scenes": 11,
+              "latest_clear_date": "2026-09-30"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 32,
+              "clear_scenes": 21,
+              "latest_clear_date": "2026-10-30"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 24,
+              "clear_scenes": 11,
+              "latest_clear_date": "2026-11-29"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 28,
+              "clear_scenes": 14,
+              "latest_clear_date": "2026-12-21"
+            }
+          ],
+          "latest_clear_date": "2026-12-21",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 32,
+            "our_scenes_in_window": 32,
+            "our_clear_scenes": 18,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

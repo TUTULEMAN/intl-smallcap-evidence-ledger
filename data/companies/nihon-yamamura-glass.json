@@ -1,0 +1,252 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "nihon-yamamura-glass",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "nihon-yamamura-glass",
+    "name": "Nihon Yamamura Glass Co., Ltd.",
+    "local_name": "日本山村硝子株式会社",
+    "ticker": "5210",
+    "exchange": "Tokyo Stock Exchange Standard",
+    "country": "Japan",
+    "region": "Japan",
+    "sector": "Glass bottles, plastic closures, logistics",
+    "lifecycle": "Mature",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "31.73",
+      "unit": "JPY bn",
+      "as_of": "2026-12-24",
+      "source": "https://my.kabumap.com/",
+      "note": "third-party quote page; stockanalysis.com shows JPY 28.78bn at 2026-12-21"
+    },
+    "free_float": {
+      "value": "8.99m shares",
+      "as_of": "2026-12-24",
+      "source": "https://www.ft.com/quote/equity/5210:TYO",
+      "note": "third-party quote page, not a filing"
+    },
+    "thesis": "Domestic glass-bottle leader with high book equity and a 5 percent-plus yield policy, where a known activist and event-driven holder base is now exiting.",
+    "kill_criteria": [
+      "Core domestic glass-bottle volumes or price fail to offset input costs, cutting operating profit toward the guided 52 percent drop.",
+      "The liquid shareholder base exits fully and the stock trades at a discount with no return catalyst.",
+      "Management reverses the dividend floor of JPY 50 or the payout policy."
+    ],
+    "assets": [
+      "yamamura-harima"
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E07",
+      "company_id": "nihon-yamamura-glass",
+      "event_type": "Large-holding change report No. 10",
+      "category": "Governance and minority",
+      "decisions": [
+        "Exit"
+      ],
+      "date": "2026-03-10",
+      "date_as_of": "EDINET filing date (report obligation date 2026-03-03)",
+      "title_original": "変更報告書No.10（株式会社MI2・村上貴輝）",
+      "summary_en": "Combined holding of MI2 and Takateru Murakami in Nihon Yamamura Glass fell to 5.27% from 6.97% through market sales between 2026-01-06 and 2026-03-03.",
+      "magnitude_text": "Drop of 1.70 percentage points of issued shares (stated ratios); holding 587,700 shares of 11,145,249 issued.",
+      "magnitude_pct": 1.7,
+      "magnitude_basis": "issued shares (percentage-point change)",
+      "magnitude_derived": false,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "EDINET change report PDF, fetched and checked.",
+      "thesis_effect": "watch",
+      "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XON4.pdf",
+      "source_type": "EDINET filing"
+    },
+    {
+      "id": "E08",
+      "company_id": "nihon-yamamura-glass",
+      "event_type": "Large-holding change report No. 11: stake falls below 5%",
+      "category": "Governance and minority",
+      "decisions": [
+        "Exit"
+      ],
+      "date": "2026-05-01",
+      "date_as_of": "EDINET filing date (report obligation date 2026-04-23)",
+      "title_original": "変更報告書No.11（株式会社MI2・村上貴輝）",
+      "summary_en": "Combined holding fell to 3.77% from 5.27%, crossing below the 5% large-holding threshold. The report lists 463,200 shares sold between 2026-02-24 and 2026-04-23.",
+      "magnitude_text": "Drop of 1.50 percentage points (stated ratios). Shares sold 463,200 = 4.16% of 11,145,249 issued shares (derived).",
+      "magnitude_pct": 4.16,
+      "magnitude_basis": "issued shares (shares sold in period)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "EDINET change report PDF, fetched and checked.",
+      "thesis_effect": "breaks",
+      "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y0LN.pdf",
+      "source_type": "EDINET filing"
+    },
+    {
+      "id": "E09",
+      "company_id": "nihon-yamamura-glass",
+      "event_type": "Divestment of 69% stake in Arglass Yamamura LLC",
+      "category": "Capital allocation",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2023-11-24",
+      "date_as_of": "Board resolution and announcement date",
+      "title_original": "持分法適用関連会社の異動（持分譲渡）および特別利益の発生に関するお知らせ",
+      "summary_en": "Company resolved to sell its entire 69% equity interest (50% voting) in US associate Arglass Yamamura LLC for USD 15m plus an earn-out, and expected a gain of about JPY 2.1bn. The JV had been behind plan since 2019.",
+      "magnitude_text": "Expected gain of about JPY 2.1bn on the sale of the 69% stake (stated in release, approximate). Market cap comparison: not checked, so no percentage is given.",
+      "magnitude_pct": null,
+      "magnitude_basis": "not enough data (market cap not checked)",
+      "magnitude_derived": false,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "Company release PDF, fetched and checked.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.yamamura.co.jp/cms/wp-content/uploads/2023/11/20231124_CMS0307.pdf",
+      "source_type": "Company IR release"
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "yamamura-harima",
+        "company_id": "nihon-yamamura-glass",
+        "name": "Harima Plant",
+        "location": "5 Shinjima, Harima-cho, Kako-gun, Hyogo 675-0155, Japan",
+        "asset_type": "Glass plant",
+        "source": "https://www.yamamura.co.jp/company/branch.html",
+        "source_note": "Official office and plant list.",
+        "geocode_query": "Harima-cho, Kako-gun, Hyogo, Japan"
+      },
+      "check": {
+        "status": "checked",
+        "geocoded": {
+          "lat": 34.7152522,
+          "lon": 134.8678549,
+          "matched": "播磨町, 加古郡, 兵庫県, 日本",
+          "source": "OpenStreetMap Nominatim (ODbL)",
+          "query": "Harima-cho, Kako-gun, Hyogo, Japan"
+        },
+        "lat": 34.7152522,
+        "lon": 134.8678549,
+        "point_source": "OpenStreetMap Nominatim (ODbL)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 22,
+          "scenes_under_30pct_cloud": 5,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2C_53SMU_20261223_0_L2A",
+            "datetime": "2026-12-23T01:57:45.330000Z",
+            "cloud_cover": 99.999219,
+            "platform": "sentinel-2c"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2B_53SMU_20261009_0_L2A",
+            "datetime": "2026-10-09T01:57:43.878000Z",
+            "cloud_cover": 0.537029,
+            "platform": "sentinel-2b"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 90,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 1,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 7,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-01-17"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 8,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-02-21"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 8,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-03-28"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 8,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-04-12"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 7,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-05-19"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 8,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            },
+            {
+              "month": "2026-07",
+              "scenes": 8,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-07-26"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 7,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-08-25"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 8,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-09-19"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 7,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-10-09"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 8,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-11-23"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 6,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            }
+          ],
+          "latest_clear_date": "2026-11-23",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 7,
+            "our_scenes_in_window": 7,
+            "our_clear_scenes": 0,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

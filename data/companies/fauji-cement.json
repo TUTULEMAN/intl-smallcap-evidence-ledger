@@ -1,0 +1,463 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "fauji-cement",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "fauji-cement",
+    "name": "Fauji Cement Company Limited",
+    "local_name": "Fauji Cement Company Limited",
+    "ticker": "FCCL",
+    "exchange": "Pakistan Stock Exchange (PSX)",
+    "country": "Pakistan",
+    "region": "South Asia",
+    "sector": "Cement manufacturing",
+    "lifecycle": "Mature / cyclical",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "140,695.32",
+      "unit": "PKR m",
+      "as_of": "2026-12-24",
+      "source": "https://dps.psx.com.pk/company/FCCL",
+      "note": "PSX official company page for FCCL read on 26 December 2026 shows 'As of Thu, Dec 24, 2026 3:44 PM', price Rs 57.36 and Equity Profile: Market Cap (000's) 140,695,316.54, Shares 2,452,847,220, Face Value 10.00 and Free Float 858,496,527 (35.00%). Product: 2,452,847,220 x PKR 57.36 = PKR 140,695,316,539.20 = PKR 140,695.3165 million; PSX Market Cap (000's) 140,695,316.54 = PKR 140,695.31654 million. The product equals the PSX market cap at two decimals (both PKR 140,695.32 million). No later PSX session appears on the page read on 26 December 2026.",
+      "value_check": {
+        "price_local": 57.36,
+        "price_as_of": "2026-12-24",
+        "share_count": 2452847220,
+        "rounding_m": 0.01
+      }
+    },
+    "share_count": {
+      "value": 2452847220,
+      "unit": "shares",
+      "as_of": "2026-06-30",
+      "source": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+      "note": "Fauji Cement Annual Report 2026: pattern of shareholding at 30 June 2026 (PDF p.329) totals 2,452,847,220 shares across 31,773 shareholders; note 5.2 issued, subscribed and paid-up capital (PDF p.279) shows 2,452,848 thousand ordinary shares of Rs 10 (rounded to thousands). No treasury shares are disclosed."
+    },
+    "controlling_holder": {
+      "name": "Fauji Foundation (Committee of Admin. Fauji Foundation) 61.65%",
+      "stake_pct": "61.65%",
+      "as_of": "2026-06-30",
+      "source": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+      "note": "Annual Report 2026 states Fauji Foundation is the principal shareholder (UBO) with 61.65% (PDF p.265); the pattern of shareholding (PDF p.332) lists Committee of Admin. Fauji Foundation 1,512,161,838 shares = 61.6492%, and the categories table (PDF p.333) lists Associated Companies, undertakings and related parties (Parent Company) 1,638,724,338 shares = 66.8091% and Shareholders holding 10% or more 1,512,161,838 = 61.6492%. Fauji Foundation's 1,512,161,838 shares = 61.6492%, rounded 61.65%, are inside the 66.8091% parent/associated block."
+    },
+    "free_float": {
+      "value": "33.19%",
+      "as_of": "2026-06-30",
+      "source": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+      "note": "Derived from Fauji Cement Annual Report 2026 categories of shareholding (PDF p.333) and total shares (PDF p.329): non-public block = Associated Companies, undertakings and related parties (Parent Company) 1,638,724,338 shares = 66.8091%, rounded 66.81%; free float = 2,452,847,220 - 1,638,724,338 = 814,122,882 shares = 33.1909%, rounded 33.19%. Check 814,122,882 + 1,638,724,338 = 2,452,847,220; 33.19% + 66.81% = 100.00%. No treasury shares are disclosed. The PSX page read on 26 December 2026 displays Free Float 858,496,527 shares = 35.00%; that PSX page figure is separate and is not used for this residual because the annual report discloses the named parent/associated block; the difference is 44,373,645 shares (1.81 percentage points)."
+    },
+    "ownership_check": {
+      "free_float_shares": 814122882,
+      "non_public_shares": 1638724338,
+      "total_shares": 2452847220,
+      "non_public_pct": 66.81,
+      "controlling_holder_shares": 1512161838,
+      "controlling_holder_pct": 61.65,
+      "rounding_pp": 0.01
+    },
+    "listing_check": {
+      "status": "Listed and trading on Pakistan Stock Exchange (FCCL), Main Board; no suspension, delisting notice or active takeover offer found",
+      "as_of": "2026-12-26",
+      "source": "https://dps.psx.com.pk/company/FCCL",
+      "note": "PSX official FCCL company page read on 26 December 2026 shows Rs 57.36 with 'As of Thu, Dec 24, 2026 3:44 PM', Market Cap (000's) 140,695,316.54, Shares 2,452,847,220 and Free Float 858,496,527; no suspension or delisting indicator was shown, and the page announcements were checked. Annual Report 2026 (PDF p.265) says the Company was listed on the Pakistan Stock Exchange on October 9, 1996. No active takeover offer or delisting notice was found on the PSX page read on 26 December 2026."
+    },
+    "thesis": "Fauji Cement operates four cement production locations (Jhang Bahtar, Wah, Nizampur and Dera Ghazi Khan) with 34,860 tons per day capacity, 70.3 MWp of solar captive power and 47.9 MW of waste heat recovery. FY2026 turnover was PKR 93,690 million (+5%), EBITDA PKR 33,064 million (+4%) and profit after tax PKR 16,183 million (+21%), EPS PKR 6.60, with 5,700,796 tons of cement sales and 55% capacity utilization. It jointly acquired a 92.03% controlling stake in Attock Cement Pakistan Limited with KAPCO and holds a 46.02% stake for PKR 21,197 million; Fauji Foundation controls 61.65%, the parent/associated block is 66.81% and free float is 33.19% (PSX page displays 35.00%). The case depends on cement demand, energy costs, Attock integration and governance under Fauji Foundation control.",
+    "kill_criteria": [
+      "Turnover or profit after tax falls below FY2026's PKR 93,690 million or PKR 16,183 million, or capacity utilization stays near 55% with pricing pressure; kill if earnings decline more than 15%.",
+      "Energy and coal costs, Pakistan-Afghanistan border closures or export weakness cut margins; kill if EBITDA falls below FY2026's PKR 33,064 million or finance costs rise further.",
+      "The Attock Cement investment (92.03% consortium stake; FCCL 46.02% for PKR 21,197 million) fails to earn its cost or Fauji Foundation's 61.65% control leads to related-party leakage; kill on impairment or governance action."
+    ],
+    "assets": [
+      "fauji-cement-jhang-bahtar-plant",
+      "fauji-cement-wah-plant",
+      "fauji-cement-nizampur-plant"
+    ],
+    "not_verified": "PSX's company page read on 26 December 2026 shows the latest trade timestamp 24 December 2026 3:44 PM and publishes its own free-float value 858,496,527 / 35.00%; the ledger uses annual-report shareholding categories for the non-public block (66.81%) and residual free float (33.19%) because PSX does not reconcile its free-float figure to named holders. The Q1 FY2027 results PDF on PSX is a scanned image and is not used for a cited row; the FY2026 annual report is the latest text filing. No coordinates are published for the plants, so all three assets are not geocoded.",
+    "pdf_citations": [
+      {
+        "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+        "page": 329,
+        "pdf_page": 329,
+        "snippet": "31,773 2,452,847,220"
+      },
+      {
+        "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+        "page": 333,
+        "pdf_page": 333,
+        "snippet": "Associated Companies, undertakings and related parties. (Parent Company) 1,638,724,338 66.8091%"
+      }
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E107",
+      "company_id": "fauji-cement",
+      "event_type": "Listing status, price, share count and ownership: FCCL on PSX at PKR 57.36 on 24 December 2026; PSX market cap PKR 140,695.32m; 2,452,847,220 shares; Fauji Foundation 61.65%; free float 33.19%",
+      "category": "Listing and ownership",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-12-24",
+      "date_as_of": "PSX official FCCL company page read 2026-12-26; Fauji Cement Annual Report 2026 (PDF)",
+      "filing_date": "2026-09-04",
+      "fiscal_year_end": "2026-06-30",
+      "period_end_date": "2026-06-30",
+      "title_original": "Pakistan Stock Exchange Fauji Cement Company Limited company page (read 26 December 2026); Fauji Cement Annual Report 2026",
+      "summary_en": "Listing check first: Fauji Cement Company Limited (PSX: FCCL) is listed on the Pakistan Stock Exchange Main Board; the PSX official company page read on 26 December 2026 is timestamped as of 24 December 2026 at Rs 57.36 with 2,452,847,220 shares and Market Cap (000's) 140,695,316.54. 2,452,847,220 x PKR 57.36 = PKR 140,695.32 million, equal to the PSX figure at two decimals (PSX value PKR 140,695,316.54 thousand). No suspension or delisting indicator was shown; the annual report says the Company was listed on the PSX on 9 October 1996. The annual report parent/associated block is 1,638,724,338 shares = 66.81% and Fauji Foundation holds 1,512,161,838 shares = 61.6492%; residual free float is 814,122,882 shares = 33.19%. No treasury shares are disclosed. The PSX page separately displays Free Float 858,496,527 = 35.00%; that page figure is not the residual from the annual report categories. Check: 814,122,882 + 1,638,724,338 = 2,452,847,220; 33.19% + 66.81% = 100.00%.",
+      "magnitude_text": "PSX 24 December 2026: PKR 57.36; 2,452,847,220 shares -> PKR 140,695.32m market cap, equal to PSX Market Cap 140,695,316.54 thousand; parent/associated block 66.81% = 1,638,724,338 shares; Fauji Foundation 61.6492% = 1,512,161,838; free float 33.19% = 814,122,882; PSX page free float 35.00% = 858,496,527.",
+      "magnitude_pct": 33.19,
+      "magnitude_basis": "Free float 814,122,882 / 2,452,847,220 = 33.19%; parent/associated block 66.81%; controller Fauji Foundation 61.65%; PSX page free float 35.00%",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "PSX official FCCL company page read on 26 December 2026: price Rs 57.36 with 'As of Thu, Dec 24, 2026 3:44 PM', Shares 2,452,847,220, Market Cap (000's) 140,695,316.54, Free Float 858,496,527 (35.00%). Fauji Cement Annual Report 2026 read: PSX listing on 9 October 1996 and Fauji Foundation 61.65% (PDF p.265); total 2,452,847,220 shares (PDF p.329); Fauji Foundation 1,512,161,838 = 61.6492% (PDF p.332); parent/associated block 1,638,724,338 = 66.8091% (PDF p.333).",
+      "thesis_effect": "confirms",
+      "source_url": "https://dps.psx.com.pk/company/FCCL",
+      "source_type": "PSX official company page (HTML) with Fauji Cement Annual Report 2026 (PDF)",
+      "extra_sources": [
+        {
+          "label": "Fauji Cement Annual Report 2026 (PDF)",
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "date": "2026-09-04"
+        }
+      ],
+      "structured_fields": {
+        "price_pkr": 57.36,
+        "price_date": "2026-12-24",
+        "checked_date": "2026-12-26",
+        "shares_outstanding": 2452847220,
+        "psx_market_cap_pkr_thousand": 140695316.54,
+        "psx_market_cap_pkr_m": 140695.32,
+        "computed_market_cap_pkr_m": 140695.32,
+        "listing_date": "1996-10-09",
+        "controller_pct": 61.6492,
+        "controller_shares": 1512161838,
+        "controller_pct_rounded": 61.65,
+        "parent_associated_pct": 66.8091,
+        "parent_associated_shares": 1638724338,
+        "non_public_pct": 66.81,
+        "non_public_shares": 1638724338,
+        "free_float_pct": 33.19,
+        "free_float_shares": 814122882,
+        "psx_free_float_pct": 35.0,
+        "psx_free_float_shares": 858496527,
+        "treasury_shares": 0,
+        "ownership_sum_pct": 100.0,
+        "fiscal_year_end_date": "2026-06-30",
+        "filing_date": "2026-09-04"
+      },
+      "pdf_citations": [
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 265,
+          "pdf_page": 265,
+          "snippet": "The Company was listed on Pakistan Stock Exchange on October 9, 1996. The Company is a subsidiary of Fauji Foundation with a shareholding of 61.65%"
+        },
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 329,
+          "pdf_page": 329,
+          "snippet": "31,773 2,452,847,220"
+        },
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 332,
+          "pdf_page": 332,
+          "snippet": "COMMITTEE OF ADMIN. FAUJI FOUNDATION 1,512,161,838 61.6492"
+        },
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 333,
+          "pdf_page": 333,
+          "snippet": "Associated Companies, undertakings and related parties. (Parent Company) 1,638,724,338 66.8091%"
+        }
+      ]
+    },
+    {
+      "id": "E108",
+      "company_id": "fauji-cement",
+      "event_type": "FY2026 results: turnover PKR 93,690m +5%, EBITDA PKR 33,064m +4%, PAT PKR 16,183m +21%, EPS PKR 6.60, cement sales 5,700,796 tons",
+      "category": "Financial results",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-09-04",
+      "date_as_of": "Fauji Cement Annual Report 2026 (PDF, year ended 30 June 2026)",
+      "filing_date": "2026-09-04",
+      "fiscal_year_end": "2026-06-30",
+      "period_end_date": "2026-06-30",
+      "title_original": "Fauji Cement Company Limited Annual Report 2026",
+      "summary_en": "Fauji Cement Company Limited reported FY2026 (year ended 30 June 2026) turnover of PKR 93,690.178 million (+5% vs PKR 88,956.328 million), gross profit PKR 32,721.171 million, EBITDA PKR 33,064.211 million (+4% vs PKR 31,696.991 million), profit before tax PKR 24,522.829 million (+14% vs PKR 21,525.520 million), profit after tax PKR 16,182.912 million (+21% vs PKR 13,326.202 million) and EPS PKR 6.60 (2025: PKR 5.43). Gross margin was 35%, capacity utilization was 55% and total cement sales were 5,700,796 tons; this was the fourth consecutive year of record profit after tax.",
+      "magnitude_text": "FY2026 turnover PKR 93,690.178m (+5%), EBITDA PKR 33,064.211m (+4%), PBT PKR 24,522.829m (+14%), PAT PKR 16,182.912m (+21%), EPS PKR 6.60; gross margin 35%, capacity utilization 55%, cement sales 5,700,796 tons.",
+      "magnitude_pct": 21.0,
+      "magnitude_basis": "PAT PKR 16,182.912m vs PKR 13,326.202m = +21%; turnover PKR 93,690.178m vs PKR 88,956.328m = +5%; EBITDA PKR 33,064.211m vs PKR 31,696.991m = +4%",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Fauji Cement Annual Report 2026 read: Managing Director's review (PDF p.11) for turnover, PAT, EPS, EBITDA, capacity utilization and cement sales; directors' report financial summary table (PDF p.108) for gross revenue, net revenue, gross margin, EBITDA, PBT, PAT and EPS. Amounts are PKR unless stated; fiscal year ends 30 June.",
+      "thesis_effect": "confirms",
+      "source_url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+      "source_type": "Fauji Cement Annual Report 2026 (PDF)",
+      "extra_sources": [],
+      "structured_fields": {
+        "turnover_fy_pkr_m": 93690.178,
+        "prior_turnover_pkr_m": 88956.328,
+        "turnover_growth_pct": 5,
+        "gross_profit_pkr_m": 32721.171,
+        "ebitda_fy_pkr_m": 33064.211,
+        "prior_ebitda_pkr_m": 31696.991,
+        "ebitda_growth_pct": 4,
+        "pbt_fy_pkr_m": 24522.829,
+        "prior_pbt_pkr_m": 21525.52,
+        "pbt_growth_pct": 14,
+        "pat_fy_pkr_m": 16182.912,
+        "prior_pat_pkr_m": 13326.202,
+        "pat_growth_pct": 21,
+        "eps_pkr": 6.6,
+        "prior_eps_pkr": 5.43,
+        "gross_margin_pct": 35,
+        "capacity_utilization_pct": 55,
+        "cement_sales_tons": 5700796,
+        "fy_year": 2026,
+        "prior_year": 2025,
+        "period_end_date": "2026-06-30",
+        "filing_date": "2026-09-04"
+      },
+      "pdf_citations": [
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 11,
+          "pdf_page": 11,
+          "snippet": "The Company recorded turnover of Rs 93,690 million, a 5% increase over the prior year, while profit after tax (PAT) rose 21% year-on-year to Rs 16,183 million."
+        },
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 11,
+          "pdf_page": 11,
+          "snippet": "Earnings per Share (EPS) increased to Rs 6.60 as on June 30, 2026."
+        },
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 11,
+          "pdf_page": 11,
+          "snippet": "Thus, EBITDA rose to Rs 33,064 million, reflecting stronger capital efficiency and sound financial management."
+        },
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 11,
+          "pdf_page": 11,
+          "snippet": "Against these headwinds, FCCL achieved capacity utilization of 55% and total cement sales of 5,700,796 tons"
+        },
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 108,
+          "pdf_page": 108,
+          "snippet": "Gross Revenue 141,788,110 131,434,552 10,353,558 8 Net Revenue 93,690,178 88,956,328 4,733,850 5 Gross Profit (%) 35 35 - -"
+        },
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 108,
+          "pdf_page": 108,
+          "snippet": "EBITDA 33,064,211 31,696,991 1,367,220 4 PBT 24,522,829 21,525,520 2,997,309 14 PAT 16,182,912 13,326,202 2,856,710 21"
+        },
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 108,
+          "pdf_page": 108,
+          "snippet": "EPS – Rs 6.60 5.43 1.17 22"
+        }
+      ]
+    },
+    {
+      "id": "E109",
+      "company_id": "fauji-cement",
+      "event_type": "FY2026 operations and assets: 4 cement plants at 34,860 tpd, 70.3 MWp solar, 47.9 MW waste heat recovery, 108m PP bags/year; PP&E PKR 106,869m; Attock Cement stake 46.02% for PKR 21,197m",
+      "category": "Financial results and assets",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-09-04",
+      "date_as_of": "Fauji Cement Annual Report 2026 (PDF, year ended 30 June 2026)",
+      "filing_date": "2026-09-04",
+      "fiscal_year_end": "2026-06-30",
+      "period_end_date": "2026-06-30",
+      "title_original": "Fauji Cement Company Limited Annual Report 2026",
+      "summary_en": "Fauji Cement's FY2026 annual report describes four cement production locations with 34,860 tons per day capacity, 70.3 MWp of solar captive power, 47.9 MW of waste heat recovery and a polypropylene bags plant at Hattar with 108 million bags per year. Property, plant and equipment were PKR 106,869 million at 30 June 2026 (additions PKR 2,153 million), and the long-term equity investment in Attock Cement Pakistan Limited was PKR 21,197 million for a 46.02% equity stake; FCCL, alongside Kot Addu Power Company Limited (KAPCO), acquired a 92.03% controlling stake in Attock Cement Pakistan Limited.",
+      "magnitude_text": "4 cement plants at 34,860 tpd; 70.3 MWp solar; 47.9 MW waste heat recovery; 108m PP bags/year at Hattar; PP&E PKR 106,869m (additions PKR 2,153m); Attock Cement investment PKR 21,197m = 46.02% stake; consortium stake 92.03%.",
+      "magnitude_pct": 46.02,
+      "magnitude_basis": "Attock Cement equity stake 46.02% for PKR 21,197m; consortium acquired 92.03% controlling stake; PP&E PKR 106,869m; capacity 34,860 tpd",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Fauji Cement Annual Report 2026 read: scope and significant events including 92.03% Attock Cement stake and 70.3 MWp solar (PDF p.3); business model 4 locations, 34,860 TPD, 70.3 MWp solar, 47.9 MW waste heat recovery and 108 million PP bags (PDF p.72); property, plant and equipment PKR 106,869 million, additions PKR 2,153 million and Attock Cement investment PKR 21,197 million / 46.02% (PDF p.110).",
+      "thesis_effect": "watch",
+      "source_url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+      "source_type": "Fauji Cement Annual Report 2026 (PDF)",
+      "extra_sources": [],
+      "structured_fields": {
+        "plant_locations": 4,
+        "plant_capacity_tpd": 34860,
+        "solar_mwp": 70.3,
+        "waste_heat_recovery_mw": 47.9,
+        "pp_bags_million_per_year": 108,
+        "ppe_pkr_m": 106869,
+        "ppe_additions_pkr_m": 2153,
+        "acpl_investment_pkr_m": 21197,
+        "acpl_stake_pct": 46.02,
+        "consortium_acpl_stake_pct": 92.03,
+        "fy_year": 2026,
+        "period_end_date": "2026-06-30",
+        "filing_date": "2026-09-04"
+      },
+      "pdf_citations": [
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 3,
+          "pdf_page": 3,
+          "snippet": "the joint acquisition, alongside Kot Addu Power Company Limited (KAPCO), of a 92.03% controlling stake in Attock Cement Pakistan Limited and the enhancement of solar captive power capacity to 70.3 MWp"
+        },
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 72,
+          "pdf_page": 72,
+          "snippet": "Production facilities at 4 locations of 34,860 TPD of cement"
+        },
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 72,
+          "pdf_page": 72,
+          "snippet": "Solar po wer generation having capacity of 70.3 MWp"
+        },
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 72,
+          "pdf_page": 72,
+          "snippet": "W aste heat energy production capacity of 47.9 MW at all locations"
+        },
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 72,
+          "pdf_page": 72,
+          "snippet": "PP bags manufacturing plant with annual capacity of 108 Million"
+        },
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 110,
+          "pdf_page": 110,
+          "snippet": "Property, Plant and Equipment The total value stood at Rs 106,869 million"
+        },
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 110,
+          "pdf_page": 110,
+          "snippet": "Additions made during the year were Rs 2,153 million."
+        },
+        {
+          "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+          "page": 110,
+          "pdf_page": 110,
+          "snippet": "long term equity investment of Rs 21,197 million in Attock Cement of Pakistan Limited (ACPL) representing 46.02% equity stake in ACPL"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "fauji-cement-jhang-bahtar-plant",
+        "company_id": "fauji-cement",
+        "name": "Jhang Bahtar cement plant",
+        "location": "Near Village Jhang Bahtar, Tehsil Fateh Jang, District Attock, Punjab, Pakistan",
+        "asset_type": "Integrated cement plant",
+        "source": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+        "source_note": "Fauji Cement Annual Report 2026 lists manufacturing facilities at Village Jhang Bahtar, Tehsil Fateh Jang in District Attock (PDF p.265) and the business overview plant address near Village Jhang Bahtar, Tehsil Fateh Jang, District Attock (PDF p.19). No coordinates are published in the report; the plant is recorded without coordinates and not geocoded.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+            "page": 265,
+            "pdf_page": 265,
+            "snippet": "Village Jhang Bahtar, Tehsil Fateh Jang in District Attock"
+          },
+          {
+            "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+            "page": 19,
+            "pdf_page": 19,
+            "snippet": "Near Village Jhang Bahtar, Tehsil Fateh Jang, District Attock"
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      }
+    },
+    {
+      "asset": {
+        "id": "fauji-cement-wah-plant",
+        "company_id": "fauji-cement",
+        "name": "Wah cement plant",
+        "location": "Near Wah Railway Station, Tehsil Taxila, District Rawalpindi, Punjab, Pakistan",
+        "asset_type": "Integrated cement plant",
+        "source": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+        "source_note": "Fauji Cement Annual Report 2026 lists manufacturing facilities at Railway Station Wah in District Rawalpindi (PDF p.265) and the business overview plant address near Wah Railway Station, Tehsil Taxila, District Rawalpindi (PDF p.19). No coordinates are published in the report; the plant is recorded without coordinates and not geocoded.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+            "page": 265,
+            "pdf_page": 265,
+            "snippet": "Railway Station Wah in District Rawalpindi"
+          },
+          {
+            "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+            "page": 19,
+            "pdf_page": 19,
+            "snippet": "Near Wah Railway Station, Tehsil Taxila, District Rawalpindi"
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      }
+    },
+    {
+      "asset": {
+        "id": "fauji-cement-nizampur-plant",
+        "company_id": "fauji-cement",
+        "name": "Nizampur cement plant",
+        "location": "Village Kahi, Nizampur, District Nowshera, Khyber Pakhtunkhwa, Pakistan",
+        "asset_type": "Integrated cement plant",
+        "source": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+        "source_note": "Fauji Cement Annual Report 2026 lists manufacturing facilities at Village Kahi, Nizampur in District Nowshera (PDF p.265) and the business overview plant address Nizampur (Village Kahi) District Nowshera (PDF p.19). No coordinates are published in the report; the plant is recorded without coordinates and not geocoded.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+            "page": 265,
+            "pdf_page": 265,
+            "snippet": "Village Kahi, Nizampur in District Nowshera"
+          },
+          {
+            "url": "https://fccl.com.pk/eng/wp-content/uploads/2025/05/FCCL-Annual-Report-2026.pdf",
+            "page": 19,
+            "pdf_page": 19,
+            "snippet": "Nizampur (Village Kahi) District Nowshera"
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

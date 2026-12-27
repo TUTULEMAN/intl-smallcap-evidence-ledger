@@ -1,0 +1,229 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "salzgitter",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "salzgitter",
+    "name": "Salzgitter AG",
+    "local_name": "Salzgitter AG",
+    "ticker": "SZG",
+    "exchange": "Xetra (MDAX)",
+    "country": "Germany",
+    "region": "Europe",
+    "sector": "Steel",
+    "lifecycle": "Mature / reinventing",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "2,171.6",
+      "unit": "EUR m",
+      "as_of": "2025-12-31",
+      "source": "https://www.salzgitter-ag.com/en/investor-relations/shares/profile.html",
+      "note": "company share profile; EUR 856.9m at 2024-12-31"
+    },
+    "free_float": {
+      "value": null,
+      "note": "not checked"
+    },
+    "thesis": "Integrated German steel producer whose asset base and SALCOS low-carbon conversion are not reflected in a small-cap valuation; P28 cost self-help and portfolio pruning are the value test.",
+    "kill_criteria": [
+      "P28 savings delivery misses the EUR 500m target materially.",
+      "SALCOS stage-1 capex stalls or overruns without funding.",
+      "Steel spreads and guidance deteriorate again."
+    ],
+    "assets": [
+      "salzgitter-flachstahl"
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E18",
+      "company_id": "salzgitter",
+      "event_type": "Takeover consideration announced (ad hoc)",
+      "category": "Corporate action",
+      "decisions": [
+        "Exit"
+      ],
+      "date": "2024-11-04",
+      "date_as_of": "Ad hoc release date (Article 17 MAR)",
+      "title_original": "Salzgitter AG Insiderinformation gemaess Artikel 17 MAR",
+      "summary_en": "Ad hoc release: a consortium (GP Guenter Papenburg and TSR Recycling) considered submitting a voluntary public takeover offer, subject to a minimum acceptance condition of 45% plus one share.",
+      "magnitude_text": "Offer not yet priced in the release of 2024-11-04. Later non-binding indicative offer of EUR 18.50 per share, stated in the Salzgitter ad hoc release of 2025-01-23 (linked below). Premium to the market price: not checked here.",
+      "magnitude_pct": null,
+      "magnitude_basis": "not enough data at announcement",
+      "magnitude_derived": false,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "Ad hoc PDF fetched and checked.",
+      "thesis_effect": "watch",
+      "source_url": "https://salzgitter-ag.com/fileadmin/footage/MEDIA/presse/szag_ad_hoc/pdf/2024/20241104_Salzgitter_AG_Insiderinformation_gemaess_Artikel_17_MAR_EN.pdf",
+      "source_type": "Ad hoc release (MAR)",
+      "extra_sources": [
+        {
+          "label": "Salzgitter ad hoc release, 23 Jan 2025 (indicative EUR 18.50 per share)",
+          "url": "https://www.salzgitter-ag.com/fileadmin/footage/MEDIA/presse/szag_ad_hoc/pdf/2025/20250123_Salzgitter_AG_Insiderinformation_gemaess_Artikel_17_MAR_EN.pdf",
+          "date": "2025-01-23"
+        }
+      ]
+    },
+    {
+      "id": "E19",
+      "company_id": "salzgitter",
+      "event_type": "Takeover talks ended; P28 savings target raised",
+      "category": "Capital allocation",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2025-04-11",
+      "date_as_of": "Press release date",
+      "title_original": "Salzgitter AG to remain independent",
+      "summary_en": "Executive Board ended takeover talks with the consortium and expanded the P28 savings programme to EUR 500m, with about EUR 130m already realised by end-2024.",
+      "magnitude_text": "EUR 500m target (raised from EUR 250m) = 58.3% of market cap of EUR 856.9m at 2024-12-31 (derived from cited figures).",
+      "magnitude_pct": 58.3,
+      "magnitude_basis": "market cap (derived)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Company press release, fetched and checked.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.salzgitter-ag.com/en/newsroom/press-releases/details/salzgitter-ag-to-remain-independent-23791.html",
+      "source_type": "Company press release"
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "salzgitter-flachstahl",
+        "company_id": "salzgitter",
+        "name": "Salzgitter Flachstahl integrated steelworks",
+        "location": "Eisenhuettenstrasse 99, 38239 Salzgitter, Germany",
+        "asset_type": "Integrated steelworks",
+        "source": "https://www.salzgitter-ag.com/en/company/business-units/steel-production.html",
+        "source_note": "Official business unit page. Coordinates from Global Energy Monitor wiki (52.161794, 10.409371).",
+        "coord_source": "Global Energy Monitor wiki",
+        "lat": 52.161794,
+        "lon": 10.409371
+      },
+      "check": {
+        "status": "checked",
+        "lat": 52.161794,
+        "lon": 10.409371,
+        "point_source": "Global Energy Monitor wiki",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 53,
+          "scenes_under_30pct_cloud": 8,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2C_32UNC_20261226_0_L2A",
+            "datetime": "2026-12-26T10:26:33.780000Z",
+            "cloud_cover": 99.375892,
+            "platform": "sentinel-2c"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2C_32UNC_20261007_0_L2A",
+            "datetime": "2026-10-07T10:26:34.088000Z",
+            "cloud_cover": 1.233072,
+            "platform": "sentinel-2c"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 203,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 3,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 13,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-01-20"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 13,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-02-27"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 16,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-03-19"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 18,
+              "clear_scenes": 10,
+              "latest_clear_date": "2026-04-30"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 18,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-05-28"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 18,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-06-27"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 19,
+              "clear_scenes": 8,
+              "latest_clear_date": "2026-07-31"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 19,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-08-16"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 18,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-09-27"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 18,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-10-30"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 17,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-11-24"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 16,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            }
+          ],
+          "latest_clear_date": "2026-11-24",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 18,
+            "our_scenes_in_window": 18,
+            "our_clear_scenes": 0,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

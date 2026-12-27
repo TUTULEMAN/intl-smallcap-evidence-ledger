@@ -1,0 +1,229 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "bekaert",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "bekaert",
+    "name": "Bekaert",
+    "local_name": "NV Bekaert SA",
+    "ticker": "BEKB",
+    "exchange": "Euronext Brussels",
+    "country": "Belgium",
+    "region": "Europe",
+    "sector": "Steel wire and wire products",
+    "lifecycle": "Cash generator",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "1.9",
+      "unit": "EUR bn",
+      "as_of": "2025-12-31",
+      "source": "https://www.bekaert.com/content/dam/corporate/investors/ar25/Bekaert%20Annual%20Report%202025%20Document%20%2819%29.pdf",
+      "note": "Annual Report 2025"
+    },
+    "free_float": {
+      "value": "58.7%",
+      "as_of": "2025-12-31",
+      "source": "https://www.bekaert.com/content/dam/corporate/investors/ar25/Bekaert%20Annual%20Report%202025%20Document%20%2819%29.pdf",
+      "note": "Annual Report 2025"
+    },
+    "thesis": "Global steel-wire leader with a EUR 200m cancellation buyback and low net debt; capital discipline plus restructuring is the case.",
+    "kill_criteria": [
+      "Buyback pace falls materially below the EUR 200m programme.",
+      "Net debt to EBITDA rises above about 1.5x.",
+      "Margin recovery reverses."
+    ],
+    "assets": [
+      "bekaert-zwevegem"
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E20",
+      "company_id": "bekaert",
+      "event_type": "EUR 200m share buyback programme launched",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Enter",
+        "Add"
+      ],
+      "date": "2024-11-22",
+      "date_as_of": "Announcement date",
+      "title_original": "Bekaert starts Share Buyback Program",
+      "summary_en": "Board approved a buyback of up to EUR 200m over up to 24 months, with all repurchased shares to be cancelled. First tranche up to EUR 25m, ending on or before 2025-02-21.",
+      "magnitude_text": "EUR 200m = about 10.5% of market cap of EUR 1.9bn at 2025-12-31 (derived). Programme limit: 20% of outstanding shares.",
+      "magnitude_pct": 10.5,
+      "magnitude_basis": "market cap (derived)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Company news page, fetched and checked.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.bekaert.com/en/about-us/news-room/news/2024/bekaert-update-on-the-share-buyback-program-25",
+      "source_type": "Company press release"
+    },
+    {
+      "id": "E21",
+      "company_id": "bekaert",
+      "event_type": "Buyback first tranche completed; FY2025 execution",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Add"
+      ],
+      "date": "2025-02-28",
+      "date_as_of": "Announcement date (tranche ran 2024-11-22 to 2025-02-21)",
+      "title_original": "Update on the Share Buyback Program and the Liquidity Agreement",
+      "summary_en": "First tranche: 750,093 shares repurchased for EUR 25m. Annual Report 2025 reports 2,707,682 shares bought back and 2,917,118 cancelled in 2025.",
+      "magnitude_text": "750,093 shares = 1.38% of 54,286,986 shares (2024-12-31); 2025 total 2,707,682 = 4.99% (derived).",
+      "magnitude_pct": 4.99,
+      "magnitude_basis": "shares in issue (derived)",
+      "magnitude_derived": true,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "Company news page fetched and checked; 2025 totals from Annual Report 2025.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.bekaert.com/en/about-us/news-room/news/2025/bekaert-update-on-the-share-buyback-program-and-the-liquidity-agreement-77",
+      "source_type": "Company press release"
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "bekaert-zwevegem",
+        "company_id": "bekaert",
+        "name": "Bekaert Zwevegem site (registered office)",
+        "location": "Bekaertstraat 2, 8550 Zwevegem, Belgium",
+        "asset_type": "Wire products plant / HQ",
+        "source": "https://www.bekaert.com/content/dam/corporate/investors/ar25/Bekaert%20Annual%20Report%202025%20Document%20%2819%29.pdf",
+        "source_note": "Annual Report 2025 registered office address.",
+        "geocode_query": "Bekaertstraat 2, 8550 Zwevegem, Belgium"
+      },
+      "check": {
+        "status": "checked",
+        "geocoded": {
+          "lat": 50.8149082,
+          "lon": 3.3396114,
+          "matched": "2, Bekaertstraat, Zwevegem, Kortrijk, West-Vlaanderen, Vlaanderen, 8550, België / Belgique / Belgien",
+          "source": "OpenStreetMap Nominatim (ODbL)",
+          "query": "Bekaertstraat 2, 8550 Zwevegem, Belgium"
+        },
+        "lat": 50.8149082,
+        "lon": 3.3396114,
+        "point_source": "OpenStreetMap Nominatim (ODbL)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 52,
+          "scenes_under_30pct_cloud": 9,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2C_31UES_20261225_0_L2A",
+            "datetime": "2026-12-25T10:56:56.832000Z",
+            "cloud_cover": 99.530578,
+            "platform": "sentinel-2c"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2B_31UES_20261004_0_L2A",
+            "datetime": "2026-10-04T11:06:51.611000Z",
+            "cloud_cover": 0.009075,
+            "platform": "sentinel-2b"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 207,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 3,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 14,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-01-04"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 17,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-02-26"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 15,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-03-28"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 19,
+              "clear_scenes": 9,
+              "latest_clear_date": "2026-04-29"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 19,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-05-27"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 18,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-06-20"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 18,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-07-28"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 18,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-08-12"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 19,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-09-29"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 20,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-10-31"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 16,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-11-27"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 14,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            }
+          ],
+          "latest_clear_date": "2026-11-27",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 18,
+            "our_scenes_in_window": 18,
+            "our_clear_scenes": 1,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

@@ -1,0 +1,327 @@
+{
+  "schema": "smallcap-codex-data-index-v1",
+  "as_of": "2026-12-27",
+  "excluded": [
+    "data/index.json"
+  ],
+  "files": [
+    {
+      "path": "data/assets.geo.json",
+      "sha256": "fb7748d3fddc2eafe6659858e1d5635cceeea111bcf2593621d68a9c327c793d",
+      "bytes": 135352,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/afrimat.json",
+      "sha256": "44cd1e44abfe351424cfa88d25ef7bc2c5fc03a80770ede8d680a0ae9a925725",
+      "bytes": 22147,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/atlas.json",
+      "sha256": "013700d091fca57449381b790c1e6933de79008f77e81037dd6a35cc674441b6",
+      "bytes": 18551,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/bekaert.json",
+      "sha256": "6f573515810a28c174c3d306ee50019e8de305621044b0f6debe2004f5345189",
+      "bytes": 8356,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/beta-glass.json",
+      "sha256": "1e1ac142e6254cf78ff79f93998a2b739b7ed6657ee6b61bf807338cb7f7277e",
+      "bytes": 34931,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/bulten.json",
+      "sha256": "3da4cc76b1ddec519ea7d2a4dad0bc624a6940c53767d3d8aaed2e7fc1a5321b",
+      "bytes": 5592,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/cembre.json",
+      "sha256": "60558fa559aff24ece0d11e6d53be12121744332dd09400139a57555dd37e67b",
+      "bytes": 31523,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/cementos-pacasmayo.json",
+      "sha256": "81f541f4165d592ad8fa1ccaf10d6991cb236443777c5bb2ef05c26cd3f9c4ed",
+      "bytes": 21115,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/cmsb.json",
+      "sha256": "983e55fddac631b9272711cdc02421038e79d81292e271ab9b0306d5aeb51fab",
+      "bytes": 21753,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/cognor.json",
+      "sha256": "f5ae8a82d4fa09aa7aafc3528ec764ec5c88634ea94483aee75c9eb8555b53aa",
+      "bytes": 65904,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/conpet.json",
+      "sha256": "f71a0747aaf6390661c440c1e7a319b86f072a5ec2c97823d9fc3ec960604d9e",
+      "bytes": 28291,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/danieli.json",
+      "sha256": "99d0f0a5808ac92e478e89757735377f25baf0c648687411e8c57a2e06def646",
+      "bytes": 9109,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/dongkuk-steel.json",
+      "sha256": "e6329fd041299b41d4a43b2a34e651e851c00d82c9828c69f4c35fc3bd9c574c",
+      "bytes": 8310,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/elhalcor.json",
+      "sha256": "d40d19e79090139d0297a0ebaec2e4f7c27494460dc403bc4a3de32fb1fb8018",
+      "bytes": 48045,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/fauji-cement.json",
+      "sha256": "b98fb7f8b61215d5d728591b0f7c238164c46b3053573b4d0c02598d0fba9e74",
+      "bytes": 28174,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/feng-hsin.json",
+      "sha256": "534139a8654d5134bf967b85b988dbbeccac55db2ece568897238ac116913d58",
+      "bytes": 9101,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/ferbasa.json",
+      "sha256": "cb07e6fb9cd313193e141ef04ebec5d642b4a55c69db8a4a1594c0df8ea60f58",
+      "bytes": 17807,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/forterra.json",
+      "sha256": "783661440e979eb816c2bbba7541bd1ccce1068a5c79b461ee3fc9039942b8cf",
+      "bytes": 22006,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/heidelberger-druckmaschinen.json",
+      "sha256": "8193fe8ec5c83d97ea37944360a1047aa48929668909acdfb3ba0f1530113b64",
+      "bytes": 10617,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/ibstock.json",
+      "sha256": "a3ad7a28af14ceed95fbb66a651f045739eb376a4680093b996224c103ca06c4",
+      "bytes": 26041,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/kakuzi.json",
+      "sha256": "dd01b9227b2183c6d1b451999ebd1d816254e31f410c568f6b9e6e609c7726c3",
+      "bytes": 28365,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/kardemir.json",
+      "sha256": "123695c93597db64eb514153097359f2d13dfa78f21ddbe289f7c23186040be4",
+      "bytes": 24420,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/kepler-weber.json",
+      "sha256": "6701a81589f53c0715fe34e40a91e7030eb1fe3bdecde3ac5151c347a99c41d8",
+      "bytes": 16867,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/moil.json",
+      "sha256": "c3b35ac771a9b37e0c6444b8949239e93bb218fe66abc8cd2de9dc761cf2b4d3",
+      "bytes": 20996,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/najran-cement.json",
+      "sha256": "8de0f48fc011055cc0a25f091220f0ca435edd750e86a02be4141cac9dedb261",
+      "bytes": 29341,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/nihon-yamamura-glass.json",
+      "sha256": "30154d5fbb89299d1c9cf5fca0ee4bafceb7967188893b55e7e3ae740496ca17",
+      "bytes": 9649,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/nippon-soda.json",
+      "sha256": "eb72250890cfbc421bba8de874aded6bdbe6571ed6c2ccf2c09998ca980eae70",
+      "bytes": 10684,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/nittetsu-mining.json",
+      "sha256": "80f31543a70d710e5cfbf63abea26b099b2bdc200db443347acba1f31dc6b5f8",
+      "bytes": 5243,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/philex.json",
+      "sha256": "ae8a8158e462a6316b533f0be50a9e12d68e19405d2448ee57398fd6aa534fe7",
+      "bytes": 14348,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/ponsse.json",
+      "sha256": "58d37f71b0b2395f51bed60dba429a6b2c25dbb707daf4626bc279db7f78d19e",
+      "bytes": 8670,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/ppc.json",
+      "sha256": "2da344c8557b5baef85186b188180e90b2f7e94141311675df8d15542e8af152",
+      "bytes": 34281,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/salzgitter.json",
+      "sha256": "0060d486ab58225868e063eedf8b36b8a9d50c0c01843ea15428b22f5b5d0876",
+      "bytes": 8451,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/sandur.json",
+      "sha256": "f901175d163fe87f92e6eeca3b6ba6b811d6a1a94e9ffa327388736ccd25af4d",
+      "bytes": 12259,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/severfield.json",
+      "sha256": "01bc5d6e800a8d143593572e03400608ee86706d6d562d98d58700766461a5a9",
+      "bytes": 21551,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/sinai-cement.json",
+      "sha256": "e26cb5e33fac7d4bea15ce25d14dcf1668713812f6f9ab4c66848a36034b43d9",
+      "bytes": 23764,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/taekwang-industrial.json",
+      "sha256": "0209ab95774b2939e1b667836c3e2eaf01f40f163940142f7bbe548d4cf9d406",
+      "bytes": 7523,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/tata-steel-thailand.json",
+      "sha256": "064c1b30cf66389c4156a1fb5c9754d14207b9bbc1254084bbb0772970c8bf61",
+      "bytes": 18304,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/toho-zinc.json",
+      "sha256": "421b23b7776cf79cc0299f2d3303afe94189d1c34d604435d2c5e8b79fe9e16e",
+      "bytes": 10154,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/tpi-polene.json",
+      "sha256": "43c53d17da2a32714a04700210d2b7a174ba9676df50291876fcaa7ed5fbdfa5",
+      "bytes": 15849,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/tubacex.json",
+      "sha256": "0ad4c240b134e39def43840f26779c6c2955c0f75f127f2f2753a0412298b8e9",
+      "bytes": 33830,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/tung-ho.json",
+      "sha256": "863b98427517ce5919614a5b817b06d2da42a7da6a4879419782b097900f25b3",
+      "bytes": 17476,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/vetropack.json",
+      "sha256": "d2e10df8b8a65350b57db8347362e07c8a223ec3646f8f62fe3b60e12fffb18e",
+      "bytes": 39256,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/wacker-neuson.json",
+      "sha256": "5c9d5a45e8d9a40ac7f5245aedcbb8b59e2c821a5c3013516e1accb93297f76a",
+      "bytes": 8677,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies/young-poong.json",
+      "sha256": "b61b5de9285df76734a559200d8566713572eb8570315d2d44d26db5cd920347",
+      "bytes": 7721,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/companies.json",
+      "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
+      "bytes": 202521,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/derived_diff_allowlist.json",
+      "sha256": "2900ece5846ea0dea3138895a3a824d48a78300f17752449c067287e59d454a0",
+      "bytes": 64040544,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/evidence.json",
+      "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
+      "bytes": 375342,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/ipo_pipeline.json",
+      "sha256": "0e5c967ae78558b981e62dadac63e866eb4d8aa0465ac61a588b478135e0a31c",
+      "bytes": 11408,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/link_allowlist.json",
+      "sha256": "1d757089583aab47d7dea076a61743f07cd951618cb5f717b0fedc8505998a46",
+      "bytes": 12703,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/physical_checks.json",
+      "sha256": "5e24f9b23c9afb7a8af6da920e0adee3239e7db6f612eeab6a1e6d31764b7b59",
+      "bytes": 162471,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/provenance.json",
+      "sha256": "492474b94c0479cad027dba0aea02b73f166d82100a2759d12f06de0d9a07677",
+      "bytes": 22205667,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/provenance_build.json",
+      "sha256": "691ab7a99676ae8bdd33964535e2952387dea29e06b089691102ae3e20a32ea1",
+      "bytes": 64,
+      "as_of": "2026-12-27"
+    },
+    {
+      "path": "data/site.json",
+      "sha256": "46b74b1bd02906a688a5abc8066c84991d19dc46ebbcab3eb51d4208024a8656",
+      "bytes": 991,
+      "as_of": "2026-12-27"
+    }
+  ]
+}

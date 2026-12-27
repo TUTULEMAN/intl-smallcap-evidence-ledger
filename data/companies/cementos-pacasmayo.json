@@ -1,0 +1,353 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "cementos-pacasmayo",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "cementos-pacasmayo",
+    "name": "Cementos Pacasmayo S.A.A.",
+    "local_name": "Cementos Pacasmayo S.A.A.",
+    "ticker": "CPACASC1",
+    "exchange": "Bolsa de Valores de Lima (BVL)",
+    "country": "Peru",
+    "region": "Peru",
+    "sector": "Cement, lime, concrete and prefabricated products",
+    "lifecycle": "Mature / cyclical",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "2,649.18",
+      "unit": "PEN m",
+      "as_of": "2026-12-23",
+      "source": "https://documents.bvl.com.pe/pubdif/boldia/20261223.pdf",
+      "note": "BVL daily bulletin 2026-12-23, PDF p.5: the Spanish-language quotation line reads 'CPACASC1 S/ 6.00 22/12/26 6.10 6.25 6.25 6.10 4.17%', where 6.00 is the previous quotation dated 22/12/26 and 6.25 is the closing price ('Cierre') for 23/12/26. Market cap PEN 2,649.18m = 423,868,449 common shares x S/6.25 = S/2,649,177,806.25 (2,649.18m); price date is 3 days before 2026-12-26. The 24 December 2026 bulletin, PDF p.5, still lists CPACASC1 with previous price S/6.25 dated 23/12/26 and no new closing price. Market cap uses common shares only; 40,278,894 investment shares (8.68%) are a separate class and excluded.",
+      "value_check": {
+        "price_local": 6.25,
+        "price_as_of": "2026-12-23",
+        "share_count": 423868449,
+        "rounding_m": 0.01
+      }
+    },
+    "share_count": {
+      "value": 423868449,
+      "unit": "shares",
+      "as_of": "2025-12-31",
+      "source": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+      "note": "Memoria Anual Integrada 2025 PDF p.141: 423,868,449 common shares (91.32% of total) and 40,278,894 investment shares (8.68%), total 464,147,343 shares; at 31 December 2025 the company held 36,040,497 investment shares (89.48% of investment shares). Memoria filed 2026-02-12. Market cap uses only common shares; investment shares are a separate class."
+    },
+    "controlling_holder": {
+      "name": "Inversiones Aspi S.A. (Holcim group)",
+      "stake_pct": "94.83",
+      "as_of": "2026-11-30",
+      "source": "https://www.smv.gob.pe/ConsultasP8/temp/CartaCD0005_6_20261201220816.pdf",
+      "note": "SMV hecho de importancia filed 2026-12-01, PDF p.1: Inversiones Aspi S.A. reports '% Participacion: 94.83' after 'la adquisición de 4,997,719 acciones' (acuerdo date 30/11/2026), up from 93.65% on 25/11/2026. SEC Schedule 13D/A Amendment filed 2026-12-02 reports 401,944,200 common shares (94.83% of 423,868,449). Holcim/Aspi OPA settled in November 2026 and BVL bulletin 2026-12-24 still lists CPACASC1."
+    },
+    "free_float": {
+      "value": "5.17%",
+      "as_of": "2026-11-30",
+      "source": "https://www.smv.gob.pe/ConsultasP8/temp/CartaCD0005_6_20261201220816.pdf",
+      "note": "SMV hecho de importancia filed 2026-12-01, PDF p.1: Inversiones Aspi S.A. reports '% Participacion: 94.83' after 'la adquisición de 4,997,719 acciones' (agreement date 30/11/2026), up from 93.65% on 25/11/2026. Free float of common shares = 100% - 94.83% = 5.17% (21,924,249 of 423,868,449 common shares; controller shares 401,944,200). Check: 21,924,249 + 401,944,200 = 423,868,449; 5.17% + 94.83% = 100.00% within 0.01pp. The 40,278,894 investment shares are a separate class and are not included in this common-share free-float check."
+    },
+    "ownership_check": {
+      "free_float_shares": 21924249,
+      "non_public_shares": 401944200,
+      "total_shares": 423868449,
+      "non_public_pct": 94.83,
+      "controlling_holder_shares": 401944200,
+      "controlling_holder_pct": 94.83,
+      "rounding_pp": 0.01
+    },
+    "listing_check": {
+      "status": "Listed on BVL (common CPACASC1 and investment shares); no BVL suspension or delisting notice found; NYSE ADS voluntary delisting expected around 2026-12-28",
+      "as_of": "2026-12-26",
+      "source": "https://documents.bvl.com.pe/pubdif/boldia/20261224.pdf",
+      "note": "BVL daily bulletin 2026-12-24 PDF p.5 still quotes CPACASC1 (previous price S/6.25 dated 23/12/26, no new closing price), and the common and investment shares remain BVL-listed. SMV/BVL filings checked 2026-12-26. Holcim/Aspi OPA settled in November 2026; after the offers Aspi held 93.65% and bought 4,997,719 more common shares on 2026-11-30 to reach 94.83% (SMV filing 2026-12-01). NYSE ADS voluntary delisting expected around 2026-12-28; no BVL suspension or delisting notice found."
+    },
+    "thesis": "Cementos Pacasmayo is a northern Peru cement, lime and concrete producer with plants at Pacasmayo, Piura and Rioja; Holcim's Inversiones Aspi controls 94.83% after the November 2026 OPA, leaving a 5.17% common-share free float and an NYSE ADS delisting ahead.",
+    "kill_criteria": [
+      "Northern Peru construction demand or public spending weakens enough to cut cement volumes and prices.",
+      "Clinker, energy or freight costs rise faster than cement prices, compressing EBITDA margins.",
+      "Minority shareholders face a squeeze-out or related-party actions after Aspi reaches 94.83% control.",
+      "Environmental, quarry or water-permit problems at Pacasmayo, Piura or Rioja require heavy spending or stop output."
+    ],
+    "assets": [
+      "pacasmayo-pacasmayo-plant",
+      "pacasmayo-piura-plant",
+      "pacasmayo-rioja-plant"
+    ],
+    "not_verified": "The Memoria gives no coordinates for the three plants; all are recorded without coordinates and not geocoded. Investment-share ownership after the OPA and the investment-share free float are not verified from the filings read; ownership checks here cover common shares only. The exact settlement date of the NYSE ADS delisting is not verified; the company expected it around 2026-12-28. Current December 2026 free float beyond the 1 December 2026 SMV filing and any post-30 November 2026 Aspi purchases are not verified.",
+    "pdf_citations": [
+      {
+        "url": "https://documents.bvl.com.pe/pubdif/boldia/20261223.pdf",
+        "page": 5,
+        "pdf_page": 5,
+        "snippet": "CPACASC1 S/ 6.00 22/12/26 6.10 6.25 6.25 6.10 4.17%"
+      },
+      {
+        "url": "https://www.smv.gob.pe/ConsultasP8/temp/CartaCD0005_6_20261201220816.pdf",
+        "page": 1,
+        "pdf_page": 1,
+        "snippet": "Accionista: INVERSIONES ASPI S.A. % Participacion: 94.83"
+      },
+      {
+        "url": "https://www.smv.gob.pe/ConsultasP8/temp/CartaCD0005_6_20261201220816.pdf",
+        "page": 1,
+        "pdf_page": 1,
+        "snippet": "Variación de porcentaje de participación por la adquisición de 4,997,719 acciones."
+      }
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E66",
+      "company_id": "cementos-pacasmayo",
+      "event_type": "FY2025 results: revenue S/2,116.9m, EBITDA S/506.6m, net income S/154.2m",
+      "category": "Operating results",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-02-12",
+      "date_as_of": "Memoria Anual Integrada 2025 filed 2026-02-12; financial year ended 2025-12-31",
+      "filing_date": "2026-02-12",
+      "fiscal_year_end": "2025-12-31",
+      "title_original": "Memoria Anual Integrada 2025 - Cementos Pacasmayo S.A.A.",
+      "summary_en": "Cementos Pacasmayo's Spanish-language Memoria Anual Integrada 2025 reports revenue of S/ 2,116.9m (7.0% above 2024), gross profit of S/ 806.9m (10.8% above 2024), EBITDA of S/ 506.6m including transaction expenses (S/ 584.2m excluding them), and net income of S/ 154.2m including transaction expenses (S/ 231.8m excluding them). Original-language lines quoted: 'los ingresos totalizaron S/ 2,116.9 millones' and 'el EBITDA consolidado fue de S/ 506.6 millones y la utilidad neta S/ 154.2 millones'.",
+      "magnitude_text": "Revenue S/ 2,116.9m, EBITDA S/ 506.6m including transaction expenses (S/ 584.2m excluding them) and net income S/ 154.2m (S/ 231.8m excluding them); net margin 7.28% (derived: 154.2 / 2,116.9).",
+      "magnitude_pct": 7.28,
+      "magnitude_basis": "net income including transaction expenses / revenue (derived)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Spanish Memoria Anual Integrada 2025 PDF pp.19 and 20 checked directly; PDF pages. Original-language lines include 'los ingresos totalizaron S/ 2,116.9 millones (7.0% superiores al 2024)' and 'el EBITDA consolidado fue de S/ 506.6 millones y la utilidad neta S/ 154.2 millones'. Numbers quoted in original Spanish.",
+      "thesis_effect": "watch",
+      "source_url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+      "source_type": "BVL annual report (Spanish, PDF)",
+      "structured_fields": {
+        "fiscal_year": 2025,
+        "prior_fiscal_year": 2024,
+        "fiscal_year_end": "2025-12-31",
+        "revenue_pen_m": 2116.9,
+        "revenue_growth_pct": 7.0,
+        "gross_profit_pen_m": 806.9,
+        "gross_profit_growth_pct": 10.8,
+        "ebitda_including_transaction_expenses_pen_m": 506.6,
+        "ebitda_excluding_transaction_expenses_pen_m": 584.2,
+        "net_income_including_transaction_expenses_pen_m": 154.2,
+        "net_income_excluding_transaction_expenses_pen_m": 231.8,
+        "net_margin_pct": 7.28
+      },
+      "pdf_citations": [
+        {
+          "url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+          "page": 19,
+          "pdf_page": 19,
+          "snippet": "los ingresos totalizaron S/ 2,116.9 millones (7.0% superiores al 2024); asimismo, la utilidad bruta ascendió a S/ 806.9 millones (10.8% mayor al 2024)"
+        },
+        {
+          "url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+          "page": 20,
+          "pdf_page": 20,
+          "snippet": "nuestro EBITDA consolidado fue de S/ 584.2 millones, excluyendo gastos no recurrentes generados por la transacción de acuerdo de compra"
+        },
+        {
+          "url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+          "page": 20,
+          "pdf_page": 20,
+          "snippet": "Incluyendo los gastos relacionados a la transacción, el EBITDA consolidado fue de S/ 506.6 millones y la utilidad neta S/ 154.2 millones."
+        },
+        {
+          "url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+          "page": 20,
+          "pdf_page": 20,
+          "snippet": "la utilidad neta, excluyendo dichos gastos, alcanzó los S/ 231.8 millones"
+        }
+      ]
+    },
+    {
+      "id": "E67",
+      "company_id": "cementos-pacasmayo",
+      "event_type": "Capital structure: 423,868,449 common shares and 40,278,894 investment shares; company holds 36,040,497 investment shares",
+      "category": "Capital structure",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-02-12",
+      "date_as_of": "Memoria Anual Integrada 2025 filed 2026-02-12; capital structure at 2025-12-31",
+      "filing_date": "2026-02-12",
+      "report_date": "2025-12-31",
+      "title_original": "Memoria Anual Integrada 2025 - Cementos Pacasmayo S.A.A.",
+      "summary_en": "Cementos Pacasmayo's Memoria Anual Integrada 2025 (Spanish) reports 423,868,449 common shares, 91.32% of total shares, and 40,278,894 investment shares, 8.68%; at 31 December 2025 the company held 36,040,497 investment shares, 89.48% of the investment shares.",
+      "magnitude_text": "Share capital: 423,868,449 common shares (91.32%) plus 40,278,894 investment shares (8.68%) = 464,147,343 total shares; company-held investment shares 36,040,497 (89.48% of investment shares).",
+      "magnitude_pct": 8.68,
+      "magnitude_basis": "investment shares / total shares (as stated)",
+      "magnitude_derived": false,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "Spanish Memoria Anual Integrada 2025 PDF p.141 checked directly; PDF page. Original-language lines: 'Capital social del emisor: está representado por 423,868,449 acciones comunes' and 'la compañía posee 36,040,497 acciones de inversión de propia emisión, que equivalen al 89.48% del total de acciones de inversión'. Numbers quoted in original Spanish.",
+      "thesis_effect": "watch",
+      "source_url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+      "source_type": "BVL annual report (Spanish, PDF)",
+      "structured_fields": {
+        "capital_structure_date": "2025-12-31",
+        "common_shares": 423868449,
+        "common_pct": 91.32,
+        "investment_shares": 40278894,
+        "investment_pct": 8.68,
+        "total_shares": 464147343,
+        "company_held_investment_shares": 36040497,
+        "company_held_investment_pct": 89.48
+      },
+      "pdf_citations": [
+        {
+          "url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+          "page": 141,
+          "pdf_page": 141,
+          "snippet": "Capital social del emisor: está representado por 423,868,449 acciones comunes"
+        },
+        {
+          "url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+          "page": 141,
+          "pdf_page": 141,
+          "snippet": "Adicionalmente, 40,278,894 acciones de inversión"
+        },
+        {
+          "url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+          "page": 141,
+          "pdf_page": 141,
+          "snippet": "la compañía posee 36,040,497 acciones de inversión de propia emisión, que equivalen al 89.48% del total de acciones de inversión"
+        }
+      ]
+    },
+    {
+      "id": "E68",
+      "company_id": "cementos-pacasmayo",
+      "event_type": "SMV ownership notice: Inversiones Aspi S.A. stake 94.83% after buying 4,997,719 shares",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-12-01",
+      "date_as_of": "SMV hecho de importancia dated 2026-12-01; agreement date 2026-11-30",
+      "filing_date": "2026-12-01",
+      "ownership_date": "2026-11-30",
+      "title_original": "HECHO DE IMPORTANCIA: Comunicación de Cambios en la Participación y Cargos de los Relacionados",
+      "summary_en": "Cementos Pacasmayo's Spanish-language SMV hecho de importancia dated 1 December 2026 (agreement date 30 November 2026) reports that Inversiones Aspi S.A. raised its stake from 93.65% to 94.83% after acquiring 4,997,719 shares. The original-language entries state 'Accionista: INVERSIONES ASPI S.A.', '% Participacion: 94.83' and 'Variación de porcentaje de participación por la adquisición de 4,997,719 acciones.' The remaining common-share free float is 5.17%.",
+      "magnitude_text": "Inversiones Aspi S.A. stake rose from 93.65% to 94.83% after acquiring 4,997,719 common shares on 30 November 2026; free float is 5.17%.",
+      "magnitude_pct": 94.83,
+      "magnitude_basis": "Inversiones Aspi S.A. % Participacion (as stated in SMV filing)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Spanish SMV hecho de importancia PDF p.1 read; the SMV server returned HTTP 403 to command-line clients and link checking lists it as bot_blocked. PDF page. Original-language entries: 'Accionista: INVERSIONES ASPI S.A.', '% Participacion: 94.83', 'Variación de porcentaje de participación por la adquisición de 4,997,719 acciones.'",
+      "thesis_effect": "watch",
+      "source_url": "https://www.smv.gob.pe/ConsultasP8/temp/CartaCD0005_6_20261201220816.pdf",
+      "source_type": "SMV hecho de importancia (Spanish, PDF)",
+      "structured_fields": {
+        "ownership_date": "2026-11-30",
+        "prior_pct": 93.65,
+        "new_pct": 94.83,
+        "shares_acquired": 4997719,
+        "free_float_pct": 5.17
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.smv.gob.pe/ConsultasP8/temp/CartaCD0005_6_20261201220816.pdf",
+          "page": 1,
+          "pdf_page": 1,
+          "snippet": "Accionista: INVERSIONES ASPI S.A. % Participacion: 94.83"
+        },
+        {
+          "url": "https://www.smv.gob.pe/ConsultasP8/temp/CartaCD0005_6_20261201220816.pdf",
+          "page": 1,
+          "pdf_page": 1,
+          "snippet": "Variación de porcentaje de participación por la adquisición de 4,997,719 acciones."
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "pacasmayo-pacasmayo-plant",
+        "company_id": "cementos-pacasmayo",
+        "name": "Pacasmayo cement plant",
+        "location": "Pacasmayo, Peru",
+        "asset_type": "Integrated cement plant with 4 horizontal kilns (3 clinker, 1 lime) and 3 cement mills",
+        "source": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+        "source_note": "Cementos Pacasmayo 2025 annual report PDF p.150 states the Pacasmayo plant has 4 horizontal kilns, 3 for clinker and 1 for lime, and PDF p.151 gives 3 cement mills with 2.9m t/yr installed capacity plus silos for 26,700 t; the report names the plant at Pacasmayo. No coordinates are given; asset recorded with no coordinates and not geocoded.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+            "page": 150,
+            "pdf_page": 150,
+            "snippet": "la planta de Pacasmayo cuenta con 4 hornos horizontales, de los cuales 3 están destinados a producir clinker y 1 a producir cal"
+          },
+          {
+            "url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+            "page": 151,
+            "pdf_page": 151,
+            "snippet": "Para la producción de cemento, la planta cuenta con 3 molinos de cemento con una capacidad anual instalada de 2.9 millones de toneladas métricas."
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      }
+    },
+    {
+      "asset": {
+        "id": "pacasmayo-piura-plant",
+        "company_id": "cementos-pacasmayo",
+        "name": "Piura cement plant",
+        "location": "Piura, Peru",
+        "asset_type": "Integrated cement plant with one horizontal kiln and one cement mill",
+        "source": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+        "source_note": "Cementos Pacasmayo 2025 annual report PDF p.151 states the Piura plant has one horizontal kiln with 1m t/yr capacity and one cement mill with 1.6m t/yr capacity, plus silos for 24,000 t and 1,300 t. No coordinates are given; asset recorded with no coordinates and not geocoded.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+            "page": 151,
+            "pdf_page": 151,
+            "snippet": "La planta de Piura cuenta con un horno horizontal con una capacidad total de producción anual de 1 millón de toneladas métricas y 1 molino de cemento con capacidad de 1.6 millones de toneladas métricas."
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      }
+    },
+    {
+      "asset": {
+        "id": "pacasmayo-rioja-plant",
+        "company_id": "cementos-pacasmayo",
+        "name": "Rioja cement plant",
+        "location": "Rioja, Peru",
+        "asset_type": "Cement plant with 4 vertical kilns and 3 cement mills",
+        "source": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+        "source_note": "Cementos Pacasmayo 2025 annual report PDF p.151 states the Rioja plant has 4 vertical kilns with 289,080 t/yr clinker capacity and 3 cement mills with 440,000 t/yr capacity, plus silos for 1,750 t. No coordinates are given; asset recorded with no coordinates and not geocoded.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://documents.bvl.com.pe/hhii/CD0005/20260212215601/MEMORIA32ANUAL322025.PDF",
+            "page": 151,
+            "pdf_page": 151,
+            "snippet": "La planta de Rioja cuenta con 4 hornos verticales con una capacidad total de producción anual de clinker de 289,080 toneladas métricas"
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

@@ -1,0 +1,205 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "taekwang-industrial",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "taekwang-industrial",
+    "name": "Taekwang Industrial Co., Ltd.",
+    "local_name": "태광산업",
+    "ticker": "003240",
+    "exchange": "KOSPI",
+    "country": "South Korea",
+    "region": "Korea",
+    "sector": "Petrochemicals, synthetic fibres",
+    "lifecycle": "Mature",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "831.53",
+      "unit": "KRW bn",
+      "as_of": "2026-12-22",
+      "source": "https://stockanalysis.com/quote/krx/003240/market-cap/",
+      "note": "third-party quote page (S&P Global Market Intelligence data)"
+    },
+    "free_float": {
+      "value": "about 21.07% (derived)",
+      "as_of": "2026-03-31",
+      "source": "http://taekwang.co.kr/ir/2026%EB%85%84_1%EB%B6%84%EA%B8%B0_%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf",
+      "note": "derived: 1,113,400 issued minus 271,769 treasury minus 607,102 related-party shares = 234,529 shares (per Q1 2026 report)"
+    },
+    "thesis": "Deep-asset petrochemical and fibre producer with a cash-rich balance sheet; value is protected only if treasury shares are cancelled rather than used for control or related-party transactions.",
+    "kill_criteria": [
+      "Treasury shares sold or exchanged to a friendly party below fair value.",
+      "Continued indefinite plant shutdowns without asset write-down or restructuring.",
+      "A related-party or governance sanction."
+    ],
+    "assets": [
+      "taekwang-ulsan"
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E15",
+      "company_id": "taekwang-industrial",
+      "event_type": "Exchangeable bond on treasury shares: decision deferred",
+      "category": "Governance and minority",
+      "decisions": [
+        "Exit"
+      ],
+      "date": "2025-10-31",
+      "date_as_of": "Correction filing date (original board decision 2025-06-27)",
+      "title_original": "주요사항보고서(교환사채권발행결정) 정정신고",
+      "summary_en": "Board approved a private zero-coupon exchangeable bond of KRW 318,581,482,019 that could exchange 271,769 treasury shares for operating funds. After an injunction and shareholder objections, the 2025-10-31 board deferred the decision to end-November 2025.",
+      "magnitude_text": "271,769 treasury shares = 24.41% of issued shares (stated in filing). Outside float about 21.07% of shares, calculated from stated figures (1,113,400 issued minus 271,769 treasury minus 607,102 related-party shares). Exchange price KRW 1,172,251.",
+      "magnitude_pct": 24.41,
+      "magnitude_basis": "issued shares (treasury pool)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "KIND filing, fetched and checked.",
+      "thesis_effect": "breaks",
+      "source_url": "https://kind.krx.co.kr/external/2025/10/31/000835/20251031001727/11326.htm",
+      "source_type": "KIND filing (KRX)"
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "taekwang-ulsan",
+        "company_id": "taekwang-industrial",
+        "name": "Ulsan petrochemical and fibre complex",
+        "location": "304 Saneop-ro, Nam-gu, Ulsan, South Korea",
+        "asset_type": "Petrochemical / fibre plant",
+        "source": "http://taekwang.co.kr/about/network_kr3.asp",
+        "source_note": "Official plant network page.",
+        "geocode_query": "304 Saneop-ro, Nam-gu, Ulsan, South Korea"
+      },
+      "check": {
+        "status": "checked",
+        "geocoded": {
+          "lat": 35.5239808,
+          "lon": 129.3439916,
+          "matched": "산업로, 야음동, 야음장생포동, 남구, 울산광역시, 44766, 대한민국",
+          "source": "OpenStreetMap Nominatim (ODbL)",
+          "query": "304 Saneop-ro, Nam-gu, Ulsan, South Korea"
+        },
+        "lat": 35.5239808,
+        "lon": 129.3439916,
+        "point_source": "OpenStreetMap Nominatim (ODbL)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 22,
+          "scenes_under_30pct_cloud": 14,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2B_52SEE_20261224_0_L2A",
+            "datetime": "2026-12-24T02:17:39.812000Z",
+            "cloud_cover": 87.457454,
+            "platform": "sentinel-2b"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2B_52SEE_20261015_0_L2A",
+            "datetime": "2026-10-15T02:17:36.561000Z",
+            "cloud_cover": 0.017077,
+            "platform": "sentinel-2b"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 88,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 1,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 7,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-01-28"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 5,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-02-22"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 8,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-03-19"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 8,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-04-25"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 7,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-05-18"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 8,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-06-12"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 8,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-07-22"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 9,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-08-26"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 7,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-09-30"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 8,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-10-30"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 6,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-11-29"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 7,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-12-21"
+            }
+          ],
+          "latest_clear_date": "2026-12-21",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 8,
+            "our_scenes_in_window": 8,
+            "our_clear_scenes": 5,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

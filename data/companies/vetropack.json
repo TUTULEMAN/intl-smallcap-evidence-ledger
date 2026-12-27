@@ -1,0 +1,787 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "vetropack",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "vetropack",
+    "name": "Vetropack Holding AG",
+    "local_name": "Vetropack Holding AG",
+    "ticker": "VETN",
+    "exchange": "SIX Swiss Exchange",
+    "country": "Switzerland",
+    "region": "Europe",
+    "sector": "Glass packaging",
+    "lifecycle": "Mature / cyclical",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "393.31",
+      "unit": "CHF m",
+      "as_of": "2026-12-23",
+      "source": "https://www.six-group.com/sheldon/historical_prices/v1/download/mid_and_small_caps_swiss_shares_2026-12-23.csv",
+      "note": "SIX Swiss Exchange official daily closing-price file for 23 December 2026 lists VETROPACK N registered share A (ISIN CH0530235594, Valor 53023559) with closing price CHF 19.84 per registered share A, trading base currency CHF and total volume 11,651 shares. SIX reference data lists 13,774,000 listed A shares. The SIX trading calendar has no trading session on 24 December 2026 or 25 December 2026, and 26 December 2026 is a Saturday, so 23 December 2026 is the last session before 26 December 2026. SIX publishes no market-capitalisation column in that file. Vetropack's own capital-structure page and Annual report 2025 note 12 (PDF p.156) use 19,824,000 nominal-equivalent units for total market capitalisation: 13,774,000 registered shares A at CHF 1.00 nominal plus 30,250,000 unlisted registered shares B at CHF 0.20 nominal = CHF 19.824 million nominal, equal to 19,824,000 CHF 1 units; at the closing price of CHF 22.00 on 31 December 2025 the company shows CHF 436.1 million (19,824,000 x CHF 22.00 = CHF 436.128 million). Using the SIX close of CHF 19.84 per A share, 19,824,000 nominal-equivalent units x CHF 19.84 = CHF 393,308,160 = CHF 393.31 million. This is a computed extension of the company's convention because SIX publishes no official market-capitalisation figure; it is not a SIX-published value. The 30,250,000 B shares are not listed and have one-fifth nominal and economic entitlement of A; both share classes are recorded in share_count.",
+      "value_check": {
+        "price_local": 19.84,
+        "price_as_of": "2026-12-23",
+        "share_count": 19824000,
+        "share_count_basis": "nominal-equivalent units",
+        "rounding_m": 0.01
+      }
+    },
+    "share_count": {
+      "value": 44024000,
+      "unit": "shares",
+      "as_of": "2025-12-31",
+      "source": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+      "classes": [
+        {
+          "class": "Registered shares A",
+          "shares": 13774000,
+          "nominal_chf": 1.0,
+          "listed": true
+        },
+        {
+          "class": "Registered shares B",
+          "shares": 30250000,
+          "nominal_chf": 0.2,
+          "listed": false
+        }
+      ],
+      "nominal_equivalent_units": 19824000,
+      "note": "Vetropack Annual report 2025, Financial report note 12 (PDF p.156): issued and fully paid share capital at 31 December 2025 comprised 13,774,000 registered shares A (nominal CHF 1.00) and 30,250,000 registered shares B (nominal CHF 0.20), total 44,024,000 shares and CHF 19.824 million nominal capital. Only registered shares A are listed on SIX; registered shares B are not listed. Each share has one voting right. For market capitalisation the company uses 19,824,000 nominal-equivalent units: 13,774,000 A x CHF 1.00 + 30,250,000 B x CHF 0.20. B shares have one-fifth the nominal and dividend entitlement of A. SIX reference data lists 13,774,000 listed A shares (ISIN CH0530235594)."
+    },
+    "controlling_holder": {
+      "name": "Cornaz shareholder group (Cornaz AG-Holding and related shareholders) 71.61% of voting rights",
+      "stake_pct": "71.61%",
+      "as_of": "2025-12-31",
+      "source": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+      "note": "Vetropack Annual report 2025, corporate governance report (PDF p.110) and note 12 (PDF p.156): the Cornaz shareholder group held 1,276,110 registered shares A and 30,250,000 registered shares B = 31,526,110 shares, 71.6% of voting rights at 31 December 2025. Shareholders agreements provide concerted voting and a mutual tender obligation on sale. No other shareholder above 3% is disclosed in the 2025 report."
+    },
+    "free_float": {
+      "value": "28.39%",
+      "as_of": "2025-12-31",
+      "source": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+      "note": "Derived from Vetropack Annual report 2025 note 12 (PDF p.156): total 44,024,000 shares minus Cornaz shareholder group 31,526,110 shares = 12,497,890 listed A shares = 28.39% of total shares and voting rights. Non-public block = 31,526,110 / 44,024,000 = 71.61%. Check: 12,497,890 + 31,526,110 = 44,024,000; 28.39% + 71.61% = 100.00%. On the company's 19,824,000 nominal-equivalent units the free float is 63.04% of capital, consistent with the 7 September 2021 ad hoc statement that free float would be about 63.1% of capital after the placement (36.9% Cornaz capital, 71.6% votes). The 2025 report does not restate a free-float percentage; the share count residual is used."
+    },
+    "ownership_check": {
+      "free_float_shares": 12497890,
+      "non_public_shares": 31526110,
+      "total_shares": 44024000,
+      "non_public_pct": 71.61,
+      "controlling_holder_shares": 31526110,
+      "controlling_holder_pct": 71.61,
+      "rounding_pp": 0.01
+    },
+    "listing_check": {
+      "status": "Listed on SIX Swiss Exchange (VETN); no suspension, delisting notice or active takeover offer found",
+      "as_of": "2026-12-26",
+      "source": "https://www.six-group.com/en/market-data/shares/share-explorer/share-details.CH0530235594CHF4.html",
+      "note": "SIX official daily closing-price file for 23 December 2026 shows VETROPACK N registered share A (VETN, ISIN CH0530235594) on XSWX with a closing price of CHF 19.84 with 11,651 shares traded; SIX had no trading session on 24 or 25 December 2026 and 26 December 2026 is a Saturday. Vetropack ad hoc publications list latest notices dated 21 August 2026 (H1 2026 results) and 11 March 2026 (FY2025 results); no takeover, delisting or suspension notice was found. SIX reference data has a blank LastTradingDate."
+    },
+    "thesis": "Vetropack is a European glass container maker with eight glassworks and seven own cullet processing plants. H1 2026 net sales fell 2.0% to CHF 404.6 million and net profit fell 51.0% to CHF 4.8 million on margin pressure; the Cornaz shareholder group holds 71.61% of voting rights and free float is 28.39% of shares (63.04% of nominal-equivalent capital), so energy cost, furnace reliability and the small float are the main checks.",
+    "kill_criteria": [
+      "Energy costs or weak beverage-container demand keep margin pressure into FY2026, with net profit below the H1 2026 CHF 4.8 million run rate or a dividend cut beyond the proposed CHF 0.50 per A share and CHF 0.10 per B share.",
+      "A furnace or cullet-processing disruption at a major site reduces output or raises costs materially, or one of the seven own cullet processing plants fails to supply enough cullet.",
+      "The Cornaz shareholder group changes its 71.61% stake on unattractive terms, governance or related-party decisions leak value from minorities, or a takeover or delisting offer emerges at a price below the company's own capitalisation convention."
+    ],
+    "assets": [
+      "vetropack-boffalora-glassworks",
+      "vetropack-hum-na-sutli-glassworks",
+      "vetropack-kremsmuenster-glassworks"
+    ],
+    "not_verified": "SIX publishes no official market-capitalisation figure, so the CHF 393.31 million market cap is an arithmetic extension of Vetropack's own 19,824,000 nominal-equivalent-unit convention using the SIX close of CHF 19.84; no independent price exists for the unlisted B shares. The 2025 report does not restate a free-float percentage; 28.39% is derived from the share count residual and matches the company's 63.04% of nominal capital convention and its 2021 statement of about 63.1% of capital. No coordinates for the glassworks are published on the company location pages, so all three assets are not geocoded. No formal SIX suspension or delisting certificate is published; the check uses the SIX daily file, reference data and ad hoc list read on 26 December 2026.",
+    "pdf_citations": [
+      {
+        "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+        "page": 156,
+        "pdf_page": 156,
+        "snippet": "With a closing price at the end of the year of CHF 22.00 (2024: CHF 25.50) total market capitalisation is CHF 436.1 million"
+      }
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E92",
+      "company_id": "vetropack",
+      "event_type": "Listing status, share classes, market price and control: VETN listed on SIX at CHF 19.84 on 23 December 2026; 44,024,000 shares in two classes; Cornaz 71.61% of votes; free float 28.39%",
+      "category": "Listing and ownership",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-12-23",
+      "date_as_of": "SIX daily closing-price file for 2026-12-23; Vetropack Annual report 2025 note 12 (PDF p.156) and corporate governance report (PDF p.110); checked through 2026-12-26",
+      "filing_date": "2026-12-23",
+      "fiscal_year_end": "2026-12-31",
+      "period_end_date": "2025-12-31",
+      "title_original": "Vetropack Holding AG - SIX closing-price file for 23 December 2026 and Annual report 2025 (share capital and significant shareholders)",
+      "summary_en": "Listing check first: Vetropack Holding AG (SIX: VETN) is listed on the SIX Swiss Exchange. The SIX official daily closing-price file for 23 December 2026 lists VETROPACK N registered shares A (ISIN CH0530235594) with a closing price of CHF 19.84 per registered share A and 11,651 shares traded. SIX had no trading session on 24 December 2026 or 25 December 2026, and 26 December 2026 is a Saturday, so 23 December 2026 is the last session before 26 December 2026. No suspension, delisting notice or active takeover offer was found in the records checked. Share capital at 31 December 2025 comprised 13,774,000 registered shares A (nominal CHF 1.00, listed) and 30,250,000 registered shares B (nominal CHF 0.20, unlisted), total 44,024,000 shares. The company's market-capitalisation convention uses 19,824,000 nominal-equivalent units (13,774,000 A x CHF 1.00 plus 30,250,000 B x CHF 0.20); at the SIX closing price of CHF 19.84, 19,824,000 units x CHF 19.84 = CHF 393.31 million. The Cornaz shareholder group holds 1,276,110 A shares and 30,250,000 B shares = 31,526,110 shares = 71.6% of voting rights. Free float is the residual 12,497,890 A shares = 28.39% of 44,024,000 shares (63.04% of 19,824,000 nominal-equivalent units); non-public block 31,526,110 shares = 71.61%. Check: 12,497,890 + 31,526,110 = 44,024,000; 28.39% + 71.61% = 100.00%.",
+      "magnitude_text": "Listed on SIX at CHF 19.84 per registered share A on 23 December 2026; 44,024,000 shares (13,774,000 A and 30,250,000 B); market cap CHF 393.31m on 19,824,000 nominal-equivalent units; Cornaz 31,526,110 shares = 71.61%; free float 12,497,890 shares = 28.39%.",
+      "magnitude_pct": 71.61,
+      "magnitude_basis": "Cornaz shareholder group 31,526,110 of 44,024,000 shares = 71.61%; free float 12,497,890 = 28.39% of shares and 63.04% of 19,824,000 nominal-equivalent units",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "SIX official daily closing-price file for 23 December 2026 and reference-data file read; SIX trading calendar shows closures on 24 and 25 December 2026 and 26 December 2026 is a Saturday. Vetropack Annual report 2025 read: corporate governance report (PDF p.110) for Cornaz and note 12 (PDF p.156) for the two share classes, nominal values and company market-capitalisation convention. Vetropack ad hoc publications list checked through 26 December 2026; no takeover, delisting or suspension notice found. The 30,250,000 B shares are unlisted and have one-fifth nominal/economic entitlement of A; no B market price exists.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.six-group.com/sheldon/historical_prices/v1/download/mid_and_small_caps_swiss_shares_2026-12-23.csv",
+      "source_type": "SIX official daily closing-price CSV with Vetropack Annual report 2025 (PDF)",
+      "extra_sources": [
+        {
+          "label": "Vetropack annual report 2025 (PDF)",
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "date": "2026-03-11"
+        }
+      ],
+      "structured_fields": {
+        "closing_price_chf": 19.84,
+        "price_date": "2026-12-23",
+        "shares_traded": 11651,
+        "shares_class_a": 13774000,
+        "nominal_a_chf": 1.0,
+        "shares_class_b": 30250000,
+        "nominal_b_chf": 0.2,
+        "shares_total": 44024000,
+        "nominal_equivalent_units": 19824000,
+        "cornaz_a": 1276110,
+        "cornaz_b": 30250000,
+        "cornaz_shares": 31526110,
+        "cornaz_voting_pct": 71.6,
+        "free_float_shares": 12497890,
+        "free_float_pct": 28.39,
+        "free_float_nominal_pct": 63.04,
+        "non_public_pct": 71.61,
+        "market_cap_chf_m": 393.31,
+        "session_24_date": "2026-12-24",
+        "session_25_date": "2026-12-25",
+        "saturday_date": "2026-12-26",
+        "ownership_sum_pct": 100.0
+      },
+      "pdf_citations": [
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 156,
+          "pdf_page": 156,
+          "snippet": "13 774 000 registered shares A (2024: 13 774 000) nominal value CHF 1.00"
+        },
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 156,
+          "pdf_page": 156,
+          "snippet": "30 250 000 registered shares B (2024: 30 250 000) nominal value CHF 0.20"
+        },
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 156,
+          "pdf_page": 156,
+          "snippet": "The registered shares A (Security no. 622 761) are listed on the SIX Swiss Exchange"
+        },
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 156,
+          "pdf_page": 156,
+          "snippet": "total market capitalisation is CHF 436.1 million"
+        },
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 110,
+          "pdf_page": 110,
+          "snippet": "Cornaz shareholder group according to latest SIX notification 1 276 110 30 250 000 71.6"
+        }
+      ]
+    },
+    {
+      "id": "E93",
+      "company_id": "vetropack",
+      "event_type": "H1 2026 results: net sales CHF 404.6m, net profit CHF 4.8m, capex CHF 19.1m, employees 3,392",
+      "category": "Financial results",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-08-21",
+      "date_as_of": "H1 2026 report published 2026-08-21 for six months ended 2026-06-30",
+      "filing_date": "2026-08-21",
+      "fiscal_year_end": "2026-12-31",
+      "period_end_date": "2026-06-30",
+      "title_original": "Vetropack Holding AG - Semi-annual report 2026 (unaudited)",
+      "summary_en": "Vetropack's unaudited semi-annual report for the six months ended 30 June 2026 reports net sales of CHF 404.6 million versus CHF 412.7 million in H1 2025 (down 2.0%), EBIT of CHF 11.8 million versus CHF 20.5 million, net profit of CHF 4.8 million versus CHF 9.8 million (down 51.0%), investments in tangible fixed assets of CHF 19.1 million versus CHF 22.8 million, and 3,392 employees versus 3,683 at 30 June 2025. The report states that revenue was supported by higher sales volume while margin pressure persisted, and that H1 2026 adjustments were CHF 4.8 million.",
+      "magnitude_text": "H1 2026 (six months ended 30 June 2026): net sales CHF 404.6m vs CHF 412.7m (-2.0%); EBIT CHF 11.8m vs CHF 20.5m; net profit CHF 4.8m vs CHF 9.8m (-51.0%); capex CHF 19.1m vs CHF 22.8m; employees 3,392 vs 3,683.",
+      "magnitude_pct": -51.0,
+      "magnitude_basis": "Net profit CHF 4.8m vs CHF 9.8m = -51.0%; net sales CHF 404.6m vs CHF 412.7m = -2.0%",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Vetropack semi-annual report 2026 read: management report key figures (PDF p.5) for net sales, operating result, net profit, investments in tangible fixed assets and employees; report states figures are unaudited. Amounts are CHF unless stated.",
+      "thesis_effect": "watch",
+      "source_url": "https://www.vetropack.com/fileadmin/doc/04_Vetropack/Financial_reports/2026/Vetropack_Semi-annual-report_2026_EN.pdf",
+      "source_type": "Vetropack semi-annual report 2026 (PDF)",
+      "extra_sources": [
+        {
+          "label": "Vetropack H1 2026 ad hoc release",
+          "url": "https://www.vetropack.com/en/about-us/media-news/news/ad-hoc-announcement-pursuant-to-art-53-lr-stabilisation-of-net-sales-alongside-increased-sales-volume-in-the-first-half-of-2026_pub-4003",
+          "date": "2026-08-21"
+        }
+      ],
+      "structured_fields": {
+        "net_sales_h1_chf_m": 404.6,
+        "prior_net_sales_h1_chf_m": 412.7,
+        "sales_change_pct": -2.0,
+        "operating_result_h1_chf_m": 11.8,
+        "prior_operating_result_h1_chf_m": 20.5,
+        "net_profit_h1_chf_m": 4.8,
+        "prior_net_profit_h1_chf_m": 9.8,
+        "net_profit_change_pct": -51.0,
+        "capex_h1_chf_m": 19.1,
+        "prior_capex_h1_chf_m": 22.8,
+        "employees_h1": 3392,
+        "prior_employees_h1": 3683,
+        "operating_adjustments_h1_chf_m": 4.8,
+        "prior_period_end_date": "2025-06-30"
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.vetropack.com/fileadmin/doc/04_Vetropack/Financial_reports/2026/Vetropack_Semi-annual-report_2026_EN.pdf",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "In the first half of 2026, Vetropack achieved net sales of CHF 404.6 mil- lion."
+        },
+        {
+          "url": "https://www.vetropack.com/fileadmin/doc/04_Vetropack/Financial_reports/2026/Vetropack_Semi-annual-report_2026_EN.pdf",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "Net sales CHF millions 404.6 412.7 – 2.0%"
+        },
+        {
+          "url": "https://www.vetropack.com/fileadmin/doc/04_Vetropack/Financial_reports/2026/Vetropack_Semi-annual-report_2026_EN.pdf",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "Operating result CHF millions 11.8 20.5 – 42.4%"
+        },
+        {
+          "url": "https://www.vetropack.com/fileadmin/doc/04_Vetropack/Financial_reports/2026/Vetropack_Semi-annual-report_2026_EN.pdf",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "Net profit CHF millions 4.8 9.8 – 51.0%"
+        },
+        {
+          "url": "https://www.vetropack.com/fileadmin/doc/04_Vetropack/Financial_reports/2026/Vetropack_Semi-annual-report_2026_EN.pdf",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "Investments in tangible fixed assets CHF millions 19.1 22.8 – 16.2%"
+        },
+        {
+          "url": "https://www.vetropack.com/fileadmin/doc/04_Vetropack/Financial_reports/2026/Vetropack_Semi-annual-report_2026_EN.pdf",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "Employees Headcount 3 392 3 683 – 7.9%"
+        }
+      ]
+    },
+    {
+      "id": "E94",
+      "company_id": "vetropack",
+      "event_type": "FY2025 results and plants: net sales CHF 778.9m, net profit CHF 3.8m, capex CHF 53.2m; eight glassworks and seven own cullet plants",
+      "category": "Financial results and assets",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-03-11",
+      "date_as_of": "Annual report 2025 published 2026-03-11 for year ended 2025-12-31",
+      "filing_date": "2026-03-11",
+      "fiscal_year_end": "2025-12-31",
+      "period_end_date": "2025-12-31",
+      "title_original": "Vetropack Holding AG - Annual report 2025",
+      "summary_en": "Vetropack's 2025 annual report for the year ended 31 December 2025 reports net sales of CHF 778.9 million versus CHF 842.1 million in 2024 (down 7.5%), EBIT of CHF 21.6 million versus CHF 34.3 million, net profit of CHF 3.8 million versus CHF 13.7 million (down 72.3%), and investments in tangible fixed assets of CHF 53.2 million versus CHF 85.5 million. Headcount was 3,532 versus 3,622. The report describes eight glassworks and seven cullet processing plants of its own; named glassworks include Boffalora, Hum na Sutli and Kremsmünster.",
+      "magnitude_text": "FY2025 (year ended 31 December 2025): net sales CHF 778.9m vs CHF 842.1m (-7.5%); EBIT CHF 21.6m vs CHF 34.3m; net profit CHF 3.8m vs CHF 13.7m (-72.3%); capex CHF 53.2m vs CHF 85.5m; employees 3,532 vs 3,622; eight glassworks and seven cullet processing plants.",
+      "magnitude_pct": -72.3,
+      "magnitude_basis": "Net profit CHF 3.8m vs CHF 13.7m = -72.3%; net sales CHF 778.9m vs CHF 842.1m = -7.5%",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Vetropack Annual report 2025 read: key figures (PDF p.7) for net sales, operating result, net profit, capex and employees; operational description (PDF p.13) for eight glassworks; value-chain section (PDF p.36) for seven cullet processing plants. Plant names and furnace counts are from the company location pages cited on the asset cards.",
+      "thesis_effect": "watch",
+      "source_url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+      "source_type": "Vetropack Annual report 2025 (PDF)",
+      "extra_sources": [],
+      "structured_fields": {
+        "net_sales_fy_chf_m": 778.9,
+        "prior_net_sales_fy_chf_m": 842.1,
+        "sales_change_pct": -7.5,
+        "operating_result_fy_chf_m": 21.6,
+        "prior_operating_result_fy_chf_m": 34.3,
+        "net_profit_fy_chf_m": 3.8,
+        "prior_net_profit_fy_chf_m": 13.7,
+        "net_profit_change_pct": -72.3,
+        "capex_fy_chf_m": 53.2,
+        "prior_capex_fy_chf_m": 85.5,
+        "employees_fy": 3532,
+        "prior_employees_fy": 3622,
+        "glassworks": 8,
+        "cullet_plants": 7,
+        "prior_fiscal_year_end_date": "2024-12-31"
+      },
+      "pdf_citations": [
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 7,
+          "pdf_page": 7,
+          "snippet": "Net sales CHF millions 778.9 842.1 – 7.5%"
+        },
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 7,
+          "pdf_page": 7,
+          "snippet": "Operating result CHF millions 21.6 34.3 – 37.0%"
+        },
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 7,
+          "pdf_page": 7,
+          "snippet": "Net profit CHF millions 3.8 13.7 – 72.3%"
+        },
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 7,
+          "pdf_page": 7,
+          "snippet": "Investments in tangible fixed assets CHF millions 53.2 85.5 – 37.8%"
+        },
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 7,
+          "pdf_page": 7,
+          "snippet": "Employees Headcount 3 532 3 622 – 2.5%"
+        },
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 13,
+          "pdf_page": 13,
+          "snippet": "We have eight glassworks, as well as sales and distribution loca- tions"
+        },
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 36,
+          "pdf_page": 36,
+          "snippet": "We operate seven cullet processing plants of our own."
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "vetropack-boffalora-glassworks",
+        "company_id": "vetropack",
+        "name": "Boffalora sopra Ticino glassworks",
+        "location": "Boffalora sopra Ticino (Milan), Italy",
+        "asset_type": "Glass container production plant",
+        "source": "https://www.vetropack.com/en/about-us/locations/boffalora",
+        "source_note": "Vetropack official location page for Boffalora lists the Vetropack Italia glassworks at Boffalora sopra Ticino (Milan), Italy, with two furnaces and eight production lines. The 2025 Annual Report names Boffalora among the group's glassworks. Official Vetropack location page gives the address (Via Magenta 94, 20010 Boffalora sopra Ticino); geocoded once with OpenStreetMap Nominatim (ODbL); point is the street centroid, not the plant polygon.",
+        "geocode_query": "Via Magenta 94, 20010 Boffalora sopra Ticino, Italy",
+        "pdf_citations": []
+      },
+      "check": {
+        "status": "checked",
+        "geocoded": {
+          "lat": 45.466497,
+          "lon": 8.8498688,
+          "matched": "Via Magenta, Boffalora sopra Ticino, Milano, Lombardia, 20013, Italia",
+          "source": "OpenStreetMap Nominatim (ODbL)",
+          "query": "Via Magenta 94, 20010 Boffalora sopra Ticino, Italy"
+        },
+        "lat": 45.466497,
+        "lon": 8.8498688,
+        "point_source": "OpenStreetMap Nominatim (ODbL)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 26,
+          "scenes_under_30pct_cloud": 10,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2C_32TMR_20261226_0_L2A",
+            "datetime": "2026-12-26T10:28:19.036000Z",
+            "cloud_cover": 27.098733,
+            "platform": "sentinel-2c"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2C_32TMR_20261206_0_L2A",
+            "datetime": "2026-12-06T10:28:17.087000Z",
+            "cloud_cover": 0.014954,
+            "platform": "sentinel-2c"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 102,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 2,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 7,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            },
+            {
+              "month": "2026-02",
+              "scenes": 7,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-02-24"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 8,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-03-31"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 9,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-04-25"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 9,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-05-25"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 9,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-06-24"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 10,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-07-29"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 9,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-08-30"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 9,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-09-27"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 9,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-10-29"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 9,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-11-28"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 7,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-12-26"
+            }
+          ],
+          "latest_clear_date": "2026-12-26",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 8,
+            "our_scenes_in_window": 8,
+            "our_clear_scenes": 4,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    },
+    {
+      "asset": {
+        "id": "vetropack-hum-na-sutli-glassworks",
+        "company_id": "vetropack",
+        "name": "Hum na Sutli glassworks",
+        "location": "Hum na Sutli, Croatia",
+        "asset_type": "Glass container production plant",
+        "source": "https://www.vetropack.com/en/about-us/locations/hum-na-sutli",
+        "source_note": "Vetropack official location page for Hum na Sutli lists the Vetropack Straža glassworks in Hum na Sutli, Croatia, with three furnaces and twelve production lines. Official Vetropack location page gives the address (Hum na Sutli 203, HR-49231 Hum na Sutli); geocoded once with OpenStreetMap Nominatim (ODbL); point is the town centroid, not the plant polygon.",
+        "geocode_query": "Hum na Sutli 203, 49231 Hum na Sutli, Croatia",
+        "pdf_citations": []
+      },
+      "check": {
+        "status": "checked",
+        "geocoded": {
+          "lat": 46.2172566,
+          "lon": 15.6986673,
+          "matched": "Hum na Sutli, Općina Hum na Sutli, Krapinsko-zagorska županija, 49231, Hrvatska",
+          "source": "OpenStreetMap Nominatim (ODbL)",
+          "query": "Hum na Sutli 203, 49231 Hum na Sutli, Croatia"
+        },
+        "lat": 46.2172566,
+        "lon": 15.6986673,
+        "point_source": "OpenStreetMap Nominatim (ODbL)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 53,
+          "scenes_under_30pct_cloud": 17,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2B_33TWM_20261225_0_L2A",
+            "datetime": "2026-12-25T10:07:50.116000Z",
+            "cloud_cover": 61.012846,
+            "platform": "sentinel-2b"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2A_33TWM_20260930_0_L2A",
+            "datetime": "2026-09-30T09:58:05.021000Z",
+            "cloud_cover": 0.002227,
+            "platform": "sentinel-2a"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 206,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 3,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 13,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-01-11"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 14,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-02-28"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 17,
+              "clear_scenes": 8,
+              "latest_clear_date": "2026-03-24"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 19,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-04-26"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 19,
+              "clear_scenes": 8,
+              "latest_clear_date": "2026-05-31"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 18,
+              "clear_scenes": 9,
+              "latest_clear_date": "2026-06-30"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 18,
+              "clear_scenes": 10,
+              "latest_clear_date": "2026-07-30"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 19,
+              "clear_scenes": 11,
+              "latest_clear_date": "2026-08-31"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 18,
+              "clear_scenes": 11,
+              "latest_clear_date": "2026-09-30"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 20,
+              "clear_scenes": 9,
+              "latest_clear_date": "2026-10-20"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 16,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-11-09"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 15,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-12-12"
+            }
+          ],
+          "latest_clear_date": "2026-12-12",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 18,
+            "our_scenes_in_window": 18,
+            "our_clear_scenes": 5,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    },
+    {
+      "asset": {
+        "id": "vetropack-kremsmuenster-glassworks",
+        "company_id": "vetropack",
+        "name": "Kremsmünster glassworks",
+        "location": "Kremsmünster, Austria",
+        "asset_type": "Glass container production plant",
+        "source": "https://www.vetropack.com/en/about-us/locations/kremsmuenster",
+        "source_note": "Vetropack official location page for Kremsmünster lists the Vetropack Austria glassworks in Kremsmünster, Austria, with three furnaces and seven production lines; the October 2026 investor presentation groups the Austrian sites at Kremsmünster and Pöchlarn as four furnaces. Official Vetropack location page gives the address (Kremsegger Strasse 27, AT-4550 Kremsmünster); geocoded once with OpenStreetMap Nominatim (ODbL); point is the address centroid, not the plant polygon.",
+        "geocode_query": "Kremsegger Strasse 27, 4550 Kremsmünster, Austria",
+        "pdf_citations": []
+      },
+      "check": {
+        "status": "checked",
+        "geocoded": {
+          "lat": 48.0560222,
+          "lon": 14.1408654,
+          "matched": "27, Kremsegger Straße, Au, Kremsmünster, Bezirk Kirchdorf, Oberösterreich, 4550, Österreich",
+          "source": "OpenStreetMap Nominatim (ODbL)",
+          "query": "Kremsegger Strasse 27, 4550 Kremsmünster, Austria"
+        },
+        "lat": 48.0560222,
+        "lon": 14.1408654,
+        "point_source": "OpenStreetMap Nominatim (ODbL)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 54,
+          "scenes_under_30pct_cloud": 7,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2A_33UVP_20261225_1_L2A",
+            "datetime": "2026-12-25T10:17:18.098000Z",
+            "cloud_cover": 99.868184,
+            "platform": "sentinel-2a"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2B_33UVP_20261006_0_L2A",
+            "datetime": "2026-10-06T10:07:22.978000Z",
+            "cloud_cover": 0.015408,
+            "platform": "sentinel-2b"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 207,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 3,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 11,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-01-27"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 13,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            },
+            {
+              "month": "2026-03",
+              "scenes": 17,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-03-23"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 20,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-04-27"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 18,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-05-29"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 20,
+              "clear_scenes": 8,
+              "latest_clear_date": "2026-06-28"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 19,
+              "clear_scenes": 8,
+              "latest_clear_date": "2026-07-31"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 18,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-08-30"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 18,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-09-29"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 19,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-10-06"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 18,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-11-05"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 16,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            }
+          ],
+          "latest_clear_date": "2026-11-05",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 18,
+            "our_scenes_in_window": 18,
+            "our_clear_scenes": 0,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

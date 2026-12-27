@@ -1,0 +1,380 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "forterra",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "forterra",
+    "name": "Forterra plc",
+    "local_name": "Forterra plc",
+    "ticker": "FORT",
+    "exchange": "London Stock Exchange Main Market",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "sector": "Clay bricks, concrete blocks and precast concrete",
+    "lifecycle": "Mature / cyclical",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "288.19",
+      "unit": "GBP m",
+      "as_of": "2026-12-24",
+      "source": "https://stockanalysis.com/quote/lon/FORT/market-cap/",
+      "note": "third-party quote page (S&P Global Market Intelligence data), not a filing; price 144.40p at 2026-12-24 close"
+    },
+    "free_float": {
+      "value": null,
+      "note": "not checked"
+    },
+    "thesis": "UK manufacturer of clay bricks, concrete blocks and precast concrete products, with eight brick factories in seven locations and a £20m share buyback announced with FY2025 results. The case depends on whether housing and RMI demand recovers, the Desford, Wilnecote and Accrington projects lift output and cost efficiency, and capital returns continue.",
+    "kill_criteria": [
+      "UK brick market despatches remain weak into 2027 and adjusted EBITDA fails to meet the £55.6m company-compiled consensus, keeping leverage above 1.5x and net debt elevated.",
+      "Desford, Wilnecote or Accrington fails to deliver planned production and cost benefits, or restructuring actions do not hold the £2m annual cost saving.",
+      "The £20m buyback is paused, the dividend is cut, or covenant headroom narrows without a credible funding plan."
+    ],
+    "assets": [
+      "forterra-desford",
+      "forterra-wilnecote",
+      "forterra-accrington"
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E42",
+      "company_id": "forterra",
+      "event_type": "FY2025 annual report: profit growth, dividend doubled and £20m buyback announced",
+      "category": "Capital allocation",
+      "decisions": [
+        "Hold",
+        "Add"
+      ],
+      "date": "2026-03-24",
+      "date_as_of": "Annual report published 2026-03-24 (PDF metadata); Board approved 2026-03-10; financial year ended 2025-12-31",
+      "title_original": "Forterra plc Annual Report and Accounts 2025",
+      "summary_en": "Forterra is a UK manufacturer of clay bricks, concrete blocks and precast concrete products. FY2025 revenue was £386.0m (FY2024: £344.3m), adjusted EBITDA £61.6m (£52.0m), adjusted PBT £36.0m (£22.1m) and statutory PBT £23.3m (£24.8m). Statutory EPS was 8.1p (8.3p) and adjusted EPS 12.6p (7.6p). Exceptional costs of £6.7m related to exiting Formpave and Bison Bespoke Precast; net debt before leases fell to £55.7m (£84.9m). Total dividend was 6.2p (3.0p) and a £20m share buyback was announced for 2026.",
+      "magnitude_text": "Announced share buyback £20m = 5.07% of £394.54m year-end market capitalisation (derived: 212,803,389 ordinary shares in issue at 2025-12-31 × £1.854 closing share price on 2025-12-31 = £394.54m; both inputs stated in Annual Report 2025). Revenue £386.0m vs £344.3m, up 12.1% (stated); adjusted EBITDA £61.6m vs £52.0m, up 18.5% (stated); adjusted PBT £36.0m vs £22.1m, up 62.9% (stated); statutory PBT £23.3m vs £24.8m; net debt £55.7m vs £84.9m; total dividend 6.2p vs 3.0p (stated).",
+      "magnitude_pct": 5.07,
+      "magnitude_basis": "year-end market capitalisation (derived: buyback / shares in issue × closing share price)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Annual Report 2025 PDF fetched from forterraplc.com and checked; strategic report PDF p.13, financial review PDF pp.30-32, five-year summary PDF p.3, directors' report PDF p.125, share price PDF p.116, shares in issue PDF p.178. Listed on the London Stock Exchange PDF p.176 and main-market admission referenced PDF p.141; the coverage doc lists no ticker trap for Forterra.",
+      "thesis_effect": "confirms",
+      "source_url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+      "source_type": "Company annual report",
+      "pdf_citations": [
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 13,
+          "snippet": "OUR STRATEGY Our strategy remains focused on delivering long-term earnings growth"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 30,
+          "snippet": "Revenue1 307.7 307.7 276.7 276.7"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 31,
+          "snippet": "The decrease in the ETR is largely driven by the increase in adjusted profit before tax"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 32,
+          "snippet": "Strategic capital expenditure has been focused"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 3,
+          "snippet": "2025 Highlights STRONG RESULTS UNDER CHALLENGING MARKET CONDITIONS"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 125,
+          "snippet": "As at 31 December 2025 there were 212,803,389 Ordinary Shares of 1p nominal value in issue"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 116,
+          "snippet": "This is based on a closing share price of £1.854"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 178,
+          "snippet": "Ordinary Shares of £0.01 212,803,389 2.1 212,803,389 2.1"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 176,
+          "snippet": "Forterra plc is a public limited company which is listed on the London Stock Exchange"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 141,
+          "snippet": "before admission to the main market of the London Stock Exchange"
+        }
+      ]
+    },
+    {
+      "id": "E43",
+      "company_id": "forterra",
+      "event_type": "Annual report: seven disclosed holders own 43.43%; Cobas stake rises",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold",
+        "Exit"
+      ],
+      "date": "2026-03-24",
+      "date_as_of": "Annual report published 2026-03-24; substantial shareholdings at 2025-12-31 and 2026-03-10",
+      "title_original": "Forterra plc Annual Report and Accounts 2025",
+      "summary_en": "At 31 December 2025 Forterra disclosed seven holdings above 3%: Lansdowne Partners 22,802,737 shares (10.72%), Vulcan Value Partners 20,379,023 (9.58%), Cobas Asset Management 10,731,743 (5.04%, rising to 14,454,764 or 7.14% as stated in the filing by 10 March 2026; 6.79% recomputed from 212,803,389 shares), Aberforth Partners 10,870,862 (5.11%), JO Hambro Capital Management 10,647,332 (5.00%), MFS Investment Management 10,550,158 (4.96%) and Kayne Anderson Rudnick 6,432,738 (3.02%). The Board announced a £20m share buyback programme to run over the remainder of 2026, with shares to be cancelled.",
+      "magnitude_text": "Seven disclosed holders held 92,414,593 shares = 43.43% of 212,803,389 issued shares at 2025-12-31 (derived: 22,802,737 + 20,379,023 + 10,731,743 + 10,870,862 + 10,647,332 + 10,550,158 + 6,432,738 = 92,414,593; inputs stated in Annual Report 2025; stated percentage sum 10.72% + 9.58% + 5.04% + 5.11% + 5.00% + 4.96% + 3.02% = 43.43%). By 10 March 2026 Cobas disclosed 14,454,764 shares (7.14% as stated in the filing; 6.79% recomputed from 212,803,389 shares).",
+      "magnitude_pct": 43.43,
+      "magnitude_basis": "issued shares (derived: disclosed holdings / shares in issue)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Annual Report 2025 PDF p.126 (printed p.125) substantial shareholdings table at 2025-12-31 and 2026-03-10; p.125 shares in issue 212,803,389; p.12 buyback. Every holder percentage was recomputed from the stated base 212,803,389: all seven 31 December 2025 percentages match and the shares sum to 92,414,593 = 43.43% of 212,803,389. At 10 March 2026 six rows match and imply bases from 212.70m (MFS Investment Management) to 213.00m shares, so the other 10 March rows imply about 212.7m shares. Mismatch flagged: Cobas Asset Management 10 March 2026 shows 14,454,764 shares and stated 7.14%, which is 6.79% of 212,803,389 (14,454,764 / 212,803,389 = 6.79%); the stated 7.14% fails and the row uses the recomputed 6.79%. Only notified holdings above 3% are disclosed; free float not checked.",
+      "thesis_effect": "watch",
+      "source_url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+      "source_type": "Company annual report",
+      "share_base": {
+        "date": "2025-12-31",
+        "issued_shares": 212803389,
+        "source_page": "PDF p.125",
+        "basis": "Ordinary Shares in issue at 31 December 2025; all holder percentages are recomputed on this base"
+      },
+      "holders": [
+        {
+          "name": "Lansdowne Partners",
+          "shares_2025_12_31": 22802737,
+          "stated_pct_2025_12_31": 10.72,
+          "recomputed_pct_2025_12_31": 10.72,
+          "shares_2026_03_10": 22802737,
+          "stated_pct_2026_03_10": 10.72,
+          "recomputed_pct_2026_03_10": 10.72
+        },
+        {
+          "name": "Vulcan Value Partners",
+          "shares_2025_12_31": 20379023,
+          "stated_pct_2025_12_31": 9.58,
+          "recomputed_pct_2025_12_31": 9.58,
+          "shares_2026_03_10": 20379023,
+          "stated_pct_2026_03_10": 9.58,
+          "recomputed_pct_2026_03_10": 9.58
+        },
+        {
+          "name": "Cobas Asset Management",
+          "shares_2025_12_31": 10731743,
+          "stated_pct_2025_12_31": 5.04,
+          "recomputed_pct_2025_12_31": 5.04,
+          "shares_2026_03_10": 14454764,
+          "stated_pct_2026_03_10": 7.14,
+          "recomputed_pct_2026_03_10": 6.79,
+          "pct_mismatch": true,
+          "mismatch_note": "Stated 7.14% for 10 March 2026 fails: 14,454,764 / 212,803,389 = 6.79%. The row flags the source mismatch and uses the recomputed 6.79%."
+        },
+        {
+          "name": "Aberforth Partners",
+          "shares_2025_12_31": 10870862,
+          "stated_pct_2025_12_31": 5.11,
+          "recomputed_pct_2025_12_31": 5.11,
+          "shares_2026_03_10": 10870862,
+          "stated_pct_2026_03_10": 5.11,
+          "recomputed_pct_2026_03_10": 5.11
+        },
+        {
+          "name": "JO Hambro Capital Management",
+          "shares_2025_12_31": 10647332,
+          "stated_pct_2025_12_31": 5.0,
+          "recomputed_pct_2025_12_31": 5.0,
+          "shares_2026_03_10": 10647332,
+          "stated_pct_2026_03_10": 5.0,
+          "recomputed_pct_2026_03_10": 5.0
+        },
+        {
+          "name": "MFS Investment Management",
+          "shares_2025_12_31": 10550158,
+          "stated_pct_2025_12_31": 4.96,
+          "recomputed_pct_2025_12_31": 4.96,
+          "shares_2026_03_10": 10550158,
+          "stated_pct_2026_03_10": 4.96,
+          "recomputed_pct_2026_03_10": 4.96
+        },
+        {
+          "name": "Kayne Anderson Rudnick",
+          "shares_2025_12_31": 6432738,
+          "stated_pct_2025_12_31": 3.02,
+          "recomputed_pct_2025_12_31": 3.02,
+          "shares_2026_03_10": 6432738,
+          "stated_pct_2026_03_10": 3.02,
+          "recomputed_pct_2026_03_10": 3.02
+        }
+      ],
+      "pdf_citations": [
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 126,
+          "snippet": "Cobas Asset Management Indirect 10,731,743 5.04 14,454,764 7.14"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 125,
+          "snippet": "As at 31 December 2025 there were 212,803,389 Ordinary Shares of 1p nominal value in issue"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 12,
+          "snippet": "The Board intends to spend £20m repurchasing and subsequently cancelling shares over the remainder of 2026"
+        }
+      ]
+    },
+    {
+      "id": "E44",
+      "company_id": "forterra",
+      "event_type": "H1 2026 results: profit down but margin up; £8.5m buyback completed",
+      "category": "Operating results",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2026-07-28",
+      "date_as_of": "Interim results dated 2026-07-28; six months ended 2026-06-30",
+      "title_original": "Forterra Interim Statement - Half Year to 30 June 2026",
+      "summary_en": "Forterra reported H1 2026 revenue of £168.8m (H1 2025: £195.1m), down 13.5% (like-for-like down 9.3%), adjusted EBITDA of £27.0m (£29.9m) with margin 16.0% (15.3%), adjusted PBT of £14.5m (£16.6m) and statutory PBT of £11.5m (£8.4m). Statutory EPS was 4.1p (2.9p) and adjusted EPS 5.1p (5.8p). Net debt before leases was £74.5m (£69.4m) and leverage 1.47x (1.05x at 31 December 2025). The interim dividend was cut to 1.7p from 1.9p. The £20m buyback had repurchased and cancelled 5.6m shares for £8.5m by the half year; a restructuring was expected to cut costs by £2m a year.",
+      "magnitude_text": "Buyback of 5.6m shares for £8.5m = 2.63% of 212,803,389 shares in issue at 2025-12-31 (derived: 5.6m / 212,803,389; inputs stated in Interim Results 2026 and Annual Report 2025), and £8.5m = 2.15% of £394.54m year-end market capitalisation (derived: £8.5m / (212,803,389 × £1.854); inputs stated in Annual Report 2025 and Interim Results 2026). Revenue £168.8m vs £195.1m; adjusted EBITDA £27.0m vs £29.9m; adjusted PBT £14.5m vs £16.6m; statutory PBT £11.5m vs £8.4m; net debt £74.5m vs £69.4m; leverage 1.47x vs 1.05x at year-end; interim dividend 1.7p vs 1.9p (stated).",
+      "magnitude_pct": 2.63,
+      "magnitude_basis": "shares in issue (derived: shares repurchased / shares in issue)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Interim results PDF fetched from forterraplc.com and checked; highlights PDF p.1, trading review PDF p.2, share buyback PDF p.11, borrowings PDF p.12; shares in issue and closing price from Annual Report 2025 pp.178 and 116. The coverage doc lists no ticker trap for Forterra.",
+      "thesis_effect": "confirms",
+      "source_url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/07/28061453/Forterra-Statement-Interim-Results-2026-Final.pdf",
+      "source_type": "Company interim results",
+      "pdf_citations": [
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/07/28061453/Forterra-Statement-Interim-Results-2026-Final.pdf",
+          "page": 1,
+          "snippet": "A resilient performance in challenging market conditions; no change to FY expectations"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/07/28061453/Forterra-Statement-Interim-Results-2026-Final.pdf",
+          "page": 2,
+          "snippet": "Like-for-like revenue reduced 9.3% to £168.8m"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/07/28061453/Forterra-Statement-Interim-Results-2026-Final.pdf",
+          "page": 11,
+          "snippet": "We have made good progress with the share buyback programme that was announced in March"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/07/28061453/Forterra-Statement-Interim-Results-2026-Final.pdf",
+          "page": 12,
+          "snippet": "Closing net debt before leases was £74.5m"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 178,
+          "snippet": "Ordinary Shares of £0.01 212,803,389 2.1 212,803,389 2.1"
+        },
+        {
+          "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+          "page": 116,
+          "snippet": "This is based on a closing share price of £1.854"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "forterra-desford",
+        "company_id": "forterra",
+        "name": "Desford Brick Factory",
+        "location": "Desford, United Kingdom",
+        "asset_type": "Clay brick factory",
+        "source": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+        "source_note": "Annual Report 2025, PDF p.16: eight brick factories in seven locations with about 600 million bricks annual installed capacity; PDF p.7 describes the flagship brick factory at Desford. Town published; no verified site coordinate.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+            "page": 16,
+            "snippet": "We operate eight brick factories in seven locations across the country with a total installed production capacity of approximately 600 million bricks per annum"
+          },
+          {
+            "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+            "page": 7,
+            "snippet": "In a major milestone for our flagship brick factory at Desford"
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      }
+    },
+    {
+      "asset": {
+        "id": "forterra-wilnecote",
+        "company_id": "forterra",
+        "name": "Wilnecote Brick Factory",
+        "location": "Wilnecote, United Kingdom",
+        "asset_type": "Clay brick factory",
+        "source": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+        "source_note": "Annual Report 2025, PDF p.7: reconstruction of the Wilnecote brick factory with a new specification-focused product range; PDF p.16 lists eight brick factories in seven locations. Town published; no verified site coordinate.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+            "page": 7,
+            "snippet": "Reconstruction of our Wilnecote brick is virtually complete"
+          },
+          {
+            "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+            "page": 16,
+            "snippet": "We operate eight brick factories in seven locations across the country with a total installed production capacity of approximately 600 million bricks per annum"
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      }
+    },
+    {
+      "asset": {
+        "id": "forterra-accrington",
+        "company_id": "forterra",
+        "name": "Accrington Brick Factory",
+        "location": "Accrington, United Kingdom",
+        "asset_type": "Clay brick factory and brick slip line",
+        "source": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+        "source_note": "Annual Report 2025, PDF p.5: new brick slip line alongside the traditional brick factory in Accrington; PDF p.16 lists eight brick factories in seven locations. Town published; no verified site coordinate.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+            "page": 5,
+            "snippet": "new brick slip line alongside our traditional brick factory in Accrington"
+          },
+          {
+            "url": "https://forterra.cdn.cloud-infra.co.uk/media/2026/03/25113704/Forterra-Annual-Report-2025_INTERACTIVE.pdf",
+            "page": 16,
+            "snippet": "We operate eight brick factories in seven locations across the country with a total installed production capacity of approximately 600 million bricks per annum"
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

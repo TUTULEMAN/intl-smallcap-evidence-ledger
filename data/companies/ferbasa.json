@@ -1,0 +1,318 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "ferbasa",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "ferbasa",
+    "name": "Companhia Ferro Ligas da Bahia - Ferbasa",
+    "local_name": "Cia. Ferro Ligas da Bahia - Ferbasa",
+    "ticker": "FESA4",
+    "exchange": "B3",
+    "country": "Brazil",
+    "region": "Brazil",
+    "sector": "Chromium and silicon ferroalloys, mining and lime",
+    "lifecycle": "Mature / cyclical",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "2,039.00",
+      "unit": "BRL m",
+      "as_of": "2026-12-23",
+      "source": "https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_D23122026.ZIP",
+      "note": "B3 COTAHIST daily file for 2026-12-23 (latest file available; the 24 December file was not posted at check time): FESA3 close R$8.00 on 117,725,000 ON shares and FESA4 close R$4.66 on 235,450,000 PN shares. Market cap BRL 2,039.00m = (117,725,000 x 8.00 + 235,450,000 x 4.66) / 1,000,000 = 2,038.997m; the price date is 3 days before 2026-12-26. Share classes from the FRE 2026 V2 share table (117,725,000 ON + 235,450,000 PN = 353,175,000). The B3 free quote file is in Portuguese (COTAHIST); price fields are numeric close prices.",
+      "value_check": {
+        "price_as_of": "2026-12-23",
+        "legs": [
+          {
+            "class": "FESA3",
+            "price_local": 8.0,
+            "share_count": 117725000
+          },
+          {
+            "class": "FESA4",
+            "price_local": 4.66,
+            "share_count": 235450000
+          }
+        ],
+        "rounding_m": 0.01
+      }
+    },
+    "share_count": {
+      "value": 353175000,
+      "unit": "shares",
+      "as_of": "2026-04-20",
+      "source": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+      "note": "FRE 2026 Versao 2 PDF p.100 share table: 117,725,000 ON (ordinary) shares and 235,450,000 PN (preferred) shares, total 353,175,000; the capital-distribution table last-change date is 20/04/2026 (p.102)."
+    },
+    "controlling_holder": {
+      "name": "Fundação José Carvalho",
+      "stake_pct": "50.60",
+      "as_of": "2026-04-20",
+      "source": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+      "note": "FRE 2026 V2 PDF p.100: Fundação José Carvalho (CNPJ 13.962.766/0001-07) is marked as controller with 178,689,584 shares (98.830% of ON, 26.478% of PN, 50.595% of total). Treasury shares are 14,307,400 (4.051%) on the same table. The free-float table (p.102) reports 160,029,654 shares in circulation (45.312%), excluding controller, related persons, directors and treasury."
+    },
+    "free_float": {
+      "value": "45.31%",
+      "as_of": "2026-04-20",
+      "source": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+      "note": "FRE 2026 V2 PDF p.102 (last change 20/04/2026): shares in circulation 160,029,654, 45.312% of 353,175,000 shares (1,251,904 ON and 158,777,750 PN). Non-public block is 193,145,346 shares = 54.69% (controller 178,689,584 + treasury 14,307,400 + 148,362 residual). Check: 160,029,654 + 193,145,346 = 353,175,000; 45.31% + 54.69% = 100.00% within 0.01pp."
+    },
+    "ownership_check": {
+      "free_float_shares": 160029654,
+      "non_public_shares": 193145346,
+      "total_shares": 353175000,
+      "non_public_pct": 54.69,
+      "controlling_holder_shares": 178689584,
+      "controlling_holder_pct": 50.6,
+      "rounding_pp": 0.01
+    },
+    "listing_check": {
+      "status": "Listed and trading on B3; no suspension, delisting notice or active takeover offer found",
+      "as_of": "2026-12-26",
+      "source": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesPage/main/3069/overview?language=pt-br",
+      "note": "B3 listed-company overview for Ferbasa (code 3069) checked 2026-12-26 shows the company listed on B3; B3 COTAHIST 2026-12-23 has FESA3 and FESA4 trades. B3 filings and FRE 2026 were checked; only a buyback-program renewal from May 2026 was found, with no suspension, delisting notice or OPA/control offer."
+    },
+    "thesis": "Ferbasa is a vertically integrated Bahia ferroalloys producer with chromium and quartz mines, lime and 14 electric furnaces at Pojuca; 2025 profit fell with ferroalloy prices while Fundação José Carvalho controls 50.60% and the free float is 45.31%.",
+    "kill_criteria": [
+      "Chromium or silicon ferroalloy prices stay weak enough to keep EBITDA and net income well below 2024 levels.",
+      "Ore grades, furnace availability or energy costs at Pojuca or the Bahia mines raise unit costs faster than alloy prices.",
+      "Fundação José Carvalho changes the control or capital structure in a way that disadvantages preferred shareholders.",
+      "Environmental, licensing or tailings problems at the Bahia mines or Pojuca furnaces require heavy spending or stop output."
+    ],
+    "assets": [
+      "ferbasa-pojuca-metallurgy",
+      "ferbasa-ipueira-mine",
+      "ferbasa-campo-formoso-mine"
+    ],
+    "not_verified": "The filings give no coordinates for any of the three assets; all are recorded without coordinates and not geocoded. The FRE 2026 share table does not itemize the 148,362-share residual between controller, treasury and the 160,029,654 free-float total (not verified). Current December 2026 free float and any post-April 2026 share-count change are not verified.",
+    "pdf_citations": [
+      {
+        "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+        "page": 102,
+        "pdf_page": 102,
+        "snippet": "Total 160.029.654 45,312%"
+      }
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E62",
+      "company_id": "ferbasa",
+      "event_type": "FY2025 results: net revenue R$2,334.5m, adjusted EBITDA R$183.8m, net income R$188.7m",
+      "category": "Operating results",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2026-03-09",
+      "date_as_of": "Results release published 2026-03-09; financial year ended 2025-12-31",
+      "filing_date": "2026-03-09",
+      "report_date": "2026-03-09",
+      "title_original": "Resultados 2025 - Ferbasa",
+      "summary_en": "Ferbasa's Portuguese-language 2025 results release reports net revenue of R$ 2,334.5m (2024: R$ 2,236.7m), adjusted EBITDA of R$ 183.8m (2024: R$ 352.0m) and net income of R$ 188.7m (2024: R$ 327.8m). The original-language table labels the lines 'Receita líquida', 'EBITDA Ajustado' and 'Lucro Líquido'.",
+      "magnitude_text": "Net revenue R$ 2,334.5m, adjusted EBITDA R$ 183.8m and net income R$ 188.7m; net margin 8.08% (derived: 188.7 / 2,334.5).",
+      "magnitude_pct": 8.08,
+      "magnitude_basis": "net income / net revenue (derived)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Portuguese 2025 results release PDF p.5 checked directly; PDF page. Original-language line labels: Receita líquida, EBITDA Ajustado, Lucro Líquido. No English translation filed for this release; numbers quoted in original Portuguese.",
+      "thesis_effect": "watch",
+      "source_url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/9688f6d3-f2be-8646-0e91-10a88e71f1d9?origin=2",
+      "source_type": "B3/CVM results release (Portuguese, PDF)",
+      "structured_fields": {
+        "fiscal_year": 2025,
+        "prior_fiscal_year": 2024,
+        "fiscal_year_end": "2025-12-31",
+        "net_revenue_brl_m": 2334.5,
+        "prior_net_revenue_brl_m": 2236.7,
+        "adjusted_ebitda_brl_m": 183.8,
+        "prior_adjusted_ebitda_brl_m": 352.0,
+        "net_income_brl_m": 188.7,
+        "prior_net_income_brl_m": 327.8,
+        "net_margin_pct": 8.08
+      },
+      "pdf_citations": [
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/9688f6d3-f2be-8646-0e91-10a88e71f1d9?origin=2",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "Receita líquida 602,6 542,6 11,1% 607,5 -0,8% 2.334,5 2.236,7 4,4%"
+        },
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/9688f6d3-f2be-8646-0e91-10a88e71f1d9?origin=2",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "EBITDA Ajustado 4,3 50,8 -91,5% 47,0 -90,9% 183,8 352,0 -47,8%"
+        },
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/9688f6d3-f2be-8646-0e91-10a88e71f1d9?origin=2",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "Lucro Líquido 99,8 46,0 117,0% 126,3 -21,0% 188,7 327,8 -42,4%"
+        }
+      ]
+    },
+    {
+      "id": "E63",
+      "company_id": "ferbasa",
+      "event_type": "FRE 2026: Fundação José Carvalho 50.60% controller; free float 45.31%, non-public block 54.69%",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-08-12",
+      "date_as_of": "FRE 2026 Versao 2 filed 2026-08-12; ownership position dated 2026-04-20",
+      "filing_date": "2026-08-12",
+      "report_date": "2026-04-20",
+      "ownership_date": "2026-04-20",
+      "title_original": "Formulário de Referência 2026 - Versão 2 - Cia Ferro Ligas da Bahia - Ferbasa",
+      "summary_en": "Ferbasa's Portuguese-language Formulário de Referência 2026, Versão 2 identifies Fundação José Carvalho as controller with 178,689,584 shares (50.595% of total) and reports 14,307,400 treasury shares. The capital-distribution table reports 160,029,654 shares in circulation, 45.312% of 353,175,000 total shares; the original-language line is 'Total 160.029.654 45,312%'.",
+      "magnitude_text": "Fundação José Carvalho holds 178,689,584 shares (50.60%); free float is 160,029,654 shares (45.31%) and the non-public block is 193,145,346 shares (54.69%).",
+      "magnitude_pct": 54.69,
+      "magnitude_basis": "non-public shares / total shares (derived)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Portuguese Formulário de Referência 2026 V2 PDF pp.100 and 102 checked directly; PDF pages. Original-language table labels: Acionista controlador, Ações em tesouraria, Ações em circulação; numbers quoted in original Portuguese.",
+      "thesis_effect": "watch",
+      "source_url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+      "source_type": "CVM/B3 Formulário de Referência (Portuguese, PDF)",
+      "structured_fields": {
+        "reference_year": 2026,
+        "reference_version": 2,
+        "ownership_date": "2026-04-20",
+        "controller_shares": 178689584,
+        "total_shares": 353175000,
+        "controller_pct_4dp": 50.595,
+        "controller_pct": 50.6,
+        "treasury_shares": 14307400,
+        "treasury_pct": 4.051,
+        "free_float_shares": 160029654,
+        "free_float_pct": 45.312,
+        "free_float_pct_2dp": 45.31,
+        "non_public_shares": 193145346,
+        "non_public_pct": 54.69,
+        "residual_shares": 148362
+      },
+      "pdf_citations": [
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+          "page": 100,
+          "pdf_page": 100,
+          "snippet": "FUNDAÇÃO JOSÉ CARVALHO 13.962.766/0001-07 Brasil Não Sim 20/04/2026 Não 116.347.784 98,830 62.341.800 26,478 178.689.584 50,595"
+        },
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+          "page": 100,
+          "pdf_page": 100,
+          "snippet": "AÇÕES EM TESOURARIA 125.000 0,106 14.182.400 6,024 14.307.400 4,051"
+        },
+        {
+          "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+          "page": 102,
+          "pdf_page": 102,
+          "snippet": "Quantidade ordinárias 1.251.904 1,063% Quantidade preferenciais 158.777.750 67,436% Total 160.029.654 45,312%"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "ferbasa-pojuca-metallurgy",
+        "company_id": "ferbasa",
+        "name": "Pojuca metallurgy unit",
+        "location": "Pojuca, Bahia, Brazil",
+        "asset_type": "Ferroalloy metallurgy unit with 14 electric furnaces",
+        "source": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/9688f6d3-f2be-8646-0e91-10a88e71f1d9?origin=2",
+        "source_note": "Ferbasa 2025 results release PDF p.3 states that ore extraction goes almost entirely to the metallurgy unit in Pojuca/BA, where ferroalloys are made in 14 electric furnaces; it also describes two chromium ore extraction units (one underground, one open-pit), two quartz mines and a lime plant in Bahia. No coordinates are given; asset recorded with no coordinates and not geocoded.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/9688f6d3-f2be-8646-0e91-10a88e71f1d9?origin=2",
+            "page": 3,
+            "pdf_page": 3,
+            "snippet": "unidade metalúrgica, em Pojuca/BA, onde são produzidas as ferroligas em 14 fornos elétricos"
+          },
+          {
+            "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/9688f6d3-f2be-8646-0e91-10a88e71f1d9?origin=2",
+            "page": 3,
+            "pdf_page": 3,
+            "snippet": "duas unidades de extração de minério de cromo (uma subterrânea e outra a céu aberto)"
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      }
+    },
+    {
+      "asset": {
+        "id": "ferbasa-ipueira-mine",
+        "company_id": "ferbasa",
+        "name": "Mina Ipueira (Andorinha)",
+        "location": "Andorinha, Bahia, Brazil",
+        "asset_type": "Chromium mine",
+        "source": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+        "source_note": "Ferbasa FRE 2026 PDF p.180 names Mina Ipueira (Andorinha) under Mineração, and PDF p.5 describes two chromium ore extraction units in Bahia (one underground, one open-pit). The filing gives no coordinates; asset recorded with no coordinates and not geocoded.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+            "page": 180,
+            "pdf_page": 180,
+            "snippet": "Mina Ipueira (Andorinha), com foco em sondagem para conversão de recursos do Grupamento Mineiro Jacurici"
+          },
+          {
+            "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+            "page": 5,
+            "pdf_page": 5,
+            "snippet": "duas unidades de extração de minério de cromo (uma subterrânea e outra a céu aberto)"
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      }
+    },
+    {
+      "asset": {
+        "id": "ferbasa-campo-formoso-mine",
+        "company_id": "ferbasa",
+        "name": "Campo Formoso chromium ore production unit",
+        "location": "Campo Formoso, Bahia, Brazil",
+        "asset_type": "Chromium ore production and mineral processing unit",
+        "source": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+        "source_note": "Ferbasa FRE 2026 PDF p.180 names the Unidade de Produção de Minério de Cromo (Campo Formoso/BA) and notes work on the mineral processing area, and PDF p.5 describes two chromium ore extraction units in Bahia (one underground, one open-pit). No coordinates are given; asset recorded with no coordinates and not geocoded.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+            "page": 180,
+            "pdf_page": 180,
+            "snippet": "Unidade de Produção de Minério de Cromo (Campo Formoso/BA): Ampliação no setor de Beneficiamento Mineral"
+          },
+          {
+            "url": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/a9828277-7ec2-e648-55cc-2a1c8783be05?origin=2",
+            "page": 5,
+            "pdf_page": 5,
+            "snippet": "duas unidades de extração de minério de cromo (uma subterrânea e outra a céu aberto)"
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

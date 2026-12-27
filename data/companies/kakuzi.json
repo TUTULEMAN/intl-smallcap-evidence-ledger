@@ -1,0 +1,439 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "kakuzi",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "kakuzi",
+    "name": "Kakuzi Plc",
+    "local_name": "Kakuzi Plc",
+    "ticker": "KUKZ",
+    "exchange": "Nairobi Securities Exchange (NSE)",
+    "country": "Kenya",
+    "region": "Africa",
+    "sector": "Agricultural estates (avocado, macadamia, tea, blueberries)",
+    "lifecycle": "Mature / cyclical",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "8,491.70",
+      "unit": "KES m",
+      "as_of": "2026-12-24",
+      "source": "https://www.nse.co.ke/wp-content/uploads/24-DEC-26.pdf",
+      "note": "NSE Daily Price List for 24 December 2026 (scanned image PDF p. 1) lists Kakuzi Plc Ord.5.00 under AGRICULTURAL, ISIN KE0000000281, trading status blank, high KES 432.75, low KES 406.25, VWAP KES 433.25, previous price KES 433.25 and volume 35 shares. The NSE Market Statistics page read on 26 December 2026 says 'Statistics as of 24-Dec-2026' and links this Daily Equity Price List. NSE does not publish a market-capitalisation column for Kakuzi; 19,599,999 shares x KES 433.25 = KES 8,491,699,566.75 = KES 8,491.70 million. The NSE list prints VWAP (not a separate close column), and the previous price is also KES 433.25.",
+      "value_check": {
+        "price_local": 433.25,
+        "price_as_of": "2026-12-24",
+        "share_count": 19599999,
+        "rounding_m": 0.01
+      }
+    },
+    "share_count": {
+      "value": 19599999,
+      "unit": "shares",
+      "as_of": "2025-12-31",
+      "source": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+      "note": "Kakuzi Annual report 2025: distribution schedule (PDF p.38) totals 19,599,999 ordinary shares at 31 December 2025; earnings per share note 12 (PDF p.90) states 19,599,999 ordinary shares in issue at 31 December 2025 and 2024; share capital note 13 (PDF p.90) records 19,600 thousand shares of Shs 5 par value (Shs 98,000 thousand). No treasury shares are disclosed."
+    },
+    "controlling_holder": {
+      "name": "Camellia Plc (via Bordure Limited and Lintak Investments Limited) 50.70%",
+      "stake_pct": "50.70%",
+      "as_of": "2025-12-31",
+      "source": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+      "note": "Annual report 2025 says there is a controlling shareholder, Camellia Plc (PDF p.18), and that the group is controlled by Camellia Plc, its ultimate parent (PDF p.104). The principal shareholders table (PDF p.37) lists Bordure Limited 5,107,920 shares (26.06%) and Lintak Investments Limited 4,828,714 shares (24.64%) and the footnote says Camellia Plc is deemed interested in those shares. Combined Camellia stake = 9,936,634 shares = 50.6970%, rounded 50.70%, inside the non-public block of 16,507,581 shares = 84.22%."
+    },
+    "free_float": {
+      "value": "15.78%",
+      "as_of": "2025-12-31",
+      "source": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+      "note": "Derived from Kakuzi Annual report 2025: controlling shareholder Camellia Plc (PDF p.18) is deemed interested in Bordure Limited 5,107,920 shares and Lintak Investments Limited 4,828,714 shares (PDF p.37), total 9,936,634 shares = 50.70%; director John Kibunga Kimani holds 6,570,947 shares = 33.53%; the three holders over 1,000,000 shares total 16,507,581 shares = 84.22% and total shares are 19,599,999 (PDF p.38). Non-public block = 16,507,581 shares = 84.22%; free float = 3,092,418 shares = 15.7776%, rounded 15.78%. Check 3,092,418 + 16,507,581 = 19,599,999; 15.78% + 84.22% = 100.00%. No treasury shares are disclosed."
+    },
+    "ownership_check": {
+      "free_float_shares": 3092418,
+      "non_public_shares": 16507581,
+      "total_shares": 19599999,
+      "non_public_pct": 84.22,
+      "controlling_holder_shares": 9936634,
+      "controlling_holder_pct": 50.7,
+      "rounding_pp": 0.01
+    },
+    "listing_check": {
+      "status": "Listed and trading on Nairobi Securities Exchange (KUKZ); no suspension, delisting notice or active takeover offer found; also listed on London Stock Exchange per annual report",
+      "as_of": "2026-12-26",
+      "source": "https://www.nse.co.ke/wp-content/uploads/24-DEC-26.pdf",
+      "note": "NSE Daily Price List for 24 December 2026, page 1, lists Kakuzi Plc Ord.5.00 (ISIN KE0000000281) under AGRICULTURAL with a blank trading status and volume 35 shares; NSE Market Statistics page read on 26 December 2026 shows 'Statistics as of 24-Dec-2026'. Kakuzi Annual report 2025 (PDF p.58) says the ordinary shares are listed on the Nairobi Securities Exchange and the London Stock Exchange. No suspension, delisting notice or takeover offer was found on the NSE page read on 26 December 2026."
+    },
+    "thesis": "Kakuzi is a Kenyan agricultural estate company at Makuyu and Nandi Hills growing avocados, macadamia, tea, blueberries, forestry and livestock. FY2025 sales were KES 5,368.6 million and net profit KES 387.573 million, a turnaround from a KES 131.694 million loss in 2024, led by avocado segment profit KES 708.909 million and macadamia KES 365.497 million; it proposed a KES 16.00 dividend (KES 313.6 million). Camellia Plc controls 50.70% through Bordure and Lintak, the non-public block is 84.22% and free float is only 15.78%; the case depends on avocado and macadamia prices, export logistics and governance under Camellia control.",
+    "kill_criteria": [
+      "Net profit falls back below zero or avocado/macadamia segment profit drops sharply from FY2025's KES 708.909 million avocado and KES 365.497 million macadamia; a repeat of the 2024 KES 131.694 million loss is the exit trigger.",
+      "Tea losses deepen from FY2025's KES 56.731 million loss or weather, labour costs, export logistics and the unresolved land-claim issue pressure costs and volumes.",
+      "Camellia Plc's 50.70% control and 84.22% non-public block leave only 15.78% free float, with related-party sales to Camellia group; kill if related-party terms or governance harm minorities or the NSE listing changes."
+    ],
+    "assets": [
+      "kakuzi-makuyu-estate",
+      "kakuzi-kaboswa-tea-estate"
+    ],
+    "not_verified": "NSE's 24 December 2026 Daily Price List is a scanned image PDF; the price and row were read from the page image and the fixture page text is transcribed from that image. NSE does not publish a company market cap. The annual report gives no free-float percentage; free float is the share-count residual from the annual report holdings. No coordinates are published for the two estates, so both are not geocoded. Blueberry, forestry and livestock results are bundled in one segment.",
+    "pdf_citations": [
+      {
+        "url": "https://www.nse.co.ke/wp-content/uploads/24-DEC-26.pdf",
+        "page": 1,
+        "pdf_page": 1,
+        "snippet": "Kakuzi Plc Ord.5.00 KE0000000281 432.75 406.25 433.25 433.25 35"
+      },
+      {
+        "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+        "page": 18,
+        "pdf_page": 18,
+        "snippet": "there is a controlling shareholder, which itself is a listed entity in the United Kingdom, Camellia Plc."
+      },
+      {
+        "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+        "page": 37,
+        "pdf_page": 37,
+        "snippet": "Bordure Limited* 5,107,920 26.06% Lintak Investments Limited* 4,828,714 24.64%"
+      },
+      {
+        "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+        "page": 37,
+        "pdf_page": 37,
+        "snippet": "by virtue of its interests in Bordure Limited incorporated in England and Lintak Investments Limited incorporated in Kenya, is deemed to be interested in these ordinary shares"
+      },
+      {
+        "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+        "page": 38,
+        "pdf_page": 38,
+        "snippet": "Over 1,000,000 3 16,507,581 84.22% 1,618 19,599,999 100.00%"
+      }
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E104",
+      "company_id": "kakuzi",
+      "event_type": "Listing status, price, share count and ownership: KUKZ on NSE at KES 433.25 on 24 December 2026; 19,599,999 shares; market cap KES 8,491.70m; Camellia Plc 50.70%; free float 15.78%",
+      "category": "Listing and ownership",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-12-24",
+      "date_as_of": "NSE Daily Price List 24 December 2026 (scanned PDF) and NSE Market Statistics page read 2026-12-26; Kakuzi Annual report 2025 (PDF)",
+      "filing_date": "2026-03-24",
+      "fiscal_year_end": "2025-12-31",
+      "period_end_date": "2025-12-31",
+      "title_original": "Nairobi Securities Exchange Daily Price List, December 24, 2026; Kakuzi Plc Annual Report and Financial Statements 2025",
+      "summary_en": "Listing check first: Kakuzi Plc (NSE: KUKZ; ISIN KE0000000281) is listed on the Nairobi Securities Exchange, and the annual report says its ordinary shares are also listed on the London Stock Exchange. NSE's Daily Price List for 24 December 2026 lists Kakuzi under AGRICULTURAL with a blank trading status, price/VWAP KES 433.25 and previous price KES 433.25. NSE publishes no company market cap; 19,599,999 shares x KES 433.25 = KES 8,491.70 million. Camellia Plc, through Bordure Limited and Lintak Investments Limited, is deemed interested in 9,936,634 shares = 50.70% and is the controlling shareholder; director John Kibunga Kimani holds 6,570,947 shares = 33.53%. The non-public block of the three holders over 1,000,000 shares is 16,507,581 shares = 84.22%; free float is 3,092,418 shares = 15.78%. No treasury shares are disclosed; 15.78% + 84.22% = 100.00%.",
+      "magnitude_text": "NSE 24 December 2026: KES 433.25; 19,599,999 shares -> market cap KES 8,491.70m (NSE publishes no market cap); Camellia Plc 50.70% = 9,936,634 shares; non-public 84.22% = 16,507,581 shares; free float 15.78% = 3,092,418 shares.",
+      "magnitude_pct": 15.78,
+      "magnitude_basis": "Free float 3,092,418 / 19,599,999 = 15.78%; non-public block 16,507,581 = 84.22%; controller Camellia Plc 9,936,634 = 50.70%",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "NSE Daily Price List 24 December 2026 (scanned PDF p. 1) read from the page image: Kakuzi row ISIN KE0000000281, trading status blank, VWAP 433.25, previous price 433.25, volume 35; NSE Market Statistics page read on 26 December 2026 says Statistics as of 24-Dec-2026. Kakuzi Annual report 2025 read: controlling shareholder (PDF p.18), principal shareholders and Camellia footnote (PDF p.37), distribution schedule 19,599,999 shares and holders over 1,000,000 at 16,507,581 / 84.22% (PDF p.38), NSE and LSE listing (PDF p.58), EPS share count 19,599,999 (PDF p.90).",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.nse.co.ke/wp-content/uploads/24-DEC-26.pdf",
+      "source_type": "NSE Daily Price List 24 December 2026 (scanned PDF) with Kakuzi Annual report 2025 (PDF)",
+      "extra_sources": [
+        {
+          "label": "Kakuzi Annual report 2025 (PDF)",
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "date": "2026-04-24"
+        }
+      ],
+      "structured_fields": {
+        "price_kes": 433.25,
+        "price_date": "2026-12-24",
+        "checked_date": "2026-12-26",
+        "shares_outstanding": 19599999,
+        "computed_market_cap_kes_m": 8491.7,
+        "controller_pct": 50.7,
+        "controller_shares": 9936634,
+        "director_pct": 33.53,
+        "director_shares": 6570947,
+        "holder_threshold_shares": 1000000,
+        "non_public_pct": 84.22,
+        "non_public_shares": 16507581,
+        "free_float_pct": 15.78,
+        "free_float_shares": 3092418,
+        "treasury_shares": 0,
+        "ownership_sum_pct": 100.0,
+        "fiscal_year_end_date": "2025-12-31",
+        "filing_date": "2026-03-24",
+        "report_pdf_date": "2026-04-24"
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.nse.co.ke/wp-content/uploads/24-DEC-26.pdf",
+          "page": 1,
+          "pdf_page": 1,
+          "snippet": "Kakuzi Plc Ord.5.00 KE0000000281 432.75 406.25 433.25 433.25 35"
+        },
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 18,
+          "pdf_page": 18,
+          "snippet": "there is a controlling shareholder, which itself is a listed entity in the United Kingdom, Camellia Plc."
+        },
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 37,
+          "pdf_page": 37,
+          "snippet": "Bordure Limited* 5,107,920 26.06% Lintak Investments Limited* 4,828,714 24.64%"
+        },
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 37,
+          "pdf_page": 37,
+          "snippet": "by virtue of its interests in Bordure Limited incorporated in England and Lintak Investments Limited incorporated in Kenya, is deemed to be interested in these ordinary shares"
+        },
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 37,
+          "pdf_page": 37,
+          "snippet": "John Kibunga Kimani 6,570,947 33.53%"
+        },
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 38,
+          "pdf_page": 38,
+          "snippet": "Over 1,000,000 3 16,507,581 84.22% 1,618 19,599,999 100.00%"
+        },
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 58,
+          "pdf_page": 58,
+          "snippet": "The Company’s ordinary shares are listed on the Nairobi Securities Exchange and the London Stock Exchange."
+        },
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 90,
+          "pdf_page": 90,
+          "snippet": "on the 19,599,999 ordinary shares in issue at 31 December 2025 and 31 December 2024"
+        }
+      ]
+    },
+    {
+      "id": "E105",
+      "company_id": "kakuzi",
+      "event_type": "FY2025 results: sales KES 5,368.6m, net profit KES 387.573m vs loss KES 131.694m, avocado profit KES 708.909m, macadamia KES 365.497m, dividend KES 16.00",
+      "category": "Financial results",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-04-24",
+      "date_as_of": "Kakuzi Annual report 2025 (PDF, signed 24 March 2026, PDF created 24 April 2026)",
+      "filing_date": "2026-03-24",
+      "fiscal_year_end": "2025-12-31",
+      "period_end_date": "2025-12-31",
+      "title_original": "Kakuzi Plc Annual Report and Financial Statements for the year ended 31 December 2025",
+      "summary_en": "Kakuzi Plc FY2025 sales were KES 5,368.6 million (2024: KES 4,791.7 million), gross profit KES 1,893.1 million, operating profit KES 498.8 million and net profit KES 387.573 million, a turnaround from a KES 131.694 million loss in 2024; EPS was KES 19.77. Avocado segment profit rose to KES 708.909 million (2024: KES 361.024 million), macadamia to KES 365.497 million (2024: KES 68.607 million), tea was a KES 56.731 million loss (2024: KES 10.486 million profit) and the forestry/livestock/arable/blueberry segment profit was KES 150.032 million (2024: KES 302.585 million). Directors proposed a first and final dividend of KES 16.00 per share = KES 313.600 million.",
+      "magnitude_text": "FY2025 sales KES 5,368.6m; net profit KES 387.573m vs KES 131.694m loss; EPS KES 19.77; avocado profit KES 708.909m, macadamia KES 365.497m, tea loss KES 56.731m, other segment profit KES 150.032m; dividend KES 16.00 per share = KES 313.600m.",
+      "magnitude_pct": 35.9,
+      "magnitude_basis": "Net profit KES 387.573m vs KES 131.694m loss (turnaround); sales KES 5,368.6m vs KES 4,791.7m = +12.0%; avocado segment profit +96.3%; macadamia segment profit +432.7%",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Kakuzi Annual report 2025 read: consolidated statement of profit or loss (PDF p.52); segment profit and loss (PDF p.79); EPS, dividend and share capital (PDF p.90). PDF creation date is 24 April 2026; the financial statements were approved on 24 March 2026. Amounts are KES thousand unless stated.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+      "source_type": "Kakuzi Annual report 2025 (PDF)",
+      "extra_sources": [],
+      "structured_fields": {
+        "sales_fy_kes_m": 5368.6,
+        "prior_sales_kes_m": 4791.7,
+        "gross_profit_kes_m": 1893.1,
+        "operating_profit_kes_m": 498.8,
+        "net_profit_kes_m": 387.573,
+        "prior_net_loss_kes_m": 131.694,
+        "eps_kes": 19.77,
+        "prior_eps_kes": -6.72,
+        "avocado_segment_profit_kes_m": 708.909,
+        "prior_avocado_profit_kes_m": 361.024,
+        "macadamia_segment_profit_kes_m": 365.497,
+        "prior_macadamia_profit_kes_m": 68.607,
+        "tea_segment_loss_kes_m": 56.731,
+        "prior_tea_profit_kes_m": 10.486,
+        "other_segment_profit_kes_m": 150.032,
+        "prior_other_profit_kes_m": 302.585,
+        "dividend_per_share_kes": 16.0,
+        "proposed_dividend_kes_m": 313.6,
+        "fy_year": 2025,
+        "prior_year": 2024,
+        "period_end_date": "2025-12-31",
+        "filing_date": "2026-03-24",
+        "report_pdf_date": "2026-04-24"
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 52,
+          "pdf_page": 52,
+          "snippet": "Sales 5 5,368,622 4,791,692"
+        },
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 52,
+          "pdf_page": 52,
+          "snippet": "Profit/(loss) for the year 387,573 (131,694)"
+        },
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 52,
+          "pdf_page": 52,
+          "snippet": "Basic and diluted earnings/(loss) per ordinary share 12 19.77 (6.72)"
+        },
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 79,
+          "pdf_page": 79,
+          "snippet": "Segment profit/(loss) (56,731) 10,486 708,909 361,024 365,497 68,607 150,032 302,585 (26,023) (21,644) 1,141,684 721,058"
+        },
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 90,
+          "pdf_page": 90,
+          "snippet": "Basic and diluted earnings per ordinary share (Shs) 19.77 (6.72)"
+        },
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 90,
+          "pdf_page": 90,
+          "snippet": "first and final dividend of 320% (2024: 160%) of par value equivalent to Shs 16.00 per ordinary share (Shs 313,600,000)"
+        }
+      ]
+    },
+    {
+      "id": "E106",
+      "company_id": "kakuzi",
+      "event_type": "FY2025 balance sheet and operations: total assets KES 7,231.576m, PP&E KES 2,878.343m, biological assets KES 1,128.680m, operations in Makuyu and Nandi Hills",
+      "category": "Financial results and assets",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-04-24",
+      "date_as_of": "Kakuzi Annual report 2025 (PDF, signed 24 March 2026, PDF created 24 April 2026)",
+      "filing_date": "2026-03-24",
+      "fiscal_year_end": "2025-12-31",
+      "period_end_date": "2025-12-31",
+      "title_original": "Kakuzi Plc Annual Report and Financial Statements for the year ended 31 December 2025",
+      "summary_en": "Kakuzi Plc's FY2025 consolidated statement of financial position shows total assets KES 7,231.576 million (2024: KES 6,915.641 million), property, plant and equipment KES 2,878.343 million, non-current biological assets KES 1,128.680 million and current biological assets KES 505.002 million; additions to property, plant and equipment were KES 179.956 million. The Group operates in two geographical areas in Kenya, Makuyu and Nandi Hills, with reportable segments avocados, macadamia and tea; all segment assets are located in Kenya.",
+      "magnitude_text": "FY2025 total assets KES 7,231.576m (2024: KES 6,915.641m); PP&E KES 2,878.343m; biological assets KES 1,128.680m non-current and KES 505.002m current; PP&E additions KES 179.956m; operations in Makuyu and Nandi Hills.",
+      "magnitude_pct": 4.57,
+      "magnitude_basis": "Total assets KES 7,231.576m vs KES 6,915.641m = +4.57%; PP&E KES 2,878.343m; biological assets KES 1,128.680m non-current plus KES 505.002m current",
+      "magnitude_derived": true,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "Kakuzi Annual report 2025 read: consolidated statement of financial position (PDF p.53) for property, plant and equipment and biological assets; segment reporting geographical areas and segments (PDF p.77); segment assets, additions and total assets (PDF p.79). PDF creation date is 24 April 2026; the statements were approved on 24 March 2026.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+      "source_type": "Kakuzi Annual report 2025 (PDF)",
+      "extra_sources": [],
+      "structured_fields": {
+        "total_assets_kes_m": 7231.576,
+        "prior_total_assets_kes_m": 6915.641,
+        "total_assets_growth_pct": 4.57,
+        "ppe_kes_m": 2878.343,
+        "non_current_biological_assets_kes_m": 1128.68,
+        "current_biological_assets_kes_m": 505.002,
+        "ppe_additions_kes_m": 179.956,
+        "fy_year": 2025,
+        "prior_year": 2024,
+        "period_end_date": "2025-12-31",
+        "filing_date": "2026-03-24",
+        "report_pdf_date": "2026-04-24"
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 53,
+          "pdf_page": 53,
+          "snippet": "Property, plant and equipment 18 2,878,343 2,981,247 Biological assets 6(i) 1,128,680 1,118,962"
+        },
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 53,
+          "pdf_page": 53,
+          "snippet": "Biological assets – growing agricultural produce 6(ii) 505,002 539,272"
+        },
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 77,
+          "pdf_page": 77,
+          "snippet": "The Group operates in two geographical areas in Kenya, Makuyu and Nandi Hills, and under several operating segments."
+        },
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 79,
+          "pdf_page": 79,
+          "snippet": "Property, plant and equipment 3,988 4,759 101,091 48,643 59,917 93,757 5,666 19,443 9,294 37,463 179,956 204,065"
+        },
+        {
+          "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+          "page": 79,
+          "pdf_page": 79,
+          "snippet": "Unallocated assets 1,207,247 1,453,166 7,231,576 6,915,641"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "kakuzi-makuyu-estate",
+        "company_id": "kakuzi",
+        "name": "Makuyu estate and head office",
+        "location": "Makuyu, Murang'a County, Kenya",
+        "asset_type": "Agricultural estate and head office (avocado, macadamia, blueberry, forestry, livestock)",
+        "source": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+        "source_note": "Kakuzi Annual report 2025 (PDF p.58) gives the registered office at Main Office, Punda Milia Road, Makuyu and lists the Group's principal activities; note 5 segment information (PDF p.77) says the Group operates in two geographical areas in Kenya, Makuyu and Nandi Hills. Published address found (Punda Milia Road, Makuyu, Kenya); OpenStreetMap Nominatim returned no match, so not geocoded.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+            "page": 58,
+            "pdf_page": 58,
+            "snippet": "Main Office Punda Milia Road, Makuyu"
+          },
+          {
+            "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+            "page": 77,
+            "pdf_page": 77,
+            "snippet": "The Group operates in two geographical areas in Kenya, Makuyu and Nandi Hills, and under several operating segments."
+          }
+        ],
+        "unchecked_reason": "published_address_not_resolved",
+        "unchecked_note": "Published registered office in the annual report (Main Office, Punda Milia Road, Makuyu); OpenStreetMap Nominatim returned no match, so the estate is not geocoded."
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "published_address_not_resolved",
+        "note": "Published registered office in the annual report (Main Office, Punda Milia Road, Makuyu); OpenStreetMap Nominatim returned no match, so the estate is not geocoded."
+      }
+    },
+    {
+      "asset": {
+        "id": "kakuzi-kaboswa-tea-estate",
+        "company_id": "kakuzi",
+        "name": "Kaboswa Tea Estate, Nandi Hills",
+        "location": "Nandi Hills, Kenya",
+        "asset_type": "Tea estate",
+        "source": "https://www.kakuzi.co.ke/tea",
+        "source_note": "Kakuzi's official Tea page names Kaboswa Tea Estate and states that the tea estate is situated in Nandi Hills; Annual report 2025 (PDF p.77) says the Group operates in two geographical areas in Kenya, Makuyu and Nandi Hills. No coordinates are published; the estate is recorded without coordinates and not geocoded.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
+            "page": 77,
+            "pdf_page": 77,
+            "snippet": "The Group operates in two geographical areas in Kenya, Makuyu and Nandi Hills, and under several operating segments."
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

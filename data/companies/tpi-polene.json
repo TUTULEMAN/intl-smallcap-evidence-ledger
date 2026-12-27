@@ -1,0 +1,261 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "tpi-polene",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "tpi-polene",
+    "name": "TPI Polene Public Company Limited",
+    "local_name": "TPI Polene Public Company Limited",
+    "ticker": "TPIPL",
+    "exchange": "SET",
+    "country": "Thailand",
+    "region": "Thailand",
+    "sector": "Cement, construction materials and petrochemicals",
+    "lifecycle": "Mature / cyclical",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "14,580.13",
+      "unit": "THB m",
+      "as_of": "2026-12-25",
+      "source": "https://www.set.or.th/en/market/product/stock/quote/TPIPL/factsheet",
+      "note": "SET factsheet for TPIPL (as of 2026-12-25): price THB 0.77, paid-up capital THB 18,935.24m, market cap THB 14,580.13m. The annual report records paid-up capital THB 18,935.235m = 18,935,235,000 shares at THB 1 par at 2025-12-31; SET's two-decimal paid-up figure rounds to THB 18,935.24m. 18,935,235,000 x THB 0.77 = THB 14,580.13m, matching the factsheet; the small paid-up gap is rounding only."
+    },
+    "share_count": {
+      "value": 18935235000,
+      "unit": "shares",
+      "as_of": "2025-12-31",
+      "source": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+      "note": "Annual Registration Statement / Annual Report 2025 (56-1 One Report) PDF p.109: paid-up capital THB 18,935.235m consisting of 18,935,235,000 ordinary shares at THB 1 par at 2025-12-31."
+    },
+    "controlling_holder": {
+      "name": "Leophairatana family group",
+      "stake_pct": "64.93",
+      "as_of": "2025-12-30",
+      "source": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+      "note": "Annual Report 2025 PDF p.109: individuals and companies in which Leophairatana family members are major shareholders hold a combined 64.93%. PDF p.108: at 30 December 2025 Leophairatana Enterprises held 4,794,734,490 shares (25.32%) and Thai Petrochemical Industry held 4,779,396,070 shares (25.24%)."
+    },
+    "free_float": {
+      "value": "33.22%",
+      "as_of": "2026-03-12",
+      "source": "https://www.set.or.th/en/market/product/stock/quote/TPIPL/factsheet",
+      "note": "SET factsheet (as of 2026-12-25) states free float 33.22% held by 21,260 shareholders as of 2026-03-12 and foreign holding 1.34%. The annual report reports free float 32.29% across 21,561 persons at 31 March 2025; both are stated and the SET figure is later."
+    },
+    "listing_check": {
+      "status": "Listed; no takeover, suspension or alert notice found",
+      "as_of": "2026-12-26",
+      "source": "https://www.set.or.th/en/market/product/stock/quote/TPIPL/factsheet",
+      "note": "Checked the SET factsheet for TPIPL (as of 2026-12-25; listed 1990-11-20) and available SET news and notices on 2026-12-26; no takeover, suspension or alert notice found."
+    },
+    "thesis": "Thailand's large cement producer also runs LDPE/EVA petrochemical plants at Rayong, so the case depends on domestic cement demand, energy costs and petrochemical spreads.",
+    "kill_criteria": [
+      "Thai cement demand stays weak while energy and clinker costs rise, compressing cement margins.",
+      "LDPE/EVA spreads narrow or ethylene supply from IRPC is disrupted.",
+      "Carbon charges, kiln environmental orders or limestone-mining rules raise costs or cut output.",
+      "High net interest-bearing debt leaves little room if cement or petrochemical spreads fall."
+    ],
+    "assets": [
+      "tpipl-kaeng-khoi-cement",
+      "tpipl-rayong-petrochemical"
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E51",
+      "company_id": "tpi-polene",
+      "event_type": "FY2025 annual report: revenue THB 36,381m and net profit THB 2,673m",
+      "category": "Operating results",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2026-04-20",
+      "date_as_of": "Annual report published 2026-04-20; financial year ended 2025-12-31",
+      "title_original": "TPI Polene Public Company Limited Annual Registration Statement / Annual Report 2025 (56-1 One Report)",
+      "summary_en": "TPI Polene reported FY2025 total revenue of THB 36,381m (FY2024: THB 37,862m), gross profit of THB 9,176m and net profit of THB 2,673m (FY2024: THB 2,425m). Earnings per share were THB 0.106 (FY2024: THB 0.076) and paid-up capital was THB 18,935m with par value THB 1.00.",
+      "magnitude_text": "Total revenue THB 36,381m and net profit THB 2,673m; earnings per share THB 0.106 (all stated in the FY2025 annual report).",
+      "magnitude_pct": 7.35,
+      "magnitude_basis": "net profit margin (stated); revenue and profit comparison",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English Annual Registration Statement / Annual Report 2025 (56-1 One Report) PDF p.18 checked; page references are PDF pages.",
+      "thesis_effect": "watch",
+      "source_url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+      "source_type": "SET annual registration statement (56-1 One Report)",
+      "structured_fields": {
+        "fiscal_year": 2025,
+        "prior_fiscal_year": 2024,
+        "total_revenue_fy2025_thb_m": 36381,
+        "total_revenue_fy2024_thb_m": 37862,
+        "gross_profit_fy2025_thb_m": 9176,
+        "net_profit_fy2025_thb_m": 2673,
+        "net_profit_fy2024_thb_m": 2425,
+        "eps_fy2025_thb": 0.106,
+        "eps_fy2024_thb": 0.076,
+        "paid_up_capital_thb_m": 18935,
+        "par_value_thb": 1.0,
+        "net_profit_margin_pct": 7.35
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 18,
+          "snippet": "Total Revenue (Baht Mil.) 44,963 37,862 36,381"
+        },
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 18,
+          "snippet": "Net Profit (Loss) (Baht Mil.) 4,305 2,425 2,673"
+        },
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 18,
+          "snippet": "Earnings pr share (Baht) 0.170 0.076 0.106"
+        },
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 18,
+          "snippet": "Paid-up Capital (Baht Mil.) 18,935 18,935 18,935"
+        }
+      ]
+    },
+    {
+      "id": "E52",
+      "company_id": "tpi-polene",
+      "event_type": "FY2025 annual report: Leophairatana family group holds 64.93%; free float 32.29% at March 2025",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-04-20",
+      "date_as_of": "Annual report published 2026-04-20; financial year ended 2025-12-31; top shareholders at 2025-12-30, free float at 2025-03-31 and paid-up capital at 2025-12-31",
+      "title_original": "TPI Polene Public Company Limited Annual Registration Statement / Annual Report 2025 (56-1 One Report)",
+      "summary_en": "At 30 December 2025 Leophairatana Enterprises held 4,794,734,490 shares (25.32%) and Thai Petrochemical Industry held 4,779,396,070 shares (25.24%). The annual report states that the Leophairatana family group held a combined 64.93% and that minority shareholders (free float) were 21,561 persons or 32.29% as of 31 March 2025. At 31 December 2025 paid-up capital was THB 18,935.235m in 18,935,235,000 ordinary shares at THB 1 par.",
+      "magnitude_text": "Leophairatana Enterprises 4,794,734,490 shares = 25.32% and Thai Petrochemical Industry 4,779,396,070 shares = 25.24% (both stated, as of 30 December 2025). The Leophairatana family group held 64.93% (stated) and free float was 32.29% across 21,561 persons at 31 March 2025 (stated). Paid-up capital THB 18,935.235m = 18,935,235,000 shares at THB 1 par (stated).",
+      "magnitude_pct": 64.93,
+      "magnitude_basis": "shares outstanding (family group holding, stated)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English Annual Registration Statement / Annual Report 2025 (56-1 One Report) PDF pp.108 and 109 checked; page references are PDF pages.",
+      "thesis_effect": "neutral",
+      "source_url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+      "source_type": "SET annual registration statement (56-1 One Report)",
+      "structured_fields": {
+        "shareholder_date": "2025-12-30",
+        "free_float_date": "2025-03-31",
+        "capital_date": "2025-12-31",
+        "leophairatana_enterprises_shares": 4794734490,
+        "leophairatana_enterprises_pct": 25.32,
+        "thai_petrochemical_shares": 4779396070,
+        "thai_petrochemical_pct": 25.24,
+        "family_group_pct": 64.93,
+        "free_float_persons": 21561,
+        "free_float_pct": 32.29,
+        "shares_outstanding": 18935235000,
+        "paid_up_capital_thb_m": 18935.235,
+        "par_value_thb": 1
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 108,
+          "snippet": "Top 10 major shareholders as at 30 December 2025 (latest closing date):"
+        },
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 108,
+          "snippet": "Leophairatana Enterprises Co., Ltd"
+        },
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 108,
+          "snippet": "4,794,734,490.00 4,779,396,070.00"
+        },
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 108,
+          "snippet": "25.32 25.24"
+        },
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 108,
+          "snippet": "Leophairatana Enterprise Co., Ltd. and Thai Petrochemical Industry Co., Ltd. holding 25.32% and 25.24% shares in the Company respectively."
+        },
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 108,
+          "snippet": "The number of minority shareholders (Free Float) is 21,561 persons, representing 32.29% as of March 31, 2025."
+        },
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 109,
+          "snippet": "hold a combined shareholding of 64.93% of the total number of shares"
+        },
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 109,
+          "snippet": "Paid-up capital is Baht 18,935.235 million consisting"
+        },
+        {
+          "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+          "page": 109,
+          "snippet": "of 18,935,235,000 ordinary shares, at the par value of Baht 1 each."
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "tpipl-kaeng-khoi-cement",
+        "company_id": "tpi-polene",
+        "name": "Kaeng Khoi cement plant",
+        "location": "Kaeng Khoi District, Saraburi Province, Thailand",
+        "asset_type": "Cement plant, four production lines, 13.5m tonnes per year capacity",
+        "source": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+        "source_note": "Annual Registration Statement / Annual Report 2025, PDF p.64: cement production plant with four production lines in Kaeng Khoi District, Saraburi Province, capacity 13.5 million tons per year. The filing gives no coordinates; asset recorded with no coordinates and not geocoded.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+            "page": 64,
+            "snippet": "Cement production plant with four production lines is located in Kaeng Khoi District, Saraburi Province, with a total production capacity of 13.5 million tons per year."
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      }
+    },
+    {
+      "asset": {
+        "id": "tpipl-rayong-petrochemical",
+        "company_id": "tpi-polene",
+        "name": "Rayong LDPE/EVA plants",
+        "location": "IRPC petrochemical production centre, Rayong Province, Thailand",
+        "asset_type": "Two LDPE/EVA resin plants, 158,000 tonnes per year combined capacity",
+        "source": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+        "source_note": "Annual Registration Statement / Annual Report 2025, PDF p.77: two LDPE plastic resin factories within IRPC's petrochemical production center in Rayong Province, combined capacity about 158,000 tons per year. The filing gives no coordinates; asset recorded with no coordinates and not geocoded.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://www.tpipolene.co.th/en/investment-en/investmentdocument-en/56-1-one-report?download=1364:annual-registration-statement-annual-report-56-1-one-report-2025",
+            "page": 77,
+            "snippet": "The Company operates two LDPE plastic resins factories, covering an area of 42.5 rai within IRPC’s petrochemical production center in Rayong Province."
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

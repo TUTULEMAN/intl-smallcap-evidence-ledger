@@ -1,0 +1,226 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "wacker-neuson",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "wacker-neuson",
+    "name": "Wacker Neuson SE",
+    "local_name": "Wacker Neuson SE",
+    "ticker": "WAC",
+    "exchange": "Xetra (SDAX)",
+    "country": "Germany",
+    "region": "Europe",
+    "sector": "Compact construction equipment",
+    "lifecycle": "Grower / cyclical",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "1,721.9",
+      "unit": "EUR m",
+      "as_of": "2025-12-31",
+      "source": "https://wackerneusongroup.com/fileadmin/general/downloads-en/03_ir/01_annual-reports/2025/wns_gb_2025_en.pdf",
+      "note": "Annual Report 2025 (prior year EUR 1,026.8m)"
+    },
+    "free_float": {
+      "value": null,
+      "note": "not checked"
+    },
+    "thesis": "Family-controlled compact-equipment maker at about EUR 1.7bn market cap; margin recovery from cost actions after the 2024-25 downcycle.",
+    "kill_criteria": [
+      "EBIT margin stays below 6.5% through 2026.",
+      "Dealer inventories stay elevated.",
+      "Free cash flow turns negative or net debt to EBITDA rises above the covenant level."
+    ],
+    "assets": [
+      "wackerneuson-reichertshofen"
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E25",
+      "company_id": "wacker-neuson",
+      "event_type": "Guidance cut for FY2024",
+      "category": "Guidance credibility",
+      "decisions": [
+        "Exit"
+      ],
+      "date": "2024-07-17",
+      "date_as_of": "Release date",
+      "title_original": "Wacker Neuson Group: half-year 2024 results lower due to weak market compared to previous year - revised guidance for the fiscal year 2024",
+      "summary_en": "Revenue guidance cut to EUR 2,300-2,400m from EUR 2,400-2,600m; EBIT margin cut to 6.0-7.0% from 8.0-9.0%; capex cut to about EUR 100m from EUR 120m. H1 2024 revenue fell 11.8% and EBIT fell 52.6%.",
+      "magnitude_text": "Revenue midpoint cut 6.0% (EUR 2,500m to EUR 2,350m); EBIT margin midpoint cut 2.0 percentage points (8.5% to 6.5%) (derived from stated ranges).",
+      "magnitude_pct": 2.0,
+      "magnitude_basis": "EBIT margin guidance midpoint (percentage points)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Company news page, fetched and checked.",
+      "thesis_effect": "breaks",
+      "source_url": "https://wackerneusongroup.com/en/wacker-neuson-group/presse-und-news/news-display-en/wacker-neuson-group-half-year-2024-results-lower-due-to-weak-market-compared-to-previous-year-revised-guidance-for-the-fiscal-year-2024",
+      "source_type": "Company press release"
+    },
+    {
+      "id": "E26",
+      "company_id": "wacker-neuson",
+      "event_type": "Guidance narrowed for FY2025",
+      "category": "Guidance credibility",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2025-11-13",
+      "date_as_of": "Release date",
+      "title_original": "Wacker Neuson Group improves further in the third quarter and narrows the guidance for the financial year 2025",
+      "summary_en": "Revenue guidance narrowed to EUR 2,150-2,250m from EUR 2,100-2,300m; EBIT margin narrowed to 6.5-6.8% from 6.5-7.5%; capex about EUR 80m. The release cites US tariffs and Nexperia supply-chain risk.",
+      "magnitude_text": "EBIT margin top of range cut 0.7 percentage points (7.5% to 6.8%); revenue range narrowed around the same midpoint (derived).",
+      "magnitude_pct": 0.7,
+      "magnitude_basis": "EBIT margin guidance ceiling (percentage points)",
+      "magnitude_derived": true,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "Company news page, fetched and checked.",
+      "thesis_effect": "watch",
+      "source_url": "https://wackerneusongroup.com/en/wacker-neuson-group/presse-und-news/news-display-en/wacker-neuson-group-verbessert-sich-im-dritten-quartal-weiter-und-praezisiert-die-jahresprognose-2025",
+      "source_type": "Company press release"
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "wackerneuson-reichertshofen",
+        "company_id": "wacker-neuson",
+        "name": "Reichertshofen plant",
+        "location": "Wackerstrasse 6, 85084 Reichertshofen, Germany",
+        "asset_type": "Compact equipment plant",
+        "source": "https://www.wackerneuson.co.uk/about-us/our-production-sites/reichertshofen-site",
+        "source_note": "Official production site page: 102,000 square metre facility.",
+        "geocode_query": "Wackerstrasse 6, 85084 Reichertshofen, Germany"
+      },
+      "check": {
+        "status": "checked",
+        "geocoded": {
+          "lat": 48.6518202,
+          "lon": 11.4779145,
+          "matched": "Wacker Neuson, 6, Wackerstraße, Gotteshofen, Agelsberg, Reichertshofen, Landkreis Pfaffenhofen an der Ilm, Bayern, 85084, Deutschland",
+          "source": "OpenStreetMap Nominatim (ODbL)",
+          "query": "Wackerstrasse 6, 85084 Reichertshofen, Germany"
+        },
+        "lat": 48.6518202,
+        "lon": 11.4779145,
+        "point_source": "OpenStreetMap Nominatim (ODbL)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 107,
+          "scenes_under_30pct_cloud": 25,
+          "count_capped": false,
+          "pages_fetched": 2,
+          "latest_scene": {
+            "id": "S2C_32UPU_20261226_0_L2A",
+            "datetime": "2026-12-26T10:27:28.312000Z",
+            "cloud_cover": 97.325796,
+            "platform": "sentinel-2c"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2B_32UPV_20260929_0_L2A",
+            "datetime": "2026-09-29T10:17:14.817000Z",
+            "cloud_cover": 0.003393,
+            "platform": "sentinel-2b"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 406,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 5,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 26,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-01-27"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 22,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            },
+            {
+              "month": "2026-03",
+              "scenes": 34,
+              "clear_scenes": 11,
+              "latest_clear_date": "2026-03-20"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 38,
+              "clear_scenes": 18,
+              "latest_clear_date": "2026-04-30"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 36,
+              "clear_scenes": 17,
+              "latest_clear_date": "2026-05-30"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 36,
+              "clear_scenes": 10,
+              "latest_clear_date": "2026-06-28"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 39,
+              "clear_scenes": 20,
+              "latest_clear_date": "2026-07-31"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 36,
+              "clear_scenes": 19,
+              "latest_clear_date": "2026-08-30"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 36,
+              "clear_scenes": 16,
+              "latest_clear_date": "2026-09-29"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 36,
+              "clear_scenes": 19,
+              "latest_clear_date": "2026-10-29"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 35,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-11-05"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 32,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-12-16"
+            }
+          ],
+          "latest_clear_date": "2026-12-16",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 36,
+            "our_scenes_in_window": 36,
+            "our_clear_scenes": 1,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

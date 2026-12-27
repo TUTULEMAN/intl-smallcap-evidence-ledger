@@ -1,0 +1,549 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "cembre",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "cembre",
+    "name": "Cembre S.p.A.",
+    "local_name": "Cembre S.p.A.",
+    "ticker": "CMB",
+    "exchange": "Euronext STAR Milan",
+    "country": "Italy",
+    "region": "Europe",
+    "sector": "Electrical connectors and tools",
+    "lifecycle": "Mature / quality compounder",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "1324.30",
+      "unit": "EUR m",
+      "as_of": "2026-12-23",
+      "source": "https://www.borsaitaliana.it/borsa/azioni/scheda/IT0001128047-MTAA.html?lang=it",
+      "note": "Borsa Italiana official stock page for Cembre (CMB; ISIN IT0001128047; Euronext STAR Milan), read on 26 December 2026, shows 23 December 2026 closing price EUR 77.90 and official market capitalisation EUR 1,324,300,000. The Borsa Italiana page is the exchange's own page; no aggregator or third-party quote page is used. The page's latest contract was 23 December 2026 at 17:35:29 and 26 December 2026 is a Saturday; no later session was shown on the official page when read. Multiplication: 17,000,000 ordinary shares x EUR 77.90 = EUR 1,324,300,000 = EUR 1,324.30 million, equal to the official market capitalisation. The page shows the ordinary shares as 17,000,000 and the official market capitalisation matches the multiplication.",
+      "value_check": {
+        "price_local": 77.9,
+        "price_as_of": "2026-12-23",
+        "share_count": 17000000,
+        "rounding_m": 0.01
+      }
+    },
+    "share_count": {
+      "value": 17000000,
+      "unit": "shares",
+      "as_of": "2025-12-31",
+      "source": "https://cdn.cembre.com/en/documents/cembre-2026-cg-report",
+      "note": "Cembre 2026 corporate governance report (PDF p.5) table shows 17,000,000 ordinary shares with voting rights, par value EUR 0.52, listed on Euronext Milan/STAR segment; Annual report 2025 (PDF p.158) states share capital of EUR 8,840 thousand made up of 17 million ordinary shares with par value EUR 0.52 each, fully subscribed and paid, and 185,041 treasury shares (1.09%) at 31 December 2025. One class of ordinary shares; the treasury shares are included in the 17,000,000 issued count and the Borsa Italiana market capitalisation uses all 17,000,000 shares."
+    },
+    "controlling_holder": {
+      "name": "Lysne S.p.A. (controlled by the Rosani family) 51.5696% = 8,766,832 shares",
+      "stake_pct": "51.57%",
+      "as_of": "2025-12-31",
+      "source": "https://cdn.cembre.com/en/documents/cembre-2026-cg-report",
+      "note": "Cembre corporate governance report 2025 (PDF p.5): the issuer is controlled by Lysne S.p.A., with 51.5696% of ordinary capital and voting capital; Lysne is owned by the Rosani family and no entity controls Lysne. The report table (PDF p.6) lists Lysne S.p.A. 51.5696%, Giovanni Rosani 8.5294% and Sara Rosani 8.6471% of ordinary and voting capital. On 17,000,000 shares: Lysne 8,766,832 shares, Giovanni Rosani 1,449,998 shares and Sara Rosani 1,470,007 shares. Treasury shares 185,041 (1.09%) at 31 December 2025 (Annual report 2025 PDF p.19)."
+    },
+    "free_float": {
+      "value": "30.17%",
+      "as_of": "2025-12-31",
+      "source": "https://cdn.cembre.com/en/documents/cembre-2026-cg-report",
+      "note": "Cembre corporate governance report 2025 (PDF p.5-6): Lysne S.p.A. 51.5696%, Giovanni Rosani 8.5294%, Sara Rosani 8.6471% of ordinary capital and voting capital. Annual report 2025 (PDF p.19) reports 185,041 treasury shares (1.09%) at 31 December 2025. Non-public block = Lysne 8,766,832 + Giovanni Rosani 1,449,998 + Sara Rosani 1,470,007 + treasury 185,041 = 11,871,878 shares = 69.83% of 17,000,000. Free float = 17,000,000 - 11,871,878 = 5,128,122 shares = 30.17%. Check: 69.83% + 30.17% = 100.00%. The Rosani family controls Lysne S.p.A., so the three family-related holdings are counted in the non-public block; no separate free-float percentage is published."
+    },
+    "ownership_check": {
+      "free_float_shares": 5128122,
+      "non_public_shares": 11871878,
+      "total_shares": 17000000,
+      "non_public_pct": 69.83,
+      "controlling_holder_shares": 8766832,
+      "controlling_holder_pct": 51.57,
+      "rounding_pp": 0.01
+    },
+    "listing_check": {
+      "status": "Listed on Euronext STAR Milan (CMB); no suspension, delisting notice or takeover offer found",
+      "as_of": "2026-12-26",
+      "source": "https://www.borsaitaliana.it/borsa/azioni/scheda/IT0001128047-MTAA.html?lang=it",
+      "note": "Borsa Italiana official stock page for CMB (ISIN IT0001128047) read on 26 December 2026 shows the STAR segment and latest contract 23 December 2026 at 17:35:29; the corporate governance report (PDF p.5) lists ordinary shares on Euronext Milan/STAR segment and the 9M 2026 press release states the company is listed on the Star segment. No suspension or delisting indicator was shown on the Borsa Italiana page, and no suspension, delisting or takeover offer notice was found on the Borsa Italiana page or the Cembre investor relations page read on 26 December 2026."
+    },
+    "thesis": "Cembre makes electrical connectors, terminals and installation tools. FY2025 revenue was EUR 244.3 million (+6.3%), EBITDA EUR 73,864 thousand (30.2% margin) and net profit EUR 46,645 thousand (19.1% margin); 9M 2026 revenue grew 15.4% to EUR 207,637 thousand, EBITDA margin reached 32.8% and net profit grew 27.4% to EUR 40,968 thousand, while net financial position was negative EUR 21,191 thousand (net debt) versus negative EUR 0.5 million at 31 December 2025. Lysne S.p.A. controls 51.5696% and free float is 30.17%; the case depends on sustaining high margins and cash generation under concentrated family control.",
+    "kill_criteria": [
+      "Revenue growth turns negative or the 9M 2026 EBITDA margin of 32.8% falls below the 2025 full-year 30.2% on a full-year basis, or net profit growth stalls.",
+      "Net debt of EUR 21,191 thousand at 30 September 2026 rises further or capex and acquisitions absorb cash without matching EBITDA contribution, or raw material and energy costs compress margins.",
+      "Control by Lysne S.p.A. at 51.5696% leads to related-party transactions or capital allocation against minorities, or the 30.17% free float creates liquidity or overhang risk."
+    ],
+    "assets": [
+      "cembre-brescia-plant",
+      "cembre-curdworth-factory"
+    ],
+    "not_verified": "Borsa Italiana official page read on 26 December 2026 showed the latest contract on 23 December 2026 and the official market capitalisation EUR 1,324,300,000; the page did not show a 24 December 2026 session. No dedicated Consob suspension or takeover certificate was downloaded; the listing check uses the Borsa Italiana official page, the company corporate governance report, the 9M 2026 press release and the company investor relations page read on 26 December 2026. The 2025 corporate governance report gives the ownership percentages; the free-float percentage 30.17% is calculated from those holdings and treasury shares, not a separately published free-float figure. No coordinates are published for the Brescia or Curdworth plants, so both assets are not geocoded.",
+    "pdf_citations": [
+      {
+        "url": "https://cdn.cembre.com/en/documents/cembre-2026-cg-report",
+        "page": 5,
+        "pdf_page": 5,
+        "snippet": "controlled by Lysne S.p.A., a company with registered office in Brescia, with a 51.5696% share"
+      },
+      {
+        "url": "https://cdn.cembre.com/en/documents/cembre-2026-cg-report",
+        "page": 6,
+        "pdf_page": 6,
+        "snippet": "Lysne S.p.A. Lysne S.p.A. 51.5696 51.5696 Giovanni Rosani Giovanni Rosani 8.5294 8.5294 Sara Rosani Sara Rosani 8.6471 8.6471"
+      },
+      {
+        "url": "https://cdn.cembre.com/en/documents/annual-financial-report-2025",
+        "page": 19,
+        "pdf_page": 19,
+        "snippet": "the number of own shares held by Cembre S.p.A. was 185,041, corresponding to 1.09% of its capital stock"
+      }
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E98",
+      "company_id": "cembre",
+      "event_type": "Listing status, price, share count and ownership: CMB listed on Euronext STAR Milan at EUR 77.90 on 23 December 2026; official market cap EUR 1,324,300,000; Lysne 51.5696%; free float 30.17%",
+      "category": "Listing and ownership",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-12-23",
+      "date_as_of": "Borsa Italiana official CMB stock page read 2026-12-26; 2026 corporate governance report and Annual report 2025 (PDFs)",
+      "filing_date": "2026-03-13",
+      "fiscal_year_end": "2026-12-31",
+      "period_end_date": "2025-12-31",
+      "title_original": "Borsa Italiana official CMB stock page (read 26 December 2026); Cembre 2026 corporate governance report; Cembre Annual report 2025",
+      "summary_en": "Listing check first: Cembre S.p.A. (Borsa Italiana: CMB; ISIN IT0001128047) is listed on the Euronext STAR Milan segment. Borsa Italiana's official stock page read on 26 December 2026 shows 23 December 2026 closing price EUR 77.90 and official market capitalisation EUR 1,324,300,000. The page shows 17,000,000 ordinary shares: 17,000,000 x EUR 77.90 = EUR 1,324,300,000. No suspension, delisting notice or takeover offer was found on the Borsa Italiana page and the Cembre investor relations page checked. Share capital is 17,000,000 ordinary shares of EUR 0.52 par value in one class; 185,041 treasury shares (1.09%) were held at 31 December 2025. Lysne S.p.A. controls 51.5696% = 8,766,832 shares; Giovanni Rosani holds 8.5294% = 1,449,998 shares and Sara Rosani 8.6471% = 1,470,007 shares. Non-public block including treasury = 11,871,878 shares = 69.83%; free float = 5,128,122 shares = 30.17%. Check: 69.83% + 30.17% = 100.00%.",
+      "magnitude_text": "Listed on Euronext STAR Milan at EUR 77.90 on 23 December 2026; official market cap EUR 1,324,300,000; 17,000,000 shares, par EUR 0.52; Lysne 51.5696% = 8,766,832 shares; Giovanni Rosani 8.5294% = 1,449,998; Sara Rosani 8.6471% = 1,470,007; non-public 69.83% = 11,871,878 shares, free float 30.17% = 5,128,122 shares.",
+      "magnitude_pct": 30.17,
+      "magnitude_basis": "Free float 5,128,122 / 17,000,000 = 30.17%; non-public 69.83%; controller Lysne S.p.A. 51.5696%",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Borsa Italiana official CMB stock page read on 26 December 2026 for listing, latest contract 23 December 2026 price EUR 77.90 and official market capitalisation EUR 1,324,300,000. Cembre corporate governance report 2025 read: share table (PDF p.5) and ownership table (PDF p.6). Cembre Annual report 2025 read: treasury shares (PDF p.19) and share capital (PDF p.158). Cembre investor relations page checked on 26 December 2026.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.borsaitaliana.it/borsa/azioni/scheda/IT0001128047-MTAA.html?lang=it",
+      "source_type": "Borsa Italiana official stock page (HTML) with Cembre corporate governance report and Annual report 2025 (PDFs)",
+      "extra_sources": [
+        {
+          "label": "Cembre corporate governance report 2025 (PDF)",
+          "url": "https://cdn.cembre.com/en/documents/cembre-2026-cg-report",
+          "date": "2026-03-13"
+        },
+        {
+          "label": "Cembre Annual report 2025 (PDF)",
+          "url": "https://cdn.cembre.com/en/documents/annual-financial-report-2025",
+          "date": "2026-03-13"
+        }
+      ],
+      "structured_fields": {
+        "closing_price_eur": 77.9,
+        "price_date": "2026-12-23",
+        "checked_date": "2026-12-26",
+        "shares_outstanding": 17000000,
+        "par_value_eur": 0.52,
+        "official_market_cap_eur": 1324300000,
+        "computed_market_cap_eur_m": 1324.3,
+        "treasury_shares": 185041,
+        "treasury_pct": 1.09,
+        "controller_pct": 51.5696,
+        "controller_shares": 8766832,
+        "giovanni_rosani_pct": 8.5294,
+        "giovanni_rosani_shares": 1449998,
+        "sara_rosani_pct": 8.6471,
+        "sara_rosani_shares": 1470007,
+        "non_public_shares": 11871878,
+        "non_public_pct": 69.83,
+        "free_float_shares": 5128122,
+        "free_float_pct": 30.17,
+        "ownership_sum_pct": 100.0
+      },
+      "pdf_citations": [
+        {
+          "url": "https://cdn.cembre.com/en/documents/cembre-2026-cg-report",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "Ordinary shares (voting right increase not provided for) 17,000,000 17,000,000 0.52 Euronext Milan/STAR segment"
+        },
+        {
+          "url": "https://cdn.cembre.com/en/documents/cembre-2026-cg-report",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "controlled by Lysne S.p.A., a company with registered office in Brescia, with a 51.5696% share"
+        },
+        {
+          "url": "https://cdn.cembre.com/en/documents/cembre-2026-cg-report",
+          "page": 6,
+          "pdf_page": 6,
+          "snippet": "Lysne S.p.A. Lysne S.p.A. 51.5696 51.5696 Giovanni Rosani Giovanni Rosani 8.5294 8.5294 Sara Rosani Sara Rosani 8.6471 8.6471"
+        },
+        {
+          "url": "https://cdn.cembre.com/en/documents/annual-financial-report-2025",
+          "page": 19,
+          "pdf_page": 19,
+          "snippet": "the number of own shares held by Cembre S.p.A. was 185,041, corresponding to 1.09% of its capital stock"
+        },
+        {
+          "url": "https://cdn.cembre.com/en/documents/annual-financial-report-2025",
+          "page": 158,
+          "pdf_page": 158,
+          "snippet": "17 million ordinary shares with a par value of €0.52 each, fully subscribed and paid-up. At 31 December 2025, CEMBRE S.p.A. held 185,041 treasury shares, corresponding to 1.09% of its capital stock"
+        }
+      ]
+    },
+    {
+      "id": "E99",
+      "company_id": "cembre",
+      "event_type": "9M 2026 results: revenue EUR 207,637 thousand +15.4%, EBITDA EUR 68,112 thousand 32.8% margin, net profit EUR 40,968 thousand +27.4%, net debt EUR 21,191 thousand",
+      "category": "Financial results",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-11-12",
+      "date_as_of": "9M 2026 interim report press release dated 2026-11-12 for nine months ended 2026-09-30",
+      "filing_date": "2026-11-12",
+      "fiscal_year_end": "2026-12-31",
+      "period_end_date": "2026-09-30",
+      "title_original": "CEMBRE - The Board of Directors has approved the Interim Report on Operations as at September 30, 2026 (press release, 12 November 2026)",
+      "summary_en": "Cembre's 9M 2026 press release reports revenues from sales of EUR 207,637 thousand versus EUR 179,864 thousand in 9M 2025 (+15.4%), EBITDA of EUR 68,112 thousand versus EUR 55,440 thousand (+22.9%; margin 32.8% versus 30.8%), EBIT of EUR 56,053 thousand versus EUR 44,889 thousand (+24.9%; margin 27.0% versus 25.0%) and net profit of EUR 40,968 thousand versus EUR 32,150 thousand (+27.4%; margin 19.7% versus 17.9%). Net financial position at 30 September 2026 was negative EUR 21,191 thousand (net debt) versus negative EUR 6,817 thousand at 30 September 2025 and negative EUR 0.5 million at 31 December 2025.",
+      "magnitude_text": "9M 2026 (nine months ended 30 September 2026): revenues EUR 207,637 thousand vs EUR 179,864 thousand, +15.4%; EBITDA EUR 68,112 thousand vs EUR 55,440 thousand, +22.9%, margin 32.8% vs 30.8%; EBIT EUR 56,053 thousand vs EUR 44,889 thousand, +24.9%, margin 27.0% vs 25.0%; net profit EUR 40,968 thousand vs EUR 32,150 thousand, +27.4%, margin 19.7% vs 17.9%; net debt EUR 21,191 thousand at 30 September 2026 vs EUR 6,817 thousand at 30 September 2025 and EUR 0.5 million at 31 December 2025.",
+      "magnitude_pct": 15.4,
+      "magnitude_basis": "Revenues EUR 207,637 thousand vs EUR 179,864 thousand = +15.4%; EBITDA +22.9%; EBIT +24.9%; net profit +27.4%",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Cembre 9M 2026 press release read: results table and listing statement (PDF p.1); narrative and net financial position (PDF p.2). Amounts are EUR thousand unless stated. The release is dated 12 November 2026 and reports the interim report as at 30 September 2026.",
+      "thesis_effect": "confirms",
+      "source_url": "https://cdn.cembre.com/en/documents/the-board-of-directors-has-approved-the-interim-report-on-operations-as-at-september-30-2026",
+      "source_type": "Cembre 9M 2026 press release (PDF)",
+      "extra_sources": [],
+      "structured_fields": {
+        "revenue_9m_eur_k": 207637,
+        "prior_revenue_9m_eur_k": 179864,
+        "revenue_growth_pct": 15.4,
+        "ebitda_9m_eur_k": 68112,
+        "prior_ebitda_9m_eur_k": 55440,
+        "ebitda_growth_pct": 22.9,
+        "ebitda_margin_pct": 32.8,
+        "prior_ebitda_margin_pct": 30.8,
+        "ebit_9m_eur_k": 56053,
+        "prior_ebit_9m_eur_k": 44889,
+        "ebit_growth_pct": 24.9,
+        "ebit_margin_pct": 27.0,
+        "prior_ebit_margin_pct": 25.0,
+        "net_profit_9m_eur_k": 40968,
+        "prior_net_profit_9m_eur_k": 32150,
+        "net_profit_growth_pct": 27.4,
+        "net_profit_margin_pct": 19.7,
+        "prior_net_profit_margin_pct": 17.9,
+        "net_debt_9m_eur_k": 21191,
+        "net_debt_9m_prior_eur_k": 6817,
+        "net_debt_fy_eur_m": 0.5,
+        "prior_period_end_date": "2025-09-30",
+        "prior_fiscal_year_end_date": "2025-12-31"
+      },
+      "pdf_citations": [
+        {
+          "url": "https://cdn.cembre.com/en/documents/the-board-of-directors-has-approved-the-interim-report-on-operations-as-at-september-30-2026",
+          "page": 1,
+          "pdf_page": 1,
+          "snippet": "Revenues from sales 207,637 100 179,864 100 15.4%"
+        },
+        {
+          "url": "https://cdn.cembre.com/en/documents/the-board-of-directors-has-approved-the-interim-report-on-operations-as-at-september-30-2026",
+          "page": 1,
+          "pdf_page": 1,
+          "snippet": "Gross operating profit (Ebitda) 68,112 32.8 55,440 30.8 22.9%"
+        },
+        {
+          "url": "https://cdn.cembre.com/en/documents/the-board-of-directors-has-approved-the-interim-report-on-operations-as-at-september-30-2026",
+          "page": 1,
+          "pdf_page": 1,
+          "snippet": "Net profit 40,968 19.7 32,150 17.9 27.4%"
+        },
+        {
+          "url": "https://cdn.cembre.com/en/documents/the-board-of-directors-has-approved-the-interim-report-on-operations-as-at-september-30-2026",
+          "page": 2,
+          "pdf_page": 2,
+          "snippet": "The consolidated net financial position as at 30 September 2026, amounting to a negative €21.2 million, decreased compared to 31 December 2025, when it amounted to a negative €0.5 million"
+        }
+      ]
+    },
+    {
+      "id": "E100",
+      "company_id": "cembre",
+      "event_type": "FY2025 results and plants: revenue EUR 244.3m +6.3%, EBITDA EUR 73,864 thousand 30.2% margin, net profit EUR 46,645 thousand; Brescia and Curdworth factories",
+      "category": "Financial results and assets",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-03-13",
+      "date_as_of": "Annual report 2025 and 2025 results presentation for year ended 2025-12-31",
+      "filing_date": "2026-03-13",
+      "fiscal_year_end": "2025-12-31",
+      "period_end_date": "2025-12-31",
+      "title_original": "Cembre Annual report 2025 and 2025 results presentation",
+      "summary_en": "Cembre's FY2025 Annual report reports consolidated revenues of EUR 244.3 million, up 6.3% over 2024; EBITDA of EUR 73,864 thousand, a 30.2% margin, up 11.6% from EUR 66,177 thousand and a 28.8% margin in 2024; and net profit of EUR 46,645 thousand, a 19.1% margin, up 9.5% from EUR 42,590 thousand in 2024. The company manufactures products at its Brescia production facility in Italy and at the Cembre Ltd factory in Curdworth, near Birmingham, United Kingdom; both are named plants, recorded without coordinates.",
+      "magnitude_text": "FY2025 (year ended 31 December 2025): revenue EUR 244.3m, +6.3% vs 2024; EBITDA EUR 73,864 thousand, 30.2% margin, +11.6% vs EUR 66,177 thousand and 28.8% margin in 2024; net profit EUR 46,645 thousand, 19.1% margin, +9.5% vs EUR 42,590 thousand in 2024; plants in Brescia and Curdworth.",
+      "magnitude_pct": 6.3,
+      "magnitude_basis": "Revenue EUR 244.3m vs 2024, +6.3%; EBITDA EUR 73,864 thousand vs EUR 66,177 thousand, +11.6%; net profit EUR 46,645 thousand vs EUR 42,590 thousand, +9.5%",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Cembre Annual report 2025 read: consolidated results (PDF p.5 and PDF p.7); Curdworth production facility (PDF p.39); Brescia production site expansion (PDF p.48). Cembre 2025 results presentation read: Brescia production facility (PDF p.11); Curdworth factory (PDF p.12). Amounts are EUR thousand unless stated.",
+      "thesis_effect": "confirms",
+      "source_url": "https://cdn.cembre.com/en/documents/annual-financial-report-2025",
+      "source_type": "Cembre Annual report 2025 and 2025 results presentation (PDFs)",
+      "extra_sources": [
+        {
+          "label": "Cembre 2025 results presentation (PDF)",
+          "url": "https://cdn.cembre.com/en/documents/results-of-financial-year-2025",
+          "date": "2026-03-24"
+        }
+      ],
+      "structured_fields": {
+        "revenue_fy_eur_m": 244.3,
+        "revenue_growth_pct": 6.3,
+        "ebitda_fy_eur_k": 73864,
+        "ebitda_margin_pct": 30.2,
+        "ebitda_growth_pct": 11.6,
+        "prior_ebitda_fy_eur_k": 66177,
+        "prior_ebitda_margin_pct": 28.8,
+        "net_profit_fy_eur_k": 46645,
+        "net_profit_margin_pct": 19.1,
+        "net_profit_growth_pct": 9.5,
+        "prior_net_profit_fy_eur_k": 42590,
+        "fy_year": 2025,
+        "prior_year": 2024,
+        "prior_fiscal_year_end_date": "2024-12-31"
+      },
+      "pdf_citations": [
+        {
+          "url": "https://cdn.cembre.com/en/documents/annual-financial-report-2025",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "Consolidated revenues reached €244.3 million, an increase of 6.3.% over 2024"
+        },
+        {
+          "url": "https://cdn.cembre.com/en/documents/annual-financial-report-2025",
+          "page": 7,
+          "pdf_page": 7,
+          "snippet": "Gross operating profit for the period amounted to €73,864 thousand, representing a 30.2% margin on sales, up 11.6% on 2024 when it amounted to €66,177 thousand, representing a 28.8%"
+        },
+        {
+          "url": "https://cdn.cembre.com/en/documents/annual-financial-report-2025",
+          "page": 7,
+          "pdf_page": 7,
+          "snippet": "Consolidated net profit for the year amounted to €46,645 thousand, representing a 19.1% margin on sales, up by 9.5% compared to 2024, when it amounted to €42,590 thousand"
+        },
+        {
+          "url": "https://cdn.cembre.com/en/documents/annual-financial-report-2025",
+          "page": 39,
+          "pdf_page": 39,
+          "snippet": "the main office, laboratories and production facility are located in Curdworth, near Birmingham"
+        },
+        {
+          "url": "https://cdn.cembre.com/en/documents/annual-financial-report-2025",
+          "page": 48,
+          "pdf_page": 48,
+          "snippet": "expansion of the Brescia production site"
+        },
+        {
+          "url": "https://cdn.cembre.com/en/documents/results-of-financial-year-2025",
+          "page": 11,
+          "pdf_page": 11,
+          "snippet": "manufactures its products in its state-of-art production facility located in Brescia"
+        },
+        {
+          "url": "https://cdn.cembre.com/en/documents/results-of-financial-year-2025",
+          "page": 12,
+          "pdf_page": 12,
+          "snippet": "CEMBRE Ltd. – Factory in Curdworth Birmingham (UK)"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "cembre-brescia-plant",
+        "company_id": "cembre",
+        "name": "Brescia production facility",
+        "location": "Brescia, Italy",
+        "asset_type": "Electrical connectors and tools plant",
+        "source": "https://cdn.cembre.com/en/documents/results-of-financial-year-2025",
+        "source_note": "Cembre 2025 results presentation (PDF p.11) states the company was founded in 1969 and manufactures its products at its production facility in Brescia, with production, warehouses and offices on a 155,000 m2 land area; Annual report 2025 (PDF p.48) records the Brescia production site and its expansion. Official Cembre locations page gives the address (Via Serenissima 9, 25135 Brescia); geocoded once with OpenStreetMap Nominatim (ODbL); point is the street centroid, not the plant polygon.",
+        "geocode_query": "Via Serenissima 9, 25135 Brescia, Italy",
+        "pdf_citations": [
+          {
+            "url": "https://cdn.cembre.com/en/documents/results-of-financial-year-2025",
+            "page": 11,
+            "pdf_page": 11,
+            "snippet": "established in 1969 and manufactures its products in its state-of-art production facility located in Brescia"
+          },
+          {
+            "url": "https://cdn.cembre.com/en/documents/annual-financial-report-2025",
+            "page": 48,
+            "pdf_page": 48,
+            "snippet": "expansion of the Brescia production site"
+          }
+        ]
+      },
+      "check": {
+        "status": "checked",
+        "geocoded": {
+          "lat": 45.5087871,
+          "lon": 10.2766492,
+          "matched": "Via Serenissima, Buffalora - Bettole, Zona Est, Brescia, Lombardia, 25135, Italia",
+          "source": "OpenStreetMap Nominatim (ODbL)",
+          "query": "Via Serenissima 9, 25135 Brescia, Italy"
+        },
+        "lat": 45.5087871,
+        "lon": 10.2766492,
+        "point_source": "OpenStreetMap Nominatim (ODbL)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 108,
+          "scenes_under_30pct_cloud": 45,
+          "count_capped": false,
+          "pages_fetched": 2,
+          "latest_scene": {
+            "id": "S2C_32TNR_20261226_0_L2A",
+            "datetime": "2026-12-26T10:28:15.287000Z",
+            "cloud_cover": 81.107092,
+            "platform": "sentinel-2c"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2C_32TNR_20261206_0_L2A",
+            "datetime": "2026-12-06T10:28:13.342000Z",
+            "cloud_cover": 0.005657,
+            "platform": "sentinel-2c"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 411,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 5,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 26,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-01-12"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 26,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-02-26"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 34,
+              "clear_scenes": 12,
+              "latest_clear_date": "2026-03-31"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 38,
+              "clear_scenes": 11,
+              "latest_clear_date": "2026-04-27"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 36,
+              "clear_scenes": 20,
+              "latest_clear_date": "2026-05-27"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 36,
+              "clear_scenes": 15,
+              "latest_clear_date": "2026-06-28"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 39,
+              "clear_scenes": 25,
+              "latest_clear_date": "2026-07-31"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 36,
+              "clear_scenes": 22,
+              "latest_clear_date": "2026-08-30"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 36,
+              "clear_scenes": 22,
+              "latest_clear_date": "2026-09-29"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 36,
+              "clear_scenes": 25,
+              "latest_clear_date": "2026-10-29"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 36,
+              "clear_scenes": 8,
+              "latest_clear_date": "2026-11-28"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 32,
+              "clear_scenes": 11,
+              "latest_clear_date": "2026-12-25"
+            }
+          ],
+          "latest_clear_date": "2026-12-25",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 36,
+            "our_scenes_in_window": 36,
+            "our_clear_scenes": 15,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    },
+    {
+      "asset": {
+        "id": "cembre-curdworth-factory",
+        "company_id": "cembre",
+        "name": "Curdworth factory",
+        "location": "Curdworth, near Birmingham, United Kingdom",
+        "asset_type": "Electrical connectors and tools plant",
+        "source": "https://cdn.cembre.com/en/documents/annual-financial-report-2025",
+        "source_note": "Cembre Annual report 2025 (PDF p.39) states that Cembre Ltd operates a site in Curdworth, near Birmingham, with main office, laboratories and production facility; the 2025 results presentation (PDF p.12) shows the CEMBRE Ltd factory in Curdworth, Birmingham. Published address found (Dunton Park, Kingsbury Road, Curdworth B76 9EB, United Kingdom); OpenStreetMap Nominatim returned no match, so not geocoded.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://cdn.cembre.com/en/documents/annual-financial-report-2025",
+            "page": 39,
+            "pdf_page": 39,
+            "snippet": "main office, laboratories and production facility are located in Curdworth, near Birmingham"
+          },
+          {
+            "url": "https://cdn.cembre.com/en/documents/results-of-financial-year-2025",
+            "page": 12,
+            "pdf_page": 12,
+            "snippet": "CEMBRE Ltd. – Factory in Curdworth Birmingham (UK)"
+          }
+        ],
+        "unchecked_reason": "published_address_not_resolved",
+        "unchecked_note": "Published site address on Cembre's locations page (Dunton Park, Kingsbury Road, Curdworth B76 9EB); OpenStreetMap Nominatim returned no match, so the plant is not geocoded."
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "published_address_not_resolved",
+        "note": "Published site address on Cembre's locations page (Dunton Park, Kingsbury Road, Curdworth B76 9EB); OpenStreetMap Nominatim returned no match, so the plant is not geocoded."
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

@@ -1,0 +1,121 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "bulten",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "bulten",
+    "name": "Bulten AB",
+    "local_name": "Bulten AB (publ)",
+    "ticker": "BULTEN",
+    "exchange": "Nasdaq Stockholm",
+    "country": "Sweden",
+    "region": "Europe",
+    "sector": "Fasteners and C-parts",
+    "lifecycle": "Mature / restructuring",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "907.7",
+      "unit": "SEK m",
+      "as_of": "2026-06-30",
+      "source": "https://storage.mfn.se/364c95f2-b4d8-4ef7-8b23-a7ecc1b9f4d3/bulten-q2-report-2026.pdf",
+      "note": "derived: 20,988,000 shares x SEK 43.25 close, both in Q2 2026 report"
+    },
+    "free_float": {
+      "value": null,
+      "note": "not checked (largest holder Volito AB 24.8% at 2026-06-30 per Q2 2026 report)"
+    },
+    "thesis": "Post-divestment Bulten is a smaller, higher-margin C-parts and precision-fastener group with net cash after a SEK ~1.06bn write-down.",
+    "kill_criteria": [
+      "Continuing operations' margin falls back below about 6 percent.",
+      "Remaining net cash is spent without a clear return.",
+      "Quality problems or customer losses in the retained operations."
+    ],
+    "assets": [
+      "bulten-hallstahammar"
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E29",
+      "company_id": "bulten",
+      "event_type": "Divestment of European automotive contract manufacturing; impairment",
+      "category": "Corporate action",
+      "decisions": [
+        "Exit"
+      ],
+      "date": "2026-07-09",
+      "date_as_of": "Binding agreement announced; completed 2026-10-01",
+      "title_original": "Bulten enters into binding agreement to divest European automotive contract manufacturing operations to Maelir AB",
+      "summary_en": "Bulten agreed to divest its European automotive contract manufacturing operations to Maelir AB and completed the sale on 2026-10-01. Q2 2026 results record an impairment of about SEK 1,060m.",
+      "magnitude_text": "Enterprise value about SEK 484m (EUR 44.5m) = 53.3% of market cap of SEK 907.7m at 2026-06-30; impairment about SEK 1,060m = 116.8% of that market cap (derived). Divested business 2025 net sales about SEK 1,900m, about 1,000 employees.",
+      "magnitude_pct": 116.8,
+      "magnitude_basis": "market cap (impairment, derived)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Q2 2026 and Q3 2026 reports (MFN storage PDFs) fetched and checked.",
+      "thesis_effect": "breaks",
+      "source_url": "https://storage.mfn.se/364c95f2-b4d8-4ef7-8b23-a7ecc1b9f4d3/bulten-q2-report-2026.pdf",
+      "source_type": "Company interim report",
+      "extra_sources": [
+        {
+          "label": "Bulten press release, 9 July 2026 (enterprise value SEK 484m / EUR 44.5m, net sales SEK 1,900m, 1,000 employees)",
+          "url": "https://www.bulten.com/en/news/press-releases?slug=bulten-enters-into-binding-agreement-to-divest-european-automotive-contract-manufacturing-operations-to-maelir-ab",
+          "date": "2026-07-09"
+        }
+      ]
+    },
+    {
+      "id": "E30",
+      "company_id": "bulten",
+      "event_type": "AGM: dividend suspended; buyback and issue authorisations",
+      "category": "Capital allocation",
+      "decisions": [
+        "Exit",
+        "Trim"
+      ],
+      "date": "2026-04-23",
+      "date_as_of": "AGM date",
+      "title_original": "Press release from the Annual General Meeting of Bulten AB, April 23, 2026",
+      "summary_en": "AGM resolved no dividend for FY2025 (FY2024: SEK 2.75 per share). It authorised a buyback of up to 10% of outstanding shares and a new-share issue of up to 10%.",
+      "magnitude_text": "Dividend for FY2025 set at SEK 0, against SEK 2.75 per share for FY2024 (Bulten AGM release, 28 Apr 2025, linked below): a 100% cut. Buyback and issue authorisations each up to 10% of shares (2,104,020 shares).",
+      "magnitude_pct": 100.0,
+      "magnitude_basis": "dividend per share",
+      "magnitude_derived": false,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "Company AGM release page, fetched and checked.",
+      "thesis_effect": "breaks",
+      "source_url": "https://www.bulten.com/en/news/press-releases?slug=press-release-from-the-annual-general-meeting-of-bulten-ab-april-23-2026",
+      "source_type": "Company AGM release",
+      "extra_sources": [
+        {
+          "label": "Bulten AGM release, 28 Apr 2025 (FY2024 dividend SEK 2.75 per share)",
+          "url": "https://storage.mfn.se/9de06ba6-0a51-4f04-b35f-2897629fc9ce/press-release-from-the-annual-general-meeting-of-bulten-ab-april-28-2025.pdf",
+          "date": "2025-04-28"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "bulten-hallstahammar",
+        "company_id": "bulten",
+        "name": "Hallstahammar industrial property",
+        "location": "Hallstahammar, Sweden",
+        "asset_type": "Fastener plant / property (sale agreed)",
+        "source": "https://storage.mfn.se/27ad5ae6-f506-445d-8b66-8fd372ab7f2c/bulten-q3-report-2026.pdf",
+        "source_note": "Q3 2026 report: sale agreed, possession transfer scheduled December 2026. Street address not verified.",
+        "geocode_query": null,
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

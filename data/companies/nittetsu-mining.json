@@ -1,0 +1,126 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "nittetsu-mining",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "nittetsu-mining",
+    "name": "Nittetsu Mining Co., Ltd.",
+    "local_name": "日鉄鉱業株式会社",
+    "ticker": "1515",
+    "exchange": "Tokyo Stock Exchange Prime",
+    "country": "Japan",
+    "region": "Japan",
+    "sector": "Limestone quarrying and copper mining",
+    "lifecycle": "Cash generator",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "196.7",
+      "unit": "JPY bn",
+      "as_of": "2026-12-24",
+      "source": "https://s.kabutan.jp/stocks/1515/",
+      "note": "third-party quote page, not a filing"
+    },
+    "free_float": {
+      "value": null,
+      "note": "not checked"
+    },
+    "thesis": "Low-coverage limestone and copper extractor with a dominant domestic quarry and a new Chilean copper mine that could shift the earnings mix.",
+    "kill_criteria": [
+      "Arqueros commissioning slips materially beyond the guided FY3/2027 window with no funding or permit explanation.",
+      "Domestic limestone volumes or pricing fall enough to break the dividend floor commitment.",
+      "Buyback execution stalls far below the authorised amount while cash is redirected without disclosure."
+    ],
+    "assets": [
+      "nittetsu-torigatayama",
+      "nittetsu-arqueros"
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E01",
+      "company_id": "nittetsu-mining",
+      "event_type": "Buyback resolution and cancellation",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Enter",
+        "Add"
+      ],
+      "date": "2026-02-27",
+      "date_as_of": "Board resolution and announcement date",
+      "title_original": "自己株式取得に係る事項の決定及び自己株式の消却に関するお知らせ",
+      "summary_en": "Board resolved to buy back up to 5,000,000 common shares for up to JPY 10,000 million from 2026-04-01 to 2027-01-29 by market purchase on the TSE, and to cancel all acquired shares on 2027-03-31.",
+      "magnitude_text": "Up to 5,000,000 shares = 6.3% of issued shares excluding treasury (stated in filing). Buyback cap JPY 10.0bn (stated in filing).",
+      "magnitude_pct": 6.3,
+      "magnitude_basis": "issued shares excluding treasury",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Direct TDnet filing PDF, fetched and checked.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www2.jpx.co.jp/disc/15150/140120260227571640.pdf",
+      "source_type": "TDnet filing (TSE)"
+    },
+    {
+      "id": "E02",
+      "company_id": "nittetsu-mining",
+      "event_type": "Buyback execution progress",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Add"
+      ],
+      "date": "2026-09-02",
+      "date_as_of": "Monthly status report date",
+      "title_original": "自己株式の取得状況に関するお知らせ",
+      "summary_en": "Company reported August 2026 purchases and cumulative purchases under the 2026-02-27 resolution: 1,955,400 shares for JPY 5,231,379,600 as of 2026-08-31.",
+      "magnitude_text": "Cumulative 1,955,400 shares = 2.44% of 80,000,000 shares ex-treasury (derived). Progress: 39.1% of share cap, 52.3% of amount cap (derived).",
+      "magnitude_pct": 2.44,
+      "magnitude_basis": "issued shares excluding treasury",
+      "magnitude_derived": true,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "English TDnet translation, fetched and checked.",
+      "thesis_effect": "confirms",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/1515/20260902530637.pdf",
+      "source_type": "TDnet filing (English translation)"
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "nittetsu-torigatayama",
+        "company_id": "nittetsu-mining",
+        "name": "Torigatayama Quarry Complex",
+        "location": "Tosa, Kochi Prefecture, Japan",
+        "asset_type": "Limestone quarry",
+        "source": "https://www.nittetsukou.co.jp/eng/ir/library/pdf/2026_integrated_report_en.pdf",
+        "source_note": "Integrated Report 2026: largest domestic limestone mine, ~half of company limestone output.",
+        "geocode_query": null,
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      }
+    },
+    {
+      "asset": {
+        "id": "nittetsu-arqueros",
+        "company_id": "nittetsu-mining",
+        "name": "Arqueros copper mine",
+        "location": "La Serena, Coquimbo Region, Chile",
+        "asset_type": "Copper mine (development)",
+        "source": "https://www.nittetsukou.co.jp/company/group/",
+        "source_note": "Group page lists Arqueros mine in La Serena, Coquimbo Region.",
+        "geocode_query": null,
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

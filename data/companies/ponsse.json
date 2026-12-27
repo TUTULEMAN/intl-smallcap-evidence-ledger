@@ -1,0 +1,226 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "ponsse",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "ponsse",
+    "name": "Ponsse Plc",
+    "local_name": "Ponsse Oyj",
+    "ticker": "PONSSE",
+    "exchange": "Nasdaq Helsinki",
+    "country": "Finland",
+    "region": "Europe",
+    "sector": "Cut-to-length forest machines",
+    "lifecycle": "Grower / cyclical",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": null,
+      "note": "not verified (no live price checked); about 28.0m shares derived from FY2025 dividend note"
+    },
+    "free_float": {
+      "value": null,
+      "note": "not checked"
+    },
+    "thesis": "Family-founded maker of cut-to-length forest machines with a fully owned Vierema factory; mid-cycle profitability near the 12 percent target against 5.6 percent delivered in 2025 is a margin-recovery orphan case.",
+    "kill_criteria": [
+      "Operating margin fails to recover toward the target while 2026 guidance is cut again.",
+      "Order book keeps falling below about EUR 120m.",
+      "Further losses or provisions from the Brazilian full-service contract."
+    ],
+    "assets": [
+      "ponsse-vierema"
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E27",
+      "company_id": "ponsse",
+      "event_type": "Profit warning: 2024 guidance lowered",
+      "category": "Guidance credibility",
+      "decisions": [
+        "Exit"
+      ],
+      "date": "2024-08-09",
+      "date_as_of": "Release date",
+      "title_original": "Insider information, profit warning: Ponsse lowers its guidance for 2024",
+      "summary_en": "Ponsse lowered 2024 operating profit guidance to 'significantly lower' than 2023 (EUR 47.2m) from the earlier guidance of 'slightly lower' than 2023, citing significantly weaker-than-expected profitability at its Brazilian subsidiary. Delivered FY2024 operating profit was EUR 36.8m.",
+      "magnitude_text": "No numeric 2024 guidance was given: guidance moved from 'slightly lower' to 'significantly lower' than 2023 operating profit EUR 47.2m. Delivered FY2024 operating profit EUR 36.8m vs FY2023 EUR 47.2m = -22.0% (derived from the two cited releases).",
+      "magnitude_pct": 22.0,
+      "magnitude_basis": "FY2024 operating profit vs FY2023 (derived)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Both company release pages fetched and checked.",
+      "thesis_effect": "breaks",
+      "source_url": "https://www.ponsse.com/company/investors/releases/-/asset_publisher/XbANRjhQNz7o/content/insider-information-profit-warning-ponsse-lowers-its-guidance-for-2024",
+      "source_type": "Company stock exchange release",
+      "extra_sources": [
+        {
+          "label": "Ponsse financial statements release, 18 Feb 2025 (FY2024 operating profit EUR 36.8m)",
+          "url": "https://www.ponsse.com/company/investors/releases/-/asset_publisher/XbANRjhQNz7o/content/ponsse-s-financial-statements-for-1-january-31-december-2024",
+          "date": "2025-02-18"
+        }
+      ]
+    },
+    {
+      "id": "E28",
+      "company_id": "ponsse",
+      "event_type": "FY2025 results, dividend raise and buyback authorisation",
+      "category": "Capital allocation",
+      "decisions": [
+        "Hold",
+        "Add"
+      ],
+      "date": "2026-02-17",
+      "date_as_of": "Financial statements release date",
+      "title_original": "Ponsse's Financial Statements for 1 January - 31 December 2025",
+      "summary_en": "Net sales EUR 749.9m; operating profit EUR 41.6m (2024: EUR 36.8m), 5.6% margin; dividend proposal EUR 0.55 per share (2024: EUR 0.50). The AGM was authorised to repurchase up to 250,000 own shares (about 0.89% of shares and votes). 2026 guidance: operating profit on a par with EUR 41.6m.",
+      "magnitude_text": "Dividend +10% (EUR 0.50 to EUR 0.55). Buyback authorisation 250,000 shares = 0.89% of shares and votes (stated).",
+      "magnitude_pct": 10.0,
+      "magnitude_basis": "dividend per share",
+      "magnitude_derived": true,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "Company release page fetched and checked.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.ponsse.com/company/investors/releases/-/asset_publisher/XbANRjhQNz7o/content/ponsse-s-financial-statements-for-1-january-31-december-2025",
+      "source_type": "Company stock exchange release"
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "ponsse-vierema",
+        "company_id": "ponsse",
+        "name": "Vierema factory",
+        "location": "Ponssentie 22, FI-74200 Vierema, Finland",
+        "asset_type": "Forest machine factory",
+        "source": "https://www.ponsse.com/en/company/about-ponsse/factory",
+        "source_note": "Official factory page; coordinates approx. 63.7483 N, 27.0085 E (GLEIF geocode).",
+        "coord_source": "GLEIF geocode",
+        "lat": 63.7483,
+        "lon": 27.0085
+      },
+      "check": {
+        "status": "checked",
+        "lat": 63.7483,
+        "lon": 27.0085,
+        "point_source": "GLEIF geocode",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 96,
+          "scenes_under_30pct_cloud": 11,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2A_35VML_20261126_0_L2A",
+            "datetime": "2026-11-26T09:42:58.376000Z",
+            "cloud_cover": 0.61655,
+            "platform": "sentinel-2a"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2A_35VML_20261106_0_L2A",
+            "datetime": "2026-11-06T09:42:59.232000Z",
+            "cloud_cover": 0.113838,
+            "platform": "sentinel-2a"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 512,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 6,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 8,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-01-31"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 34,
+              "clear_scenes": 13,
+              "latest_clear_date": "2026-02-23"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 50,
+              "clear_scenes": 10,
+              "latest_clear_date": "2026-03-24"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 54,
+              "clear_scenes": 26,
+              "latest_clear_date": "2026-04-29"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 56,
+              "clear_scenes": 17,
+              "latest_clear_date": "2026-05-31"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 54,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-06-30"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 54,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-07-30"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 58,
+              "clear_scenes": 10,
+              "latest_clear_date": "2026-08-28"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 54,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-09-27"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 54,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-10-18"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 36,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-11-26"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 0,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            }
+          ],
+          "latest_clear_date": "2026-11-26",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 0,
+            "our_scenes_in_window": 0,
+            "our_clear_scenes": 0,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": null,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

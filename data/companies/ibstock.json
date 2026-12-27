@@ -1,0 +1,495 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "ibstock",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "ibstock",
+    "name": "Ibstock plc",
+    "local_name": "Ibstock plc",
+    "ticker": "IBST",
+    "exchange": "London Stock Exchange Main Market",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "sector": "Clay bricks, concrete products and quarries",
+    "lifecycle": "Mature / cyclical",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "278.68",
+      "unit": "GBP m",
+      "as_of": "2026-12-24",
+      "source": "https://stockanalysis.com/quote/lon/IBST/market-cap/",
+      "note": "third-party quote page (S&P Global Market Intelligence data), not a filing; price 70.55p at 2026-12-24 close"
+    },
+    "free_float": {
+      "value": null,
+      "note": "not checked"
+    },
+    "thesis": "UK clay brick and concrete products manufacturer with a network of factories, quarries and distribution sites, whose earnings track UK housing and repair, maintenance and improvement demand. The case depends on whether the Atlas and Nostell investments and cost actions lift returns as the market recovers and net debt falls.",
+    "kill_criteria": [
+      "UK housing and RMI demand stays weak into 2027 and adjusted EBITDA fails to recover from the H1 2026 decline, leaving leverage near 2.5x and net debt above £150m.",
+      "Further non-cash impairments or restructuring charges arise at soft mud or other facilities, or the Atlas and Nostell investments fail to deliver planned output and unit-cost benefits.",
+      "The dividend is cut again or covenant headroom narrows without a credible funding or asset-sale plan."
+    ],
+    "assets": [
+      "ibstock-atlas",
+      "ibstock-nostell",
+      "ibstock-eclipse-cebastone"
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E39",
+      "company_id": "ibstock",
+      "event_type": "FY2025 annual report: revenue stable, profit down and £19.5m exceptional charge",
+      "category": "Operating results",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2026-03-17",
+      "date_as_of": "Annual report PDF dated 2026-03-17; Board approved 2026-03-04; financial year ended 2025-12-31",
+      "title_original": "Ibstock Plc Annual Report and Accounts 2025",
+      "summary_en": "Ibstock is a UK manufacturer of clay bricks, concrete products and quarries. FY2025 revenue was £372.1m (FY2024: £366.2m), adjusted EBITDA £71.0m (£79.4m) and statutory profit before tax £0.9m (£20.7m), after a £19.5m exceptional charge. Basic EPS was 0.8p (3.8p) and adjusted EPS 5.7p (7.7p). Net debt was £120m (£122m), capital expenditure £44.8m and total dividend 3.0p (4.0p). The audited income statement reports statutory PBT of £0.9m; some narrative shows £6.9m, an internal inconsistency.",
+      "magnitude_text": "Exceptional charge £19.5m = 4.76p per issued share (derived: £19.5m / 409,631,594 ordinary shares of £0.01 in issue at 2025-12-31; both inputs stated in Annual Report 2025). Revenue £372.1m vs £366.2m; adjusted EBITDA £71.0m vs £79.4m; statutory PBT £0.9m vs £20.7m (audited income statement); total dividend 3.0p vs 4.0p; net debt £120m vs £122m (stated).",
+      "magnitude_pct": 4.76,
+      "magnitude_basis": "issued shares (derived: exceptional charge / shares in issue)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "Medium",
+      "confidence_note": "Annual Report 2025 PDF fetched from ibstockplc.com and checked. Contradictory lines: PDF p.126 (printed p.124) audited consolidated income statement reports PBT £896k, exceptional cost £19,478k and basic EPS 0.8p; PDF p.31 narrative reports PBT £0.9m and exceptional charge £19.5m; PDF p.3 highlights report PBT £1m and basic EPS 0.8p; PDF p.32 Table 1 reports total revenue 371.1 beside segments 260.0 + 112.1 = 372.1 and narrative revenue £372.1m, and also reports PBT £6.9m (2024 £20.7m; segment PBT 22.8, (2.4), (13.5)); PDF p.33 narrative reports PBT £6.9m, exceptional charge £13.5m and basic EPS 1.9p. The row uses the p.126 audited consolidated income statement set because the audited primary financial statement is authoritative; revenue reconciles with the p.32 segment sum (371.1 against 260.0 + 112.1 = 372.1) but PBT does not (896k against 6.9m); both figures are named. Shares in issue PDF p.160 (printed p.158). Premium listing on the London Stock Exchange PDF p.131; the coverage doc lists no ticker trap for Ibstock.",
+      "thesis_effect": "watch",
+      "source_url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+      "source_type": "Company annual report",
+      "pdf_citations": [
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 126,
+          "snippet": "Profit before taxation 896 20,680"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 31,
+          "snippet": "Group statutory profit before taxation of £0.9 million (2024: £20.7 million)"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 3,
+          "snippet": "Statutory reported profit before tax £1m"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 32,
+          "snippet": "Total revenue 260.0 112.1 – 371.1"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 33,
+          "snippet": "Group statutory profit before taxation of £6.9 million (2024: £20.7 million)"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 160,
+          "snippet": "Ordinary Shares of £0.01 each 409,631,594"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 131,
+          "snippet": "premium listing on the London Stock Exchange"
+        }
+      ]
+    },
+    {
+      "id": "E40",
+      "company_id": "ibstock",
+      "event_type": "Annual report: 13 disclosed holders own 72.09% by share count; dividend reduced",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold",
+        "Exit"
+      ],
+      "date": "2026-03-17",
+      "date_as_of": "Annual report PDF dated 2026-03-17; substantial shareholdings as at 2025-12-31",
+      "title_original": "Ibstock Plc Annual Report and Accounts 2025",
+      "summary_en": "At 31 December 2025 Ibstock disclosed 13 holdings of 3% or more: Lansdowne Partners 39,282,856 shares (9.95%), Janus Henderson Investors 29,574,270 (7.49%), Vulcan Value Partners 26,074,875 (table prints 26,074.875; 6.61%), JO Hambro Capital Management 26,041,631 (6.60%), Cobas Asset Management 23,798,177 (6.03%), Jupiter Asset Management 22,849,013 (5.79%), Vanguard Group 21,573,860 (5.47%), Hargreaves Lansdown 21,253,753 (5.39%), Perpetual Limited 20,316,541 (5.15%), Ameriprise Financial 19,329,707 (4.90%), Man GLG 16,352,946 (4.14%), Columbia Threadneedle Investments 16,196,889 (4.10%) and Lancaster Investment Management 12,646,219 (3.20%). BlackRock and GLG Partners are listed as interested below 5% without share counts. The total dividend for 2025 was cut to 3.0p from 4.0p.",
+      "magnitude_text": "13 disclosed holders held 295,290,737 shares = 72.09% of 409,631,594 issued shares (derived: sum of the 13 disclosed shareholdings / shares in issue at 2025-12-31; inputs stated in Annual Report 2025). The annual report percentage column sums to 74.82%, which does not match those disclosed shares divided by 409,631,594; the row uses the share-count calculation. Total dividend 3.0p vs 4.0p (stated).",
+      "magnitude_pct": 72.09,
+      "magnitude_basis": "issued shares (derived: disclosed holdings / shares in issue)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "Medium",
+      "confidence_note": "Annual Report 2025 PDF p.114 (printed p.112) substantial shareholdings lists 13 holders with shares disclosed and percentages; p.113 (printed p.111) reports 14,961,918 shares purchased held in treasury at 31 December 2025, exclusive of voting and dividend rights; p.160 (printed p.158) reports 409,631,594 issued Ordinary Shares; p.175 reports total dividend and closing market capitalisation £544.8m at 140p. The source holder percentage column sums to 74.82% because the source uses 394,669,676 shares, being 409,631,594 issued shares less 14,961,918 treasury shares with no voting or dividend rights; each holder percentage equals disclosed shares / 394,669,676 and the 13 disclosed shares sum to 295,290,737 / 394,669,676 = 74.82%. By the 409,631,594 issued base the same shares are 72.09%. The p.175 £544.8m closing market cap at 140p implies 389,142,857 shares, 20,488,737 below issued shares; 14,961,918 treasury shares explain part, leaving 5,526,819 shares unexplained by the report. Free float not checked.",
+      "thesis_effect": "watch",
+      "source_url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+      "source_type": "Company annual report",
+      "share_base": {
+        "issued_shares": 409631594,
+        "treasury_shares": 14961918,
+        "source_holder_base": 394669676,
+        "source_holder_base_basis": "409,631,594 issued shares less 14,961,918 treasury shares held at 2025-12-31 with no voting or dividend rights (PDF p.113)",
+        "holder_shares_total": 295290737,
+        "holder_pct_of_issued": 72.09,
+        "holder_pct_of_source_base": 74.82,
+        "closing_price_pence": 140,
+        "closing_market_cap_gbp_m": 544.8,
+        "market_cap_implied_shares": 389142857,
+        "market_cap_gap_to_issued_shares": 20488737,
+        "unexplained_shares_after_treasury": 5526819,
+        "unexplained_difference": "The report explains 14,961,918 treasury shares with no voting or dividend rights but does not explain the remaining 5,526,819 share gap between the 394,669,676 treasury-adjusted base and the 389,142,857 shares implied by the £544.8m market cap at 140p."
+      },
+      "holders": [
+        {
+          "name": "Lansdowne Partners",
+          "shares": 39282856,
+          "stated_pct": 9.95
+        },
+        {
+          "name": "Janus Henderson Investors",
+          "shares": 29574270,
+          "stated_pct": 7.49
+        },
+        {
+          "name": "Vulcan Value Partners, LLC",
+          "shares": 26074875,
+          "stated_pct": 6.61,
+          "table_share_text": "26,074.875"
+        },
+        {
+          "name": "JO Hambro Capital Management Limited",
+          "shares": 26041631,
+          "stated_pct": 6.6
+        },
+        {
+          "name": "Cobas Asset Management",
+          "shares": 23798177,
+          "stated_pct": 6.03
+        },
+        {
+          "name": "Jupiter Asset Management",
+          "shares": 22849013,
+          "stated_pct": 5.79
+        },
+        {
+          "name": "Vanguard Group",
+          "shares": 21573860,
+          "stated_pct": 5.47
+        },
+        {
+          "name": "Hargreaves Lansdown",
+          "shares": 21253753,
+          "stated_pct": 5.39
+        },
+        {
+          "name": "Perpetual Limited",
+          "shares": 20316541,
+          "stated_pct": 5.15
+        },
+        {
+          "name": "Ameriprise Financial, Inc",
+          "shares": 19329707,
+          "stated_pct": 4.9
+        },
+        {
+          "name": "Man GLG",
+          "shares": 16352946,
+          "stated_pct": 4.14
+        },
+        {
+          "name": "Columbia Threadneedle Investments",
+          "shares": 16196889,
+          "stated_pct": 4.1
+        },
+        {
+          "name": "Lancaster Investment Management",
+          "shares": 12646219,
+          "stated_pct": 3.2
+        }
+      ],
+      "pdf_citations": [
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 114,
+          "snippet": "Name of shareholder Shares disclosed % Lansdowne Partners 39,282,856 9.95"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 113,
+          "snippet": "14,961,918 shares purchased are held in treasury, exclusive of voting and dividend rights"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 160,
+          "snippet": "Ordinary Shares of £0.01 each 409,631,594"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 175,
+          "snippet": "Closing share price 204p 154p 152p 174p 140p Closing market capitalisation (£m) 834.8 630.8 594.0 712.7 544.8"
+        }
+      ]
+    },
+    {
+      "id": "E41",
+      "company_id": "ibstock",
+      "event_type": "H1 2026 results: statutory loss after £25m impairment; dividend cut",
+      "category": "Operating results",
+      "decisions": [
+        "Hold",
+        "Exit"
+      ],
+      "date": "2026-08-05",
+      "date_as_of": "Results announcement dated 2026-08-05; six months ended 2026-06-30",
+      "title_original": "Interim results for the six months ended 30 June 2026",
+      "summary_en": "Ibstock reported H1 2026 revenue of £164m (H1 2025: £193m), down 15.1% (like-for-like down 10%), adjusted EBITDA of £26m (£36m) with margin 15.7% (18.4%), and a statutory loss before tax of £27m (profit £8m) after a £25m non-cash impairment charge on soft mud and mothballed facilities. Statutory loss per share was 5.1p (EPS 1.4p) and adjusted EPS 0.7p (3.0p). Net debt was £151m (£145m) with leverage 2.5x (1.9x). The interim dividend was cut to 0.5p from 1.5p.",
+      "magnitude_text": "Impairment charge £25m = 6.10p per issued share (derived: £25m / 409,631,594 ordinary shares in issue at 2025-12-31; inputs stated in Interim Results 2026 and Annual Report 2025). Statutory loss before tax £27m = 6.59p per issued share (derived: £27m / 409,631,594). Revenue £164m vs £193m; adjusted EBITDA £26m vs £36m; net debt £151m vs £145m; leverage 2.5x vs 1.9x; interim dividend 0.5p vs 1.5p (stated).",
+      "magnitude_pct": 6.1,
+      "magnitude_basis": "issued shares (derived: impairment charge / shares in issue)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Interim results PDF fetched from ibstockplc.com and checked; statutory results PDF p.1, impairment and net debt PDF p.2, financial review PDF p.6. Shares in issue from Annual Report 2025 p.160. The coverage doc lists no ticker trap for Ibstock.",
+      "thesis_effect": "watch",
+      "source_url": "https://assets.ctfassets.net/eta2vegx3yuv/2rWEEA1Jczf9OVifP1MPsn/b7fcc19a76324c3ee5d6125fa8b3cf2b/Ibstock-HY26-Results.pdf",
+      "source_type": "Company interim results",
+      "pdf_citations": [
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/2rWEEA1Jczf9OVifP1MPsn/b7fcc19a76324c3ee5d6125fa8b3cf2b/Ibstock-HY26-Results.pdf",
+          "page": 1,
+          "snippet": "Interim results for the six months ended 30 June 2026"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/2rWEEA1Jczf9OVifP1MPsn/b7fcc19a76324c3ee5d6125fa8b3cf2b/Ibstock-HY26-Results.pdf",
+          "page": 2,
+          "snippet": "Statutory loss before tax was £27m"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/2rWEEA1Jczf9OVifP1MPsn/b7fcc19a76324c3ee5d6125fa8b3cf2b/Ibstock-HY26-Results.pdf",
+          "page": 6,
+          "snippet": "Revenues for H1 were £119.9 million versus £133.5 million"
+        },
+        {
+          "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+          "page": 160,
+          "snippet": "Ordinary Shares of £0.01 each 409,631,594"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "ibstock-atlas",
+        "company_id": "ibstock",
+        "name": "Atlas Factory, Aldridge",
+        "location": "Aldridge, West Midlands, United Kingdom",
+        "asset_type": "Clay brick factory",
+        "source": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+        "source_note": "Annual Report 2025, PDF p.74: Board site visit to Atlas Factory, Aldridge, West Midlands; PDF p.23 describes the Atlas Pathfinder factory and £64m investment. Town and region published; no verified site coordinate.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+            "page": 74,
+            "snippet": "Atlas Factory, Aldridge, West Midlands"
+          },
+          {
+            "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+            "page": 23,
+            "snippet": "This £64 million investment is the cornerstone"
+          },
+          {
+            "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+            "page": 23,
+            "snippet": "Atlas Pathfinder factory"
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      }
+    },
+    {
+      "asset": {
+        "id": "ibstock-nostell",
+        "company_id": "ibstock",
+        "name": "Nostell Factory",
+        "location": "Nostell, West Yorkshire, United Kingdom",
+        "asset_type": "Clay brick factory",
+        "source": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+        "source_note": "Annual Report 2025, PDF p.74: Board site visit to Nostell Factory, West Yorkshire; PDF p.24 describes the Nostell Horizon factory and £45m investment. Town and county published; no verified site coordinate.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+            "page": 74,
+            "snippet": "Atlas Factory, Aldridge, West Midlands"
+          },
+          {
+            "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+            "page": 24,
+            "snippet": "Our new Nostell Horizon factory"
+          }
+        ],
+        "unchecked_reason": "locality_only"
+      },
+      "check": {
+        "status": "not_geocoded",
+        "reason_code": "locality_only",
+        "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      }
+    },
+    {
+      "asset": {
+        "id": "ibstock-eclipse-cebastone",
+        "company_id": "ibstock",
+        "name": "Eclipse and Cebastone Factories",
+        "location": "Ibstock, Leicestershire, United Kingdom",
+        "asset_type": "Clay brick factories",
+        "source": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+        "source_note": "Annual Report 2025, PDF p.74: Board site visit to the Eclipse and Cebastone Factories, Ibstock, Leicestershire; PDF p.131 gives registered office at Leicester Road, Ibstock, Leicestershire LE67 6HS. Postal address published for the registered office; no verified factory coordinate. Published registered office address (Leicester Road, Ibstock, Leicestershire LE67 6HS) geocoded once with OpenStreetMap Nominatim (ODbL); point is the street centroid, not the factory polygon.",
+        "geocode_query": "Leicester Road, Ibstock, Leicestershire LE67 6HS, United Kingdom",
+        "pdf_citations": [
+          {
+            "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+            "page": 74,
+            "snippet": "Eclipse and Cebastone Factories, Ibstock, Leicestershire"
+          },
+          {
+            "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
+            "page": 131,
+            "snippet": "The registered office is Leicester Road, Ibstock, Leicestershire LE67 6HS"
+          }
+        ]
+      },
+      "check": {
+        "status": "checked",
+        "geocoded": {
+          "lat": 52.6981034,
+          "lon": -1.3881778,
+          "matched": "Leicester Road, Ibstock, Ellistown, North West Leicestershire, Leicestershire, England, LE67 6HU, United Kingdom",
+          "source": "OpenStreetMap Nominatim (ODbL)",
+          "query": "Leicester Road, Ibstock, Leicestershire LE67 6HS, United Kingdom"
+        },
+        "lat": 52.6981034,
+        "lon": -1.3881778,
+        "point_source": "OpenStreetMap Nominatim (ODbL)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 107,
+          "scenes_under_30pct_cloud": 20,
+          "count_capped": false,
+          "pages_fetched": 2,
+          "latest_scene": {
+            "id": "S2A_30UWD_20261226_1_L2A",
+            "datetime": "2026-12-26T11:26:33.222000Z",
+            "cloud_cover": 99.999958,
+            "platform": "sentinel-2a"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2C_30UWD_20261121_0_L2A",
+            "datetime": "2026-11-21T11:16:36.751000Z",
+            "cloud_cover": 0.003381,
+            "platform": "sentinel-2c"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 408,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 5,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 22,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-01-28"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 26,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-02-14"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 38,
+              "clear_scenes": 9,
+              "latest_clear_date": "2026-03-26"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 38,
+              "clear_scenes": 14,
+              "latest_clear_date": "2026-04-30"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 35,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-05-27"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 36,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-06-26"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 34,
+              "clear_scenes": 12,
+              "latest_clear_date": "2026-07-29"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 38,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-08-23"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 36,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-09-30"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 36,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-10-27"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 35,
+              "clear_scenes": 10,
+              "latest_clear_date": "2026-11-29"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 34,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-12-19"
+            }
+          ],
+          "latest_clear_date": "2026-12-19",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 36,
+            "our_scenes_in_window": 36,
+            "our_clear_scenes": 4,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

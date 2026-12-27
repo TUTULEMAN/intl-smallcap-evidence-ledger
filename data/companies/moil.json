@@ -1,0 +1,483 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "moil",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "moil",
+    "name": "MOIL Limited",
+    "local_name": "MOIL Limited",
+    "ticker": "MOIL",
+    "exchange": "NSE / BSE",
+    "country": "India",
+    "region": "India",
+    "sector": "Manganese ore mining and processing",
+    "lifecycle": "Grower / cyclical",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "48.42",
+      "unit": "INR bn",
+      "as_of": "2026-12-24",
+      "source": "https://stockanalysis.com/quote/nse/MOIL/market-cap/",
+      "note": "third-party quote page (S&P Global Market Intelligence data), not a filing; BSE scrip code 533286"
+    },
+    "free_float": {
+      "value": "35.31%",
+      "as_of": "2026-03-31",
+      "source": "https://backend.moil.nic.in/getFiles/public/document/69c3c544f0-annual-return-2025-26.pdf",
+      "note": "Annual Return FY2025-26, pp.6-7: public/other than promoters 71,861,123 shares; promoters 64.69% (Central Government 53.35%, State Government 11.34%)"
+    },
+    "thesis": "India's largest manganese ore producer, a debt-free central public sector undertaking with ten named mines in Maharashtra and Madhya Pradesh and a large shaft-and-mine expansion programme. The case depends on whether added volumes offset imported-ore-linked pricing and state control.",
+    "kill_criteria": [
+      "Shaft or mine expansion at Balaghat, Gumgaon, Dongri Buzurg, Kandri or Chikla slips further without a disclosed schedule or funding update, keeping production below the 3.50 million MT 2030 target.",
+      "Manganese ore volumes or average sales realisation fall again, extending the FY2025-26 profit decline and weakening the dividend.",
+      "A state-directed capital-allocation, joint-venture or related-party decision transfers value away from minority shareholders."
+    ],
+    "assets": [
+      "moil-balaghat",
+      "moil-dongri-buzurg"
+    ],
+    "pdf_citations": [
+      {
+        "url": "https://backend.moil.nic.in/getFiles/public/document/69c3c544f0-annual-return-2025-26.pdf",
+        "page": 6,
+        "snippet": "Total 131624088 64.69"
+      },
+      {
+        "url": "https://backend.moil.nic.in/getFiles/public/document/69c3c544f0-annual-return-2025-26.pdf",
+        "page": 7,
+        "snippet": "Total 71861123 35.31"
+      }
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E33",
+      "company_id": "moil",
+      "event_type": "FY2025-26 annual report: record manganese ore output; lower realisation; capex and shaft expansion",
+      "category": "Operating results",
+      "decisions": [
+        "Enter",
+        "Hold"
+      ],
+      "date": "2026-10-15",
+      "date_as_of": "Annual report PDF date; financial year ended 2026-03-31",
+      "title_original": "64th Annual Report 2025-26",
+      "summary_en": "MOIL operates ten manganese ore mines in Balaghat district, Madhya Pradesh and Bhandara and Nagpur districts, Maharashtra. FY2025-26 revenue from operations was ₹1,472.84 crore (FY2024-25: ₹1,584.94 crore) and PAT was ₹267.48 crore (₹381.64 crore), with record manganese ore production of 19.07 lakh tonnes (+5.77%) and sales of 15.89 lakh tonnes; average sales realisation fell 5.66% to ₹8,645 per MT. Prices are reviewed monthly at parity with imported ore; the FY2026-27 capex target is ₹800 crore, and tendering is in progress for shafts at Dongri Buzurg (505 m), Kandri (425 m) and Chikla (408 m), while high-speed shaft work at Balaghat and Gumgaon continues.",
+      "magnitude_text": "Record manganese ore production 19.07 lakh tonnes, up 5.77% year on year (stated). Sales 15.89 lakh tonnes, up 0.13%. Average sales realisation ₹8,645 per MT, down 5.66% from ₹9,164 per MT (stated). Revenue from operations ₹1,472.84 crore vs ₹1,584.94 crore; PAT ₹267.48 crore vs ₹381.64 crore (stated). FY2026-27 capex target ₹800 crore; FY2025-26 capex ₹325.79 crore vs ₹321.95 crore (stated).",
+      "magnitude_pct": 5.77,
+      "magnitude_basis": "manganese ore production volume growth (stated)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Annual Report 2025-26 PDF fetched from the MOIL website and checked; figures on PDF pp.35-38 and 81 (printed pp.33-36 and 79).",
+      "thesis_effect": "watch",
+      "source_url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+      "source_type": "Company annual report",
+      "pdf_citations": [
+        {
+          "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+          "page": 35,
+          "snippet": "Financial results of FY 2025-26 and of the previous year are highlighted below"
+        },
+        {
+          "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+          "page": 36,
+          "snippet": "we achieved a turnover of H1,472.84 crore"
+        },
+        {
+          "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+          "page": 37,
+          "snippet": "MOIL is the largest manganese ore producer in India"
+        },
+        {
+          "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+          "page": 38,
+          "snippet": "from 3,00,000 lakh MT to 8,00,000 MT"
+        },
+        {
+          "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+          "page": 81,
+          "snippet": "Balaghat Mine, P.O. Bharveli, Dist-Balaghat, M.P., Pin-481102"
+        }
+      ]
+    },
+    {
+      "id": "E34",
+      "company_id": "moil",
+      "event_type": "Annual return: Government promoter shareholding 64.69%",
+      "category": "Ownership and alignment",
+      "decisions": [
+        "Hold",
+        "Exit"
+      ],
+      "date": "2026-08-24",
+      "date_as_of": "Annual return PDF date; shareholding at 2026-03-31",
+      "title_original": "Form No. MGT-7 Annual Return (other than OPCs and Small Companies) for FY2025-26",
+      "summary_en": "MOIL's FY2025-26 annual return lists Government promoters holding 131,624,088 shares (64.69%): Central Government 108,552,846 shares (53.35%) and State Government 23,071,242 shares (11.34%). Public/other than promoters hold 71,861,123 shares (35.31%).",
+      "magnitude_text": "Government promoter holding 64.69% = Central Government 53.35% + State Government 11.34% (total stated in annual return). Public/other than promoters 71,861,123 shares = 35.31% (stated).",
+      "magnitude_pct": 64.69,
+      "magnitude_basis": "promoter Government shareholding (stated)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Form MGT-7 annual return PDF fetched from the MOIL website; shareholding table on PDF pp.6-7.",
+      "thesis_effect": "watch",
+      "source_url": "https://backend.moil.nic.in/getFiles/public/document/69c3c544f0-annual-return-2025-26.pdf",
+      "source_type": "Company annual return (MGT-7)",
+      "pdf_citations": [
+        {
+          "url": "https://backend.moil.nic.in/getFiles/public/document/69c3c544f0-annual-return-2025-26.pdf",
+          "page": 6,
+          "snippet": "Total 131624088 64.69"
+        },
+        {
+          "url": "https://backend.moil.nic.in/getFiles/public/document/69c3c544f0-annual-return-2025-26.pdf",
+          "page": 7,
+          "snippet": "Total 71861123 35.31"
+        }
+      ]
+    },
+    {
+      "id": "E35",
+      "company_id": "moil",
+      "event_type": "H1 FY2026-27 results: profit, production and sales up; interim dividend",
+      "category": "Operating results",
+      "decisions": [
+        "Hold",
+        "Add"
+      ],
+      "date": "2026-11-03",
+      "date_as_of": "Company press release dated 2026-11-03 (quarter and half year ended 2026-09-30)",
+      "title_original": "MOIL achieves remarkable growth in H1 FY '27: Net Profit Surges 22.5%",
+      "summary_en": "MOIL reported H1 FY2026-27 standalone revenue from operations of ₹740.01 crore (H1 FY2025-26: ₹680.8 crore) and PAT of ₹149.39 crore (₹121.94 crore), with manganese ore production of 9.61 lakh tonnes (9.44) and sales of 7.78 lakh tonnes (7.10). The board declared a first interim dividend of ₹2.20 per equity share of ₹10 each.",
+      "magnitude_text": "H1 FY2026-27 revenue from operations ₹740.01 crore vs ₹680.8 crore; PAT ₹149.39 crore vs ₹121.94 crore, up 22.5% (stated). Production 9.61 lakh tonnes vs 9.44; sales 7.78 lakh tonnes vs 7.10. Q2 FY2026-27 revenue ₹369.13 crore vs ₹332.74 crore; PAT ₹61.78 crore vs ₹70.44 crore (stated). Interim dividend ₹2.20 per share (stated).",
+      "magnitude_pct": 22.5,
+      "magnitude_basis": "profit after tax growth H1 FY2026-27 (stated)",
+      "magnitude_derived": false,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "Company press release PDF filed with NSE and BSE, fetched and checked.",
+      "thesis_effect": "confirms",
+      "source_url": "https://d162horukp7uyq.cloudfront.net/6c9c57a2bfeea7319b7372368ed63a7822308179bccdd98f34ff6b4708a807b9.pdf",
+      "source_type": "Company press release (NSE/BSE filing)"
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "moil-balaghat",
+        "company_id": "moil",
+        "name": "Balaghat Mine",
+        "location": "P.O. Bharveli, Balaghat District, Madhya Pradesh 481102, India",
+        "asset_type": "Manganese ore mine",
+        "source": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+        "source_note": "Annual Report 2025-26, p.14 (Balaghat district mine) and p.81 (address list); pp.37-38: 660 m revised-depth high-speed vertical shaft project, with planned production expansion from 3,00,000 MT to 8,00,000 MT (stated; PDF text has a typo '3,00,000 lakh MT'). Published postal address (P.O. Bharveli, District Balaghat, Madhya Pradesh 481102) geocoded once with OpenStreetMap Nominatim (ODbL); point is the postal locality, not the mine polygon.",
+        "geocode_query": "Bharveli, Balaghat, Madhya Pradesh 481102, India",
+        "pdf_citations": [
+          {
+            "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+            "page": 14,
+            "snippet": "Madhya Pradesh (Balaghat District) Balaghat"
+          },
+          {
+            "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+            "page": 81,
+            "snippet": "Balaghat Mine, P.O. Bharveli, Dist-Balaghat, M.P., Pin-481102"
+          },
+          {
+            "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+            "page": 37,
+            "snippet": "high speed vertical shaft of 750 Mtrs. Depth (revised depth 660 Mtrs.) at Balaghat Mine"
+          },
+          {
+            "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+            "page": 38,
+            "snippet": "from 3,00,000 lakh MT to 8,00,000 MT"
+          }
+        ]
+      },
+      "check": {
+        "status": "checked",
+        "geocoded": {
+          "lat": 21.8425787,
+          "lon": 80.2336907,
+          "matched": "Bharveli, Bharweli, Balagat Tahsil, Balaghat, Madhya Pradesh, 481102, India",
+          "source": "OpenStreetMap Nominatim (ODbL)",
+          "query": "Bharveli, Balaghat, Madhya Pradesh 481102, India"
+        },
+        "lat": 21.8425787,
+        "lon": 80.2336907,
+        "point_source": "OpenStreetMap Nominatim (ODbL)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 21,
+          "scenes_under_30pct_cloud": 16,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2C_44QMK_20261223_0_L2A",
+            "datetime": "2026-12-23T05:22:44.200000Z",
+            "cloud_cover": 70.715481,
+            "platform": "sentinel-2c"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2C_44QMK_20261113_0_L2A",
+            "datetime": "2026-11-13T05:22:40.859000Z",
+            "cloud_cover": 0,
+            "platform": "sentinel-2c"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 87,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 1,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 7,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-01-27"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 6,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-02-26"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 8,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-03-28"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 8,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-04-29"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 7,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-05-27"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 8,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-06-28"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 8,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            },
+            {
+              "month": "2026-08",
+              "scenes": 7,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            },
+            {
+              "month": "2026-09",
+              "scenes": 8,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-09-29"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 6,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-10-19"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 8,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-11-28"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 6,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-12-18"
+            }
+          ],
+          "latest_clear_date": "2026-12-18",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 7,
+            "our_scenes_in_window": 7,
+            "our_clear_scenes": 5,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    },
+    {
+      "asset": {
+        "id": "moil-dongri-buzurg",
+        "company_id": "moil",
+        "name": "Dongri Buzurg Mine",
+        "location": "P.O. Dongri Buzurg, Tah. Tumsar, District Bhandara, Maharashtra 441907, India",
+        "asset_type": "Manganese ore mine",
+        "source": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+        "source_note": "Annual Report 2025-26, pp.14 and 81 (address list; also lists a 1,500 TPY EMD plant at Dongri Buzurg); p.37: planned 505 m production shaft and two ventilation shafts, tendering in progress. Published postal address (P.O. Dongri Buzurg, Tah. Tumsar, District Bhandara, Maharashtra 441907) geocoded once with OpenStreetMap Nominatim (ODbL); point is the postal locality, not the mine polygon.",
+        "geocode_query": "Dongri Buzurg, Tumsar, Bhandara, Maharashtra 441907, India",
+        "pdf_citations": [
+          {
+            "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+            "page": 14,
+            "snippet": "Maharashtra (Bhandara District) Chikla Dongri-Buzurg"
+          },
+          {
+            "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+            "page": 81,
+            "snippet": "Dongri Buzurg Mine, P.O.- Dongri Buzurg, Tah.-Tumsar, Dist- Bhandara, Maharashtra, Pin-441907"
+          },
+          {
+            "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
+            "page": 37,
+            "snippet": "sinking a 505 mtr deep Production Shaft and two ventilation shafts"
+          }
+        ]
+      },
+      "check": {
+        "status": "checked",
+        "geocoded": {
+          "lat": 21.5502377,
+          "lon": 79.6939813,
+          "matched": "Dongri Buzurg, SH272, Pathari, Pawanar Khari Hamesha, Tumsar Taluka, Bhandara, Maharashtra, 441907, India",
+          "source": "OpenStreetMap Nominatim (ODbL)",
+          "query": "Dongri Buzurg, Tumsar, Bhandara, Maharashtra 441907, India"
+        },
+        "lat": 21.5502377,
+        "lon": 79.6939813,
+        "point_source": "OpenStreetMap Nominatim (ODbL)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 21,
+          "scenes_under_30pct_cloud": 16,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2C_44QLJ_20261223_0_L2A",
+            "datetime": "2026-12-23T05:23:02.026000Z",
+            "cloud_cover": 84.510213,
+            "platform": "sentinel-2c"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2B_44QLJ_20261009_0_L2A",
+            "datetime": "2026-10-09T05:23:00.551000Z",
+            "cloud_cover": 0,
+            "platform": "sentinel-2b"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 89,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 1,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 7,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-01-27"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 6,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-02-26"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 9,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-03-28"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 9,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-04-29"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 7,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-05-27"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 8,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-06-16"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 8,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            },
+            {
+              "month": "2026-08",
+              "scenes": 7,
+              "clear_scenes": 0,
+              "latest_clear_date": null
+            },
+            {
+              "month": "2026-09",
+              "scenes": 8,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-09-29"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 6,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-10-19"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 8,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-11-28"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 6,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-12-18"
+            }
+          ],
+          "latest_clear_date": "2026-12-18",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 7,
+            "our_scenes_in_window": 7,
+            "our_clear_scenes": 6,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    }
+  ],
+  "pipeline_rows": []
+}

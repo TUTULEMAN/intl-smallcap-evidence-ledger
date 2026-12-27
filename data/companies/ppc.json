@@ -1,0 +1,818 @@
+{
+  "schema": "smallcap-codex-company-v1",
+  "id": "ppc",
+  "as_of": "2026-12-27",
+  "company": {
+    "id": "ppc",
+    "name": "PPC Ltd",
+    "local_name": "PPC Ltd",
+    "ticker": "PPC",
+    "exchange": "Johannesburg Stock Exchange (JSE)",
+    "country": "South Africa",
+    "region": "South Africa",
+    "sector": "Cement, lime, aggregates and readymix",
+    "lifecycle": "Mature / cyclical",
+    "lifecycle_state": "in-universe",
+    "market_cap": {
+      "value": "12,771.95",
+      "unit": "ZAR m",
+      "as_of": "2026-12-24",
+      "source": "https://www.sharenet.co.za/jse/PPC",
+      "note": "Sharenet JSE third-party quote page for PPC (15-minute delayed, market closing 24 Dec 2026 19:15): last price R8.22 (+0.05, +0.61%), previous close R8.17; the share-history table shows 24/12/26 closing price R8.22. Market cap ZAR 12,771.95m = 1,553,764,624 shares x R8.22 = R12,771,945,209.28 (12,771.95m); the price date is 2 days before 2026-12-26. Shares from the audited annual financial statements 2026 shareholder analysis at 31 March 2026 (issued share capital 1,553,764,624).",
+      "value_check": {
+        "price_local": 8.22,
+        "price_as_of": "2026-12-24",
+        "share_count": 1553764624,
+        "rounding_m": 0.01
+      }
+    },
+    "share_count": {
+      "value": 1553764624,
+      "unit": "shares",
+      "as_of": "2026-03-31",
+      "source": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+      "note": "PPC audited annual financial statements 2026 PDF p.115 shareholder analysis at 31 March 2026: issued share capital 1,553,764,624; public shareholders 1,221,416,032 (78.61%) and non-public shareholders 332,348,592 (21.39%). Market cap uses issued shares; the weighted average share count used for EPS is a separate measure."
+    },
+    "controlling_holder": {
+      "name": "No single controlling holder; directors and prescribed officers 15.85%; largest beneficial holder GEPF 11.47%",
+      "stake_pct": "None (no single controlling holder; non-public block 21.39%)",
+      "as_of": "2026-03-31",
+      "source": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+      "note": "PPC audited annual financial statements 2026 PDF p.115 shareholder analysis at 31 March 2026: non-public shareholders 332,348,592 (21.39%) comprising directors and prescribed officers 246,300,866 (15.85%), own holdings 64,638,471 (4.16%), treasury shares 19,644,837 (1.26%) and empowerment holdings 1,764,418 (0.11%); public shareholders 1,221,416,032 (78.61%). PDF p.116: Government Employees Pension Fund 178,267,510 (11.47%) is the largest beneficial holder; Value Capital Partners 246,300,866 (15.85%) is the aggregated institutional group matching the directors' line. No single holder is above 50%."
+    },
+    "free_float": {
+      "value": "78.61%",
+      "as_of": "2026-03-31",
+      "source": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+      "note": "PPC audited annual financial statements 2026 PDF p.115 shareholder analysis at 31 March 2026: issued share capital 1,553,764,624; public shareholders 1,221,416,032 = 78.61%; non-public shareholders 332,348,592 = 21.39% (directors and prescribed officers 246,300,866 = 15.85%, own holdings 64,638,471 = 4.16%, treasury shares 19,644,837 = 1.26%, empowerment holdings 1,764,418 = 0.11%). Check: 1,221,416,032 + 332,348,592 = 1,553,764,624; 78.61% + 21.39% = 100.00% within 0.01pp."
+    },
+    "ownership_check": {
+      "free_float_shares": 1221416032,
+      "non_public_shares": 332348592,
+      "total_shares": 1553764624,
+      "non_public_pct": 21.39,
+      "no_controlling_holder": true,
+      "rounding_pp": 0.01
+    },
+    "listing_check": {
+      "status": "Listed and trading on JSE; no suspension, delisting notice or active takeover or scheme offer found",
+      "as_of": "2026-12-26",
+      "source": "https://www.sharenet.co.za/jse/PPC",
+      "note": "Sharenet JSE quote page shows PPC trading at R8.22 at market closing 24 Dec 2026. PPC SENS announcements and Sharenet SENS feed checked 2026-12-26; the latest SENS is the 16 November 2026 H1 FY2027 short-form results. 'Takeover' mentions are routine Takeover Regulation Panel filings; 'scheme' references are the old B-BBEE equity scheme; no active takeover, scheme of arrangement, suspension or delisting notice found."
+    },
+    "thesis": "PPC is a South African cement, lime, aggregates and readymix supplier with plants at Slurry, Dwaalboom, De Hoek and Riebeeck; no single controlling holder exists, the free float is 78.61%, and FY2026 profit rose on revenue of R10,255m.",
+    "kill_criteria": [
+      "South African or Zimbabwean construction demand weakens enough to cut cement volumes and prices.",
+      "Energy, clinker or logistics costs rise faster than cement prices, compressing EBITDA margins.",
+      "The RK3 integrated plant at Riebeeck costs more or starts slower than planned, absorbing cash and raising leverage.",
+      "Governance or capital allocation risk rises because no single controlling shareholder exists, including value-destructive M&A or a hostile stake build."
+    ],
+    "assets": [
+      "ppc-slurry-plant",
+      "ppc-dwaalboom-plant",
+      "ppc-de-hoek-plant",
+      "ppc-riebeeck-plant"
+    ],
+    "not_verified": "The filings give no coordinates for the four plants; all are recorded without coordinates and not geocoded. PPC's current December 2026 free float and any post-March 2026 share-count change are not verified; the 78.61% free float is at 31 March 2026. Group-level ownership of the individual plants and any plant-level joint-venture or lease interests are not verified from the filing pages read. The exact timing and cost of the RK3 project are not verified beyond the 2026 reports.",
+    "pdf_citations": [
+      {
+        "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+        "page": 115,
+        "pdf_page": 115,
+        "snippet": "Public shareholders 45 930 99,95 1 221 416 032 78,61"
+      },
+      {
+        "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+        "page": 115,
+        "pdf_page": 115,
+        "snippet": "Non-public shareholders 21 0,05 332 348 592 21,39"
+      }
+    ]
+  },
+  "evidence_rows": [
+    {
+      "id": "E69",
+      "company_id": "ppc",
+      "event_type": "FY2026 results: revenue R10,255m, EBITDA R2,079m, profit R859m, EPS 56 cents",
+      "category": "Operating results",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-06-05",
+      "date_as_of": "Audited annual financial statements published 2026-06-05; financial year ended 2026-03-31",
+      "filing_date": "2026-06-05",
+      "fiscal_year_end": "2026-03-31",
+      "title_original": "PPC Ltd Audited Annual Financial Statements 2026",
+      "summary_en": "PPC's audited annual financial statements for the year ended 31 March 2026 report group revenue of R 10,255m (FY2025: R 9,871m), EBITDA of R 2,079m (FY2025: R 1,593m), trading profit of R 1,473m (FY2025: R 982m), profit for the year of R 859m (FY2025: R 466m), and basic earnings per share of 56 cents (FY2025: 32 cents).",
+      "magnitude_text": "Group revenue R 10,255m, EBITDA R 2,079m, trading profit R 1,473m and profit for the year R 859m; net margin 8.38% (derived: 859 / 10,255).",
+      "magnitude_pct": 8.38,
+      "magnitude_basis": "profit for the year / revenue (derived)",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English audited annual financial statements 2026 PDF pp.9 and 20 checked; PDF pages; company and group reported in rand millions.",
+      "thesis_effect": "watch",
+      "source_url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+      "source_type": "JSE audited annual financial statements (English, PDF)",
+      "structured_fields": {
+        "fiscal_year": 2026,
+        "prior_fiscal_year": 2025,
+        "fiscal_year_end": "2026-03-31",
+        "revenue_zar_m": 10255,
+        "prior_revenue_zar_m": 9871,
+        "ebitda_zar_m": 2079,
+        "prior_ebitda_zar_m": 1593,
+        "trading_profit_zar_m": 1473,
+        "prior_trading_profit_zar_m": 982,
+        "profit_for_year_zar_m": 859,
+        "prior_profit_for_year_zar_m": 466,
+        "basic_eps_cents": 56,
+        "prior_basic_eps_cents": 32,
+        "net_margin_pct": 8.38
+      },
+      "pdf_citations": [
+        {
+          "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+          "page": 9,
+          "pdf_page": 9,
+          "snippet": "Group revenue increased 3,9% to R10 255 million (FY25: R9 871 million)"
+        },
+        {
+          "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+          "page": 9,
+          "pdf_page": 9,
+          "snippet": "Group earnings before interest, depreciation and amortisation (EBITDA) increased by 31% to R2 079 million (FY25: R1 593 million)"
+        },
+        {
+          "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+          "page": 20,
+          "pdf_page": 20,
+          "snippet": "Revenue from contracts with customers 19 10 255 9 871"
+        },
+        {
+          "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+          "page": 20,
+          "pdf_page": 20,
+          "snippet": "Trading profit before items listed below: 29 1 473 982"
+        },
+        {
+          "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+          "page": 20,
+          "pdf_page": 20,
+          "snippet": "Profit for the year 859 466 Attributable to:"
+        },
+        {
+          "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+          "page": 20,
+          "pdf_page": 20,
+          "snippet": "Earnings per share (cents) 26 Basic 56 32 Diluted 56 32"
+        }
+      ]
+    },
+    {
+      "id": "E70",
+      "company_id": "ppc",
+      "event_type": "H1 FY2027 results: revenue R5,473m, EBITDA R1,216m (+23.7%), EPS/HEPS 32 cents",
+      "category": "Operating results",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-11-16",
+      "date_as_of": "SENS release date 2026-11-16; six months ended 2026-09-30",
+      "filing_date": "2026-11-16",
+      "period_end_date": "2026-09-30",
+      "title_original": "Short-Form Announcement: Condensed Unaudited Consolidated Financial Statements for the six months ended September 2026",
+      "summary_en": "PPC's JSE SENS short-form announcement for the six months ended September 2026 reports revenue of R 5,473m (first half FY2026: R 5,382m), EBITDA of R 1,216m (first half FY2026: R 983m), EBITDA margin of 22.2% (first half FY2026: 18.3%), trading profit of R 906m (first half FY2026: R 688m), EPS and HEPS of 32 cents (first half FY2026: 25 cents), and pro forma HEPS of 38 cents (first half FY2026: 30 cents).",
+      "magnitude_text": "Revenue R 5,473m, EBITDA R 1,216m (+23.7%) at a 22.2% margin and EPS/HEPS 32 cents; pro forma HEPS 38 cents.",
+      "magnitude_pct": 23.7,
+      "magnitude_basis": "EBITDA growth rate (as stated)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "English SENS short-form announcement HTML dated 16 November 2026 read directly; no PDF page reference.",
+      "thesis_effect": "confirms",
+      "source_url": "https://sharenet.co.za/sens/202611160009A",
+      "source_type": "JSE SENS short-form announcement (HTML)",
+      "structured_fields": {
+        "fiscal_year": 2027,
+        "prior_fiscal_year": 2026,
+        "period_end_date": "2026-09-30",
+        "revenue_zar_m": 5473,
+        "prior_revenue_zar_m": 5382,
+        "revenue_growth_pct": 1.7,
+        "ebitda_zar_m": 1216,
+        "prior_ebitda_zar_m": 983,
+        "ebitda_growth_pct": 23.7,
+        "ebitda_margin_pct": 22.2,
+        "prior_ebitda_margin_pct": 18.3,
+        "trading_profit_zar_m": 906,
+        "prior_trading_profit_zar_m": 688,
+        "eps_cents": 32,
+        "heps_cents": 32,
+        "prior_eps_cents": 25,
+        "prior_heps_cents": 25,
+        "pro_forma_heps_cents": 38,
+        "prior_pro_forma_heps_cents": 30
+      }
+    }
+  ],
+  "assets": [
+    {
+      "asset": {
+        "id": "ppc-slurry-plant",
+        "company_id": "ppc",
+        "name": "PPC Slurry cement plant",
+        "location": "Slurry, North West Province, South Africa",
+        "asset_type": "Cement plant (SK9)",
+        "source": "https://www.ppc.africa/media/w2upf3wx/ppc-and-yellow-door-energy-sign-245-mw-solar-power-purchase-agreement-25-march-2025.pdf",
+        "source_note": "PPC/Yellow Door Energy release PDF p.1 places PPC Slurry in the North West Province; PPC audited annual financial statements 2026 PDF p.86 refers to the new SK9 plant at Slurry. Global Energy Monitor wiki gives exact WGS 84 coordinates for the PPC Slurry cement plant; PPC Slurry Social and Labour Plan gives the physical address at Slurry, North West. Point is the plant, not the full site polygon.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://www.ppc.africa/media/w2upf3wx/ppc-and-yellow-door-energy-sign-245-mw-solar-power-purchase-agreement-25-march-2025.pdf",
+            "page": 1,
+            "pdf_page": 1,
+            "snippet": "PPC Slurry in the North West Province"
+          },
+          {
+            "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+            "page": 86,
+            "pdf_page": 86,
+            "snippet": "In 2014, the new SK9 plant at Slurry was approved as eligible for the section 12I tax allowances."
+          }
+        ],
+        "lat": -25.81443,
+        "lon": 25.843734,
+        "coord_source": "Global Energy Monitor wiki (exact WGS 84; PPC Slurry SLP physical address PPC Slurry, North West)",
+        "coord_source_url": "https://www.gem.wiki/PPC_Slurry_Cement_Plant"
+      },
+      "check": {
+        "status": "checked",
+        "lat": -25.81443,
+        "lon": 25.843734,
+        "point_source": "Global Energy Monitor wiki (exact WGS 84; PPC Slurry SLP physical address PPC Slurry, North West)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 22,
+          "scenes_under_30pct_cloud": 15,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2C_35JLM_20261224_1_L2A",
+            "datetime": "2026-12-24T08:27:26.007000Z",
+            "cloud_cover": 53.571314,
+            "platform": "sentinel-2c"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2B_35JLM_20261030_0_L2A",
+            "datetime": "2026-10-30T08:27:28.358000Z",
+            "cloud_cover": 0,
+            "platform": "sentinel-2b"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 93,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 1,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 7,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-01-28"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 9,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-02-12"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 8,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-03-29"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 9,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-04-30"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 7,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-05-28"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 8,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-06-29"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 7,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-07-29"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 9,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-08-18"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 8,
+              "clear_scenes": 2,
+              "latest_clear_date": "2026-09-27"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 7,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-10-30"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 8,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-11-29"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 6,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-12-19"
+            }
+          ],
+          "latest_clear_date": "2026-12-19",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 7,
+            "our_scenes_in_window": 7,
+            "our_clear_scenes": 5,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    },
+    {
+      "asset": {
+        "id": "ppc-dwaalboom-plant",
+        "company_id": "ppc",
+        "name": "PPC Dwaalboom cement plant",
+        "location": "Dwaalboom, Limpopo, South Africa",
+        "asset_type": "Cement plant",
+        "source": "https://www.ppc.africa/media/w2upf3wx/ppc-and-yellow-door-energy-sign-245-mw-solar-power-purchase-agreement-25-march-2025.pdf",
+        "source_note": "PPC/Yellow Door Energy release PDF p.1 places PPC Dwaalboom in Limpopo; PPC audited annual financial statements 2026 PDF p.59 names the Dwaalboom plant. Global Energy Monitor wiki gives exact WGS 84 coordinates for the PPC Dwaalboom cement plant; PPC Dwaalboom Social and Labour Plan gives the physical address at PPC Schoongezicht Farm, Dwaalboom. Point is the plant, not the full site polygon.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://www.ppc.africa/media/w2upf3wx/ppc-and-yellow-door-energy-sign-245-mw-solar-power-purchase-agreement-25-march-2025.pdf",
+            "page": 1,
+            "pdf_page": 1,
+            "snippet": "PPC Dwaalboom in Limpopo"
+          },
+          {
+            "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+            "page": 59,
+            "pdf_page": 59,
+            "snippet": "pre-crushing system at the Dwaalboom plant"
+          }
+        ],
+        "lat": -24.81289,
+        "lon": 26.832972,
+        "coord_source": "Global Energy Monitor wiki (exact WGS 84; PPC Dwaalboom SLP physical address PPC Schoongezicht Farm, Dwaalboom)",
+        "coord_source_url": "https://www.gem.wiki/PPC_Dwaalboom_Cement_Plant"
+      },
+      "check": {
+        "status": "checked",
+        "lat": -24.81289,
+        "lon": 26.832972,
+        "point_source": "Global Energy Monitor wiki (exact WGS 84; PPC Dwaalboom SLP physical address PPC Schoongezicht Farm, Dwaalboom)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 22,
+          "scenes_under_30pct_cloud": 15,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2C_35JMN_20261224_0_L2A",
+            "datetime": "2026-12-24T08:27:10.827000Z",
+            "cloud_cover": 97.313154,
+            "platform": "sentinel-2c"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2B_35JMN_20261129_0_L2A",
+            "datetime": "2026-11-29T08:27:12.588000Z",
+            "cloud_cover": 0,
+            "platform": "sentinel-2b"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 93,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 1,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 7,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-01-28"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 9,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-02-22"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 8,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-03-29"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 9,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-04-28"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 7,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-05-28"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 8,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-06-29"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 7,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-07-29"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 9,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-08-21"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 8,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-09-27"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 7,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-10-30"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 8,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-11-29"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 6,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-12-19"
+            }
+          ],
+          "latest_clear_date": "2026-12-19",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 7,
+            "our_scenes_in_window": 7,
+            "our_clear_scenes": 5,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    },
+    {
+      "asset": {
+        "id": "ppc-de-hoek-plant",
+        "company_id": "ppc",
+        "name": "PPC De Hoek cement plant",
+        "location": "De Hoek, Western Cape, South Africa",
+        "asset_type": "Cement plant",
+        "source": "https://www.ppc.africa/media/w2upf3wx/ppc-and-yellow-door-energy-sign-245-mw-solar-power-purchase-agreement-25-march-2025.pdf",
+        "source_note": "PPC/Yellow Door Energy release PDF p.1 places PPC De Hoek in the Western Cape; PPC audited annual financial statements 2026 PDF p.59 refers to the De Hoek plant and the Riebeeck quarry supplying it. Global Energy Monitor wiki gives exact WGS 84 coordinates for the PPC De Hoek cement plant; PPC De Hoek Mine Social and Labour Plan gives the physical address at PPC De Hoek Factory, De Hoek. Point is the plant, not the full site polygon.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://www.ppc.africa/media/w2upf3wx/ppc-and-yellow-door-energy-sign-245-mw-solar-power-purchase-agreement-25-march-2025.pdf",
+            "page": 1,
+            "pdf_page": 1,
+            "snippet": "PPC De Hoek and PPC Riebeek in the Western Cape"
+          },
+          {
+            "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+            "page": 59,
+            "pdf_page": 59,
+            "snippet": "increased mining at the Riebeeck quarry to supply the De Hoek plant"
+          }
+        ],
+        "lat": -32.942376,
+        "lon": 18.761619,
+        "coord_source": "Global Energy Monitor wiki (exact WGS 84; PPC De Hoek SLP physical address PPC De Hoek Factory, De Hoek)",
+        "coord_source_url": "https://www.gem.wiki/PPC_De_Hoek_Cement_Plant"
+      },
+      "check": {
+        "status": "checked",
+        "lat": -32.942376,
+        "lon": 18.761619,
+        "point_source": "Global Energy Monitor wiki (exact WGS 84; PPC De Hoek SLP physical address PPC De Hoek Factory, De Hoek)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 23,
+          "scenes_under_30pct_cloud": 15,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2B_34HBJ_20261225_0_L2A",
+            "datetime": "2026-12-25T08:49:41.013000Z",
+            "cloud_cover": 0.022351,
+            "platform": "sentinel-2b"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2B_34HBJ_20261225_0_L2A",
+            "datetime": "2026-12-25T08:49:41.013000Z",
+            "cloud_cover": 0.022351,
+            "platform": "sentinel-2b"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 93,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 1,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 7,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-01-29"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 8,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-02-08"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 7,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-03-15"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 11,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-04-29"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 7,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-05-16"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 8,
+              "clear_scenes": 3,
+              "latest_clear_date": "2026-06-25"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 7,
+              "clear_scenes": 1,
+              "latest_clear_date": "2026-07-28"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 8,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-08-24"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 7,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-09-21"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 9,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-10-23"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 7,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-11-30"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 7,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-12-25"
+            }
+          ],
+          "latest_clear_date": "2026-12-25",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 8,
+            "our_scenes_in_window": 8,
+            "our_clear_scenes": 7,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    },
+    {
+      "asset": {
+        "id": "ppc-riebeeck-plant",
+        "company_id": "ppc",
+        "name": "PPC Riebeeck cement plant site",
+        "location": "Riebeek, Western Cape, South Africa",
+        "asset_type": "Integrated cement plant site (RK3)",
+        "source": "https://www.ppc.africa/media/w2upf3wx/ppc-and-yellow-door-energy-sign-245-mw-solar-power-purchase-agreement-25-march-2025.pdf",
+        "source_note": "PPC/Yellow Door Energy release PDF p.1 places PPC Riebeek in the Western Cape (spelled Riebeeck in the annual financial statements); PPC audited annual financial statements 2026 PDF p.59 says the new integrated plant (RK3) will be built on the current Riebeeck site. Global Energy Monitor wiki gives exact WGS 84 coordinates for the PPC Riebeek West cement plant; PPC Riebeeck Social and Labour Plan gives the physical address at Ongegund Farm, Riebeek-West. Point is the planned/current plant site, not the full property polygon.",
+        "geocode_query": null,
+        "pdf_citations": [
+          {
+            "url": "https://www.ppc.africa/media/w2upf3wx/ppc-and-yellow-door-energy-sign-245-mw-solar-power-purchase-agreement-25-march-2025.pdf",
+            "page": 1,
+            "pdf_page": 1,
+            "snippet": "PPC De Hoek and PPC Riebeek in the Western Cape"
+          },
+          {
+            "url": "https://senspdf.jse.co.za/documents/2026/jse/isse/PPC/FY2026.pdf",
+            "page": 59,
+            "pdf_page": 59,
+            "snippet": "The new integrated plant (RK3) in the Western Cape will be built on the current Riebeeck site."
+          }
+        ],
+        "lat": -33.317393,
+        "lon": 18.84611,
+        "coord_source": "Global Energy Monitor wiki (exact WGS 84; PPC Riebeeck SLP physical address Ongegund Farm, Riebeek-West)",
+        "coord_source_url": "https://www.gem.wiki/PPC_Riebeek_West_Cement_Plant"
+      },
+      "check": {
+        "status": "checked",
+        "lat": -33.317393,
+        "lon": 18.84611,
+        "point_source": "Global Energy Monitor wiki (exact WGS 84; PPC Riebeeck SLP physical address Ongegund Farm, Riebeek-West)",
+        "stac": {
+          "collection": "sentinel-2-l2a",
+          "provider": "Element 84 Earth Search STAC (AWS), free open data",
+          "window_start": "2026-09-28",
+          "window_end": "2026-12-27",
+          "scenes_in_window": 48,
+          "scenes_under_30pct_cloud": 31,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "latest_scene": {
+            "id": "S2B_34HBJ_20261225_0_L2A",
+            "datetime": "2026-12-25T08:49:41.013000Z",
+            "cloud_cover": 0.022351,
+            "platform": "sentinel-2b"
+          },
+          "lowest_cloud_scene": {
+            "id": "S2B_34HCJ_20261205_0_L2A",
+            "datetime": "2026-12-05T08:49:38.575000Z",
+            "cloud_cover": 0.000299,
+            "platform": "sentinel-2b"
+          },
+          "monthly_window_start": "2026-01",
+          "monthly_window_end": "2026-12",
+          "monthly_scenes_in_window": 188,
+          "monthly_count_capped": false,
+          "monthly_pages_fetched": 2,
+          "monthly": [
+            {
+              "month": "2026-01",
+              "scenes": 14,
+              "clear_scenes": 10,
+              "latest_clear_date": "2026-01-29"
+            },
+            {
+              "month": "2026-02",
+              "scenes": 16,
+              "clear_scenes": 8,
+              "latest_clear_date": "2026-02-28"
+            },
+            {
+              "month": "2026-03",
+              "scenes": 14,
+              "clear_scenes": 8,
+              "latest_clear_date": "2026-03-25"
+            },
+            {
+              "month": "2026-04",
+              "scenes": 20,
+              "clear_scenes": 12,
+              "latest_clear_date": "2026-04-29"
+            },
+            {
+              "month": "2026-05",
+              "scenes": 14,
+              "clear_scenes": 6,
+              "latest_clear_date": "2026-05-16"
+            },
+            {
+              "month": "2026-06",
+              "scenes": 18,
+              "clear_scenes": 5,
+              "latest_clear_date": "2026-06-25"
+            },
+            {
+              "month": "2026-07",
+              "scenes": 14,
+              "clear_scenes": 4,
+              "latest_clear_date": "2026-07-28"
+            },
+            {
+              "month": "2026-08",
+              "scenes": 16,
+              "clear_scenes": 9,
+              "latest_clear_date": "2026-08-24"
+            },
+            {
+              "month": "2026-09",
+              "scenes": 14,
+              "clear_scenes": 7,
+              "latest_clear_date": "2026-09-21"
+            },
+            {
+              "month": "2026-10",
+              "scenes": 20,
+              "clear_scenes": 9,
+              "latest_clear_date": "2026-10-26"
+            },
+            {
+              "month": "2026-11",
+              "scenes": 14,
+              "clear_scenes": 10,
+              "latest_clear_date": "2026-11-30"
+            },
+            {
+              "month": "2026-12",
+              "scenes": 14,
+              "clear_scenes": 12,
+              "latest_clear_date": "2026-12-25"
+            }
+          ],
+          "latest_clear_date": "2026-12-25",
+          "window_30d": {
+            "window_start": "2026-11-27",
+            "window_end": "2026-12-27",
+            "service_reported_scenes": 16,
+            "our_scenes_in_window": 16,
+            "our_clear_scenes": 14,
+            "count_capped": false,
+            "pages_fetched": 1,
+            "difference_pct": 0.0,
+            "disagrees_over_20pct": false
+          }
+        }
+      }
+    }
+  ],
+  "pipeline_rows": []
+}
