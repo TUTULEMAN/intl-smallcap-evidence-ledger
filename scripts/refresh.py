@@ -17,19 +17,26 @@ Order in the default mode:
      on an unlisted derived move; check_derived_diff.py --validate-allowlist runs in
      the blocking set. If freshness changes after the initial provenance build,
      provenance and exports rebuild so their hashes cover the fresh freshness file.
-  3. Run the blocking check set: build the single-file offline copy
-     (make_offline_bundle.py), then validate_data.py, check_site.py,
-     check_doc_numbers.py, check_physical_constants.py, check_live_figures.py,
-     check_provenance.py, check_provenance.py --static,
-     check_provenance.py --derived-only, check_links.py --blocking (self-test and
-     allowlist validation only, no network), check_capped_rule.py, check_freshness.py,
-     check_product_surface.py, check_live_figures.py --offline, node --check app.js,
-     smoke_dom.js, check_ui_states.py, check_freshness_ui.py (local URL),
-     check_product_ui.py, check_search_fields.py, check_audit_pass6.py static and
-     browser modes, and check_audit_pass8.py static and browser modes. Then run
-     the slow network lane check_links.py --slow. The slow lane reports every URL
-     and is non-gating: it may be red while the blocking set is green and a merge
-     can proceed.
+  3. Build the single-file offline copy (make_offline_bundle.py), then run the
+     16 blocking fast gates as one step through python3 scripts/run_fast_gates.py:
+     validate_data.py, check_doc_numbers.py, check_universe.py,
+     check_ipo_pipeline.py, check_physical_layer.py, check_product_surface.py,
+     check_freshness.py, check_site.py, check_provenance.py --static, every
+     check_slice*_values.py and check_links.py --blocking (self-test and allowlist
+     validation only, no network). Then run check_refresh_gate_coverage.py, which
+     fails when any of those 16 gates or check_physical_ui.py is missing from
+     refresh.py's command list, and the extra checks outside the fast gate set:
+     check_live_figures.py, check_provenance.py, check_provenance.py
+     --derived-only, check_derived_diff.py --validate-allowlist,
+     check_physical_constants.py, check_live_figures.py --offline,
+     node --check app.js, check_capped_rule.py, smoke_dom.js, check_ui_states.py,
+     check_freshness_ui.py (local URL), check_product_ui.py,
+     check_search_fields.py, check_physical_ui.py, check_audit_pass6.py --mode
+     static, check_audit_pass6.py, check_audit_pass8.py --mode static and
+     check_audit_pass8.py --mode browser. Then run the slow network lane
+     check_links.py --slow. The slow lane reports every URL and is non-gating: it
+     may be red while the checks above are green and a merge can proceed. Every
+     other check in this list gates refresh itself: refresh exits 1 if one fails.
   4. Compare every figure in docs/WALKTHROUGH.md with the fresh data.
 
 If a doc figure no longer matches, the script prints the doc line, the old value
@@ -110,6 +117,12 @@ def summary_line(out, fallback="ok"):
         if re.match(r"^check_ui_states\.py: (?:PASS|FAIL) \(", s):
             return s
         if re.match(r"^check_derived_diff\.py: (?:PASS|FAIL) ", s):
+            return s
+        if re.match(r"^run_fast_gates\.py: (?:PASS|FAIL) \(", s):
+            return s
+        if re.match(r"^check_refresh_gate_coverage\.py: (?:PASS|FAIL) ", s):
+            return s
+        if re.match(r"^check_physical_ui\.py: (?:PASS|FAIL) \(", s):
             return s
         if re.match(r"^(validate_data|check_site|check_doc_numbers|check_links|make_offline_bundle|check_physical_constants|check_audit_pass6)\.py:", s):
             return s
@@ -298,6 +311,58 @@ def run_local_url_check(cmd, timeout=300):
         srv.server_close()
 
 
+CHECK_TIMEOUTS = {
+    "make_offline_bundle.py": 120,
+    "node --check app.js": 60,
+    "check_capped_rule.py": 120,
+    "smoke_dom.js (local)": 180,
+    "run_fast_gates.py": 1800,
+    "check_product_ui.py": 360,
+    "check_search_fields.py": 240,
+    "check_audit_pass6.py --mode static": 1200,
+    "check_audit_pass6.py": 1500,
+    "check_audit_pass8.py --mode static": 1200,
+    "check_audit_pass8.py --mode browser": 2400,
+    "check_links.py --slow": 900,
+}
+
+
+def check_commands(node_path=None, local_url="http://127.0.0.1:0/", offline_bundle="dist/smallcap-codex-offline.html"):
+    """Return the ordered (name, command) list that refresh.py runs as checks.
+
+    The default placeholder local_url gives the command shape used by
+    check_refresh_gate_coverage.py; run_all_checks uses the real local URL.
+    """
+    py = sys.executable
+    smoke = ["node", "scripts/smoke_dom.js"]
+    if node_path is not None:
+        smoke.append(local_url)
+    return [
+        ("make_offline_bundle.py", [py, "scripts/make_offline_bundle.py"]),
+        ("run_fast_gates.py", [py, "scripts/run_fast_gates.py"]),
+        ("check_refresh_gate_coverage.py", [py, "scripts/check_refresh_gate_coverage.py"]),
+        ("check_live_figures.py", [py, "scripts/check_live_figures.py"]),
+        ("check_provenance.py", [py, "scripts/check_provenance.py"]),
+        ("check_provenance.py --derived-only", [py, "scripts/check_provenance.py", "--derived-only"]),
+        ("check_derived_diff.py --validate-allowlist", [py, "scripts/check_derived_diff.py", "--validate-allowlist"]),
+        ("check_physical_constants.py", [py, "scripts/check_physical_constants.py"]),
+        ("check_live_figures.py --offline", [py, "scripts/check_live_figures.py", "--offline", offline_bundle]),
+        ("node --check app.js", ["node", "--check", str(ROOT / "app.js")]),
+        ("check_capped_rule.py", [py, "scripts/check_capped_rule.py"]),
+        ("smoke_dom.js (local)", smoke),
+        ("check_ui_states.py", [py, "scripts/check_ui_states.py"]),
+        ("check_freshness_ui.py", [py, "scripts/check_freshness_ui.py", "--url", local_url]),
+        ("check_product_ui.py", [py, "scripts/check_product_ui.py"]),
+        ("check_search_fields.py", [py, "scripts/check_search_fields.py"]),
+        ("check_physical_ui.py", [py, "scripts/check_physical_ui.py"]),
+        ("check_audit_pass6.py --mode static", [py, "scripts/check_audit_pass6.py", "--mode", "static"]),
+        ("check_audit_pass6.py", [py, "scripts/check_audit_pass6.py"]),
+        ("check_audit_pass8.py --mode static", [py, "scripts/check_audit_pass8.py", "--mode", "static"]),
+        ("check_audit_pass8.py --mode browser", [py, "scripts/check_audit_pass8.py", "--mode", "browser"]),
+        ("check_links.py --slow", [py, "scripts/check_links.py", "--slow"]),
+    ]
+
+
 def run_all_checks(node_path):
     print("refresh.py: 3/4 run checks", flush=True)
     results = []
@@ -317,95 +382,58 @@ def run_all_checks(node_path):
                 for line in tail:
                     print("    " + line)
 
-    code, out = run_cmd([sys.executable, "scripts/make_offline_bundle.py"], timeout=120)
-    add("make_offline_bundle.py", code, out)
-    bundle_ok = code == 0
-
-    for name, cmd in [
-        ("validate_data.py", [sys.executable, "scripts/validate_data.py"]),
-        ("check_site.py", [sys.executable, "scripts/check_site.py"]),
-        ("check_doc_numbers.py", [sys.executable, "scripts/check_doc_numbers.py"]),
-        ("check_physical_constants.py", [sys.executable, "scripts/check_physical_constants.py"]),
-        ("check_live_figures.py", [sys.executable, "scripts/check_live_figures.py"]),
-        ("check_provenance.py", [sys.executable, "scripts/check_provenance.py"]),
-        ("check_provenance.py --static", [sys.executable, "scripts/check_provenance.py", "--static"]),
-        ("check_provenance.py --derived-only", [sys.executable, "scripts/check_provenance.py", "--derived-only"]),
-        ("check_links.py --blocking", [sys.executable, "scripts/check_links.py", "--blocking"]),
-        ("check_derived_diff.py --validate-allowlist", [sys.executable, "scripts/check_derived_diff.py", "--validate-allowlist"]),
-        ("check_freshness.py", [sys.executable, "scripts/check_freshness.py"]),
-        ("check_product_surface.py", [sys.executable, "scripts/check_product_surface.py"]),
-    ]:
-        code, out = run_cmd(cmd, timeout=300)
+    bundle_ok = False
+    for name, cmd in check_commands(node_path):
+        if name == "make_offline_bundle.py":
+            code, out = run_cmd(cmd, timeout=CHECK_TIMEOUTS[name])
+            add(name, code, out)
+            bundle_ok = code == 0
+            continue
+        if name == "check_live_figures.py --offline" and not bundle_ok:
+            results.append({
+                "name": name, "code": 1,
+                "out": "make_offline_bundle.py failed; offline check not run",
+                "ok": False, "note": "",
+            })
+            print(f"  {name}: exit 1 FAIL | make_offline_bundle.py failed; offline check not run")
+            continue
+        if name == "smoke_dom.js (local)":
+            if node_path:
+                code, out = run_smoke(node_path)
+                add(name, code, out)
+            else:
+                results.append({
+                    "name": name, "code": 1, "out": "jsdom not available; set NODE_PATH",
+                    "ok": False, "note": "",
+                })
+                print(f"  {name}: exit 1 FAIL | jsdom not available; set NODE_PATH")
+            continue
+        if name == "check_freshness_ui.py":
+            code, out = run_local_url_check([cmd[0], cmd[1]], timeout=300)
+            add(name, code, out)
+            continue
+        if name == "check_links.py --slow":
+            # Slow network lane: always run, report every URL, never gate a merge.
+            code, out = run_cmd(cmd, timeout=CHECK_TIMEOUTS[name])
+            slow_ok, _slow_tol, slow_note = link_check_status(code, out)
+            slow_state = "green" if (slow_ok and code == 0) else "RED"
+            slow_msg = f"slow lane, non-gating; {slow_state}"
+            if slow_note:
+                slow_msg += f"; {slow_note}"
+            add(name, code, out, ok=True, note=slow_msg)
+            for line in out.splitlines():
+                text = line.strip()
+                if (text.startswith("FAIL:") or text.startswith("DRIFT:") or text.startswith("RETRY:")
+                        or "unexpected failures" in text):
+                    print("    " + text)
+            continue
+        env = None
+        if name == "check_capped_rule.py":
+            env = os.environ.copy()
+            if node_path:
+                env["NODE_PATH"] = node_path
+        code, out = run_cmd(cmd, timeout=CHECK_TIMEOUTS.get(name, 300), env=env)
         add(name, code, out)
-
-    if bundle_ok:
-        code, out = run_cmd(
-            [sys.executable, "scripts/check_live_figures.py", "--offline", "dist/smallcap-codex-offline.html"],
-            timeout=300,
-        )
-        add("check_live_figures.py --offline", code, out)
-    else:
-        results.append({
-            "name": "check_live_figures.py --offline", "code": 1,
-            "out": "make_offline_bundle.py failed; offline check not run",
-            "ok": False, "note": "",
-        })
-        print("  check_live_figures.py --offline: exit 1 FAIL | make_offline_bundle.py failed; offline check not run")
-
-    code, out = run_cmd(["node", "--check", str(ROOT / "app.js")], timeout=60)
-    add("node --check app.js", code, out)
-
-    node_env = os.environ.copy()
-    if node_path:
-        node_env["NODE_PATH"] = node_path
-    code, out = run_cmd([sys.executable, "scripts/check_capped_rule.py"], timeout=120, env=node_env)
-    add("check_capped_rule.py", code, out)
-
-    if node_path:
-        code, out = run_smoke(node_path)
-        add("smoke_dom.js (local)", code, out)
-    else:
-        results.append({
-            "name": "smoke_dom.js (local)", "code": 1, "out": "jsdom not available; set NODE_PATH",
-            "ok": False, "note": "",
-        })
-        print("  smoke_dom.js (local): exit 1 FAIL | jsdom not available; set NODE_PATH")
-
-    code, out = run_cmd([sys.executable, "scripts/check_ui_states.py"], timeout=300)
-    add("check_ui_states.py", code, out)
-
-    code, out = run_local_url_check([sys.executable, "scripts/check_freshness_ui.py"], timeout=300)
-    add("check_freshness_ui.py", code, out)
-
-    code, out = run_cmd([sys.executable, "scripts/check_product_ui.py"], timeout=360)
-    add("check_product_ui.py", code, out)
-
-    code, out = run_cmd([sys.executable, "scripts/check_search_fields.py"], timeout=240)
-    add("check_search_fields.py", code, out)
-
-    code, out = run_cmd([sys.executable, "scripts/check_audit_pass6.py", "--mode", "static"], timeout=1200)
-    add("check_audit_pass6.py --mode static", code, out)
-    code, out = run_cmd([sys.executable, "scripts/check_audit_pass6.py"], timeout=1500)
-    add("check_audit_pass6.py", code, out)
-
-    code, out = run_cmd([sys.executable, "scripts/check_audit_pass8.py", "--mode", "static"], timeout=1200)
-    add("check_audit_pass8.py --mode static", code, out)
-    code, out = run_cmd([sys.executable, "scripts/check_audit_pass8.py", "--mode", "browser"], timeout=2400)
-    add("check_audit_pass8.py --mode browser", code, out)
-
-    # Slow network lane: always run, report every URL, never gate a merge.
-    code, out = run_cmd([sys.executable, "scripts/check_links.py", "--slow"], timeout=900)
-    slow_ok, _slow_tol, slow_note = link_check_status(code, out)
-    slow_state = "green" if (slow_ok and code == 0) else "RED"
-    slow_msg = f"slow lane, non-gating; {slow_state}"
-    if slow_note:
-        slow_msg += f"; {slow_note}"
-    add("check_links.py --slow", code, out, ok=True, note=slow_msg)
-    for line in out.splitlines():
-        text = line.strip()
-        if (text.startswith("FAIL:") or text.startswith("DRIFT:") or text.startswith("RETRY:")
-                or "unexpected failures" in text):
-            print("    " + text)
     return results
 
 

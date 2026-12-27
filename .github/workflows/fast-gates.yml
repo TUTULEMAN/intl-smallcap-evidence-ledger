@@ -2,8 +2,9 @@ name: Fast gates
 
 # This repository is public, so standard GitHub-hosted runner minutes are free.
 # Every push and pull request to main runs the full fast gate set. Every gate
-# blocks: there is no continue-on-error and no gate is dropped. The slow network
-# lane (scripts/check_links.py --slow) is deliberately left out of CI.
+# blocks: there is no continue-on-error and no gate is dropped. The refresh
+# gate-coverage check runs after the fast gates. The slow network lane
+# (scripts/check_links.py --slow) is deliberately left out of CI.
 on:
   push:
     branches: [main]
@@ -38,3 +39,6 @@ jobs:
 
       - name: Run fast gates (same runner locally and in CI)
         run: python3 scripts/run_fast_gates.py
+
+      - name: Prove refresh runs every fast gate and check_physical_ui.py
+        run: python3 scripts/check_refresh_gate_coverage.py
