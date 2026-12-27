@@ -12,6 +12,12 @@
       "as_of": "2026-12-27"
     },
     {
+      "path": "data/companies.json",
+      "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
+      "bytes": 202521,
+      "as_of": "2026-12-27"
+    },
+    {
       "path": "data/companies/afrimat.json",
       "sha256": "44cd1e44abfe351424cfa88d25ef7bc2c5fc03a80770ede8d680a0ae9a925725",
       "bytes": 22147,
@@ -267,12 +273,6 @@
       "path": "data/companies/young-poong.json",
       "sha256": "b61b5de9285df76734a559200d8566713572eb8570315d2d44d26db5cd920347",
       "bytes": 7721,
-      "as_of": "2026-12-27"
-    },
-    {
-      "path": "data/companies.json",
-      "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
-      "bytes": 202521,
       "as_of": "2026-12-27"
     },
     {

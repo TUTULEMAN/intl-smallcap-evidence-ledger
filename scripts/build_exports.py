@@ -70,7 +70,7 @@ def build_company_slices(site, companies_doc, evidence_doc, assets_doc, checks_d
 def build_index(site):
     as_of = site.get("as_of", "")
     files = []
-    for path in sorted(DATA.rglob("*.json")):
+    for path in sorted(DATA.rglob("*.json"), key=lambda p: p.relative_to(ROOT).as_posix()):
         rel = path.relative_to(ROOT).as_posix()
         if rel == "data/index.json":
             continue

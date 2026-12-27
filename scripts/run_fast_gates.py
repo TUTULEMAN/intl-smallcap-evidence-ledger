@@ -7,6 +7,7 @@ Gates, in order:
   * scripts/check_universe.py
   * scripts/check_ipo_pipeline.py
   * scripts/check_physical_layer.py
+  * scripts/check_product_surface.py
   * scripts/check_site.py
   * scripts/check_provenance.py --static
   * every scripts/check_slice*_values.py (sorted)
@@ -38,6 +39,7 @@ def gate_commands():
         ("check_universe.py", [py, "scripts/check_universe.py"]),
         ("check_ipo_pipeline.py", [py, "scripts/check_ipo_pipeline.py"]),
         ("check_physical_layer.py", [py, "scripts/check_physical_layer.py"]),
+        ("check_product_surface.py", [py, "scripts/check_product_surface.py"]),
         ("check_site.py", [py, "scripts/check_site.py"]),
         ("check_provenance.py --static", [py, "scripts/check_provenance.py", "--static"]),
     ]
