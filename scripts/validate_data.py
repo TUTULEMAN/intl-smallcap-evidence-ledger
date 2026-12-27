@@ -112,6 +112,7 @@ def geocode_method_expectation(checks):
         ("public map place data", r"public\s+map\s+place\s+data"),
         ("Global Energy Monitor wiki", r"global\s+energy\s+monitor"),
         ("GLEIF", r"\bgleif\b"),
+        ("a Géorisques regulator record", r"géorisques|georisques"),
     ]
     for name, rx in known:
         add(name, any(re.search(rx, s, re.I) for s in srcs))

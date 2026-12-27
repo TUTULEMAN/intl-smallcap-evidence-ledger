@@ -2219,56 +2219,64 @@
       "id": "vicat-montalieu-cement-plant",
       "company_id": "vicat",
       "name": "Montalieu cement plant",
-      "location": "Montalieu-Vercieu, Isère, France",
+      "location": "Route des Usines, 38390 Montalieu-Vercieu, France",
       "asset_type": "Cement plant",
-      "source": "https://www.vicat.com/sites/default/files/2026-03/Universal%20Registration%20Document%202025.pdf",
-      "source_note": "Vicat Universal Registration Document 2025 describes Montalieu as the Group's main cement plant in France, with one dry-process kiln, first built in 1922 in the Isère department. No coordinates are published in the report; the plant is recorded without coordinates and not geocoded.",
-      "geocode_query": null,
-      "unchecked_reason": "locality_only"
+      "source": "https://www.isere.gouv.fr/contenu/telechargement/75671/592640/file/AP%20n%C2%B0DDPP-DREAL%20UD38-2024-11-01.pdf",
+      "source_note": "Isère prefectural order AP n°DDPP-DREAL UD38-2024-11-01 (13 November 2024; read 2026-12-27) places l’établissement de Montalieu de la société VICAT route des usines à Montalieu-Vercieu; the SICODEI impact study (11 December 2019; https://sicodei.projets-environnement.gouv.fr/2025/06/18/2783238/2783238_FEI.pdf) gives Adresse du site : Route des Usines, 38 390 Montalieu-Vercieu. OpenStreetMap Nominatim (ODbL) query 'Cimenterie Vicat, Montalieu-Vercieu, France' returned 45.8049801, 5.419374, matching the industrial landuse named 'cimenterie Vicat' (site centroid, not the plant boundary). Vicat Universal Registration Document 2025 describes Montalieu as the Group's main cement plant in France, with one dry-process kiln, first built in 1922 in the Isère department.",
+      "geocode_query": "Cimenterie Vicat, Montalieu-Vercieu, France",
+      "coord_source_url": "https://www.isere.gouv.fr/contenu/telechargement/75671/592640/file/AP%20n%C2%B0DDPP-DREAL%20UD38-2024-11-01.pdf",
+      "coord_read_date": "2026-12-27"
     },
     {
       "id": "vicat-enieu-quarry",
       "company_id": "vicat",
       "name": "Enieu quarry",
-      "location": "Bouvesse-Quirieu, Charette and Montalieu-Vercieu, Isère, France",
+      "location": "Enieu, Bouvesse-Quirieu, Isère, France",
       "asset_type": "Hard-rock quarry",
       "source": "https://data.geopf.fr/annexes/gpu/documents/DU_38054/f29850f8cdeb88473234dea34ae8858a/38054_info_surf_10_20260303.pdf",
-      "source_note": "Isère prefectoral order published on data.geopf.fr names the quarry dite d'Enieu, Société VICAT, in the communes of Bouvesse-Quirieu, Charette and Montalieu-Vercieu, and authorises VICAT to work a hard-rock quarry there. The document is dated 19 December 2018 in Grenoble. No coordinates are given; the quarry is recorded without coordinates and not geocoded.",
+      "source_note": "Isère prefectoral order published on data.geopf.fr names the quarry dite d'Enieu, Société VICAT, in the communes of Bouvesse-Quirieu, Charette and Montalieu-Vercieu, and authorises VICAT to work a hard-rock quarry there (dated 19 December 2018 in Grenoble). Géorisques ICPE record AIOT 0006100833 (VICAT SA, ENIEU, 38390 Bouvesse-Quirieu; official record https://www.georisques.gouv.fr/risques/installations/donnees/details/0006100833) gives X=887957 m, Y=6522855 m in EPSG:2154 (integer metres); the public Géorisques ICPE ArcGIS layer converts this to WGS84 45.77939355892027 N, 5.419287783307505 E (read 2026-12-27), recorded as 45.77939 N, 5.41929 E (about 1 m, the source precision). Point is the regulator establishment point, not the quarry perimeter.",
       "geocode_query": null,
-      "unchecked_reason": "locality_only"
+      "coord_source": "Official Géorisques ICPE record",
+      "coord_source_url": "https://www.georisques.gouv.fr/risques/installations/donnees/details/0006100833",
+      "coord_read_date": "2026-12-27",
+      "lat": 45.77939,
+      "lon": 5.41929
     },
     {
       "id": "sligro-veghel-distribution-centre",
       "company_id": "sligro-food-group",
       "name": "Veghel central distribution centre",
-      "location": "Veghel, North Brabant, Netherlands",
+      "location": "Corridor 3, 5466 RB Veghel, Netherlands",
       "asset_type": "Distribution centre",
-      "source": "https://www.sligrofoodgroup.nl/sites/default/files/pdf-jaarverslagen/2025/Annual%20Report%202025%20Sligro%20Food%20Group.pdf",
-      "source_note": "Sligro Food Group Annual Report 2025 identifies the central distribution centre in Veghel as important to the Group's logistics and describes a new slow-mover distribution centre at the central complex in Veghel. No coordinates are published in the report; the site is recorded without coordinates and not geocoded.",
-      "geocode_query": null,
-      "unchecked_reason": "locality_only"
+      "source": "https://www.sligrofoodgroup.nl/sites/default/files/pdf/Leveranciers/Leveranciershandboek%2C%20uitgave%20januari%202026.pdf",
+      "source_note": "Sligro Food Group Leveranciershandboek (January 2026 edition; read 2026-12-27), Appendix 2 Adressenlijst DC, lists CDC Totaal Corridor 3 5466 RB Veghel; the FSSC 22000 certificate (valid to 4 December 2027; https://www.sligrofoodgroup.nl/sites/default/files/pdf/Certificaten/FSSC_22000_2025%20HK-BS-NL.pdf) lists Sligro Centraal Distributiecentrum Corridor 3, 5466 RB Veghel, Netherlands. OpenStreetMap Nominatim (ODbL) query 'Corridor 3, Veghel, Netherlands' returned 51.6083395, 5.5285118, matched '3, Corridor, Eikelkamp, Doornhoek, Zijtaart, Veghel, Meierijstad, Noord-Brabant, Nederland, 5466 RB, Nederland' (address point, not the full distribution-centre boundary). Sligro Food Group Annual Report 2025 identifies the central distribution centre in Veghel as important to the Group's logistics and describes a new slow-mover distribution centre at the central complex in Veghel.",
+      "geocode_query": "Corridor 3, Veghel, Netherlands",
+      "coord_source_url": "https://www.sligrofoodgroup.nl/sites/default/files/pdf/Leveranciers/Leveranciershandboek%2C%20uitgave%20januari%202026.pdf",
+      "coord_read_date": "2026-12-27"
     },
     {
       "id": "origin-port-of-tyne-blending-plant",
       "company_id": "origin-enterprises",
       "name": "Port of Tyne blending plant and warehouse",
-      "location": "Port of Tyne, North East England, United Kingdom",
+      "location": "Site 28a, Enterprise Way, Tyne Dock, South Shields, NE33 5SW, United Kingdom",
       "asset_type": "Fertiliser blending plant and warehouse",
-      "source": "https://originenterprises.com/wp-content/uploads/2025/10/Origin-Enterprises-Annual-Report-FY25.pdf",
-      "source_note": "Origin Enterprises Annual Report 2025 states that Origin Soil Nutrition UK opened a new blending plant and warehouse at the Port of Tyne, and that the Soil Nutrition business completed the opening of the new facility. No coordinates are published in the report; the site is recorded without coordinates and not geocoded.",
+      "source": "https://www.originsoilnutrition.co.uk/contact",
+      "source_note": "Origin Soil Nutrition contact page (read 2026-12-27; page metadata modified 26 February 2026) prints 'Origin Soil Nutrition, Site 28a, Enterprise Way, East Side, Tyne Dock, South Shields, Tyne & Wear, NE33 5SW'. Origin Enterprises Annual Report 2025 states that Origin Soil Nutrition UK has a blending plant and warehouse at the Port of Tyne. No coordinates are published in either source. OpenStreetMap Nominatim and Overpass returned no Enterprise Way or site point (only the NE33 5SW postcode centroid); the Port of Tyne premises plan and Tyne Dock Enterprise Park brochure gave no plot coordinates.",
       "geocode_query": null,
-      "unchecked_reason": "locality_only"
+      "unchecked_reason": "published_address_not_resolved",
+      "unchecked_note": "Official contact address read 2026-12-27 (Site 28a, Enterprise Way, Tyne Dock, South Shields, NE33 5SW); OpenStreetMap Nominatim and Overpass returned no Enterprise Way or site point (only the NE33 5SW postcode centroid), and the Port of Tyne premises plan and Tyne Dock Enterprise Park brochure gave no plot coordinates."
     },
     {
       "id": "origin-goulding-askeaton-facility",
       "company_id": "origin-enterprises",
       "name": "Goulding Soil Nutrition Askeaton production facility",
-      "location": "Askeaton, Ireland",
+      "location": "Morgans South, Askeaton, County Limerick, V94 EY10, Ireland",
       "asset_type": "Fertiliser blending production facility",
-      "source": "https://originenterprises.com/our-businesses/agriculture",
-      "source_note": "Origin Enterprises' agriculture business page states that Goulding Soil Nutrition supplies mainline and customised blended products from four production facilities in Askeaton, Cork, New Ross and Ardee. No coordinates are published on the page; the Askeaton facility is recorded without coordinates and not geocoded.",
+      "source": "https://www.gouldings.ie/contact",
+      "source_note": "Goulding contact page (read 2026-12-27; page metadata modified 17 October 2025) prints 'Goulding Soil Nutrition, Morgans South, Askeaton, County Limerick, Ireland, V94 EY10'. Origin Enterprises' agriculture business page lists Goulding Soil Nutrition production facilities in Askeaton, Cork, New Ross and Ardee. No coordinates are published in either source. OpenStreetMap Nominatim and Overpass resolve only Askeaton town and the Morgans South townland boundary (no facility point); planning, EPA and Ordnance Survey pages gave address only.",
       "geocode_query": null,
-      "unchecked_reason": "locality_only"
+      "unchecked_reason": "published_address_not_resolved",
+      "unchecked_note": "Official contact address read 2026-12-27 (Morgans South, Askeaton, County Limerick, V94 EY10); OpenStreetMap Nominatim and Overpass resolve only Askeaton town and the Morgans South townland boundary (no facility point), and planning, EPA and Ordnance Survey pages gave address only."
     }
   ]
 }

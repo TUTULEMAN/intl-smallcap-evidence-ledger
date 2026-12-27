@@ -494,8 +494,8 @@ def main():
         },
         "method": (
             "Use recorded coordinates where present (from an official site map, public map place "
-            "data, Global Energy Monitor wiki or GLEIF, named per asset); otherwise geocode the "
-            "published address once with OpenStreetMap Nominatim (ODbL). Then query Earth Search "
+            "data, Global Energy Monitor wiki, GLEIF or a Géorisques regulator record, named per "
+            "asset); otherwise geocode the published address once with OpenStreetMap Nominatim (ODbL). Then query Earth Search "
             "STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last %d days; "
             "follow STAC next links so counts are complete. Query the same search for each calendar "
             "month of the last %d months to record monthly scene counts, clear-scene counts and the "

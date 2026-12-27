@@ -39,7 +39,7 @@
     {
       "key": "0-30",
       "label": "0-30 days",
-      "count": 52
+      "count": 55
     },
     {
       "key": "31-90",
@@ -59,23 +59,23 @@
     {
       "key": "unknown",
       "label": "unknown",
-      "count": 83
+      "count": 80
     }
   ],
   "summary": {
     "today": "2026-12-27",
     "total_rows": 239,
     "bands": {
-      "0-30": 52,
+      "0-30": 55,
       "31-90": 25,
       "91-180": 19,
       "over 180": 60,
-      "unknown": 83
+      "unknown": 80
     },
     "status": {
-      "fresh": 126,
+      "fresh": 129,
       "stale": 30,
-      "unknown": 83
+      "unknown": 80
     },
     "entries": {
       "companies": {
@@ -85,9 +85,9 @@
         "total": 46
       },
       "assets": {
-        "fresh": 32,
+        "fresh": 35,
         "stale": 0,
-        "unknown": 83,
+        "unknown": 80,
         "total": 115
       }
     }
@@ -2192,12 +2192,12 @@
       "name": "Montalieu cement plant",
       "company_id": "vicat",
       "company": "Vicat",
-      "newest_date": null,
-      "oldest_date": null,
-      "worst_age_days": null,
+      "newest_date": "2026-12-27",
+      "oldest_date": "2026-12-27",
+      "worst_age_days": 0,
       "window_kind": "physical check",
       "window_days": 90,
-      "status": "unknown",
+      "status": "fresh",
       "worst_row_id": "PC:vicat-montalieu-cement-plant",
       "row_count": 1
     },
@@ -2206,12 +2206,12 @@
       "name": "Enieu quarry",
       "company_id": "vicat",
       "company": "Vicat",
-      "newest_date": null,
-      "oldest_date": null,
-      "worst_age_days": null,
+      "newest_date": "2026-12-27",
+      "oldest_date": "2026-12-27",
+      "worst_age_days": 0,
       "window_kind": "physical check",
       "window_days": 90,
-      "status": "unknown",
+      "status": "fresh",
       "worst_row_id": "PC:vicat-enieu-quarry",
       "row_count": 1
     },
@@ -2220,12 +2220,12 @@
       "name": "Veghel central distribution centre",
       "company_id": "sligro-food-group",
       "company": "Sligro Food Group N.V.",
-      "newest_date": null,
-      "oldest_date": null,
-      "worst_age_days": null,
+      "newest_date": "2026-12-27",
+      "oldest_date": "2026-12-27",
+      "worst_age_days": 0,
       "window_kind": "physical check",
       "window_days": 90,
-      "status": "unknown",
+      "status": "fresh",
       "worst_row_id": "PC:sligro-veghel-distribution-centre",
       "row_count": 1
     },
@@ -5640,13 +5640,13 @@
       "company_id": "vicat",
       "company": "Vicat",
       "title": "Montalieu cement plant",
-      "date": null,
-      "age_days": null,
-      "band": "unknown",
+      "date": "2026-12-27",
+      "age_days": 0,
+      "band": "0-30",
       "kind": "physical check",
       "window_days": 90,
-      "status": "unknown",
-      "source_url": "https://www.vicat.com/sites/default/files/2026-03/Universal%20Registration%20Document%202025.pdf",
+      "status": "fresh",
+      "source_url": "https://www.isere.gouv.fr/contenu/telechargement/75671/592640/file/AP%20n%C2%B0DDPP-DREAL%20UD38-2024-11-01.pdf",
       "source_title": "Asset source"
     },
     {
@@ -5655,12 +5655,12 @@
       "company_id": "vicat",
       "company": "Vicat",
       "title": "Enieu quarry",
-      "date": null,
-      "age_days": null,
-      "band": "unknown",
+      "date": "2026-12-27",
+      "age_days": 0,
+      "band": "0-30",
       "kind": "physical check",
       "window_days": 90,
-      "status": "unknown",
+      "status": "fresh",
       "source_url": "https://data.geopf.fr/annexes/gpu/documents/DU_38054/f29850f8cdeb88473234dea34ae8858a/38054_info_surf_10_20260303.pdf",
       "source_title": "Asset source"
     },
@@ -5670,13 +5670,13 @@
       "company_id": "sligro-food-group",
       "company": "Sligro Food Group N.V.",
       "title": "Veghel central distribution centre",
-      "date": null,
-      "age_days": null,
-      "band": "unknown",
+      "date": "2026-12-27",
+      "age_days": 0,
+      "band": "0-30",
       "kind": "physical check",
       "window_days": 90,
-      "status": "unknown",
-      "source_url": "https://www.sligrofoodgroup.nl/sites/default/files/pdf-jaarverslagen/2025/Annual%20Report%202025%20Sligro%20Food%20Group.pdf",
+      "status": "fresh",
+      "source_url": "https://www.sligrofoodgroup.nl/sites/default/files/pdf/Leveranciers/Leveranciershandboek%2C%20uitgave%20januari%202026.pdf",
       "source_title": "Asset source"
     },
     {
@@ -5691,7 +5691,7 @@
       "kind": "physical check",
       "window_days": 90,
       "status": "unknown",
-      "source_url": "https://originenterprises.com/wp-content/uploads/2025/10/Origin-Enterprises-Annual-Report-FY25.pdf",
+      "source_url": "https://www.originsoilnutrition.co.uk/contact",
       "source_title": "Asset source"
     },
     {
@@ -5706,7 +5706,7 @@
       "kind": "physical check",
       "window_days": 90,
       "status": "unknown",
-      "source_url": "https://originenterprises.com/our-businesses/agriculture",
+      "source_url": "https://www.gouldings.ie/contact",
       "source_title": "Asset source"
     },
     {
@@ -5851,7 +5851,7 @@
       {
         "key": "0-30",
         "label": "0-30 days",
-        "count": 155
+        "count": 158
       },
       {
         "key": "31-90",
@@ -5871,23 +5871,23 @@
       {
         "key": "unknown",
         "label": "unknown",
-        "count": 83
+        "count": 80
       }
     ],
     "summary": {
       "today": "2024-05-22",
       "total_rows": 239,
       "bands": {
-        "0-30": 155,
+        "0-30": 158,
         "31-90": 0,
         "91-180": 1,
         "over 180": 0,
-        "unknown": 83
+        "unknown": 80
       },
       "status": {
-        "fresh": 156,
+        "fresh": 159,
         "stale": 0,
-        "unknown": 83
+        "unknown": 80
       },
       "entries": {
         "companies": {
@@ -5897,9 +5897,9 @@
           "total": 46
         },
         "assets": {
-          "fresh": 32,
+          "fresh": 35,
           "stale": 0,
-          "unknown": 83,
+          "unknown": 80,
           "total": 115
         }
       }
@@ -8004,12 +8004,12 @@
         "name": "Montalieu cement plant",
         "company_id": "vicat",
         "company": "Vicat",
-        "newest_date": null,
-        "oldest_date": null,
-        "worst_age_days": null,
+        "newest_date": "2026-12-27",
+        "oldest_date": "2026-12-27",
+        "worst_age_days": 0,
         "window_kind": "physical check",
         "window_days": 90,
-        "status": "unknown",
+        "status": "fresh",
         "worst_row_id": "PC:vicat-montalieu-cement-plant",
         "row_count": 1
       },
@@ -8018,12 +8018,12 @@
         "name": "Enieu quarry",
         "company_id": "vicat",
         "company": "Vicat",
-        "newest_date": null,
-        "oldest_date": null,
-        "worst_age_days": null,
+        "newest_date": "2026-12-27",
+        "oldest_date": "2026-12-27",
+        "worst_age_days": 0,
         "window_kind": "physical check",
         "window_days": 90,
-        "status": "unknown",
+        "status": "fresh",
         "worst_row_id": "PC:vicat-enieu-quarry",
         "row_count": 1
       },
@@ -8032,12 +8032,12 @@
         "name": "Veghel central distribution centre",
         "company_id": "sligro-food-group",
         "company": "Sligro Food Group N.V.",
-        "newest_date": null,
-        "oldest_date": null,
-        "worst_age_days": null,
+        "newest_date": "2026-12-27",
+        "oldest_date": "2026-12-27",
+        "worst_age_days": 0,
         "window_kind": "physical check",
         "window_days": 90,
-        "status": "unknown",
+        "status": "fresh",
         "worst_row_id": "PC:sligro-veghel-distribution-centre",
         "row_count": 1
       },
@@ -11452,13 +11452,13 @@
         "company_id": "vicat",
         "company": "Vicat",
         "title": "Montalieu cement plant",
-        "date": null,
-        "age_days": null,
-        "band": "unknown",
+        "date": "2026-12-27",
+        "age_days": 0,
+        "band": "0-30",
         "kind": "physical check",
         "window_days": 90,
-        "status": "unknown",
-        "source_url": "https://www.vicat.com/sites/default/files/2026-03/Universal%20Registration%20Document%202025.pdf",
+        "status": "fresh",
+        "source_url": "https://www.isere.gouv.fr/contenu/telechargement/75671/592640/file/AP%20n%C2%B0DDPP-DREAL%20UD38-2024-11-01.pdf",
         "source_title": "Asset source"
       },
       {
@@ -11467,12 +11467,12 @@
         "company_id": "vicat",
         "company": "Vicat",
         "title": "Enieu quarry",
-        "date": null,
-        "age_days": null,
-        "band": "unknown",
+        "date": "2026-12-27",
+        "age_days": 0,
+        "band": "0-30",
         "kind": "physical check",
         "window_days": 90,
-        "status": "unknown",
+        "status": "fresh",
         "source_url": "https://data.geopf.fr/annexes/gpu/documents/DU_38054/f29850f8cdeb88473234dea34ae8858a/38054_info_surf_10_20260303.pdf",
         "source_title": "Asset source"
       },
@@ -11482,13 +11482,13 @@
         "company_id": "sligro-food-group",
         "company": "Sligro Food Group N.V.",
         "title": "Veghel central distribution centre",
-        "date": null,
-        "age_days": null,
-        "band": "unknown",
+        "date": "2026-12-27",
+        "age_days": 0,
+        "band": "0-30",
         "kind": "physical check",
         "window_days": 90,
-        "status": "unknown",
-        "source_url": "https://www.sligrofoodgroup.nl/sites/default/files/pdf-jaarverslagen/2025/Annual%20Report%202025%20Sligro%20Food%20Group.pdf",
+        "status": "fresh",
+        "source_url": "https://www.sligrofoodgroup.nl/sites/default/files/pdf/Leveranciers/Leveranciershandboek%2C%20uitgave%20januari%202026.pdf",
         "source_title": "Asset source"
       },
       {
@@ -11503,7 +11503,7 @@
         "kind": "physical check",
         "window_days": 90,
         "status": "unknown",
-        "source_url": "https://originenterprises.com/wp-content/uploads/2025/10/Origin-Enterprises-Annual-Report-FY25.pdf",
+        "source_url": "https://www.originsoilnutrition.co.uk/contact",
         "source_title": "Asset source"
       },
       {
@@ -11518,7 +11518,7 @@
         "kind": "physical check",
         "window_days": 90,
         "status": "unknown",
-        "source_url": "https://originenterprises.com/our-businesses/agriculture",
+        "source_url": "https://www.gouldings.ie/contact",
         "source_title": "Asset source"
       },
       {

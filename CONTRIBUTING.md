@@ -48,7 +48,13 @@ to buy, sell, or hold any security.
      written in the prose must match the number of links.
 3. **Assets** (`data/assets.geo.json`, `assets` array). Register each physical
    asset with `id`, `company_id`, `name`, `location`, `asset_type`, `source` and
-   `source_note` (the source that names the location).
+   `source_note` (the source that names the location). When an asset gets a
+   recorded coordinate or `geocode_query`, also record `coord_source_url` and
+   `coord_read_date` (YYYY-MM-DD); coordinates added or changed after commit
+   `18109e3` fail the physical-layer check without them, and every point must
+   sit inside its country bounding box. Use a point only for an exact site
+   address, parcel or regulator point; if only a town is known, keep the asset
+   `not_geocoded` with reason `locality_only`.
 4. **Physical checks** (`data/physical_checks.json`). Every registered asset
    needs an entry: either a checked record with `point_source`, STAC fields and
    the 12-calendar-month monthly series, or `status: "not_geocoded"` with a

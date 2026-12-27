@@ -9,6 +9,9 @@ Checks:
   * checked coordinates sit inside the bounding box of the asset's own
     country (from the published location, falling back to company country),
     and recorded coordinates in assets.geo.json agree with the check;
+  * a coordinate added or changed after commit 18109e3 carries a cited
+    coord_source_url (http/https) and coord_read_date (YYYY-MM-DD, not after
+    as_of); legacy checked points unchanged from 18109e3 are exempt;
   * the STAC 30-day service-reported count and our paginated count are both
     present per checked asset and in the aggregate denominator;
   * coverage tables by asset type, company country and company region match
@@ -29,6 +32,8 @@ the matching sha256:
   * set one checked asset's latest clear date into the future;
   * remove one ungeocoded asset's reason code;
   * move one checked coordinate outside its country bounding box;
+  * remove the coordinate source URL and the coordinate read date from new
+    checked assets, and move the new France regulator point outside France;
   * claim a physical change in the data field, in a data note, and on the
     page (app.js);
   * add change or expansion wording to one asset_type in assets.geo.json;
@@ -70,6 +75,7 @@ ALLOWED_REASONS = (
     "linear_or_multi_site",
 )
 ALLOWED_CLASSES = ("absent", "thin", "low diversity", "covered but failing", "covered")
+COORD_PROVENANCE_BASE = "18109e37cebf33a71eee204230faa261f8a466f9"
 ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 MONTH_RE = re.compile(r"^\d{4}-\d{2}$")
 
@@ -79,6 +85,9 @@ COUNTRY_BBOX = {
     "Japan": (24.0, 46.5, 122.0, 154.0),
     "South Korea": (33.0, 39.0, 124.0, 132.0),
     "Germany": (47.0, 55.2, 5.5, 15.5),
+    "France": (41.0, 51.5, -5.5, 10.0),
+    "Netherlands": (50.7, 53.7, 3.3, 7.3),
+    "Ireland": (51.3, 55.5, -11.0, -5.3),
     "Belgium": (49.4, 51.6, 2.5, 6.5),
     "Finland": (59.5, 70.3, 19.0, 32.0),
     "Italy": (35.0, 47.5, 6.5, 19.0),
@@ -176,6 +185,18 @@ def load_json(path):
 
 def file_sha256(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def git_json_at(commit, rel):
+    proc = subprocess.run(
+        ["git", "show", f"{commit}:{rel}"],
+        cwd=str(ROOT),
+        capture_output=True,
+        text=True,
+    )
+    if proc.returncode != 0:
+        raise RuntimeError((proc.stderr or proc.stdout or "git show failed").strip()[:300])
+    return json.loads(proc.stdout)
 
 
 def parse_iso_date(value):
@@ -291,6 +312,14 @@ def validate():
 
     asset_by_id = {a.get("id"): a for a in assets if isinstance(a, dict)}
     company_by_id = {c.get("id"): c for c in companies if isinstance(c, dict)}
+    try:
+        base_assets = git_json_at(COORD_PROVENANCE_BASE, ASSETS_REL).get("assets") or []
+        base_checks_assets = git_json_at(COORD_PROVENANCE_BASE, CHECKS_REL).get("assets") or {}
+    except Exception as e:  # noqa: BLE001
+        return [
+            f"FAIL: {ASSETS_REL} field coordinate_provenance: cannot read base {COORD_PROVENANCE_BASE[:7]} inputs: {e}"
+        ], []
+    base_asset_by_id = {a.get("id"): a for a in base_assets if isinstance(a, dict)}
 
     # --- honest-label guard on data and page text -------------------------
     claimed = checks.get("physical_changes_claimed")
@@ -395,6 +424,39 @@ def validate():
         status = rec.get("status")
         company = company_by_id.get(a.get("company_id")) or {}
         country = asset_country(a, company)
+        has_coords = is_number(a.get("lat")) and is_number(a.get("lon"))
+        has_query = isinstance(a.get("geocode_query"), str) and bool(a.get("geocode_query").strip())
+        base_a = base_asset_by_id.get(aid)
+        base_ch = base_checks_assets.get(aid) if isinstance(base_checks_assets.get(aid), dict) else {}
+        coord_changed = bool(has_coords or has_query) and (
+            base_a is None
+            or base_a.get("lat") != a.get("lat")
+            or base_a.get("lon") != a.get("lon")
+            or (base_a.get("geocode_query") or None) != (a.get("geocode_query") or None)
+        )
+        if status == "checked" and not coord_changed and (has_coords or has_query):
+            if base_ch.get("status") != "checked" or base_ch.get("lat") != rec.get("lat") or base_ch.get("lon") != rec.get("lon"):
+                coord_changed = True
+        if has_coords or has_query:
+            url = a.get("coord_source_url")
+            read_raw = a.get("coord_read_date")
+            url_ok = isinstance(url, str) and bool(re.match(r"^https?://\S+$", url.strip()))
+            read_d = parse_iso_date(read_raw)
+            if coord_changed:
+                if not url_ok:
+                    fail_asset(str(aid), "coord_source_url", f"new or changed coordinate missing a cited http/https source URL, actual {url!r}")
+                if read_d is None:
+                    fail_asset(str(aid), "coord_read_date", f"new or changed coordinate missing a read date in YYYY-MM-DD, actual {read_raw!r}")
+                elif read_d > as_of_date:
+                    fail_asset(str(aid), "coord_read_date", f"read date {read_raw!r} is after as_of {as_of_date.isoformat()}")
+            else:
+                if "coord_source_url" in a and not url_ok:
+                    fail_asset(str(aid), "coord_source_url", f"invalid cited http/https source URL, actual {url!r}")
+                if "coord_read_date" in a:
+                    if read_d is None:
+                        fail_asset(str(aid), "coord_read_date", f"invalid read date YYYY-MM-DD, actual {read_raw!r}")
+                    elif read_d > as_of_date:
+                        fail_asset(str(aid), "coord_read_date", f"read date {read_raw!r} is after as_of {as_of_date.isoformat()}")
         if status == "checked":
             checked_count += 1
             # point coordinates and country bounding box
@@ -853,6 +915,33 @@ def mutate_outside_bbox(checks):
     return f"asset {aid} field lat"
 
 
+def mutate_missing_coord_source_url(assets):
+    aid = "sligro-veghel-distribution-centre"
+    asset = next((a for a in assets["assets"] if isinstance(a, dict) and a.get("id") == aid), None)
+    if asset is None or "coord_source_url" not in asset:
+        raise RuntimeError(f"asset {aid} coord_source_url not found in assets.geo.json")
+    asset.pop("coord_source_url")
+    return f"asset {aid} field coord_source_url"
+
+
+def mutate_missing_coord_read_date(assets):
+    aid = "vicat-enieu-quarry"
+    asset = next((a for a in assets["assets"] if isinstance(a, dict) and a.get("id") == aid), None)
+    if asset is None or "coord_read_date" not in asset:
+        raise RuntimeError(f"asset {aid} coord_read_date not found in assets.geo.json")
+    asset.pop("coord_read_date")
+    return f"asset {aid} field coord_read_date"
+
+
+def mutate_outside_bbox_france(checks):
+    aid = "vicat-enieu-quarry"
+    rec = checks["assets"].get(aid)
+    if not isinstance(rec, dict) or rec.get("status") != "checked":
+        raise RuntimeError(f"asset {aid} is not a checked point in physical_checks.json")
+    rec["lat"] = 0.0
+    return f"asset {aid} field lat: 0.0 is outside the France bounding box"
+
+
 def mutate_claim_flag(checks):
     checks["physical_changes_claimed"] = 1
     return "field physical_changes_claimed"
@@ -916,6 +1005,9 @@ def main():
             mutation_proof("latest clear date in the future", CHECKS_REL, mutate_future_latest_clear, proofs)
             mutation_proof("remove one ungeocoded reason", CHECKS_REL, mutate_remove_reason, proofs)
             mutation_proof("coordinate outside country bounding box", CHECKS_REL, mutate_outside_bbox, proofs)
+            mutation_proof("remove one new coordinate source URL", ASSETS_REL, mutate_missing_coord_source_url, proofs)
+            mutation_proof("remove one new coordinate read date", ASSETS_REL, mutate_missing_coord_read_date, proofs)
+            mutation_proof("new France coordinate outside country bounding box", CHECKS_REL, mutate_outside_bbox_france, proofs)
             mutation_proof("honest-label data field claims a physical change", CHECKS_REL, mutate_claim_flag, proofs)
             mutation_proof("honest-label data asset note claims a physical change", CHECKS_REL, mutate_claim_note, proofs)
             mutation_proof("honest-label page app.js claims a physical change", APP_REL, mutate_claim_page, proofs)

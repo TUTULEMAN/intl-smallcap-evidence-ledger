@@ -509,7 +509,7 @@
     h += `<h2>Physical reality checks run on <span data-pf="data/site.json" data-pd="as_of">${esc(D.site.as_of)}</span></h2>
     <div class="panel">
       <div class="note" data-pf="data/physical_checks.json" data-pd="method">${esc(D.checks.method)}</div>
-      <div class="note" style="margin-top:6px">Result: <strong><span data-pf="data/physical_checks.json" data-pd="assets.checked_count">${physChecked}</span> of <span data-pf="data/assets.geo.json" data-pd="assets.length">${D.assets.assets.length}</span></strong> registered assets have free Sentinel-2 L2A scenes within about 650 m of a recorded point in the last 90 days. The point source is named on each card: OpenStreetMap Nominatim, or an official site map, public map place data, Global Energy Monitor wiki or GLEIF. It is not the plant polygon for every asset.
+      <div class="note" style="margin-top:6px">Result: <strong><span data-pf="data/physical_checks.json" data-pd="assets.checked_count">${physChecked}</span> of <span data-pf="data/assets.geo.json" data-pd="assets.length">${D.assets.assets.length}</span></strong> registered assets have free Sentinel-2 L2A scenes within about 650 m of a recorded point in the last 90 days. The point source is named on each card: OpenStreetMap Nominatim, an official site map, public map place data, Global Energy Monitor wiki, GLEIF or a Géorisques regulator record. It is not the plant polygon for every asset.
       <strong>No change detection was run. No physical change is claimed on this screen.</strong> See the Physical Reality view for each asset.</div>
     </div>`;
 
@@ -847,7 +847,7 @@
       const pointField = ch.point_source ? "point_source" : (ch.geocoded && ch.geocoded.source ? "geocoded.source" : "");
       const pointHtml = pointField ? `<span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, pointField))}">${esc(pointSrc)}</span>` : esc(pointSrc);
       const matchedHtml = ch.geocoded && ch.geocoded.matched ? `<span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "geocoded.matched"))}">${esc(ch.geocoded.matched)}</span>` : "";
-      const geoNote = ch.geocoded ? `Point source: ${pointHtml} (town or street centroid, not the plant polygon): ${matchedHtml}.` : `Point source: ${pointHtml} (not the plant polygon for every asset).`;
+      const geoNote = ch.geocoded ? `Point source: ${pointHtml} (street, locality or site centroid, not the plant polygon): ${matchedHtml}.` : `Point source: ${pointHtml} (not the plant polygon for every asset).`;
       const months = Array.isArray(s.monthly) ? s.monthly : [];
       const maxScenes = Math.max(1, ...months.map((m) => Number(m.scenes) || 0));
       const monthNames = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -896,7 +896,7 @@
     const denom = D.checks.denominator_30d || {};
     let h = `<h1>Physical Reality</h1>
     <p class="sub">Asset-heavy names only. This view does one thing with free data: it asks the open Sentinel-2 archive whether scenes exist within about 650 m of the recorded point for each registered asset.
-    The point comes from OpenStreetMap Nominatim or from another published source named on the card (official site map, public map place data, Global Energy Monitor wiki or GLEIF). It is not the plant polygon for every asset. That is an <strong>availability check</strong>, not change detection. <strong>No physical change is claimed anywhere on this page.</strong></p>
+    The point comes from OpenStreetMap Nominatim or from another published source named on the card (official site map, public map place data, Global Energy Monitor wiki, GLEIF or a Géorisques regulator record). It is not the plant polygon for every asset. That is an <strong>availability check</strong>, not change detection. <strong>No physical change is claimed anywhere on this page.</strong></p>
     <div class="panel">
       <div class="note"><strong>Method (as of <span data-pf="data/physical_checks.json" data-pd="as_of">${esc(D.checks.as_of)}</span>):</strong> <span data-pf="data/physical_checks.json" data-pd="method">${esc(D.checks.method)}</span></div>
       <div class="note" style="margin-top:6px"><strong>Result:</strong> <span data-pf="data/physical_checks.json" data-pd="assets.checked_count">${checked}</span> of <span data-pf="data/assets.geo.json" data-pd="assets.length">${D.assets.assets.length}</span> registered assets have free Sentinel-2 scenes within about 650 m of the recorded point in the last 90 days; the rest are marked <em>asset registered, no free image check yet</em> and each shows its named reason. The point is not the plant polygon for every asset; each checked card names the point source, shows the matched place name where OpenStreetMap Nominatim was used, and opens a month-by-month bar strip for the last calendar year with scenes, clear scenes and the latest clear scene date.</div>

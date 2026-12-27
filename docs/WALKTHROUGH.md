@@ -8,7 +8,7 @@ Open the live site from the GitHub Pages link on the repository home page, or se
 
 The site opens on **Overview** (root and `#overview`). The data as-of date is **2026-12-27**, the last review date is **2026-11-01**, and the next Monday pack date is **2026-12-28**. Click any figure to open its provenance note: source file, field, file hash, fetched date and stable id. Counts and rank scores are declared derived values; their note also shows the formula in plain words. The same stamps are in `data/provenance.json`.
 
-Overview shows the one-sentence tool description, four counts (**46** companies, **115** evidence rows, **9** pipeline rows and **32/115** checked assets), the as-of date, the build commit, a company search box and the 46-company directory. The **What changed** view lists the evidence rows filed since the last review.
+Overview shows the one-sentence tool description, four counts (**46** companies, **115** evidence rows, **9** pipeline rows and **35/115** checked assets), the as-of date, the build commit, a company search box and the 46-company directory. The **What changed** view lists the evidence rows filed since the last review.
 
 ### What changed
 
@@ -16,14 +16,14 @@ Read the stat cards across the top:
 - **29** new evidence rows since the last review.
 - **46** companies in the starter universe, across **30** countries (4 Japan, 3 Korea, 20 Europe, 2 India, 1 South Asia, 2 Taiwan, 2 Thailand, 1 Malaysia, 2 Philippines, 2 Brazil, 1 Peru, 2 South Africa, 2 Middle East, 2 Africa).
 - **115** cited evidence rows in total.
-- **32/115** registered assets have free Sentinel-2 scenes within about 650 m of a recorded point in the last 90 days.
+- **35/115** registered assets have free Sentinel-2 scenes within about 650 m of a recorded point in the last 90 days.
 - **0** physical changes claimed.
 
 Below the cards, the 29 new rows are ranked. They touch 18 companies, Nippon Soda Co., Ltd., Heidelberger Druckmaschinen AG, MOIL Limited, Severfield plc, Cementos Pacasmayo S.A.A., PPC Ltd, Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş., Cognor Holding S.A., ElvalHalcor Hellenic Copper and Aluminium Industry S.A., Najran Cement Company, Sinai Cement Company, Beta Glass Plc, Vetropack Holding AG, Tubacex, S.A., Cembre S.p.A., Conpet S.A., Kakuzi Plc and Fauji Cement Company Limited, in 18 countries, Egypt, Germany, Greece, India, Italy, Japan, Kenya, Nigeria, Pakistan, Peru, Poland, Romania, Saudi Arabia, South Africa, Spain, Switzerland, Turkey and United Kingdom. Each card names the source, the as-of date and the rank score.
 
 ## Freshness view
 
-Open **Freshness** from `#freshness`. At today **2026-12-27** it has **239** rows: **126** fresh, **30** stale and **83** unknown. Rows by age band are **52** at 0-30 days, **25** at 31-90 days, **19** at 91-180 days, **60** over 180 days and **83** unknown. The view lists the 30 stale rows, the 83 unknown rows and the 20 oldest rows with company, date, age, window, status and source link.
+Open **Freshness** from `#freshness`. At today **2026-12-27** it has **239** rows: **129** fresh, **30** stale and **80** unknown. Rows by age band are **55** at 0-30 days, **25** at 31-90 days, **19** at 91-180 days, **60** over 180 days and **80** unknown. The view lists the 30 stale rows, the 80 unknown rows and the 20 oldest rows with company, date, age, window, status and source link.
 
 The refresh windows are: annual report 365 days; interim report 180 days; quote or market cap 30 days; production figure 180 days; physical check 90 days; IPO rows 180 days. Rows past their own window are stale. Rows with no date are unknown, and unknown is not stale. The pinned no-stale scenario at **2024-05-22** shows the named nothing-stale sentence and **0** stale rows.
 
@@ -45,9 +45,9 @@ Open **Monday pack**. Review date **2026-12-28**; the window runs since **2026-1
 
 ## Minute 4: Physical Reality
 
-Open **Physical Reality**. It lists **115** registered assets across **46** companies. **32** have free Sentinel-2 L2A scenes within about 650 m of a recorded point in the last 90 days; **83** are marked "asset registered, no free image check yet". The check ran as of **the timestamp shown on the page**.
+Open **Physical Reality**. It lists **115** registered assets across **46** companies. **35** have free Sentinel-2 L2A scenes within about 650 m of a recorded point in the last 90 days; **80** are marked "asset registered, no free image check yet". The check ran as of **the timestamp shown on the page**.
 
-Read the warning on the page: "What this is not: no footprint, yard, stockpile, ship or construction measurement was run. No claim is made that a plant is busy, idle, expanding or damaged." Each checked card shows the scene count, window, latest scene, clearest scene, point and check as-of, and opens a month-by-month bar strip (scenes versus clear scenes) with the latest clear scene date and the cited source link. Each unchecked card shows its named reason, not a blank row. Coverage is classified low diversity: OpenStreetMap Nominatim supplies 20 of 32 checked points, above half, and only 32 of 115 assets are checked. Coverage by asset type, company country and region is stored in `data/physical_checks.json`; the 30-day external denominator quotes the STAC service count 590 beside ours 590 (0.0% difference). The point is not the plant polygon for every asset; each card names the point source (OpenStreetMap Nominatim, an official site map, public map place data, Global Energy Monitor wiki or GLEIF), and shows the matched place name where OpenStreetMap Nominatim was used. The Onahama card uses the plant map point on the official Toho Zinc page, **36.9484 N, 140.8738 E**, and shows **44** scenes in its 90-day window.
+Read the warning on the page: "What this is not: no footprint, yard, stockpile, ship or construction measurement was run. No claim is made that a plant is busy, idle, expanding or damaged." Each checked card shows the scene count, window, latest scene, clearest scene, point and check as-of, and opens a month-by-month bar strip (scenes versus clear scenes) with the latest clear scene date and the cited source link. Each unchecked card shows its named reason, not a blank row. Coverage is classified low diversity: OpenStreetMap Nominatim supplies 22 of 35 checked points, above half, and only 35 of 115 assets are checked. Coverage by asset type, company country and region is stored in `data/physical_checks.json`; the 30-day external denominator quotes the STAC service count 663 beside ours 663 (0.0% difference). Coordinates added or changed after commit `18109e3` carry a cited source URL and read date in `data/assets.geo.json`; legacy checked points unchanged from that commit are exempt. The point is not the plant polygon for every asset; each card names the point source (OpenStreetMap Nominatim, an official site map, public map place data, Global Energy Monitor wiki, GLEIF or a Géorisques regulator record), and shows the matched place name where OpenStreetMap Nominatim was used. The Onahama card uses the plant map point on the official Toho Zinc page, **36.9484 N, 140.8738 E**, and shows **45** scenes in its 90-day window.
 
 ## IPO pipeline watch
 
@@ -67,7 +67,7 @@ A pipeline row that becomes listed moves into the ledger with one lookup both wa
 
 ## Minute 5: three limits to keep in mind
 
-1. **Free data only.** The site label says "FREE DATA ONLY". The Physical Reality page says commercial imagery (Planet, SkySat, SAR) was not bought or used. The checks use free Sentinel-2 scenes. Points come from OpenStreetMap Nominatim where a geocode is recorded, or from an official site map, public map place data, Global Energy Monitor wiki or GLEIF, named on each card.
+1. **Free data only.** The site label says "FREE DATA ONLY". The Physical Reality page says commercial imagery (Planet, SkySat, SAR) was not bought or used. The checks use free Sentinel-2 scenes. Points come from OpenStreetMap Nominatim where a geocode is recorded, or from an official site map, public map place data, Global Energy Monitor wiki, GLEIF or a Géorisques regulator record, named on each card.
 2. **No price or attention feed.** The Monday pack says no position data and no price feed. The Trim warning says no verified price, attention or liquidity feed. No prices or weights are shown. **2** names (Ponsse and Danieli) show market cap not verified; free float is not checked for most names.
 3. **No physical change claimed.** Physical Reality is an availability check only: it asks whether free Sentinel-2 scenes exist within about 650 m of the recorded point, not what happens at the site. Change detection was not run. The view shows **0** physical changes claimed, and the note says "No physical change claimed" on every checked asset card.
 
