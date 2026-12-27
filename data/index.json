@@ -319,7 +319,7 @@
     },
     {
       "path": "data/provenance_build.json",
-      "sha256": "e64613d9413b1df3a0ddca110e17c9f95e1f8ac3cc866fed6234433e66c5fa70",
+      "sha256": "3f87f6167861e6e4932838adeeee7fd6faa9be59d9955adcbeca2b0187a5cb48",
       "bytes": 64,
       "as_of": "2026-12-27"
     },

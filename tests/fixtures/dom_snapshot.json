@@ -1,7 +1,7 @@
 {
   "note": "Saved DOM snapshot fixture for browser-free static provenance checks. Captured from the app.js render in the browser runner; regenerate after an intentional app.js or data change.",
-  "app_sha256": "655fca05a0d1f995155275378174e203ada64044e486cf1814a019a2c961e3f7",
-  "styles_sha256": "a753c44c35d5b5aab2b4c8736c9fb2b0685485da54d875e50750fa4fdb36ee30",
+  "app_sha256": "604d1747cbd17611cd8068ce07d29212de775ad998bbfb89eaed694035e0bf1f",
+  "styles_sha256": "c84d460501422e396f92a16b32a0fd0781e86e4884654afab14bda12715bbc59",
   "stringBindings": [
     {
       "view": "changed",
@@ -45141,6 +45141,2393 @@
     },
     {
       "view": "ipo-pipeline",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27T05:11:50Z"
+      ],
+      "text": "2026-12-27T05:11:50Z"
+    },
+    {
+      "view": "freshness",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "bands[0].label",
+      "tokens": [
+        "0",
+        "30"
+      ],
+      "text": "0-30 days"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "bands[1].label",
+      "tokens": [
+        "31",
+        "90"
+      ],
+      "text": "31-90 days"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "bands[2].label",
+      "tokens": [
+        "91",
+        "180"
+      ],
+      "text": "91-180 days"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "bands[3].label",
+      "tokens": [
+        "180"
+      ],
+      "text": "over 180 days"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "bands[4].label",
+      "tokens": [],
+      "text": "unknown"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "today",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[0].company",
+      "tokens": [],
+      "text": "Nittetsu Mining Co., Ltd."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[0].date",
+      "tokens": [
+        "2026-02-27"
+      ],
+      "text": "2026-02-27"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[0].source_title",
+      "tokens": [],
+      "text": "TDnet filing (TSE)"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[6].company",
+      "tokens": [],
+      "text": "Nihon Yamamura Glass Co., Ltd."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[6].date",
+      "tokens": [
+        "2026-03-10"
+      ],
+      "text": "2026-03-10"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[6].source_title",
+      "tokens": [],
+      "text": "EDINET filing"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[7].company",
+      "tokens": [],
+      "text": "Nihon Yamamura Glass Co., Ltd."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[7].date",
+      "tokens": [
+        "2026-05-01"
+      ],
+      "text": "2026-05-01"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[7].source_title",
+      "tokens": [],
+      "text": "EDINET filing"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[8].company",
+      "tokens": [],
+      "text": "Nihon Yamamura Glass Co., Ltd."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[8].date",
+      "tokens": [
+        "2023-11-24"
+      ],
+      "text": "2023-11-24"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[8].source_title",
+      "tokens": [],
+      "text": "Company IR release"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[9].company",
+      "tokens": [],
+      "text": "Toho Zinc Co., Ltd."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[9].date",
+      "tokens": [
+        "2024-12-18"
+      ],
+      "text": "2024-12-18"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[9].source_title",
+      "tokens": [],
+      "text": "Company IR release"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[10].company",
+      "tokens": [],
+      "text": "Toho Zinc Co., Ltd."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[10].date",
+      "tokens": [
+        "2025-03-13"
+      ],
+      "text": "2025-03-13"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[10].source_title",
+      "tokens": [],
+      "text": "TDnet filing"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[11].company",
+      "tokens": [],
+      "text": "Toho Zinc Co., Ltd."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[11].date",
+      "tokens": [
+        "2026-02-27"
+      ],
+      "text": "2026-02-27"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[11].source_title",
+      "tokens": [],
+      "text": "Company IR release (English)"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[12].company",
+      "tokens": [],
+      "text": "Young Poong Corporation"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[12].date",
+      "tokens": [
+        "2025-12-18"
+      ],
+      "text": "2025-12-18"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[12].source_title",
+      "tokens": [],
+      "text": "DART filing"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[13].company",
+      "tokens": [],
+      "text": "Young Poong Corporation"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[13].date",
+      "tokens": [
+        "2026-03-25"
+      ],
+      "text": "2026-03-25"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[13].source_title",
+      "tokens": [],
+      "text": "DART filing"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[14].company",
+      "tokens": [],
+      "text": "Taekwang Industrial Co., Ltd."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[14].date",
+      "tokens": [
+        "2025-10-31"
+      ],
+      "text": "2025-10-31"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[14].source_title",
+      "tokens": [],
+      "text": "KIND filing (KRX)"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[15].company",
+      "tokens": [],
+      "text": "Dongkuk Steel Mill Co., Ltd."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[15].date",
+      "tokens": [
+        "2026-04-09"
+      ],
+      "text": "2026-04-09"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[15].source_title",
+      "tokens": [],
+      "text": "DART filing"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[17].company",
+      "tokens": [],
+      "text": "Salzgitter AG"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[17].date",
+      "tokens": [
+        "2024-11-04"
+      ],
+      "text": "2024-11-04"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[17].source_title",
+      "tokens": [],
+      "text": "Ad hoc release (MAR)"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[18].company",
+      "tokens": [],
+      "text": "Salzgitter AG"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[18].date",
+      "tokens": [
+        "2025-04-11"
+      ],
+      "text": "2025-04-11"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[18].source_title",
+      "tokens": [],
+      "text": "Company press release"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[19].company",
+      "tokens": [],
+      "text": "Bekaert"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[19].date",
+      "tokens": [
+        "2024-11-22"
+      ],
+      "text": "2024-11-22"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[19].source_title",
+      "tokens": [],
+      "text": "Company press release"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[20].company",
+      "tokens": [],
+      "text": "Bekaert"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[20].date",
+      "tokens": [
+        "2025-02-28"
+      ],
+      "text": "2025-02-28"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[20].source_title",
+      "tokens": [],
+      "text": "Company press release"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[21].company",
+      "tokens": [],
+      "text": "Heidelberger Druckmaschinen AG"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[21].date",
+      "tokens": [
+        "2024-12-09"
+      ],
+      "text": "2024-12-09"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[21].source_title",
+      "tokens": [],
+      "text": "Company press release"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[22].company",
+      "tokens": [],
+      "text": "Heidelberger Druckmaschinen AG"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[22].date",
+      "tokens": [
+        "2026-04-15"
+      ],
+      "text": "2026-04-15"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[22].source_title",
+      "tokens": [],
+      "text": "Ad hoc release (MAR)"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[24].company",
+      "tokens": [],
+      "text": "Wacker Neuson SE"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[24].date",
+      "tokens": [
+        "2024-07-17"
+      ],
+      "text": "2024-07-17"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[24].source_title",
+      "tokens": [],
+      "text": "Company press release"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[25].company",
+      "tokens": [],
+      "text": "Wacker Neuson SE"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[25].date",
+      "tokens": [
+        "2025-11-13"
+      ],
+      "text": "2025-11-13"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[25].source_title",
+      "tokens": [],
+      "text": "Company press release"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[26].company",
+      "tokens": [],
+      "text": "Ponsse Plc"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[26].date",
+      "tokens": [
+        "2024-08-09"
+      ],
+      "text": "2024-08-09"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[26].source_title",
+      "tokens": [],
+      "text": "Company stock exchange release"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[45].company",
+      "tokens": [],
+      "text": "Sandur Manganese & Iron Ores Limited"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[45].date",
+      "tokens": [
+        "2026-05-07"
+      ],
+      "text": "2026-05-07"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[45].source_title",
+      "tokens": [],
+      "text": "NSE/BSE investor presentation"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[46].company",
+      "tokens": [],
+      "text": "Feng Hsin Steel Co., Ltd."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[46].date",
+      "tokens": [
+        "2026-05-08"
+      ],
+      "text": "2026-05-08"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[46].source_title",
+      "tokens": [],
+      "text": "TWSE MOPS English annual report"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[55].company",
+      "tokens": [],
+      "text": "Cahya Mata Sarawak Berhad"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[55].date",
+      "tokens": [
+        "2026-04-24"
+      ],
+      "text": "2026-04-24"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[55].source_title",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Bursa Malaysia annual report (Integrated Annual Report 2025 including Share Buy-Back Statement)"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[77].company",
+      "tokens": [],
+      "text": "Cognor Holding S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[77].date",
+      "tokens": [
+        "2026-04-30"
+      ],
+      "text": "2026-04-30"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[77].source_title",
+      "tokens": [],
+      "text": "Annual report and management discussion and analysis (English, PDF)"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[84].company",
+      "tokens": [],
+      "text": "Najran Cement Company"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[84].date",
+      "tokens": [
+        "2026-04-06"
+      ],
+      "text": "2026-04-06"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[84].source_title",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Consolidated financial statements (English PDF) with 2025 Sustainability Report (English PDF)"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[85].company",
+      "tokens": [],
+      "text": "Sinai Cement Company"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[85].date",
+      "tokens": [
+        "2026-11-26"
+      ],
+      "text": "2026-11-26"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[85].source_title",
+      "tokens": [],
+      "text": "EGX News listing decision (HTML) with shareholder disclosure form (PDF), FRA release and Vicat earnings call"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[90].company",
+      "tokens": [],
+      "text": "Beta Glass Plc"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[90].date",
+      "tokens": [
+        "2026-06-10"
+      ],
+      "text": "2026-06-10"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[90].source_title",
+      "tokens": [
+        "2025"
+      ],
+      "text": "2025 Annual Report and Financial Statements (PDF)"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[226].company",
+      "tokens": [],
+      "text": "Arabian Romoz Company"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[226].date",
+      "tokens": [
+        "2026-06-29"
+      ],
+      "text": "2026-06-29"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[226].source_title",
+      "tokens": [],
+      "text": "Saudi CMA | Approval for registration and offering of Arabian Romoz Company shares in the Parallel Market"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[227].company",
+      "tokens": [],
+      "text": "BaraSeen Medical Company"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[227].date",
+      "tokens": [
+        "2026-06-25"
+      ],
+      "text": "2026-06-25"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[227].source_title",
+      "tokens": [],
+      "text": "Saudi CMA | Approval for registration and offering of BaraSeen Medical Company shares in the Parallel Market"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[109].company",
+      "tokens": [],
+      "text": "Nittetsu Mining Co., Ltd."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[109].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[110].company",
+      "tokens": [],
+      "text": "Nittetsu Mining Co., Ltd."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[110].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[122].company",
+      "tokens": [],
+      "text": "Bulten AB"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[122].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[127].company",
+      "tokens": [],
+      "text": "Severfield plc"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[127].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[128].company",
+      "tokens": [],
+      "text": "Severfield plc"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[128].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[129].company",
+      "tokens": [],
+      "text": "Ibstock plc"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[129].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[130].company",
+      "tokens": [],
+      "text": "Ibstock plc"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[130].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[132].company",
+      "tokens": [],
+      "text": "Forterra plc"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[132].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[133].company",
+      "tokens": [],
+      "text": "Forterra plc"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[133].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[134].company",
+      "tokens": [],
+      "text": "Forterra plc"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[134].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[135].company",
+      "tokens": [],
+      "text": "Sandur Manganese & Iron Ores Limited"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[135].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[136].company",
+      "tokens": [],
+      "text": "Sandur Manganese & Iron Ores Limited"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[136].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[137].company",
+      "tokens": [],
+      "text": "Feng Hsin Steel Co., Ltd."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[137].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[138].company",
+      "tokens": [],
+      "text": "Tung Ho Steel Enterprise Corp."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[138].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[139].company",
+      "tokens": [],
+      "text": "Tung Ho Steel Enterprise Corp."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[139].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[140].company",
+      "tokens": [],
+      "text": "Tung Ho Steel Enterprise Corp."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[140].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[141].company",
+      "tokens": [],
+      "text": "Tung Ho Steel Enterprise Corp."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[141].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[142].company",
+      "tokens": [],
+      "text": "TPI Polene Public Company Limited"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[142].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[143].company",
+      "tokens": [],
+      "text": "TPI Polene Public Company Limited"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[143].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[144].company",
+      "tokens": [],
+      "text": "Tata Steel (Thailand) Public Company Limited"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[144].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[145].company",
+      "tokens": [],
+      "text": "Tata Steel (Thailand) Public Company Limited"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[145].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[146].company",
+      "tokens": [],
+      "text": "Tata Steel (Thailand) Public Company Limited"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[146].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[147].company",
+      "tokens": [],
+      "text": "Cahya Mata Sarawak Berhad"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[147].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[148].company",
+      "tokens": [],
+      "text": "Cahya Mata Sarawak Berhad"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[148].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[149].company",
+      "tokens": [],
+      "text": "Philex Mining Corporation"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[149].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[150].company",
+      "tokens": [],
+      "text": "Philex Mining Corporation"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[150].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[151].company",
+      "tokens": [],
+      "text": "Atlas Consolidated Mining and Development Corporation"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[151].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[152].company",
+      "tokens": [],
+      "text": "Atlas Consolidated Mining and Development Corporation"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[152].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[153].company",
+      "tokens": [],
+      "text": "Companhia Ferro Ligas da Bahia - Ferbasa"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[153].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[154].company",
+      "tokens": [],
+      "text": "Companhia Ferro Ligas da Bahia - Ferbasa"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[154].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[155].company",
+      "tokens": [],
+      "text": "Companhia Ferro Ligas da Bahia - Ferbasa"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[155].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[156].company",
+      "tokens": [],
+      "text": "Kepler Weber S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[156].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[157].company",
+      "tokens": [],
+      "text": "Kepler Weber S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[157].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[158].company",
+      "tokens": [],
+      "text": "Kepler Weber S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[158].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[159].company",
+      "tokens": [],
+      "text": "Cementos Pacasmayo S.A.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[159].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[160].company",
+      "tokens": [],
+      "text": "Cementos Pacasmayo S.A.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[160].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[161].company",
+      "tokens": [],
+      "text": "Cementos Pacasmayo S.A.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[161].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[166].company",
+      "tokens": [],
+      "text": "Afrimat Limited"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[166].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[167].company",
+      "tokens": [],
+      "text": "Afrimat Limited"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[167].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[168].company",
+      "tokens": [],
+      "text": "Afrimat Limited"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[168].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[169].company",
+      "tokens": [],
+      "text": "Afrimat Limited"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[169].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[170].company",
+      "tokens": [],
+      "text": "Afrimat Limited"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[170].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[171].company",
+      "tokens": [],
+      "text": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[171].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[172].company",
+      "tokens": [],
+      "text": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[172].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[173].company",
+      "tokens": [],
+      "text": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[173].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[174].company",
+      "tokens": [],
+      "text": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[174].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[176].company",
+      "tokens": [],
+      "text": "Cognor Holding S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[176].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[183].company",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[183].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[184].company",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[184].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[185].company",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[185].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[186].company",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[186].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[187].company",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[187].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[188].company",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[188].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[189].company",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[189].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[190].company",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[190].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[191].company",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[191].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[192].company",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[192].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[193].company",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[193].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[194].company",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[194].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[195].company",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[195].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[196].company",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[196].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[197].company",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[197].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[198].company",
+      "tokens": [],
+      "text": "Najran Cement Company"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[198].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[199].company",
+      "tokens": [],
+      "text": "Najran Cement Company"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[199].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[200].company",
+      "tokens": [],
+      "text": "Sinai Cement Company"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[200].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[201].company",
+      "tokens": [],
+      "text": "Beta Glass Plc"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[201].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[202].company",
+      "tokens": [],
+      "text": "Beta Glass Plc"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[202].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[207].company",
+      "tokens": [],
+      "text": "Tubacex, S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[207].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[208].company",
+      "tokens": [],
+      "text": "Tubacex, S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[208].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[210].company",
+      "tokens": [],
+      "text": "Cembre S.p.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[210].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[211].company",
+      "tokens": [],
+      "text": "Conpet S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[211].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[212].company",
+      "tokens": [],
+      "text": "Conpet S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[212].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[213].company",
+      "tokens": [],
+      "text": "Conpet S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[213].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[214].company",
+      "tokens": [],
+      "text": "Kakuzi Plc"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[214].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[215].company",
+      "tokens": [],
+      "text": "Kakuzi Plc"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[215].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[216].company",
+      "tokens": [],
+      "text": "Fauji Cement Company Limited"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[216].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[217].company",
+      "tokens": [],
+      "text": "Fauji Cement Company Limited"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[217].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[218].company",
+      "tokens": [],
+      "text": "Fauji Cement Company Limited"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[218].source_title",
+      "tokens": [],
+      "text": "Asset source"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[8].company",
+      "tokens": [],
+      "text": "Nihon Yamamura Glass Co., Ltd."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[8].date",
+      "tokens": [
+        "2023-11-24"
+      ],
+      "text": "2023-11-24"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[8].source_title",
+      "tokens": [],
+      "text": "Company IR release"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[24].company",
+      "tokens": [],
+      "text": "Wacker Neuson SE"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[24].date",
+      "tokens": [
+        "2024-07-17"
+      ],
+      "text": "2024-07-17"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[24].source_title",
+      "tokens": [],
+      "text": "Company press release"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[26].company",
+      "tokens": [],
+      "text": "Ponsse Plc"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[26].date",
+      "tokens": [
+        "2024-08-09"
+      ],
+      "text": "2024-08-09"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[26].source_title",
+      "tokens": [],
+      "text": "Company stock exchange release"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[17].company",
+      "tokens": [],
+      "text": "Salzgitter AG"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[17].date",
+      "tokens": [
+        "2024-11-04"
+      ],
+      "text": "2024-11-04"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[17].source_title",
+      "tokens": [],
+      "text": "Ad hoc release (MAR)"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[19].company",
+      "tokens": [],
+      "text": "Bekaert"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[19].date",
+      "tokens": [
+        "2024-11-22"
+      ],
+      "text": "2024-11-22"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[19].source_title",
+      "tokens": [],
+      "text": "Company press release"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[21].company",
+      "tokens": [],
+      "text": "Heidelberger Druckmaschinen AG"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[21].date",
+      "tokens": [
+        "2024-12-09"
+      ],
+      "text": "2024-12-09"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[21].source_title",
+      "tokens": [],
+      "text": "Company press release"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[9].company",
+      "tokens": [],
+      "text": "Toho Zinc Co., Ltd."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[9].date",
+      "tokens": [
+        "2024-12-18"
+      ],
+      "text": "2024-12-18"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[9].source_title",
+      "tokens": [],
+      "text": "Company IR release"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[20].company",
+      "tokens": [],
+      "text": "Bekaert"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[20].date",
+      "tokens": [
+        "2025-02-28"
+      ],
+      "text": "2025-02-28"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[20].source_title",
+      "tokens": [],
+      "text": "Company press release"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[10].company",
+      "tokens": [],
+      "text": "Toho Zinc Co., Ltd."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[10].date",
+      "tokens": [
+        "2025-03-13"
+      ],
+      "text": "2025-03-13"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[10].source_title",
+      "tokens": [],
+      "text": "TDnet filing"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[18].company",
+      "tokens": [],
+      "text": "Salzgitter AG"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[18].date",
+      "tokens": [
+        "2025-04-11"
+      ],
+      "text": "2025-04-11"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[18].source_title",
+      "tokens": [],
+      "text": "Company press release"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[14].company",
+      "tokens": [],
+      "text": "Taekwang Industrial Co., Ltd."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[14].date",
+      "tokens": [
+        "2025-10-31"
+      ],
+      "text": "2025-10-31"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[14].source_title",
+      "tokens": [],
+      "text": "KIND filing (KRX)"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[25].company",
+      "tokens": [],
+      "text": "Wacker Neuson SE"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[25].date",
+      "tokens": [
+        "2025-11-13"
+      ],
+      "text": "2025-11-13"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[25].source_title",
+      "tokens": [],
+      "text": "Company press release"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[12].company",
+      "tokens": [],
+      "text": "Young Poong Corporation"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[12].date",
+      "tokens": [
+        "2025-12-18"
+      ],
+      "text": "2025-12-18"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[12].source_title",
+      "tokens": [],
+      "text": "DART filing"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[57].company",
+      "tokens": [],
+      "text": "Philex Mining Corporation"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[57].date",
+      "tokens": [
+        "2025-12-31"
+      ],
+      "text": "2025-12-31"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[57].source_title",
+      "tokens": [],
+      "text": "PSE EDGE financial reports page (annual statements)"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[59].company",
+      "tokens": [],
+      "text": "Atlas Consolidated Mining and Development Corporation"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[59].date",
+      "tokens": [
+        "2025-12-31"
+      ],
+      "text": "2025-12-31"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[59].source_title",
+      "tokens": [],
+      "text": "PSE EDGE financial reports page (annual statements)"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[65].company",
+      "tokens": [],
+      "text": "Cementos Pacasmayo S.A.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[65].date",
+      "tokens": [
+        "2026-02-12"
+      ],
+      "text": "2026-02-12"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[65].source_title",
+      "tokens": [],
+      "text": "BVL annual report (Spanish, PDF)"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[66].company",
+      "tokens": [],
+      "text": "Cementos Pacasmayo S.A.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[66].date",
+      "tokens": [
+        "2026-02-12"
+      ],
+      "text": "2026-02-12"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[66].source_title",
+      "tokens": [],
+      "text": "BVL annual report (Spanish, PDF)"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[27].company",
+      "tokens": [],
+      "text": "Ponsse Plc"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[27].date",
+      "tokens": [
+        "2026-02-17"
+      ],
+      "text": "2026-02-17"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[27].source_title",
+      "tokens": [],
+      "text": "Company stock exchange release"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[63].company",
+      "tokens": [],
+      "text": "Kepler Weber S.A."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[63].date",
+      "tokens": [
+        "2026-02-25"
+      ],
+      "text": "2026-02-25"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[63].source_title",
+      "tokens": [
+        "3"
+      ],
+      "text": "CVM/B3 DFP financial statements (Portuguese, PDF)"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[0].company",
+      "tokens": [],
+      "text": "Nittetsu Mining Co., Ltd."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[0].date",
+      "tokens": [
+        "2026-02-27"
+      ],
+      "text": "2026-02-27"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "rows[0].source_title",
+      "tokens": [],
+      "text": "TDnet filing (TSE)"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "window_table[0].kind",
+      "tokens": [],
+      "text": "annual report"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "window_table[0].reason",
+      "tokens": [],
+      "text": "Annual reports and annual results are refreshed once a year."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "window_table[1].kind",
+      "tokens": [],
+      "text": "interim report"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "window_table[1].reason",
+      "tokens": [],
+      "text": "Interim, quarterly and ad hoc filings are refreshed on a half-year cycle."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "window_table[2].kind",
+      "tokens": [],
+      "text": "quote or market cap"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "window_table[2].reason",
+      "tokens": [],
+      "text": "Quotes and market caps move daily, so a free quote snapshot is refreshed every month."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "window_table[3].kind",
+      "tokens": [],
+      "text": "production figure"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "window_table[3].reason",
+      "tokens": [],
+      "text": "Production and capacity figures arrive with half-year and annual results."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "window_table[4].kind",
+      "tokens": [],
+      "text": "physical check"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "window_table[4].reason",
+      "tokens": [
+        "2",
+        "90"
+      ],
+      "text": "The free Sentinel-2 physical check covers a rolling 90-day scene window."
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "window_table[5].kind",
+      "tokens": [],
+      "text": "IPO row"
+    },
+    {
+      "view": "freshness",
+      "file": "data/freshness.json",
+      "field": "window_table[5].reason",
+      "tokens": [],
+      "text": "IPO filings and approvals can stay pending for months, so six months is the watch window."
+    },
+    {
+      "view": "freshness",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [

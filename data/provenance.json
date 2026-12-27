@@ -18,11 +18,15 @@
       "fetched": "2026-12-27T05:11:50Z"
     },
     "data/site.json": {
-      "sha256": "46b74b1bd02906a688a5abc8066c84991d19dc46ebbcab3eb51d4208024a8656",
+      "sha256": "efaff472021dcec4de4ad5cd9083b4a9008bf24011e58e7d218b66a86caaf091",
       "fetched": "2026-12-27"
     },
     "data/ipo_pipeline.json": {
       "sha256": "0e5c967ae78558b981e62dadac63e866eb4d8aa0465ac61a588b478135e0a31c",
+      "fetched": "2026-12-27"
+    },
+    "data/freshness.json": {
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
       "fetched": "2026-12-27"
     }
   },
@@ -731248,6 +731252,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-0406fa0fc6931e9c": {
+      "id": "fig-0406fa0fc6931e9c",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[139].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-040c0d248711963a": {
       "id": "fig-040c0d248711963a",
       "value": "5",
@@ -731287,6 +731299,14 @@
       "field": "rows[44].confidence_note",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-0442b8177438a102": {
+      "id": "fig-0442b8177438a102",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[160].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-0449642538c8f5a4": {
       "id": "fig-0449642538c8f5a4",
@@ -731351,6 +731371,14 @@
       "field": "rows[82].confidence_note",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-046fa09e398ca557": {
+      "id": "fig-046fa09e398ca557",
+      "value": "893",
+      "file": "data/freshness.json",
+      "field": "rows[24].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-048512a489cd8479": {
       "id": "fig-048512a489cd8479",
@@ -731504,6 +731532,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-04f97214c7a8106e": {
+      "id": "fig-04f97214c7a8106e",
+      "value": "265",
+      "file": "data/freshness.json",
+      "field": "rows[84].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-04fe14d9e3a5ad99": {
       "id": "fig-04fe14d9e3a5ad99",
       "value": "338",
@@ -731527,6 +731563,14 @@
       "field": "rows[53].title_original",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-05085293e2c77e44": {
+      "id": "fig-05085293e2c77e44",
+      "value": "365",
+      "file": "data/freshness.json",
+      "field": "rows[66].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-050a26b6cc1c4583": {
       "id": "fig-050a26b6cc1c4583",
@@ -732240,6 +732284,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-0808781e53fa8ec9": {
+      "id": "fig-0808781e53fa8ec9",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[77].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-08110d2063498e43": {
       "id": "fig-08110d2063498e43",
       "value": "2026",
@@ -732311,6 +732363,14 @@
       "field": "rows[38].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-0866f4c34154d9aa": {
+      "id": "fig-0866f4c34154d9aa",
+      "value": "2025",
+      "file": "data/freshness.json",
+      "field": "rows[90].source_title",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-0866f651bc6adbe9": {
       "id": "fig-0866f651bc6adbe9",
@@ -732407,6 +732467,14 @@
       "field": "assets.salzgitter-flachstahl.lon",
       "sha256": "5e24f9b23c9afb7a8af6da920e0adee3239e7db6f612eeab6a1e6d31764b7b59",
       "fetched": "2026-12-27T05:11:50Z"
+    },
+    "fig-08b150b7771b46a4": {
+      "id": "fig-08b150b7771b46a4",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[25].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-08b53a43bef48935": {
       "id": "fig-08b53a43bef48935",
@@ -732543,6 +732611,14 @@
       "field": "companies[27].market_cap.note",
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
+    },
+    "fig-0949e8ff6e191905": {
+      "id": "fig-0949e8ff6e191905",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[169].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-0966403633022be9": {
       "id": "fig-0966403633022be9",
@@ -733016,6 +733092,14 @@
       "sha256": "fb7748d3fddc2eafe6659858e1d5635cceeea111bcf2593621d68a9c327c793d",
       "fetched": "2026-12-24"
     },
+    "fig-0b8a09702b0cec0d": {
+      "id": "fig-0b8a09702b0cec0d",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[158].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-0b8bc30d4ab3043e": {
       "id": "fig-0b8bc30d4ab3043e",
       "value": "2025",
@@ -733207,6 +733291,14 @@
       "field": "rows[94].event_type",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-0c7c0fdc894daa7d": {
+      "id": "fig-0c7c0fdc894daa7d",
+      "value": "91",
+      "file": "data/freshness.json",
+      "field": "bands[2].label",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-0c80b348a3be0e2e": {
       "id": "fig-0c80b348a3be0e2e",
@@ -733471,6 +733563,14 @@
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-0dd7f7c5aa3ea6cc": {
+      "id": "fig-0dd7f7c5aa3ea6cc",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[207].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-0ddcbdcca5d083c4": {
       "id": "fig-0ddcbdcca5d083c4",
@@ -733887,6 +733987,14 @@
       "field": "companies[27].market_cap.note",
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
+    },
+    "fig-0f6426db79212210": {
+      "id": "fig-0f6426db79212210",
+      "value": "2026-03-10",
+      "file": "data/freshness.json",
+      "field": "rows[6].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-0f79360658b0008a": {
       "id": "fig-0f79360658b0008a",
@@ -734608,6 +734716,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-129380380fe1d66b": {
+      "id": "fig-129380380fe1d66b",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "window_table[3].days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-1297c42f12726897": {
       "id": "fig-1297c42f12726897",
       "value": "178,689,584",
@@ -734719,6 +734835,14 @@
       "field": "rows[78].event_type",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-12fad628705c1b43": {
+      "id": "fig-12fad628705c1b43",
+      "value": "765",
+      "file": "data/freshness.json",
+      "field": "rows[19].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-1303336666b53682": {
       "id": "fig-1303336666b53682",
@@ -734959,6 +735083,14 @@
       "field": "companies[42].free_float.note",
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
+    },
+    "fig-142d63babba6635a": {
+      "id": "fig-142d63babba6635a",
+      "value": "2025-04-11",
+      "file": "data/freshness.json",
+      "field": "rows[18].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-1431cfc232fcd0fa": {
       "id": "fig-1431cfc232fcd0fa",
@@ -735368,6 +735500,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-15bd088e484c9ced": {
+      "id": "fig-15bd088e484c9ced",
+      "value": "2026-02-27",
+      "file": "data/freshness.json",
+      "field": "rows[0].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-15c78cd09b3720bb": {
       "id": "fig-15c78cd09b3720bb",
       "value": "2025",
@@ -735576,6 +735716,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-1684cd10a0ae9584": {
+      "id": "fig-1684cd10a0ae9584",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[90].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-168b87808b23cced": {
       "id": "fig-168b87808b23cced",
       "value": "26",
@@ -735776,6 +735924,14 @@
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
     },
+    "fig-176c4355b06156d4": {
+      "id": "fig-176c4355b06156d4",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[157].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-176d15fcacd34e62": {
       "id": "fig-176d15fcacd34e62",
       "value": "0",
@@ -735807,6 +735963,14 @@
       "field": "rows[68].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-1777fa4ae2191431": {
+      "id": "fig-1777fa4ae2191431",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[8].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-1795718a389cd547": {
       "id": "fig-1795718a389cd547",
@@ -736480,6 +736644,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-1a354fc833a561b9": {
+      "id": "fig-1a354fc833a561b9",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[198].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-1a3c9454c34baae5": {
       "id": "fig-1a3c9454c34baae5",
       "value": "56",
@@ -736824,6 +736996,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-1c0cdf420312b498": {
+      "id": "fig-1c0cdf420312b498",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[188].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-1c142fddfc7cd430": {
       "id": "fig-1c142fddfc7cd430",
       "value": "40,278,894",
@@ -736855,6 +737035,14 @@
       "field": "rows[89].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-1c3b184d160caa14": {
+      "id": "fig-1c3b184d160caa14",
+      "value": "17",
+      "file": "data/freshness.json",
+      "field": "bands[2].count",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-1c3d68a02a35af99": {
       "id": "fig-1c3d68a02a35af99",
@@ -737296,6 +737484,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-1d8cfc68852bc87b": {
+      "id": "fig-1d8cfc68852bc87b",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "bands[3].label",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-1d9edf5dd4a4b811": {
       "id": "fig-1d9edf5dd4a4b811",
       "value": "25.76%",
@@ -737359,6 +737555,14 @@
       "field": "rows[64].magnitude_text",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-1dd6c2509a25a3eb": {
+      "id": "fig-1dd6c2509a25a3eb",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "window_table[4].reason",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-1ddf2d6c795127be": {
       "id": "fig-1ddf2d6c795127be",
@@ -738128,6 +738332,14 @@
       "sha256": "5e24f9b23c9afb7a8af6da920e0adee3239e7db6f612eeab6a1e6d31764b7b59",
       "fetched": "2026-12-27T05:11:50Z"
     },
+    "fig-20e9a87ab394a9b1": {
+      "id": "fig-20e9a87ab394a9b1",
+      "value": "2026-02-27",
+      "file": "data/freshness.json",
+      "field": "rows[11].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-20f5fa4a2e9fd743": {
       "id": "fig-20f5fa4a2e9fd743",
       "value": "29.9%",
@@ -738272,6 +738484,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-2156e8d723ed46eb": {
+      "id": "fig-2156e8d723ed46eb",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[202].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-2160c824ecbb6e47": {
       "id": "fig-2160c824ecbb6e47",
       "value": "93.05%",
@@ -738311,6 +738531,14 @@
       "field": "rows[33].title_original",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-21a6d191437569cd": {
+      "id": "fig-21a6d191437569cd",
+      "value": "121",
+      "file": "data/freshness.json",
+      "field": "summary.status.fresh",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-21aec76fb2af4d92": {
       "id": "fig-21aec76fb2af4d92",
@@ -738512,6 +738740,14 @@
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
     },
+    "fig-22d958937a113672": {
+      "id": "fig-22d958937a113672",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[173].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-22eb027efb536f7f": {
       "id": "fig-22eb027efb536f7f",
       "value": "20260929",
@@ -738632,12 +738868,20 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-23572faf33cc1070": {
+      "id": "fig-23572faf33cc1070",
+      "value": "2026-02-25",
+      "file": "data/freshness.json",
+      "field": "rows[63].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-235b5ba5474b27cf": {
       "id": "fig-235b5ba5474b27cf",
       "value": "2026-12-27",
       "file": "data/site.json",
       "field": "as_of",
-      "sha256": "46b74b1bd02906a688a5abc8066c84991d19dc46ebbcab3eb51d4208024a8656",
+      "sha256": "efaff472021dcec4de4ad5cd9083b4a9008bf24011e58e7d218b66a86caaf091",
       "fetched": "2026-12-27"
     },
     "fig-23621bec797acf84": {
@@ -738679,6 +738923,14 @@
       "field": "rows[99].event_type",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-23a7f9cef79aa6a4": {
+      "id": "fig-23a7f9cef79aa6a4",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[140].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-23a821892ba02afa": {
       "id": "fig-23a821892ba02afa",
@@ -739104,6 +739356,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-2528a8bd1105ebc6": {
+      "id": "fig-2528a8bd1105ebc6",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[133].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-25299d6f4bf58eec": {
       "id": "fig-25299d6f4bf58eec",
       "value": "172,962,285",
@@ -739295,6 +739555,14 @@
       "field": "companies[42].thesis",
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
+    },
+    "fig-25ef268a16b66013": {
+      "id": "fig-25ef268a16b66013",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[127].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-25effa98fcc6748a": {
       "id": "fig-25effa98fcc6748a",
@@ -739528,6 +739796,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-26e0ff2eb113ca29": {
+      "id": "fig-26e0ff2eb113ca29",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[0].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-26e785f61a99cb96": {
       "id": "fig-26e785f61a99cb96",
       "value": "1",
@@ -739583,6 +739859,14 @@
       "field": "rows[55].date",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-271afe796ebebeb3": {
+      "id": "fig-271afe796ebebeb3",
+      "value": "303",
+      "file": "data/freshness.json",
+      "field": "rows[11].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-273e1e2d06a42ddc": {
       "id": "fig-273e1e2d06a42ddc",
@@ -740296,6 +740580,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-2a9da39ab41df379": {
+      "id": "fig-2a9da39ab41df379",
+      "value": "2024-12-09",
+      "file": "data/freshness.json",
+      "field": "rows[21].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-2ab481e3ee4492c6": {
       "id": "fig-2ab481e3ee4492c6",
       "value": "1",
@@ -740744,6 +741036,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-2c905e1e0d027419": {
+      "id": "fig-2c905e1e0d027419",
+      "value": "365",
+      "file": "data/freshness.json",
+      "field": "window_table[0].days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-2ca46e21c42d16e3": {
       "id": "fig-2ca46e21c42d16e3",
       "value": "44.5",
@@ -741072,6 +741372,14 @@
       "sha256": "fb7748d3fddc2eafe6659858e1d5635cceeea111bcf2593621d68a9c327c793d",
       "fetched": "2026-12-24"
     },
+    "fig-2e5ea03750b2bb6b": {
+      "id": "fig-2e5ea03750b2bb6b",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[109].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-2e66b1c84515754a": {
       "id": "fig-2e66b1c84515754a",
       "value": "108,715,999",
@@ -741199,6 +741507,22 @@
       "field": "rows[32].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-2ecac9c0367d6757": {
+      "id": "fig-2ecac9c0367d6757",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[185].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
+    "fig-2ecb7ef7a9707c91": {
+      "id": "fig-2ecb7ef7a9707c91",
+      "value": "262",
+      "file": "data/freshness.json",
+      "field": "rows[15].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-2ed53423fca777bd": {
       "id": "fig-2ed53423fca777bd",
@@ -741496,6 +741820,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-3019f44bcbf9c414": {
+      "id": "fig-3019f44bcbf9c414",
+      "value": "30",
+      "file": "data/freshness.json",
+      "field": "rows[85].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-3031cc62bec5d1a3": {
       "id": "fig-3031cc62bec5d1a3",
       "value": "1",
@@ -741575,6 +741907,14 @@
       "field": "rows[106].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-30b9e3beaf510737": {
+      "id": "fig-30b9e3beaf510737",
+      "value": "2023-11-24",
+      "file": "data/freshness.json",
+      "field": "rows[8].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-30d844eaa02bf80a": {
       "id": "fig-30d844eaa02bf80a",
@@ -741872,6 +742212,14 @@
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
     },
+    "fig-3227ac23807710a5": {
+      "id": "fig-3227ac23807710a5",
+      "value": "2026-06-29",
+      "file": "data/freshness.json",
+      "field": "rows[226].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-32286a339b31824c": {
       "id": "fig-32286a339b31824c",
       "value": "920",
@@ -742080,6 +742428,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-332c3736b8eb04b8": {
+      "id": "fig-332c3736b8eb04b8",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[144].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-33403a9b988d8508": {
       "id": "fig-33403a9b988d8508",
       "value": "2",
@@ -742192,6 +742548,14 @@
       "sha256": "5e24f9b23c9afb7a8af6da920e0adee3239e7db6f612eeab6a1e6d31764b7b59",
       "fetched": "2026-12-27T05:11:50Z"
     },
+    "fig-33da2b5ea5c684a9": {
+      "id": "fig-33da2b5ea5c684a9",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[213].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-33e244fb45936782": {
       "id": "fig-33e244fb45936782",
       "value": "93.6",
@@ -742231,6 +742595,14 @@
       "field": "rows[19].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-340393a637cab8a1": {
+      "id": "fig-340393a637cab8a1",
+      "value": "2025-02-28",
+      "file": "data/freshness.json",
+      "field": "rows[20].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-3405dcf2b51c97af": {
       "id": "fig-3405dcf2b51c97af",
@@ -742279,6 +742651,14 @@
       "field": "rows[50].confidence_note",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-342c18f644692339": {
+      "id": "fig-342c18f644692339",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "window_table[1].days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-342e1435106d1753": {
       "id": "fig-342e1435106d1753",
@@ -742856,6 +743236,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-36fe2516c6bbb4f0": {
+      "id": "fig-36fe2516c6bbb4f0",
+      "value": "240",
+      "file": "data/freshness.json",
+      "field": "rows[7].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-37016eeffc1716df": {
       "id": "fig-37016eeffc1716df",
       "value": "6.21",
@@ -743023,6 +743411,14 @@
       "field": "rows[45].event_type",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-37c96f0ddf3d2cd6": {
+      "id": "fig-37c96f0ddf3d2cd6",
+      "value": "241",
+      "file": "data/freshness.json",
+      "field": "rows[77].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-37ce1b20421ae981": {
       "id": "fig-37ce1b20421ae981",
@@ -743536,6 +743932,14 @@
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
     },
+    "fig-39aa3cfb6bb383ed": {
+      "id": "fig-39aa3cfb6bb383ed",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[172].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-39c33b66238b6cd9": {
       "id": "fig-39c33b66238b6cd9",
       "value": "2.4",
@@ -743584,6 +743988,14 @@
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
     },
+    "fig-3a1a9e6d4ddaeb40": {
+      "id": "fig-3a1a9e6d4ddaeb40",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[171].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-3a1f45805a103d8b": {
       "id": "fig-3a1f45805a103d8b",
       "value": "240,303,646",
@@ -743599,6 +744011,14 @@
       "field": "rows[8].source_url",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-3a33caed691c6720": {
+      "id": "fig-3a33caed691c6720",
+      "value": "247",
+      "file": "data/freshness.json",
+      "field": "rows[55].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-3a3947bd18b3be29": {
       "id": "fig-3a3947bd18b3be29",
@@ -743648,6 +744068,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-3a536c2afeb0dfe8": {
+      "id": "fig-3a536c2afeb0dfe8",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[153].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-3a563f3ae8cd6949": {
       "id": "fig-3a563f3ae8cd6949",
       "value": "21,197",
@@ -743671,6 +744099,14 @@
       "field": "companies[31].free_float.note",
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
+    },
+    "fig-3a69b9b7d503f443": {
+      "id": "fig-3a69b9b7d503f443",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[145].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-3a6a493fb47f45d4": {
       "id": "fig-3a6a493fb47f45d4",
@@ -744111,6 +744547,14 @@
       "field": "rows[14].magnitude_text",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-3c599e8ef09adf29": {
+      "id": "fig-3c599e8ef09adf29",
+      "value": "783",
+      "file": "data/freshness.json",
+      "field": "rows[17].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-3c62c67580abb072": {
       "id": "fig-3c62c67580abb072",
@@ -744744,6 +745188,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-3ea4ee20c3c7cb5a": {
+      "id": "fig-3ea4ee20c3c7cb5a",
+      "value": "31",
+      "file": "data/freshness.json",
+      "field": "rows[85].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-3eaa835ba94190f3": {
       "id": "fig-3eaa835ba94190f3",
       "value": "400",
@@ -744992,6 +745444,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-3fb1f2bd282906be": {
+      "id": "fig-3fb1f2bd282906be",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "bands[2].label",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-3fcc96e2f7507dac": {
       "id": "fig-3fcc96e2f7507dac",
       "value": "441907,",
@@ -745047,6 +745507,14 @@
       "field": "rows[35].magnitude_text",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-4004997f30c9bbf2": {
+      "id": "fig-4004997f30c9bbf2",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[7].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-400a1ae89109e093": {
       "id": "fig-400a1ae89109e093",
@@ -745552,6 +746020,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-423f648344ded42f": {
+      "id": "fig-423f648344ded42f",
+      "value": "57",
+      "file": "data/freshness.json",
+      "field": "bands[3].count",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-4253fd650a537502": {
       "id": "fig-4253fd650a537502",
       "value": "2026",
@@ -745703,6 +746179,14 @@
       "field": "assets.cognor-katowice-om-szopienice-nonferrous-plant.geocoded.matched",
       "sha256": "5e24f9b23c9afb7a8af6da920e0adee3239e7db6f612eeab6a1e6d31764b7b59",
       "fetched": "2026-12-27T05:11:50Z"
+    },
+    "fig-4308fcf2f619fd1d": {
+      "id": "fig-4308fcf2f619fd1d",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "window_table[5].days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-431da40c8d96dfb8": {
       "id": "fig-431da40c8d96dfb8",
@@ -746056,6 +746540,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-444de84596a08726": {
+      "id": "fig-444de84596a08726",
+      "value": "365",
+      "file": "data/freshness.json",
+      "field": "rows[20].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-44509008df613e0d": {
       "id": "fig-44509008df613e0d",
       "value": "0.42",
@@ -746295,6 +746787,14 @@
       "field": "companies[42].thesis",
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
+    },
+    "fig-45480951672615da": {
+      "id": "fig-45480951672615da",
+      "value": "1129",
+      "file": "data/freshness.json",
+      "field": "rows[8].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-454b72b1dbd700bf": {
       "id": "fig-454b72b1dbd700bf",
@@ -746744,6 +747244,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-47616100ee60c3ba": {
+      "id": "fig-47616100ee60c3ba",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[151].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-47689c8ae1488763": {
       "id": "fig-47689c8ae1488763",
       "value": "2026",
@@ -747096,6 +747604,14 @@
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
     },
+    "fig-48e1dd058f5fb4df": {
+      "id": "fig-48e1dd058f5fb4df",
+      "value": "234",
+      "file": "data/freshness.json",
+      "field": "rows[45].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-48e2ab355405c1d8": {
       "id": "fig-48e2ab355405c1d8",
       "value": "2027",
@@ -747127,6 +747643,14 @@
       "field": "rows[86].event_type",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-49072dd2512f5078": {
+      "id": "fig-49072dd2512f5078",
+      "value": "78",
+      "file": "data/freshness.json",
+      "field": "summary.status.unknown",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-4925a5f03949efb5": {
       "id": "fig-4925a5f03949efb5",
@@ -747223,6 +747747,14 @@
       "field": "rows[45].magnitude_text",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-498ad7f1f8fa6c8c": {
+      "id": "fig-498ad7f1f8fa6c8c",
+      "value": "2026-04-15",
+      "file": "data/freshness.json",
+      "field": "rows[22].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-498b3bf9b4917893": {
       "id": "fig-498b3bf9b4917893",
@@ -747784,6 +748316,22 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-4bb99d9fd8b28bca": {
+      "id": "fig-4bb99d9fd8b28bca",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[137].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
+    "fig-4bbf9dda13d83785": {
+      "id": "fig-4bbf9dda13d83785",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[19].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-4bd81e2c60158a6b": {
       "id": "fig-4bd81e2c60158a6b",
       "value": "2025",
@@ -747806,6 +748354,14 @@
       "file": "data/ipo_pipeline.json",
       "field": "rows[5].scheduled_listing_date",
       "sha256": "0e5c967ae78558b981e62dadac63e866eb4d8aa0465ac61a588b478135e0a31c",
+      "fetched": "2026-12-27"
+    },
+    "fig-4bfdbba42822323b": {
+      "id": "fig-4bfdbba42822323b",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[215].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
       "fetched": "2026-12-27"
     },
     "fig-4bfe7bce49949141": {
@@ -748248,6 +748804,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-4d9cd535688a7094": {
+      "id": "fig-4d9cd535688a7094",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[18].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-4da12e3411b51fb1": {
       "id": "fig-4da12e3411b51fb1",
       "value": "600,000",
@@ -748432,6 +748996,14 @@
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
     },
+    "fig-4e32c44ab08b54b2": {
+      "id": "fig-4e32c44ab08b54b2",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "window_table[4].days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-4e3edf95c142d795": {
       "id": "fig-4e3edf95c142d795",
       "value": "23.3",
@@ -748511,6 +749083,14 @@
       "field": "rows[75].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-4e9aee3a1c2fb525": {
+      "id": "fig-4e9aee3a1c2fb525",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[136].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-4e9b48265d200d24": {
       "id": "fig-4e9b48265d200d24",
@@ -750184,6 +750764,22 @@
       "sha256": "fb7748d3fddc2eafe6659858e1d5635cceeea111bcf2593621d68a9c327c793d",
       "fetched": "2026-12-24"
     },
+    "fig-5515ddb327e5d716": {
+      "id": "fig-5515ddb327e5d716",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[191].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
+    "fig-551a726d77acfc79": {
+      "id": "fig-551a726d77acfc79",
+      "value": "277",
+      "file": "data/freshness.json",
+      "field": "rows[13].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-551fd5533605fb7c": {
       "id": "fig-551fd5533605fb7c",
       "value": "0.64",
@@ -750319,6 +750915,14 @@
       "field": "rows[52].event_type",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-55da422f614f645c": {
+      "id": "fig-55da422f614f645c",
+      "value": "374",
+      "file": "data/freshness.json",
+      "field": "rows[12].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-55dd3c0839609a6f": {
       "id": "fig-55dd3c0839609a6f",
@@ -750480,6 +751084,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-56b4e6191c0043db": {
+      "id": "fig-56b4e6191c0043db",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[84].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-56bb65d7a17a5512": {
       "id": "fig-56bb65d7a17a5512",
       "value": "1.00",
@@ -750527,6 +751139,14 @@
       "field": "rows[79].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-56e606a4c24841e4": {
+      "id": "fig-56e606a4c24841e4",
+      "value": "2026-04-06",
+      "file": "data/freshness.json",
+      "field": "rows[84].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-56e88da5122faedd": {
       "id": "fig-56e88da5122faedd",
@@ -750711,6 +751331,14 @@
       "field": "rows[41].magnitude_text",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-57c91e56848e98aa": {
+      "id": "fig-57c91e56848e98aa",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[168].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-57cb003740ab37c7": {
       "id": "fig-57cb003740ab37c7",
@@ -750944,6 +751572,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-59937082213c6c61": {
+      "id": "fig-59937082213c6c61",
+      "value": "2025",
+      "file": "data/freshness.json",
+      "field": "rows[84].source_title",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-599d5b622d6f2837": {
       "id": "fig-599d5b622d6f2837",
       "value": "2025",
@@ -751071,6 +751707,14 @@
       "field": "rows[96].confidence_note",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-59ee271f97cf5958": {
+      "id": "fig-59ee271f97cf5958",
+      "value": "30",
+      "file": "data/freshness.json",
+      "field": "rows[45].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-59f2475da056d223": {
       "id": "fig-59f2475da056d223",
@@ -752536,6 +753180,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-5f6c5e22afd1478f": {
+      "id": "fig-5f6c5e22afd1478f",
+      "value": "0",
+      "file": "data/freshness.json",
+      "field": "bands[0].label",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-5f744fd12b316a47": {
       "id": "fig-5f744fd12b316a47",
       "value": "0.69",
@@ -752968,6 +753620,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-616a502af9c9088b": {
+      "id": "fig-616a502af9c9088b",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "bands[1].label",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-616e9e43dec5eac8": {
       "id": "fig-616e9e43dec5eac8",
       "value": "2025",
@@ -752975,6 +753635,14 @@
       "field": "rows[100].source_type",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-617ed32af9da902e": {
+      "id": "fig-617ed32af9da902e",
+      "value": "31",
+      "file": "data/freshness.json",
+      "field": "bands[1].label",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-618cfda576fb2892": {
       "id": "fig-618cfda576fb2892",
@@ -753208,6 +753876,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-62796920803fb5f0": {
+      "id": "fig-62796920803fb5f0",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[9].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-62879f11c382827b": {
       "id": "fig-62879f11c382827b",
       "value": "1",
@@ -753335,6 +754011,14 @@
       "field": "companies[42].kill_criteria[0]",
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
+    },
+    "fig-62d8f8acf461f01c": {
+      "id": "fig-62d8f8acf461f01c",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[148].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-62f0728a11e2b8a0": {
       "id": "fig-62f0728a11e2b8a0",
@@ -753807,6 +754491,14 @@
       "field": "rows[50].magnitude_text",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-64ddd4c2c19bfbbd": {
+      "id": "fig-64ddd4c2c19bfbbd",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[161].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-64e6491ec88801d3": {
       "id": "fig-64e6491ec88801d3",
@@ -754309,7 +755001,7 @@
       "value": "28",
       "file": "data/site.json",
       "field": "next_review_label",
-      "sha256": "46b74b1bd02906a688a5abc8066c84991d19dc46ebbcab3eb51d4208024a8656",
+      "sha256": "efaff472021dcec4de4ad5cd9083b4a9008bf24011e58e7d218b66a86caaf091",
       "fetched": "2026-12-27"
     },
     "fig-679bf97c811a5f6e": {
@@ -754655,6 +755347,14 @@
       "field": "rows[13].magnitude_text",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-68dfb06eb94354bc": {
+      "id": "fig-68dfb06eb94354bc",
+      "value": "2026-06-25",
+      "file": "data/freshness.json",
+      "field": "rows[227].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-68dfd41e604f4c30": {
       "id": "fig-68dfd41e604f4c30",
@@ -755224,6 +755924,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-6ae0f56f3a36830c": {
+      "id": "fig-6ae0f56f3a36830c",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[10].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-6ae4ac56be0ca471": {
       "id": "fig-6ae4ac56be0ca471",
       "value": "2025",
@@ -755463,6 +756171,14 @@
       "field": "rows[63].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-6bba61eefb604633": {
+      "id": "fig-6bba61eefb604633",
+      "value": "409",
+      "file": "data/freshness.json",
+      "field": "rows[25].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-6bbd84112c358322": {
       "id": "fig-6bbd84112c358322",
@@ -755880,6 +756596,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-6dfce84ca17a9a1f": {
+      "id": "fig-6dfce84ca17a9a1f",
+      "value": "2026-05-07",
+      "file": "data/freshness.json",
+      "field": "rows[45].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-6e0406843e288516": {
       "id": "fig-6e0406843e288516",
       "value": "1",
@@ -755927,6 +756651,14 @@
       "field": "rows[65].confidence_note",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-6e503a5fb96d2621": {
+      "id": "fig-6e503a5fb96d2621",
+      "value": "2026-11-26",
+      "file": "data/freshness.json",
+      "field": "rows[85].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-6e50bb00c6bb9bd7": {
       "id": "fig-6e50bb00c6bb9bd7",
@@ -756144,6 +756876,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-6f83f34ade144495": {
+      "id": "fig-6f83f34ade144495",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[24].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-6f8bad23aa5d38b2": {
       "id": "fig-6f8bad23aa5d38b2",
       "value": "1,060,772,292.12",
@@ -756247,6 +756987,14 @@
       "field": "companies[28].free_float.note",
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
+    },
+    "fig-6fc097c393754e55": {
+      "id": "fig-6fc097c393754e55",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[208].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-6fc103eaebe467bf": {
       "id": "fig-6fc103eaebe467bf",
@@ -756720,6 +757468,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-7152f4a05c3eaea9": {
+      "id": "fig-7152f4a05c3eaea9",
+      "value": "181",
+      "file": "data/freshness.json",
+      "field": "rows[226].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-7153a4748e41c75e": {
       "id": "fig-7153a4748e41c75e",
       "value": "2026,",
@@ -756727,6 +757483,14 @@
       "field": "rows[88].title_original",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-715894dabf14b512": {
+      "id": "fig-715894dabf14b512",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[201].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-715bb7fcddbfcc24": {
       "id": "fig-715bb7fcddbfcc24",
@@ -756751,6 +757515,14 @@
       "field": "rows[33].source_type",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-716e4f949e38e3f9": {
+      "id": "fig-716e4f949e38e3f9",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[15].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-717378db38b6dcbd": {
       "id": "fig-717378db38b6dcbd",
@@ -756895,6 +757667,14 @@
       "field": "rows[104].magnitude_text",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-71eabcec9be3d9b6": {
+      "id": "fig-71eabcec9be3d9b6",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[155].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-71f049a67288292d": {
       "id": "fig-71f049a67288292d",
@@ -757240,6 +758020,14 @@
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
     },
+    "fig-73682aa1d8d3aab1": {
+      "id": "fig-73682aa1d8d3aab1",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[132].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-737bce1ba3600ea8": {
       "id": "fig-737bce1ba3600ea8",
       "value": "267.48",
@@ -757287,6 +758075,14 @@
       "field": "rows[59].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-73d24b88214f9158": {
+      "id": "fig-73d24b88214f9158",
+      "value": "2",
+      "file": "data/freshness.json",
+      "field": "window_table[4].reason",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-73d56af181587ad6": {
       "id": "fig-73d56af181587ad6",
@@ -758128,6 +758924,14 @@
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
     },
+    "fig-7763cde3fec8679a": {
+      "id": "fig-7763cde3fec8679a",
+      "value": "2026-04-24",
+      "file": "data/freshness.json",
+      "field": "rows[55].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-77647f2570db417f": {
       "id": "fig-77647f2570db417f",
       "value": "857",
@@ -758552,6 +759356,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-79074e6561743339": {
+      "id": "fig-79074e6561743339",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[129].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-790e62da8d9d6510": {
       "id": "fig-790e62da8d9d6510",
       "value": "70.10%",
@@ -758727,6 +759539,14 @@
       "field": "rows[102].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-79eb27dab91f9770": {
+      "id": "fig-79eb27dab91f9770",
+      "value": "3",
+      "file": "data/freshness.json",
+      "field": "rows[63].source_title",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-79f571b3fb3b35cb": {
       "id": "fig-79f571b3fb3b35cb",
@@ -758992,6 +759812,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-7b0b8033c3d23377": {
+      "id": "fig-7b0b8033c3d23377",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[211].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-7b0fad43eb1d0934": {
       "id": "fig-7b0fad43eb1d0934",
       "value": "2026",
@@ -759176,6 +760004,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-7bd286a67ac1c9ae": {
+      "id": "fig-7bd286a67ac1c9ae",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[199].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-7bfe28e3091ecd9b": {
       "id": "fig-7bfe28e3091ecd9b",
       "value": "0",
@@ -759327,6 +760163,14 @@
       "field": "rows[102].magnitude_text",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-7c7d3be2fb0ef878": {
+      "id": "fig-7c7d3be2fb0ef878",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[14].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-7c8165420e1f2db5": {
       "id": "fig-7c8165420e1f2db5",
@@ -759736,6 +760580,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-7df766eec43ce19a": {
+      "id": "fig-7df766eec43ce19a",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[195].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-7e0927782155bf96": {
       "id": "fig-7e0927782155bf96",
       "value": "6",
@@ -760112,6 +760964,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-7fb3c411b16be3a4": {
+      "id": "fig-7fb3c411b16be3a4",
+      "value": "20",
+      "file": "data/freshness.json",
+      "field": "oldest_limit",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-7fb843e456ca432b": {
       "id": "fig-7fb843e456ca432b",
       "value": "15.3%",
@@ -760343,6 +761203,14 @@
       "field": "assets.yamamura-harima.stac.window_start",
       "sha256": "5e24f9b23c9afb7a8af6da920e0adee3239e7db6f612eeab6a1e6d31764b7b59",
       "fetched": "2026-12-27T05:11:50Z"
+    },
+    "fig-8073b24093b9064b": {
+      "id": "fig-8073b24093b9064b",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[170].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-8079b1cff052903e": {
       "id": "fig-8079b1cff052903e",
@@ -760952,6 +761820,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-8256faa416a78c8f": {
+      "id": "fig-8256faa416a78c8f",
+      "value": "29",
+      "file": "data/freshness.json",
+      "field": "summary.status.stale",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-8274efbb79f73ab1": {
       "id": "fig-8274efbb79f73ab1",
       "value": "6.81%",
@@ -761240,6 +762116,14 @@
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
     },
+    "fig-83a51f2da4b0ce90": {
+      "id": "fig-83a51f2da4b0ce90",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[21].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-83ae7594aae58fd9": {
       "id": "fig-83ae7594aae58fd9",
       "value": "8.29%",
@@ -761319,6 +762203,14 @@
       "field": "companies[41].free_float.note",
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
+    },
+    "fig-83faa75a3ed4bd46": {
+      "id": "fig-83faa75a3ed4bd46",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[142].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-840442e8c394b747": {
       "id": "fig-840442e8c394b747",
@@ -761816,6 +762708,14 @@
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
     },
+    "fig-856754a410ce6b9c": {
+      "id": "fig-856754a410ce6b9c",
+      "value": "2025-12-31",
+      "file": "data/freshness.json",
+      "field": "rows[59].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-8585f6ef09dea703": {
       "id": "fig-8585f6ef09dea703",
       "value": "2025",
@@ -761824,6 +762724,14 @@
       "sha256": "fb7748d3fddc2eafe6659858e1d5635cceeea111bcf2593621d68a9c327c793d",
       "fetched": "2026-12-24"
     },
+    "fig-85887fa6c18c835d": {
+      "id": "fig-85887fa6c18c835d",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[217].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-85898e5abb5d0f29": {
       "id": "fig-85898e5abb5d0f29",
       "value": "2026-12-24",
@@ -761831,6 +762739,14 @@
       "field": "companies[29].market_cap.as_of",
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
+    },
+    "fig-858b39b04f148d57": {
+      "id": "fig-858b39b04f148d57",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[22].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-858c704e2938bf89": {
       "id": "fig-858c704e2938bf89",
@@ -761919,6 +762835,14 @@
       "field": "rows[18].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-85d305e0f8b94146": {
+      "id": "fig-85d305e0f8b94146",
+      "value": "2024-11-04",
+      "file": "data/freshness.json",
+      "field": "rows[17].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-85d5b2ba27cc2fc5": {
       "id": "fig-85d5b2ba27cc2fc5",
@@ -762432,6 +763356,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-88133793f097a7f7": {
+      "id": "fig-88133793f097a7f7",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[138].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-8816fef48f2e3514": {
       "id": "fig-8816fef48f2e3514",
       "value": "1,172,251",
@@ -762439,6 +763371,14 @@
       "field": "rows[14].magnitude_text",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-882309c99ff38673": {
+      "id": "fig-882309c99ff38673",
+      "value": "2026-04-09",
+      "file": "data/freshness.json",
+      "field": "rows[15].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-88298386b6c2cff0": {
       "id": "fig-88298386b6c2cff0",
@@ -763072,6 +764012,14 @@
       "sha256": "5e24f9b23c9afb7a8af6da920e0adee3239e7db6f612eeab6a1e6d31764b7b59",
       "fetched": "2026-12-27T05:11:50Z"
     },
+    "fig-8b2d41acb08ded41": {
+      "id": "fig-8b2d41acb08ded41",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[190].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-8b2eb6873404a0f9": {
       "id": "fig-8b2eb6873404a0f9",
       "value": "0",
@@ -763261,7 +764209,7 @@
       "value": "2026",
       "file": "data/site.json",
       "field": "next_review_label",
-      "sha256": "46b74b1bd02906a688a5abc8066c84991d19dc46ebbcab3eb51d4208024a8656",
+      "sha256": "efaff472021dcec4de4ad5cd9083b4a9008bf24011e58e7d218b66a86caaf091",
       "fetched": "2026-12-27"
     },
     "fig-8c1113b1a9ea5207": {
@@ -763784,6 +764732,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-8e2065f61a67cf46": {
+      "id": "fig-8e2065f61a67cf46",
+      "value": "365",
+      "file": "data/freshness.json",
+      "field": "rows[59].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-8e2f70be5c360730": {
       "id": "fig-8e2f70be5c360730",
       "value": "6.5%",
@@ -763799,6 +764755,14 @@
       "field": "assets.vetropack-hum-na-sutli-glassworks.stac.latest_scene.id",
       "sha256": "5e24f9b23c9afb7a8af6da920e0adee3239e7db6f612eeab6a1e6d31764b7b59",
       "fetched": "2026-12-27T05:11:50Z"
+    },
+    "fig-8e53d78b61a9bf22": {
+      "id": "fig-8e53d78b61a9bf22",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[216].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-8e5ed18206fba305": {
       "id": "fig-8e5ed18206fba305",
@@ -764096,6 +765060,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-8fb68fecc41f2d7c": {
+      "id": "fig-8fb68fecc41f2d7c",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[166].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-8fbeda7b14e78a57": {
       "id": "fig-8fbeda7b14e78a57",
       "value": "0",
@@ -764111,6 +765083,14 @@
       "field": "assets[73].source_note",
       "sha256": "fb7748d3fddc2eafe6659858e1d5635cceeea111bcf2593621d68a9c327c793d",
       "fetched": "2026-12-24"
+    },
+    "fig-8fc5c17ab0b24633": {
+      "id": "fig-8fc5c17ab0b24633",
+      "value": "625",
+      "file": "data/freshness.json",
+      "field": "rows[18].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-8fd1c8272709a7d6": {
       "id": "fig-8fd1c8272709a7d6",
@@ -764215,6 +765195,14 @@
       "field": "rows[89].magnitude_text",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-901c43684b25d58f": {
+      "id": "fig-901c43684b25d58f",
+      "value": "303",
+      "file": "data/freshness.json",
+      "field": "rows[0].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-901de5e897eec4ca": {
       "id": "fig-901de5e897eec4ca",
@@ -764335,6 +765323,14 @@
       "field": "companies[32].market_cap.note",
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
+    },
+    "fig-909ed014e164ee34": {
+      "id": "fig-909ed014e164ee34",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[193].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-90a03ca5aca8c7b7": {
       "id": "fig-90a03ca5aca8c7b7",
@@ -764791,6 +765787,22 @@
       "field": "rows[103].confidence_note",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-91f9153f03e90c39": {
+      "id": "fig-91f9153f03e90c39",
+      "value": "2026-02-17",
+      "file": "data/freshness.json",
+      "field": "rows[27].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
+    "fig-920f2ad95696db8e": {
+      "id": "fig-920f2ad95696db8e",
+      "value": "185",
+      "file": "data/freshness.json",
+      "field": "rows[227].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-9214cbb651b94d62": {
       "id": "fig-9214cbb651b94d62",
@@ -765455,6 +766467,14 @@
       "field": "rows[39].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-94ddd6e63fe716ae": {
+      "id": "fig-94ddd6e63fe716ae",
+      "value": "30",
+      "file": "data/freshness.json",
+      "field": "window_table[2].days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-94e04652d90fccf5": {
       "id": "fig-94e04652d90fccf5",
@@ -766184,6 +767204,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-97b0d48415c11f86": {
+      "id": "fig-97b0d48415c11f86",
+      "value": "2025-12-18",
+      "file": "data/freshness.json",
+      "field": "rows[12].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-97b750a446de0320": {
       "id": "fig-97b750a446de0320",
       "value": "72,852",
@@ -766247,6 +767275,14 @@
       "field": "rows.companies.sinai-cement.watch.length",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-97e4cbc62d91a2ed": {
+      "id": "fig-97e4cbc62d91a2ed",
+      "value": "52",
+      "file": "data/freshness.json",
+      "field": "bands[0].count",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-97e9c647854952cc": {
       "id": "fig-97e9c647854952cc",
@@ -766335,6 +767371,14 @@
       "field": "rows[88].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-982fb72bb42c80bf": {
+      "id": "fig-982fb72bb42c80bf",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[130].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-98315d7ecad5ab92": {
       "id": "fig-98315d7ecad5ab92",
@@ -767424,6 +768468,14 @@
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
     },
+    "fig-9b9496470c5979ef": {
+      "id": "fig-9b9496470c5979ef",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[156].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-9b9a3cf47df10769": {
       "id": "fig-9b9a3cf47df10769",
       "value": "3.08%",
@@ -767616,6 +768668,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-9c51481ee6a46019": {
+      "id": "fig-9c51481ee6a46019",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[110].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-9c575e4f76966fcc": {
       "id": "fig-9c575e4f76966fcc",
       "value": "0.62",
@@ -767648,6 +768708,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-9c6b4858f29df191": {
+      "id": "fig-9c6b4858f29df191",
+      "value": "361",
+      "file": "data/freshness.json",
+      "field": "rows[57].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-9c730a020457be8b": {
       "id": "fig-9c730a020457be8b",
       "value": "26,041,631",
@@ -767655,6 +768723,14 @@
       "field": "rows[39].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-9c73e27aa131c455": {
+      "id": "fig-9c73e27aa131c455",
+      "value": "2026-05-08",
+      "file": "data/freshness.json",
+      "field": "rows[46].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-9c7eabe1f6e84c2a": {
       "id": "fig-9c7eabe1f6e84c2a",
@@ -767968,6 +769044,14 @@
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
     },
+    "fig-9de1cefb09b49771": {
+      "id": "fig-9de1cefb09b49771",
+      "value": "78",
+      "file": "data/freshness.json",
+      "field": "bands[4].count",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-9df63707b4b01bc1": {
       "id": "fig-9df63707b4b01bc1",
       "value": "2",
@@ -768135,6 +769219,14 @@
       "field": "companies.count_by_country.Romania.length",
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
+    },
+    "fig-9eeb5f9fe2ef2634": {
+      "id": "fig-9eeb5f9fe2ef2634",
+      "value": "2026-03-25",
+      "file": "data/freshness.json",
+      "field": "rows[13].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-9eef9ff7b0955be7": {
       "id": "fig-9eef9ff7b0955be7",
@@ -768344,6 +769436,14 @@
       "sha256": "5e24f9b23c9afb7a8af6da920e0adee3239e7db6f612eeab6a1e6d31764b7b59",
       "fetched": "2026-12-27T05:11:50Z"
     },
+    "fig-9fb05372d078a60d": {
+      "id": "fig-9fb05372d078a60d",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[200].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-9fb3ca7851578b65": {
       "id": "fig-9fb3ca7851578b65",
       "value": "26,389",
@@ -768544,6 +769644,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-a0d4ddce2f01296f": {
+      "id": "fig-a0d4ddce2f01296f",
+      "value": "365",
+      "file": "data/freshness.json",
+      "field": "rows[65].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-a0dab84cb0249b16": {
       "id": "fig-a0dab84cb0249b16",
       "value": "84",
@@ -768599,6 +769707,14 @@
       "field": "rows[102].source_url",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-a11721c38ad15f2f": {
+      "id": "fig-a11721c38ad15f2f",
+      "value": "2025-03-13",
+      "file": "data/freshness.json",
+      "field": "rows[10].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-a11eafd054a1a991": {
       "id": "fig-a11eafd054a1a991",
@@ -768759,6 +769875,14 @@
       "field": "rows.decisions.Hold.companies.young-poong.confirms.length",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-a1edf9d9a9f53737": {
+      "id": "fig-a1edf9d9a9f53737",
+      "value": "2025-10-31",
+      "file": "data/freshness.json",
+      "field": "rows[14].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-a1f01718de34cb5c": {
       "id": "fig-a1f01718de34cb5c",
@@ -769808,6 +770932,14 @@
       "sha256": "5e24f9b23c9afb7a8af6da920e0adee3239e7db6f612eeab6a1e6d31764b7b59",
       "fetched": "2026-12-27T05:11:50Z"
     },
+    "fig-a6e98699b1cd68a0": {
+      "id": "fig-a6e98699b1cd68a0",
+      "value": "422",
+      "file": "data/freshness.json",
+      "field": "rows[14].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-a6ecf38eda40fc73": {
       "id": "fig-a6ecf38eda40fc73",
       "value": "26",
@@ -769911,6 +771043,14 @@
       "field": "rows[36].magnitude_text",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-a739d78865fe58bd": {
+      "id": "fig-a739d78865fe58bd",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[183].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-a73ba073dbac8bb0": {
       "id": "fig-a73ba073dbac8bb0",
@@ -770096,6 +771236,14 @@
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
     },
+    "fig-a83fd953de5a0fe3": {
+      "id": "fig-a83fd953de5a0fe3",
+      "value": "2026-02-12",
+      "file": "data/freshness.json",
+      "field": "rows[66].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-a846967d74cba3a7": {
       "id": "fig-a846967d74cba3a7",
       "value": "26",
@@ -770191,6 +771339,14 @@
       "field": "companies[39].thesis",
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
+    },
+    "fig-a879c3211d9b19bc": {
+      "id": "fig-a879c3211d9b19bc",
+      "value": "292",
+      "file": "data/freshness.json",
+      "field": "rows[6].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-a87ac0259345c987": {
       "id": "fig-a87ac0259345c987",
@@ -770408,6 +771564,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-a9161c19d24328f0": {
+      "id": "fig-a9161c19d24328f0",
+      "value": "305",
+      "file": "data/freshness.json",
+      "field": "rows[63].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-a91ba0a1e7417be3": {
       "id": "fig-a91ba0a1e7417be3",
       "value": "2024-12-09",
@@ -770415,6 +771579,14 @@
       "field": "rows[21].date",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-a91baf1dd5c0ec51": {
+      "id": "fig-a91baf1dd5c0ec51",
+      "value": "365",
+      "file": "data/freshness.json",
+      "field": "rows[27].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-a9206acc4b7c8e78": {
       "id": "fig-a9206acc4b7c8e78",
@@ -770735,6 +771907,14 @@
       "field": "rows[23].title_original",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-aa8b9c3d06815d4a": {
+      "id": "fig-aa8b9c3d06815d4a",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[146].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-aab3d900b9732202": {
       "id": "fig-aab3d900b9732202",
@@ -771416,6 +772596,14 @@
       "sha256": "5e24f9b23c9afb7a8af6da920e0adee3239e7db6f612eeab6a1e6d31764b7b59",
       "fetched": "2026-12-27T05:11:50Z"
     },
+    "fig-ad6cecd749fe86a5": {
+      "id": "fig-ad6cecd749fe86a5",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[147].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-ad75a27e575acfc1": {
       "id": "fig-ad75a27e575acfc1",
       "value": "32",
@@ -771631,6 +772819,14 @@
       "field": "rows[60].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-ae1fdc3405e26c3b": {
+      "id": "fig-ae1fdc3405e26c3b",
+      "value": "313",
+      "file": "data/freshness.json",
+      "field": "rows[27].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-ae251b1c207703ef": {
       "id": "fig-ae251b1c207703ef",
@@ -772360,6 +773556,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-b0d032e167b82a42": {
+      "id": "fig-b0d032e167b82a42",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[12].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-b0d4d55fb72be32e": {
       "id": "fig-b0d4d55fb72be32e",
       "value": "30",
@@ -772439,6 +773643,14 @@
       "field": "rows[51].magnitude_text",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-b112b8cc86d24749": {
+      "id": "fig-b112b8cc86d24749",
+      "value": "365",
+      "file": "data/freshness.json",
+      "field": "rows[63].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-b113795c23439dd2": {
       "id": "fig-b113795c23439dd2",
@@ -772840,6 +774052,14 @@
       "sha256": "fb7748d3fddc2eafe6659858e1d5635cceeea111bcf2593621d68a9c327c793d",
       "fetched": "2026-12-24"
     },
+    "fig-b3861d98e67a2663": {
+      "id": "fig-b3861d98e67a2663",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[226].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-b3877c317834a0ca": {
       "id": "fig-b3877c317834a0ca",
       "value": "162.9",
@@ -772847,6 +774067,14 @@
       "field": "rows[95].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-b388ae797649fd75": {
+      "id": "fig-b388ae797649fd75",
+      "value": "318",
+      "file": "data/freshness.json",
+      "field": "rows[66].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-b38b07838dbdc251": {
       "id": "fig-b38b07838dbdc251",
@@ -772872,6 +774100,22 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-b39bc6770606b223": {
+      "id": "fig-b39bc6770606b223",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[189].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
+    "fig-b3a2df4ddc57d8b5": {
+      "id": "fig-b3a2df4ddc57d8b5",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[194].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-b3ac4e179d954692": {
       "id": "fig-b3ac4e179d954692",
       "value": "2026",
@@ -772895,6 +774139,14 @@
       "field": "assets[33].source_note",
       "sha256": "fb7748d3fddc2eafe6659858e1d5635cceeea111bcf2593621d68a9c327c793d",
       "fetched": "2026-12-24"
+    },
+    "fig-b3bcfbb7be892c37": {
+      "id": "fig-b3bcfbb7be892c37",
+      "value": "2025",
+      "file": "data/freshness.json",
+      "field": "rows[55].source_title",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-b3c63d92d7f8a796": {
       "id": "fig-b3c63d92d7f8a796",
@@ -773103,6 +774355,14 @@
       "field": "rows[93].event_type",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-b4b18bf2aafe43c8": {
+      "id": "fig-b4b18bf2aafe43c8",
+      "value": "365",
+      "file": "data/freshness.json",
+      "field": "rows[57].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-b4bad90a4967d050": {
       "id": "fig-b4bad90a4967d050",
@@ -773367,6 +774627,14 @@
       "field": "assets[74].source_note",
       "sha256": "fb7748d3fddc2eafe6659858e1d5635cceeea111bcf2593621d68a9c327c793d",
       "fetched": "2026-12-24"
+    },
+    "fig-b60bab5951647331": {
+      "id": "fig-b60bab5951647331",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[46].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-b6149819661da584": {
       "id": "fig-b6149819661da584",
@@ -773800,6 +775068,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-b7ce43d19d0660a4": {
+      "id": "fig-b7ce43d19d0660a4",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[218].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-b7e66be93ac36762": {
       "id": "fig-b7e66be93ac36762",
       "value": "73,864",
@@ -774055,6 +775331,14 @@
       "field": "rows[80].event_type",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-b91117984657876f": {
+      "id": "fig-b91117984657876f",
+      "value": "2024-12-18",
+      "file": "data/freshness.json",
+      "field": "rows[9].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-b9279a8024d9ebee": {
       "id": "fig-b9279a8024d9ebee",
@@ -774568,6 +775852,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-bb0fa36bc7466dcf": {
+      "id": "fig-bb0fa36bc7466dcf",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[192].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-bb1dd66002606241": {
       "id": "fig-bb1dd66002606241",
       "value": "2025",
@@ -774895,6 +776187,14 @@
       "field": "assets.cognor-jap-trinec-graphite-plant.lon",
       "sha256": "5e24f9b23c9afb7a8af6da920e0adee3239e7db6f612eeab6a1e6d31764b7b59",
       "fetched": "2026-12-27T05:11:50Z"
+    },
+    "fig-bcaebb71e0a83a51": {
+      "id": "fig-bcaebb71e0a83a51",
+      "value": "739",
+      "file": "data/freshness.json",
+      "field": "rows[9].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-bcb37d9610d814e0": {
       "id": "fig-bcb37d9610d814e0",
@@ -776432,6 +777732,14 @@
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
     },
+    "fig-c3fd393199bef93f": {
+      "id": "fig-c3fd393199bef93f",
+      "value": "361",
+      "file": "data/freshness.json",
+      "field": "rows[59].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-c40104f5a00a6912": {
       "id": "fig-c40104f5a00a6912",
       "value": "21,191",
@@ -776703,6 +778011,14 @@
       "field": "rows[60].magnitude_text",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-c568f9f9b5c34a52": {
+      "id": "fig-c568f9f9b5c34a52",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[227].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-c56e6b94d2f22608": {
       "id": "fig-c56e6b94d2f22608",
@@ -777056,6 +778372,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-c71d27ece8e78e93": {
+      "id": "fig-c71d27ece8e78e93",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[196].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-c723ec9d56d045a5": {
       "id": "fig-c723ec9d56d045a5",
       "value": "10.17%",
@@ -777399,6 +778723,14 @@
       "field": "rows.decisions.Enter.companies.young-poong.breaks.length",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-c915554b4b1b0ac3": {
+      "id": "fig-c915554b4b1b0ac3",
+      "value": "2026-04-30",
+      "file": "data/freshness.json",
+      "field": "rows[77].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-c91d492bcbf5717a": {
       "id": "fig-c91d492bcbf5717a",
@@ -777807,6 +779139,14 @@
       "field": "assets.dongkuk-dangjin.stac.latest_scene.cloud_cover",
       "sha256": "5e24f9b23c9afb7a8af6da920e0adee3239e7db6f612eeab6a1e6d31764b7b59",
       "fetched": "2026-12-27T05:11:50Z"
+    },
+    "fig-cacbcf91bf060694": {
+      "id": "fig-cacbcf91bf060694",
+      "value": "2026-02-12",
+      "file": "data/freshness.json",
+      "field": "rows[65].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-caf176b8b037d7d0": {
       "id": "fig-caf176b8b037d7d0",
@@ -779424,6 +780764,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-d1c76a7048f84376": {
+      "id": "fig-d1c76a7048f84376",
+      "value": "667",
+      "file": "data/freshness.json",
+      "field": "rows[20].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-d1cb732de6779e8a": {
       "id": "fig-d1cb732de6779e8a",
       "value": "2026",
@@ -779488,6 +780836,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-d21292b268818a7c": {
+      "id": "fig-d21292b268818a7c",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[184].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-d234f824fb57aceb": {
       "id": "fig-d234f824fb57aceb",
       "value": "9.58%",
@@ -779495,6 +780851,14 @@
       "field": "rows[42].magnitude_text",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-d23a293f06a27c31": {
+      "id": "fig-d23a293f06a27c31",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[143].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-d23b74bb5c7d01b6": {
       "id": "fig-d23b74bb5c7d01b6",
@@ -779952,6 +781316,14 @@
       "sha256": "5e24f9b23c9afb7a8af6da920e0adee3239e7db6f612eeab6a1e6d31764b7b59",
       "fetched": "2026-12-27T05:11:50Z"
     },
+    "fig-d45a38998b1c3338": {
+      "id": "fig-d45a38998b1c3338",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[135].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-d46f633d5554742e": {
       "id": "fig-d46f633d5554742e",
       "value": "0",
@@ -779975,6 +781347,14 @@
       "field": "companies[41].market_cap.note",
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
+    },
+    "fig-d47f9409a66a78bb": {
+      "id": "fig-d47f9409a66a78bb",
+      "value": "2024-08-09",
+      "file": "data/freshness.json",
+      "field": "rows[26].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-d49625a62d323bf7": {
       "id": "fig-d49625a62d323bf7",
@@ -780384,6 +781764,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-d5bdbf3ff428dba9": {
+      "id": "fig-d5bdbf3ff428dba9",
+      "value": "2024-07-17",
+      "file": "data/freshness.json",
+      "field": "rows[24].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-d5c4b5425026876f": {
       "id": "fig-d5c4b5425026876f",
       "value": "23",
@@ -780728,6 +782116,14 @@
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
     },
+    "fig-d6feba8c1f3a45f1": {
+      "id": "fig-d6feba8c1f3a45f1",
+      "value": "748",
+      "file": "data/freshness.json",
+      "field": "rows[21].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-d706d7c1e66f5833": {
       "id": "fig-d706d7c1e66f5833",
       "value": "83%",
@@ -781016,6 +782412,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-d7d94d028f4304b9": {
+      "id": "fig-d7d94d028f4304b9",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[176].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-d7da2092b64a8a12": {
       "id": "fig-d7da2092b64a8a12",
       "value": "2",
@@ -781031,6 +782435,14 @@
       "field": "rows[88].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-d7e609660281e848": {
+      "id": "fig-d7e609660281e848",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[197].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-d7f1f388f13806b6": {
       "id": "fig-d7f1f388f13806b6",
@@ -781055,6 +782467,14 @@
       "field": "rows[87].confidence_note",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-d837ec739f822826": {
+      "id": "fig-d837ec739f822826",
+      "value": "870",
+      "file": "data/freshness.json",
+      "field": "rows[26].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-d8445628ea5deaac": {
       "id": "fig-d8445628ea5deaac",
@@ -781215,6 +782635,14 @@
       "field": "rows[32].source_url",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-d920b663b42ead03": {
+      "id": "fig-d920b663b42ead03",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[6].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-d9276d2c6b86daa4": {
       "id": "fig-d9276d2c6b86daa4",
@@ -781520,6 +782948,14 @@
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
     },
+    "fig-da5b73bcdc0866b5": {
+      "id": "fig-da5b73bcdc0866b5",
+      "value": "30",
+      "file": "data/freshness.json",
+      "field": "rows[55].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-da6a60a0396d43ce": {
       "id": "fig-da6a60a0396d43ce",
       "value": "719.3",
@@ -781608,6 +783044,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-daa48543a8909b2e": {
+      "id": "fig-daa48543a8909b2e",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[128].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-daa6d6c96102849e": {
       "id": "fig-daa6d6c96102849e",
       "value": "6",
@@ -781647,6 +783091,14 @@
       "field": "denominator_30d.note",
       "sha256": "5e24f9b23c9afb7a8af6da920e0adee3239e7db6f612eeab6a1e6d31764b7b59",
       "fetched": "2026-12-27T05:11:50Z"
+    },
+    "fig-dac4646be327f91e": {
+      "id": "fig-dac4646be327f91e",
+      "value": "2025-12-31",
+      "file": "data/freshness.json",
+      "field": "rows[57].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-dad486ae3f875eeb": {
       "id": "fig-dad486ae3f875eeb",
@@ -781750,6 +783202,14 @@
       "file": "data/ipo_pipeline.json",
       "field": "rows[6].approval_note",
       "sha256": "0e5c967ae78558b981e62dadac63e866eb4d8aa0465ac61a588b478135e0a31c",
+      "fetched": "2026-12-27"
+    },
+    "fig-db1a953c91eedf6a": {
+      "id": "fig-db1a953c91eedf6a",
+      "value": "2025-11-13",
+      "file": "data/freshness.json",
+      "field": "rows[25].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
       "fetched": "2026-12-27"
     },
     "fig-db1d1b6c32f35e2e": {
@@ -781864,6 +783324,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-db94462ef415445e": {
+      "id": "fig-db94462ef415445e",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[212].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-db958b7cade5594f": {
       "id": "fig-db958b7cade5594f",
       "value": "11",
@@ -781887,6 +783355,22 @@
       "field": "rows.decisions.Hold.companies.ponsse.confirms.length",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-db97bb1aa73522c3": {
+      "id": "fig-db97bb1aa73522c3",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[134].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
+    "fig-db9a4dc0ee099455": {
+      "id": "fig-db9a4dc0ee099455",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[150].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-db9c0f7cadeaa549": {
       "id": "fig-db9c0f7cadeaa549",
@@ -782328,6 +783812,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-dd324ad819a8fb12": {
+      "id": "fig-dd324ad819a8fb12",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[159].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-dd3f5d7a7350de5b": {
       "id": "fig-dd3f5d7a7350de5b",
       "value": "5.0%",
@@ -782663,6 +784155,14 @@
       "field": "rows[60].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-de9dabaff15d448a": {
+      "id": "fig-de9dabaff15d448a",
+      "value": "2026-06-10",
+      "file": "data/freshness.json",
+      "field": "rows[90].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-dea7332444a8bbe5": {
       "id": "fig-dea7332444a8bbe5",
@@ -783288,6 +784788,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-e0ce92c3abbc88a8": {
+      "id": "fig-e0ce92c3abbc88a8",
+      "value": "2026-12-27",
+      "file": "data/freshness.json",
+      "field": "today",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-e0d23a1821a3e247": {
       "id": "fig-e0d23a1821a3e247",
       "value": "1",
@@ -783527,6 +785035,14 @@
       "field": "assets.cognor-jap-bystrice-graphite-plant.stac.latest_scene.id",
       "sha256": "5e24f9b23c9afb7a8af6da920e0adee3239e7db6f612eeab6a1e6d31764b7b59",
       "fetched": "2026-12-27T05:11:50Z"
+    },
+    "fig-e1ca4fb8179c9761": {
+      "id": "fig-e1ca4fb8179c9761",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[154].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-e1cd4e5578197560": {
       "id": "fig-e1cd4e5578197560",
@@ -783792,6 +785308,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-e28c1aa8b068e7ff": {
+      "id": "fig-e28c1aa8b068e7ff",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[17].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-e29132ec5c283089": {
       "id": "fig-e29132ec5c283089",
       "value": "5.5",
@@ -784016,6 +785540,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-e37ba0c4913d9237": {
+      "id": "fig-e37ba0c4913d9237",
+      "value": "654",
+      "file": "data/freshness.json",
+      "field": "rows[10].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-e3819f27ed3be5cd": {
       "id": "fig-e3819f27ed3be5cd",
       "value": "33.53%",
@@ -784191,6 +785723,14 @@
       "field": "assets[33].source_note",
       "sha256": "fb7748d3fddc2eafe6659858e1d5635cceeea111bcf2593621d68a9c327c793d",
       "fetched": "2026-12-24"
+    },
+    "fig-e463b4ce795beb30": {
+      "id": "fig-e463b4ce795beb30",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[214].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-e4676fa4597fd9c2": {
       "id": "fig-e4676fa4597fd9c2",
@@ -784783,6 +786323,14 @@
       "field": "companies[41].thesis",
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
+    },
+    "fig-e6e536311e667977": {
+      "id": "fig-e6e536311e667977",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[149].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-e6eaf7c879d83bc5": {
       "id": "fig-e6eaf7c879d83bc5",
@@ -785520,6 +787068,14 @@
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
     },
+    "fig-e9b4c3bbfb26b3f5": {
+      "id": "fig-e9b4c3bbfb26b3f5",
+      "value": "2026-05-01",
+      "file": "data/freshness.json",
+      "field": "rows[7].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-e9c02f2ca90e50de": {
       "id": "fig-e9c02f2ca90e50de",
       "value": "1",
@@ -785832,6 +787388,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-eb151a090ae8d4ba": {
+      "id": "fig-eb151a090ae8d4ba",
+      "value": "200",
+      "file": "data/freshness.json",
+      "field": "rows[90].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-eb1a0ca05ca1a9cc": {
       "id": "fig-eb1a0ca05ca1a9cc",
       "value": "500",
@@ -786127,6 +787691,14 @@
       "field": "rows[35].magnitude_text",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-ec6ec6fa921b0a57": {
+      "id": "fig-ec6ec6fa921b0a57",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[167].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-ec79bea559127234": {
       "id": "fig-ec79bea559127234",
@@ -786472,6 +788044,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-ede732c26827763e": {
+      "id": "fig-ede732c26827763e",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[186].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-edeb8b571a329ba9": {
       "id": "fig-edeb8b571a329ba9",
       "value": "545.5",
@@ -786520,6 +788100,14 @@
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
     },
+    "fig-ee47819846dc2733": {
+      "id": "fig-ee47819846dc2733",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[152].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-ee4b4546884e970b": {
       "id": "fig-ee4b4546884e970b",
       "value": "221.7",
@@ -786535,6 +788123,14 @@
       "field": "rows[54].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-ee5b67baa19e68c3": {
+      "id": "fig-ee5b67baa19e68c3",
+      "value": "24",
+      "file": "data/freshness.json",
+      "field": "bands[1].count",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-ee5bd13c5b523f7c": {
       "id": "fig-ee5bd13c5b523f7c",
@@ -786727,6 +788323,14 @@
       "field": "rows.companies.young-poong.watch.length",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-ef70ceb20f33bfb4": {
+      "id": "fig-ef70ceb20f33bfb4",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[122].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-ef7ceeae9b32a1c1": {
       "id": "fig-ef7ceeae9b32a1c1",
@@ -787104,6 +788708,14 @@
       "sha256": "5e24f9b23c9afb7a8af6da920e0adee3239e7db6f612eeab6a1e6d31764b7b59",
       "fetched": "2026-12-27T05:11:50Z"
     },
+    "fig-f0ed3c841d600a18": {
+      "id": "fig-f0ed3c841d600a18",
+      "value": "318",
+      "file": "data/freshness.json",
+      "field": "rows[65].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-f0f9dc84878df679": {
       "id": "fig-f0f9dc84878df679",
       "value": "1,060,772,292",
@@ -787151,6 +788763,14 @@
       "field": "rows.decisions.Add.companies.ponsse.length",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-f124d24e0fbe89fc": {
+      "id": "fig-f124d24e0fbe89fc",
+      "value": "2024-11-22",
+      "file": "data/freshness.json",
+      "field": "rows[19].date",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-f12607dd42a35c99": {
       "id": "fig-f12607dd42a35c99",
@@ -787343,6 +788963,14 @@
       "field": "assets.ponsse-vierema.stac.lowest_cloud_scene.id",
       "sha256": "5e24f9b23c9afb7a8af6da920e0adee3239e7db6f612eeab6a1e6d31764b7b59",
       "fetched": "2026-12-27T05:11:50Z"
+    },
+    "fig-f20c608e7f96c7fd": {
+      "id": "fig-f20c608e7f96c7fd",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[11].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-f213bc59c8c3b9f6": {
       "id": "fig-f213bc59c8c3b9f6",
@@ -787816,6 +789444,14 @@
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
     },
+    "fig-f489af291dd2f40b": {
+      "id": "fig-f489af291dd2f40b",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[26].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-f48b3d1fab93eb72": {
       "id": "fig-f48b3d1fab93eb72",
       "value": "18",
@@ -788256,6 +789892,14 @@
       "sha256": "823b5d730f5fdeba942f13f99cf6587f25599849c7728a6c47a8d25cd63b8c70",
       "fetched": "2026-12-24"
     },
+    "fig-f66f19f0c09fccb6": {
+      "id": "fig-f66f19f0c09fccb6",
+      "value": "30",
+      "file": "data/freshness.json",
+      "field": "bands[0].label",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-f6847562828bc26a": {
       "id": "fig-f6847562828bc26a",
       "value": "2026-03-17",
@@ -788344,6 +789988,22 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-f6ff42af99cdaa1c": {
+      "id": "fig-f6ff42af99cdaa1c",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[210].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
+    "fig-f701b5c8e1fb523f": {
+      "id": "fig-f701b5c8e1fb523f",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[141].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-f713b8e52c6834b4": {
       "id": "fig-f713b8e52c6834b4",
       "value": "9,030,",
@@ -788383,6 +790043,14 @@
       "field": "rows[43].event_type",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-f74b38ae9c3283db": {
+      "id": "fig-f74b38ae9c3283db",
+      "value": "233",
+      "file": "data/freshness.json",
+      "field": "rows[46].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-f74bfd558cf5b3c6": {
       "id": "fig-f74bfd558cf5b3c6",
@@ -788600,6 +790268,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-f80735d604708658": {
+      "id": "fig-f80735d604708658",
+      "value": "256",
+      "file": "data/freshness.json",
+      "field": "rows[22].age_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
+    },
     "fig-f8157366f11ed42d": {
       "id": "fig-f8157366f11ed42d",
       "value": "20.75%",
@@ -788687,6 +790363,14 @@
       "field": "rows[91].magnitude_text",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-f849ff40b730be07": {
+      "id": "fig-f849ff40b730be07",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[174].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-f84eb51a7c62639b": {
       "id": "fig-f84eb51a7c62639b",
@@ -788831,6 +790515,14 @@
       "field": "rows.decisions.Trim.companies.bulten.length",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-f8ec5da455094f93": {
+      "id": "fig-f8ec5da455094f93",
+      "value": "180",
+      "file": "data/freshness.json",
+      "field": "rows[13].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-f9011ee433b5cf41": {
       "id": "fig-f9011ee433b5cf41",
@@ -789463,6 +791155,14 @@
       "field": "rows[87].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-fb8e3e3d0718d509": {
+      "id": "fig-fb8e3e3d0718d509",
+      "value": "90",
+      "file": "data/freshness.json",
+      "field": "rows[187].window_days",
+      "sha256": "6663c6a056167c6e1615c1884ccb65cbdd15f009b0359f761b24b861dcaa1aaa",
+      "fetched": "2026-12-27"
     },
     "fig-fb91aa01f9f07671": {
       "id": "fig-fb91aa01f9f07671",

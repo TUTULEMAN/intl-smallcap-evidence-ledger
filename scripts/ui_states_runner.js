@@ -1,5 +1,5 @@
 /* Playwright pass over the states a stranger can reach in Smallcap Codex.
-   Checks the overview and all 15 views: deep links, no hash, unknown hashes,
+   Checks the overview and all 16 views: deep links, no hash, unknown hashes,
    reload, filters with no matches, companies/assets with no physical check,
    and the offline bundle with the browser network off. Requires playwright in
    LIVE_PLAYWRIGHT. */
@@ -11,7 +11,7 @@ const { chromium } = require(process.env.LIVE_PLAYWRIGHT || "playwright");
 const ROOT = path.resolve(process.argv[2] || ".");
 const OFFLINE = path.resolve(process.argv[3] || path.join(ROOT, "dist", "smallcap-codex-offline.html"));
 const MIME = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json; charset=utf-8" };
-const VIEWS = ["changed", "dec-Enter", "dec-Hold", "dec-Add", "dec-Trim", "dec-Exit", "ledger", "universe", "pipeline", "exited", "contracts", "monday", "exceptions", "physical", "ipo-pipeline"];
+const VIEWS = ["changed", "dec-Enter", "dec-Hold", "dec-Add", "dec-Trim", "dec-Exit", "ledger", "universe", "pipeline", "exited", "contracts", "monday", "exceptions", "physical", "ipo-pipeline", "freshness"];
 const H1 = {
   overview: "Overview",
   changed: "What changed since the last review",
@@ -29,6 +29,7 @@ const H1 = {
   exceptions: "Daily exception list",
   physical: "Physical Reality",
   "ipo-pipeline": "IPO pipeline",
+  freshness: "Freshness",
 };
 const QUESTION = {
   "dec-Enter": "Question the system answers: Is this orphan quality before coverage and perception normalise, at a price offering the required three-year bear and base return?",
@@ -50,6 +51,7 @@ const SENTENCE = Object.assign({
   exceptions: "Maximum five items.",
   physical: "Asset-heavy names only.",
   "ipo-pipeline": "Small companies with a filed or approved IPO. Each row names the exchange, the size or raise as filed, the filing date and the source with its date.",
+  freshness: "A row past its own kind's window is stale; a row with no date is unknown, and unknown is not stale.",
 }, QUESTION);
 const UNKNOWN_SENTENCE = "Unknown link. Showing What changed instead.";
 const NO_MATCH_SENTENCE = "No rows match these filters.";
@@ -57,6 +59,9 @@ const NO_PHYS_COMPANY_SENTENCE = "No physical check for this name yet.";
 const NO_PHYS_ASSET_SENTENCE = "No physical observation.";
 const DATA_COMPANIES = JSON.parse(fs.readFileSync(path.join(ROOT, "data/companies.json"), "utf8")).companies;
 const DATA_EVIDENCE = JSON.parse(fs.readFileSync(path.join(ROOT, "data/evidence.json"), "utf8")).rows;
+const DATA_FRESHNESS = JSON.parse(fs.readFileSync(path.join(ROOT, "data/freshness.json"), "utf8"));
+const DATA_CHECKS = JSON.parse(fs.readFileSync(path.join(ROOT, "data/physical_checks.json"), "utf8")).assets || {};
+const DATA_ASSETS = JSON.parse(fs.readFileSync(path.join(ROOT, "data/assets.geo.json"), "utf8")).assets || [];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const clean = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
 function expectedLedgerIds(decision, country, text) {
@@ -469,6 +474,130 @@ async function verify(page, watcher, before, state, view, h1, sentences, extra) 
     const external = offlineRequests.filter((u) => !/^(file:|data:|blob:|about:)/i.test(u));
     if (external.length) fail("offline bundle with network off", "all views", "no external network requests", external.join(" | "), "offline bundle made a network request");
     else recordPass("offline bundle with network off (no external request)");
+
+    /* ---------- explicit offline exercise: overview and Freshness ---------- */
+    await page3.evaluate(() => { location.hash = "#overview"; });
+    await page3.waitForFunction(() => !!document.querySelector("#view [data-view-section='overview']"));
+    await page3.waitForTimeout(60);
+    const offOverview = await page3.evaluate(() => {
+      const cleanText = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
+      return {
+        h1: cleanText((document.querySelector("#view h1") || {}).textContent || ""),
+        sentence: cleanText((document.querySelector("#overview-sentence") || {}).textContent || ""),
+        limits: cleanText((document.querySelector("#overview-limits") || {}).textContent || ""),
+        stats: Array.from(document.querySelectorAll("#view .stat .v")).map((el) => cleanText(el.textContent || "")),
+        asOf: cleanText((document.querySelector("#view [data-pf='data/site.json'][data-pd='as_of']") || {}).textContent || ""),
+      };
+    });
+    const expectedStats = [
+      String(DATA_COMPANIES.length),
+      String(DATA_EVIDENCE.length),
+      "9",
+      "32 / " + String(DATA_ASSETS.length),
+    ];
+    const offOverviewOk = offOverview.h1 === "Overview"
+      && offOverview.sentence === clean(SITE.overview_sentence)
+      && offOverview.limits === clean(SITE.limits)
+      && JSON.stringify(offOverview.stats) === JSON.stringify(expectedStats)
+      && offOverview.asOf === SITE.as_of;
+    if (!offOverviewOk) {
+      fail("offline bundle overview", "overview (file://)", "overview sentence, limits line, four counts and as-of date from the bundle", JSON.stringify(offOverview), "offline overview did not match bundled data");
+    } else {
+      recordPass("offline bundle overview (sentence, limits, counts, as-of)");
+    }
+
+    await page3.evaluate(() => { location.hash = "#freshness"; });
+    await page3.waitForFunction(() => !!document.querySelector("#view [data-view-section='freshness']"));
+    await page3.waitForTimeout(80);
+    const offFresh = await page3.evaluate(() => {
+      const cleanText = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
+      const bandCounts = {};
+      document.querySelectorAll("[data-freshness-band]").forEach((el) => {
+        bandCounts[el.getAttribute("data-freshness-band") || ""] = cleanText((el.querySelector(".v") || {}).textContent || "");
+      });
+      const statusCounts = {};
+      document.querySelectorAll("[data-freshness-status-card]").forEach((el) => {
+        statusCounts[el.getAttribute("data-freshness-status-card") || ""] = cleanText((el.querySelector(".v") || {}).textContent || "");
+      });
+      const rows = (sel) => Array.from(document.querySelectorAll(sel + " tbody tr[data-freshness-row]"));
+      const staleRows = rows("#freshness-stale-table");
+      const unknownRows = rows("#freshness-unknown-table");
+      const oldestRows = rows("#freshness-oldest-table");
+      const e01 = document.querySelector("#freshness-stale-table tr[data-freshness-row='E01']");
+      const e01Link = e01 ? e01.querySelector(".fr-source a") : null;
+      const oldestLinks = oldestRows.map((tr) => {
+        const a = tr.querySelector("a.freshness-company");
+        return a ? (a.getAttribute("href") || "") : "";
+      });
+      return {
+        bandCounts,
+        statusCounts,
+        staleIds: staleRows.map((tr) => tr.getAttribute("data-freshness-row") || ""),
+        unknownIds: unknownRows.map((tr) => tr.getAttribute("data-freshness-row") || ""),
+        oldestIds: oldestRows.map((tr) => tr.getAttribute("data-freshness-row") || ""),
+        oldestLinks,
+        windowKinds: Array.from(document.querySelectorAll("#freshness-window-table tr[data-freshness-kind]")).map((tr) => tr.getAttribute("data-freshness-kind") || ""),
+        e01SourceHref: e01Link ? (e01Link.getAttribute("href") || "") : "",
+        nothingPresent: !!document.querySelector("#freshness-nothing-stale"),
+      };
+    });
+    const fRows = DATA_FRESHNESS.rows;
+    const expBands = {};
+    DATA_FRESHNESS.bands.forEach((b) => { expBands[b.key] = String(b.count); });
+    const expStatus = {};
+    Object.keys(DATA_FRESHNESS.summary.status).forEach((k) => { expStatus[k] = String(DATA_FRESHNESS.summary.status[k]); });
+    const expStale = fRows.filter((r) => r.status === "stale").map((r) => r.id);
+    const expUnknown = fRows.filter((r) => r.status === "unknown").map((r) => r.id);
+    const expOldest = fRows.filter((r) => r.date).sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : (a.id < b.id ? -1 : 1))).slice(0, DATA_FRESHNESS.oldest_limit).map((r) => r.id);
+    const e01Row = fRows.find((r) => r.id === "E01") || {};
+    const expWindowKinds = DATA_FRESHNESS.window_table.map((w) => w.kind);
+    const freshProblems = [];
+    if (JSON.stringify(offFresh.bandCounts) !== JSON.stringify(expBands)) freshProblems.push("band counts " + JSON.stringify(offFresh.bandCounts));
+    if (JSON.stringify(offFresh.statusCounts) !== JSON.stringify(expStatus)) freshProblems.push("status counts " + JSON.stringify(offFresh.statusCounts));
+    if (JSON.stringify(offFresh.staleIds) !== JSON.stringify(expStale)) freshProblems.push("stale ids " + offFresh.staleIds.length + " vs " + expStale.length);
+    if (JSON.stringify(offFresh.unknownIds) !== JSON.stringify(expUnknown)) freshProblems.push("unknown ids " + offFresh.unknownIds.length + " vs " + expUnknown.length);
+    if (JSON.stringify(offFresh.oldestIds) !== JSON.stringify(expOldest)) freshProblems.push("oldest ids " + JSON.stringify(offFresh.oldestIds));
+    if (offFresh.oldestLinks.length !== expOldest.length || offFresh.oldestLinks.some((h) => !h.startsWith("#company/"))) freshProblems.push("oldest company links " + JSON.stringify(offFresh.oldestLinks.slice(0, 3)));
+    if (JSON.stringify(offFresh.windowKinds) !== JSON.stringify(expWindowKinds)) freshProblems.push("window kinds " + JSON.stringify(offFresh.windowKinds));
+    if (offFresh.e01SourceHref !== (e01Row.source_url || "")) freshProblems.push("E01 source link " + offFresh.e01SourceHref);
+    if (offFresh.nothingPresent) freshProblems.push("nothing-stale sentence rendered while stale rows exist");
+    if (freshProblems.length) {
+      fail("offline bundle freshness", "freshness (file://)", "all band/status counts, every stale and unknown row, 20 oldest rows linked to company pages and source links from bundled freshness.json", freshProblems.join(" | "), "offline Freshness view did not match bundled freshness.json");
+    } else {
+      recordPass("offline bundle freshness (counts, stale rows, unknown rows, oldest company links, source link)");
+    }
+
+    const pinnedHash = "#freshness?today=" + encodeURIComponent(DATA_FRESHNESS.pinned.today);
+    await page3.evaluate((h) => { location.hash = h; }, pinnedHash);
+    await page3.waitForFunction(() => !!document.querySelector("#freshness-nothing-stale"));
+    await page3.waitForTimeout(80);
+    const offPinned = await page3.evaluate(() => {
+      const cleanText = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
+      return {
+        hash: location.hash,
+        sentence: cleanText((document.querySelector("#freshness-nothing-stale") || {}).textContent || ""),
+        pinnedDate: cleanText((document.querySelector("#freshness-pinned-note [data-pd='pinned.today']") || {}).textContent || ""),
+        staleRows: document.querySelectorAll("#freshness-stale-table tbody tr[data-freshness-row]").length,
+        unknownRows: document.querySelectorAll("#freshness-unknown-table tbody tr[data-freshness-row]").length,
+        oldestRows: document.querySelectorAll("#freshness-oldest-table tbody tr[data-freshness-row]").length,
+      };
+    });
+    const pinProblems = [];
+    if (offPinned.hash !== pinnedHash) pinProblems.push("hash " + offPinned.hash);
+    if (offPinned.sentence !== clean(SITE.freshness_nothing_stale)) pinProblems.push("sentence " + JSON.stringify(offPinned.sentence));
+    if (offPinned.pinnedDate !== DATA_FRESHNESS.pinned.today) pinProblems.push("pinned date " + JSON.stringify(offPinned.pinnedDate));
+    if (offPinned.staleRows !== 0) pinProblems.push("stale rows " + offPinned.staleRows);
+    if (offPinned.unknownRows !== DATA_FRESHNESS.pinned.summary.status.unknown) pinProblems.push("unknown rows " + offPinned.unknownRows);
+    if (offPinned.oldestRows !== Math.min(DATA_FRESHNESS.oldest_limit, DATA_FRESHNESS.pinned.rows.filter((r) => r.date).length)) pinProblems.push("oldest rows " + offPinned.oldestRows);
+    if (pinProblems.length) {
+      fail("offline bundle pinned freshness", "freshness pinned (file://)", "named nothing-stale sentence with pinned date, zero stale rows and pinned counts", pinProblems.join(" | "), "offline pinned Freshness view failed");
+    } else {
+      recordPass("offline bundle pinned freshness (sentence, pinned date, zero stale rows)");
+    }
+    const newOffErrs = watcher3.errors.slice(before);
+    if (newOffErrs.length) {
+      fail("offline bundle freshness", "freshness (file://)", "no console or page error", newOffErrs.map((e) => e.text).join(" | "), "browser reported a console error in offline freshness");
+    }
     await ctx3.close();
 
     const out = {
@@ -478,7 +607,7 @@ async function verify(page, watcher, before, state, view, h1, sentences, extra) 
       views: VIEWS.length,
       failures,
       consoleErrors,
-      offlineBundle: { loaded: true, viewsChecked: VIEWS.length, requests: offlineRequests.length, externalRequests: external },
+      offlineBundle: { loaded: true, viewsChecked: VIEWS.length, requests: offlineRequests.length, externalRequests: external, overview: offOverview, freshness: { bands: offFresh.bandCounts, status: offFresh.statusCounts, staleRows: offFresh.staleIds.length, unknownRows: offFresh.unknownIds.length, oldestRows: offFresh.oldestIds.length, pinned: offPinned } },
       viewNames: VIEWS,
     };
     process.stdout.write(JSON.stringify(out));
