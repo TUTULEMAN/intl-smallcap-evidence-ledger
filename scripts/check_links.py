@@ -19,12 +19,16 @@ Slow lane (default or --slow):
 For each unique cited URL in data/evidence.json (row source and extra sources),
 data/companies.json and data/assets.geo.json:
   * fetch it once with a browser-like user agent;
-  * bot_blocked entries allow only 403; 429 rate limits are treated apart from
-    a 403 bot block and fail; 404, 410 and 500 fail;
+  * bot_blocked entries expect 403; an entry may also list accepted_codes (for
+    example an intermittent WAF host) and any observed code in that list is
+    tolerated and still counts toward the bot_blocked URL multiset; 429 rate
+    limits are treated apart from a 403 bot block and fail; 404, 410 and 500
+    fail;
   * tolerated_failures entries pass whether the URL answers 200 or fails with
-    an expected code (only 000 or 403 are allowed). expected_count drift is
-    reported as information, not as an error; the slow lane fails only on
-    unexpected failures, document mismatches, or a changed bot_blocked set;
+    an expected code (only 000 or 403 are allowed in expected_codes; 200 may
+    be listed in accepted_codes). expected_count drift is reported as
+    information, not as an error; the slow lane fails only on unexpected
+    failures, document mismatches, or a changed bot_blocked set;
   * check that the linked document matches the row: the document date must be
     within 7 days of the row date (or the extra source date) where a date is
     readable from the URL file name, PDF metadata, or an HTML page;
@@ -33,6 +37,11 @@ data/companies.json and data/assets.geo.json:
 
 The allowlist has one entry per exact URL. Each entry names every record that
 cites the URL in records and the HTTP codes allowed for it in expected_codes.
+An entry may also list accepted_codes; when the observed code is in
+accepted_codes the entry is tolerated and still counts toward the observed
+bot_blocked URL multiset, so an intermittent WAF host that answers 200, 403 or
+418 does not trip the multiset diff. accepted_codes may include 200 and must
+include every expected code; 404, 410, 500 and 429 are never allowed.
 expected_count counts URLs, not citations. A listed URL with no valid
 hand-checked date, or one older than the 30 day freshness limit, fails blocking
 validation. A listed URL that is no longer cited by data fails blocking
@@ -75,6 +84,16 @@ def expected_codes(entry):
     if not isinstance(entry, dict):
         return []
     codes = entry.get("expected_codes")
+    if not isinstance(codes, list):
+        return []
+    return [str(c).strip() for c in codes if isinstance(c, str) and c.strip()]
+
+
+def accepted_codes(entry):
+    """Return the optional accepted HTTP codes for one entry."""
+    if not isinstance(entry, dict):
+        return []
+    codes = entry.get("accepted_codes")
     if not isinstance(codes, list):
         return []
     return [str(c).strip() for c in codes if isinstance(c, str) and c.strip()]
@@ -149,6 +168,31 @@ def load_allowlist(path=None):
                     other = sorted(set(codes) - {"000", "403"})
                     if other:
                         errors.append(f"{where}.expected_codes: expected=\"only timeout 000 or bot block 403 for tolerated failures\" actual={other!r}")
+            accepted = entry.get("accepted_codes")
+            if accepted is not None:
+                accepted_ok = (
+                    isinstance(accepted, list)
+                    and accepted
+                    and all(isinstance(c, str) and re.fullmatch(r"\d{3}", c) for c in accepted)
+                )
+                if not accepted_ok:
+                    errors.append(
+                        f"{where}.accepted_codes: expected=\"a nonempty list of three-digit HTTP code strings\" actual={accepted!r}"
+                    )
+                else:
+                    if len(set(accepted)) != len(accepted):
+                        errors.append(
+                            f"{where}.accepted_codes: expected=\"one entry per accepted HTTP code\" actual={accepted!r}"
+                        )
+                    forbidden_acc = sorted(set(accepted) & (FORBIDDEN_CODES | {"429"}))
+                    if forbidden_acc:
+                        errors.append(
+                            f"{where}.accepted_codes: expected=\"no 404, 410, 500 or 429 code listed\" actual={forbidden_acc!r}"
+                        )
+                    if code_ok and codes and not set(codes).issubset(set(accepted)):
+                        errors.append(
+                            f"{where}.accepted_codes: expected=\"accepted_codes includes every expected code {codes}\" actual={accepted!r}"
+                        )
             records = entry.get("records")
             actual_records = sorted(citations.get(url, []))
             if not isinstance(records, list) or not records or not all(isinstance(x, str) and x for x in records):
@@ -389,6 +433,8 @@ def evaluate(items, fetched, allow, retry_meta=None):
     allow_fails = []
     failed_expected = {}
     tolerated = []
+    accepted_hits = []
+    observed_blocked_entries = []
     unexpected_failures = []
     drifts = []
     retry_annotations = []
@@ -401,7 +447,13 @@ def evaluate(items, fetched, allow, retry_meta=None):
         label, u = item["label"], item["url"]
         b_entry = blocked_meta.get(u)
         t_entry = tolerated_meta.get(u)
+        listed = b_entry if b_entry is not None else t_entry
+        accept = accepted_codes(listed)
+        if b_entry is not None and (code in expected_codes(b_entry) or code in accept):
+            observed_blocked_entries.append(u)
         if code == "200":
+            if b_entry is not None and code in accept:
+                accepted_hits.append((label, u, code))
             if meta and classify_retry(meta.get("http_code", ""), meta.get("retry_code", "")) == "drift":
                 drifts.append(dict(meta, label=label, url=u))
                 good.append((label, u))
@@ -416,6 +468,12 @@ def evaluate(items, fetched, allow, retry_meta=None):
         elif b_entry is not None and code in expected_codes(b_entry):
             blocked.append((label, u, code))
             # still run the URL file name check on blocked links
+            for msg in doc_issues(item, b""):
+                if "not a failure" not in msg and "not detected" not in msg:
+                    docfails.append((label, u, msg))
+        elif b_entry is not None and code in accept:
+            blocked.append((label, u, code))
+            accepted_hits.append((label, u, code))
             for msg in doc_issues(item, b""):
                 if "not a failure" not in msg and "not detected" not in msg:
                     docfails.append((label, u, msg))
@@ -436,7 +494,7 @@ def evaluate(items, fetched, allow, retry_meta=None):
             elif t_entry is not None:
                 allowed = expected_codes(t_entry)
                 failed_expected[(label, u, code)] = allowed
-                if code in allowed:
+                if code in allowed or code in accept:
                     tolerated.append((label, u, code))
                 else:
                     if code == "429":
@@ -451,7 +509,7 @@ def evaluate(items, fetched, allow, retry_meta=None):
             else:
                 unexpected_failures.append((label, u, code))
     listed_blocked_urls = [e["url"] for e in blocked_list if isinstance(e, dict) and e.get("url")]
-    observed_blocked = Counter(u for _, u, _ in blocked)
+    observed_blocked = Counter(observed_blocked_entries)
     expected_blocked = Counter(listed_blocked_urls)
     expected_count = (allow.get("bot_blocked") or {}).get("expected_count")
     if isinstance(expected_count, int) and len(listed_blocked_urls) != expected_count:
@@ -483,6 +541,7 @@ def evaluate(items, fetched, allow, retry_meta=None):
         "good": good, "blocked": blocked, "fails": fails, "docfails": docfails,
         "infos": infos, "allow_fails": allow_fails, "blocked_meta": blocked_meta,
         "failed_expected": failed_expected, "tolerated": tolerated,
+        "accepted": accepted_hits,
         "unexpected_failures": unexpected_failures, "drifts": drifts,
         "retry_annotations": retry_annotations, "notes": notes,
     }
@@ -492,6 +551,12 @@ def print_report(report):
     for label, u, code in report["blocked"]:
         meta = report["blocked_meta"].get(u) or {}
         print(f"  BLOCKED (listed in data/link_allowlist.json; hand-checked {meta.get('last_hand_checked', 'missing')}): {label} -> {u} [{code}]")
+    for label, u, code in report.get("accepted", []):
+        meta = report["blocked_meta"].get(u) or {}
+        print(
+            f"  ACCEPTED (listed in data/link_allowlist.json accepted_codes; hand-checked {meta.get('last_hand_checked', 'missing')}): "
+            f"{label} -> {u} [{code}]"
+        )
     for label, u, fail_code in report["fails"]:
         exp = (report.get("failed_expected") or {}).get((label, u, fail_code))
         if fail_code == "429":
@@ -646,7 +711,50 @@ def self_test():
     if len(drift["drifts"]) != 1 or drift["unexpected_failures"] or not drift["retry_annotations"]:
         print("FAIL check_links.py self-test: batch 000 retry 200 drift must not be a data failure and must record retry evidence")
         return 1
-    print("check_links.py: PASS self-test (timeout FAIL line prints 000, not the previous loop code; tolerated failures pass whether they fail or answer; expected_count drift is information; 000 to 200 retry is network drift)")
+
+    # accepted_codes: an intermittent-WAF entry may list more than one acceptable code.
+    allow_acc = {
+        "bot_blocked": {
+            "expected_count": 1,
+            "links": [{
+                "url": "https://example.invalid/waf.pdf",
+                "expected_codes": ["403"],
+                "accepted_codes": ["200", "403", "418"],
+            }],
+        },
+        "tolerated_failures": {"expected_count": 0, "links": []},
+    }
+    item_acc = {"label": "waf", "url": "https://example.invalid/waf.pdf", "row": None}
+    for accepted_code in ("200", "403", "418"):
+        rep = evaluate([item_acc], [(accepted_code, b"")], allow_acc)
+        if rep["unexpected_failures"] or rep["allow_fails"]:
+            print(f"FAIL check_links.py self-test: accepted_codes entry answering {accepted_code} must pass: {rep['allow_fails']}")
+            return 1
+    rep_bad = evaluate([item_acc], [("500", b"")], allow_acc)
+    if not rep_bad["unexpected_failures"] or not rep_bad["allow_fails"]:
+        print("FAIL check_links.py self-test: accepted_codes entry answering 500 must fail")
+        return 1
+    allow_two = {
+        "bot_blocked": {
+            "expected_count": 2,
+            "links": [
+                allow_acc["bot_blocked"]["links"][0],
+                {"url": "https://example.invalid/other.pdf", "expected_codes": ["403"]},
+            ],
+        },
+        "tolerated_failures": {"expected_count": 0, "links": []},
+    }
+    other_item = {"label": "other", "url": "https://example.invalid/other.pdf", "row": None}
+    rep_same = evaluate([item_acc, other_item], [("200", b""), ("403", b"")], allow_two)
+    if rep_same["unexpected_failures"] or rep_same["allow_fails"]:
+        print(f"FAIL check_links.py self-test: accepted_codes entry plus expected 403 entry must pass: {rep_same['allow_fails']}")
+        return 1
+    swapped = {"label": "swapped", "url": "https://example.invalid/swapped.pdf", "row": None}
+    rep_swapped = evaluate([item_acc, swapped], [("403", b""), ("403", b"")], allow_two)
+    if not any("bot_blocked URL multiset" in m for m in rep_swapped["allow_fails"]):
+        print("FAIL check_links.py self-test: a genuinely different URL set must still fail the bot_blocked multiset")
+        return 1
+    print("check_links.py: PASS self-test (timeout FAIL line prints 000, not the previous loop code; tolerated failures pass whether they fail or answer; expected_count drift is information; 000 to 200 retry is network drift; accepted_codes entries tolerate 200/403/418 and count toward the bot_blocked multiset, while a different URL set still fails)")
     return 0
 
 

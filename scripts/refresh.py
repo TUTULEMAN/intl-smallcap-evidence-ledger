@@ -49,7 +49,10 @@ The six DART and KRX URLs that block automated clients are listed once per exact
 URL in data/link_allowlist.json with reason, hand-checked date and every citing
 record, together with URL counts for the tolerated and bot-blocked groups. A
 listed tolerated URL passes whether it fails with an expected code or answers
-200; expected_count drift is information only. The blocking lane (self-test and
+200; an entry may list accepted_codes (for example the SMV WAF entry accepts
+200, 403 and 418), and an observed code in accepted_codes is tolerated and still
+counts toward the bot_blocked URL multiset; expected_count drift is information
+only. The blocking lane (self-test and
 allowlist validation) gates a merge. The slow network lane reports each URL,
 records one sequential retry per failing URL with fetch time, HTTP code and
 retry code, and classifies batch 000 to retry 200 as network drift, never as a

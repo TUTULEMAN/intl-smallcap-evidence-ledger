@@ -1,5 +1,5 @@
 {
-  "note": "URL-level link check allowlist. One entry per exact URL. Each entry lists every record that cites the URL in records and the HTTP codes allowed for that URL in expected_codes. expected_count counts URLs, not citations. bot_blocked allows only code 403; 429 is a rate limit, not a 403 bot block. 404, 410 and 500 are never allowed. Every listed URL must be hand-checked within 30 days and still cited by data. A URL that fails and is not listed here fails the link check. A listed URL with no valid or fresh date fails. A count that differs from the listed URLs fails, and the observed bot_blocked URL multiset must match the listed bot_blocked URLs.",
+  "note": "URL-level link check allowlist. One entry per exact URL. Each entry lists every record that cites the URL in records and the HTTP codes allowed for that URL in expected_codes. An entry may also list accepted_codes (for example an intermittent WAF host): an observed code in accepted_codes is tolerated and still counts toward the bot_blocked URL multiset. accepted_codes may include 200 and must include every expected code. expected_count counts URLs, not citations. bot_blocked expects 403; 429 is a rate limit, not a 403 bot block. 404, 410 and 500 are never allowed. Every listed URL must be hand-checked within 30 days and still cited by data. A URL that fails and is not listed here fails the link check. A listed URL with no valid or fresh date fails. A count that differs from the listed URLs fails, and the observed bot_blocked URL multiset must match the listed bot_blocked URLs.",
   "bot_blocked": {
     "expected_count": 11,
     "links": [
@@ -72,10 +72,15 @@
           "E68 cementos-pacasmayo",
           "cementos-pacasmayo free_float"
         ],
-        "reason": "SMV PDF returns HTTP 403 to command-line clients; the filing was read through the page-text extraction tool and the 94.83% stake is stated in the document; bot-blocked 403 only.",
-        "last_hand_checked": "2026-12-26",
+        "reason": "The SMV host WAF is intermittent: this PDF answered 200 in one slow run and 000/418 on later curls. The filing was read through the page-text extraction tool and the 94.83% stake is stated in the document; 200, 403 and 418 are accepted for this entry.",
+        "last_hand_checked": "2026-12-27",
         "expected_codes": [
           "403"
+        ],
+        "accepted_codes": [
+          "200",
+          "403",
+          "418"
         ]
       },
       {
