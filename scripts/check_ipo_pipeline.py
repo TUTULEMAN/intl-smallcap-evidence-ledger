@@ -3,11 +3,19 @@
 
 Each pipeline row must name the company, a country that already exists in
 data/companies.json, the exchange it will list on, the size or raise as the
-filing states it, a filing date, and a primary source link with the date that
-source published it. Dates must parse and must not be in the future. The
-size_value field must parse as a positive number or a low-high range, and each
-number must appear in size_text. A row with no source, no date, a bad country,
-a future date or an unparseable value fails with its exact data path.
+filing states it, a filing date, a primary source link with the date that
+source published it, and a staleness value (open or lapsed). Dates must parse
+and must not be in the future. The size_value field must parse as a positive
+number or a low-high range, and each number must appear in size_text.
+
+Approval rows must state the approval date, the rule the source gives for its
+expiry, the expiry date that rule produces (null only when the source states no
+expiry period) and a row copy that shows the approval date and expiry. For the
+six-month rule the checker recomputes approval_expiry as six calendar months
+after approval_date. A row whose watch as-of date is on or after its own
+expiry must be lapsed; the checker fails when such a row still shows as open.
+A row with no source, no date, a bad country, a future date, an unparseable
+value or a wrong staleness fails with its exact data path.
 
 By default the script also plants each bad-row defect, requires checker exit 1
 and the expected FAIL line, restores the file byte-for-byte and prints the
@@ -18,6 +26,7 @@ Exit 0 = every row passes and every mutation proof passes. Exit 1 = at least
 one failure with its exact data path.
 """
 import argparse
+import calendar
 import hashlib
 import json
 import re
@@ -38,6 +47,7 @@ REQUIRED_TEXT = (
     "id", "company", "country", "exchange", "status", "size_text", "size_unit",
     "source_title", "source_type", "source_url",
 )
+APPROVAL_RULES = ("six_months_from_board_resolution", "no_expiry_stated")
 
 
 def load_json(path):
@@ -55,6 +65,14 @@ def parse_iso(value):
         return date.fromisoformat(value.strip())
     except ValueError:
         return None
+
+
+def add_months(d, months):
+    """Return the calendar date that many months after d, clamping the day."""
+    year = d.year + (d.month - 1 + months) // 12
+    month = (d.month - 1 + months) % 12 + 1
+    day = min(d.day, calendar.monthrange(year, month)[1])
+    return date(year, month, day)
 
 
 def parse_size_value(value):
@@ -170,6 +188,86 @@ def validate_rows():
             else:
                 seen_sources[source_url] = rid or f"rows[{i}]"
 
+        status_val = row.get("status") if isinstance(row.get("status"), str) else ""
+        status_low = status_val.strip().lower()
+        is_approval = status_low.startswith("approved")
+        is_filing = status_low.startswith("filed")
+        approval_date = None
+        approval_expiry = None
+        if is_approval:
+            raw_ad = row.get("approval_date")
+            if not isinstance(raw_ad, str) or not raw_ad.strip():
+                fail(path, "approval_date missing (an approval row needs the approval date named by the source)")
+            else:
+                ad = parse_iso(raw_ad)
+                if ad is None:
+                    fail(path, f"approval_date {raw_ad!r} does not parse as YYYY-MM-DD")
+                else:
+                    approval_date = ad
+                    if ad > cutoff:
+                        fail(path, f"approval_date {raw_ad} is a future date (after {cutoff.isoformat()})")
+                    src_d = parse_iso(row.get("source_date")) if isinstance(row.get("source_date"), str) else None
+                    if src_d is not None and ad > src_d:
+                        fail(path, f"approval_date {raw_ad} is after source_date {row.get('source_date')}")
+            rule = row.get("approval_rule")
+            if rule not in APPROVAL_RULES:
+                fail(path, f"approval_rule {rule!r} must be six_months_from_board_resolution or no_expiry_stated (the rule the source gives)")
+            if "approval_expiry" not in row:
+                fail(path, "approval_expiry missing (use null only when the source states no expiry period)")
+            else:
+                raw_exp = row.get("approval_expiry")
+                if raw_exp is None:
+                    if rule == "six_months_from_board_resolution":
+                        fail(path, "approval_expiry missing (the six-month rule needs the expiry date it produces)")
+                else:
+                    exp = parse_iso(raw_exp)
+                    if exp is None:
+                        fail(path, f"approval_expiry {raw_exp!r} does not parse as YYYY-MM-DD")
+                    else:
+                        approval_expiry = exp
+                        if approval_date is not None and exp <= approval_date:
+                            fail(path, f"approval_expiry {raw_exp} must be after approval_date {approval_date.isoformat()}")
+                        if rule == "six_months_from_board_resolution" and approval_date is not None:
+                            expected_exp = add_months(approval_date, 6)
+                            if exp != expected_exp:
+                                fail(path, f"approval_expiry {raw_exp} must equal {expected_exp.isoformat()} (six months from approval_date {approval_date.isoformat()})")
+                        if rule == "no_expiry_stated":
+                            fail(path, f"approval_expiry {raw_exp!r} is set but approval_rule says the source states no expiry period")
+            note = row.get("approval_note")
+            if not isinstance(note, str) or not note.strip():
+                fail(path, "approval_note missing (the row copy must show the approval date and expiry, or say the source states none)")
+            else:
+                m = PLACEHOLDER_RE.search(note)
+                if m:
+                    fail(path, f"approval_note contains placeholder text {m.group(0)!r}")
+                if approval_date is not None and approval_date.isoformat() not in note:
+                    fail(path, f"approval_note does not show approval_date {approval_date.isoformat()}")
+                if approval_expiry is not None and approval_expiry.isoformat() not in note:
+                    fail(path, f"approval_note does not show approval_expiry {approval_expiry.isoformat()}")
+                if rule == "no_expiry_stated" and "no expiry period" not in note.lower():
+                    fail(path, "approval_note must say the source states no expiry period")
+        elif is_filing:
+            for key in ("approval_date", "approval_expiry", "approval_note", "approval_rule"):
+                val = row.get(key)
+                if val not in (None, ""):
+                    fail(path, f"{key} must be empty for a filed row (the source states a filing, not an approval)")
+        else:
+            fail(path, f"status {status_val!r} must start with Filed or Approved (so approval fields and staleness can be checked)")
+
+        staleness = row.get("staleness")
+        if not isinstance(staleness, str) or not staleness.strip():
+            fail(path, "staleness missing (expected open or lapsed)")
+            staleness = None
+        elif staleness not in ("open", "lapsed"):
+            fail(path, f"staleness {staleness!r} must be open or lapsed")
+            staleness = None
+        if staleness == "open" and approval_expiry is not None and as_of_date >= approval_expiry:
+            fail(path, f"staleness is open but the row is dated on or after its own expiry and still shows as open (as_of {as_of_date.isoformat()} >= approval_expiry {approval_expiry.isoformat()})")
+        if staleness == "lapsed" and approval_expiry is not None and as_of_date < approval_expiry:
+            fail(path, f"staleness is lapsed but as_of {as_of_date.isoformat()} is before approval_expiry {approval_expiry.isoformat()}")
+        if staleness == "lapsed" and approval_expiry is None:
+            fail(path, f"staleness is lapsed but the row has no approval_expiry on or before as_of {as_of_date.isoformat()}")
+
         parts, size_err = parse_size_value(row.get("size_value"))
         if size_err:
             fail(path, size_err)
@@ -191,7 +289,23 @@ def validate_rows():
                     fail(path, f"size_unit {size_unit!r} is not named in size_text")
         if i == 0 and failures:
             pass
-        passes.append(f"PASS {rid or ('rows[' + str(i) + ']')}: {row.get('company')} | {country} | {row.get('exchange')} | {row.get('size_value')} {row.get('size_unit')} | filing {row.get('filing_date')} | source {row.get('source_date')}")
+        approval_txt = (
+            f" | approval {row.get('approval_date')} expiry {row.get('approval_expiry') or 'not stated'} ({row.get('staleness')})"
+            if is_approval else f" | staleness {row.get('staleness')}"
+        )
+        passes.append(f"PASS {rid or ('rows[' + str(i) + ']')}: {row.get('company')} | {country} | {row.get('exchange')} | {row.get('size_value')} {row.get('size_unit')} | filing {row.get('filing_date')} | source {row.get('source_date')}{approval_txt}")
+
+    rule_note = doc.get("approval_rule_note")
+    rule_title = doc.get("approval_rule_source_title")
+    rule_url = doc.get("approval_rule_source_url")
+    if not isinstance(rule_note, str) or "six months" not in rule_note.lower() or "lapses" not in rule_note.lower():
+        fail(DATA_REL, "approval_rule_note missing the expiry rule (expected the sighted note above the table: the approval lapses if the offering and listing are not completed within six months)")
+    if not isinstance(rule_title, str) or not rule_title.strip():
+        fail(DATA_REL, "approval_rule_source_title missing (the expiry rule note needs a named source)")
+    if not isinstance(rule_url, str) or not rule_url.startswith("https://"):
+        fail(DATA_REL, "approval_rule_source_url missing (the expiry rule note needs an https primary source link)")
+    elif rule_url not in seen_sources:
+        fail(DATA_REL, f"approval_rule_source_url {rule_url!r} is not cited by any row (the rule note must link a primary source already cited)")
 
     if not failures:
         passes.insert(0, f"PASS countries: {len(pipeline_countries)} pipeline countries are in the existing list of {len(existing_countries)} countries")
@@ -260,6 +374,16 @@ def mutate_bad_value(data):
     data["rows"][0]["size_value"] = "about five hundred"
 
 
+def mutate_open_after_expiry(data):
+    as_of = parse_iso(data.get("as_of"))
+    for row in data.get("rows", []):
+        exp = parse_iso(row.get("approval_expiry")) if isinstance(row, dict) else None
+        if exp is not None and as_of is not None and exp <= as_of:
+            row["staleness"] = "open"
+            return
+    raise RuntimeError("no row has an approval_expiry on or before as_of to mutate")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check-only", action="store_true", help="run row checks without mutation proofs")
@@ -283,6 +407,7 @@ def main():
             mutation_proof("future date", mutate_future_date, "future date", proofs)
             mutation_proof("country not in existing list", mutate_bad_country, "not in the existing country list", proofs)
             mutation_proof("unparseable size value", mutate_bad_value, "does not parse", proofs)
+            mutation_proof("expiry on or before as_of still open", mutate_open_after_expiry, "dated on or after its own expiry and still shows as open", proofs)
         except Exception as e:  # noqa: BLE001
             print(f"FAIL: {DATA_REL}: mutation proof: {e}")
             print("check_ipo_pipeline.py: FAIL (mutation proof did not hold)")
@@ -291,7 +416,7 @@ def main():
     proof_note = "" if args.check_only else f", {len(proofs)} mutation proofs with byte-equal restore"
     print(
         f"check_ipo_pipeline.py: PASS ({len(rows)} rows, {len({r.get('company') for r in rows if isinstance(r, dict)})} companies, "
-        f"{country_count} countries; sources, source dates, filing dates, countries and size values checked{proof_note})"
+        f"{country_count} countries; sources, source dates, filing dates, countries, size values, approval dates, expiry rules and staleness checked{proof_note})"
     )
     return 0
 

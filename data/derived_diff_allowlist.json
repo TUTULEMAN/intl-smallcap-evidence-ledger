@@ -1255940,6 +1255940,13 @@
       "to": "4",
       "commit": "ipo-pipeline-watch",
       "reason": "IPO pipeline watch adds 4 countries (India, Japan, Saudi Arabia, South Korea) in data/ipo_pipeline.json; new derived count only; no existing ledger row or derived value changed."
+    },
+    {
+      "field": "ipo.rows.length",
+      "from": "8",
+      "to": "9",
+      "commit": "ipo-pipeline-approval-expiry",
+      "reason": "IPO pipeline watch adds BaraSeen Medical (IPO09, CMA approval expired 2026-12-24, lapsed) and approval date/expiry/staleness fields; derived row count moves 8 to 9; no existing ledger row or other derived value changed."
     }
   ]
 }

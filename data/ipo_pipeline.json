@@ -1,6 +1,9 @@
 {
-  "note": "IPO pipeline watch. Free sources only: regulator filing pages, exchange listing outlines and regulator press releases. Each row shows the size or raise as the filing states it, the filing or approval date, and the source with the date that source published it. Currencies are not converted unless the source gives both figures. A row with no primary source or no source date is not added. Filing date is the date of the filing or approval named by the source. This is a watch list, not investment advice.",
+  "note": "IPO pipeline watch. Free sources only: regulator filing pages, exchange listing outlines and regulator press releases. Each row shows the size or raise as the filing states it, the filing or approval date, and the source with the date that source published it. Approval rows also show the approval date, any approval expiry the source's own rule gives, and staleness: open while the approval is unexpired and no listing has happened, and lapsed when the expiry date is on or before the watch as-of date. Currencies are not converted unless the source gives both figures. A row with no primary source or no source date is not added. Filing date is the date of the filing or approval named by the source. This is a watch list, not investment advice.",
   "as_of": "2026-12-27",
+  "approval_rule_note": "Saudi CMA approval lapses if the offering and listing are not completed within six months of the board resolution",
+  "approval_rule_source_title": "Saudi CMA approval notice, 30 June 2026",
+  "approval_rule_source_url": "https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_4084.aspx",
   "rows": [
     {
       "id": "IPO01",
@@ -16,7 +19,8 @@
       "source_title": "SEBI | Chandan Steel Limited - UDRHP - 1",
       "source_type": "Regulator filing page",
       "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/chandan-steel-limited-udrhp-1_106383.html",
-      "source_date": "2026-12-21"
+      "source_date": "2026-12-21",
+      "staleness": "open"
     },
     {
       "id": "IPO02",
@@ -32,7 +36,8 @@
       "source_title": "SEBI | SAFFRON SPECIALITY PAPERS LIMITED - DRHP",
       "source_type": "Regulator filing page",
       "source_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/saffron-speciality-papers-limited-drhp_106407.html",
-      "source_date": "2026-12-18"
+      "source_date": "2026-12-18",
+      "staleness": "open"
     },
     {
       "id": "IPO03",
@@ -48,7 +53,8 @@
       "source_title": "DART | PGT - Registration Statement (Equity securities), 2026.12.16",
       "source_type": "Regulator filing page",
       "source_url": "https://englishdart.fss.or.kr/dsbh001/main.do?rcpNo=20261216000283",
-      "source_date": "2026-12-16"
+      "source_date": "2026-12-16",
+      "staleness": "open"
     },
     {
       "id": "IPO04",
@@ -64,7 +70,8 @@
       "source_title": "DART | BUMHAN MECATEC - Registration Statement (Equity securities), 2026.12.24",
       "source_type": "Regulator filing page",
       "source_url": "https://englishdart.fss.or.kr/dsbh001/main.do?rcpNo=20261224000178",
-      "source_date": "2026-12-24"
+      "source_date": "2026-12-24",
+      "staleness": "open"
     },
     {
       "id": "IPO05",
@@ -80,7 +87,12 @@
       "source_title": "Tokyo Stock Exchange — Outline of Initial Listing Issue — GMO Cybersecurity by Ierae, Inc.",
       "source_type": "Exchange listing outline (PDF)",
       "source_url": "https://www.jpx.co.jp/english/listing/stocks/new/q9bvm900000031au-att/02GMOCybersecuritybyIerae-OutlineEN.pdf",
-      "source_date": "2026-12-24"
+      "source_date": "2026-12-24",
+      "approval_date": "2026-12-24",
+      "approval_expiry": null,
+      "approval_rule": "no_expiry_stated",
+      "approval_note": "JPX outline dated 2026-12-24 gives TSE listing approval, states no expiry period, and gives a scheduled listing date of 2027-02-03.",
+      "staleness": "open"
     },
     {
       "id": "IPO06",
@@ -96,7 +108,12 @@
       "source_title": "Tokyo Stock Exchange — Outline of Initial Listing Issue — DAIOHS CORPORATION",
       "source_type": "Exchange listing outline (PDF)",
       "source_url": "https://www.jpx.co.jp/english/listing/stocks/new/q9bvm900000033od-att/02DAIOHS-OutlineEN.pdf",
-      "source_date": "2026-12-25"
+      "source_date": "2026-12-25",
+      "approval_date": "2026-12-25",
+      "approval_expiry": null,
+      "approval_rule": "no_expiry_stated",
+      "approval_note": "JPX outline dated 2026-12-25 gives TSE listing approval, states no expiry period, and gives a scheduled listing date of 2027-02-02.",
+      "staleness": "open"
     },
     {
       "id": "IPO07",
@@ -112,7 +129,12 @@
       "source_title": "Saudi CMA | Approval for registration and offering of AlManhal Company shares in the Parallel Market",
       "source_type": "Regulator press release",
       "source_url": "https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_4084.aspx",
-      "source_date": "2026-06-30"
+      "source_date": "2026-06-30",
+      "approval_date": "2026-06-29",
+      "approval_expiry": "2026-12-29",
+      "approval_rule": "six_months_from_board_resolution",
+      "approval_note": "CMA Board resolution dated 2026-06-29; approval valid for six months from the resolution date; approval expiry 2026-12-29.",
+      "staleness": "open"
     },
     {
       "id": "IPO08",
@@ -128,7 +150,33 @@
       "source_title": "Saudi CMA | Approval for registration and offering of Arabian Romoz Company shares in the Parallel Market",
       "source_type": "Regulator press release",
       "source_url": "https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_4080.aspx",
-      "source_date": "2026-06-29"
+      "source_date": "2026-06-29",
+      "approval_date": "2026-06-29",
+      "approval_expiry": "2026-12-29",
+      "approval_rule": "six_months_from_board_resolution",
+      "approval_note": "CMA Board resolution dated 2026-06-29; approval valid for six months from the resolution date; approval expiry 2026-12-29.",
+      "staleness": "open"
+    },
+    {
+      "id": "IPO09",
+      "company": "BaraSeen Medical Company",
+      "country": "Saudi Arabia",
+      "exchange": "Nomu (Saudi Exchange parallel market)",
+      "status": "Approved by CMA",
+      "filing_date": "2026-06-24",
+      "size_text": "3,300,000 shares representing 17.10% of share capital; qualified investors only; raise amount not stated",
+      "size_value": "3300000",
+      "size_unit": "shares",
+      "size_note": "Offer is confined to qualified investors; the approval notice does not state a raise amount.",
+      "source_title": "Saudi CMA | Approval for registration and offering of BaraSeen Medical Company shares in the Parallel Market",
+      "source_type": "Regulator press release",
+      "source_url": "https://cma.gov.sa/en/MediaCenter/NEWS/Pages/CMA_N_4075.aspx",
+      "source_date": "2026-06-25",
+      "approval_date": "2026-06-24",
+      "approval_expiry": "2026-12-24",
+      "approval_rule": "six_months_from_board_resolution",
+      "approval_note": "CMA Board resolution dated 2026-06-24; approval valid for six months from the resolution date; approval expiry 2026-12-24.",
+      "staleness": "lapsed"
     }
   ]
 }
