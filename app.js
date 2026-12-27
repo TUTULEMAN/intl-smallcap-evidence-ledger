@@ -16,7 +16,7 @@
     "data/assets.geo.json": ["name", "asset_type", "location", "source_note"],
     "data/evidence.json": ["date", "date_as_of", "category", "event_type", "source_type", "title_original", "summary_en", "magnitude_text", "confidence", "confidence_note", "thesis_effect", "decisions", "extra_sources.label", "source_url"],
     "data/physical_checks.json": ["method", "note", "point_source", "geocoded.matched"],
-    "data/ipo_pipeline.json": ["company", "country", "exchange", "status", "filing_date", "size_text", "size_value", "size_unit", "size_note", "source_title", "source_type", "source_url", "source_date", "note", "as_of"]
+    "data/ipo_pipeline.json": ["company", "country", "exchange", "status", "filing_date", "size_text", "size_value", "size_unit", "size_note", "source_title", "source_type", "source_url", "source_date", "approval_date", "approval_expiry", "approval_note", "staleness", "approval_rule_note", "approval_rule_source_title", "approval_rule_source_url", "note", "as_of"]
   };
   /* RENDERED_TEXT_FIELDS_END */
 
@@ -650,17 +650,23 @@
     const rows = D.ipo && Array.isArray(D.ipo.rows) ? D.ipo.rows : [];
     const countries = Array.from(new Set(rows.filter((r) => r && typeof r === "object" && r.country).map((r) => r.country))).sort();
     const total = rows.length;
+    const form = (r, field) => `<span data-pf="data/ipo_pipeline.json" data-pd="${esc(ipoPath(r, field))}">${esc(r[field])}</span>`;
     const rowHtml = (r) => {
       if (!r || typeof r !== "object") return "";
-      const form = (field) => `<span data-pf="data/ipo_pipeline.json" data-pd="${esc(ipoPath(r, field))}">${esc(r[field])}</span>`;
+      const approvalCell = r.approval_date
+        ? `<div>Approval date <span class="mono">${form(r, "approval_date")}</span></div>
+           <div>${r.approval_expiry ? `Expiry <span class="mono">${form(r, "approval_expiry")}</span>` : "Expiry not stated by the source"}</div>
+           <div class="small">Staleness: ${form(r, "staleness")}</div>`
+        : `<div>Not an approval (filing)</div><div class="small">Staleness: ${form(r, "staleness")}</div>`;
       return `<tr>
-        <td><strong>${form("company")}</strong></td>
-        <td>${form("country")}</td>
-        <td>${form("exchange")}</td>
-        <td>${form("size_text")}${r.size_note ? `<div class="small">${form("size_note")}</div>` : ""}</td>
-        <td><span class="mono">${form("filing_date")}</span></td>
-        <td>${form("status")}</td>
-        <td><a href="${esc(r.source_url || "#")}" target="_blank" rel="noopener noreferrer">${form("source_title")} ↗</a><div class="small">${form("source_type")} · source date <span class="mono">${form("source_date")}</span></div></td>
+        <td><strong>${form(r, "company")}</strong></td>
+        <td>${form(r, "country")}</td>
+        <td>${form(r, "exchange")}</td>
+        <td>${form(r, "size_text")}${r.size_note ? `<div class="small">${form(r, "size_note")}</div>` : ""}</td>
+        <td><span class="mono">${form(r, "filing_date")}</span></td>
+        <td>${form(r, "status")}${r.approval_note ? `<div class="small">${form(r, "approval_note")}</div>` : ""}</td>
+        <td>${approvalCell}</td>
+        <td><a href="${esc(r.source_url || "#")}" target="_blank" rel="noopener noreferrer">${form(r, "source_title")} ↗</a><div class="small">${form(r, "source_type")} · source date <span class="mono">${form(r, "source_date")}</span></div></td>
       </tr>`;
     };
     let h = `<h1>IPO pipeline</h1>
@@ -673,8 +679,9 @@
       </div>
     </div>
     <h2>Filed or approved IPOs <span class="count"><span data-pf="data/ipo_pipeline.json" data-pd="ipo.rows.length">${total}</span> rows · <span data-pf="data/ipo_pipeline.json" data-pd="ipo.countries.length">${countries.length}</span> countries</span></h2>
+    ${D.ipo && D.ipo.approval_rule_note && D.ipo.approval_rule_source_url ? `<div class="note" style="margin:6px 0 10px"><strong>Approval expiry rule:</strong> <span data-pf="data/ipo_pipeline.json" data-pd="approval_rule_note">${esc(D.ipo.approval_rule_note)}</span> (<a href="${esc(D.ipo.approval_rule_source_url)}" target="_blank" rel="noopener noreferrer"><span data-pf="data/ipo_pipeline.json" data-pd="approval_rule_source_title">${esc(D.ipo.approval_rule_source_title)}</span> ↗</a>).</div>` : ""}
     <div class="table-wrap"><table>
-      <thead><tr><th>Company</th><th>Country</th><th>Exchange</th><th>Size / raise as filed</th><th>Filing date</th><th>Status</th><th>Source and source date</th></tr></thead>
+      <thead><tr><th>Company</th><th>Country</th><th>Exchange</th><th>Size / raise as filed</th><th>Filing date</th><th>Status</th><th>Approval and expiry</th><th>Source and source date</th></tr></thead>
       <tbody>${rows.map(rowHtml).join("")}</tbody>
     </table></div>
     <div class="panel" style="margin-top:12px"><div class="note">Figures are shown as the filing states them, including ranges. Currencies are not converted unless the source gives both figures. A row is added only when a free primary source and its source date exist.</div></div>`;
