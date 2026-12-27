@@ -7,7 +7,7 @@ visible), a filtered ledger deep link, filter hash updates and reload
 persistence. Run with --static for browser-free narrow CSS and hash guards.
 
 States checked across all 16 views:
-  * view opened without a hash (default What changed)
+  * view opened without a hash (overview; the runner tags it "overview (no hash)")
   * view opened by hash deep link
   * unknown hash, cold and changed from each of the 16 views
   * reload mid-view on all 16 views (ledger reloaded with a filter active)
