@@ -431,3 +431,8 @@ tr:hover td{background:#1a110c}
   .company-page .company-assets{grid-template-columns:1fr}
   .company-identity{font-size:11px}
 }
+
+/* Company page evidence chips and long source text wrap at phone width. */
+.co-ev .chip{white-space:normal;overflow-wrap:anywhere;min-width:0;max-width:100%}
+.co-ev-head>span{min-width:0;max-width:100%}
+.co-ev .ev-foot .mono{white-space:normal;overflow-wrap:anywhere;word-break:break-word}
