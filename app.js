@@ -15,7 +15,8 @@
     "data/companies.json": ["name", "ticker", "exchange", "country", "sector", "lifecycle", "thesis", "kill_criteria", "market_cap.value", "market_cap.unit", "market_cap.as_of", "market_cap.note", "free_float.value", "free_float.note"],
     "data/assets.geo.json": ["name", "asset_type", "location", "source_note"],
     "data/evidence.json": ["date", "date_as_of", "category", "event_type", "source_type", "title_original", "summary_en", "magnitude_text", "confidence", "confidence_note", "thesis_effect", "decisions", "extra_sources.label", "source_url"],
-    "data/physical_checks.json": ["method", "note", "point_source", "geocoded.matched"]
+    "data/physical_checks.json": ["method", "note", "point_source", "geocoded.matched"],
+    "data/ipo_pipeline.json": ["company", "country", "exchange", "status", "filing_date", "size_text", "size_value", "size_unit", "size_note", "source_title", "source_type", "source_url", "source_date", "note", "as_of"]
   };
   /* RENDERED_TEXT_FIELDS_END */
 
@@ -156,6 +157,12 @@
   }
   function ckPath(aid, suffix) {
     const base = "assets." + aid;
+    return suffix ? base + "." + suffix : base;
+  }
+  function ipoPath(r, suffix) {
+    let i = D.ipo && D.ipo.rows ? D.ipo.rows.indexOf(r) : -1;
+    if (i < 0 && r && r.id != null && D.ipo && D.ipo.rows) i = D.ipo.rows.findIndex((x) => x.id === r.id);
+    const base = i < 0 ? "rows" : "rows[" + i + "]";
     return suffix ? base + "." + suffix : base;
   }
 
@@ -639,6 +646,41 @@
     return h;
   }
 
+  function viewIpoPipeline() {
+    const rows = D.ipo && Array.isArray(D.ipo.rows) ? D.ipo.rows : [];
+    const countries = Array.from(new Set(rows.filter((r) => r && typeof r === "object" && r.country).map((r) => r.country))).sort();
+    const total = rows.length;
+    const rowHtml = (r) => {
+      if (!r || typeof r !== "object") return "";
+      const form = (field) => `<span data-pf="data/ipo_pipeline.json" data-pd="${esc(ipoPath(r, field))}">${esc(r[field])}</span>`;
+      return `<tr>
+        <td><strong>${form("company")}</strong></td>
+        <td>${form("country")}</td>
+        <td>${form("exchange")}</td>
+        <td>${form("size_text")}${r.size_note ? `<div class="small">${form("size_note")}</div>` : ""}</td>
+        <td><span class="mono">${form("filing_date")}</span></td>
+        <td>${form("status")}</td>
+        <td><a href="${esc(r.source_url || "#")}" target="_blank" rel="noopener noreferrer">${form("source_title")} ↗</a><div class="small">${form("source_type")} · source date <span class="mono">${form("source_date")}</span></div></td>
+      </tr>`;
+    };
+    let h = `<h1>IPO pipeline</h1>
+    <p class="sub">Small companies with a filed or approved IPO. Each row names the exchange, the size or raise as filed, the filing date and the source with its date.</p>
+    <div class="panel">
+      <div class="note"><strong>Watch as of <span data-pf="data/ipo_pipeline.json" data-pd="as_of">${esc(D.ipo && D.ipo.as_of)}</span>.</strong> <span data-pf="data/ipo_pipeline.json" data-pd="note">${esc(D.ipo && D.ipo.note)}</span></div>
+      <div class="stat-strip" style="margin-top:10px">
+        <div class="stat"><div class="v"><span data-pf="data/ipo_pipeline.json" data-pd="ipo.rows.length">${total}</span></div><div class="l">IPO pipeline rows</div></div>
+        <div class="stat"><div class="v"><span data-pf="data/ipo_pipeline.json" data-pd="ipo.countries.length">${countries.length}</span></div><div class="l">Countries with a filed or approved IPO</div></div>
+      </div>
+    </div>
+    <h2>Filed or approved IPOs <span class="count"><span data-pf="data/ipo_pipeline.json" data-pd="ipo.rows.length">${total}</span> rows · <span data-pf="data/ipo_pipeline.json" data-pd="ipo.countries.length">${countries.length}</span> countries</span></h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Company</th><th>Country</th><th>Exchange</th><th>Size / raise as filed</th><th>Filing date</th><th>Status</th><th>Source and source date</th></tr></thead>
+      <tbody>${rows.map(rowHtml).join("")}</tbody>
+    </table></div>
+    <div class="panel" style="margin-top:12px"><div class="note">Figures are shown as the filing states them, including ranges. Currencies are not converted unless the source gives both figures. A row is added only when a free primary source and its source date exist.</div></div>`;
+    return h;
+  }
+
   /* ---------- shell ---------- */
 
   /* ---------- provenance stamps ---------- */
@@ -758,7 +800,7 @@
       h += `<button class="dec ${STATE.view === "dec-" + d.key ? "active" : ""}" data-view="dec-${d.key}">${d.key}</button>`;
     });
     h += `</span>`;
-    const rest = [["ledger", "Evidence Ledger"], ["contracts", "Thesis contracts"], ["monday", "Monday pack"], ["exceptions", "Daily exceptions"], ["physical", "Physical Reality"]];
+    const rest = [["ledger", "Evidence Ledger"], ["contracts", "Thesis contracts"], ["monday", "Monday pack"], ["exceptions", "Daily exceptions"], ["physical", "Physical Reality"], ["ipo-pipeline", "IPO pipeline"]];
     rest.forEach(([k, label]) => { h += `<button data-view="${k}" class="${STATE.view === k ? "active" : ""}">${label}</button>`; });
     return h;
   }
@@ -786,6 +828,7 @@
     else if (v === "monday") html = viewMonday();
     else if (v === "exceptions") html = viewExceptions();
     else if (v === "physical") html = viewPhysical();
+    else if (v === "ipo-pipeline") html = viewIpoPipeline();
     else html = viewChanged();
     if (STATE.unknownHash) html = `<div class="panel"><div class="note">Unknown link. Showing What changed instead.</div></div>` + html;
     $("#view").innerHTML = html;
@@ -855,7 +898,7 @@
   }
 
   function validViews() {
-    return ["changed", "ledger", "contracts", "monday", "exceptions", "physical"].concat(DECISIONS.map((d) => "dec-" + d.key));
+    return ["changed", "ledger", "contracts", "monday", "exceptions", "physical", "ipo-pipeline"].concat(DECISIONS.map((d) => "dec-" + d.key));
   }
 
   function ledgerHash() {
@@ -914,10 +957,11 @@
       fetch("data/evidence.json").then((r) => r.json()),
       fetch("data/assets.geo.json").then((r) => r.json()),
       fetch("data/physical_checks.json").then((r) => r.json()),
+      fetch("data/ipo_pipeline.json").then((r) => (r && r.ok !== false ? r.json() : null)).catch(() => null),
       fetch("data/provenance.json").then((r) => (r && r.ok !== false ? r.json() : null)).catch(() => null),
       fetch("data/provenance_build.json").then((r) => (r && r.ok !== false ? r.json() : null)).catch(() => null)
-    ]).then(([site, comp, ev, assets, checks, prov, build]) => {
-      D = { site, companies: comp.companies, evidence: ev, assets, checks, provenance: prov || null, provenanceBuild: build || null };
+    ]).then(([site, comp, ev, assets, checks, ipoRaw, prov, build]) => {
+      D = { site, companies: comp.companies, evidence: ev, assets, checks, ipo: ipoRaw || { as_of: "", note: "", rows: [] }, provenance: prov || null, provenanceBuild: build || null };
       D.assets.assets.forEach((a) => {
         const ch = (checks.assets || {})[a.id];
         if ((a.lat == null || a.lon == null) && ch && ch.lat != null) { a.lat = ch.lat; a.lon = ch.lon; }
@@ -927,7 +971,7 @@
       asofEl.setAttribute("data-pd", "as_of");
       $("#asof-date").textContent = D.site.as_of;
       $("#owner-line").textContent = `${D.site.owner} · ${D.site.owner_mailing_address}`;
-      $("#foot-meta").innerHTML = `Evidence rows: <span data-pf="data/evidence.json" data-pd="rows.length">${D.evidence.rows.length}</span> · Companies: <span data-pf="data/companies.json" data-pd="companies.length">${D.companies.length}</span> · Physical checks: <span data-pf="data/physical_checks.json" data-pd="as_of">${esc(D.checks.as_of)}</span>`;
+      $("#foot-meta").innerHTML = `Evidence rows: <span data-pf="data/evidence.json" data-pd="rows.length">${D.evidence.rows.length}</span> · IPO pipeline rows: <span data-pf="data/ipo_pipeline.json" data-pd="ipo.rows.length">${D.ipo.rows.length}</span> · Companies: <span data-pf="data/companies.json" data-pd="companies.length">${D.companies.length}</span> · Physical checks: <span data-pf="data/physical_checks.json" data-pd="as_of">${esc(D.checks.as_of)}</span>`;
       applyHash(location.hash);
       $$("[data-zoom]").forEach((b) => { b.onclick = () => setZoom(b.getAttribute("data-zoom")); });
       const zr = $("#zoom-range"); if (zr) zr.oninput = () => setZoom(zr.value);

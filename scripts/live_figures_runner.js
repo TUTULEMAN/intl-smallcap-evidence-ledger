@@ -8,9 +8,9 @@ const { chromium } = require(process.env.LIVE_PLAYWRIGHT || "playwright");
 const ROOT = process.argv[2];
 const OFFLINE_PATH = process.argv[3] || "";
 const PROVENANCE_BOOTSTRAP = process.env.LIVE_PROVENANCE_BOOTSTRAP || "";
-const DATA_FILES = ["data/site.json", "data/companies.json", "data/evidence.json", "data/assets.geo.json", "data/physical_checks.json"];
-const VIEWS = ["changed", "dec-Enter", "dec-Hold", "dec-Add", "dec-Trim", "dec-Exit", "ledger", "contracts", "monday", "exceptions", "physical"];
-const VIEW_NAMES = { changed: "What changed", "dec-Enter": "Decision view: Enter", "dec-Hold": "Decision view: Hold", "dec-Add": "Decision view: Add", "dec-Trim": "Decision view: Trim", "dec-Exit": "Decision view: Exit", ledger: "Evidence Ledger", "ledger-filtered-Enter": "Evidence Ledger (filtered Enter)", "ledger-filtered-country": "Evidence Ledger (filtered country)", "ledger-filtered-text": "Evidence Ledger (filtered text)", "ledger-filtered-decision-country": "Evidence Ledger (filtered decision and country)", "ledger-filtered-decision-text": "Evidence Ledger (filtered decision and text)", "ledger-filtered-country-text": "Evidence Ledger (filtered country and text)", "ledger-filtered-combined": "Evidence Ledger (filtered decision, country and text)", contracts: "Thesis contracts", monday: "Monday pack", exceptions: "Daily exceptions", physical: "Physical Reality" };
+const DATA_FILES = ["data/site.json", "data/companies.json", "data/evidence.json", "data/assets.geo.json", "data/physical_checks.json", "data/ipo_pipeline.json"];
+const VIEWS = ["changed", "dec-Enter", "dec-Hold", "dec-Add", "dec-Trim", "dec-Exit", "ledger", "contracts", "monday", "exceptions", "physical", "ipo-pipeline"];
+const VIEW_NAMES = { changed: "What changed", "dec-Enter": "Decision view: Enter", "dec-Hold": "Decision view: Hold", "dec-Add": "Decision view: Add", "dec-Trim": "Decision view: Trim", "dec-Exit": "Decision view: Exit", ledger: "Evidence Ledger", "ledger-filtered-Enter": "Evidence Ledger (filtered Enter)", "ledger-filtered-country": "Evidence Ledger (filtered country)", "ledger-filtered-text": "Evidence Ledger (filtered text)", "ledger-filtered-decision-country": "Evidence Ledger (filtered decision and country)", "ledger-filtered-decision-text": "Evidence Ledger (filtered decision and text)", "ledger-filtered-country-text": "Evidence Ledger (filtered country and text)", "ledger-filtered-combined": "Evidence Ledger (filtered decision, country and text)", contracts: "Thesis contracts", monday: "Monday pack", exceptions: "Daily exceptions", physical: "Physical Reality", "ipo-pipeline": "IPO pipeline" };
 const FILTER_STATES = [
   { name: "Enter", view: "ledger-filtered-Enter", decision: "Enter", country: "All", text: "" },
   { name: "country", view: "ledger-filtered-country", decision: "All", country: "India", text: "" },
@@ -91,6 +91,7 @@ const DATA = {
   evidence: bundle["data/evidence.json"],
   assets: bundle["data/assets.geo.json"],
   checks: bundle["data/physical_checks.json"],
+  ipo: bundle["data/ipo_pipeline.json"],
 };
 const appAst = acorn.parse(appSrc, { ecmaVersion: 2022, locations: true });
 
@@ -216,7 +217,7 @@ function instrument(src, ast) {
   let out = src;
   for (const ed of edits) out = out.slice(0, ed.start) + ed.repl + out.slice(ed.end);
   out = out.replace(/\.textContent =/g, ".innerHTML =");
-  const bootNeedle = "D = { site, companies: comp.companies, evidence: ev, assets, checks, provenance: prov || null, provenanceBuild: build || null };";
+  const bootNeedle = 'D = { site, companies: comp.companies, evidence: ev, assets, checks, ipo: ipoRaw || { as_of: "", note: "", rows: [] }, provenance: prov || null, provenanceBuild: build || null };';
   if (!out.includes(bootNeedle)) throw new Error("boot data assignment not found in app.js");
   out = out.replace(bootNeedle, bootNeedle + " window.__smallcapData = D; window.__pathIndex = null; window.__idmap = null;");
   const helper = `
@@ -238,6 +239,7 @@ function __ensureIndex() {
   walk(D.evidence, ["evidence"]);
   walk(D.assets, ["assets"]);
   walk(D.checks, ["checks"]);
+  walk(D.ipo, ["ipo"]);
   var idmap = {};
   (D.evidence.rows || []).forEach(function (r, i) { idmap["row:" + r.id] = ["evidence", "rows", i]; });
   (D.companies || []).forEach(function (c, i) { idmap["company:" + c.id] = ["companies", i]; });
@@ -943,6 +945,7 @@ function escapeRegExp(s) {
     "data/evidence.json": DATA.evidence,
     "data/assets.geo.json": DATA.assets,
     "data/physical_checks.json": DATA.checks,
+    "data/ipo_pipeline.json": DATA.ipo,
   };
   const stringBindings = [];
   let stringBindingsChecked = 0;

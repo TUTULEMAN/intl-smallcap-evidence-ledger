@@ -1255926,6 +1255926,20 @@
       "to": "0.78",
       "commit": "slice7-fauji-cement",
       "reason": "Slice 7 add Fauji Cement Company Limited (FCCL) rows E107-E109 and three assets; derived counts, rank scores and closed filter-state counts only; no older evidence row value changed."
+    },
+    {
+      "field": "ipo.rows.length",
+      "from": null,
+      "to": "8",
+      "commit": "ipo-pipeline-watch",
+      "reason": "IPO pipeline watch adds data/ipo_pipeline.json with 8 filed or approved IPO rows; new derived count only; no existing ledger row or derived value changed."
+    },
+    {
+      "field": "ipo.countries.length",
+      "from": null,
+      "to": "4",
+      "commit": "ipo-pipeline-watch",
+      "reason": "IPO pipeline watch adds 4 countries (India, Japan, Saudi Arabia, South Korea) in data/ipo_pipeline.json; new derived count only; no existing ledger row or derived value changed."
     }
   ]
 }

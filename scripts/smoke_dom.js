@@ -35,7 +35,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
     console.error("FAIL: tabs did not render");
     process.exit(1);
   }
-  const views = ["changed", "dec-Enter", "dec-Hold", "dec-Add", "dec-Trim", "dec-Exit", "ledger", "contracts", "monday", "exceptions", "physical"];
+  const views = ["changed", "dec-Enter", "dec-Hold", "dec-Add", "dec-Trim", "dec-Exit", "ledger", "contracts", "monday", "exceptions", "physical", "ipo-pipeline"];
   let fail = 0;
   for (const v of views) {
     const btn = doc.querySelector(`#tabs button[data-view="${v}"]`);

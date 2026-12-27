@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build a single-file offline copy of Smallcap Codex.
 
-Writes dist/smallcap-codex-offline.html with styles.css, app.js and all seven site
+Writes dist/smallcap-codex-offline.html with styles.css, app.js and all eight site
 data files inlined (including provenance.json and provenance_build.json;
 data/link_allowlist.json is check configuration and is not bundled). Opened
 through file://, the page makes zero network requests.
@@ -25,6 +25,7 @@ DATA_FILES = [
     "data/evidence.json",
     "data/assets.geo.json",
     "data/physical_checks.json",
+    "data/ipo_pipeline.json",
     "data/provenance.json",
     "data/provenance_build.json",
 ]

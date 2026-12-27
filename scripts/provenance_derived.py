@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Declared derived values for Smallcap Codex provenance.
 
-Counts and rank scores are not scalar fields in the five source data files.
+Counts and rank scores are not scalar fields in the six source data files.
 They are declared here as explicit derived values, written into
 data/provenance.json under "derived", and recomputed from the committed data
 when provenance is checked. Each declaration has a plain-word formula for the
@@ -18,6 +18,7 @@ COMP = "data/companies.json"
 ASSETS = "data/assets.geo.json"
 CHECKS = "data/physical_checks.json"
 SITE = "data/site.json"
+IPO = "data/ipo_pipeline.json"
 
 DECISIONS = ["Enter", "Hold", "Add", "Trim", "Exit"]
 EFFECTS = ["confirms", "breaks", "watch"]
@@ -723,6 +724,12 @@ def build_derived(docs):
     add("companies.countries.length", COMP,
         {"kind": "count", "file": COMP, "path": "companies", "distinct": "country"},
         "count of distinct country values across companies")
+
+    add("ipo.rows.length", IPO, {"kind": "length", "file": IPO, "path": "rows"},
+        "count of entries in rows")
+    add("ipo.countries.length", IPO,
+        {"kind": "count", "file": IPO, "path": "rows", "distinct": "country"},
+        "count of distinct country values among rows")
 
     add("assets.length", ASSETS, {"kind": "length", "file": ASSETS, "path": "assets"},
         "count of entries in registered assets")

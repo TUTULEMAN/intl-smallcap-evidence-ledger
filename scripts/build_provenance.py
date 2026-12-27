@@ -2,12 +2,12 @@
 """Build data/provenance.json from the rendered site.
 
 Steps:
-  1. Compute the committed sha256 and fetched date for each of the five data files.
+  1. Compute the committed sha256 and fetched date for each of the six data files.
      Fetched dates stay separate from the build time written to data/provenance_build.json.
   2. Compute the declared derived values (counts and rank scores) from the committed data.
   3. Pass a bootstrap {schema, files, derived, figures:{}} to the browser runner through
      LIVE_PROVENANCE_BOOTSTRAP in a temporary directory outside the repo, so the runtime
-     can attach stamps while the runner renders all 11 views. data/provenance.json is not
+     can attach stamps while the runner renders all 12 views. data/provenance.json is not
      written or touched during this step.
   4. Run scripts/live_figures_runner.js in headless Chromium and read the
      provenance attributes collected from every rendered figure.

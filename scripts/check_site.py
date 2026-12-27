@@ -74,7 +74,7 @@ def main():
         if f'key: "{d}"' not in js:
             err(f"app.js missing decision {d}")
     ok("five decision definitions present")
-    for needle in ["viewChanged", "viewDecision", "viewLedger", "viewContracts", "viewMonday", "viewExceptions", "viewPhysical", "What changed", "Daily exception list", "Monday review pack", "Thesis contracts", "Physical Reality"]:
+    for needle in ["viewChanged", "viewDecision", "viewLedger", "viewContracts", "viewMonday", "viewExceptions", "viewPhysical", "viewIpoPipeline", "What changed", "Daily exception list", "Monday review pack", "Thesis contracts", "Physical Reality", "IPO pipeline"]:
         if needle not in js:
             err(f"app.js missing view marker: {needle}")
     ok("view functions present")
@@ -94,7 +94,7 @@ def main():
         def get(path):
             with urllib.request.urlopen(base + path, timeout=10) as r:
                 return r.status, r.read().decode("utf-8")
-        for path in ["/", "/app.js", "/styles.css", "/data/site.json", "/data/companies.json", "/data/evidence.json", "/data/assets.geo.json", "/data/physical_checks.json"]:
+        for path in ["/", "/app.js", "/styles.css", "/data/site.json", "/data/companies.json", "/data/evidence.json", "/data/assets.geo.json", "/data/physical_checks.json", "/data/ipo_pipeline.json"]:
             try:
                 st, body = get(path)
                 if st != 200:
@@ -103,7 +103,7 @@ def main():
                     json.loads(body)
             except Exception as e:  # noqa: BLE001
                 err(f"GET {path} failed: {e}")
-        ok("served smoke test: page, script, style and 5 data files return 200 and parse")
+        ok("served smoke test: page, script, style and 6 data files return 200 and parse")
         st, body = get("/")
         for label in ["Open-source research tool, not investment advice", "MIT licensed", "Max Le"]:
             if label.lower() not in body.lower():

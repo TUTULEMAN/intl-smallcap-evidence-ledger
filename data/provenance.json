@@ -20,6 +20,10 @@
     "data/site.json": {
       "sha256": "33d9f37d8109c6b870a65d8f1ef062fab680d3df9fcd4069f3301729d35d8f80",
       "fetched": "2026-12-26"
+    },
+    "data/ipo_pipeline.json": {
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
     }
   },
   "derived": {
@@ -739,6 +743,29 @@
         "kind": "length",
         "file": "data/companies.json",
         "path": "companies"
+      }
+    },
+    "ipo.countries.length": {
+      "file": "data/ipo_pipeline.json",
+      "value": "4",
+      "formula": "count of distinct country values among rows",
+      "rounding": "exact",
+      "spec": {
+        "kind": "count",
+        "file": "data/ipo_pipeline.json",
+        "path": "rows",
+        "distinct": "country"
+      }
+    },
+    "ipo.rows.length": {
+      "file": "data/ipo_pipeline.json",
+      "value": "8",
+      "formula": "count of entries in rows",
+      "rounding": "exact",
+      "spec": {
+        "kind": "length",
+        "file": "data/ipo_pipeline.json",
+        "path": "rows"
       }
     },
     "rows.breaks.guidance_credibility.length": {
@@ -731692,6 +731719,14 @@
       "sha256": "c631d415541d179bdb0086a66b4c410bf22eee8fc270049242514b0bb5de06c1",
       "fetched": "2026-12-24"
     },
+    "fig-067d2f891d91a6ca": {
+      "id": "fig-067d2f891d91a6ca",
+      "value": "900,000",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[6].size_text",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
+    },
     "fig-067d4754d422673d": {
       "id": "fig-067d4754d422673d",
       "value": "20261028",
@@ -734596,6 +734631,14 @@
       "sha256": "c631d415541d179bdb0086a66b4c410bf22eee8fc270049242514b0bb5de06c1",
       "fetched": "2026-12-24"
     },
+    "fig-14250f5774c6518e": {
+      "id": "fig-14250f5774c6518e",
+      "value": "950,000",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[7].size_text",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
+    },
     "fig-142c7826b181e535": {
       "id": "fig-142c7826b181e535",
       "value": "1.81",
@@ -734955,6 +734998,22 @@
       "field": "companies[25].free_float.note",
       "sha256": "c631d415541d179bdb0086a66b4c410bf22eee8fc270049242514b0bb5de06c1",
       "fetched": "2026-12-24"
+    },
+    "fig-15ce24c813847b5f": {
+      "id": "fig-15ce24c813847b5f",
+      "value": "4",
+      "file": "data/ipo_pipeline.json",
+      "field": "ipo.countries.length",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
+    },
+    "fig-15d53c46f4f7a217": {
+      "id": "fig-15d53c46f4f7a217",
+      "value": "2026-12-24",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[4].filing_date",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
     },
     "fig-15ebb96e5c60a148": {
       "id": "fig-15ebb96e5c60a148",
@@ -737171,6 +737230,14 @@
       "field": "rows[89].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-1f98b72b951888a3": {
+      "id": "fig-1f98b72b951888a3",
+      "value": "423,900",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[4].size_text",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
     },
     "fig-1f9dcded18e7e864": {
       "id": "fig-1f9dcded18e7e864",
@@ -739739,6 +739806,14 @@
       "field": "rows[49].source_url",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-2b72f3bf2c32c0d7": {
+      "id": "fig-2b72f3bf2c32c0d7",
+      "value": "10",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[1].size_text",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
     },
     "fig-2b73fedc93cdef2d": {
       "id": "fig-2b73fedc93cdef2d",
@@ -742756,6 +742831,14 @@
       "sha256": "cdda3d4518a7257fdebba9a42f4afde037764192a8a70eb52f516b6de3969236",
       "fetched": "2026-12-26T14:33:17Z"
     },
+    "fig-3ab396074ae6b3f2": {
+      "id": "fig-3ab396074ae6b3f2",
+      "value": "18,000",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].size_text",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
+    },
     "fig-3ab51af0b2e85e8d": {
       "id": "fig-3ab51af0b2e85e8d",
       "value": "105.8",
@@ -742803,6 +742886,14 @@
       "field": "rows[97].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-3b19af2df802d7f6": {
+      "id": "fig-3b19af2df802d7f6",
+      "value": "2026-06-29",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[7].filing_date",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
     },
     "fig-3b1e456671ecf94c": {
       "id": "fig-3b1e456671ecf94c",
@@ -743667,6 +743758,14 @@
       "field": "rows[101].magnitude_text",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-3e81496741260096": {
+      "id": "fig-3e81496741260096",
+      "value": "25.2",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].size_text",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
     },
     "fig-3e8b5cb623ffbd07": {
       "id": "fig-3e8b5cb623ffbd07",
@@ -745124,6 +745223,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-457976ebed8f98b2": {
+      "id": "fig-457976ebed8f98b2",
+      "value": "2,226,300",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[4].size_text",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
+    },
     "fig-457ea469114bb964": {
       "id": "fig-457ea469114bb964",
       "value": "306,882.81",
@@ -745595,6 +745702,14 @@
       "field": "assets[85].source_note",
       "sha256": "4c9b2c6f5a17c4ba399c7c65418fa36531b33e680635f0d19a7c1bf4f5f6c156",
       "fetched": "2026-12-24"
+    },
+    "fig-47bf56f7ea0c9427": {
+      "id": "fig-47bf56f7ea0c9427",
+      "value": "2026-12-25",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[5].filing_date",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
     },
     "fig-47d7cff512f3139d": {
       "id": "fig-47d7cff512f3139d",
@@ -746867,6 +746982,14 @@
       "field": "rows[97].extra_sources[0].label",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-4da12e3411b51fb1": {
+      "id": "fig-4da12e3411b51fb1",
+      "value": "600,000",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[4].size_text",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
     },
     "fig-4da6a1a7f1b9dade": {
       "id": "fig-4da6a1a7f1b9dade",
@@ -751316,6 +751439,14 @@
       "sha256": "4c9b2c6f5a17c4ba399c7c65418fa36531b33e680635f0d19a7c1bf4f5f6c156",
       "fetched": "2026-12-24"
     },
+    "fig-6142836754dd4784": {
+      "id": "fig-6142836754dd4784",
+      "value": "21.0",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].size_text",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
+    },
     "fig-6146db7e2f931b3d": {
       "id": "fig-6146db7e2f931b3d",
       "value": "2026-04-24",
@@ -753292,6 +753423,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-69eae1bcfe86e4dc": {
+      "id": "fig-69eae1bcfe86e4dc",
+      "value": "15%",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[6].size_text",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
+    },
     "fig-69f3268735d1e444": {
       "id": "fig-69f3268735d1e444",
       "value": "1",
@@ -754195,6 +754334,14 @@
       "field": "rows[65].confidence_note",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-6e50bb00c6bb9bd7": {
+      "id": "fig-6e50bb00c6bb9bd7",
+      "value": "2026-12-18",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[1].source_date",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
     },
     "fig-6e54395b9b04099a": {
       "id": "fig-6e54395b9b04099a",
@@ -755299,6 +755446,14 @@
       "field": "companies[28].free_float.value",
       "sha256": "c631d415541d179bdb0086a66b4c410bf22eee8fc270049242514b0bb5de06c1",
       "fetched": "2026-12-24"
+    },
+    "fig-72b7c206623b9e59": {
+      "id": "fig-72b7c206623b9e59",
+      "value": "1",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[0].source_title",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
     },
     "fig-72b86f2f34b3329c": {
       "id": "fig-72b86f2f34b3329c",
@@ -756964,6 +757119,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-7aa96ea6b3c93265": {
+      "id": "fig-7aa96ea6b3c93265",
+      "value": "12,145,724",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[0].size_text",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
+    },
     "fig-7aaa79541e60b52b": {
       "id": "fig-7aaa79541e60b52b",
       "value": "1",
@@ -757348,6 +757511,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-7c5d2019da49602f": {
+      "id": "fig-7c5d2019da49602f",
+      "value": "24",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].source_title",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
+    },
     "fig-7c65b9c2e7191916": {
       "id": "fig-7c65b9c2e7191916",
       "value": "2,100",
@@ -757731,6 +757902,14 @@
       "field": "rows.companies.tata-steel-thailand.watch.length",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-7dda3de8d75a4768": {
+      "id": "fig-7dda3de8d75a4768",
+      "value": "2026-12-16",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].source_date",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
     },
     "fig-7dea89dc8f1c3da6": {
       "id": "fig-7dea89dc8f1c3da6",
@@ -759404,6 +759583,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-848e4267cd816197": {
+      "id": "fig-848e4267cd816197",
+      "value": "34,947,800",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[5].size_text",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
+    },
     "fig-849d81bf176ad74b": {
       "id": "fig-849d81bf176ad74b",
       "value": "31",
@@ -760044,6 +760231,14 @@
       "sha256": "4c9b2c6f5a17c4ba399c7c65418fa36531b33e680635f0d19a7c1bf4f5f6c156",
       "fetched": "2026-12-24"
     },
+    "fig-876273e706dd0e36": {
+      "id": "fig-876273e706dd0e36",
+      "value": "1,400,000",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].size_text",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
+    },
     "fig-8769eb19827adfe4": {
       "id": "fig-8769eb19827adfe4",
       "value": "1",
@@ -760428,6 +760623,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-89519944872efcb7": {
+      "id": "fig-89519944872efcb7",
+      "value": "2026-12-18",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[1].filing_date",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
+    },
     "fig-895881db08ee728c": {
       "id": "fig-895881db08ee728c",
       "value": "2025-12-31",
@@ -760723,6 +760926,14 @@
       "field": "rows[97].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-8a8da994d3f85577": {
+      "id": "fig-8a8da994d3f85577",
+      "value": "2026-06-30",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[6].source_date",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
     },
     "fig-8a9b373d785bc03e": {
       "id": "fig-8a9b373d785bc03e",
@@ -761996,6 +762207,14 @@
       "sha256": "c631d415541d179bdb0086a66b4c410bf22eee8fc270049242514b0bb5de06c1",
       "fetched": "2026-12-24"
     },
+    "fig-90a03ba5aca8c604": {
+      "id": "fig-90a03ba5aca8c604",
+      "value": "8",
+      "file": "data/ipo_pipeline.json",
+      "field": "ipo.rows.length",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
+    },
     "fig-90a2fbed40f3a725": {
       "id": "fig-90a2fbed40f3a725",
       "value": "750",
@@ -762043,6 +762262,14 @@
       "field": "rows[85].confidence_note",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-90c2905c6ca1de01": {
+      "id": "fig-90c2905c6ca1de01",
+      "value": "2026-06-29",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[6].filing_date",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
     },
     "fig-90d2a825315f75e1": {
       "id": "fig-90d2a825315f75e1",
@@ -762491,6 +762718,14 @@
       "field": "rows[88].extra_sources[1].label",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-92cb36603fa3294f": {
+      "id": "fig-92cb36603fa3294f",
+      "value": "2026.12",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].source_title",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
     },
     "fig-92cc5c1795e3672c": {
       "id": "fig-92cc5c1795e3672c",
@@ -763724,6 +763959,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-97ca998c33a5ae7f": {
+      "id": "fig-97ca998c33a5ae7f",
+      "value": "2026-12-25",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[5].source_date",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
+    },
     "fig-97cf0c2ad837f0dc": {
       "id": "fig-97cf0c2ad837f0dc",
       "value": "20260227",
@@ -764059,6 +764302,14 @@
       "field": "rows[105].rank_score",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-98e09bd2db1283e8": {
+      "id": "fig-98e09bd2db1283e8",
+      "value": "2026-12-21",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[0].source_date",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
     },
     "fig-98eacc5076470eac": {
       "id": "fig-98eacc5076470eac",
@@ -765132,6 +765383,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-9cd93f3aff26e508": {
+      "id": "fig-9cd93f3aff26e508",
+      "value": "2026-12-16",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].filing_date",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
+    },
     "fig-9ced3ba029cd8f72": {
       "id": "fig-9ced3ba029cd8f72",
       "value": "2026",
@@ -766188,6 +766447,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-a2735bc28f1174a6": {
+      "id": "fig-a2735bc28f1174a6",
+      "value": "5,242,100",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[5].size_text",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
+    },
     "fig-a2744747dcba3d97": {
       "id": "fig-a2744747dcba3d97",
       "value": "50",
@@ -766387,6 +766654,14 @@
       "field": "rows[101].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-a34cc592473e5d2b": {
+      "id": "fig-a34cc592473e5d2b",
+      "value": "7,000,000",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[1].size_text",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
     },
     "fig-a3523992de9d4dc2": {
       "id": "fig-a3523992de9d4dc2",
@@ -767459,6 +767734,14 @@
       "field": "rows[55].event_type",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-a8855cfa79d63a6e": {
+      "id": "fig-a8855cfa79d63a6e",
+      "value": "2026-12-24",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].source_date",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
     },
     "fig-a899948b94d958db": {
       "id": "fig-a899948b94d958db",
@@ -768812,6 +769095,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-ae5530b817f76309": {
+      "id": "fig-ae5530b817f76309",
+      "value": "5,300.00",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[0].size_text",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
+    },
     "fig-ae57d9010b883ebd": {
       "id": "fig-ae57d9010b883ebd",
       "value": "-13.9%",
@@ -769139,6 +769430,14 @@
       "field": "rows[10].magnitude_text",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-af8dbc56dd5ce6a1": {
+      "id": "fig-af8dbc56dd5ce6a1",
+      "value": "11.95%",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[7].size_text",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
     },
     "fig-af919a55948e76e5": {
       "id": "fig-af919a55948e76e5",
@@ -769531,6 +769830,14 @@
       "field": "rows[51].magnitude_text",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-b113795c23439dd2": {
+      "id": "fig-b113795c23439dd2",
+      "value": "2026-06-29",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[7].source_date",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
     },
     "fig-b120de2b24832192": {
       "id": "fig-b120de2b24832192",
@@ -770483,6 +770790,14 @@
       "field": "rows[87].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-b67a1b2c3d9f09b9": {
+      "id": "fig-b67a1b2c3d9f09b9",
+      "value": "2026-12-27",
+      "file": "data/ipo_pipeline.json",
+      "field": "as_of",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
     },
     "fig-b68afd915c6077ec": {
       "id": "fig-b68afd915c6077ec",
@@ -774164,6 +774479,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-c91d492bcbf5717a": {
+      "id": "fig-c91d492bcbf5717a",
+      "value": "2026-12-24",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].filing_date",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
+    },
     "fig-c91f7e984007bf65": {
       "id": "fig-c91f7e984007bf65",
       "value": "0",
@@ -774803,6 +775126,14 @@
       "field": "rows[92].magnitude_text",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-cc366edfa6b53664": {
+      "id": "fig-cc366edfa6b53664",
+      "value": "2026-12-21",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[0].filing_date",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
     },
     "fig-cc60541d2e47979e": {
       "id": "fig-cc60541d2e47979e",
@@ -776588,6 +776919,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-d4d24af5d0d06a19": {
+      "id": "fig-d4d24af5d0d06a19",
+      "value": "15,000",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].size_text",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
+    },
     "fig-d4d9a37552f0bf0e": {
       "id": "fig-d4d9a37552f0bf0e",
       "value": "18",
@@ -778124,6 +778463,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-db056365e9236416": {
+      "id": "fig-db056365e9236416",
+      "value": "28,000",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].size_text",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
+    },
     "fig-db0c82b9d5c0da65": {
       "id": "fig-db0c82b9d5c0da65",
       "value": "2",
@@ -779636,6 +779983,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-e1355b7c509b39e8": {
+      "id": "fig-e1355b7c509b39e8",
+      "value": "22,800",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].size_text",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
+    },
     "fig-e138fa947a0971dc": {
       "id": "fig-e138fa947a0971dc",
       "value": "26.46%",
@@ -780227,6 +780582,14 @@
       "field": "assets[38].source_note",
       "sha256": "4c9b2c6f5a17c4ba399c7c65418fa36531b33e680635f0d19a7c1bf4f5f6c156",
       "fetched": "2026-12-24"
+    },
+    "fig-e3a7404a18063da5": {
+      "id": "fig-e3a7404a18063da5",
+      "value": "8,700,000",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].size_text",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
     },
     "fig-e3b25dcffedc7294": {
       "id": "fig-e3b25dcffedc7294",
@@ -782668,6 +783031,14 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
+    "fig-eeca2a2a72fa430b": {
+      "id": "fig-eeca2a2a72fa430b",
+      "value": "2026-12-24",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[4].source_date",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
+    },
     "fig-eecd477920dc1609": {
       "id": "fig-eecd477920dc1609",
       "value": "4.7",
@@ -783419,6 +783790,14 @@
       "field": "assets.ponsse-vierema.stac.window_end",
       "sha256": "cdda3d4518a7257fdebba9a42f4afde037764192a8a70eb52f516b6de3969236",
       "fetched": "2026-12-26T14:33:17Z"
+    },
+    "fig-f2414e24192b8e77": {
+      "id": "fig-f2414e24192b8e77",
+      "value": "16",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].source_title",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
     },
     "fig-f247b4787b7a7469": {
       "id": "fig-f247b4787b7a7469",
@@ -785691,6 +786070,14 @@
       "field": "rows[93].summary_en",
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
+    },
+    "fig-fdae1f754d2a683c": {
+      "id": "fig-fdae1f754d2a683c",
+      "value": "2026.12",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].source_title",
+      "sha256": "36543c288e7d8eb41ffe652d3750019f7b58149668ef88ef93125f0519723e53",
+      "fetched": "2026-12-27"
     },
     "fig-fdbcd4c73f721200": {
       "id": "fig-fdbcd4c73f721200",

@@ -1,6 +1,6 @@
 {
   "note": "Saved DOM snapshot fixture for browser-free static provenance checks. Captured from the app.js render in the browser runner; regenerate after an intentional app.js or data change.",
-  "app_sha256": "4ff309252bdaaea2a3bf4705c46dc15b9f95932e7396b6d50ca148ba5e820fef",
+  "app_sha256": "6f2165cc7f30c4c3957df1b84a79a23d281e3ba46d66d1e51c5ba3a1474b2d4f",
   "styles_sha256": "7c687417acc4447b07b9dd22cd59689f82ce28c3abc9e1d863a1dbb2c0c46a9e",
   "stringBindings": [
     {
@@ -39282,6 +39282,669 @@
     },
     {
       "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-26T14:33:17Z"
+      ],
+      "text": "2026-12-26T14:33:17Z"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-26"
+      ],
+      "text": "2026-12-26"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-27"
+      ],
+      "text": "2026-12-27"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "note",
+      "tokens": [],
+      "text": "IPO pipeline watch. Free sources only: regulator filing pages, exchange listing outlines and regulator press releases. Each row shows the size or raise as the filing states it, the filing or approval date, and the source with the date that source published it. Currencies are not converted unless the source gives both figures. A row with no primary source or no source date is not added. Filing date is the date of the filing or approval named by the source. This is a watch list, not investment advice."
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[0].company",
+      "tokens": [],
+      "text": "Chandan Steel Limited"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[0].country",
+      "tokens": [],
+      "text": "India"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[0].exchange",
+      "tokens": [],
+      "text": "BSE and NSE"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[0].size_text",
+      "tokens": [
+        "5,300.00",
+        "12,145,724"
+      ],
+      "text": "Fresh issue up to ₹5,300.00 million; offer for sale up to 12,145,724 shares"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[0].size_note",
+      "tokens": [],
+      "text": "Fresh issue amount; offer-for-sale amount is not stated in the filing."
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[0].filing_date",
+      "tokens": [
+        "2026-12-21"
+      ],
+      "text": "2026-12-21"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[0].status",
+      "tokens": [],
+      "text": "Filed (UDRHP)"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[0].source_title",
+      "tokens": [
+        "1"
+      ],
+      "text": "SEBI | Chandan Steel Limited - UDRHP - 1"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[0].source_type",
+      "tokens": [],
+      "text": "Regulator filing page"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[0].source_date",
+      "tokens": [
+        "2026-12-21"
+      ],
+      "text": "2026-12-21"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[1].company",
+      "tokens": [],
+      "text": "Saffron Speciality Papers Limited"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[1].country",
+      "tokens": [],
+      "text": "India"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[1].exchange",
+      "tokens": [],
+      "text": "BSE and NSE"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[1].size_text",
+      "tokens": [
+        "7,000,000",
+        "10"
+      ],
+      "text": "Up to 7,000,000 equity shares of face value ₹10 each; rupee amount left blank in filing"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[1].size_note",
+      "tokens": [],
+      "text": "Size is stated as a share count; the filing leaves the rupee amount blank."
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[1].filing_date",
+      "tokens": [
+        "2026-12-18"
+      ],
+      "text": "2026-12-18"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[1].status",
+      "tokens": [],
+      "text": "Filed (DRHP)"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[1].source_title",
+      "tokens": [],
+      "text": "SEBI | SAFFRON SPECIALITY PAPERS LIMITED - DRHP"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[1].source_type",
+      "tokens": [],
+      "text": "Regulator filing page"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[1].source_date",
+      "tokens": [
+        "2026-12-18"
+      ],
+      "text": "2026-12-18"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].company",
+      "tokens": [],
+      "text": "PGT Co., Ltd."
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].country",
+      "tokens": [],
+      "text": "South Korea"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].exchange",
+      "tokens": [],
+      "text": "KOSDAQ"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].size_text",
+      "tokens": [
+        "1,400,000",
+        "15,000",
+        "18,000",
+        "21.0",
+        "25.2"
+      ],
+      "text": "1,400,000 shares; indicative price KRW 15,000–18,000 per share; offer size KRW 21.0–25.2 billion"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].size_note",
+      "tokens": [],
+      "text": "Range is stated in the corrected registration statement; final price is set after book-building."
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].filing_date",
+      "tokens": [
+        "2026-12-16"
+      ],
+      "text": "2026-12-16"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].status",
+      "tokens": [],
+      "text": "Filed (corrected registration statement)"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].source_title",
+      "tokens": [
+        "2026.12",
+        "16"
+      ],
+      "text": "DART | PGT - Registration Statement (Equity securities), 2026.12.16"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].source_type",
+      "tokens": [],
+      "text": "Regulator filing page"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].source_date",
+      "tokens": [
+        "2026-12-16"
+      ],
+      "text": "2026-12-16"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].company",
+      "tokens": [],
+      "text": "Bumhan Mecatec Co., Ltd."
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].country",
+      "tokens": [],
+      "text": "South Korea"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].exchange",
+      "tokens": [],
+      "text": "KOSDAQ"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].size_text",
+      "tokens": [
+        "8,700,000",
+        "22,800",
+        "28,000"
+      ],
+      "text": "8,700,000 shares at an indicative price band of KRW 22,800–28,000 per share"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].size_note",
+      "tokens": [],
+      "text": "Size is stated as a share count; the filing gives an indicative price band per share."
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].filing_date",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].status",
+      "tokens": [],
+      "text": "Filed (corrected registration statement)"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].source_title",
+      "tokens": [
+        "2026.12",
+        "24"
+      ],
+      "text": "DART | BUMHAN MECATEC - Registration Statement (Equity securities), 2026.12.24"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].source_type",
+      "tokens": [],
+      "text": "Regulator filing page"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].source_date",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[4].company",
+      "tokens": [],
+      "text": "GMO Cybersecurity by Ierae, Inc."
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[4].country",
+      "tokens": [],
+      "text": "Japan"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[4].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Growth Market"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[4].size_text",
+      "tokens": [
+        "600,000",
+        "2,226,300",
+        "423,900"
+      ],
+      "text": "600,000 new shares; 2,226,300 secondary shares; 423,900 over-allotment shares; offering price not yet set"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[4].size_note",
+      "tokens": [],
+      "text": "New shares in the public offering; secondary and over-allotment share counts are also stated in the outline."
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[4].filing_date",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[4].status",
+      "tokens": [],
+      "text": "Approved for listing"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[4].source_title",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange — Outline of Initial Listing Issue — GMO Cybersecurity by Ierae, Inc."
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[4].source_type",
+      "tokens": [],
+      "text": "Exchange listing outline (PDF)"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[4].source_date",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[5].company",
+      "tokens": [],
+      "text": "DAIOHS CORPORATION"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[5].country",
+      "tokens": [],
+      "text": "Japan"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[5].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Standard Market"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[5].size_text",
+      "tokens": [
+        "34,947,800",
+        "5,242,100"
+      ],
+      "text": "34,947,800 secondary shares; 5,242,100 over-allotment shares; offering price not yet set"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[5].size_note",
+      "tokens": [],
+      "text": "Secondary distribution share count; no new shares are offered."
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[5].filing_date",
+      "tokens": [
+        "2026-12-25"
+      ],
+      "text": "2026-12-25"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[5].status",
+      "tokens": [],
+      "text": "Approved for listing"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[5].source_title",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange — Outline of Initial Listing Issue — DAIOHS CORPORATION"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[5].source_type",
+      "tokens": [],
+      "text": "Exchange listing outline (PDF)"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[5].source_date",
+      "tokens": [
+        "2026-12-25"
+      ],
+      "text": "2026-12-25"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[6].company",
+      "tokens": [],
+      "text": "AlManhal Company"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[6].country",
+      "tokens": [],
+      "text": "Saudi Arabia"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[6].exchange",
+      "tokens": [],
+      "text": "Nomu (Saudi Exchange parallel market)"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[6].size_text",
+      "tokens": [
+        "900,000",
+        "15%"
+      ],
+      "text": "900,000 shares representing 15% of share capital; qualified investors only; raise amount not stated"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[6].size_note",
+      "tokens": [],
+      "text": "Offer is confined to qualified investors; the approval notice does not state a raise amount."
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[6].filing_date",
+      "tokens": [
+        "2026-06-29"
+      ],
+      "text": "2026-06-29"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[6].status",
+      "tokens": [],
+      "text": "Approved by CMA"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[6].source_title",
+      "tokens": [],
+      "text": "Saudi CMA | Approval for registration and offering of AlManhal Company shares in the Parallel Market"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[6].source_type",
+      "tokens": [],
+      "text": "Regulator press release"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[6].source_date",
+      "tokens": [
+        "2026-06-30"
+      ],
+      "text": "2026-06-30"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[7].company",
+      "tokens": [],
+      "text": "Arabian Romoz Company"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[7].country",
+      "tokens": [],
+      "text": "Saudi Arabia"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[7].exchange",
+      "tokens": [],
+      "text": "Nomu (Saudi Exchange parallel market)"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[7].size_text",
+      "tokens": [
+        "950,000",
+        "11.95%"
+      ],
+      "text": "950,000 shares representing 11.95% of share capital; qualified investors only; raise amount not stated"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[7].size_note",
+      "tokens": [],
+      "text": "Offer is confined to qualified investors; the approval notice does not state a raise amount."
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[7].filing_date",
+      "tokens": [
+        "2026-06-29"
+      ],
+      "text": "2026-06-29"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[7].status",
+      "tokens": [],
+      "text": "Approved by CMA"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[7].source_title",
+      "tokens": [],
+      "text": "Saudi CMA | Approval for registration and offering of Arabian Romoz Company shares in the Parallel Market"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[7].source_type",
+      "tokens": [],
+      "text": "Regulator press release"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[7].source_date",
+      "tokens": [
+        "2026-06-29"
+      ],
+      "text": "2026-06-29"
+    },
+    {
+      "view": "ipo-pipeline",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [

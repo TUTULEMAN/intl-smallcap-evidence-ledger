@@ -8,7 +8,7 @@ const { JSDOM, VirtualConsole } = require("jsdom");
 
 const ROOT = path.resolve(__dirname, "..");
 const FIXTURE = path.resolve(process.argv[2] || path.join(ROOT, "tests", "fixtures", "capped_count_sample.json"));
-const DATA_FILES = ["data/site.json", "data/companies.json", "data/evidence.json", "data/assets.geo.json", "data/physical_checks.json"];
+const DATA_FILES = ["data/site.json", "data/companies.json", "data/evidence.json", "data/assets.geo.json", "data/physical_checks.json", "data/ipo_pipeline.json"];
 const clean = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 

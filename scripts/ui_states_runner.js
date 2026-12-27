@@ -1,5 +1,5 @@
 /* Playwright pass over the states a stranger can reach in Smallcap Codex.
-   Checks all 11 views: deep links, no hash, unknown hashes, reload, filters
+   Checks all 12 views: deep links, no hash, unknown hashes, reload, filters
    with no matches, companies/assets with no physical check, and the offline
    bundle with the browser network off. Requires playwright in LIVE_PLAYWRIGHT. */
 const fs = require("fs");
@@ -10,7 +10,7 @@ const { chromium } = require(process.env.LIVE_PLAYWRIGHT || "playwright");
 const ROOT = path.resolve(process.argv[2] || ".");
 const OFFLINE = path.resolve(process.argv[3] || path.join(ROOT, "dist", "smallcap-codex-offline.html"));
 const MIME = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json; charset=utf-8" };
-const VIEWS = ["changed", "dec-Enter", "dec-Hold", "dec-Add", "dec-Trim", "dec-Exit", "ledger", "contracts", "monday", "exceptions", "physical"];
+const VIEWS = ["changed", "dec-Enter", "dec-Hold", "dec-Add", "dec-Trim", "dec-Exit", "ledger", "contracts", "monday", "exceptions", "physical", "ipo-pipeline"];
 const H1 = {
   changed: "What changed since the last review",
   "dec-Enter": "Decision view: Enter",
@@ -23,6 +23,7 @@ const H1 = {
   monday: "Monday review pack",
   exceptions: "Daily exception list",
   physical: "Physical Reality",
+  "ipo-pipeline": "IPO pipeline",
 };
 const QUESTION = {
   "dec-Enter": "Question the system answers: Is this orphan quality before coverage and perception normalise, at a price offering the required three-year bear and base return?",
@@ -38,6 +39,7 @@ const SENTENCE = Object.assign({
   monday: "No physical change is claimed.",
   exceptions: "Maximum five items.",
   physical: "Asset-heavy names only.",
+  "ipo-pipeline": "Small companies with a filed or approved IPO. Each row names the exchange, the size or raise as filed, the filing date and the source with its date.",
 }, QUESTION);
 const UNKNOWN_SENTENCE = "Unknown link. Showing What changed instead.";
 const NO_MATCH_SENTENCE = "No rows match these filters.";
