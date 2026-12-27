@@ -165,8 +165,9 @@ def main():
         rec = {"status": None}
         lat, lon = a.get("lat"), a.get("lon")
         point_source = a.get("coord_source") if lat is not None and lon is not None else None
+        old_ch = ((existing or {}).get("assets") or {}).get(aid) if isinstance(existing, dict) else None
+        old_note = old_ch.get("note") if isinstance(old_ch, dict) and old_ch.get("note") else None
         if lat is None or lon is None:
-            old_ch = ((existing or {}).get("assets") or {}).get(aid) if isinstance(existing, dict) else None
             cached_g = (old_ch or {}).get("geocoded") if isinstance(old_ch, dict) else None
             if a.get("geocode_query"):
                 if isinstance(cached_g, dict) and cached_g.get("lat") is not None and cached_g.get("lon") is not None:
@@ -180,17 +181,46 @@ def main():
                     time.sleep(1.1)  # Nominatim usage policy: max 1 request/second
                 if g:
                     lat, lon = g["lat"], g["lon"]
+                    if "query" not in g:
+                        g["query"] = a["geocode_query"]
                     rec["geocoded"] = g
                     point_source = g["source"]
+                else:
+                    rec["status"] = "not_geocoded"
+                    rec["reason_code"] = "published_address_not_resolved"
+                    rec["note"] = (
+                        a.get("unchecked_note")
+                        or old_note
+                        or "Published address found in the cited source but OpenStreetMap Nominatim returned no match; not geocoded."
+                    )
+                    out["assets"][aid] = rec
+                    print(f"{aid}: not geocoded (published address not resolved by Nominatim)")
+                    continue
             else:
+                reason = a.get("unchecked_reason") or "locality_only"
                 rec["status"] = "not_geocoded"
-                rec["note"] = "Asset registered, no free image check yet: no verified address or coordinates."
+                rec["reason_code"] = reason
+                rec["note"] = (
+                    a.get("unchecked_note")
+                    or old_note
+                    or {
+                        "locality_only": "Cited source names only the site, town, district or municipality, with no published street or postal address and no coordinates.",
+                        "region_only": "Cited source names only the province or region, with no site address and no coordinates.",
+                        "linear_or_multi_site": "Asset covers a pipeline or several mines with no single published point; not geocoded.",
+                        "published_address_not_resolved": "Published address found in the cited source but OpenStreetMap Nominatim returned no match; not geocoded.",
+                    }.get(reason, "No published address or coordinates in the cited source; not geocoded.")
+                )
                 out["assets"][aid] = rec
-                print(f"{aid}: not geocoded (registered only)")
+                print(f"{aid}: not geocoded ({reason})")
                 continue
         if lat is None or lon is None:
             rec["status"] = "not_geocoded"
-            rec["note"] = "Asset registered, no free image check yet: address could not be geocoded."
+            rec["reason_code"] = "published_address_not_resolved"
+            rec["note"] = (
+                a.get("unchecked_note")
+                or old_note
+                or "Published address found in the cited source but OpenStreetMap Nominatim returned no match; not geocoded."
+            )
             out["assets"][aid] = rec
             print(f"{aid}: geocode failed (registered only)")
             continue

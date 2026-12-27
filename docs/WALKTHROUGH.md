@@ -12,7 +12,7 @@ Read the stat cards across the top:
 - **29** new evidence rows since the last review.
 - **43** companies in the starter universe, across **27** countries (4 Japan, 3 Korea, 17 Europe, 2 India, 1 South Asia, 2 Taiwan, 2 Thailand, 1 Malaysia, 2 Philippines, 2 Brazil, 1 Peru, 2 South Africa, 2 Middle East, 2 Africa).
 - **109** cited evidence rows in total.
-- **14/110** registered assets have free Sentinel-2 scenes within about 650 m of a recorded point in the last 90 days.
+- **32/110** registered assets have free Sentinel-2 scenes within about 650 m of a recorded point in the last 90 days.
 - **0** physical changes claimed.
 
 Below the cards, the 29 new rows are ranked. They touch 18 companies, Nippon Soda Co., Ltd., Heidelberger Druckmaschinen AG, MOIL Limited, Severfield plc, Cementos Pacasmayo S.A.A., PPC Ltd, Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş., Cognor Holding S.A., ElvalHalcor Hellenic Copper and Aluminium Industry S.A., Najran Cement Company, Sinai Cement Company, Beta Glass Plc, Vetropack Holding AG, Tubacex, S.A., Cembre S.p.A., Conpet S.A., Kakuzi Plc and Fauji Cement Company Limited, in 18 countries, Egypt, Germany, Greece, India, Italy, Japan, Kenya, Nigeria, Pakistan, Peru, Poland, Romania, Saudi Arabia, South Africa, Spain, Switzerland, Turkey and United Kingdom. Each card names the source, the as-of date and the rank score.
@@ -35,9 +35,9 @@ Open **Monday pack**. Review date **2026-12-28**; the window runs since **2026-1
 
 ## Minute 4: Physical Reality
 
-Open **Physical Reality**. It lists **110** registered assets across **43** companies. **14** have free Sentinel-2 L2A scenes within about 650 m of a recorded point in the last 90 days; **96** are marked "asset registered, no free image check yet". The check ran as of **the timestamp shown on the page**.
+Open **Physical Reality**. It lists **110** registered assets across **43** companies. **32** have free Sentinel-2 L2A scenes within about 650 m of a recorded point in the last 90 days; **78** are marked "asset registered, no free image check yet". The check ran as of **the timestamp shown on the page**.
 
-Read the warning on the page: "What this is not: no footprint, yard, stockpile, ship or construction measurement was run. No claim is made that a plant is busy, idle, expanding or damaged." Each checked card shows the scene count, window, latest scene, clearest scene, point and check as-of. Unchecked cards show only the status and reason. The point is not the plant polygon for every asset; each card names the point source (OpenStreetMap Nominatim, an official site map, public map place data, Global Energy Monitor wiki or GLEIF), and shows the matched place name where OpenStreetMap Nominatim was used. The Onahama card uses the plant map point on the official Toho Zinc page, **36.9484 N, 140.8738 E**, and shows **45** scenes in its 90-day window.
+Read the warning on the page: "What this is not: no footprint, yard, stockpile, ship or construction measurement was run. No claim is made that a plant is busy, idle, expanding or damaged." Each checked card shows the scene count, window, latest scene, clearest scene, point and check as-of. Unchecked cards show only the status and reason. The point is not the plant polygon for every asset; each card names the point source (OpenStreetMap Nominatim, an official site map, public map place data, Global Energy Monitor wiki or GLEIF), and shows the matched place name where OpenStreetMap Nominatim was used. The Onahama card uses the plant map point on the official Toho Zinc page, **36.9484 N, 140.8738 E**, and shows **44** scenes in its 90-day window.
 
 ## IPO pipeline watch
 

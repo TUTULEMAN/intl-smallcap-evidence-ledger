@@ -9,7 +9,8 @@
       "asset_type": "Limestone quarry",
       "source": "https://www.nittetsukou.co.jp/eng/ir/library/pdf/2026_integrated_report_en.pdf",
       "source_note": "Integrated Report 2026: largest domestic limestone mine, ~half of company limestone output.",
-      "geocode_query": null
+      "geocode_query": null,
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "nittetsu-arqueros",
@@ -19,7 +20,8 @@
       "asset_type": "Copper mine (development)",
       "source": "https://www.nittetsukou.co.jp/company/group/",
       "source_note": "Group page lists Arqueros mine in La Serena, Coquimbo Region.",
-      "geocode_query": null
+      "geocode_query": null,
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "nippon-soda-takaoka",
@@ -41,7 +43,8 @@
       "asset_type": "Glass plant",
       "source": "https://www.yamamura.co.jp/company/branch.html",
       "source_note": "Official office and plant list.",
-      "geocode_query": "Harima-cho, Kako-gun, Hyogo, Japan"
+      "geocode_query": "Harima-cho, Kako-gun, Hyogo, Japan",
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "toho-onahama",
@@ -76,7 +79,8 @@
       "asset_type": "Petrochemical / fibre plant",
       "source": "http://taekwang.co.kr/about/network_kr3.asp",
       "source_note": "Official plant network page.",
-      "geocode_query": "304 Saneop-ro, Nam-gu, Ulsan, South Korea"
+      "geocode_query": "304 Saneop-ro, Nam-gu, Ulsan, South Korea",
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "dongkuk-dangjin",
@@ -86,7 +90,8 @@
       "asset_type": "Steel plate mill",
       "source": "https://www.dongkuk.com/ko/company/network",
       "source_note": "Official plant network page.",
-      "geocode_query": "Songak-eup, Dangjin, Chungcheongnam-do, South Korea"
+      "geocode_query": "Songak-eup, Dangjin, Chungcheongnam-do, South Korea",
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "salzgitter-flachstahl",
@@ -108,7 +113,8 @@
       "asset_type": "Wire products plant / HQ",
       "source": "https://www.bekaert.com/content/dam/corporate/investors/ar25/Bekaert%20Annual%20Report%202025%20Document%20%2819%29.pdf",
       "source_note": "Annual Report 2025 registered office address.",
-      "geocode_query": "Bekaertstraat 2, 8550 Zwevegem, Belgium"
+      "geocode_query": "Bekaertstraat 2, 8550 Zwevegem, Belgium",
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "heidelberg-wiesloch",
@@ -118,7 +124,8 @@
       "asset_type": "Printing press factory",
       "source": "https://www.heidelberg.com/global/en/about_heidelberg/company/production_sites/germany/wiesloch_walldorf/germany___wiesloch_walldorf.jsp",
       "source_note": "Official site page: largest printing press factory.",
-      "geocode_query": "Gutenbergring, 69168 Wiesloch, Germany"
+      "geocode_query": "Gutenbergring, 69168 Wiesloch, Germany",
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "wackerneuson-reichertshofen",
@@ -128,7 +135,8 @@
       "asset_type": "Compact equipment plant",
       "source": "https://www.wackerneuson.co.uk/about-us/our-production-sites/reichertshofen-site",
       "source_note": "Official production site page: 102,000 square metre facility.",
-      "geocode_query": "Wackerstrasse 6, 85084 Reichertshofen, Germany"
+      "geocode_query": "Wackerstrasse 6, 85084 Reichertshofen, Germany",
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "ponsse-vierema",
@@ -150,7 +158,8 @@
       "asset_type": "Fastener plant / property (sale agreed)",
       "source": "https://storage.mfn.se/27ad5ae6-f506-445d-8b66-8fd372ab7f2c/bulten-q3-report-2026.pdf",
       "source_note": "Q3 2026 report: sale agreed, possession transfer scheduled December 2026. Street address not verified.",
-      "geocode_query": null
+      "geocode_query": null,
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "danieli-buttrio",
@@ -160,7 +169,8 @@
       "asset_type": "Steel plant engineering works",
       "source": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-10/20261007_190283.pdf",
       "source_note": "Corporate governance report 2026-10-07 lists registered office.",
-      "geocode_query": "Via Nazionale 41, 33042 Buttrio, Udine, Italy"
+      "geocode_query": "Via Nazionale 41, 33042 Buttrio, Udine, Italy",
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "moil-balaghat",
@@ -169,8 +179,8 @@
       "location": "P.O. Bharveli, Balaghat District, Madhya Pradesh 481102, India",
       "asset_type": "Manganese ore mine",
       "source": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
-      "source_note": "Annual Report 2025-26, p.14 (Balaghat district mine) and p.81 (address list); pp.37-38: 660 m revised-depth high-speed vertical shaft project, with planned production expansion from 3,00,000 MT to 8,00,000 MT (stated; PDF text has a typo '3,00,000 lakh MT'). Postal address published; no verified mine coordinate.",
-      "geocode_query": null,
+      "source_note": "Annual Report 2025-26, p.14 (Balaghat district mine) and p.81 (address list); pp.37-38: 660 m revised-depth high-speed vertical shaft project, with planned production expansion from 3,00,000 MT to 8,00,000 MT (stated; PDF text has a typo '3,00,000 lakh MT'). Published postal address (P.O. Bharveli, District Balaghat, Madhya Pradesh 481102) geocoded once with OpenStreetMap Nominatim (ODbL); point is the postal locality, not the mine polygon.",
+      "geocode_query": "Bharveli, Balaghat, Madhya Pradesh 481102, India",
       "pdf_citations": [
         {
           "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
@@ -201,8 +211,8 @@
       "location": "P.O. Dongri Buzurg, Tah. Tumsar, District Bhandara, Maharashtra 441907, India",
       "asset_type": "Manganese ore mine",
       "source": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
-      "source_note": "Annual Report 2025-26, pp.14 and 81 (address list; also lists a 1,500 TPY EMD plant at Dongri Buzurg); p.37: planned 505 m production shaft and two ventilation shafts, tendering in progress. Postal address published; no verified mine coordinate.",
-      "geocode_query": null,
+      "source_note": "Annual Report 2025-26, pp.14 and 81 (address list; also lists a 1,500 TPY EMD plant at Dongri Buzurg); p.37: planned 505 m production shaft and two ventilation shafts, tendering in progress. Published postal address (P.O. Dongri Buzurg, Tah. Tumsar, District Bhandara, Maharashtra 441907) geocoded once with OpenStreetMap Nominatim (ODbL); point is the postal locality, not the mine polygon.",
+      "geocode_query": "Dongri Buzurg, Tumsar, Bhandara, Maharashtra 441907, India",
       "pdf_citations": [
         {
           "url": "https://backend.moil.nic.in/getFiles/public/document/z6ae4353c1-Annual_Report_2025-26.pdf",
@@ -228,8 +238,8 @@
       "location": "Dalton Airfield Industrial Estate, Dalton, Thirsk, North Yorkshire YO7 3JN, United Kingdom",
       "asset_type": "Structural steel fabrication site",
       "source": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
-      "source_note": "Annual Report 2026, PDF p.20 (printed p.18): Commercial and Industrial manufacturing site at Dalton; PDF p.212 (printed p.210), PDF p.217 (printed p.215) and PDF p.218: registered office at Severs House, Dalton Airfield Industrial Estate. Postal address published; no verified site coordinate.",
-      "geocode_query": null,
+      "source_note": "Annual Report 2026, PDF p.20 (printed p.18): Commercial and Industrial manufacturing site at Dalton; PDF p.212 (printed p.210), PDF p.217 (printed p.215) and PDF p.218: registered office at Severs House, Dalton Airfield Industrial Estate. Postal address published; no verified site coordinate. Published postal address (Dalton Airfield Industrial Estate, Dalton, Thirsk, North Yorkshire YO7 3JN) geocoded once with OpenStreetMap Nominatim (ODbL); point is the estate centroid, not the site polygon.",
+      "geocode_query": "Dalton Airfield Industrial Estate, YO7 3JN, United Kingdom",
       "pdf_citations": [
         {
           "url": "https://cultured-aardwolf.files.svdcdn.com/production/32828-Severfield-AR-2026-web-ready-010726-1.pdf?dm=1783323781",
@@ -268,7 +278,8 @@
           "page": 20,
           "snippet": "manufacturing sites in four locations: Dalton, Lostock, Enniskillen"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "severfield-bellary",
@@ -290,7 +301,8 @@
           "page": 29,
           "snippet": "fabrication facility at Bellary, Karnataka"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "ibstock-atlas",
@@ -317,7 +329,8 @@
           "page": 23,
           "snippet": "Atlas Pathfinder factory"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "ibstock-nostell",
@@ -339,7 +352,8 @@
           "page": 24,
           "snippet": "Our new Nostell Horizon factory"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "ibstock-eclipse-cebastone",
@@ -348,8 +362,8 @@
       "location": "Ibstock, Leicestershire, United Kingdom",
       "asset_type": "Clay brick factories",
       "source": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
-      "source_note": "Annual Report 2025, PDF p.74: Board site visit to the Eclipse and Cebastone Factories, Ibstock, Leicestershire; PDF p.131 gives registered office at Leicester Road, Ibstock, Leicestershire LE67 6HS. Postal address published for the registered office; no verified factory coordinate.",
-      "geocode_query": null,
+      "source_note": "Annual Report 2025, PDF p.74: Board site visit to the Eclipse and Cebastone Factories, Ibstock, Leicestershire; PDF p.131 gives registered office at Leicester Road, Ibstock, Leicestershire LE67 6HS. Postal address published for the registered office; no verified factory coordinate. Published registered office address (Leicester Road, Ibstock, Leicestershire LE67 6HS) geocoded once with OpenStreetMap Nominatim (ODbL); point is the street centroid, not the factory polygon.",
+      "geocode_query": "Leicester Road, Ibstock, Leicestershire LE67 6HS, United Kingdom",
       "pdf_citations": [
         {
           "url": "https://assets.ctfassets.net/eta2vegx3yuv/7Hu8JjvTKLlUXZ9CXLiWfa/9a86fd631333edcb66f4c963c5356f3f/Ibstock-Annual-Report-Accounts-2025.pdf",
@@ -383,7 +397,8 @@
           "page": 7,
           "snippet": "In a major milestone for our flagship brick factory at Desford"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "forterra-wilnecote",
@@ -405,7 +420,8 @@
           "page": 16,
           "snippet": "We operate eight brick factories in seven locations across the country with a total installed production capacity of approximately 600 million bricks per annum"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "forterra-accrington",
@@ -427,7 +443,8 @@
           "page": 16,
           "snippet": "We operate eight brick factories in seven locations across the country with a total installed production capacity of approximately 600 million bricks per annum"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "sandur-deogiri-mines",
@@ -444,7 +461,8 @@
           "page": 126,
           "snippet": "Mines located at Deogiri, Subbarayanahalli, Kammathuru and Ramghad, Sandur Taluk, Ballari District"
         }
-      ]
+      ],
+      "unchecked_reason": "linear_or_multi_site"
     },
     {
       "id": "sandur-vyasanakere-plant",
@@ -461,7 +479,8 @@
           "page": 126,
           "snippet": "Plant located at Vyasanakere, Mariyammanahalli, Hosapete, Vijayanagara District, Karnataka"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "fenghsin-houli-plant",
@@ -471,7 +490,8 @@
       "asset_type": "Electric-arc-furnace meltshop, rolling lines and rebar production",
       "source": "https://www.fenghsin.com.tw/Stocks/Annals/FH_Annals114_ENG.pdf",
       "source_note": "English FY2025 annual report states that all of the company's plants are located in Houli, Taichung; the filing gives no coordinates, so the asset is recorded with no coordinates and not geocoded.",
-      "geocode_query": null
+      "geocode_query": null,
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "tungho-taoyuan-plant",
@@ -481,7 +501,8 @@
       "asset_type": "Steelmaking and rolling plant",
       "source": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
       "source_note": "English FY2025 annual report section on addresses of the head office, branch offices and factories places the Taoyuan Plant in Guanyin District, Taoyuan City, Taiwan; the filing gives no coordinates, so the asset is recorded with no coordinates and not geocoded.",
-      "geocode_query": null
+      "geocode_query": null,
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "tungho-miaoli-plant",
@@ -491,7 +512,8 @@
       "asset_type": "Steelmaking and rolling plant",
       "source": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
       "source_note": "English FY2025 annual report section on addresses of the head office, branch offices and factories places the Miaoli Plant in Xihu Township, Miaoli County, Taiwan; the filing gives no coordinates, so the asset is recorded with no coordinates and not geocoded.",
-      "geocode_query": null
+      "geocode_query": null,
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "tungho-kaohsiung-jiaxing",
@@ -501,7 +523,8 @@
       "asset_type": "Steel works",
       "source": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
       "source_note": "English FY2025 annual report section on addresses of the head office, branch offices and factories places the Kaohsiung Works - Jiaxing in Siaogang District, Kaohsiung City, Taiwan; the filing gives no coordinates, so the asset is recorded with no coordinates and not geocoded.",
-      "geocode_query": null
+      "geocode_query": null,
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "tungho-kaohsiung-daye",
@@ -511,7 +534,8 @@
       "asset_type": "Steel works",
       "source": "https://www.tunghosteel.com/Files/papp/663/114%E6%9D%B1%E9%8B%BC%E5%B9%B4%E5%A0%B1_%E8%8B%B1%E6%96%87(1150803%E8%82%A1%E6%9D%B1%E6%9C%83%E5%BE%8C%E4%BA%A4%E6%98%93%E6%89%80%E8%A6%81%E6%B1%82%E6%9B%B4%E6%96%B0).pdf",
       "source_note": "English FY2025 annual report section on addresses of the head office, branch offices and factories places the Kaohsiung Works - Daye in Siaogang District, Kaohsiung City, Taiwan; the filing gives no coordinates, so the asset is recorded with no coordinates and not geocoded.",
-      "geocode_query": null
+      "geocode_query": null,
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "tpipl-kaeng-khoi-cement",
@@ -528,7 +552,8 @@
           "page": 64,
           "snippet": "Cement production plant with four production lines is located in Kaeng Khoi District, Saraburi Province, with a total production capacity of 13.5 million tons per year."
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "tpipl-rayong-petrochemical",
@@ -545,7 +570,8 @@
           "page": 77,
           "snippet": "The Company operates two LDPE plastic resins factories, covering an area of 42.5 rai within IRPC’s petrochemical production center in Rayong Province."
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "tsth-nts-plant",
@@ -572,7 +598,8 @@
           "page": 155,
           "snippet": "Rolling Capacity : 800,000 tons/year"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "tsth-scsc-plant",
@@ -599,7 +626,8 @@
           "page": 155,
           "snippet": "Rolling Capacity : 500,000 tons/year"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "tsth-sisco-plant",
@@ -626,7 +654,8 @@
           "page": 155,
           "snippet": "Rolling Capacity : 400,000 tons/year"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "cmsb-mambong-cement",
@@ -673,7 +702,8 @@
           "page": 166,
           "snippet": "more than double the SBU’s annual clinker production capacity from 900,000 metric tonnes to 1.9 million metric tonnes"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "cmsb-samalaju-phosphate",
@@ -700,7 +730,8 @@
           "page": 195,
           "snippet": "Integrated Phosphate Complex Leasehold 48 years (2073) 141.64/ N/A 3 years 667,970"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "px-padcal-mine",
@@ -710,7 +741,8 @@
       "asset_type": "Underground block-cave copper-gold-silver mine and mill; mine life extended to December 2028",
       "source": "https://www.philexmining.com.ph/2025_SEC_Form_17A_with_ACP_consent_forms.pdf",
       "source_note": "Philex Mining SEC Form 17-A for fiscal year 2025, Business section, Product, Distribution and Customers: \"The Company has operated the Sto. Tomas II ore deposit at Padcal, Tuba, Benguet Province – the first underground block cave mining operation in the Far East, since 1958.\" PSE company information page (Source: SEC Form 17-A (2025)) confirms the Padcal mine has operated since 1958 using underground block-cave mining and produces copper concentrates containing copper, gold and silver. PSE Disclosure Form 4-30 dated 5 December 2024 (file_id=1616297) extends Padcal mine life by one year from December 2027 to December 2028. The sources give no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified.",
-      "geocode_query": null
+      "geocode_query": null,
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "px-silangan-project",
@@ -720,7 +752,8 @@
       "asset_type": "Copper-gold development project covering the Sta. Barbara I (formerly Boyongan) and Sta. Barbara II (formerly Bayugo) deposits",
       "source": "https://www.philexmining.com.ph/2025_SEC_Form_17A_with_ACP_consent_forms.pdf",
       "source_note": "Philex Mining SEC Form 17-A for fiscal year 2025, Business section, Silangan Project: the project is \"situated in Surigao del Norte\" and its tenements consist of two main ore deposits, Sta. Barbara I (formerly Boyongan) and Sta. Barbara II (Bayugo). PSE company information page (Source: SEC Form 17-A (2025)) says SMECI, through SMMCI, owns the Silangan Project covering the Boyongan and Bayugo deposits in Surigao del Norte and states the project is slated for initial production in March 2026; whether that target was met is not verified. The sources give no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified.",
-      "geocode_query": null
+      "geocode_query": null,
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "at-toledo-mine",
@@ -730,7 +763,8 @@
       "asset_type": "Copper mine with mining claims under Mineral Production Sharing Agreements; produces copper metal in concentrate with gold and silver by-products",
       "source": "https://edge.pse.com.ph/companyInformation/form.do?cmpy_id=34",
       "source_note": "PSE company information page (Source: SEC Form 17-A (2024)): significant subsidiary Carmen Copper Corporation (CCC) is the operator of the Company's copper mines in Toledo, Cebu, primarily produces and exports copper metal in concentrate with gold and silver as the principal by-products, and Atlas currently has three approved MPSAs in Cebu and one in South Cotabato and Sultan Kudarat. DHI PSE Form 4-2 dated 7 August 2026 also describes CCC as the operator of Atlas' copper mines in the City of Toledo, Province of Cebu. The sources give no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified.",
-      "geocode_query": null
+      "geocode_query": null,
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "at-carmen-concentrator",
@@ -740,7 +774,8 @@
       "asset_type": "Copper concentrator producing copper metal in concentrate with gold and silver by-products",
       "source": "https://edge.pse.com.ph/companyInformation/form.do?cmpy_id=34",
       "source_note": "PSE company information page (Source: SEC Form 17-A (2024)): Carmen Copper Corporation is the operator of Atlas' copper mines in Toledo, Cebu and produces copper metal in concentrate with gold and silver as the principal by-products; the profile states CCC exports 100% of its copper production and is pursuing pyrite, magnetite and molybdenum as marketable by-products. The page does not separately describe the concentrator circuit and gives no coordinates; asset recorded with no coordinates and not geocoded. Coordinates: not verified.",
-      "geocode_query": null
+      "geocode_query": null,
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "ferbasa-pojuca-metallurgy",
@@ -764,7 +799,8 @@
           "pdf_page": 3,
           "snippet": "duas unidades de extração de minério de cromo (uma subterrânea e outra a céu aberto)"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "ferbasa-ipueira-mine",
@@ -788,7 +824,8 @@
           "pdf_page": 5,
           "snippet": "duas unidades de extração de minério de cromo (uma subterrânea e outra a céu aberto)"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "ferbasa-campo-formoso-mine",
@@ -812,7 +849,8 @@
           "pdf_page": 5,
           "snippet": "duas unidades de extração de minério de cromo (uma subterrânea e outra a céu aberto)"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "kepler-panambi-plant",
@@ -830,7 +868,8 @@
           "pdf_page": 31,
           "snippet": "Com sede administrativa em São Paulo (SP), fábricas em Panambi (RS), em Campo Grande (MS) e em Criciúma (SC)"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "kepler-campo-grande-plant",
@@ -848,7 +887,8 @@
           "pdf_page": 31,
           "snippet": "Com sede administrativa em São Paulo (SP), fábricas em Panambi (RS), em Campo Grande (MS) e em Criciúma (SC)"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "kepler-criciuma-plant",
@@ -866,7 +906,8 @@
           "pdf_page": 31,
           "snippet": "Com sede administrativa em São Paulo (SP), fábricas em Panambi (RS), em Campo Grande (MS) e em Criciúma (SC)"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "pacasmayo-pacasmayo-plant",
@@ -890,7 +931,8 @@
           "pdf_page": 151,
           "snippet": "Para la producción de cemento, la planta cuenta con 3 molinos de cemento con una capacidad anual instalada de 2.9 millones de toneladas métricas."
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "pacasmayo-piura-plant",
@@ -908,7 +950,8 @@
           "pdf_page": 151,
           "snippet": "La planta de Piura cuenta con un horno horizontal con una capacidad total de producción anual de 1 millón de toneladas métricas y 1 molino de cemento con capacidad de 1.6 millones de toneladas métricas."
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "pacasmayo-rioja-plant",
@@ -926,7 +969,8 @@
           "pdf_page": 151,
           "snippet": "La planta de Rioja cuenta con 4 hornos verticales con una capacidad total de producción anual de clinker de 289,080 toneladas métricas"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "ppc-slurry-plant",
@@ -935,7 +979,7 @@
       "location": "Slurry, North West Province, South Africa",
       "asset_type": "Cement plant (SK9)",
       "source": "https://www.ppc.africa/media/w2upf3wx/ppc-and-yellow-door-energy-sign-245-mw-solar-power-purchase-agreement-25-march-2025.pdf",
-      "source_note": "PPC/Yellow Door Energy release PDF p.1 places PPC Slurry in the North West Province; PPC audited annual financial statements 2026 PDF p.86 refers to the new SK9 plant at Slurry. No coordinates are given; asset recorded with no coordinates and not geocoded.",
+      "source_note": "PPC/Yellow Door Energy release PDF p.1 places PPC Slurry in the North West Province; PPC audited annual financial statements 2026 PDF p.86 refers to the new SK9 plant at Slurry. Global Energy Monitor wiki gives exact WGS 84 coordinates for the PPC Slurry cement plant; PPC Slurry Social and Labour Plan gives the physical address at Slurry, North West. Point is the plant, not the full site polygon.",
       "geocode_query": null,
       "pdf_citations": [
         {
@@ -950,7 +994,11 @@
           "pdf_page": 86,
           "snippet": "In 2014, the new SK9 plant at Slurry was approved as eligible for the section 12I tax allowances."
         }
-      ]
+      ],
+      "lat": -25.81443,
+      "lon": 25.843734,
+      "coord_source": "Global Energy Monitor wiki (exact WGS 84; PPC Slurry SLP physical address PPC Slurry, North West)",
+      "coord_source_url": "https://www.gem.wiki/PPC_Slurry_Cement_Plant"
     },
     {
       "id": "ppc-dwaalboom-plant",
@@ -959,7 +1007,7 @@
       "location": "Dwaalboom, Limpopo, South Africa",
       "asset_type": "Cement plant",
       "source": "https://www.ppc.africa/media/w2upf3wx/ppc-and-yellow-door-energy-sign-245-mw-solar-power-purchase-agreement-25-march-2025.pdf",
-      "source_note": "PPC/Yellow Door Energy release PDF p.1 places PPC Dwaalboom in Limpopo; PPC audited annual financial statements 2026 PDF p.59 names the Dwaalboom plant. No coordinates are given; asset recorded with no coordinates and not geocoded.",
+      "source_note": "PPC/Yellow Door Energy release PDF p.1 places PPC Dwaalboom in Limpopo; PPC audited annual financial statements 2026 PDF p.59 names the Dwaalboom plant. Global Energy Monitor wiki gives exact WGS 84 coordinates for the PPC Dwaalboom cement plant; PPC Dwaalboom Social and Labour Plan gives the physical address at PPC Schoongezicht Farm, Dwaalboom. Point is the plant, not the full site polygon.",
       "geocode_query": null,
       "pdf_citations": [
         {
@@ -974,7 +1022,11 @@
           "pdf_page": 59,
           "snippet": "pre-crushing system at the Dwaalboom plant"
         }
-      ]
+      ],
+      "lat": -24.81289,
+      "lon": 26.832972,
+      "coord_source": "Global Energy Monitor wiki (exact WGS 84; PPC Dwaalboom SLP physical address PPC Schoongezicht Farm, Dwaalboom)",
+      "coord_source_url": "https://www.gem.wiki/PPC_Dwaalboom_Cement_Plant"
     },
     {
       "id": "ppc-de-hoek-plant",
@@ -983,7 +1035,7 @@
       "location": "De Hoek, Western Cape, South Africa",
       "asset_type": "Cement plant",
       "source": "https://www.ppc.africa/media/w2upf3wx/ppc-and-yellow-door-energy-sign-245-mw-solar-power-purchase-agreement-25-march-2025.pdf",
-      "source_note": "PPC/Yellow Door Energy release PDF p.1 places PPC De Hoek in the Western Cape; PPC audited annual financial statements 2026 PDF p.59 refers to the De Hoek plant and the Riebeeck quarry supplying it. No coordinates are given; asset recorded with no coordinates and not geocoded.",
+      "source_note": "PPC/Yellow Door Energy release PDF p.1 places PPC De Hoek in the Western Cape; PPC audited annual financial statements 2026 PDF p.59 refers to the De Hoek plant and the Riebeeck quarry supplying it. Global Energy Monitor wiki gives exact WGS 84 coordinates for the PPC De Hoek cement plant; PPC De Hoek Mine Social and Labour Plan gives the physical address at PPC De Hoek Factory, De Hoek. Point is the plant, not the full site polygon.",
       "geocode_query": null,
       "pdf_citations": [
         {
@@ -998,7 +1050,11 @@
           "pdf_page": 59,
           "snippet": "increased mining at the Riebeeck quarry to supply the De Hoek plant"
         }
-      ]
+      ],
+      "lat": -32.942376,
+      "lon": 18.761619,
+      "coord_source": "Global Energy Monitor wiki (exact WGS 84; PPC De Hoek SLP physical address PPC De Hoek Factory, De Hoek)",
+      "coord_source_url": "https://www.gem.wiki/PPC_De_Hoek_Cement_Plant"
     },
     {
       "id": "ppc-riebeeck-plant",
@@ -1007,7 +1063,7 @@
       "location": "Riebeek, Western Cape, South Africa",
       "asset_type": "Integrated cement plant site (RK3)",
       "source": "https://www.ppc.africa/media/w2upf3wx/ppc-and-yellow-door-energy-sign-245-mw-solar-power-purchase-agreement-25-march-2025.pdf",
-      "source_note": "PPC/Yellow Door Energy release PDF p.1 places PPC Riebeek in the Western Cape (spelled Riebeeck in the annual financial statements); PPC audited annual financial statements 2026 PDF p.59 says the new integrated plant (RK3) will be built on the current Riebeeck site. No coordinates are given; asset recorded with no coordinates and not geocoded.",
+      "source_note": "PPC/Yellow Door Energy release PDF p.1 places PPC Riebeek in the Western Cape (spelled Riebeeck in the annual financial statements); PPC audited annual financial statements 2026 PDF p.59 says the new integrated plant (RK3) will be built on the current Riebeeck site. Global Energy Monitor wiki gives exact WGS 84 coordinates for the PPC Riebeek West cement plant; PPC Riebeeck Social and Labour Plan gives the physical address at Ongegund Farm, Riebeek-West. Point is the planned/current plant site, not the full property polygon.",
       "geocode_query": null,
       "pdf_citations": [
         {
@@ -1022,7 +1078,11 @@
           "pdf_page": 59,
           "snippet": "The new integrated plant (RK3) in the Western Cape will be built on the current Riebeeck site."
         }
-      ]
+      ],
+      "lat": -33.317393,
+      "lon": 18.84611,
+      "coord_source": "Global Energy Monitor wiki (exact WGS 84; PPC Riebeeck SLP physical address Ongegund Farm, Riebeek-West)",
+      "coord_source_url": "https://www.gem.wiki/PPC_Riebeek_West_Cement_Plant"
     },
     {
       "id": "afrimat-demaneng-mine",
@@ -1040,7 +1100,8 @@
           "pdf_page": 68,
           "snippet": "Security of tenure for the Demaneng property is held in the form of Mining Right NC 270 MR issued on 28 May 2011."
         }
-      ]
+      ],
+      "unchecked_reason": "region_only"
     },
     {
       "id": "afrimat-jenkins-mine",
@@ -1058,7 +1119,8 @@
           "pdf_page": 68,
           "snippet": "Security of tenure for the Jenkins property is held in the form of Mining Right"
         }
-      ]
+      ],
+      "unchecked_reason": "region_only"
     },
     {
       "id": "afrimat-nkomati-anthracite-mine",
@@ -1076,7 +1138,8 @@
           "pdf_page": 5,
           "snippet": "Mpumalanga 7 Readymix Batching Plants 5 Quarries 1 Fly-Ash Operation 1 Anthracite Mine"
         }
-      ]
+      ],
+      "unchecked_reason": "region_only"
     },
     {
       "id": "afrimat-glenover-project",
@@ -1100,7 +1163,8 @@
           "pdf_page": 5,
           "snippet": "1 Phosphate Stockpiles 1 Limestone Mine"
         }
-      ]
+      ],
+      "unchecked_reason": "region_only"
     },
     {
       "id": "afrimat-integrated-cement-plant",
@@ -1118,7 +1182,8 @@
           "pdf_page": 5,
           "snippet": "North West 1 Integrated Cement Plant 1 Lime Quarry"
         }
-      ]
+      ],
+      "unchecked_reason": "region_only"
     },
     {
       "id": "kardemir-karabuk-steelworks",
@@ -1127,7 +1192,7 @@
       "location": "Karabük, Turkey",
       "asset_type": "Integrated iron and steel works (sinter, blast furnace, steel shop and continuous casters)",
       "source": "https://kap.org.tr/tr/api/file/download/4028328ca17e4f5f01a1a6fd75c27598",
-      "source_note": "Kardemir 9M 2026 consolidated activity report PDF p.10 capacity table lists Çelikhane (steel shop) liquid steel capacity of 3,500,000 tonnes and Sürekli Dökümler (continuous casters) capacity of 4,700,000 tonnes at the Karabük works. No coordinates are given; asset recorded without coordinates and not geocoded.",
+      "source_note": "Kardemir 9M 2026 consolidated activity report PDF p.10 capacity table lists Çelikhane (steel shop) liquid steel capacity of 3,500,000 tonnes and Sürekli Dökümler (continuous casters) capacity of 4,700,000 tonnes at the Karabük works. Published address found (Fabrika Sahası 78170 Merkez / Karabük, Turkey); OpenStreetMap Nominatim returned no match, so not geocoded.",
       "geocode_query": null,
       "pdf_citations": [
         {
@@ -1136,7 +1201,9 @@
           "pdf_page": 10,
           "snippet": "Çelikhane Sıvı Çelik 3.500.000 78,35% 73,64%"
         }
-      ]
+      ],
+      "unchecked_reason": "published_address_not_resolved",
+      "unchecked_note": "Official Kardemir contact page gives the Karabük works address (Fabrika Sahası 78170 Merkez / Karabük); OpenStreetMap Nominatim returned no match, so the asset is not geocoded."
     },
     {
       "id": "kardemir-karabuk-coke-plant",
@@ -1145,7 +1212,7 @@
       "location": "Karabük, Turkey",
       "asset_type": "Coke plant",
       "source": "https://kap.org.tr/tr/api/file/download/4028328ca17e4f5f01a1a6fd75c27598",
-      "source_note": "Kardemir 9M 2026 consolidated activity report PDF p.10 capacity table lists Kok Fırınları (coke ovens) capacity of 1,170,000 tonnes at the Karabük works. No coordinates are given; asset recorded without coordinates and not geocoded.",
+      "source_note": "Kardemir 9M 2026 consolidated activity report PDF p.10 capacity table lists Kok Fırınları (coke ovens) capacity of 1,170,000 tonnes at the Karabük works. Published address found (Fabrika Sahası 78170 Merkez / Karabük, Turkey); OpenStreetMap Nominatim returned no match, so not geocoded.",
       "geocode_query": null,
       "pdf_citations": [
         {
@@ -1154,7 +1221,9 @@
           "pdf_page": 10,
           "snippet": "Kok Fırınları Kok+Kok Tozu 1.170.000 99,31% 100,29%"
         }
-      ]
+      ],
+      "unchecked_reason": "published_address_not_resolved",
+      "unchecked_note": "Official Kardemir contact page gives the Karabük works address (Fabrika Sahası 78170 Merkez / Karabük); OpenStreetMap Nominatim returned no match, so the asset is not geocoded."
     },
     {
       "id": "kardemir-karabuk-rail-profile-mill",
@@ -1163,7 +1232,7 @@
       "location": "Karabük, Turkey",
       "asset_type": "Rail and profile rolling mill",
       "source": "https://kap.org.tr/tr/api/file/download/4028328ca17e4f5f01a1a6fd75c27598",
-      "source_note": "Kardemir 9M 2026 consolidated activity report PDF p.10 capacity table lists Ray Profil Haddehanesi (rail and profile rolling mill) capacity of 450,000 tonnes at the Karabük works. No coordinates are given; asset recorded without coordinates and not geocoded.",
+      "source_note": "Kardemir 9M 2026 consolidated activity report PDF p.10 capacity table lists Ray Profil Haddehanesi (rail and profile rolling mill) capacity of 450,000 tonnes at the Karabük works. Published address found (Fabrika Sahası 78170 Merkez / Karabük, Turkey); OpenStreetMap Nominatim returned no match, so not geocoded.",
       "geocode_query": null,
       "pdf_citations": [
         {
@@ -1172,7 +1241,9 @@
           "pdf_page": 10,
           "snippet": "Ray Profil Haddehanesi 450.000 75,43% 83,44%"
         }
-      ]
+      ],
+      "unchecked_reason": "published_address_not_resolved",
+      "unchecked_note": "Official Kardemir contact page gives the Karabük works address (Fabrika Sahası 78170 Merkez / Karabük); OpenStreetMap Nominatim returned no match, so the asset is not geocoded."
     },
     {
       "id": "kardemir-karabuk-railway-wheel-plant",
@@ -1181,7 +1252,7 @@
       "location": "Karabük, Turkey",
       "asset_type": "Railway wheel production plant",
       "source": "https://kap.org.tr/tr/api/file/download/4028328ca17e4f5f01a1a6fd75c27598",
-      "source_note": "Kardemir 9M 2026 consolidated activity report PDF p.10 capacity table lists Demir Yolu Tekeri Ürt. Tesisi (railway wheel production plant) capacity of 200,000 wheels at the Karabük works. No coordinates are given; asset recorded without coordinates and not geocoded.",
+      "source_note": "Kardemir 9M 2026 consolidated activity report PDF p.10 capacity table lists Demir Yolu Tekeri Ürt. Tesisi (railway wheel production plant) capacity of 200,000 wheels at the Karabük works. Published address found (Fabrika Sahası 78170 Merkez / Karabük, Turkey); OpenStreetMap Nominatim returned no match, so not geocoded.",
       "geocode_query": null,
       "pdf_citations": [
         {
@@ -1190,7 +1261,9 @@
           "pdf_page": 10,
           "snippet": "Demir Yolu Tekeri Ürt. Tesisi (*) 200.000 12,05% 11,48%"
         }
-      ]
+      ],
+      "unchecked_reason": "published_address_not_resolved",
+      "unchecked_note": "Official Kardemir contact page gives the Karabük works address (Fabrika Sahası 78170 Merkez / Karabük); OpenStreetMap Nominatim returned no match, so the asset is not geocoded."
     },
     {
       "id": "cognor-stalowa-wola-steelworks",
@@ -1199,7 +1272,7 @@
       "location": "ul. Eugeniusza Kwiatkowskiego 1, 37-450 Stalowa Wola, Poland",
       "asset_type": "Electric-arc steelworks and bar/special-plate rolling mill",
       "source": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
-      "source_note": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział HSJ w Stalowej Woli, ul. Eugeniusza Kwiatkowskiego 1, 37-450 Stalowa Wola\" (HSJ branch in Stalowa Wola). The 2025 annual report PDF p.20 gives the Stalowa Wola melting shop 300,000 t billet capacity and p.21 gives the Stalowa Wola bars mill 178,000 t capacity (2025 production 145,575 t, 81.8% utilisation). No coordinates are given; recorded without coordinates and not geocoded.",
+      "source_note": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział HSJ w Stalowej Woli, ul. Eugeniusza Kwiatkowskiego 1, 37-450 Stalowa Wola\" (HSJ branch in Stalowa Wola). The 2025 annual report PDF p.20 gives the Stalowa Wola melting shop 300,000 t billet capacity and p.21 gives the Stalowa Wola bars mill 178,000 t capacity (2025 production 145,575 t, 81.8% utilisation). Official HSJ Stalowa Wola contact page gives GPS directions for the works loading yard (50.553025 N, 22.049997 E); recorded as the works point, not the plant polygon.",
       "geocode_query": null,
       "pdf_citations": [
         {
@@ -1220,7 +1293,11 @@
           "pdf_page": 21,
           "snippet": "STALOWA WOLA– bars 178 000 145575 81.8%"
         }
-      ]
+      ],
+      "lat": 50.553025,
+      "lon": 22.049997,
+      "coord_source": "Official site map / contact page GPS directions for the HSJ Stalowa Wola works loading yard",
+      "coord_source_url": "https://www.hsjsa.pl/en/contacts"
     },
     {
       "id": "cognor-gliwice-steelworks",
@@ -1229,7 +1306,7 @@
       "location": "ul. Anny Jagielonki 47, 44-109 Gliwice, Poland",
       "asset_type": "Electric-arc steel melting shop (billets)",
       "source": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
-      "source_note": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Ferrostal Łabędy w Gliwicach, ul. Anny Jagielonki 47, 44-109 Gliwice\". The 2025 annual report PDF p.20 gives the Gliwice melting shop 530,000 t billet capacity and 2025 production of 348,036 t (65.7% utilisation). No coordinates are given; recorded without coordinates and not geocoded.",
+      "source_note": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Ferrostal Łabędy w Gliwicach, ul. Anny Jagielonki 47, 44-109 Gliwice\". The 2025 annual report PDF p.20 gives the Gliwice melting shop 530,000 t billet capacity and 2025 production of 348,036 t (65.7% utilisation). Published address found (ul. Anny Jagielonki 47, 44-109 Gliwice, Poland); OpenStreetMap Nominatim returned no match, so not geocoded.",
       "geocode_query": null,
       "pdf_citations": [
         {
@@ -1244,7 +1321,9 @@
           "pdf_page": 20,
           "snippet": "GLIWICE 530 000 348036 65.7%"
         }
-      ]
+      ],
+      "unchecked_reason": "published_address_not_resolved",
+      "unchecked_note": "Published street address in the 2025 consolidated financial statements (ul. Anny Jagielonki 47, 44-109 Gliwice); OpenStreetMap Nominatim returned no match, so the asset is not geocoded."
     },
     {
       "id": "cognor-krakow-rolling-mill",
@@ -1253,8 +1332,8 @@
       "location": "ul. Ujastek 1, 31-752 Kraków, Poland",
       "asset_type": "Rebar rolling mill",
       "source": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
-      "source_note": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Ferrostal Łabędy w Krakowie, ul. Ujastek 1, 31-752 Kraków\". The 2025 annual report PDF p.21 gives the Cracow rebar mill 400,000 t capacity and 2025 production of 297,236 t (74.3% utilisation). No coordinates are given; recorded without coordinates and not geocoded.",
-      "geocode_query": null,
+      "source_note": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Ferrostal Łabędy w Krakowie, ul. Ujastek 1, 31-752 Kraków\". The 2025 annual report PDF p.21 gives the Cracow rebar mill 400,000 t capacity and 2025 production of 297,236 t (74.3% utilisation). Published address in the 2025 consolidated financial statements (ul. Ujastek 1, 31-752 Kraków) geocoded once with OpenStreetMap Nominatim (ODbL); point is the street-address centroid, not the plant polygon.",
+      "geocode_query": "Ujastek 1, Kraków, Poland",
       "pdf_citations": [
         {
           "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
@@ -1277,8 +1356,8 @@
       "location": "ul. Pawła Stalmacha 8, 41-106 Siemianowice Śląskie, Poland",
       "asset_type": "Light-sections rolling mill",
       "source": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
-      "source_note": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Ferrostal w Siemianowicach Śląskich, ul. Pawła Stalmacha 8, 41-106 Siemianowice Śląskie\". The 2025 annual report PDF p.21 gives the Siemianowice Śląskie light-sections mill 450,000 t capacity and 2025 production of 4,541 t (0.9% utilisation; the mill replaced the Zawiercie mill in Q2 2024). No coordinates are given; recorded without coordinates and not geocoded.",
-      "geocode_query": null,
+      "source_note": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Ferrostal w Siemianowicach Śląskich, ul. Pawła Stalmacha 8, 41-106 Siemianowice Śląskie\". The 2025 annual report PDF p.21 gives the Siemianowice Śląskie light-sections mill 450,000 t capacity and 2025 production of 4,541 t (0.9% utilisation; the mill replaced the Zawiercie mill in Q2 2024). Published address in the 2025 consolidated financial statements (ul. Pawła Stalmacha 8, 41-106 Siemianowice Śląskie) geocoded once with OpenStreetMap Nominatim (ODbL); point is the street-address centroid, not the plant polygon.",
+      "geocode_query": "Pawła Stalmacha 8, Siemianowice Śląskie, Poland",
       "pdf_citations": [
         {
           "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
@@ -1301,8 +1380,8 @@
       "location": "ul. Ks. mjra K. Woźniaka 24, 40-389 Katowice, Poland",
       "asset_type": "Non-ferrous metals plant (brass bars and aluminium alloys)",
       "source": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
-      "source_note": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział OM Szopienice w Katowicach, ul. Ks. mjra K. Woźniaka 24, 40-389 Katowice\". The 2025 annual report PDF p.18 describes the non-ferrous metals products division as production of brass bars and aluminium alloys from non-ferrous scrap metal. No coordinates are given; recorded without coordinates and not geocoded.",
-      "geocode_query": null,
+      "source_note": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział OM Szopienice w Katowicach, ul. Ks. mjra K. Woźniaka 24, 40-389 Katowice\". The 2025 annual report PDF p.18 describes the non-ferrous metals products division as production of brass bars and aluminium alloys from non-ferrous scrap metal. Published address in the 2025 consolidated financial statements (ul. Ks. mjra K. Woźniaka 24, 40-389 Katowice) geocoded once with OpenStreetMap Nominatim (ODbL); point is the street-address centroid, not the plant polygon.",
+      "geocode_query": "Księdza Karola Woźniaka 24, Katowice, Poland",
       "pdf_citations": [
         {
           "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
@@ -1325,8 +1404,8 @@
       "location": "ul. Piłsudskiego 49-57, 50-032 Wrocław, Poland",
       "asset_type": "Scrap processing and trading yard",
       "source": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
-      "source_note": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Złomrex we Wrocławiu, ul. Piłsudskiego 49-57, 50-032 Wrocław\" and says Złomrex operates scrap collection points in 14 listed cities. The 2025 annual report PDF p.18 says scrap operations are conducted by the Złomrex business unit and that the Group owns a network of 15 scrap branches. No coordinates are given; recorded without coordinates and not geocoded.",
-      "geocode_query": null,
+      "source_note": "Cognor 2025 consolidated financial statements PDF p.10 lists \"Oddział Złomrex we Wrocławiu, ul. Piłsudskiego 49-57, 50-032 Wrocław\" and says Złomrex operates scrap collection points in 14 listed cities. The 2025 annual report PDF p.18 says scrap operations are conducted by the Złomrex business unit and that the Group owns a network of 15 scrap branches. Published address in the 2025 consolidated financial statements (ul. Piłsudskiego 49-57, 50-032 Wrocław) geocoded once with OpenStreetMap Nominatim (ODbL); point is the street centroid (Nominatim matched the street, not the building), not the plant polygon.",
+      "geocode_query": "Piłsudskiego 49-57, Wrocław, Poland",
       "pdf_citations": [
         {
           "url": "https://cognorholding.eu/wp-content/uploads/2026/05/Cognor-SSF-2023-2025-PL.pdf",
@@ -1351,7 +1430,7 @@
       "source": "https://www.jap.cz/kontakt",
       "source_note": "Official JAP INDUSTRIES s.r.o. contact page read 2026-12-26 gives the Bystřice premises at Bystřice 1260, 739 95, Czech Republic and the GPS address 49°37'48.624\" N, 18°43'19.194\" E = 49.630173 N, 18.721998 E. The official company page says the Bystřice premises contain production of metallurgical briquettes, graphite carburizers, graphite products and refractory prefabricated products. Cognor 2025 consolidated financial statements PDF p.10 lists JAP Industries s.r.o. as a 100%-owned Czech subsidiary.",
       "geocode_query": null,
-      "coord_source": "Official JAP INDUSTRIES s.r.o. contact page GPS coordinates (jap.cz/kontakt)",
+      "coord_source": "Official JAP INDUSTRIES s.r.o. contact page GPS coordinates (official site map)",
       "lat": 49.630173,
       "lon": 18.721998,
       "pdf_citations": [
@@ -1378,7 +1457,7 @@
       "source": "https://www.jap.cz/kontakt",
       "source_note": "Official JAP INDUSTRIES s.r.o. contact page read 2026-12-26 gives the Třinec-Konská premises at Třinec, Konská 744, 739 61, Czech Republic and the GPS address 49°42'17.826\" N, 18°38'2.505\" E = 49.704952 N, 18.634029 E. The official company page says the Třinec-Konská premises concentrate production of impregnated graphite electrodes, metallurgical briquettes and graphite pellets. Cognor 2025 consolidated financial statements PDF p.10 lists JAP Industries s.r.o. as a 100%-owned Czech subsidiary.",
       "geocode_query": null,
-      "coord_source": "Official JAP INDUSTRIES s.r.o. contact page GPS coordinates (jap.cz/kontakt)",
+      "coord_source": "Official JAP INDUSTRIES s.r.o. contact page GPS coordinates (official site map)",
       "lat": 49.704952,
       "lon": 18.634029,
       "pdf_citations": [
@@ -1412,7 +1491,8 @@
           "pdf_page": 24,
           "snippet": "Production capacity 450,000 tons/year"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "elvalhalcor-symetal-oinofyta-foil",
@@ -1430,7 +1510,8 @@
           "pdf_page": 24,
           "snippet": "Production capacity 52,000 tons/year"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "elvalhalcor-symetal-mandra-converting",
@@ -1448,7 +1529,8 @@
           "pdf_page": 24,
           "snippet": "Production capacity 31,500 tons/year"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "elvalhalcor-elval-colour-agios-thomas",
@@ -1466,7 +1548,8 @@
           "pdf_page": 24,
           "snippet": "Elval Colour Agios Thomas, Viotia"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "elvalhalcor-anoxal-agios-thomas",
@@ -1484,7 +1567,8 @@
           "pdf_page": 25,
           "snippet": "Production capacity 50,500 tons/year"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "elvalhalcor-viomal-nea-artaki",
@@ -1502,7 +1586,8 @@
           "pdf_page": 25,
           "snippet": "Production capacity 36,500,000 meter long products"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "elvalhalcor-vepal-thiva",
@@ -1520,7 +1605,8 @@
           "pdf_page": 25,
           "snippet": "Production capacity 65,000 MT/year"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "elvalhalcor-halcor-oinofyta-casting",
@@ -1538,7 +1624,8 @@
           "pdf_page": 38,
           "snippet": "Production capacity 180,000 tons/year"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "elvalhalcor-halcor-oinofyta-tubes",
@@ -1556,7 +1643,8 @@
           "pdf_page": 38,
           "snippet": "Production capacity 80,000 tons/year"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "elvalhalcor-halcor-oinofyta-extrusion",
@@ -1574,7 +1662,8 @@
           "pdf_page": 38,
           "snippet": "Production capacity 40,000 tons/year"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "elvalhalcor-sofia-med-sofia",
@@ -1592,7 +1681,8 @@
           "pdf_page": 38,
           "snippet": "Production capacity 145,000 tons/year"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "elvalhalcor-epirus-metalworks-pogoni",
@@ -1610,7 +1700,8 @@
           "pdf_page": 39,
           "snippet": "Production capacity 12,000 tons/year"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "elvalhalcor-halcor-ntt-oinofyta",
@@ -1628,7 +1719,8 @@
           "pdf_page": 39,
           "snippet": "Production capacity 1,200 tons/year"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "elvalhalcor-hc-isitma-gebze",
@@ -1646,7 +1738,8 @@
           "pdf_page": 39,
           "snippet": "Production capacity 10,000,000 meters/year"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "elvalhalcor-nedzink-budel-dorplein",
@@ -1664,7 +1757,8 @@
           "pdf_page": 39,
           "snippet": "Production capacity 36,000 tons/year"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "najran-cement-sultana-plant",
@@ -1694,7 +1788,8 @@
           "pdf_page": 31,
           "snippet": "The plants are situated on land leased in Sulttana from Ministry of industry and Mineral Resources"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "najran-cement-akfah-grinding-unit",
@@ -1718,7 +1813,8 @@
           "pdf_page": 31,
           "snippet": "land leased in Akfah from Najran Municipal"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "sinai-cement-el-arish-plant",
@@ -1729,7 +1825,8 @@
       "source": "https://sinaicement.com/wp-content/uploads/2026/06/SCC-AFS-E-1225.pdf",
       "source_note": "Sinai Cement standalone financial statements for the year ended 31 December 2025 (scanned PDF, read by OCR), property, plant and equipment note, identify the 'Plant in EL Arish - North Sinai Governorate'. The filing gives no street address or coordinates; recorded without coordinates and not geocoded.",
       "geocode_query": null,
-      "pdf_citations": []
+      "pdf_citations": [],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "beta-glass-agbara-guinea-plant",
@@ -1738,7 +1835,7 @@
       "location": "Agbara, Ogun State, Nigeria",
       "asset_type": "Glass container production plant",
       "source": "https://www.betaglass.com/media/jw2p5b5p/beta-glass-annual-report-and-financial-statements-2025.pdf",
-      "source_note": "Beta Glass 2025 Annual Report, business review (PDF p.6) lists the 'Guinea plant in Agbara' among two production plants, with three furnaces and daily glass production of 750 tons; PDF p.57 states manufacturing plants in Agbara, Ogun State, and in Ughelli, Delta State. 'Guinea plant' is the plant name used in the report; the location is Agbara, Ogun State. No coordinates or street address are given; recorded without coordinates and not geocoded.",
+      "source_note": "Beta Glass 2025 Annual Report, business review (PDF p.6) lists the 'Guinea plant in Agbara' among two production plants, with three furnaces and daily glass production of 750 tons; PDF p.57 states manufacturing plants in Agbara, Ogun State, and in Ughelli, Delta State. 'Guinea plant' is the plant name used in the report; the location is Agbara, Ogun State. Published address found (KM 32, Lagos Badagry Express Road, Agbara Industrial Estate, Ogun State, Nigeria); OpenStreetMap Nominatim returned no match, so not geocoded.",
       "geocode_query": null,
       "pdf_citations": [
         {
@@ -1753,7 +1850,9 @@
           "pdf_page": 57,
           "snippet": "manufacturing plants in Agbara, Ogun State, and in Ughelli, Delta State."
         }
-      ]
+      ],
+      "unchecked_reason": "published_address_not_resolved",
+      "unchecked_note": "Published plant address in the 2025 annual report (KM 32, Lagos Badagry Express Road, Agbara Industrial Estate, Ogun State); OpenStreetMap Nominatim returned no match, so the plant is not geocoded."
     },
     {
       "id": "beta-glass-ughelli-delta-plant",
@@ -1762,7 +1861,7 @@
       "location": "Ughelli, Delta State, Nigeria",
       "asset_type": "Glass container production plant",
       "source": "https://www.betaglass.com/media/jw2p5b5p/beta-glass-annual-report-and-financial-statements-2025.pdf",
-      "source_note": "Beta Glass 2025 Annual Report, business review (PDF p.6) lists the 'Delta plant in Ughelli' among two production plants, with three furnaces and daily glass production of 750 tons; PDF p.57 states manufacturing plants in Agbara, Ogun State, and in Ughelli, Delta State. No coordinates or street address are given; recorded without coordinates and not geocoded.",
+      "source_note": "Beta Glass 2025 Annual Report, business review (PDF p.6) lists the 'Delta plant in Ughelli' among two production plants, with three furnaces and daily glass production of 750 tons; PDF p.57 states manufacturing plants in Agbara, Ogun State, and in Ughelli, Delta State. Published address found (KM 17, Warri-Patani Road, Ughelli, Delta State, Nigeria); OpenStreetMap Nominatim returned no match, so not geocoded.",
       "geocode_query": null,
       "pdf_citations": [
         {
@@ -1777,7 +1876,9 @@
           "pdf_page": 57,
           "snippet": "manufacturing plants in Agbara, Ogun State, and in Ughelli, Delta State."
         }
-      ]
+      ],
+      "unchecked_reason": "published_address_not_resolved",
+      "unchecked_note": "Published plant address in the 2025 annual report (KM 17, Warri-Patani Road, Ughelli, Delta State); OpenStreetMap Nominatim returned no match, so the plant is not geocoded."
     },
     {
       "id": "vetropack-boffalora-glassworks",
@@ -1786,8 +1887,8 @@
       "location": "Boffalora sopra Ticino (Milan), Italy",
       "asset_type": "Glass container production plant",
       "source": "https://www.vetropack.com/en/about-us/locations/boffalora",
-      "source_note": "Vetropack official location page for Boffalora lists the Vetropack Italia glassworks at Boffalora sopra Ticino (Milan), Italy, with two furnaces and eight production lines. The 2025 Annual Report names Boffalora among the group's glassworks. No coordinates are published on the page; the plant is recorded without coordinates and not geocoded.",
-      "geocode_query": null,
+      "source_note": "Vetropack official location page for Boffalora lists the Vetropack Italia glassworks at Boffalora sopra Ticino (Milan), Italy, with two furnaces and eight production lines. The 2025 Annual Report names Boffalora among the group's glassworks. Official Vetropack location page gives the address (Via Magenta 94, 20010 Boffalora sopra Ticino); geocoded once with OpenStreetMap Nominatim (ODbL); point is the street centroid, not the plant polygon.",
+      "geocode_query": "Via Magenta 94, 20010 Boffalora sopra Ticino, Italy",
       "pdf_citations": []
     },
     {
@@ -1797,8 +1898,8 @@
       "location": "Hum na Sutli, Croatia",
       "asset_type": "Glass container production plant",
       "source": "https://www.vetropack.com/en/about-us/locations/hum-na-sutli",
-      "source_note": "Vetropack official location page for Hum na Sutli lists the Vetropack Straža glassworks in Hum na Sutli, Croatia, with three furnaces and twelve production lines. No coordinates are published on the page; the plant is recorded without coordinates and not geocoded.",
-      "geocode_query": null,
+      "source_note": "Vetropack official location page for Hum na Sutli lists the Vetropack Straža glassworks in Hum na Sutli, Croatia, with three furnaces and twelve production lines. Official Vetropack location page gives the address (Hum na Sutli 203, HR-49231 Hum na Sutli); geocoded once with OpenStreetMap Nominatim (ODbL); point is the town centroid, not the plant polygon.",
+      "geocode_query": "Hum na Sutli 203, 49231 Hum na Sutli, Croatia",
       "pdf_citations": []
     },
     {
@@ -1808,8 +1909,8 @@
       "location": "Kremsmünster, Austria",
       "asset_type": "Glass container production plant",
       "source": "https://www.vetropack.com/en/about-us/locations/kremsmuenster",
-      "source_note": "Vetropack official location page for Kremsmünster lists the Vetropack Austria glassworks in Kremsmünster, Austria, with three furnaces and seven production lines; the October 2026 investor presentation groups the Austrian sites at Kremsmünster and Pöchlarn as four furnaces. No coordinates are published on the page; the plant is recorded without coordinates and not geocoded.",
-      "geocode_query": null,
+      "source_note": "Vetropack official location page for Kremsmünster lists the Vetropack Austria glassworks in Kremsmünster, Austria, with three furnaces and seven production lines; the October 2026 investor presentation groups the Austrian sites at Kremsmünster and Pöchlarn as four furnaces. Official Vetropack location page gives the address (Kremsegger Strasse 27, AT-4550 Kremsmünster); geocoded once with OpenStreetMap Nominatim (ODbL); point is the address centroid, not the plant polygon.",
+      "geocode_query": "Kremsegger Strasse 27, 4550 Kremsmünster, Austria",
       "pdf_citations": []
     },
     {
@@ -1819,8 +1920,8 @@
       "location": "Llodio, Álava, Spain",
       "asset_type": "Stainless-steel tube mill",
       "source": "https://www.tubacex.com/wp-content/uploads/2026/05/TUBACEX-Inf_Anual-25_ENG.pdf",
-      "source_note": "Tubacex Annual report 2025 manufacturing plants company directory (PDF p.81) lists TTI LLODIO as a production plant in Llodio, Álava, Spain; the group profile (PDF p.14) lists 25 plants. No coordinates are published in the report; the plant is recorded without coordinates and not geocoded.",
-      "geocode_query": null,
+      "source_note": "Tubacex Annual report 2025 manufacturing plants company directory (PDF p.81) lists TTI LLODIO as a production plant in Llodio, Álava, Spain; the group profile (PDF p.14) lists 25 plants. Annual report 2025 company directory gives the address (Tres Cruces 8, 01400 Llodio); geocoded once with OpenStreetMap Nominatim (ODbL); point is the street centroid, not the plant polygon.",
+      "geocode_query": "Tres Cruces 8, 01400 Llodio, Álava, Spain",
       "pdf_citations": [
         {
           "url": "https://www.tubacex.com/wp-content/uploads/2026/05/TUBACEX-Inf_Anual-25_ENG.pdf",
@@ -1843,7 +1944,7 @@
       "location": "Amurrio, Álava, Spain",
       "asset_type": "Stainless-steel tube mill",
       "source": "https://www.tubacex.com/wp-content/uploads/2026/05/TUBACEX-Inf_Anual-25_ENG.pdf",
-      "source_note": "Tubacex Annual report 2025 manufacturing plants company directory (PDF p.81) lists TTI AMURRIO as a production plant in Amurrio, Álava, Spain; the group profile (PDF p.14) lists 25 plants. No coordinates are published in the report; the plant is recorded without coordinates and not geocoded.",
+      "source_note": "Tubacex Annual report 2025 manufacturing plants company directory (PDF p.81) lists TTI AMURRIO as a production plant in Amurrio, Álava, Spain; the group profile (PDF p.14) lists 25 plants. Published address found (Polígono Industrial Saratxo, 01470 Amurrio, Spain); OpenStreetMap Nominatim returned no match, so not geocoded.",
       "geocode_query": null,
       "pdf_citations": [
         {
@@ -1858,7 +1959,9 @@
           "pdf_page": 14,
           "snippet": "25 Plants 14 Service centres 2,786 Employees"
         }
-      ]
+      ],
+      "unchecked_reason": "published_address_not_resolved",
+      "unchecked_note": "Published plant address in the 2025 annual report company directory (Polígono Industrial Saratxo, 01470 Amurrio); OpenStreetMap Nominatim returned no match, so the plant is not geocoded."
     },
     {
       "id": "tubacex-sber-ternitz-plant",
@@ -1867,7 +1970,7 @@
       "location": "Ternitz, Austria",
       "asset_type": "Stainless-steel tube mill",
       "source": "https://www.tubacex.com/wp-content/uploads/2026/05/TUBACEX-Inf_Anual-25_ENG.pdf",
-      "source_note": "Tubacex Annual report 2025 manufacturing plants company directory (PDF p.81) lists SCHOELLER BLECKMAN (SBER) as a production plant in Ternitz, Austria, with a separate SBER PU plant at the same site; the group profile (PDF p.14) lists 25 plants. No coordinates are published in the report; the plant is recorded without coordinates and not geocoded.",
+      "source_note": "Tubacex Annual report 2025 manufacturing plants company directory (PDF p.81) lists SCHOELLER BLECKMAN (SBER) as a production plant in Ternitz, Austria, with a separate SBER PU plant at the same site; the group profile (PDF p.14) lists 25 plants. Published address found (Rohrstrasse 1, A-2630 Ternitz, Austria); OpenStreetMap Nominatim returned no match, so not geocoded.",
       "geocode_query": null,
       "pdf_citations": [
         {
@@ -1882,7 +1985,9 @@
           "pdf_page": 14,
           "snippet": "25 Plants 14 Service centres 2,786 Employees"
         }
-      ]
+      ],
+      "unchecked_reason": "published_address_not_resolved",
+      "unchecked_note": "Published plant address in the 2025 annual report company directory (Rohrstrasse 1, A-2630 Ternitz); OpenStreetMap Nominatim returned no match, so the plant is not geocoded."
     },
     {
       "id": "cembre-brescia-plant",
@@ -1891,8 +1996,8 @@
       "location": "Brescia, Italy",
       "asset_type": "Electrical connectors and tools plant",
       "source": "https://cdn.cembre.com/en/documents/results-of-financial-year-2025",
-      "source_note": "Cembre 2025 results presentation (PDF p.11) states the company was founded in 1969 and manufactures its products at its production facility in Brescia, with production, warehouses and offices on a 155,000 m2 land area; Annual report 2025 (PDF p.48) records the Brescia production site and its expansion. No coordinates are published in the presentation or report; the plant is recorded without coordinates and not geocoded.",
-      "geocode_query": null,
+      "source_note": "Cembre 2025 results presentation (PDF p.11) states the company was founded in 1969 and manufactures its products at its production facility in Brescia, with production, warehouses and offices on a 155,000 m2 land area; Annual report 2025 (PDF p.48) records the Brescia production site and its expansion. Official Cembre locations page gives the address (Via Serenissima 9, 25135 Brescia); geocoded once with OpenStreetMap Nominatim (ODbL); point is the street centroid, not the plant polygon.",
+      "geocode_query": "Via Serenissima 9, 25135 Brescia, Italy",
       "pdf_citations": [
         {
           "url": "https://cdn.cembre.com/en/documents/results-of-financial-year-2025",
@@ -1915,7 +2020,7 @@
       "location": "Curdworth, near Birmingham, United Kingdom",
       "asset_type": "Electrical connectors and tools plant",
       "source": "https://cdn.cembre.com/en/documents/annual-financial-report-2025",
-      "source_note": "Cembre Annual report 2025 (PDF p.39) states that Cembre Ltd operates a site in Curdworth, near Birmingham, with main office, laboratories and production facility; the 2025 results presentation (PDF p.12) shows the CEMBRE Ltd factory in Curdworth, Birmingham. No coordinates are published in the report or presentation; the plant is recorded without coordinates and not geocoded.",
+      "source_note": "Cembre Annual report 2025 (PDF p.39) states that Cembre Ltd operates a site in Curdworth, near Birmingham, with main office, laboratories and production facility; the 2025 results presentation (PDF p.12) shows the CEMBRE Ltd factory in Curdworth, Birmingham. Published address found (Dunton Park, Kingsbury Road, Curdworth B76 9EB, United Kingdom); OpenStreetMap Nominatim returned no match, so not geocoded.",
       "geocode_query": null,
       "pdf_citations": [
         {
@@ -1930,7 +2035,9 @@
           "pdf_page": 12,
           "snippet": "CEMBRE Ltd. – Factory in Curdworth Birmingham (UK)"
         }
-      ]
+      ],
+      "unchecked_reason": "published_address_not_resolved",
+      "unchecked_note": "Published site address on Cembre's locations page (Dunton Park, Kingsbury Road, Curdworth B76 9EB); OpenStreetMap Nominatim returned no match, so the plant is not geocoded."
     },
     {
       "id": "conpet-ticleni-ploiesti-pipeline",
@@ -1948,7 +2055,8 @@
           "pdf_page": 42,
           "snippet": "the Ticleni–Ploiesti component includes two main pipelines with a length of approximately 250 km, line I and line II."
         }
-      ]
+      ],
+      "unchecked_reason": "linear_or_multi_site"
     },
     {
       "id": "conpet-cartojani-ploiesti-pipeline",
@@ -1972,7 +2080,8 @@
           "pdf_page": 45,
           "snippet": "Replacement of Ø 12\" Cartojani - Ploiești pipeline, 250 m, Gate 3 Lukoil;"
         }
-      ]
+      ],
+      "unchecked_reason": "linear_or_multi_site"
     },
     {
       "id": "conpet-constanta-sud-station",
@@ -1990,7 +2099,8 @@
           "pdf_page": 45,
           "snippet": "Modernization of the pumping system at the Constanța - Sud automated station;"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "kakuzi-makuyu-estate",
@@ -1999,7 +2109,7 @@
       "location": "Makuyu, Murang'a County, Kenya",
       "asset_type": "Agricultural estate and head office (avocado, macadamia, blueberry, forestry, livestock)",
       "source": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf",
-      "source_note": "Kakuzi Annual report 2025 (PDF p.58) gives the registered office at Main Office, Punda Milia Road, Makuyu and lists the Group's principal activities; note 5 segment information (PDF p.77) says the Group operates in two geographical areas in Kenya, Makuyu and Nandi Hills. No coordinates are published in the report; the estate is recorded without coordinates and not geocoded.",
+      "source_note": "Kakuzi Annual report 2025 (PDF p.58) gives the registered office at Main Office, Punda Milia Road, Makuyu and lists the Group's principal activities; note 5 segment information (PDF p.77) says the Group operates in two geographical areas in Kenya, Makuyu and Nandi Hills. Published address found (Punda Milia Road, Makuyu, Kenya); OpenStreetMap Nominatim returned no match, so not geocoded.",
       "geocode_query": null,
       "pdf_citations": [
         {
@@ -2014,7 +2124,9 @@
           "pdf_page": 77,
           "snippet": "The Group operates in two geographical areas in Kenya, Makuyu and Nandi Hills, and under several operating segments."
         }
-      ]
+      ],
+      "unchecked_reason": "published_address_not_resolved",
+      "unchecked_note": "Published registered office in the annual report (Main Office, Punda Milia Road, Makuyu); OpenStreetMap Nominatim returned no match, so the estate is not geocoded."
     },
     {
       "id": "kakuzi-kaboswa-tea-estate",
@@ -2032,7 +2144,8 @@
           "pdf_page": 77,
           "snippet": "The Group operates in two geographical areas in Kenya, Makuyu and Nandi Hills, and under several operating segments."
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "fauji-cement-jhang-bahtar-plant",
@@ -2056,7 +2169,8 @@
           "pdf_page": 19,
           "snippet": "Near Village Jhang Bahtar, Tehsil Fateh Jang, District Attock"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "fauji-cement-wah-plant",
@@ -2080,7 +2194,8 @@
           "pdf_page": 19,
           "snippet": "Near Wah Railway Station, Tehsil Taxila, District Rawalpindi"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     },
     {
       "id": "fauji-cement-nizampur-plant",
@@ -2104,7 +2219,8 @@
           "pdf_page": 19,
           "snippet": "Nizampur (Village Kahi) District Nowshera"
         }
-      ]
+      ],
+      "unchecked_reason": "locality_only"
     }
   ]
 }

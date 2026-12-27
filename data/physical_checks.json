@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-26T14:33:17Z",
+  "as_of": "2026-12-27T05:03:06Z",
   "physical_changes_claimed": 0,
   "constants": {
     "cloud_cover_threshold_pct": 30,
@@ -9,10 +9,12 @@
   "assets": {
     "nittetsu-torigatayama": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
     },
     "nittetsu-arqueros": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
     },
     "nippon-soda-takaoka": {
@@ -23,8 +25,8 @@
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-27",
-        "window_end": "2026-12-26",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
         "scenes_in_window": 23,
         "scenes_under_30pct_cloud": 8,
         "count_capped": false,
@@ -49,7 +51,8 @@
         "lat": 34.7152522,
         "lon": 134.8678549,
         "matched": "播磨町, 加古郡, 兵庫県, 日本",
-        "source": "OpenStreetMap Nominatim (ODbL)"
+        "source": "OpenStreetMap Nominatim (ODbL)",
+        "query": "Harima-cho, Kako-gun, Hyogo, Japan"
       },
       "lat": 34.7152522,
       "lon": 134.8678549,
@@ -57,8 +60,8 @@
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-27",
-        "window_end": "2026-12-26",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
         "scenes_in_window": 22,
         "scenes_under_30pct_cloud": 5,
         "count_capped": false,
@@ -85,9 +88,9 @@
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-27",
-        "window_end": "2026-12-26",
-        "scenes_in_window": 45,
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
+        "scenes_in_window": 44,
         "scenes_under_30pct_cloud": 19,
         "count_capped": false,
         "pages_fetched": 1,
@@ -113,8 +116,8 @@
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-27",
-        "window_end": "2026-12-26",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
         "scenes_in_window": 88,
         "scenes_under_30pct_cloud": 49,
         "count_capped": false,
@@ -139,7 +142,8 @@
         "lat": 35.5239808,
         "lon": 129.3439916,
         "matched": "산업로, 야음동, 야음장생포동, 남구, 울산광역시, 44766, 대한민국",
-        "source": "OpenStreetMap Nominatim (ODbL)"
+        "source": "OpenStreetMap Nominatim (ODbL)",
+        "query": "304 Saneop-ro, Nam-gu, Ulsan, South Korea"
       },
       "lat": 35.5239808,
       "lon": 129.3439916,
@@ -147,8 +151,8 @@
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-27",
-        "window_end": "2026-12-26",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
         "scenes_in_window": 22,
         "scenes_under_30pct_cloud": 14,
         "count_capped": false,
@@ -173,7 +177,8 @@
         "lat": 36.91614,
         "lon": 126.73652,
         "matched": "송악읍, 당진시, 충청남도, 31746, 대한민국",
-        "source": "OpenStreetMap Nominatim (ODbL)"
+        "source": "OpenStreetMap Nominatim (ODbL)",
+        "query": "Songak-eup, Dangjin, Chungcheongnam-do, South Korea"
       },
       "lat": 36.91614,
       "lon": 126.73652,
@@ -181,8 +186,8 @@
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-27",
-        "window_end": "2026-12-26",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
         "scenes_in_window": 22,
         "scenes_under_30pct_cloud": 7,
         "count_capped": false,
@@ -209,17 +214,17 @@
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-27",
-        "window_end": "2026-12-26",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
         "scenes_in_window": 53,
-        "scenes_under_30pct_cloud": 9,
+        "scenes_under_30pct_cloud": 8,
         "count_capped": false,
         "pages_fetched": 1,
         "latest_scene": {
-          "id": "S2B_32UNC_20261224_0_L2A",
-          "datetime": "2026-12-24T10:36:32.011000Z",
-          "cloud_cover": 69.961047,
-          "platform": "sentinel-2b"
+          "id": "S2C_32UNC_20261226_0_L2A",
+          "datetime": "2026-12-26T10:26:33.780000Z",
+          "cloud_cover": 99.375892,
+          "platform": "sentinel-2c"
         },
         "lowest_cloud_scene": {
           "id": "S2C_32UNC_20261007_0_L2A",
@@ -235,7 +240,8 @@
         "lat": 50.8149082,
         "lon": 3.3396114,
         "matched": "2, Bekaertstraat, Zwevegem, Kortrijk, West-Vlaanderen, Vlaanderen, 8550, België / Belgique / Belgien",
-        "source": "OpenStreetMap Nominatim (ODbL)"
+        "source": "OpenStreetMap Nominatim (ODbL)",
+        "query": "Bekaertstraat 2, 8550 Zwevegem, Belgium"
       },
       "lat": 50.8149082,
       "lon": 3.3396114,
@@ -243,8 +249,8 @@
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-27",
-        "window_end": "2026-12-26",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
         "scenes_in_window": 52,
         "scenes_under_30pct_cloud": 9,
         "count_capped": false,
@@ -269,7 +275,8 @@
         "lat": 49.2896418,
         "lon": 8.658901,
         "matched": "Gutenbergring, Wiesloch, Frauenweiler, Wiesloch, VVG der Stadt Wiesloch, Rhein-Neckar-Kreis, Baden-Württemberg, 69168, Deutschland",
-        "source": "OpenStreetMap Nominatim (ODbL)"
+        "source": "OpenStreetMap Nominatim (ODbL)",
+        "query": "Gutenbergring, 69168 Wiesloch, Germany"
       },
       "lat": 49.2896418,
       "lon": 8.658901,
@@ -277,17 +284,17 @@
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-27",
-        "window_end": "2026-12-26",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
         "scenes_in_window": 50,
-        "scenes_under_30pct_cloud": 13,
+        "scenes_under_30pct_cloud": 12,
         "count_capped": false,
         "pages_fetched": 1,
         "latest_scene": {
-          "id": "S2B_32UMV_20261224_0_L2A",
-          "datetime": "2026-12-24T10:37:19.215000Z",
-          "cloud_cover": 100,
-          "platform": "sentinel-2b"
+          "id": "S2C_32UMV_20261226_0_L2A",
+          "datetime": "2026-12-26T10:27:20.980000Z",
+          "cloud_cover": 91.929036,
+          "platform": "sentinel-2c"
         },
         "lowest_cloud_scene": {
           "id": "S2B_32UMV_20261114_0_L2A",
@@ -303,7 +310,8 @@
         "lat": 48.6518202,
         "lon": 11.4779145,
         "matched": "Wacker Neuson, 6, Wackerstraße, Gotteshofen, Agelsberg, Reichertshofen, Landkreis Pfaffenhofen an der Ilm, Bayern, 85084, Deutschland",
-        "source": "OpenStreetMap Nominatim (ODbL)"
+        "source": "OpenStreetMap Nominatim (ODbL)",
+        "query": "Wackerstrasse 6, 85084 Reichertshofen, Germany"
       },
       "lat": 48.6518202,
       "lon": 11.4779145,
@@ -311,17 +319,17 @@
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-27",
-        "window_end": "2026-12-26",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
         "scenes_in_window": 107,
-        "scenes_under_30pct_cloud": 27,
+        "scenes_under_30pct_cloud": 25,
         "count_capped": false,
         "pages_fetched": 2,
         "latest_scene": {
-          "id": "S2A_32UPU_20261225_0_L2A",
-          "datetime": "2026-12-25T10:17:28.489000Z",
-          "cloud_cover": 99.984419,
-          "platform": "sentinel-2a"
+          "id": "S2C_32UPU_20261226_0_L2A",
+          "datetime": "2026-12-26T10:27:28.312000Z",
+          "cloud_cover": 97.325796,
+          "platform": "sentinel-2c"
         },
         "lowest_cloud_scene": {
           "id": "S2B_32UPV_20260929_0_L2A",
@@ -339,10 +347,10 @@
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-27",
-        "window_end": "2026-12-26",
-        "scenes_in_window": 98,
-        "scenes_under_30pct_cloud": 12,
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
+        "scenes_in_window": 96,
+        "scenes_under_30pct_cloud": 11,
         "count_capped": false,
         "pages_fetched": 1,
         "latest_scene": {
@@ -361,6 +369,7 @@
     },
     "bulten-hallstahammar": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
     },
     "danieli-buttrio": {
@@ -369,7 +378,8 @@
         "lat": 46.0046039,
         "lon": 13.338555,
         "matched": "41, Via Nazionale, Danieli & C. Officine Meccaniche S.p.A., Caminetto, Buttrio, Udine, Friuli-Venezia Giulia, 33042, Italia",
-        "source": "OpenStreetMap Nominatim (ODbL)"
+        "source": "OpenStreetMap Nominatim (ODbL)",
+        "query": "Via Nazionale 41, 33042 Buttrio, Udine, Italy"
       },
       "lat": 46.0046039,
       "lon": 13.338555,
@@ -377,8 +387,8 @@
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-27",
-        "window_end": "2026-12-26",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
         "scenes_in_window": 108,
         "scenes_under_30pct_cloud": 40,
         "count_capped": false,
@@ -398,232 +408,644 @@
       }
     },
     "moil-balaghat": {
-      "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      "status": "checked",
+      "geocoded": {
+        "lat": 21.8425787,
+        "lon": 80.2336907,
+        "matched": "Bharveli, Bharweli, Balagat Tahsil, Balaghat, Madhya Pradesh, 481102, India",
+        "source": "OpenStreetMap Nominatim (ODbL)",
+        "query": "Bharveli, Balaghat, Madhya Pradesh 481102, India"
+      },
+      "lat": 21.8425787,
+      "lon": 80.2336907,
+      "point_source": "OpenStreetMap Nominatim (ODbL)",
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
+        "scenes_in_window": 21,
+        "scenes_under_30pct_cloud": 16,
+        "count_capped": false,
+        "pages_fetched": 1,
+        "latest_scene": {
+          "id": "S2C_44QMK_20261223_0_L2A",
+          "datetime": "2026-12-23T05:22:44.200000Z",
+          "cloud_cover": 70.715481,
+          "platform": "sentinel-2c"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2C_44QMK_20261113_0_L2A",
+          "datetime": "2026-11-13T05:22:40.859000Z",
+          "cloud_cover": 0,
+          "platform": "sentinel-2c"
+        }
+      }
     },
     "moil-dongri-buzurg": {
-      "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      "status": "checked",
+      "geocoded": {
+        "lat": 21.5502377,
+        "lon": 79.6939813,
+        "matched": "Dongri Buzurg, SH272, Pathari, Pawanar Khari Hamesha, Tumsar Taluka, Bhandara, Maharashtra, 441907, India",
+        "source": "OpenStreetMap Nominatim (ODbL)",
+        "query": "Dongri Buzurg, Tumsar, Bhandara, Maharashtra 441907, India"
+      },
+      "lat": 21.5502377,
+      "lon": 79.6939813,
+      "point_source": "OpenStreetMap Nominatim (ODbL)",
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
+        "scenes_in_window": 21,
+        "scenes_under_30pct_cloud": 16,
+        "count_capped": false,
+        "pages_fetched": 1,
+        "latest_scene": {
+          "id": "S2C_44QLJ_20261223_0_L2A",
+          "datetime": "2026-12-23T05:23:02.026000Z",
+          "cloud_cover": 84.510213,
+          "platform": "sentinel-2c"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2B_44QLJ_20261009_0_L2A",
+          "datetime": "2026-10-09T05:23:00.551000Z",
+          "cloud_cover": 0,
+          "platform": "sentinel-2b"
+        }
+      }
     },
     "severfield-dalton": {
-      "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      "status": "checked",
+      "geocoded": {
+        "lat": 54.1740901,
+        "lon": -1.3572775,
+        "matched": "Dalton Airfield Industrial Estate, Topcliffe, North Yorkshire, York and North Yorkshire, England, United Kingdom",
+        "source": "OpenStreetMap Nominatim (ODbL)",
+        "query": "Dalton Airfield Industrial Estate, YO7 3JN, United Kingdom"
+      },
+      "lat": 54.1740901,
+      "lon": -1.3572775,
+      "point_source": "OpenStreetMap Nominatim (ODbL)",
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
+        "scenes_in_window": 110,
+        "scenes_under_30pct_cloud": 16,
+        "count_capped": false,
+        "pages_fetched": 2,
+        "latest_scene": {
+          "id": "S2A_30UWF_20261226_1_L2A",
+          "datetime": "2026-12-26T11:26:04.603000Z",
+          "cloud_cover": 99.999762,
+          "platform": "sentinel-2a"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2A_30UWF_20261203_0_L2A",
+          "datetime": "2026-12-03T11:16:12.780000Z",
+          "cloud_cover": 0.064648,
+          "platform": "sentinel-2a"
+        }
+      }
     },
     "severfield-lostock": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
     },
     "severfield-bellary": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
     },
     "ibstock-atlas": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
     },
     "ibstock-nostell": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
     },
     "ibstock-eclipse-cebastone": {
-      "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      "status": "checked",
+      "geocoded": {
+        "lat": 52.6981034,
+        "lon": -1.3881778,
+        "matched": "Leicester Road, Ibstock, Ellistown, North West Leicestershire, Leicestershire, England, LE67 6HU, United Kingdom",
+        "source": "OpenStreetMap Nominatim (ODbL)",
+        "query": "Leicester Road, Ibstock, Leicestershire LE67 6HS, United Kingdom"
+      },
+      "lat": 52.6981034,
+      "lon": -1.3881778,
+      "point_source": "OpenStreetMap Nominatim (ODbL)",
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
+        "scenes_in_window": 107,
+        "scenes_under_30pct_cloud": 20,
+        "count_capped": false,
+        "pages_fetched": 2,
+        "latest_scene": {
+          "id": "S2A_30UWD_20261226_1_L2A",
+          "datetime": "2026-12-26T11:26:33.222000Z",
+          "cloud_cover": 99.999958,
+          "platform": "sentinel-2a"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2C_30UWD_20261121_0_L2A",
+          "datetime": "2026-11-21T11:16:36.751000Z",
+          "cloud_cover": 0.003381,
+          "platform": "sentinel-2c"
+        }
+      }
     },
     "forterra-desford": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
     },
     "forterra-wilnecote": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
     },
     "forterra-accrington": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
     },
     "sandur-deogiri-mines": {
       "status": "not_geocoded",
+      "reason_code": "linear_or_multi_site",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "sandur-vyasanakere-plant": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "fenghsin-houli-plant": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "tungho-taoyuan-plant": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "tungho-miaoli-plant": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "tungho-kaohsiung-jiaxing": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "tungho-kaohsiung-daye": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "tpipl-kaeng-khoi-cement": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "tpipl-rayong-petrochemical": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "tsth-nts-plant": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "tsth-scsc-plant": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "tsth-sisco-plant": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "cmsb-mambong-cement": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "cmsb-samalaju-phosphate": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "px-padcal-mine": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "px-silangan-project": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "at-toledo-mine": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "at-carmen-concentrator": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "ferbasa-pojuca-metallurgy": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "ferbasa-ipueira-mine": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "ferbasa-campo-formoso-mine": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "kepler-panambi-plant": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "kepler-campo-grande-plant": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "kepler-criciuma-plant": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "pacasmayo-pacasmayo-plant": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "pacasmayo-piura-plant": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "pacasmayo-rioja-plant": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "ppc-slurry-plant": {
-      "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      "status": "checked",
+      "lat": -25.81443,
+      "lon": 25.843734,
+      "point_source": "Global Energy Monitor wiki (exact WGS 84; PPC Slurry SLP physical address PPC Slurry, North West)",
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
+        "scenes_in_window": 22,
+        "scenes_under_30pct_cloud": 15,
+        "count_capped": false,
+        "pages_fetched": 1,
+        "latest_scene": {
+          "id": "S2C_35JLM_20261224_1_L2A",
+          "datetime": "2026-12-24T08:27:26.007000Z",
+          "cloud_cover": 53.571314,
+          "platform": "sentinel-2c"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2B_35JLM_20261030_0_L2A",
+          "datetime": "2026-10-30T08:27:28.358000Z",
+          "cloud_cover": 0,
+          "platform": "sentinel-2b"
+        }
+      }
     },
     "ppc-dwaalboom-plant": {
-      "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      "status": "checked",
+      "lat": -24.81289,
+      "lon": 26.832972,
+      "point_source": "Global Energy Monitor wiki (exact WGS 84; PPC Dwaalboom SLP physical address PPC Schoongezicht Farm, Dwaalboom)",
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
+        "scenes_in_window": 22,
+        "scenes_under_30pct_cloud": 15,
+        "count_capped": false,
+        "pages_fetched": 1,
+        "latest_scene": {
+          "id": "S2C_35JMN_20261224_0_L2A",
+          "datetime": "2026-12-24T08:27:10.827000Z",
+          "cloud_cover": 97.313154,
+          "platform": "sentinel-2c"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2B_35JMN_20261129_0_L2A",
+          "datetime": "2026-11-29T08:27:12.588000Z",
+          "cloud_cover": 0,
+          "platform": "sentinel-2b"
+        }
+      }
     },
     "ppc-de-hoek-plant": {
-      "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      "status": "checked",
+      "lat": -32.942376,
+      "lon": 18.761619,
+      "point_source": "Global Energy Monitor wiki (exact WGS 84; PPC De Hoek SLP physical address PPC De Hoek Factory, De Hoek)",
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
+        "scenes_in_window": 23,
+        "scenes_under_30pct_cloud": 15,
+        "count_capped": false,
+        "pages_fetched": 1,
+        "latest_scene": {
+          "id": "S2B_34HBJ_20261225_0_L2A",
+          "datetime": "2026-12-25T08:49:41.013000Z",
+          "cloud_cover": 0.022351,
+          "platform": "sentinel-2b"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2B_34HBJ_20261225_0_L2A",
+          "datetime": "2026-12-25T08:49:41.013000Z",
+          "cloud_cover": 0.022351,
+          "platform": "sentinel-2b"
+        }
+      }
     },
     "ppc-riebeeck-plant": {
-      "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      "status": "checked",
+      "lat": -33.317393,
+      "lon": 18.84611,
+      "point_source": "Global Energy Monitor wiki (exact WGS 84; PPC Riebeeck SLP physical address Ongegund Farm, Riebeek-West)",
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
+        "scenes_in_window": 48,
+        "scenes_under_30pct_cloud": 31,
+        "count_capped": false,
+        "pages_fetched": 1,
+        "latest_scene": {
+          "id": "S2B_34HBJ_20261225_0_L2A",
+          "datetime": "2026-12-25T08:49:41.013000Z",
+          "cloud_cover": 0.022351,
+          "platform": "sentinel-2b"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2B_34HCJ_20261205_0_L2A",
+          "datetime": "2026-12-05T08:49:38.575000Z",
+          "cloud_cover": 0.000299,
+          "platform": "sentinel-2b"
+        }
+      }
     },
     "afrimat-demaneng-mine": {
       "status": "not_geocoded",
+      "reason_code": "region_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "afrimat-jenkins-mine": {
       "status": "not_geocoded",
+      "reason_code": "region_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "afrimat-nkomati-anthracite-mine": {
       "status": "not_geocoded",
+      "reason_code": "region_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "afrimat-glenover-project": {
       "status": "not_geocoded",
+      "reason_code": "region_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "afrimat-integrated-cement-plant": {
       "status": "not_geocoded",
+      "reason_code": "region_only",
       "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
     },
     "kardemir-karabuk-steelworks": {
       "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      "reason_code": "published_address_not_resolved",
+      "note": "Official Kardemir contact page gives the Karabük works address (Fabrika Sahası 78170 Merkez / Karabük); OpenStreetMap Nominatim returned no match, so the asset is not geocoded."
     },
     "kardemir-karabuk-coke-plant": {
       "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      "reason_code": "published_address_not_resolved",
+      "note": "Official Kardemir contact page gives the Karabük works address (Fabrika Sahası 78170 Merkez / Karabük); OpenStreetMap Nominatim returned no match, so the asset is not geocoded."
     },
     "kardemir-karabuk-rail-profile-mill": {
       "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      "reason_code": "published_address_not_resolved",
+      "note": "Official Kardemir contact page gives the Karabük works address (Fabrika Sahası 78170 Merkez / Karabük); OpenStreetMap Nominatim returned no match, so the asset is not geocoded."
     },
     "kardemir-karabuk-railway-wheel-plant": {
       "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: the filing gives the location but no coordinates; not geocoded."
+      "reason_code": "published_address_not_resolved",
+      "note": "Official Kardemir contact page gives the Karabük works address (Fabrika Sahası 78170 Merkez / Karabük); OpenStreetMap Nominatim returned no match, so the asset is not geocoded."
     },
     "cognor-stalowa-wola-steelworks": {
-      "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: the filing gives the street address but no coordinates; recorded without coordinates and not geocoded."
+      "status": "checked",
+      "lat": 50.553025,
+      "lon": 22.049997,
+      "point_source": "Official site map / contact page GPS directions for the HSJ Stalowa Wola works loading yard",
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
+        "scenes_in_window": 54,
+        "scenes_under_30pct_cloud": 10,
+        "count_capped": false,
+        "pages_fetched": 1,
+        "latest_scene": {
+          "id": "S2A_34UEB_20261226_1_L2A",
+          "datetime": "2026-12-26T09:46:23.552000Z",
+          "cloud_cover": 99.999547,
+          "platform": "sentinel-2a"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2A_34UEB_20261027_1_L2A",
+          "datetime": "2026-10-27T09:46:31.786000Z",
+          "cloud_cover": 1.43629,
+          "platform": "sentinel-2a"
+        }
+      }
     },
     "cognor-gliwice-steelworks": {
       "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: the filing gives the street address but no coordinates; recorded without coordinates and not geocoded."
+      "reason_code": "published_address_not_resolved",
+      "note": "Published street address in the 2025 consolidated financial statements (ul. Anny Jagielonki 47, 44-109 Gliwice); OpenStreetMap Nominatim returned no match, so the asset is not geocoded."
     },
     "cognor-krakow-rolling-mill": {
-      "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: the filing gives the street address but no coordinates; recorded without coordinates and not geocoded."
+      "status": "checked",
+      "geocoded": {
+        "lat": 50.0786698,
+        "lon": 20.0902189,
+        "matched": "ArcelorMittal Oddział w Krakowie, 1, Ujastek, Krzesławice, Wzgórza Krzesławickie, Kraków, województwo małopolskie, 31-752, Polska",
+        "source": "OpenStreetMap Nominatim (ODbL)",
+        "query": "Ujastek 1, Kraków, Poland"
+      },
+      "lat": 50.0786698,
+      "lon": 20.0902189,
+      "point_source": "OpenStreetMap Nominatim (ODbL)",
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
+        "scenes_in_window": 52,
+        "scenes_under_30pct_cloud": 15,
+        "count_capped": false,
+        "pages_fetched": 1,
+        "latest_scene": {
+          "id": "S2A_34UDA_20261226_1_L2A",
+          "datetime": "2026-12-26T09:46:43.748000Z",
+          "cloud_cover": 99.96677,
+          "platform": "sentinel-2a"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2B_34UDA_20261023_0_L2A",
+          "datetime": "2026-10-23T09:56:39.893000Z",
+          "cloud_cover": 0.004261,
+          "platform": "sentinel-2b"
+        }
+      }
     },
     "cognor-siemianowice-rolling-mill": {
-      "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: the filing gives the street address but no coordinates; recorded without coordinates and not geocoded."
+      "status": "checked",
+      "geocoded": {
+        "lat": 50.2897754,
+        "lon": 19.0423626,
+        "matched": "8, Pawła Stalmacha, Sadzawki, Centrum, Siemianowice Śląskie, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 40-959, Polska",
+        "source": "OpenStreetMap Nominatim (ODbL)",
+        "query": "Pawła Stalmacha 8, Siemianowice Śląskie, Poland"
+      },
+      "lat": 50.2897754,
+      "lon": 19.0423626,
+      "point_source": "OpenStreetMap Nominatim (ODbL)",
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
+        "scenes_in_window": 50,
+        "scenes_under_30pct_cloud": 19,
+        "count_capped": false,
+        "pages_fetched": 1,
+        "latest_scene": {
+          "id": "S2B_33UYR_20261222_0_L2A",
+          "datetime": "2026-12-22T09:56:48.310000Z",
+          "cloud_cover": 99.926978,
+          "platform": "sentinel-2b"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2C_33UYR_20260928_0_L2A",
+          "datetime": "2026-09-28T09:56:47.731000Z",
+          "cloud_cover": 0.772894,
+          "platform": "sentinel-2c"
+        }
+      }
     },
     "cognor-katowice-om-szopienice-nonferrous-plant": {
-      "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: the filing gives the street address but no coordinates; recorded without coordinates and not geocoded."
+      "status": "checked",
+      "geocoded": {
+        "lat": 50.2572437,
+        "lon": 19.1013529,
+        "matched": "24, Księdza majora Karola Woźniaka, Wilhelmina, Szopienice, Szopienice-Burowiec, Katowice, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 40-389, Polska",
+        "source": "OpenStreetMap Nominatim (ODbL)",
+        "query": "Księdza Karola Woźniaka 24, Katowice, Poland"
+      },
+      "lat": 50.2572437,
+      "lon": 19.1013529,
+      "point_source": "OpenStreetMap Nominatim (ODbL)",
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
+        "scenes_in_window": 86,
+        "scenes_under_30pct_cloud": 30,
+        "count_capped": false,
+        "pages_fetched": 1,
+        "latest_scene": {
+          "id": "S2A_33UYR_20261226_1_L2A",
+          "datetime": "2026-12-26T09:46:48.165000Z",
+          "cloud_cover": 99.076629,
+          "platform": "sentinel-2a"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2A_33UYR_20261017_0_L2A",
+          "datetime": "2026-10-17T09:47:00.247000Z",
+          "cloud_cover": 0.027603,
+          "platform": "sentinel-2a"
+        }
+      }
     },
     "cognor-wroclaw-zlomrex-scrap-yard": {
-      "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: the filing gives the street address but no coordinates; recorded without coordinates and not geocoded."
+      "status": "checked",
+      "geocoded": {
+        "lat": 51.1056939,
+        "lon": 17.0216585,
+        "matched": "Marszałka Józefa Piłsudskiego, Przedmieście Świdnickie, Wrocław, województwo dolnośląskie, 50-049, Polska",
+        "source": "OpenStreetMap Nominatim (ODbL)",
+        "query": "Piłsudskiego 49-57, Wrocław, Poland"
+      },
+      "lat": 51.1056939,
+      "lon": 17.0216585,
+      "point_source": "OpenStreetMap Nominatim (ODbL)",
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
+        "scenes_in_window": 52,
+        "scenes_under_30pct_cloud": 14,
+        "count_capped": false,
+        "pages_fetched": 1,
+        "latest_scene": {
+          "id": "S2B_33UXS_20261225_0_L2A",
+          "datetime": "2026-12-25T10:06:34.468000Z",
+          "cloud_cover": 98.581737,
+          "platform": "sentinel-2b"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2B_33UXS_20261115_0_L2A",
+          "datetime": "2026-11-15T10:06:33.196000Z",
+          "cloud_cover": 0.028305,
+          "platform": "sentinel-2b"
+        }
+      }
     },
     "cognor-jap-bystrice-graphite-plant": {
       "status": "checked",
@@ -633,8 +1055,8 @@
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-27",
-        "window_end": "2026-12-26",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
         "scenes_in_window": 75,
         "scenes_under_30pct_cloud": 27,
         "count_capped": false,
@@ -661,8 +1083,8 @@
       "stac": {
         "collection": "sentinel-2-l2a",
         "provider": "Element 84 Earth Search STAC (AWS), free open data",
-        "window_start": "2026-09-27",
-        "window_end": "2026-12-26",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
         "scenes_in_window": 50,
         "scenes_under_30pct_cloud": 19,
         "count_capped": false,
@@ -683,146 +1105,332 @@
     },
     "elvalhalcor-elval-oinofyta-rolling": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
     },
     "elvalhalcor-symetal-oinofyta-foil": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
     },
     "elvalhalcor-symetal-mandra-converting": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
     },
     "elvalhalcor-elval-colour-agios-thomas": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
     },
     "elvalhalcor-anoxal-agios-thomas": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
     },
     "elvalhalcor-viomal-nea-artaki": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
     },
     "elvalhalcor-vepal-thiva": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
     },
     "elvalhalcor-halcor-oinofyta-casting": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
     },
     "elvalhalcor-halcor-oinofyta-tubes": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
     },
     "elvalhalcor-halcor-oinofyta-extrusion": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
     },
     "elvalhalcor-sofia-med-sofia": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
     },
     "elvalhalcor-epirus-metalworks-pogoni": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
     },
     "elvalhalcor-halcor-ntt-oinofyta": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
     },
     "elvalhalcor-hc-isitma-gebze": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
     },
     "elvalhalcor-nedzink-budel-dorplein": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
     },
     "najran-cement-sultana-plant": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives Al Mandafin Centre and Yadamah Governorate but no coordinates; recorded without coordinates and not geocoded."
     },
     "najran-cement-akfah-grinding-unit": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives Aakfah Centre but no coordinates; recorded without coordinates and not geocoded."
     },
     "sinai-cement-el-arish-plant": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: the filing gives El Arish and North Sinai Governorate but no coordinates; recorded without coordinates and not geocoded."
     },
     "beta-glass-agbara-guinea-plant": {
       "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: the filing gives Agbara and Ogun State but no coordinates; recorded without coordinates and not geocoded."
+      "reason_code": "published_address_not_resolved",
+      "note": "Published plant address in the 2025 annual report (KM 32, Lagos Badagry Express Road, Agbara Industrial Estate, Ogun State); OpenStreetMap Nominatim returned no match, so the plant is not geocoded."
     },
     "beta-glass-ughelli-delta-plant": {
       "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: the filing gives Ughelli and Delta State but no coordinates; recorded without coordinates and not geocoded."
+      "reason_code": "published_address_not_resolved",
+      "note": "Published plant address in the 2025 annual report (KM 17, Warri-Patani Road, Ughelli, Delta State); OpenStreetMap Nominatim returned no match, so the plant is not geocoded."
     },
     "vetropack-boffalora-glassworks": {
-      "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      "status": "checked",
+      "geocoded": {
+        "lat": 45.466497,
+        "lon": 8.8498688,
+        "matched": "Via Magenta, Boffalora sopra Ticino, Milano, Lombardia, 20013, Italia",
+        "source": "OpenStreetMap Nominatim (ODbL)",
+        "query": "Via Magenta 94, 20010 Boffalora sopra Ticino, Italy"
+      },
+      "lat": 45.466497,
+      "lon": 8.8498688,
+      "point_source": "OpenStreetMap Nominatim (ODbL)",
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
+        "scenes_in_window": 26,
+        "scenes_under_30pct_cloud": 10,
+        "count_capped": false,
+        "pages_fetched": 1,
+        "latest_scene": {
+          "id": "S2C_32TMR_20261226_0_L2A",
+          "datetime": "2026-12-26T10:28:19.036000Z",
+          "cloud_cover": 27.098733,
+          "platform": "sentinel-2c"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2C_32TMR_20261206_0_L2A",
+          "datetime": "2026-12-06T10:28:17.087000Z",
+          "cloud_cover": 0.014954,
+          "platform": "sentinel-2c"
+        }
+      }
     },
     "vetropack-hum-na-sutli-glassworks": {
-      "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      "status": "checked",
+      "geocoded": {
+        "lat": 46.2172566,
+        "lon": 15.6986673,
+        "matched": "Hum na Sutli, Općina Hum na Sutli, Krapinsko-zagorska županija, 49231, Hrvatska",
+        "source": "OpenStreetMap Nominatim (ODbL)",
+        "query": "Hum na Sutli 203, 49231 Hum na Sutli, Croatia"
+      },
+      "lat": 46.2172566,
+      "lon": 15.6986673,
+      "point_source": "OpenStreetMap Nominatim (ODbL)",
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
+        "scenes_in_window": 53,
+        "scenes_under_30pct_cloud": 17,
+        "count_capped": false,
+        "pages_fetched": 1,
+        "latest_scene": {
+          "id": "S2B_33TWM_20261225_0_L2A",
+          "datetime": "2026-12-25T10:07:50.116000Z",
+          "cloud_cover": 61.012846,
+          "platform": "sentinel-2b"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2A_33TWM_20260930_0_L2A",
+          "datetime": "2026-09-30T09:58:05.021000Z",
+          "cloud_cover": 0.002227,
+          "platform": "sentinel-2a"
+        }
+      }
     },
     "vetropack-kremsmuenster-glassworks": {
-      "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      "status": "checked",
+      "geocoded": {
+        "lat": 48.0560222,
+        "lon": 14.1408654,
+        "matched": "27, Kremsegger Straße, Au, Kremsmünster, Bezirk Kirchdorf, Oberösterreich, 4550, Österreich",
+        "source": "OpenStreetMap Nominatim (ODbL)",
+        "query": "Kremsegger Strasse 27, 4550 Kremsmünster, Austria"
+      },
+      "lat": 48.0560222,
+      "lon": 14.1408654,
+      "point_source": "OpenStreetMap Nominatim (ODbL)",
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
+        "scenes_in_window": 54,
+        "scenes_under_30pct_cloud": 7,
+        "count_capped": false,
+        "pages_fetched": 1,
+        "latest_scene": {
+          "id": "S2A_33UVP_20261225_1_L2A",
+          "datetime": "2026-12-25T10:17:18.098000Z",
+          "cloud_cover": 99.868184,
+          "platform": "sentinel-2a"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2B_33UVP_20261006_0_L2A",
+          "datetime": "2026-10-06T10:07:22.978000Z",
+          "cloud_cover": 0.015408,
+          "platform": "sentinel-2b"
+        }
+      }
     },
     "tubacex-tti-llodio-plant": {
-      "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      "status": "checked",
+      "geocoded": {
+        "lat": 43.1355427,
+        "lon": -2.9686655,
+        "matched": "8, Irukurutzeta kalea, Industrialdea, Santa Cruz de Llodio, Larrazabal-Gardea, Laudio / Llodio, Aiarako kuadrilla, Araba / Álava, Euskadi, 01400, España",
+        "source": "OpenStreetMap Nominatim (ODbL)",
+        "query": "Tres Cruces 8, 01400 Llodio, Álava, Spain"
+      },
+      "lat": 43.1355427,
+      "lon": -2.9686655,
+      "point_source": "OpenStreetMap Nominatim (ODbL)",
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
+        "scenes_in_window": 104,
+        "scenes_under_30pct_cloud": 18,
+        "count_capped": false,
+        "pages_fetched": 2,
+        "latest_scene": {
+          "id": "S2B_30TVN_20261226_0_L2A",
+          "datetime": "2026-12-26T11:19:22.293000Z",
+          "cloud_cover": 32.932451,
+          "platform": "sentinel-2b"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2A_30TWN_20261014_1_L2A",
+          "datetime": "2026-10-14T11:19:27.292000Z",
+          "cloud_cover": 0.016088,
+          "platform": "sentinel-2a"
+        }
+      }
     },
     "tubacex-tti-amurrio-plant": {
       "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      "reason_code": "published_address_not_resolved",
+      "note": "Published plant address in the 2025 annual report company directory (Polígono Industrial Saratxo, 01470 Amurrio); OpenStreetMap Nominatim returned no match, so the plant is not geocoded."
     },
     "tubacex-sber-ternitz-plant": {
       "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      "reason_code": "published_address_not_resolved",
+      "note": "Published plant address in the 2025 annual report company directory (Rohrstrasse 1, A-2630 Ternitz); OpenStreetMap Nominatim returned no match, so the plant is not geocoded."
     },
     "cembre-brescia-plant": {
-      "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      "status": "checked",
+      "geocoded": {
+        "lat": 45.5087871,
+        "lon": 10.2766492,
+        "matched": "Via Serenissima, Buffalora - Bettole, Zona Est, Brescia, Lombardia, 25135, Italia",
+        "source": "OpenStreetMap Nominatim (ODbL)",
+        "query": "Via Serenissima 9, 25135 Brescia, Italy"
+      },
+      "lat": 45.5087871,
+      "lon": 10.2766492,
+      "point_source": "OpenStreetMap Nominatim (ODbL)",
+      "stac": {
+        "collection": "sentinel-2-l2a",
+        "provider": "Element 84 Earth Search STAC (AWS), free open data",
+        "window_start": "2026-09-28",
+        "window_end": "2026-12-27",
+        "scenes_in_window": 108,
+        "scenes_under_30pct_cloud": 45,
+        "count_capped": false,
+        "pages_fetched": 2,
+        "latest_scene": {
+          "id": "S2C_32TNR_20261226_0_L2A",
+          "datetime": "2026-12-26T10:28:15.287000Z",
+          "cloud_cover": 81.107092,
+          "platform": "sentinel-2c"
+        },
+        "lowest_cloud_scene": {
+          "id": "S2C_32TNR_20261206_0_L2A",
+          "datetime": "2026-12-06T10:28:13.342000Z",
+          "cloud_cover": 0.005657,
+          "platform": "sentinel-2c"
+        }
+      }
     },
     "cembre-curdworth-factory": {
       "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      "reason_code": "published_address_not_resolved",
+      "note": "Published site address on Cembre's locations page (Dunton Park, Kingsbury Road, Curdworth B76 9EB); OpenStreetMap Nominatim returned no match, so the plant is not geocoded."
     },
     "conpet-ticleni-ploiesti-pipeline": {
       "status": "not_geocoded",
+      "reason_code": "linear_or_multi_site",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
     },
     "conpet-cartojani-ploiesti-pipeline": {
       "status": "not_geocoded",
+      "reason_code": "linear_or_multi_site",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
     },
     "conpet-constanta-sud-station": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
     },
     "kakuzi-makuyu-estate": {
       "status": "not_geocoded",
-      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+      "reason_code": "published_address_not_resolved",
+      "note": "Published registered office in the annual report (Main Office, Punda Milia Road, Makuyu); OpenStreetMap Nominatim returned no match, so the estate is not geocoded."
     },
     "kakuzi-kaboswa-tea-estate": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
     },
     "fauji-cement-jhang-bahtar-plant": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
     },
     "fauji-cement-wah-plant": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
     },
     "fauji-cement-nizampur-plant": {
       "status": "not_geocoded",
+      "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
     }
   }
