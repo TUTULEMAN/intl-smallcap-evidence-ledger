@@ -151,7 +151,7 @@ function collectNames(ast, src) {
     iifeBody.body.forEach((st) => walk(st, true));
     if (iifeBody.params) iifeBody.params.forEach((p) => addPat(p, { top: true }));
   } else walk(ast, true);
-  const excludeExtra = new Set(["h", "html", "obs", "assetBits", "linkRow", "st", "coords", "geoNote", "pointHtml", "matchedHtml", "btn", "tabsHtml", "rest", "kv", "hash", "one"]);
+  const excludeExtra = new Set(["h", "html", "obs", "assetBits", "linkRow", "st", "coords", "geoNote", "pointHtml", "matchedHtml", "btn", "tabsHtml", "rest", "kv", "hash", "one", "checkedCount", "commit", "companies", "companyId", "companyIds", "hits", "link", "list", "listed", "local", "pipelineCount", "query", "sf", "si", "sr", "ss", "ticker", "w"]);
   const names = [];
   for (const [name, opts] of declared) {
     if (excludeExtra.has(name)) continue;

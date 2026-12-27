@@ -2,6 +2,8 @@
 (function () {
   "use strict";
 
+  const STAC_SEARCH_URL = "https://earth-search.aws.element84.com/v1/search";
+
   const DECISIONS = [
     { key: "Enter", q: "Is this orphan quality before coverage and perception normalise, at a price offering the required three-year bear and base return?" },
     { key: "Hold", q: "Is quality persisting, reinvention real, capital allocation aligned, and governance not leaking value from minorities?" },
@@ -761,7 +763,7 @@
       const monthDetails = `<details class="pf-months" data-pf-asset="${esc(a.id)}">
         <summary>Monthly strip: scenes vs clear scenes · latest clear ${latestClear ? `<span data-pf="data/physical_checks.json" data-pd="${esc(ckPath(a.id, "stac.latest_clear_date"))}">${esc(latestClear)}</span>` : "none in the window"}</summary>
         <div class="pf-strip" role="img" aria-label="Monthly Sentinel-2 scenes and clear scenes for ${esc(a.name)}">${strip}</div>
-        <div class="pf-legend"><span><i class="pf-key pf-key-total"></i>scenes</span><span><i class="pf-key pf-key-clear"></i>clear scenes</span><span class="pf-src">Source: <a href="${esc(a.source)}" target="_blank" rel="noopener noreferrer">cited asset source ↗</a> · <a href="https://earth-search.aws.element84.com/v1/search" target="_blank" rel="noopener noreferrer">Earth Search STAC ↗</a></span></div>
+        <div class="pf-legend"><span><i class="pf-key pf-key-total"></i>scenes</span><span><i class="pf-key pf-key-clear"></i>clear scenes</span><span class="pf-src">Source: <a href="${esc(a.source)}" target="_blank" rel="noopener noreferrer">cited asset source ↗</a> · <a href="${STAC_SEARCH_URL}" target="_blank" rel="noopener noreferrer">Earth Search STAC ↗</a></span></div>
       </details>`;
       obs = `<div class="obs">
         <div><span class="k">STATUS:</span> free Sentinel-2 L2A scenes exist over the registered point</div>
