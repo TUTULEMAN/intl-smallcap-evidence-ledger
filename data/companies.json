@@ -2703,6 +2703,54 @@
           "snippet": "Associated Companies, undertakings and related parties. (Parent Company) 1,638,724,338 66.8091%"
         }
       ]
+    },
+    {
+      "id": "vicat",
+      "name": "Vicat",
+      "local_name": "Vicat",
+      "ticker": "VCT",
+      "exchange": "Euronext Paris",
+      "country": "France",
+      "region": "Europe",
+      "sector": "Cement and aggregates",
+      "lifecycle": "Mature / cyclical",
+      "lifecycle_state": "in-universe",
+      "market_cap": {
+        "value": "2,956.57",
+        "unit": "EUR m",
+        "as_of": "2026-12-24",
+        "source": "https://stockanalysis.com/quote/epa/VCT/",
+        "note": "Derived from the Vicat Half Year Financial Report 2026 share capital note and a 24 December 2026 quote: 44,900,000 issued shares less 373,353 treasury shares at 30 June 2026 = 44,526,647 shares; 44,526,647 x EUR 66.40 = EUR 2,956,569,360.80 = EUR 2,956.57 million (rounded). Quote from stockanalysis.com/quote/epa/VCT/ read on 27 December 2026: third-party delayed quote page showing 66.40 EUR at Dec 24, 2026, 2:00 PM CET and previous close 66.20. No official Euronext market-capitalisation figure was used.",
+        "value_check": {
+          "price_local": 66.4,
+          "price_as_of": "2026-12-24",
+          "share_count": 44526647,
+          "rounding_m": 0.01
+        }
+      },
+      "share_count": {
+        "value": 44526647,
+        "unit": "shares",
+        "as_of": "2026-06-30",
+        "source": "https://www.vicat.com/sites/default/files/2026-07/20260729_Half_Year_Financial_Report_2026.pdf",
+        "note": "Vicat Half Year Financial Report 2026 share capital note: 44,900,000 fully paid-up ordinary shares of EUR 4 each, including 373,353 treasury shares at 30 June 2026 (369,612 at 31 December 2025); 44,900,000 - 373,353 = 44,526,647 shares. The company is owned and controlled by the Parfininco holding company."
+      },
+      "free_float": {
+        "value": null,
+        "source": "https://www.vicat.com/sites/default/files/2026-03/Universal%20Registration%20Document%202025.pdf",
+        "note": "not found in free filing: the Universal Registration Document 2025 and Half Year Financial Report 2026 do not state a free-float percentage; the URD shareholding table reports the family-controlled block and public shareholders separately but no free-float figure is published."
+      },
+      "thesis": "Vicat is a family-controlled French cement, aggregates and ready-mix group whose French industrial base includes the Montalieu cement plant and the Enieu quarry in Isère. The case depends on French construction demand, energy and clinker costs, and capital discipline under Parfininco control.",
+      "kill_criteria": [
+        "Kill if the next annual report reports a second consecutive decline in cement and aggregates volumes or an EBITDA margin below the prior year's level.",
+        "Kill if net debt exceeds 3.0 times EBITDA in any annual report, or the dividend is cut without a documented debt-reduction plan.",
+        "Kill if the Enieu quarry permit is not renewed, the Montalieu cement plant is permanently sold or its clinker capacity is cut, or a related-party transaction at Parfininco disadvantages minority shareholders."
+      ],
+      "assets": [
+        "vicat-montalieu-cement-plant",
+        "vicat-enieu-quarry"
+      ],
+      "not_verified": "Vicat's market capitalisation is derived from the H1 2026 share count and a third-party delayed quote, not an official Euronext market-capitalisation figure. The annual and half-year reports do not state a free-float percentage; the URD reports the shareholder categories instead. No coordinates are published for the Montalieu plant or the Enieu quarry, so both assets are not geocoded. No dedicated Euronext suspension or takeover notice was checked for this entry."
     }
   ]
 }

@@ -4344,13 +4344,23 @@
       "status": "not_geocoded",
       "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "vicat-montalieu-cement-plant": {
+      "status": "not_geocoded",
+      "reason_code": "locality_only",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "vicat-enieu-quarry": {
+      "status": "not_geocoded",
+      "reason_code": "locality_only",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
     }
   },
   "coverage": {
-    "total": 110,
+    "total": 112,
     "checked": 32,
-    "unchecked": 78,
-    "checked_share_pct": 29.1,
+    "unchecked": 80,
+    "checked_share_pct": 28.6,
     "failing_checks": 0,
     "by_asset_type": [
       {
@@ -4363,9 +4373,9 @@
       {
         "asset_type": "Cement plant",
         "checked": 2,
-        "unchecked": 1,
-        "total": 3,
-        "checked_pct": 66.7
+        "unchecked": 2,
+        "total": 4,
+        "checked_pct": 50.0
       },
       {
         "asset_type": "Manganese ore mine",
@@ -4830,6 +4840,13 @@
         "checked_pct": 0.0
       },
       {
+        "asset_type": "Hard-rock quarry",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
         "asset_type": "Integrated cement plant with 4 horizontal kilns (3 clinker, 1 lime) and 3 cement mills",
         "checked": 0,
         "unchecked": 1,
@@ -5105,6 +5122,13 @@
         "checked_pct": 0.0
       },
       {
+        "country": "France",
+        "checked": 0,
+        "unchecked": 2,
+        "total": 2,
+        "checked_pct": 0.0
+      },
+      {
         "country": "Kenya",
         "checked": 0,
         "unchecked": 2,
@@ -5151,9 +5175,9 @@
       {
         "region": "Europe",
         "checked": 20,
-        "unchecked": 34,
-        "total": 54,
-        "checked_pct": 37.0
+        "unchecked": 36,
+        "total": 56,
+        "checked_pct": 35.7
       },
       {
         "region": "South Africa",
@@ -5276,7 +5300,7 @@
     ],
     "classification": {
       "label": "low diversity",
-      "reason": "Low diversity: 20 of 32 checked assets (62.5%) use one point source, OpenStreetMap Nominatim (ODbL), above half; only 32 of 110 registered assets (29.1%) are checked at all and 78 are ungeocoded.",
+      "reason": "Low diversity: 20 of 32 checked assets (62.5%) use one point source, OpenStreetMap Nominatim (ODbL), above half; only 32 of 112 registered assets (28.6%) are checked at all and 80 are ungeocoded.",
       "dominant_source": {
         "source": "OpenStreetMap Nominatim (ODbL)",
         "checked": 20,

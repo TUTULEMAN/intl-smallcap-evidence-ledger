@@ -2214,6 +2214,28 @@
         }
       ],
       "unchecked_reason": "locality_only"
+    },
+    {
+      "id": "vicat-montalieu-cement-plant",
+      "company_id": "vicat",
+      "name": "Montalieu cement plant",
+      "location": "Montalieu-Vercieu, Isère, France",
+      "asset_type": "Cement plant",
+      "source": "https://www.vicat.com/sites/default/files/2026-03/Universal%20Registration%20Document%202025.pdf",
+      "source_note": "Vicat Universal Registration Document 2025 describes Montalieu as the Group's main cement plant in France, with one dry-process kiln, first built in 1922 in the Isère department. No coordinates are published in the report; the plant is recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "unchecked_reason": "locality_only"
+    },
+    {
+      "id": "vicat-enieu-quarry",
+      "company_id": "vicat",
+      "name": "Enieu quarry",
+      "location": "Bouvesse-Quirieu, Charette and Montalieu-Vercieu, Isère, France",
+      "asset_type": "Hard-rock quarry",
+      "source": "https://data.geopf.fr/annexes/gpu/documents/DU_38054/f29850f8cdeb88473234dea34ae8858a/38054_info_surf_10_20260303.pdf",
+      "source_note": "Isère prefectoral order published on data.geopf.fr names the quarry dite d'Enieu, Société VICAT, in the communes of Bouvesse-Quirieu, Charette and Montalieu-Vercieu, and authorises VICAT to work a hard-rock quarry there. The document is dated 19 December 2018 in Grenoble. No coordinates are given; the quarry is recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "unchecked_reason": "locality_only"
     }
   ]
 }

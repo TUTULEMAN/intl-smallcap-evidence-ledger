@@ -6133,6 +6133,54 @@
           "snippet": "long term equity investment of Rs 21,197 million in Attock Cement of Pakistan Limited (ACPL) representing 46.02% equity stake in ACPL"
         }
       ]
+    },
+    {
+      "id": "E110",
+      "company_id": "vicat",
+      "event_type": "Annual report filing: Universal Registration Document 2025",
+      "category": "Operations and assets",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-03-10",
+      "date_as_of": "Filing date stated in the document for the French version filed with the AMF; PDF fetched and checked 2026-12-27",
+      "title_original": "Universal Registration Document 2025 including the Annual Financial Report",
+      "summary_en": "Vicat filed its annual Universal Registration Document with the AMF, setting out its cement, aggregates and ready-mix businesses, the Montalieu cement plant and a family-controlled shareholding structure headed by Parfininco.",
+      "magnitude_text": "Annual report filing; no percentage magnitude stated in this row.",
+      "magnitude_pct": null,
+      "magnitude_basis": "No percentage magnitude stated in the annual report filing",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "PDF fetched and checked on 2026-12-27. The document states the French version was filed with the AMF on 10 March 2026; the share capital section reports 44,900,000 shares of EUR 4 each including 369,612 treasury shares at 31 December 2025, and the shareholding table reports the family-controlled block and public shareholders. Montalieu is described as the Group's main cement plant in France, with one dry-process kiln first built in 1922.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.vicat.com/sites/default/files/2026-03/Universal%20Registration%20Document%202025.pdf",
+      "source_type": "Company Universal Registration Document (AMF filing, PDF)",
+      "extra_sources": []
+    },
+    {
+      "id": "E111",
+      "company_id": "vicat",
+      "event_type": "Half-year financial report 2026",
+      "category": "Financial results",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-07-29",
+      "date_as_of": "Publication date on the results release (29 July 2026) and PDF creation date; PDF fetched and checked 2026-12-27",
+      "title_original": "Half Year Financial Report 30 June 2026",
+      "summary_en": "Vicat published its half-year financial report for the first half of the year, reporting sales growth and confirming its full-year guidance; the report also sets out the shares in issue and treasury shares.",
+      "magnitude_text": "Half-year report publication; no percentage magnitude stated in this row.",
+      "magnitude_pct": null,
+      "magnitude_basis": "No percentage magnitude stated in the half-year report row",
+      "magnitude_derived": false,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "PDF fetched and checked on 2026-12-27. The report is dated 29 July 2026 in the results release; the share capital note reports 44,900,000 shares of EUR 4 each including 373,353 treasury shares at 30 June 2026 (369,612 at 31 December 2025), and states that the company is owned and controlled by Parfininco.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.vicat.com/sites/default/files/2026-07/20260729_Half_Year_Financial_Report_2026.pdf",
+      "source_type": "Company half-year financial report (PDF)",
+      "extra_sources": []
     }
   ]
 }
