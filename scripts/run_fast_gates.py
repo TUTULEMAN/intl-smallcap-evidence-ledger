@@ -99,7 +99,10 @@ def main():
             summary.append(f"Failing line: {r['line']}")
     print("")
     print("\n".join(summary))
-    print(f"run_fast_gates.py: {'PASS' if not failed else 'FAIL'} ({len(results) - len(failed)}/{len(results)} gates passed)")
+    if failed:
+        print(f"run_fast_gates.py: FAIL ({len(failed)} of {len(results)} gates failed)")
+    else:
+        print(f"run_fast_gates.py: PASS (all {len(results)} gates passed)")
     md = ["## Fast gates", "", "| Gate | Exit | Result |", "| --- | --- | --- |"]
     for r in results:
         md.append(f"| `{r['name']}` | {r['code']} | {'PASS' if r['code'] == 0 else 'FAIL'} |")

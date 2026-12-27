@@ -42,6 +42,12 @@ Order in the default mode:
 If a doc figure no longer matches, the script prints the doc line, the old value
 and the new value, does not rewrite the doc, and exits 1.
 
+When a check fails, the headline is that check's own FAIL line, never an
+"N checks passed" tally. When run_fast_gates.py fails, refresh prints each
+named failing gate and its own FAIL: lines, skips PROOF ... red line: FAIL:
+lines from passing mutation proofs, caps the list at eight lines per gate and
+states how many lines were left out.
+
 With --update-doc, it rewrites only the figure substrings that changed in
 docs/WALKTHROUGH.md (all other text stays byte-identical) and then runs the checks.
 
@@ -101,6 +107,35 @@ def run_cmd(cmd, env=None, timeout=900):
     return p.returncode, (p.stdout or "") + (p.stderr or "")
 
 
+FAIL_LINE_LIMIT = 8
+PROOF_RED_LINE_RE = re.compile(r"^PROOF .* red line: FAIL:")
+GATE_START_RE = re.compile(r"^=== GATE (.+) ===$")
+GATE_EXIT_RE = re.compile(r"^=== EXIT (-?\d+) (.+) ===$")
+PASSED_TALLY_RE = re.compile(r"\b\d+\s+checks?\s+passed\b", re.I)
+
+
+def is_proof_red_line(line):
+    return bool(PROOF_RED_LINE_RE.match(line.strip()))
+
+
+def is_passed_tally(line):
+    return bool(PASSED_TALLY_RE.search(line))
+
+
+def failure_headline(out, fallback="failed"):
+    """Pick a failure headline, never a proof red line or an N checks passed tally."""
+    lines = [ln.strip() for ln in out.splitlines() if ln.strip()]
+    for s in reversed(lines):
+        if is_proof_red_line(s) or is_passed_tally(s):
+            continue
+        if re.search(r"(^|\s)FAIL(\s|:|$)|FAIL \[|DOC MISMATCH|Traceback", s):
+            return s
+    for s in lines:
+        if not is_proof_red_line(s) and not is_passed_tally(s):
+            return s
+    return fallback
+
+
 def summary_line(out, fallback="ok"):
     for line in out.splitlines():
         if line.startswith("check_audit_pass6.py: PASS") or line.startswith("check_audit_pass6.py: FAIL"):
@@ -133,6 +168,89 @@ def summary_line(out, fallback="ok"):
             return s
     lines = [l.strip() for l in out.splitlines() if l.strip()]
     return lines[-1] if lines else fallback
+
+
+def parse_failed_gates(out):
+    """Parse run_fast_gates.py output into (gate_name, exit_code, fail_lines)."""
+    sections = []
+    cur_name = None
+    cur_lines = []
+    cur_code = None
+    for raw in out.splitlines():
+        s = raw.strip()
+        m = GATE_START_RE.match(s)
+        if m:
+            if cur_name is not None:
+                sections.append((cur_name, cur_code, cur_lines))
+            cur_name = m.group(1)
+            cur_lines = []
+            cur_code = None
+            continue
+        m = GATE_EXIT_RE.match(s)
+        if m and cur_name is not None:
+            cur_code = int(m.group(1))
+            sections.append((cur_name, cur_code, cur_lines))
+            cur_name = None
+            cur_lines = []
+            continue
+        if cur_name is not None:
+            cur_lines.append(raw)
+    if cur_name is not None:
+        sections.append((cur_name, cur_code, cur_lines))
+    failed = []
+    for name, code, lines in sections:
+        if code in (None, 0):
+            continue
+        fails = []
+        for raw in lines:
+            s = raw.strip()
+            if not s or is_proof_red_line(s):
+                continue
+            if "FAIL:" in s:
+                fails.append(s)
+        if not fails:
+            fails = [
+                raw.strip() for raw in lines
+                if raw.strip() and not is_proof_red_line(raw.strip()) and "FAIL" in raw.strip()
+            ]
+        failed.append((name, code, fails))
+    return failed
+
+
+def print_failure_details(name, out):
+    """Print the failing gate's own FAIL lines, skipping proof red lines and capping the list."""
+    if name == "run_fast_gates.py":
+        failed_gates = parse_failed_gates(out)
+        if failed_gates:
+            for gate_name, gate_code, lines in failed_gates:
+                print(f"    failing gate: {gate_name} (exit {gate_code})")
+                shown = lines[:FAIL_LINE_LIMIT]
+                for line in shown:
+                    print("      " + line)
+                if not lines:
+                    print("      (gate printed no FAIL line)")
+                omitted = len(lines) - len(shown)
+                if omitted:
+                    print(f"      ... {omitted} more FAIL line(s) left out for {gate_name}")
+            return
+    bad = []
+    for raw in out.splitlines():
+        s = raw.strip()
+        if not s or is_proof_red_line(s):
+            continue
+        if "FAIL" in s or "DOC MISMATCH" in s or "Traceback" in s or s.startswith("Error"):
+            bad.append(s)
+    if bad:
+        shown = bad[:FAIL_LINE_LIMIT]
+        for line in shown:
+            print("    " + line)
+        omitted = len(bad) - len(shown)
+        if omitted:
+            print(f"    ... {omitted} more failing line(s) left out")
+        return
+    tail = [l.strip() for l in out.splitlines() if l.strip() and not is_proof_red_line(l)][-3:]
+    for line in tail:
+        print("    " + line)
 
 
 def require_jsdom(node_path):
@@ -375,15 +493,10 @@ def run_all_checks(node_path):
             ok = code == 0
         results.append({"name": name, "code": code, "out": out, "ok": ok, "note": note})
         extra = f" (tolerated: {note})" if (ok and note) else ""
-        print(f"  {name}: exit {code}{'' if ok else ' FAIL'}{extra} | {summary_line(out)}")
+        headline = summary_line(out) if ok else failure_headline(out)
+        print(f"  {name}: exit {code}{'' if ok else ' FAIL'}{extra} | {headline}")
         if not ok:
-            bad = [l.strip() for l in out.splitlines() if ("FAIL" in l or "DOC MISMATCH" in l or "Traceback" in l or l.strip().startswith("Error"))]
-            for line in bad[:8]:
-                print("    " + line)
-            if not bad:
-                tail = [l.strip() for l in out.splitlines() if l.strip()][-3:]
-                for line in tail:
-                    print("    " + line)
+            print_failure_details(name, out)
 
     bundle_ok = False
     for name, cmd in check_commands(node_path):
