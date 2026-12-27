@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Verify provenance stamps for every rendered figure in Smallcap Codex.
 
-The browser runner (scripts/live_figures_runner.js) renders all 15 views,
+The browser runner (scripts/live_figures_runner.js) renders all 16 views,
 collects every visible numeric token, and reports the provenance stamp
 attributes attached to each figure (view, label, token, data-prov, data-file,
 data-sha256, data-field, data-fetched).
 
 This check fails when:
   * a rendered figure has no provenance stamp,
-  * a stamped file path is not one of the six allowed data files or does not exist,
+  * a stamped file path is not one of the seven allowed data files or does not exist,
   * a stamp or provenance record sha256 does not match the committed data file,
   * a stamped field path is not present in its source data file and is not a
     declared derived value in data/provenance.json,
@@ -77,6 +77,7 @@ ALLOWED_FILES = [
     "data/physical_checks.json",
     "data/site.json",
     "data/ipo_pipeline.json",
+    "data/freshness.json",
 ]
 MISSING = object()
 BUILD_FILE = "data/provenance_build.json"
@@ -172,12 +173,16 @@ def fetched_dates():
     site_as_of = site.get("as_of")
     ipo = load_data("data/ipo_pipeline.json")
     ipo_as_of = ipo.get("as_of")
+    freshness = load_data("data/freshness.json")
+    freshness_as_of = freshness.get("as_of") or freshness.get("today")
     if not isinstance(checks_as_of, str) or not checks_as_of:
         raise ValueError("data/physical_checks.json has no as_of timestamp")
     if not isinstance(site_as_of, str) or not site_as_of:
         raise ValueError("data/site.json has no as_of date")
     if not isinstance(ipo_as_of, str) or not ipo_as_of:
         raise ValueError("data/ipo_pipeline.json has no as_of date")
+    if not isinstance(freshness_as_of, str) or not freshness_as_of:
+        raise ValueError("data/freshness.json has no as_of date")
     return {
         "data/evidence.json": research,
         "data/companies.json": research,
@@ -185,6 +190,7 @@ def fetched_dates():
         "data/physical_checks.json": checks_as_of,
         "data/site.json": site_as_of,
         "data/ipo_pipeline.json": ipo_as_of,
+        "data/freshness.json": freshness_as_of,
     }
 
 
@@ -361,7 +367,7 @@ def validate_derived(prov, docs):
         rounding = entry.get("rounding")
         spec = entry.get("spec")
         if file not in ALLOWED_FILES:
-            failures.append(("bad derived", f'field="{q(key)}" expected="one of the six allowed data files" actual="{q(file)}"'))
+            failures.append(("bad derived", f'field="{q(key)}" expected="one of the seven allowed data files" actual="{q(file)}"'))
             continue
         if not isinstance(formula, str) or not formula.strip():
             failures.append(("bad derived", f'field="{q(key)}" expected="a plain-word formula" actual="{q(formula)}"'))
@@ -535,7 +541,7 @@ def field_problem(file, field, docs, derived):
             )
         return "ok", "", None, None
     if file not in docs:
-        return "missing", 'expected="one of the six existing data files" actual="path does not exist or is not allowed"', "an allowed data file", file
+        return "missing", 'expected="one of the seven existing data files" actual="path does not exist or is not allowed"', "an allowed data file", file
     value = resolve_path(docs[file], field)
     if value is MISSING:
         return (
@@ -654,7 +660,7 @@ def validate(prov, runner_data, require_expected_bindings=True):
         if rec.get("id") != fid:
             fail("wrong id", f'figure="{q(fid)}" field="id" expected="{q(fid)}" actual="{q(rec.get("id"))}"')
         if file not in ALLOWED_FILES or not (ROOT / str(file)).is_file():
-            fail("missing file", f'figure="{q(fid)}" file="{q(file)}" expected="one of the six existing data files"')
+            fail("missing file", f'figure="{q(fid)}" file="{q(file)}" expected="one of the seven existing data files"')
             continue
         if sha != current[file]["sha256"]:
             fail(
@@ -700,6 +706,7 @@ def validate(prov, runner_data, require_expected_bindings=True):
     figure_tokens = [t for t in tokens if t.get("figure")]
     counts["figures"] = len(figure_tokens)
     view_names = {
+        "freshness": "Freshness",
         "changed": "What changed", "dec-Enter": "Decision view: Enter", "dec-Hold": "Decision view: Hold",
         "dec-Add": "Decision view: Add", "dec-Trim": "Decision view: Trim", "dec-Exit": "Decision view: Exit",
         "ledger": "Evidence Ledger", "ledger-filtered-Enter": "Evidence Ledger (filtered Enter)",
@@ -728,7 +735,7 @@ def validate(prov, runner_data, require_expected_bindings=True):
         if prov_file not in ALLOWED_FILES or not (ROOT / prov_file).is_file():
             fail(
                 "missing file",
-                f'{base} file="{q(prov_file)}" expected="one of the six existing data files" actual="path does not exist or is not allowed"',
+                f'{base} file="{q(prov_file)}" expected="one of the seven existing data files" actual="path does not exist or is not allowed"',
             )
             stamp_ok = False
         else:
@@ -1039,7 +1046,7 @@ def validate_static(prov, docs, fixture):
                     f'figure="{q(fid)}" file="{file}" field="fetched" expected="{current[file]["fetched"]}" actual="{q(rec.get("fetched"))}"',
                 )
         elif current:
-            fail("missing file", f'figure="{q(fid)}" file="{q(file)}" expected="one of the six existing data files"')
+            fail("missing file", f'figure="{q(fid)}" file="{q(file)}" expected="one of the seven existing data files"')
     if not isinstance(fixture, dict):
         fail("static fixture", 'expected="a saved DOM snapshot object in tests/fixtures/dom_snapshot.json" actual="not an object"')
         return failures, counts

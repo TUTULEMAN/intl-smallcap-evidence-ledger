@@ -436,3 +436,29 @@ tr:hover td{background:#1a110c}
 .co-ev .chip{white-space:normal;overflow-wrap:anywhere;min-width:0;max-width:100%}
 .co-ev-head>span{min-width:0;max-width:100%}
 .co-ev .ev-foot .mono{white-space:normal;overflow-wrap:anywhere;word-break:break-word}
+
+/* Freshness view: counts first, then stale / unknown / oldest rows and windows. */
+.freshness .freshness-count-head{font-size:13px;margin:12px 0 6px;color:var(--muted);font-family:var(--mono);letter-spacing:.04em;text-transform:uppercase}
+.freshness .freshness-bands{grid-template-columns:repeat(5,minmax(0,1fr))}
+.freshness .freshness-statuses{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:10px}
+.freshness .freshness-band .l,.freshness .freshness-status .l{overflow-wrap:anywhere}
+.freshness .fresh-unknown .v{color:var(--warn)}
+.freshness .fresh-stale .v{color:#ff8f6b}
+.freshness .freshness-table{width:100%;border-collapse:collapse;margin:8px 0 14px;min-width:760px}
+.freshness .freshness-table th,.freshness .freshness-table td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;font-size:12px;vertical-align:top;overflow-wrap:anywhere}
+.freshness .freshness-table th{font-family:var(--mono);font-size:10.5px;color:var(--muted);white-space:nowrap}
+.freshness .freshness-row .fr-company,.freshness .freshness-row .fr-source{min-width:140px;max-width:260px}
+.freshness .freshness-row .fr-source a{overflow-wrap:anywhere}
+.freshness .freshness-muted{color:var(--dim)}
+.freshness .freshness-pin{color:var(--accent)}
+.freshness .freshness-limits{margin-top:8px}
+.freshness .empty{text-align:left;font-family:var(--mono);font-size:12px;line-height:1.5;padding:14px 16px;overflow-wrap:anywhere}
+@media(max-width:700px){
+  .freshness .freshness-bands{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .freshness .freshness-statuses{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .freshness .freshness-table{min-width:0;table-layout:fixed}
+  .freshness .freshness-table th,.freshness .freshness-table td{padding:5px 4px;font-size:11px;word-break:break-word}
+  .freshness .freshness-row .fr-company,.freshness .freshness-row .fr-source{min-width:0;max-width:none}
+  .freshness .freshness-table th:nth-child(2),.freshness .freshness-table td:nth-child(2){display:none}
+  .freshness .table-wrap{overflow-x:visible}
+}

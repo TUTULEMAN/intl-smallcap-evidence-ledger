@@ -8,9 +8,9 @@ const { chromium } = require(process.env.LIVE_PLAYWRIGHT || "playwright");
 const ROOT = process.argv[2];
 const OFFLINE_PATH = process.argv[3] || "";
 const PROVENANCE_BOOTSTRAP = process.env.LIVE_PROVENANCE_BOOTSTRAP || "";
-const DATA_FILES = ["data/site.json", "data/companies.json", "data/evidence.json", "data/assets.geo.json", "data/physical_checks.json", "data/ipo_pipeline.json"];
-const VIEWS = ["changed", "dec-Enter", "dec-Hold", "dec-Add", "dec-Trim", "dec-Exit", "ledger", "universe", "pipeline", "exited", "contracts", "monday", "exceptions", "physical", "ipo-pipeline"];
-const VIEW_NAMES = { changed: "What changed", "dec-Enter": "Decision view: Enter", "dec-Hold": "Decision view: Hold", "dec-Add": "Decision view: Add", "dec-Trim": "Decision view: Trim", "dec-Exit": "Decision view: Exit", ledger: "Evidence Ledger", universe: "Universe", pipeline: "Pipeline", exited: "Exited", "ledger-filtered-Enter": "Evidence Ledger (filtered Enter)", "ledger-filtered-country": "Evidence Ledger (filtered country)", "ledger-filtered-text": "Evidence Ledger (filtered text)", "ledger-filtered-decision-country": "Evidence Ledger (filtered decision and country)", "ledger-filtered-decision-text": "Evidence Ledger (filtered decision and text)", "ledger-filtered-country-text": "Evidence Ledger (filtered country and text)", "ledger-filtered-combined": "Evidence Ledger (filtered decision, country and text)", contracts: "Thesis contracts", monday: "Monday pack", exceptions: "Daily exceptions", physical: "Physical Reality", "ipo-pipeline": "IPO pipeline" };
+const DATA_FILES = ["data/site.json", "data/companies.json", "data/evidence.json", "data/assets.geo.json", "data/physical_checks.json", "data/ipo_pipeline.json", "data/freshness.json"];
+const VIEWS = ["changed", "dec-Enter", "dec-Hold", "dec-Add", "dec-Trim", "dec-Exit", "ledger", "universe", "pipeline", "exited", "contracts", "monday", "exceptions", "physical", "ipo-pipeline", "freshness"];
+const VIEW_NAMES = { changed: "What changed", "dec-Enter": "Decision view: Enter", "dec-Hold": "Decision view: Hold", "dec-Add": "Decision view: Add", "dec-Trim": "Decision view: Trim", "dec-Exit": "Decision view: Exit", ledger: "Evidence Ledger", universe: "Universe", pipeline: "Pipeline", exited: "Exited", "ledger-filtered-Enter": "Evidence Ledger (filtered Enter)", "ledger-filtered-country": "Evidence Ledger (filtered country)", "ledger-filtered-text": "Evidence Ledger (filtered text)", "ledger-filtered-decision-country": "Evidence Ledger (filtered decision and country)", "ledger-filtered-decision-text": "Evidence Ledger (filtered decision and text)", "ledger-filtered-country-text": "Evidence Ledger (filtered country and text)", "ledger-filtered-combined": "Evidence Ledger (filtered decision, country and text)", contracts: "Thesis contracts", monday: "Monday pack", exceptions: "Daily exceptions", physical: "Physical Reality", "ipo-pipeline": "IPO pipeline", freshness: "Freshness" };
 const FILTER_STATES = [
   { name: "Enter", view: "ledger-filtered-Enter", decision: "Enter", country: "All", text: "" },
   { name: "country", view: "ledger-filtered-country", decision: "All", country: "India", text: "" },
@@ -92,6 +92,7 @@ const DATA = {
   assets: bundle["data/assets.geo.json"],
   checks: bundle["data/physical_checks.json"],
   ipo: bundle["data/ipo_pipeline.json"],
+  freshness: bundle["data/freshness.json"],
 };
 const appAst = acorn.parse(appSrc, { ecmaVersion: 2022, locations: true });
 
@@ -240,6 +241,7 @@ function __ensureIndex() {
   walk(D.assets, ["assets"]);
   walk(D.checks, ["checks"]);
   walk(D.ipo, ["ipo"]);
+  walk(D.freshness, ["freshness"]);
   var idmap = {};
   (D.evidence.rows || []).forEach(function (r, i) { idmap["row:" + r.id] = ["evidence", "rows", i]; });
   (D.companies || []).forEach(function (c, i) { idmap["company:" + c.id] = ["companies", i]; });
@@ -949,6 +951,7 @@ function escapeRegExp(s) {
     "data/assets.geo.json": DATA.assets,
     "data/physical_checks.json": DATA.checks,
     "data/ipo_pipeline.json": DATA.ipo,
+    "data/freshness.json": DATA.freshness,
   };
   const stringBindings = [];
   let stringBindingsChecked = 0;

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Live figure check for Smallcap Codex.
 
-Starts the site locally, loads it in headless Chromium, clicks all 15 views and
+Starts the site locally, loads it in headless Chromium, clicks all 16 views and
 collects every visible number with its view and label. Each rendered figure is
 traced back to data/*.json through the rendering code in app.js: the script
 serves an instrumented copy of app.js that records the source expression and
@@ -24,7 +24,7 @@ It also checks these standing rules:
     carries the third-party label on the page,
   * a capped scene count is never shown as exact (it must read "at least N"),
   * the owner line reads exactly "Max Le · Chicago, Illinois, USA",
-  * every one of the 15 views contains no phone number and no email address,
+  * every one of the 16 views contains no phone number and no email address,
     including tel: and mailto: links.
 
 Ignored elements (names, section numbers, narrative constants) are listed in

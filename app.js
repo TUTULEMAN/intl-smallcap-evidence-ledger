@@ -29,7 +29,8 @@
     triage: {},
     zoom: 1,
     expanded: "__first__",
-    unknownHash: ""
+    unknownHash: "",
+    freshnessToday: ""
   };
 
   let D = null; // loaded data
@@ -260,6 +261,105 @@
       else return null;
       return { c: c, score: score, idx: idx };
     }).filter(Boolean).sort((a, b) => b.score - a.score || a.idx - b.idx).map((x) => x.c);
+  }
+
+  function freshnessCompanyLink(r, i, base) {
+    const label = `<span data-pf="data/freshness.json" data-pd="${esc(base + "rows[" + i + "].company")}">${esc(r.company)}</span>`;
+    if (r.company_id) return `<a class="freshness-company" data-freshness-company="${esc(r.company_id)}" href="#company/${encodeURIComponent(r.company_id)}">${label}</a>`;
+    return `<span class="freshness-company-plain" data-freshness-company="">${label}</span>`;
+  }
+
+  function freshnessDateHtml(r, i, base) {
+    if (r.date) return `<span class="mono" data-pf="data/freshness.json" data-pd="${esc(base + "rows[" + i + "].date")}">${esc(r.date)}</span>`;
+    return `<span class="mono freshness-muted">No date</span>`;
+  }
+
+  function freshnessAgeHtml(r, i, base) {
+    if (r.age_days !== null && r.age_days !== undefined) return `<span data-pf="data/freshness.json" data-pd="${esc(base + "rows[" + i + "].age_days")}">${esc(r.age_days)}</span>`;
+    return `<span class="freshness-muted">unknown</span>`;
+  }
+
+  function freshnessRow(r, i, base) {
+    const p = (field) => esc(base + "rows[" + i + "]." + field);
+    return `<tr class="freshness-row" data-freshness-row="${esc(r.id)}" data-freshness-status="${esc(r.status)}">
+      <td class="fr-company">${freshnessCompanyLink(r, i, base)}</td>
+      <td class="fr-kind">${esc(r.kind)}</td>
+      <td class="fr-date">${freshnessDateHtml(r, i, base)}</td>
+      <td class="fr-age">${freshnessAgeHtml(r, i, base)} days</td>
+      <td class="fr-window"><span data-pf="data/freshness.json" data-pd="${p("window_days")}">${esc(r.window_days)}</span> days</td>
+      <td class="fr-status"><span class="chip fresh-${esc(r.status)}">${esc(r.status)}</span></td>
+      <td class="fr-source"><a href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer"><span data-pf="data/freshness.json" data-pd="${p("source_title")}">${esc(r.source_title)}</span> ↗</a></td>
+    </tr>`;
+  }
+
+  function freshnessRowsTable(tableId, rows, idxs, base) {
+    return `<div class="table-wrap"><table class="freshness-table" id="${tableId}"><thead><tr>
+      <th>Company</th><th>Kind</th><th>Date</th><th>Age</th><th>Window</th><th>Status</th><th>Source</th>
+    </tr></thead><tbody>${idxs.map((i) => freshnessRow(rows[i], i, base)).join("")}</tbody></table></div>`;
+  }
+
+  function freshnessWindowTable() {
+    return `<div class="table-wrap"><table class="freshness-table" id="freshness-window-table"><thead><tr>
+      <th>Kind</th><th>Window (days)</th><th>Reason</th>
+    </tr></thead><tbody>${D.freshness.window_table.map((win, idx) => `<tr data-freshness-kind="${esc(win.kind)}">
+      <td><span data-pf="data/freshness.json" data-pd="window_table[${idx}].kind">${esc(win.kind)}</span></td>
+      <td><span data-pf="data/freshness.json" data-pd="window_table[${idx}].days">${esc(win.days)}</span></td>
+      <td><span data-pf="data/freshness.json" data-pd="window_table[${idx}].reason">${esc(win.reason)}</span></td>
+    </tr>`).join("")}</tbody></table></div>`;
+  }
+
+  function viewFreshness() {
+    const isPinned = !!(STATE.freshnessToday && D.freshness.pinned && STATE.freshnessToday === D.freshness.pinned.today);
+    const F = isPinned ? D.freshness.pinned : D.freshness;
+    const base = isPinned ? "pinned." : "";
+    const rows = F.rows;
+    const staleIdx = [];
+    const unknownIdx = [];
+    const datedIdx = [];
+    rows.forEach((r, i) => {
+      if (r.status === "stale") staleIdx.push(i);
+      if (r.status === "unknown") unknownIdx.push(i);
+      if (r.date) datedIdx.push(i);
+    });
+    datedIdx.sort((a, b) => rows[a].date < rows[b].date ? -1 : rows[a].date > rows[b].date ? 1 : (rows[a].id < rows[b].id ? -1 : 1));
+    const oldestIdx = datedIdx.slice(0, D.freshness.oldest_limit);
+    const nothingSentence = D.site.freshness_nothing_stale || "";
+    const bandHtml = F.bands.map((b, idx) => `<div class="stat freshness-band" data-freshness-band="${esc(b.key)}"><div class="v"><span data-pf="data/freshness.json" data-pd="${base}bands[${idx}].count">${esc(b.count)}</span></div><div class="l"><span data-pf="data/freshness.json" data-pd="${base}bands[${idx}].label">${esc(b.label)}</span></div></div>`).join("");
+    const statusLabels = { fresh: "Fresh", stale: "Stale", unknown: "Unknown" };
+    const statusHtml = ["fresh", "stale", "unknown"].map((key) => `<div class="stat freshness-status fresh-${key}" data-freshness-status-card="${key}"><div class="v"><span data-pf="data/freshness.json" data-pd="${base}summary.status.${key}">${esc(F.summary.status[key])}</span></div><div class="l">${statusLabels[key]} rows</div></div>`).join("");
+    let h = `<section class="freshness" data-view-section="freshness">
+      <h1>Freshness</h1>
+      <h2 class="freshness-count-head">Rows by age band</h2>
+      <div class="stat-strip freshness-bands">${bandHtml}</div>
+      <h2 class="freshness-count-head">Rows by status</h2>
+      <div class="stat-strip freshness-statuses">${statusHtml}</div>`;
+    if (isPinned) {
+      h += `<p class="sub freshness-pin" id="freshness-pinned-note" data-freshness-pinned="true">Pinned no-stale scenario at <strong data-pf="data/freshness.json" data-pd="pinned.today">${esc(F.today)}</strong>. The default view uses today <strong data-pf="data/freshness.json" data-pd="today">${esc(D.freshness.today)}</strong>.</p>`;
+    } else {
+      h += `<p class="sub freshness-today">Ages are whole days from each row's own as-of date to <strong data-pf="data/freshness.json" data-pd="today">${esc(F.today)}</strong>. A row past its own kind's window is stale; a row with no date is unknown, and unknown is not stale.</p>`;
+    }
+    h += `<h2>Stale rows <span class="count"><span data-pf="data/freshness.json" data-pd="${base}summary.status.stale">${esc(F.summary.status.stale)}</span> stale</span></h2>`;
+    if (staleIdx.length) {
+      h += freshnessRowsTable("freshness-stale-table", rows, staleIdx, base);
+    } else {
+      h += `<div class="empty" id="freshness-nothing-stale" data-freshness-nothing-stale="true"><span data-pf="data/site.json" data-pd="freshness_nothing_stale">${esc(nothingSentence)}</span></div>`;
+    }
+    h += `<h2>Unknown rows <span class="count"><span data-pf="data/freshness.json" data-pd="${base}summary.status.unknown">${esc(F.summary.status.unknown)}</span> unknown</span></h2>`;
+    if (unknownIdx.length) {
+      h += freshnessRowsTable("freshness-unknown-table", rows, unknownIdx, base);
+    } else {
+      h += `<div class="empty">No row is missing a date; no unknown rows.</div>`;
+    }
+    h += `<h2>The <span data-pf="data/freshness.json" data-pd="oldest_limit">${esc(D.freshness.oldest_limit)}</span> oldest rows</h2>`;
+    if (oldestIdx.length) {
+      h += freshnessRowsTable("freshness-oldest-table", rows, oldestIdx, base);
+    } else {
+      h += `<div class="empty">No dated rows.</div>`;
+    }
+    h += `<h2>Refresh windows and reasons</h2>${freshnessWindowTable()}
+      <p class="limits freshness-limits">Refresh windows match the overview limits line. A figure past its own window is stale; a figure with no date is unknown, and unknown is not stale.</p>
+    </section>`;
+    return h;
   }
 
   function viewOverview() {
@@ -1083,7 +1183,7 @@
       h += `<button class="dec ${STATE.view === "dec-" + d.key ? "active" : ""}" data-view="dec-${d.key}">${d.key}</button>`;
     });
     h += `</span>`;
-    const rest = [["ledger", "Evidence Ledger"], ["universe", "Universe"], ["pipeline", "Pipeline"], ["exited", "Exited"], ["contracts", "Thesis contracts"], ["monday", "Monday pack"], ["exceptions", "Daily exceptions"], ["physical", "Physical Reality"], ["ipo-pipeline", "IPO pipeline"]];
+    const rest = [["freshness", "Freshness"], ["ledger", "Evidence Ledger"], ["universe", "Universe"], ["pipeline", "Pipeline"], ["exited", "Exited"], ["contracts", "Thesis contracts"], ["monday", "Monday pack"], ["exceptions", "Daily exceptions"], ["physical", "Physical Reality"], ["ipo-pipeline", "IPO pipeline"]];
     rest.forEach(([k, label]) => { h += `<button data-view="${k}" class="${STATE.view === k ? "active" : ""}">${label}</button>`; });
     return h;
   }
@@ -1105,6 +1205,7 @@
     const v = STATE.view;
     let html;
     if (v === "overview") html = viewOverview();
+    else if (v === "freshness") html = viewFreshness();
     else if (v === "company") html = viewCompany(STATE.companyId);
     else if (v === "company-not-found") html = viewCompanyNotFound(STATE.companyId);
     else if (v === "changed") html = viewChanged();
@@ -1218,7 +1319,7 @@
   }
 
   function validViews() {
-    return ["overview", "changed", "ledger", "universe", "pipeline", "exited", "contracts", "monday", "exceptions", "physical", "ipo-pipeline"].concat(DECISIONS.map((d) => "dec-" + d.key));
+    return ["overview", "freshness", "changed", "ledger", "universe", "pipeline", "exited", "contracts", "monday", "exceptions", "physical", "ipo-pipeline"].concat(DECISIONS.map((d) => "dec-" + d.key));
   }
 
   function ledgerHash() {
@@ -1236,10 +1337,21 @@
     if (location.hash !== h) history.replaceState(null, "", h);
   }
 
+  function freshnessHash() {
+    return "freshness" + (STATE.freshnessToday ? "?today=" + encodeURIComponent(STATE.freshnessToday) : "");
+  }
+
   function parseHash(raw) {
     const hash = String(raw || "").replace(/^#/, "");
     if (hash === "" || hash === "overview") {
       return { view: "overview", unknown: "", filters: null };
+    }
+    if (hash === "freshness") {
+      return { view: "freshness", unknown: "", filters: null, today: "" };
+    }
+    if (hash.indexOf("freshness?") === 0) {
+      const params = new URLSearchParams(hash.slice("freshness?".length));
+      return { view: "freshness", unknown: "", filters: null, today: params.get("today") || "" };
     }
     if (hash.indexOf("company/") === 0) {
       let companyId = hash.slice("company/".length);
@@ -1278,12 +1390,14 @@
     STATE.view = parsed.view;
     STATE.companyId = parsed.companyId || "";
     STATE.unknownHash = parsed.unknown;
+    STATE.freshnessToday = parsed.view === "freshness" ? String(parsed.today || "") : "";
   }
 
   function setView(v) {
     STATE.view = v;
     STATE.companyId = "";
     STATE.unknownHash = "";
+    STATE.freshnessToday = "";
     const target = "#" + (v === "ledger" ? ledgerHash() : v);
     if (location.hash !== target) history.replaceState(null, "", target);
     render();
@@ -1297,10 +1411,12 @@
       fetch("data/assets.geo.json").then((r) => r.json()),
       fetch("data/physical_checks.json").then((r) => r.json()),
       fetch("data/ipo_pipeline.json").then((r) => (r && r.ok !== false ? r.json() : null)).catch(() => null),
+      fetch("data/freshness.json").then((r) => (r && r.ok !== false ? r.json() : null)).catch(() => null),
       fetch("data/provenance.json").then((r) => (r && r.ok !== false ? r.json() : null)).catch(() => null),
       fetch("data/provenance_build.json").then((r) => (r && r.ok !== false ? r.json() : null)).catch(() => null)
-    ]).then(([site, comp, ev, assets, checks, ipoRaw, prov, build]) => {
+    ]).then(([site, comp, ev, assets, checks, ipoRaw, freshness, prov, build]) => {
       D = { site, companies: comp.companies, evidence: ev, assets, checks, ipo: ipoRaw || { as_of: "", note: "", rows: [] }, provenance: prov || null, provenanceBuild: build || null };
+      D.freshness = freshness || { schema: "", today: "", as_of: "", oldest_limit: 0, window_table: [], bands: [], summary: { bands: {}, status: {}, entries: { companies: {}, assets: {} } }, companies: [], assets: [], rows: [], pinned: null };
       D.assets.assets.forEach((a) => {
         const ch = (checks.assets || {})[a.id];
         if ((a.lat == null || a.lon == null) && ch && ch.lat != null) { a.lat = ch.lat; a.lon = ch.lon; }
@@ -1337,7 +1453,7 @@
   window.addEventListener("hashchange", () => {
     if (!D) return;
     const raw = location.hash;
-    const current = "#" + (STATE.view === "ledger" ? ledgerHash() : STATE.view === "company" ? "company/" + STATE.companyId : STATE.view);
+    const current = "#" + (STATE.view === "ledger" ? ledgerHash() : STATE.view === "company" ? "company/" + STATE.companyId : STATE.view === "freshness" ? freshnessHash() : STATE.view);
     if (raw === current && !STATE.unknownHash) return;
     applyHash(raw);
     render();

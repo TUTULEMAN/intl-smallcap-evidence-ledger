@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Declared derived values for Smallcap Codex provenance.
 
-Counts and rank scores are not scalar fields in the six source data files.
+Counts and rank scores are not scalar fields in the six source data files; freshness ages and counts are stored scalar fields in data/freshness.json.
 They are declared here as explicit derived values, written into
 data/provenance.json under "derived", and recomputed from the committed data
 when provenance is checked. Each declaration has a plain-word formula for the
