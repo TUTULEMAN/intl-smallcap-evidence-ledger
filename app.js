@@ -258,6 +258,90 @@
         <span>Build commit <a id="overview-build-commit-link" href="${commitBase}${esc(commit)}" target="_blank" rel="noopener noreferrer"><span id="overview-build-commit">${esc(commit)}</span></a></span>
       </div>
       <p class="limits" id="overview-limits" data-overview-limits>${esc(D.site.limits || "")}</p>
+      <h2>Companies <span class="count"><span data-pf="data/companies.json" data-pd="companies.length">${companies.length}</span> company pages</span></h2>
+      <div class="company-directory" id="company-directory">${companies.map((c) => `<a class="company-link" data-company-link="${esc(c.id)}" href="#company/${encodeURIComponent(c.id)}"><strong data-pf="data/companies.json" data-pd="${esc(coPath(c, "name"))}">${esc(c.name)}</strong> <span class="tick" data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.ticker)}</span> <span class="loc" data-pf="data/companies.json" data-pd="${esc(coPath(c, "country"))}">${esc(c.country)}</span></a>`).join("")}</div>
+    </section>`;
+  }
+
+  function companyEvidenceRow(r) {
+    const p = (field) => esc(evPath(r, field));
+    const link = `<a href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer"><span data-pf="data/evidence.json" data-pd="${p("source_type")}">${esc(r.source_type)}</span> ↗</a>`;
+    return `<div class="co-ev" data-evidence-id="${esc(r.id)}" data-evidence-date="${esc(r.date)}">
+      <div class="co-ev-head">
+        <span class="mono" data-pf="data/evidence.json" data-pd="${p("date")}">${esc(r.date)}</span>
+        <span class="chip" data-pf="data/evidence.json" data-pd="${p("event_type")}">${esc(r.event_type)}</span>
+        <span class="chip ${esc(r.thesis_effect)}">THESIS: <span data-pf="data/evidence.json" data-pd="${p("thesis_effect")}">${esc(String(r.thesis_effect || "").toUpperCase())}</span></span>
+        <span class="mono">${esc(r.id)}</span>
+      </div>
+      <div class="ev-title" data-pf="data/evidence.json" data-pd="${p("title_original")}">${esc(r.title_original)}</div>
+      <div class="ev-sum" data-pf="data/evidence.json" data-pd="${p("summary_en")}">${esc(r.summary_en)}</div>
+      <div class="ev-mag">MAGNITUDE: <span data-pf="data/evidence.json" data-pd="${p("magnitude_text")}">${esc(r.magnitude_text)}</span></div>
+      <div class="ev-foot">Source: ${link}${extraLinks(r)} · source URL <span class="mono">${esc(r.source_url)}</span></div>
+    </div>`;
+  }
+
+  function companyPipelineHistory(c) {
+    const rows = (D.ipo && Array.isArray(D.ipo.rows) ? D.ipo.rows : []).filter((r) => {
+      if (!r || typeof r !== "object") return false;
+      if (r.became_company_id === c.id) return true;
+      return !!(c.from_pipeline_id && r.id === c.from_pipeline_id);
+    });
+    if (!rows.length) {
+      return `<div class="empty" id="company-pipeline-empty" data-pipeline-count="0">No pipeline rows are linked to this company. A row would appear here when its became_company_id matches this company id or when the company names its from_pipeline_id.</div>`;
+    }
+    const cell = (r, field) => `<span data-pf="data/ipo_pipeline.json" data-pd="${esc(ipoPath(r, field))}">${esc(r[field] == null ? "" : r[field])}</span>`;
+    return `<div class="table-wrap"><table class="company-pipeline" id="company-pipeline-table">
+      <thead><tr><th>Pipeline row</th><th>State</th><th>Company</th><th>Exchange</th><th>Filing date</th><th>Size</th><th>Source</th></tr></thead>
+      <tbody>${rows.map((r) => {
+        const listed = r.became_company_id === c.id || (r.lifecycle_state && r.lifecycle_state !== "pipeline");
+        return `<tr data-pipeline-id="${esc(r.id)}" data-pipeline-state="${listed ? "listed" : "pipeline"}">
+          <td class="mono">${esc(r.id)}</td>
+          <td><span class="chip">${listed ? "LISTED" : "PIPELINE"}</span> ${cell(r, "lifecycle_state")}${r.became_company_id ? ` → <a href="#company/${encodeURIComponent(r.became_company_id)}">${cell(r, "became_company_id")}</a>` : ""}</td>
+          <td>${cell(r, "company")}</td>
+          <td>${cell(r, "exchange")}</td>
+          <td class="mono">${cell(r, "filing_date")}</td>
+          <td>${cell(r, "size_text")}</td>
+          <td><a href="${esc(r.source_url || "#")}" target="_blank" rel="noopener noreferrer">${cell(r, "source_title")} ↗</a><div class="small">${cell(r, "source_type")} · source date <span class="mono">${cell(r, "source_date")}</span></div></td>
+        </tr>`;
+      }).join("")}</tbody>
+    </table></div>`;
+  }
+
+  function viewCompany(companyId) {
+    const c = company(companyId);
+    if (!c) return viewCompanyNotFound(companyId);
+    const rows = D.evidence.rows.filter((r) => r.company_id === c.id);
+    const assets = (c.assets || []).map((id) => asset(id)).filter(Boolean);
+    const ident = (field) => `<span data-pf="data/companies.json" data-pd="${esc(coPath(c, field))}">${esc(c[field] == null ? "" : c[field])}</span>`;
+    const pipelineCount = (D.ipo && Array.isArray(D.ipo.rows) ? D.ipo.rows : []).filter((r) => r && (r.became_company_id === c.id || (c.from_pipeline_id && r.id === c.from_pipeline_id))).length;
+    return `<section class="company-page" data-company-id="${esc(c.id)}" data-company-view="company">
+      <div class="company-head">
+        <a class="back-link" href="#overview" id="company-back-link">← Back to overview</a>
+        <h1><span data-pf="data/companies.json" data-pd="${esc(coPath(c, "name"))}">${esc(c.name)}</span></h1>
+        <div class="company-identity" id="company-identity">
+          <strong>${ident("name")}</strong>${c.local_name ? ` · <span data-pf="data/companies.json" data-pd="${esc(coPath(c, "local_name"))}">${esc(c.local_name)}</span>` : ""} · ticker ${ident("ticker")} · ${ident("exchange")} · ${ident("country")} · ${ident("region")} · ${ident("sector")} · lifecycle ${ident("lifecycle")} · universe state ${ident("lifecycle_state")}
+        </div>
+      </div>
+      <div class="stat-strip">
+        <div class="stat"><div class="v"><span id="company-evidence-count" data-company-evidence-count="${rows.length}" title="Counted from data/evidence.json rows where company_id is ${esc(c.id)}">${rows.length}</span></div><div class="l">Evidence rows shown</div></div>
+        <div class="stat"><div class="v"><span id="company-asset-count" data-company-asset-count="${assets.length}">${assets.length}</span></div><div class="l">Registered physical assets</div></div>
+        <div class="stat"><div class="v"><span id="company-pipeline-count" data-company-pipeline-count="${pipelineCount}">${pipelineCount}</span></div><div class="l">Linked pipeline rows</div></div>
+      </div>
+      <h2>Evidence rows <span class="count"><span id="company-row-count" data-company-row-count="${rows.length}">${rows.length}</span> rows shown</span></h2>
+      <div class="small" id="company-count-note">Count of rows shown: <span id="company-row-count-inline">${rows.length}</span>, counted from data/evidence.json rows where company_id is <span class="mono">${esc(c.id)}</span>.</div>
+      ${rows.length ? `<div class="company-evidence-list" id="company-evidence-list">${rows.map(companyEvidenceRow).join("")}</div>` : `<div class="empty" id="company-evidence-empty">No evidence rows appear for this company in data/evidence.json.</div>`}
+      <h2>Physical assets <span class="count">${assets.length} registered</span></h2>
+      ${assets.length ? `<div class="asset-grid company-assets" id="company-assets">${assets.map(assetCard).join("")}</div>` : `<div class="empty" id="company-assets-empty">No physical assets are registered for this company.</div>`}
+      <h2>Pipeline history <span class="count">${pipelineCount} linked</span></h2>
+      ${companyPipelineHistory(c)}
+    </section>`;
+  }
+
+  function viewCompanyNotFound(companyId) {
+    return `<section class="company-page not-found" data-company-not-found="${esc(companyId)}" data-company-view="not-found">
+      <a class="back-link" href="#overview">← Back to overview</a>
+      <h1>Company not found</h1>
+      <div class="empty" id="company-not-found">No company matches “${esc(companyId)}”. No company in this ledger has that id; choose a company from the overview or search by name.</div>
     </section>`;
   }
 
@@ -989,6 +1073,8 @@
     const v = STATE.view;
     let html;
     if (v === "overview") html = viewOverview();
+    else if (v === "company") html = viewCompany(STATE.companyId);
+    else if (v === "company-not-found") html = viewCompanyNotFound(STATE.companyId);
     else if (v === "changed") html = viewChanged();
     else if (v.startsWith("dec-")) html = viewDecision(v.slice(4));
     else if (v === "ledger") html = viewLedger();
@@ -1003,7 +1089,7 @@
     else html = viewChanged();
     if (STATE.unknownHash) html = `<div class="panel"><div class="note">Unknown link. Showing What changed instead.</div></div>` + html;
     $("#view").innerHTML = html;
-    const sv = $("#status-view"); if (sv) sv.textContent = v.replace("dec-", "DECISION / ").replace(/-/g, " ").toUpperCase();
+    const sv = $("#status-view"); if (sv) sv.textContent = v === "company" ? "COMPANY / " + STATE.companyId : v.replace("dec-", "DECISION / ").replace(/-/g, " ").toUpperCase();
     bindView();
     stampViewProvenance();
     window.scrollTo(0, 0);
@@ -1092,6 +1178,11 @@
     if (hash === "" || hash === "overview") {
       return { view: "overview", unknown: "", filters: null };
     }
+    if (hash.indexOf("company/") === 0) {
+      let companyId = hash.slice("company/".length);
+      try { companyId = decodeURIComponent(companyId); } catch (e) { companyId = ""; }
+      return { view: "company", companyId: companyId, unknown: "", filters: null };
+    }
     if (hash === "ledger") {
       return { view: "ledger", unknown: "", filters: { decision: "All", country: "All", text: "" } };
     }
@@ -1103,8 +1194,17 @@
     return { view: "changed", unknown: hash, filters: null };
   }
 
-  function applyHash(raw) {
+  function resolveRoute(raw, companyIds) {
     const parsed = parseHash(raw);
+    if (parsed.view === "company" && !((companyIds || []).includes(parsed.companyId))) {
+      return { view: "company-not-found", companyId: parsed.companyId || "", unknown: "", filters: null };
+    }
+    return parsed;
+  }
+
+  function applyHash(raw) {
+    const parsed = resolveRoute(raw, D.companies.map((c) => c.id));
+    STATE.companyId = parsed.companyId || "";
     if (parsed.filters) {
       const countries = new Set(D.companies.map((c) => c.country));
       const decisions = new Set(["All"].concat(DECISIONS.map((d) => d.key)));
@@ -1174,7 +1274,7 @@
   window.addEventListener("hashchange", () => {
     if (!D) return;
     const raw = location.hash;
-    const current = "#" + (STATE.view === "ledger" ? ledgerHash() : STATE.view);
+    const current = "#" + (STATE.view === "ledger" ? ledgerHash() : STATE.view === "company" ? "company/" + STATE.companyId : STATE.view);
     if (raw === current && !STATE.unknownHash) return;
     applyHash(raw);
     render();
