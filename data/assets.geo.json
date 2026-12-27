@@ -43,8 +43,7 @@
       "asset_type": "Glass plant",
       "source": "https://www.yamamura.co.jp/company/branch.html",
       "source_note": "Official office and plant list.",
-      "geocode_query": "Harima-cho, Kako-gun, Hyogo, Japan",
-      "unchecked_reason": "locality_only"
+      "geocode_query": "Harima-cho, Kako-gun, Hyogo, Japan"
     },
     {
       "id": "toho-onahama",
@@ -79,8 +78,7 @@
       "asset_type": "Petrochemical / fibre plant",
       "source": "http://taekwang.co.kr/about/network_kr3.asp",
       "source_note": "Official plant network page.",
-      "geocode_query": "304 Saneop-ro, Nam-gu, Ulsan, South Korea",
-      "unchecked_reason": "locality_only"
+      "geocode_query": "304 Saneop-ro, Nam-gu, Ulsan, South Korea"
     },
     {
       "id": "dongkuk-dangjin",
@@ -90,8 +88,7 @@
       "asset_type": "Steel plate mill",
       "source": "https://www.dongkuk.com/ko/company/network",
       "source_note": "Official plant network page.",
-      "geocode_query": "Songak-eup, Dangjin, Chungcheongnam-do, South Korea",
-      "unchecked_reason": "locality_only"
+      "geocode_query": "Songak-eup, Dangjin, Chungcheongnam-do, South Korea"
     },
     {
       "id": "salzgitter-flachstahl",
@@ -113,8 +110,7 @@
       "asset_type": "Wire products plant / HQ",
       "source": "https://www.bekaert.com/content/dam/corporate/investors/ar25/Bekaert%20Annual%20Report%202025%20Document%20%2819%29.pdf",
       "source_note": "Annual Report 2025 registered office address.",
-      "geocode_query": "Bekaertstraat 2, 8550 Zwevegem, Belgium",
-      "unchecked_reason": "locality_only"
+      "geocode_query": "Bekaertstraat 2, 8550 Zwevegem, Belgium"
     },
     {
       "id": "heidelberg-wiesloch",
@@ -124,8 +120,7 @@
       "asset_type": "Printing press factory",
       "source": "https://www.heidelberg.com/global/en/about_heidelberg/company/production_sites/germany/wiesloch_walldorf/germany___wiesloch_walldorf.jsp",
       "source_note": "Official site page: largest printing press factory.",
-      "geocode_query": "Gutenbergring, 69168 Wiesloch, Germany",
-      "unchecked_reason": "locality_only"
+      "geocode_query": "Gutenbergring, 69168 Wiesloch, Germany"
     },
     {
       "id": "wackerneuson-reichertshofen",
@@ -135,8 +130,7 @@
       "asset_type": "Compact equipment plant",
       "source": "https://www.wackerneuson.co.uk/about-us/our-production-sites/reichertshofen-site",
       "source_note": "Official production site page: 102,000 square metre facility.",
-      "geocode_query": "Wackerstrasse 6, 85084 Reichertshofen, Germany",
-      "unchecked_reason": "locality_only"
+      "geocode_query": "Wackerstrasse 6, 85084 Reichertshofen, Germany"
     },
     {
       "id": "ponsse-vierema",
@@ -169,8 +163,7 @@
       "asset_type": "Steel plant engineering works",
       "source": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-10/20261007_190283.pdf",
       "source_note": "Corporate governance report 2026-10-07 lists registered office.",
-      "geocode_query": "Via Nazionale 41, 33042 Buttrio, Udine, Italy",
-      "unchecked_reason": "locality_only"
+      "geocode_query": "Via Nazionale 41, 33042 Buttrio, Udine, Italy"
     },
     {
       "id": "moil-balaghat",
