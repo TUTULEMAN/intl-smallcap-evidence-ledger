@@ -5,19 +5,31 @@ One command that cannot silently publish stale numbers.
 
 Order in the default mode:
   1. Fetch fresh free Sentinel-2 availability checks (scripts/fetch_physical_checks.py).
-  2. Rebuild the derived data the site reads (data/site.json as_of from the fresh check)
-     and build data/provenance.json from the rendered figures (build_provenance.py).
+  2. Rebuild the served derived data in dependency order:
+     - data/site.json as_of from the fresh physical check;
+     - data/provenance.json, data/provenance_build.json and the saved DOM fixtures
+       (build_provenance.py);
+     - data/freshness.json for the site as_of (build_freshness.py --today);
+     - data/companies/<id>.json, data/index.json, sitemap.xml and robots.txt
+       (build_exports.py).
+     data/derived_diff_allowlist.json is a reviewed input, not a generated file:
+     build_provenance.py runs check_derived_diff.py before writing and fails closed
+     on an unlisted derived move; check_derived_diff.py --validate-allowlist runs in
+     the blocking set. If freshness changes after the initial provenance build,
+     provenance and exports rebuild so their hashes cover the fresh freshness file.
   3. Run the blocking check set: build the single-file offline copy
      (make_offline_bundle.py), then validate_data.py, check_site.py,
-     check_doc_numbers.py, check_live_figures.py, check_provenance.py,
-     check_provenance.py --static, check_provenance.py --derived-only,
-     check_live_figures.py --offline, check_links.py --blocking (self-test and
-     allowlist validation only, no network), node --check app.js,
-     check_capped_rule.py, smoke_dom.js, check_ui_states.py (Playwright states),
-     check_audit_pass6.py static and browser modes, and check_audit_pass8.py
-     static and browser modes. Then run the slow network lane
-     check_links.py --slow. The slow lane reports every URL and is non-gating:
-     it may be red while the blocking set is green and a merge can proceed.
+     check_doc_numbers.py, check_physical_constants.py, check_live_figures.py,
+     check_provenance.py, check_provenance.py --static,
+     check_provenance.py --derived-only, check_links.py --blocking (self-test and
+     allowlist validation only, no network), check_capped_rule.py, check_freshness.py,
+     check_product_surface.py, check_live_figures.py --offline, node --check app.js,
+     smoke_dom.js, check_ui_states.py, check_freshness_ui.py (local URL),
+     check_product_ui.py, check_search_fields.py, check_audit_pass6.py static and
+     browser modes, and check_audit_pass8.py static and browser modes. Then run
+     the slow network lane check_links.py --slow. The slow lane reports every URL
+     and is non-gating: it may be red while the blocking set is green and a merge
+     can proceed.
   4. Compare every figure in docs/WALKTHROUGH.md with the fresh data.
 
 If a doc figure no longer matches, the script prints the doc line, the old value
@@ -40,6 +52,7 @@ wrong tolerated code fails only the slow lane report.
 Run:  python3 scripts/refresh.py [--update-doc]
 """
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -181,6 +194,36 @@ def build_provenance():
     return True
 
 
+def file_sha256(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest() if path.is_file() else None
+
+
+def build_freshness():
+    print("refresh.py: 2c/4 rebuild freshness", flush=True)
+    site = json.loads((ROOT / "data" / "site.json").read_text(encoding="utf-8"))
+    today = str(site.get("as_of") or "")[:10]
+    path = ROOT / "data" / "freshness.json"
+    before = file_sha256(path)
+    code, out = run_cmd([sys.executable, "scripts/build_freshness.py", "--today", today], timeout=180)
+    print(out.rstrip())
+    if code != 0:
+        print(f"refresh.py: FAIL build_freshness.py exit {code}")
+        return False, False
+    changed = file_sha256(path) != before
+    print(f"data/freshness.json: {'changed' if changed else 'unchanged'} (today={today})")
+    return True, changed
+
+
+def build_exports():
+    print("refresh.py: 2d/4 rebuild product surface exports", flush=True)
+    code, out = run_cmd([sys.executable, "scripts/build_exports.py"], timeout=180)
+    print(out.rstrip())
+    if code != 0:
+        print(f"refresh.py: FAIL build_exports.py exit {code}")
+        return False
+    return True
+
+
 def link_check_status(code, out):
     """Return (ok, tolerated_count, message) for the non-gating slow lane.
 
@@ -242,6 +285,19 @@ def run_smoke(node_path):
         srv.server_close()
 
 
+def run_local_url_check(cmd, timeout=300):
+    """Run a browser check that takes --url against this tree over local HTTP."""
+    port = free_port()
+    handler = partial(Quiet, directory=str(ROOT))
+    srv = ThreadingHTTPServer(("127.0.0.1", port), handler)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    try:
+        return run_cmd(cmd + ["--url", f"http://127.0.0.1:{port}/"], timeout=timeout)
+    finally:
+        srv.shutdown()
+        srv.server_close()
+
+
 def run_all_checks(node_path):
     print("refresh.py: 3/4 run checks", flush=True)
     results = []
@@ -276,6 +332,8 @@ def run_all_checks(node_path):
         ("check_provenance.py --derived-only", [sys.executable, "scripts/check_provenance.py", "--derived-only"]),
         ("check_links.py --blocking", [sys.executable, "scripts/check_links.py", "--blocking"]),
         ("check_derived_diff.py --validate-allowlist", [sys.executable, "scripts/check_derived_diff.py", "--validate-allowlist"]),
+        ("check_freshness.py", [sys.executable, "scripts/check_freshness.py"]),
+        ("check_product_surface.py", [sys.executable, "scripts/check_product_surface.py"]),
     ]:
         code, out = run_cmd(cmd, timeout=300)
         add(name, code, out)
@@ -315,6 +373,15 @@ def run_all_checks(node_path):
 
     code, out = run_cmd([sys.executable, "scripts/check_ui_states.py"], timeout=300)
     add("check_ui_states.py", code, out)
+
+    code, out = run_local_url_check([sys.executable, "scripts/check_freshness_ui.py"], timeout=300)
+    add("check_freshness_ui.py", code, out)
+
+    code, out = run_cmd([sys.executable, "scripts/check_product_ui.py"], timeout=360)
+    add("check_product_ui.py", code, out)
+
+    code, out = run_cmd([sys.executable, "scripts/check_search_fields.py"], timeout=240)
+    add("check_search_fields.py", code, out)
 
     code, out = run_cmd([sys.executable, "scripts/check_audit_pass6.py", "--mode", "static"], timeout=600)
     add("check_audit_pass6.py --mode static", code, out)
@@ -399,6 +466,17 @@ def run_refresh(args):
     as_of = rebuild_derived()
     if not build_provenance():
         return 1
+    freshness_ok, freshness_changed = build_freshness()
+    if not freshness_ok:
+        return 1
+    if not build_exports():
+        return 1
+    if freshness_changed:
+        print("refresh.py: freshness changed; rebuild provenance and exports with the fresh freshness file", flush=True)
+        if not build_provenance():
+            return 1
+        if not build_exports():
+            return 1
 
     if args.update_doc:
         # Rewrite only changed figures first, then run the whole check set once.
@@ -445,7 +523,13 @@ def run_refresh(args):
 
 
 def snapshot_committed_files():
-    files = sorted((ROOT / "data").glob("*.json")) + [DOC]
+    files = (
+        sorted((ROOT / "data").glob("*.json"))
+        + sorted((ROOT / "data" / "companies").glob("*.json"))
+        + [ROOT / "sitemap.xml", ROOT / "robots.txt", DOC,
+           ROOT / "tests" / "fixtures" / "dom_snapshot.json",
+           ROOT / "tests" / "fixtures" / "dom_snapshot_expected.json"]
+    )
     return {p: (p.read_bytes() if p.is_file() else None) for p in files}
 
 
