@@ -20,11 +20,12 @@ It then runs four mutation proofs, each red then restored byte-for-byte:
 `--today YYYY-MM-DD` runs the same computation for the run date (used by the
 weekly workflow): it prints band/status counts and the named stale threshold,
 exits 1 when the stale count is above the threshold, and never writes a data
-file.
+file. The gate value is DEFAULT_THRESHOLD (40); the optional --threshold flag
+exists for tests only and is never passed by the workflow.
 
 Run: python3 scripts/check_freshness.py
      python3 scripts/check_freshness.py --check-only
-     python3 scripts/check_freshness.py --today 2026-12-27 --threshold 40
+     python3 scripts/check_freshness.py --today 2026-12-27
 """
 import argparse
 import hashlib
@@ -502,7 +503,7 @@ def main():
     parser = argparse.ArgumentParser(description="Check freshness data and run the freshness gate.")
     parser.add_argument("--today", help="run the read-only computation for this YYYY-MM-DD run date")
     parser.add_argument("--threshold", type=int, default=DEFAULT_THRESHOLD,
-                        help=f"stale count threshold for --today mode (default {DEFAULT_THRESHOLD})")
+                        help=f"test-only override for the stale count threshold; the workflow and gates use the script default {DEFAULT_THRESHOLD}")
     parser.add_argument("--check-only", action="store_true", help="validate without mutation proofs")
     args = parser.parse_args()
     docs = fl.load_sources(ROOT)

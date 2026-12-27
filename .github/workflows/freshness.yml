@@ -3,8 +3,9 @@ name: Freshness
 # Weekly and on-demand read-only freshness check.
 # It runs the same shared computation as scripts/build_freshness.py with
 # --today set to the UTC run date. It never edits or commits a data file.
-# The stale threshold is named in the job environment and in the script output;
-# the job exits 1 when the stale count is above it.
+# The stale threshold is the check_freshness.py DEFAULT_THRESHOLD only: the
+# workflow passes no override, and the job exits 1 when the stale count is
+# above that default.
 on:
   schedule:
     - cron: "17 6 * * 1"
@@ -16,8 +17,6 @@ permissions:
 jobs:
   freshness:
     runs-on: ubuntu-latest
-    env:
-      STALE_THRESHOLD: "40"
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -30,5 +29,5 @@ jobs:
       - name: Compute freshness for the UTC run date (read only)
         run: |
           TODAY="$(date -u +%F)"
-          echo "Freshness run date: ${TODAY}; stale threshold: ${STALE_THRESHOLD}"
-          python3 scripts/check_freshness.py --today "$TODAY" --threshold "$STALE_THRESHOLD"
+          echo "Freshness run date: ${TODAY}; stale threshold: check_freshness.py default"
+          python3 scripts/check_freshness.py --today "$TODAY"
