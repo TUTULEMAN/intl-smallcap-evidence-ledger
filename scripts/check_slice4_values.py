@@ -188,10 +188,13 @@ def main():
     for i, old in enumerate(base_assets):
         if i >= len(cur_assets):
             break
-        if cur_assets[i] != old:
+        physical_keys = {"unchecked_reason", "unchecked_note", "geocode_query", "source_note", "coord_source", "coord_source_url", "lat", "lon"}
+        cur_core = {k: v for k, v in cur_assets[i].items() if k not in physical_keys} if isinstance(cur_assets[i], dict) else cur_assets[i]
+        old_core = {k: v for k, v in old.items() if k not in physical_keys}
+        if cur_core != old_core:
             fail(
                 f"data/assets.geo.json:assets[{i}]",
-                f"older asset id {old.get('id')!r} expected unchanged from {BASE}, actual changed (id={cur_assets[i].get('id') if isinstance(cur_assets[i], dict) else None!r})",
+                f"older asset id {old.get('id')!r} expected unchanged from {BASE} except Physical Reality fields, actual changed (id={cur_assets[i].get('id') if isinstance(cur_assets[i], dict) else None!r})",
             )
     expected_asset_ids = []
     for cid in extra_ids:
@@ -245,6 +248,30 @@ def main():
                     fail(
                         f"data/physical_checks.json:assets[{aid}]",
                         "expected point_source and a complete STAC availability result for a geocoded asset",
+                    )
+                continue
+            if ch.get("status") == "checked":
+                lat, lon = asset.get("lat"), asset.get("lon")
+                plat, plon = ch.get("lat"), ch.get("lon")
+                if not (isinstance(plat, (int, float)) and not isinstance(plat, bool) and isinstance(plon, (int, float)) and not isinstance(plon, bool)):
+                    fail(
+                        f"data/physical_checks.json:assets[{aid}]",
+                        f"expected numeric physical-check point for a checked asset, actual lat={plat!r} lon={plon!r}",
+                    )
+                if (lat not in (None, "") and lat != plat) or (lon not in (None, "") and lon != plon):
+                    fail(
+                        f"data/physical_checks.json:assets[{aid}]",
+                        f"expected physical-check point ({lat!r}, {lon!r}), actual ({plat!r}, {plon!r})",
+                    )
+                if not asset.get("coord_source") and not asset.get("geocode_query"):
+                    fail(
+                        f"data/assets.geo.json:assets[id={aid}]",
+                        "expected coord_source or geocode_query for a checked asset",
+                    )
+                if not ch.get("point_source") or not (ch.get("stac") or {}).get("latest_scene"):
+                    fail(
+                        f"data/physical_checks.json:assets[{aid}]",
+                        "expected point_source and a complete STAC availability result for a checked asset",
                     )
                 continue
             for key in ("lat", "lon", "lng", "latitude", "longitude", "coordinates"):

@@ -187,10 +187,13 @@ def main():
     for i, old in enumerate(base_assets):
         if i >= len(cur_assets):
             break
-        if cur_assets[i] != old:
+        physical_keys = {"unchecked_reason", "unchecked_note", "geocode_query", "source_note", "coord_source", "coord_source_url", "lat", "lon"}
+        cur_core = {k: v for k, v in cur_assets[i].items() if k not in physical_keys} if isinstance(cur_assets[i], dict) else cur_assets[i]
+        old_core = {k: v for k, v in old.items() if k not in physical_keys}
+        if cur_core != old_core:
             fail(
                 f"data/assets.geo.json:assets[{i}]",
-                f"older asset id {old.get('id')!r} expected unchanged from {BASE}, actual changed (id={cur_assets[i].get('id') if isinstance(cur_assets[i], dict) else None!r})",
+                f"older asset id {old.get('id')!r} expected unchanged from {BASE} except Physical Reality fields, actual changed (id={cur_assets[i].get('id') if isinstance(cur_assets[i], dict) else None!r})",
             )
     expected_asset_ids = []
     for cid in extra_ids:
