@@ -106,8 +106,11 @@ runs `validate_data.py`, `check_doc_numbers.py`, `check_universe.py`,
 `check_slice*_values.py`, and `check_links.py --blocking`. Every gate blocks;
 the summary prints each exit code and repeats the failing gate's own line. Run
 it until it exits 0. CI also runs `python3 scripts/check_refresh_gate_coverage.py`:
-it fails when a gate in `run_fast_gates.gate_commands()` or `check_physical_ui.py`
-is not reachable from `refresh.py`'s command list.
+it declares the required fast gates and their exact arguments independently in
+`REQUIRED_FAST_GATES`, compares them with `run_fast_gates.gate_commands()` in
+both directions (failing on any missing, extra, renamed or re-argumented gate),
+and fails when a required gate or `check_physical_ui.py` is not reachable from
+`refresh.py`'s command list.
 
 The second is the slow link lane. It is left out of CI because it fetches the
 network; run it before a pull request and mention any unexpected dead link,

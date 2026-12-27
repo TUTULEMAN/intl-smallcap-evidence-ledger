@@ -24,7 +24,9 @@ Order in the default mode:
      check_freshness.py, check_site.py, check_provenance.py --static, every
      check_slice*_values.py and check_links.py --blocking (self-test and allowlist
      validation only, no network). Then run check_refresh_gate_coverage.py, which
-     fails when any of those 16 gates or check_physical_ui.py is missing from
+     compares its independent REQUIRED_FAST_GATES list with
+     run_fast_gates.gate_commands() in both directions and fails on runner drift
+     or when any required gate or check_physical_ui.py is missing from
      refresh.py's command list, and the extra checks outside the fast gate set:
      check_live_figures.py, check_provenance.py, check_provenance.py
      --derived-only, check_derived_diff.py --validate-allowlist,
