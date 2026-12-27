@@ -239,6 +239,27 @@
 
   /* ---------- views ---------- */
 
+  function companySearch(query, companies) {
+    const q = String(query == null ? "" : query).trim().toLowerCase();
+    if (!q) return [];
+    const list = Array.isArray(companies) ? companies : [];
+    return list.map((c, idx) => {
+      if (!c || typeof c !== "object") return null;
+      const name = String(c.name || "").toLowerCase();
+      const local = String(c.local_name || "").toLowerCase();
+      const ticker = String(c.ticker || "").toLowerCase();
+      const id = String(c.id || "").toLowerCase();
+      let score = 0;
+      if (name === q || local === q || ticker === q || id === q) score = 100;
+      else if (name.startsWith(q) || local.startsWith(q)) score = 80;
+      else if (name.split(/\s+/).some((w) => w.startsWith(q)) || ticker.startsWith(q) || id.startsWith(q)) score = 70;
+      else if (name.includes(q) || local.includes(q) || ticker.includes(q) || id.includes(q)) score = 50;
+      else if (String(c.sector || "").toLowerCase().includes(q) || String(c.country || "").toLowerCase().includes(q)) score = 20;
+      else return null;
+      return { c: c, score: score, idx: idx };
+    }).filter(Boolean).sort((a, b) => b.score - a.score || a.idx - b.idx).map((x) => x.c);
+  }
+
   function viewOverview() {
     const checkedCount = D.assets.assets.filter((a) => (check(a.id) || {}).status === "checked").length;
     const commit = D.provenanceBuild && D.provenanceBuild.commit ? D.provenanceBuild.commit : "unknown";
@@ -258,6 +279,15 @@
         <span>Build commit <a id="overview-build-commit-link" href="${commitBase}${esc(commit)}" target="_blank" rel="noopener noreferrer"><span id="overview-build-commit">${esc(commit)}</span></a></span>
       </div>
       <p class="limits" id="overview-limits" data-overview-limits>${esc(D.site.limits || "")}</p>
+      <div class="overview-search">
+        <label for="company-search">Search company by name or ticker</label>
+        <form id="company-search-form" role="search">
+          <input id="company-search" type="search" autocomplete="off" placeholder="Type a company name or ticker, then press Enter" aria-controls="company-search-results" aria-describedby="company-search-status">
+          <button type="submit">Open company</button>
+        </form>
+        <div id="company-search-status" class="small" role="status" aria-live="polite"></div>
+        <ul id="company-search-results" class="search-results" aria-label="Company search results"></ul>
+      </div>
       <h2>Companies <span class="count"><span data-pf="data/companies.json" data-pd="companies.length">${companies.length}</span> company pages</span></h2>
       <div class="company-directory" id="company-directory">${companies.map((c) => `<a class="company-link" data-company-link="${esc(c.id)}" href="#company/${encodeURIComponent(c.id)}"><strong data-pf="data/companies.json" data-pd="${esc(coPath(c, "name"))}">${esc(c.name)}</strong> <span class="tick" data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.ticker)}</span> <span class="loc" data-pf="data/companies.json" data-pd="${esc(coPath(c, "country"))}">${esc(c.country)}</span></a>`).join("")}</div>
     </section>`;
@@ -1096,6 +1126,37 @@
   }
 
   function bindView() {
+    if (STATE.view === "overview") {
+      const sf = $("#company-search-form"), si = $("#company-search"), sr = $("#company-search-results"), ss = $("#company-search-status");
+      if (sf && si) {
+        const paint = () => {
+          const q = si.value.trim();
+          if (!q) { if (ss) ss.textContent = ""; if (sr) sr.innerHTML = ""; return; }
+          const hits = companySearch(q, D.companies);
+          if (hits.length) {
+            if (ss) ss.textContent = "";
+            if (sr) sr.innerHTML = hits.slice(0, 8).map((c) => `<li><a data-search-result="${esc(c.id)}" href="#company/${encodeURIComponent(c.id)}">${esc(c.name)} <span class="tick">${esc(c.ticker)}</span></a></li>`).join("");
+          } else {
+            if (sr) sr.innerHTML = "";
+            if (ss) ss.innerHTML = `<span class="empty-inline" id="company-search-empty">No company matches “${esc(q)}”.</span>`;
+          }
+        };
+        si.oninput = paint;
+        sf.onsubmit = (e) => {
+          e.preventDefault();
+          const q = si.value.trim();
+          const hits = companySearch(q, D.companies);
+          if (hits.length) {
+            if (ss) ss.textContent = "";
+            if (sr) sr.innerHTML = "";
+            location.hash = "#company/" + encodeURIComponent(hits[0].id);
+          } else {
+            if (sr) sr.innerHTML = "";
+            if (ss) ss.innerHTML = `<span class="empty-inline" id="company-search-empty">No company matches “${esc(q)}”. No company page was opened.</span>`;
+          }
+        };
+      }
+    }
     if (STATE.view === "ledger") {
       const fd = $("#f-dec"), fc = $("#f-country"), ft = $("#f-text");
       if (fd) fd.onchange = () => { STATE.ledger.decision = fd.value; syncLedgerHash(); render(); };

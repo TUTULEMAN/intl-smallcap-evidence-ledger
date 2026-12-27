@@ -1096,7 +1096,7 @@ def main():
     new = [r for r in rows if r["date"] > ev["last_review_date"]]
     ok(f"'what changed' window: {len(new)} rows newer than {ev['last_review_date']}")
 
-    pub = [ROOT / "index.html", ROOT / "app.js", ROOT / "styles.css", ROOT / "README.md", ROOT / "CORRECTIONS.md", ROOT / "docs" / "WALKTHROUGH.md"] + sorted((ROOT / "data").glob("*.json"))
+    pub = [ROOT / "index.html", ROOT / "app.js", ROOT / "styles.css", ROOT / "README.md", ROOT / "CORRECTIONS.md", ROOT / "docs" / "WALKTHROUGH.md", ROOT / "sitemap.xml", ROOT / "robots.txt"] + sorted((ROOT / "data").rglob("*.json"))
     address_errors = []
     for p in pub:
         if not p.exists():

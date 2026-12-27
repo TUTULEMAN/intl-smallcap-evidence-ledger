@@ -14,6 +14,7 @@ import hashlib
 import json
 import sys
 from pathlib import Path
+from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -21,6 +22,7 @@ COMPANIES_DIR = DATA / "companies"
 
 SCHEMA_COMPANY = "smallcap-codex-company-v1"
 SCHEMA_INDEX = "smallcap-codex-data-index-v1"
+BASE_URL = "https://tutuleman.github.io/intl-smallcap-evidence-ledger/"
 
 
 def load(name):
@@ -87,6 +89,41 @@ def build_index(site):
     }
 
 
+def company_url(cid):
+    return f"{BASE_URL}#company/{cid}"
+
+
+def build_sitemap(companies, site):
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+        f"  <url><loc>{escape(BASE_URL)}</loc><lastmod>{escape(str(site.get('as_of', '')))}</lastmod></url>",
+    ]
+    for company in companies:
+        lines.append(
+            f"  <url><loc>{escape(company_url(company['id']))}</loc>"
+            f"<lastmod>{escape(str(site.get('as_of', '')))}</lastmod></url>"
+        )
+    lines.append("</urlset>")
+    return "\n".join(lines) + "\n"
+
+
+def build_robots(companies, site):
+    lines = [
+        "# Smallcap Codex robots.txt",
+        "User-agent: *",
+        "Allow: /",
+        "",
+        f"Sitemap: {BASE_URL}sitemap.xml",
+        "",
+        "# Company page URLs:",
+        f"# {BASE_URL}",
+    ]
+    for company in companies:
+        lines.append(f"# {company_url(company['id'])}")
+    return "\n".join(lines) + "\n"
+
+
 def main():
     site = load("site.json")
     companies_doc = load("companies.json")
@@ -109,9 +146,16 @@ def main():
 
     index = build_index(site)
     (DATA / "index.json").write_bytes(encode(index))
+    companies = companies_doc.get("companies", [])
+    sitemap = build_sitemap(companies, site)
+    robots = build_robots(companies, site)
+    (ROOT / "sitemap.xml").write_text(sitemap, encoding="utf-8")
+    (ROOT / "robots.txt").write_text(robots, encoding="utf-8")
+    url_count = sitemap.count("<loc>")
     print(
         f"build_exports.py: wrote {len(slices)} company exports and data/index.json "
-        f"listing {len(index['files'])} served data files as of {index['as_of']}"
+        f"listing {len(index['files'])} served data files as of {index['as_of']}; "
+        f"sitemap.xml has {url_count} URLs; robots.txt lists {len(companies)} company URLs"
     )
     return 0
 

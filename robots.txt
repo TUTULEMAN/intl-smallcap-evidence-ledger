@@ -1,0 +1,51 @@
+# Smallcap Codex robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://tutuleman.github.io/intl-smallcap-evidence-ledger/sitemap.xml
+
+# Company page URLs:
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/nittetsu-mining
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/nippon-soda
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/nihon-yamamura-glass
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/toho-zinc
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/young-poong
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/taekwang-industrial
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/dongkuk-steel
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/salzgitter
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/bekaert
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/heidelberger-druckmaschinen
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/wacker-neuson
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/ponsse
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/bulten
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/danieli
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/moil
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/severfield
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/ibstock
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/forterra
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/sandur
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/feng-hsin
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/tung-ho
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/tpi-polene
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/tata-steel-thailand
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/cmsb
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/philex
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/atlas
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/ferbasa
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/kepler-weber
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/cementos-pacasmayo
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/ppc
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/afrimat
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/kardemir
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/cognor
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/elhalcor
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/najran-cement
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/sinai-cement
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/beta-glass
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/vetropack
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/tubacex
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/cembre
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/conpet
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/kakuzi
+# https://tutuleman.github.io/intl-smallcap-evidence-ledger/#company/fauji-cement
