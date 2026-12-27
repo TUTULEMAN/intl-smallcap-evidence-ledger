@@ -2,7 +2,7 @@
 import sys
 import check_audit_pass6 as p6
 
-OLD = '    const current = "#" + (STATE.view === "ledger" ? ledgerHash() : STATE.view);'
+OLD = '    const current = "#" + (STATE.view === "ledger" ? ledgerHash() : STATE.view === "company" ? "company/" + STATE.companyId : STATE.view === "freshness" ? freshnessHash() : STATE.view);'
 NEW = '    if (raw.indexOf("#ledger?") === 0) return;\n' + OLD
 
 
