@@ -19,16 +19,19 @@ Slow lane (default or --slow):
 For each unique cited URL in data/evidence.json (row source and extra sources),
 data/companies.json and data/assets.geo.json:
   * fetch it once with a browser-like user agent;
-  * bot_blocked entries expect 403; an entry may also list accepted_codes (for
-    example an intermittent WAF host) and any observed code in that list is
-    tolerated and still counts toward the bot_blocked URL multiset; 429 rate
-    limits are treated apart from a 403 bot block and fail; 404, 410 and 500
-    fail;
+  * bot_blocked entries expect 403; an entry may also list accepted_codes,
+    but every accepted code must be in SAFE_ACCEPTED_CODES = ("200", "403",
+    "418"). Any other value in accepted_codes fails allowlist validation. An
+    observed code in accepted_codes is tolerated and still counts toward the
+    bot_blocked URL multiset; an observed code outside SAFE_ACCEPTED_CODES is
+    always a failure, never a tolerated bot block. 429 rate limits are
+    treated apart from a 403 bot block and fail; 404, 410 and 500 fail;
   * tolerated_failures entries pass whether the URL answers 200 or fails with
     an expected code (only 000 or 403 are allowed in expected_codes; 200 may
-    be listed in accepted_codes). expected_count drift is reported as
-    information, not as an error; the slow lane fails only on unexpected
-    failures, document mismatches, or a changed bot_blocked set;
+    be listed in accepted_codes, which must still use SAFE_ACCEPTED_CODES).
+    expected_count drift is reported as information, not as an error; the
+    slow lane fails only on unexpected failures, document mismatches, or a
+    changed bot_blocked set;
   * check that the linked document matches the row: the document date must be
     within 7 days of the row date (or the extra source date) where a date is
     readable from the URL file name, PDF metadata, or an HTML page;
@@ -37,11 +40,17 @@ data/companies.json and data/assets.geo.json:
 
 The allowlist has one entry per exact URL. Each entry names every record that
 cites the URL in records and the HTTP codes allowed for it in expected_codes.
-An entry may also list accepted_codes; when the observed code is in
-accepted_codes the entry is tolerated and still counts toward the observed
-bot_blocked URL multiset, so an intermittent WAF host that answers 200, 403 or
-418 does not trip the multiset diff. accepted_codes may include 200 and must
-include every expected code; 404, 410, 500 and 429 are never allowed.
+An entry may also list accepted_codes; every code in accepted_codes must be
+in SAFE_ACCEPTED_CODES = ("200", "403", "418"). Those three are safe because
+200 is a normal page answer, 403 is a bot block and 418 is an explicit WAF
+block; a timeout (000), rate limit (429), server error or missing document
+(404, 410, 5xx) never proves the source is reachable. An observed code in
+accepted_codes is tolerated and still counts toward the observed bot_blocked
+URL multiset, so an intermittent WAF host that answers 200, 403 or 418 does
+not trip the multiset diff. accepted_codes must include every expected code.
+Any other code in accepted_codes fails validation, and an observed code
+outside SAFE_ACCEPTED_CODES always fails evaluation even if an entry wrongly
+lists it in accepted_codes.
 expected_count counts URLs, not citations. A listed URL with no valid
 hand-checked date, or one older than the 30 day freshness limit, fails blocking
 validation. A listed URL that is no longer cited by data fails blocking
@@ -76,6 +85,11 @@ DATE_TOLERANCE_DAYS = 7
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 MAX_HAND_CHECK_AGE_DAYS = 30
 FORBIDDEN_CODES = {"404", "410", "500"}
+# Safe HTTP codes allowed in accepted_codes. 200 is a normal page answer, 403
+# is a bot block and 418 is an explicit WAF block. A timeout (000), rate limit
+# (429), missing document (404, 410), server error (5xx) or any other code does
+# not prove the cited source is reachable, so it is never safe.
+SAFE_ACCEPTED_CODES = ("200", "403", "418")
 RETRY_PAUSE_SECONDS = 0.5
 
 
@@ -184,10 +198,12 @@ def load_allowlist(path=None):
                         errors.append(
                             f"{where}.accepted_codes: expected=\"one entry per accepted HTTP code\" actual={accepted!r}"
                         )
-                    forbidden_acc = sorted(set(accepted) & (FORBIDDEN_CODES | {"429"}))
-                    if forbidden_acc:
+                    unsafe = [c for c in accepted if c not in SAFE_ACCEPTED_CODES]
+                    for bad in unsafe:
                         errors.append(
-                            f"{where}.accepted_codes: expected=\"no 404, 410, 500 or 429 code listed\" actual={forbidden_acc!r}"
+                            f"{where}.accepted_codes: URL {url} lists code {bad!r}; "
+                            f"every accepted code must be in SAFE_ACCEPTED_CODES={SAFE_ACCEPTED_CODES!r} "
+                            f"actual={accepted!r}"
                         )
                     if code_ok and codes and not set(codes).issubset(set(accepted)):
                         errors.append(
@@ -448,7 +464,9 @@ def evaluate(items, fetched, allow, retry_meta=None):
         b_entry = blocked_meta.get(u)
         t_entry = tolerated_meta.get(u)
         listed = b_entry if b_entry is not None else t_entry
-        accept = accepted_codes(listed)
+        # Evaluation only honors safe accepted codes, even if an entry wrongly
+        # lists another code. This keeps a dead or timing-out URL from passing.
+        accept = [c for c in accepted_codes(listed) if c in SAFE_ACCEPTED_CODES]
         if b_entry is not None and (code in expected_codes(b_entry) or code in accept):
             observed_blocked_entries.append(u)
         if code == "200":
@@ -734,6 +752,26 @@ def self_test():
     if not rep_bad["unexpected_failures"] or not rep_bad["allow_fails"]:
         print("FAIL check_links.py self-test: accepted_codes entry answering 500 must fail")
         return 1
+    rep_timeout = evaluate([item_acc], [("000", b"")], allow_acc)
+    if len(rep_timeout["unexpected_failures"]) != 1 or not rep_timeout["allow_fails"]:
+        print("FAIL check_links.py self-test: observed 000 against accepted_codes 200/403/418 must give one unexpected failure")
+        return 1
+    for bad_code in ("000", "503", "429"):
+        allow_unsafe = {
+            "bot_blocked": {
+                "expected_count": 1,
+                "links": [{
+                    "url": "https://example.invalid/waf.pdf",
+                    "expected_codes": ["403"],
+                    "accepted_codes": ["200", "403", "418", bad_code],
+                }],
+            },
+            "tolerated_failures": {"expected_count": 0, "links": []},
+        }
+        rep_unsafe = evaluate([item_acc], [(bad_code, b"")], allow_unsafe)
+        if len(rep_unsafe["unexpected_failures"]) != 1 or not rep_unsafe["allow_fails"]:
+            print(f"FAIL check_links.py self-test: observed {bad_code} must give one unexpected failure even if listed in accepted_codes")
+            return 1
     allow_two = {
         "bot_blocked": {
             "expected_count": 2,
@@ -754,7 +792,7 @@ def self_test():
     if not any("bot_blocked URL multiset" in m for m in rep_swapped["allow_fails"]):
         print("FAIL check_links.py self-test: a genuinely different URL set must still fail the bot_blocked multiset")
         return 1
-    print("check_links.py: PASS self-test (timeout FAIL line prints 000, not the previous loop code; tolerated failures pass whether they fail or answer; expected_count drift is information; 000 to 200 retry is network drift; accepted_codes entries tolerate 200/403/418 and count toward the bot_blocked multiset, while a different URL set still fails)")
+    print("check_links.py: PASS self-test (timeout FAIL line prints 000, not the previous loop code; tolerated failures pass whether they fail or answer; expected_count drift is information; 000 to 200 retry is network drift; accepted_codes entries tolerate only SAFE_ACCEPTED_CODES 200/403/418 and count toward the bot_blocked multiset; an observed code outside that constant gives one unexpected failure even if listed in accepted_codes, while a different URL set still fails)")
     return 0
 
 
