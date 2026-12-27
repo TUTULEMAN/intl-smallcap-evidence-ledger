@@ -2236,6 +2236,17 @@
       "source_note": "Isère prefectoral order published on data.geopf.fr names the quarry dite d'Enieu, Société VICAT, in the communes of Bouvesse-Quirieu, Charette and Montalieu-Vercieu, and authorises VICAT to work a hard-rock quarry there. The document is dated 19 December 2018 in Grenoble. No coordinates are given; the quarry is recorded without coordinates and not geocoded.",
       "geocode_query": null,
       "unchecked_reason": "locality_only"
+    },
+    {
+      "id": "sligro-veghel-distribution-centre",
+      "company_id": "sligro-food-group",
+      "name": "Veghel central distribution centre",
+      "location": "Veghel, North Brabant, Netherlands",
+      "asset_type": "Distribution centre",
+      "source": "https://www.sligrofoodgroup.nl/sites/default/files/pdf-jaarverslagen/2025/Annual%20Report%202025%20Sligro%20Food%20Group.pdf",
+      "source_note": "Sligro Food Group Annual Report 2025 identifies the central distribution centre in Veghel as important to the Group's logistics and describes a new slow-mover distribution centre at the central complex in Veghel. No coordinates are published in the report; the site is recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "unchecked_reason": "locality_only"
     }
   ]
 }

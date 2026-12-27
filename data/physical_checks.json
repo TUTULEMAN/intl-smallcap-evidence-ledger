@@ -4354,13 +4354,18 @@
       "status": "not_geocoded",
       "reason_code": "locality_only",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "sligro-veghel-distribution-centre": {
+      "status": "not_geocoded",
+      "reason_code": "locality_only",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
     }
   },
   "coverage": {
-    "total": 112,
+    "total": 113,
     "checked": 32,
-    "unchecked": 80,
-    "checked_share_pct": 28.6,
+    "unchecked": 81,
+    "checked_share_pct": 28.3,
     "failing_checks": 0,
     "by_asset_type": [
       {
@@ -4798,6 +4803,13 @@
         "checked_pct": 0.0
       },
       {
+        "asset_type": "Distribution centre",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
         "asset_type": "Electric-arc steel melting shop (billets)",
         "checked": 0,
         "unchecked": 1,
@@ -5164,6 +5176,13 @@
         "checked_pct": 0.0
       },
       {
+        "country": "Netherlands",
+        "checked": 0,
+        "unchecked": 1,
+        "total": 1,
+        "checked_pct": 0.0
+      },
+      {
         "country": "Sweden",
         "checked": 0,
         "unchecked": 1,
@@ -5175,9 +5194,9 @@
       {
         "region": "Europe",
         "checked": 20,
-        "unchecked": 36,
-        "total": 56,
-        "checked_pct": 35.7
+        "unchecked": 37,
+        "total": 57,
+        "checked_pct": 35.1
       },
       {
         "region": "South Africa",
@@ -5300,7 +5319,7 @@
     ],
     "classification": {
       "label": "low diversity",
-      "reason": "Low diversity: 20 of 32 checked assets (62.5%) use one point source, OpenStreetMap Nominatim (ODbL), above half; only 32 of 112 registered assets (28.6%) are checked at all and 80 are ungeocoded.",
+      "reason": "Low diversity: 20 of 32 checked assets (62.5%) use one point source, OpenStreetMap Nominatim (ODbL), above half; only 32 of 113 registered assets (28.3%) are checked at all and 81 are ungeocoded.",
       "dominant_source": {
         "source": "OpenStreetMap Nominatim (ODbL)",
         "checked": 20,
