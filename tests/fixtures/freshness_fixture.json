@@ -1,0 +1,114 @@
+{
+  "note": "Hand-computed freshness fixture. today is fixed at 2026-12-27. Every expected age, band and status is worked by hand for that date, including both sides of the 30, 90, 180 and 365 day boundaries and the no-date unknown case.",
+  "today": "2026-12-27",
+  "rows": [
+    {
+      "id": "F1",
+      "date": "2026-11-27",
+      "kind": "quote or market cap",
+      "age_days": 30,
+      "band": "0-30",
+      "window_days": 30,
+      "status": "fresh"
+    },
+    {
+      "id": "F2",
+      "date": "2026-11-26",
+      "kind": "quote or market cap",
+      "age_days": 31,
+      "band": "31-90",
+      "window_days": 30,
+      "status": "stale"
+    },
+    {
+      "id": "F3",
+      "date": "2026-09-28",
+      "kind": "interim report",
+      "age_days": 90,
+      "band": "31-90",
+      "window_days": 180,
+      "status": "fresh"
+    },
+    {
+      "id": "F4",
+      "date": "2026-09-27",
+      "kind": "interim report",
+      "age_days": 91,
+      "band": "91-180",
+      "window_days": 180,
+      "status": "fresh"
+    },
+    {
+      "id": "F5",
+      "date": "2025-12-27",
+      "kind": "annual report",
+      "age_days": 365,
+      "band": "over 180",
+      "window_days": 365,
+      "status": "fresh"
+    },
+    {
+      "id": "F6",
+      "date": "2025-12-26",
+      "kind": "annual report",
+      "age_days": 366,
+      "band": "over 180",
+      "window_days": 365,
+      "status": "stale"
+    },
+    {
+      "id": "F7",
+      "date": "2026-06-30",
+      "kind": "production figure",
+      "age_days": 180,
+      "band": "91-180",
+      "window_days": 180,
+      "status": "fresh"
+    },
+    {
+      "id": "F8",
+      "date": "2026-06-29",
+      "kind": "IPO row",
+      "age_days": 181,
+      "band": "over 180",
+      "window_days": 180,
+      "status": "stale"
+    },
+    {
+      "id": "F9",
+      "date": null,
+      "kind": "physical check",
+      "age_days": null,
+      "band": "unknown",
+      "window_days": 90,
+      "status": "unknown"
+    },
+    {
+      "id": "F10",
+      "date": "2026-06-30",
+      "kind": "IPO row",
+      "age_days": 180,
+      "band": "91-180",
+      "window_days": 180,
+      "status": "fresh"
+    },
+    {
+      "id": "F11",
+      "date": "2026-09-27",
+      "kind": "physical check",
+      "age_days": 91,
+      "band": "91-180",
+      "window_days": 90,
+      "status": "stale"
+    },
+    {
+      "id": "F12",
+      "date": "2026-09-28",
+      "kind": "physical check",
+      "age_days": 90,
+      "band": "31-90",
+      "window_days": 90,
+      "status": "fresh"
+    }
+  ]
+}
