@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-27T05:07:23Z",
+  "as_of": "2026-12-27T05:11:50Z",
   "physical_changes_claimed": 0,
   "constants": {
     "cloud_cover_threshold_pct": 30,
     "nominal_revisit_days": 5
   },
-  "method": "Use recorded coordinates where present (from an official site map, public map place data, Global Energy Monitor wiki or GLEIF, named per asset); otherwise geocode the published address once with OpenStreetMap Nominatim (ODbL). Then query Earth Search STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last 90 days; follow STAC next links so counts are complete. Query the same search for each calendar month of the last 12 months to record monthly scene counts, clear-scene counts and the latest clear scene date. Records availability only. No change detection was run and no physical change is claimed.",
+  "method": "Use recorded coordinates where present (from an official site map, public map place data, Global Energy Monitor wiki or GLEIF, named per asset); otherwise geocode the published address once with OpenStreetMap Nominatim (ODbL). Then query Earth Search STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last 90 days; follow STAC next links so counts are complete. Query the same search for each calendar month of the last 12 months to record monthly scene counts, clear-scene counts and the latest clear scene date. For the last 30 days, quote the STAC service numberMatched count beside our unique-scene count for the same search; state and explain any gap over 20 percent without picking one. Records availability only. No change detection was run and no physical change is claimed.",
   "assets": {
     "nittetsu-torigatayama": {
       "status": "not_geocoded",
@@ -122,7 +122,18 @@
             "latest_clear_date": null
           }
         ],
-        "latest_clear_date": "2026-11-30"
+        "latest_clear_date": "2026-11-30",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 8,
+          "our_scenes_in_window": 8,
+          "our_clear_scenes": 1,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "yamamura-harima": {
@@ -237,7 +248,18 @@
             "latest_clear_date": null
           }
         ],
-        "latest_clear_date": "2026-11-23"
+        "latest_clear_date": "2026-11-23",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 7,
+          "our_scenes_in_window": 7,
+          "our_clear_scenes": 0,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "toho-onahama": {
@@ -345,7 +367,18 @@
             "latest_clear_date": "2026-12-24"
           }
         ],
-        "latest_clear_date": "2026-12-24"
+        "latest_clear_date": "2026-12-24",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 14,
+          "our_scenes_in_window": 14,
+          "our_clear_scenes": 5,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "youngpoong-seokpo": {
@@ -453,7 +486,18 @@
             "latest_clear_date": "2026-12-21"
           }
         ],
-        "latest_clear_date": "2026-12-21"
+        "latest_clear_date": "2026-12-21",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 32,
+          "our_scenes_in_window": 32,
+          "our_clear_scenes": 18,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "taekwang-ulsan": {
@@ -568,7 +612,18 @@
             "latest_clear_date": "2026-12-21"
           }
         ],
-        "latest_clear_date": "2026-12-21"
+        "latest_clear_date": "2026-12-21",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 8,
+          "our_scenes_in_window": 8,
+          "our_clear_scenes": 5,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "dongkuk-dangjin": {
@@ -683,7 +738,18 @@
             "latest_clear_date": null
           }
         ],
-        "latest_clear_date": "2026-11-27"
+        "latest_clear_date": "2026-11-27",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 7,
+          "our_scenes_in_window": 7,
+          "our_clear_scenes": 1,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "salzgitter-flachstahl": {
@@ -791,7 +857,18 @@
             "latest_clear_date": null
           }
         ],
-        "latest_clear_date": "2026-11-24"
+        "latest_clear_date": "2026-11-24",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 18,
+          "our_scenes_in_window": 18,
+          "our_clear_scenes": 0,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "bekaert-zwevegem": {
@@ -906,7 +983,18 @@
             "latest_clear_date": null
           }
         ],
-        "latest_clear_date": "2026-11-27"
+        "latest_clear_date": "2026-11-27",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 18,
+          "our_scenes_in_window": 18,
+          "our_clear_scenes": 1,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "heidelberg-wiesloch": {
@@ -1021,7 +1109,18 @@
             "latest_clear_date": "2026-12-11"
           }
         ],
-        "latest_clear_date": "2026-12-11"
+        "latest_clear_date": "2026-12-11",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 17,
+          "our_scenes_in_window": 17,
+          "our_clear_scenes": 1,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "wackerneuson-reichertshofen": {
@@ -1136,7 +1235,18 @@
             "latest_clear_date": "2026-12-16"
           }
         ],
-        "latest_clear_date": "2026-12-16"
+        "latest_clear_date": "2026-12-16",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 36,
+          "our_scenes_in_window": 36,
+          "our_clear_scenes": 1,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "ponsse-vierema": {
@@ -1244,7 +1354,18 @@
             "latest_clear_date": null
           }
         ],
-        "latest_clear_date": "2026-11-26"
+        "latest_clear_date": "2026-11-26",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 0,
+          "our_scenes_in_window": 0,
+          "our_clear_scenes": 0,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": null,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "bulten-hallstahammar": {
@@ -1364,7 +1485,18 @@
             "latest_clear_date": "2026-12-23"
           }
         ],
-        "latest_clear_date": "2026-12-23"
+        "latest_clear_date": "2026-12-23",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 36,
+          "our_scenes_in_window": 36,
+          "our_clear_scenes": 14,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "moil-balaghat": {
@@ -1479,7 +1611,18 @@
             "latest_clear_date": "2026-12-18"
           }
         ],
-        "latest_clear_date": "2026-12-18"
+        "latest_clear_date": "2026-12-18",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 7,
+          "our_scenes_in_window": 7,
+          "our_clear_scenes": 5,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "moil-dongri-buzurg": {
@@ -1594,7 +1737,18 @@
             "latest_clear_date": "2026-12-18"
           }
         ],
-        "latest_clear_date": "2026-12-18"
+        "latest_clear_date": "2026-12-18",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 7,
+          "our_scenes_in_window": 7,
+          "our_clear_scenes": 6,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "severfield-dalton": {
@@ -1709,7 +1863,18 @@
             "latest_clear_date": "2026-12-03"
           }
         ],
-        "latest_clear_date": "2026-12-03"
+        "latest_clear_date": "2026-12-03",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 38,
+          "our_scenes_in_window": 38,
+          "our_clear_scenes": 3,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "severfield-lostock": {
@@ -1844,7 +2009,18 @@
             "latest_clear_date": "2026-12-19"
           }
         ],
-        "latest_clear_date": "2026-12-19"
+        "latest_clear_date": "2026-12-19",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 36,
+          "our_scenes_in_window": 36,
+          "our_clear_scenes": 4,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "forterra-desford": {
@@ -2102,7 +2278,18 @@
             "latest_clear_date": "2026-12-19"
           }
         ],
-        "latest_clear_date": "2026-12-19"
+        "latest_clear_date": "2026-12-19",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 7,
+          "our_scenes_in_window": 7,
+          "our_clear_scenes": 5,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "ppc-dwaalboom-plant": {
@@ -2210,7 +2397,18 @@
             "latest_clear_date": "2026-12-19"
           }
         ],
-        "latest_clear_date": "2026-12-19"
+        "latest_clear_date": "2026-12-19",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 7,
+          "our_scenes_in_window": 7,
+          "our_clear_scenes": 5,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "ppc-de-hoek-plant": {
@@ -2318,7 +2516,18 @@
             "latest_clear_date": "2026-12-25"
           }
         ],
-        "latest_clear_date": "2026-12-25"
+        "latest_clear_date": "2026-12-25",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 8,
+          "our_scenes_in_window": 8,
+          "our_clear_scenes": 7,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "ppc-riebeeck-plant": {
@@ -2426,7 +2635,18 @@
             "latest_clear_date": "2026-12-25"
           }
         ],
-        "latest_clear_date": "2026-12-25"
+        "latest_clear_date": "2026-12-25",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 16,
+          "our_scenes_in_window": 16,
+          "our_clear_scenes": 14,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "afrimat-demaneng-mine": {
@@ -2579,7 +2799,18 @@
             "latest_clear_date": "2026-12-01"
           }
         ],
-        "latest_clear_date": "2026-12-01"
+        "latest_clear_date": "2026-12-01",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 18,
+          "our_scenes_in_window": 18,
+          "our_clear_scenes": 2,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "cognor-gliwice-steelworks": {
@@ -2699,7 +2930,18 @@
             "latest_clear_date": "2026-12-02"
           }
         ],
-        "latest_clear_date": "2026-12-02"
+        "latest_clear_date": "2026-12-02",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 18,
+          "our_scenes_in_window": 18,
+          "our_clear_scenes": 3,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "cognor-siemianowice-rolling-mill": {
@@ -2814,7 +3056,18 @@
             "latest_clear_date": "2026-12-17"
           }
         ],
-        "latest_clear_date": "2026-12-17"
+        "latest_clear_date": "2026-12-17",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 18,
+          "our_scenes_in_window": 18,
+          "our_clear_scenes": 6,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "cognor-katowice-om-szopienice-nonferrous-plant": {
@@ -2929,7 +3182,18 @@
             "latest_clear_date": "2026-12-17"
           }
         ],
-        "latest_clear_date": "2026-12-17"
+        "latest_clear_date": "2026-12-17",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 30,
+          "our_scenes_in_window": 30,
+          "our_clear_scenes": 9,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "cognor-wroclaw-zlomrex-scrap-yard": {
@@ -3044,7 +3308,18 @@
             "latest_clear_date": "2026-12-02"
           }
         ],
-        "latest_clear_date": "2026-12-02"
+        "latest_clear_date": "2026-12-02",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 18,
+          "our_scenes_in_window": 18,
+          "our_clear_scenes": 3,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "cognor-jap-bystrice-graphite-plant": {
@@ -3152,7 +3427,18 @@
             "latest_clear_date": "2026-12-17"
           }
         ],
-        "latest_clear_date": "2026-12-17"
+        "latest_clear_date": "2026-12-17",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 27,
+          "our_scenes_in_window": 27,
+          "our_clear_scenes": 7,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "cognor-jap-trinec-graphite-plant": {
@@ -3260,7 +3546,18 @@
             "latest_clear_date": "2026-12-17"
           }
         ],
-        "latest_clear_date": "2026-12-17"
+        "latest_clear_date": "2026-12-17",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 18,
+          "our_scenes_in_window": 18,
+          "our_clear_scenes": 6,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "elvalhalcor-elval-oinofyta-rolling": {
@@ -3475,7 +3772,18 @@
             "latest_clear_date": "2026-12-26"
           }
         ],
-        "latest_clear_date": "2026-12-26"
+        "latest_clear_date": "2026-12-26",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 8,
+          "our_scenes_in_window": 8,
+          "our_clear_scenes": 4,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "vetropack-hum-na-sutli-glassworks": {
@@ -3590,7 +3898,18 @@
             "latest_clear_date": "2026-12-12"
           }
         ],
-        "latest_clear_date": "2026-12-12"
+        "latest_clear_date": "2026-12-12",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 18,
+          "our_scenes_in_window": 18,
+          "our_clear_scenes": 5,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "vetropack-kremsmuenster-glassworks": {
@@ -3705,7 +4024,18 @@
             "latest_clear_date": null
           }
         ],
-        "latest_clear_date": "2026-11-05"
+        "latest_clear_date": "2026-11-05",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 18,
+          "our_scenes_in_window": 18,
+          "our_clear_scenes": 0,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "tubacex-tti-llodio-plant": {
@@ -3820,7 +4150,18 @@
             "latest_clear_date": "2026-12-13"
           }
         ],
-        "latest_clear_date": "2026-12-13"
+        "latest_clear_date": "2026-12-13",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 36,
+          "our_scenes_in_window": 36,
+          "our_clear_scenes": 9,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "tubacex-tti-amurrio-plant": {
@@ -3945,7 +4286,18 @@
             "latest_clear_date": "2026-12-25"
           }
         ],
-        "latest_clear_date": "2026-12-25"
+        "latest_clear_date": "2026-12-25",
+        "window_30d": {
+          "window_start": "2026-11-27",
+          "window_end": "2026-12-27",
+          "service_reported_scenes": 36,
+          "our_scenes_in_window": 36,
+          "our_clear_scenes": 15,
+          "count_capped": false,
+          "pages_fetched": 1,
+          "difference_pct": 0.0,
+          "disagrees_over_20pct": false
+        }
       }
     },
     "cembre-curdworth-factory": {
@@ -4936,5 +5288,18 @@
         "share_pct": 21.9
       }
     }
+  },
+  "denominator_30d": {
+    "window_days": 30,
+    "window_start": "2026-11-27",
+    "window_end": "2026-12-27",
+    "assets_checked": 32,
+    "service_reported_total": 590,
+    "our_total": 590,
+    "difference_pct": 0.0,
+    "disagrees_over_20pct": false,
+    "assets_over_20pct": [],
+    "missing_service_count_assets": [],
+    "note": "STAC service numberMatched reports 590 Sentinel-2 scenes for the last 30 days across 32 checked assets; our paginated deduplicated search collected 590 (0.0% difference, within 20%). Both counts are quoted; the service count is the external denominator and ours is not substituted for it."
   }
 }

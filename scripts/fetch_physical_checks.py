@@ -31,6 +31,7 @@ STAC = "https://earth-search.aws.element84.com/v1/search"
 NOMINATIM = "https://nominatim.openstreetmap.org/search"
 UA = "smallcap-codex/1.0 (open-source international small-cap research tool)"
 WINDOW_DAYS = 90
+DENOMINATOR_DAYS = 30
 SERIES_MONTHS = 12
 CLOUD_COVER_THRESHOLD_PCT = 30
 NOMINAL_REVISIT_DAYS = 5
@@ -233,6 +234,133 @@ def stac_series(lat, lon, start, end, months):
     }
 
 
+def stac_30d(lat, lon, start, end):
+    """Same ~650 m search for the last 30 days; quote STAC numberMatched beside our unique scenes."""
+    d = 0.006  # ~650 m half-box around the registered point
+    limit = STAC_PAGE_LIMIT
+    body = {
+        "collections": ["sentinel-2-l2a"],
+        "bbox": [lon - d, lat - d, lon + d, lat + d],
+        "datetime": f"{start}T00:00:00Z/{end}T23:59:59Z",
+        "limit": limit,
+        "sortby": [{"field": "properties.datetime", "direction": "desc"}],
+    }
+    scenes = []
+    seen = set()
+    pages = 0
+    capped = False
+    matched = None
+    while True:
+        res = http_json(STAC, body)
+        pages += 1
+        feats = res.get("features", [])
+        for f in feats:
+            fid = f.get("id")
+            if fid in seen:
+                continue
+            seen.add(fid)
+            p = f.get("properties", {})
+            scenes.append({
+                "id": fid,
+                "datetime": p.get("datetime"),
+                "cloud_cover": p.get("eo:cloud_cover"),
+            })
+        if res.get("numberMatched") is not None:
+            matched = int(res["numberMatched"])
+        elif isinstance(res.get("context"), dict) and res["context"].get("matched") is not None:
+            matched = int(res["context"]["matched"])
+        nxt = next((l.get("body") for l in res.get("links", []) if l.get("rel") == "next"), None)
+        more_expected = matched is not None and len(scenes) < matched
+        if len(feats) == limit and not nxt and not more_expected:
+            raise AmbiguousPageError(
+                f"STAC 30-day query returned exactly the page limit ({limit} features) with no next link and no cap flag; "
+                f"expected next link or count_capped=true, actual next_link=None count_capped=false (pages_fetched={pages})"
+            )
+        if matched is not None and len(scenes) >= matched:
+            break
+        if not feats:
+            break
+        if not nxt:
+            break
+        if pages >= 100:
+            capped = True
+            break
+        body = nxt
+    if matched is not None and len(scenes) < matched:
+        capped = True
+    clear = [s for s in scenes if s["cloud_cover"] is not None and s["cloud_cover"] < CLOUD_COVER_THRESHOLD_PCT]
+    our = len(scenes)
+    diff_pct = round(abs(our - matched) / matched * 100.0, 1) if matched else None
+    return {
+        "window_start": start,
+        "window_end": end,
+        "service_reported_scenes": matched,
+        "our_scenes_in_window": our,
+        "our_clear_scenes": len(clear),
+        "count_capped": capped,
+        "pages_fetched": pages,
+        "difference_pct": diff_pct,
+        "disagrees_over_20pct": bool(diff_pct is not None and diff_pct > 20.0),
+    }
+
+
+def build_denominator(checks_assets, start, end):
+    """Compare the STAC service numberMatched total with our paginated total for the last 30 days."""
+    by_asset = {}
+    service_total = 0
+    our_total = 0
+    missing_service = []
+    over_20 = []
+    for aid in sorted(checks_assets):
+        ch = checks_assets[aid]
+        w = ((ch.get("stac") or {}).get("window_30d")) if ch.get("status") == "checked" else None
+        if not isinstance(w, dict):
+            continue
+        by_asset[aid] = w
+        sr = w.get("service_reported_scenes")
+        if isinstance(sr, int):
+            service_total += sr
+        else:
+            missing_service.append(aid)
+        if isinstance(w.get("our_scenes_in_window"), int):
+            our_total += w["our_scenes_in_window"]
+        if w.get("disagrees_over_20pct"):
+            over_20.append(aid)
+    diff_pct = round(abs(our_total - service_total) / service_total * 100.0, 1) if service_total else None
+    disagrees = bool((diff_pct is not None and diff_pct > 20.0) or over_20 or missing_service)
+    if disagrees:
+        note = (
+            f"Over 20 percent disagreement: the STAC service reports {service_total} Sentinel-2 scenes for the last 30 days "
+            f"across {len(by_asset)} checked assets; our paginated deduplicated search collected {our_total} "
+            f"({diff_pct if diff_pct is not None else 'unknown'}% difference)"
+            + (f"; assets over 20%: {', '.join(over_20)}" if over_20 else "")
+            + ("; no service count returned for: " + ", ".join(missing_service) if missing_service else "")
+            + ". The two counts are quoted side by side and neither is selected. The service numberMatched is its own "
+            "feature count; ours counts unique scene ids after following next links, so a gap can come from server-side "
+            "counting, duplicate features across pages or incomplete pagination."
+        )
+    else:
+        note = (
+            f"STAC service numberMatched reports {service_total} Sentinel-2 scenes for the last 30 days across "
+            f"{len(by_asset)} checked assets; our paginated deduplicated search collected {our_total} "
+            f"({diff_pct if diff_pct is not None else 'unknown'}% difference, within 20%). Both counts are quoted; "
+            "the service count is the external denominator and ours is not substituted for it."
+        )
+    return {
+        "window_days": DENOMINATOR_DAYS,
+        "window_start": start,
+        "window_end": end,
+        "assets_checked": len(by_asset),
+        "service_reported_total": service_total,
+        "our_total": our_total,
+        "difference_pct": diff_pct,
+        "disagrees_over_20pct": disagrees,
+        "assets_over_20pct": over_20,
+        "missing_service_count_assets": missing_service,
+        "note": note,
+    }
+
+
 def point_source_category(source):
     """Group point_source wording into the source categories used on cards and in coverage."""
     s = str(source or "")
@@ -348,6 +476,7 @@ def main():
     now = datetime.now(timezone.utc)
     end = now.strftime("%Y-%m-%d")
     start = (now - timedelta(days=WINDOW_DAYS)).strftime("%Y-%m-%d")
+    denom_start = (now - timedelta(days=DENOMINATOR_DAYS)).strftime("%Y-%m-%d")
     months = month_windows(now)
     series_start = months[0]["start"]
     existing = None
@@ -370,8 +499,10 @@ def main():
             "STAC for Sentinel-2 L2A scenes within ~650 m of the point over the last %d days; "
             "follow STAC next links so counts are complete. Query the same search for each calendar "
             "month of the last %d months to record monthly scene counts, clear-scene counts and the "
-            "latest clear scene date. Records availability only. No change detection was run and no "
-            "physical change is claimed." % (WINDOW_DAYS, SERIES_MONTHS)
+            "latest clear scene date. For the last %d days, quote the STAC service numberMatched "
+            "count beside our unique-scene count for the same search; state and explain any gap over "
+            "20 percent without picking one. Records availability only. No change detection was run "
+            "and no physical change is claimed." % (WINDOW_DAYS, SERIES_MONTHS, DENOMINATOR_DAYS)
         ),
         "assets": {},
     }
@@ -445,6 +576,7 @@ def main():
         try:
             rec["stac"] = stac_check(lat, lon, start, end)
             rec["stac"].update(stac_series(lat, lon, series_start, end, months))
+            rec["stac"]["window_30d"] = stac_30d(lat, lon, denom_start, end)
             rec["status"] = "checked" if rec["stac"]["scenes_in_window"] else "no_scenes"
         except AmbiguousPageError as e:
             rec["status"] = "check_failed"
@@ -455,9 +587,11 @@ def main():
             rec["error"] = str(e)
         out["assets"][aid] = rec
         s = rec.get("stac") or {}
-        print(f"{aid}: {rec['status']} scenes={s.get('scenes_in_window')} clear={s.get('scenes_under_30pct_cloud')} monthly={s.get('monthly_scenes_in_window')} latest_clear={s.get('latest_clear_date')} capped={s.get('count_capped')} pages={s.get('pages_fetched')}")
+        w30 = s.get("window_30d") or {}
+        print(f"{aid}: {rec['status']} scenes={s.get('scenes_in_window')} clear={s.get('scenes_under_30pct_cloud')} monthly={s.get('monthly_scenes_in_window')} latest_clear={s.get('latest_clear_date')} 30d_service={w30.get('service_reported_scenes')} 30d_ours={w30.get('our_scenes_in_window')} capped={s.get('count_capped')} pages={s.get('pages_fetched')}")
         time.sleep(0.3)
     out["coverage"] = build_coverage(assets["assets"], companies, out["assets"])
+    out["denominator_30d"] = build_denominator(out["assets"], denom_start, end)
     if fatal_ambiguous:
         for msg in fatal_ambiguous:
             print(f"FAIL: ambiguous STAC page (expected next link or count_capped=true): {msg}")
