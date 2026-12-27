@@ -19,9 +19,11 @@ Checks:
     one source or one country supplies more than half of checked assets;
   * physical_changes_claimed is 0 and no page or data file makes an
     affirmative physical-change claim while the honest labels remain;
-  * every asset_type is a neutral plant type with no change or expansion
-    wording (under construction, expansion, raising capacity, completion,
-    line N, new plant, extension or life extension).
+  * every asset_type is an exact member of the declared closed neutral
+    asset-type vocabulary, optionally followed by one neutral qualifier from
+    the declared qualifier list; any other asset_type text, or text with a
+    date, a number with a unit or change wording, fails and names the asset
+    id and the offending text.
 
 Every per-asset failure line names the asset id and the field it failed on.
 
@@ -36,9 +38,11 @@ the matching sha256:
     checked assets, and move the new France regulator point outside France;
   * claim a physical change in the data field, in a data note, and on the
     page (app.js);
-  * add change or expansion wording to one asset_type in assets.geo.json;
-  * plant the old Padcal asset_type with "mine life extended" wording; the old
-    string must fail the gate and the neutral type must pass.
+  * add change, capacity, phase, debottlenecking, date or nonsense wording
+    to asset_type values in assets.geo.json; each bad string must fail the
+    gate, naming the asset id and offending text.
+  * keep the Padcal asset_type pinned to its neutral type; the old
+    "mine life lengthened" wording must fail the gate.
 
 Run: python3 scripts/check_physical_layer.py [--check-only]
 Exit 0 = every check and proof passes. Exit 1 = at least one failure.
@@ -151,32 +155,188 @@ CLAIM_PATTERNS = [
 ]
 NEGATION_RE = re.compile(r"\b(?:no|not|never|without|nothing|neither|nor|none)\b", re.I)
 
-# asset_type is a neutral plant type only. Change or expansion wording belongs
-# in the cited source_note, never in the type label beside the honest card note.
-ASSET_TYPE_CHANGE_PATTERNS = [
-    ("under construction", re.compile(r"\bunder\s+construction\b", re.I)),
-    ("expansion", re.compile(r"\bexpans(?:ion|ions|ionary|ive)?\b|\bexpand(?:s|ed|ing)?\b", re.I)),
-    ("raising capacity", re.compile(r"\brais(?:e|es|ed|ing)\b[^.;]{0,80}\bcapacity\b", re.I)),
-    (
-        "capacity increase",
-        re.compile(
-            r"\b(?:increase[sd]?|increasing|boost(?:s|ed)?|boosting|double[sd]?|doubling|grow(?:s|ing)?|grew)\b"
-            r"[^.;]{0,80}\bcapacity\b",
-            re.I,
-        ),
-    ),
-    ("completion", re.compile(r"\bcomplet(?:e|es|ed|ing|ion)\b", re.I)),
-    ("line N", re.compile(r"\bline\s+(?:\d+|[ivxlcdm]+)\b", re.I)),
-    ("new plant", re.compile(r"\bnew\s+(?:plant|plants|kiln|kilns|line|lines|facility|facilities|factory|factories|mill|mills)\b", re.I)),
-    (
-        "extension",
-        re.compile(r"\b(?:extend(?:s|ed|ing)?|extension(?:s)?)\b", re.I),
-    ),
-]
+# Closed neutral asset_type vocabulary. Each entry is an exact label already
+# present in data/assets.geo.json. The six legacy labels with production or
+# area figures are kept verbatim as declared entries. Any other asset_type
+# must be a declared label optionally followed by one neutral qualifier from
+# NEUTRAL_ASSET_TYPE_QUALIFIERS, and must not contain a date, a number with a
+# unit or change wording. Change wording belongs in the cited source_note,
+# never in the type label beside the honest card note.
+NEUTRAL_ASSET_TYPES = frozenset({
+    'Agricultural estate and head office (avocado, macadamia, blueberry, forestry, livestock)',
+    'Aluminium coil and roller-shutter products plant',
+    'Aluminium coil and sheet painting and coating plant',
+    'Aluminium composite panels and coated aluminium products plant',
+    'Aluminium foil converting and lacquer production plant',
+    'Aluminium foil rolling plant',
+    'Aluminium recycling and casting plant (billets and slabs)',
+    'Aluminium rolling mill (coils, sheets, strips, circles and brazing alloys)',
+    'Anthracite mine',
+    'Brass and copper alloys extrusion plant (rods, tubes, bars, profiles and wire)',
+    'Cement grinding unit',
+    'Cement plant',
+    'Cement plant (SK9)',
+    'Cement plant with 4 vertical kilns and 3 cement mills',
+    'Cement plant, four production lines, 13.5m tonnes per year capacity',
+    'Chemical plant',
+    'Chromium mine',
+    'Chromium ore production and mineral processing unit',
+    'Clay brick factories',
+    'Clay brick factory',
+    'Clay brick factory and brick slip line',
+    'Coated copper tube and HVAC tube insulation plant',
+    'Coin blanks, rings, circles and case and bullet cup plant',
+    'Coke plant',
+    'Compact equipment plant',
+    'Copper and copper alloy rolling and extrusion plant',
+    'Copper concentrator producing copper metal in concentrate with gold and silver by-products',
+    'Copper mine (development)',
+    'Copper mine with mining claims under Mineral Production Sharing Agreements; produces copper metal in concentrate with gold and silver by-products',
+    'Copper tube plant (inner-grooved, insulated, clad and plain tubes)',
+    'Copper, brass and alloy casting and recycling plant (billets and slabs)',
+    'Copper-gold development project covering the Sta. Barbara I (formerly Boyongan) and Sta. Barbara II (formerly Bayugo) deposits',
+    'Crude oil pipeline pumping station',
+    'Crude oil pipelines',
+    'Distribution centre',
+    'Electric-arc steel melting shop (billets)',
+    'Electric-arc steelworks and bar/special-plate rolling mill',
+    'Electric-arc-furnace meltshop, rolling lines and rebar production',
+    'Electrical connectors and tools plant',
+    'Fastener plant / property (sale agreed)',
+    'Ferroalloy furnaces, coke ovens and captive power',
+    'Ferroalloy metallurgy unit with 14 electric furnaces',
+    'Fertiliser blending plant and warehouse',
+    'Fertiliser blending production facility',
+    'Finned copper tube plant (enhanced inner and outer surfaces)',
+    'Forest machine factory',
+    'Glass container production plant',
+    'Glass plant',
+    'Grain silo and storage systems factory',
+    'Graphite electrode and graphite products plant',
+    'Graphite products, metallurgical briquettes and refractory plant',
+    'Hard-rock quarry',
+    'Integrated cement plant',
+    'Integrated cement plant site (RK3)',
+    'Integrated cement plant with 4 horizontal kilns (3 clinker, 1 lime) and 3 cement mills',
+    'Integrated cement plant with one horizontal kiln and one cement mill',
+    'Integrated iron and steel works (sinter, blast furnace, steel shop and continuous casters)',
+    'Integrated limestone quarry, clinker and cement plant',
+    'Integrated phosphate complex (yellow phosphorus plant) on 141.64 hectares of leasehold industrial land',
+    'Integrated steelworks',
+    'Iron ore mine',
+    'Light-sections rolling mill',
+    'Limestone quarry',
+    'Manganese and iron ore mines',
+    'Manganese ore mine',
+    'Non-ferrous metals plant (brass bars and aluminium alloys)',
+    'Petrochemical / fibre plant',
+    'Phosphate and rare earth project (old phosphate mine)',
+    'Printing press factory',
+    'Rail and profile rolling mill',
+    'Railway wheel production plant',
+    'Rebar rolling mill',
+    'Scrap processing and trading yard',
+    'Scrap-based EAF billet plant, 300,000 tonnes per year, and rolling mill, 400,000 tonnes per year; wire rods and small sections',
+    'Scrap-based EAF billet plant, 550,000 tonnes per year, and rebar rolling mill, 500,000 tonnes per year',
+    'Scrap-based EAF billet plant, 550,000 tonnes per year, and rolling mill, 800,000 tonnes per year; bars, rebars and wire rods',
+    'Stainless-steel tube mill',
+    'Steel plant engineering works',
+    'Steel plate mill',
+    'Steel works',
+    'Steelmaking and rolling plant',
+    'Structural steel fabrication facility (JV)',
+    'Structural steel fabrication site',
+    'Tea estate',
+    'Titanium zinc rolling plant',
+    'Two LDPE/EVA resin plants, 158,000 tonnes per year combined capacity',
+    'Underground block-cave copper-gold-silver mine and mill',
+    'Wire products plant / HQ',
+    'Zinc refinery / recycling',
+    'Zinc smelter',
+})
+NEUTRAL_ASSET_TYPE_QUALIFIERS = (
+    'SK9',
+    'RK3',
+    'JV',
+    'development',
+    'sale agreed',
+)
+# Forbidden-text detectors run on any asset_type outside the exact declared
+# vocabulary. Dates include bare years; numbers with units include tonnes,
+# hectares, metres and percentages; change wording covers the ordinary ways a
+# plant label describes an expansion, extension, phase or capacity change.
+ASSET_TYPE_DATE_RE = re.compile(
+    r"\b(?:(?:19|20)\d{2}(?:-\d{2}(?:-\d{2})?)?|"
+    r"(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|"
+    r"Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+(?:19|20)\d{2})\b",
+    re.I,
+)
+ASSET_TYPE_NUMBER_UNIT_RE = re.compile(
+    r"\b\d[\d,]*(?:\.\d+)?\s*(?:million\s+|billion\s+)?(?:%|"
+    r"(?:k?m|mm|cm|kg|g|t|mt|kt|mtpa|ktpa|ha|mw|kw|gw|mwh|gwh|ft|"
+    r"tonnes?|tons?|hectares?|metres?|meters?|litres?|liters?|kilometres?|kilometers?)\b)",
+    re.I,
+)
+ASSET_TYPE_CHANGE_RE = re.compile(
+    r"\b(?:"
+    r"lengthen(?:s|ed|ing)?|prolong(?:s|ed|ing)?|shorten(?:s|ed|ing)?|"
+    r"increas(?:e|es|ed|ing)|decreas(?:e|es|ed|ing)|reduc(?:e|es|ed|ing|tion)|"
+    r"rais(?:e|es|ed|ing)|lower(?:s|ed|ing)?|cut(?:s|ting)?|slash(?:es|ed|ing)?|"
+    r"expand(?:s|ed|ing)?|expansion(?:s)?|extend(?:s|ed|ing)?|extension(?:s)?|"
+    r"boost(?:s|ed|ing)?|doubl(?:e|es|ed|ing)|tripl(?:e|es|ed|ing)|grow(?:s|ing)?|grew|"
+    r"add(?:s|ed|ing|ition(?:al|ally)?)?|extra|another|more|"
+    r"complet(?:e|es|ed|ing|ion)|construct(?:s|ed|ing|ion)|debottleneck(?:s|ed|ing)?|"
+    r"moderni[sz](?:e|es|ed|ing|ation)|upgrad(?:e|es|ed|ing)|retrofit(?:s|ted|ting)?|"
+    r"replac(?:e|es|ed|ing|ement)|modif(?:y|ies|ied|ying|ication)|"
+    r"convert(?:s|ed|ing|sion)?|install(?:s|ed|ing|ation)?|commiss?ion(?:s|ed|ing)?|"
+    r"reopen(?:s|ed|ing)?|restart(?:s|ed|ing)?|mothball(?:s|ed|ing)?|"
+    r"clos(?:e|es|ed|ing|ure)|shut(?:s|ting)?|shutdown|remov(?:e|es|ed|ing|al)|"
+    r"phase|second|third|next|future|planned|proposed|approved|new|"
+    r"line\s+(?:\d+|[ivxlcdm]+)|"
+    r"under\s+construction"
+    r")\b",
+    re.I,
+)
 
 PADCAL_ID = "px-padcal-mine"
-PADCAL_OLD_ASSET_TYPE = "Underground block-cave copper-gold-silver mine and mill; mine life extended to December 2028"
 PADCAL_NEUTRAL_ASSET_TYPE = "Underground block-cave copper-gold-silver mine and mill"
+
+
+def matches_neutral_asset_type(text):
+    """Return True if text is a declared neutral type plus at most one qualifier."""
+    if text in NEUTRAL_ASSET_TYPES:
+        return True
+    for base in NEUTRAL_ASSET_TYPES:
+        if " (" in base:
+            continue
+        for qualifier in NEUTRAL_ASSET_TYPE_QUALIFIERS:
+            if text == f"{base} ({qualifier})":
+                return True
+    return False
+
+
+def asset_type_problem(text):
+    """Return a failure message naming the offending text, or None when valid."""
+    if not isinstance(text, str) or not text.strip():
+        return "missing neutral asset_type text"
+    if text in NEUTRAL_ASSET_TYPES:
+        return None
+    for label, rx in (
+        ("date", ASSET_TYPE_DATE_RE),
+        ("number with a unit", ASSET_TYPE_NUMBER_UNIT_RE),
+        ("change wording", ASSET_TYPE_CHANGE_RE),
+    ):
+        m = rx.search(text)
+        if m:
+            article = "" if label == "change wording" else "a "
+            return f"contains {article}{label} ({m.group(0)!r}); offending text {text!r}"
+    if matches_neutral_asset_type(text):
+        return None
+    return (
+        "does not match the closed neutral asset_type grammar "
+        "(a declared neutral type plus at most one allowed neutral qualifier); "
+        f"offending text {text!r}"
+    )
 
 
 def load_json(path):
@@ -352,17 +512,9 @@ def validate():
             continue
         aid = a.get("id") or "?"
         asset_type = a.get("asset_type")
-        if not isinstance(asset_type, str) or not asset_type.strip():
-            fail_asset(aid, "asset_type", "missing neutral asset_type text")
-        else:
-            for label, rx in ASSET_TYPE_CHANGE_PATTERNS:
-                m = rx.search(asset_type)
-                if m:
-                    fail_asset(
-                        aid,
-                        "asset_type",
-                        f"change or expansion wording ({label}): {m.group(0)!r} in {asset_type!r}",
-                    )
+        problem = asset_type_problem(asset_type)
+        if problem:
+            fail_asset(aid, "asset_type", problem)
         for path, text in iter_strings(a):
             for hit in claim_violations(text):
                 fail_asset(aid, path, f"affirmative physical-change claim: {hit!r}")
@@ -961,27 +1113,30 @@ def mutate_claim_page(text):
     return "page app.js field physical_change_claim", text.replace(old, new, 1)
 
 
-def mutate_asset_type_change(assets):
+def mutate_asset_type_append(aid, suffix, sep="; "):
+    def mutate(assets):
+        asset = next((a for a in assets["assets"] if isinstance(a, dict) and a.get("id") == aid), None)
+        if asset is None:
+            raise RuntimeError(f"asset {aid} not found in assets.geo.json")
+        if aid == PADCAL_ID and asset.get("asset_type") != PADCAL_NEUTRAL_ASSET_TYPE:
+            raise RuntimeError(
+                f"asset {PADCAL_ID} expected neutral asset_type {PADCAL_NEUTRAL_ASSET_TYPE!r}, "
+                f"actual {asset.get('asset_type')!r}"
+            )
+        old = str(asset.get("asset_type") or "")
+        asset["asset_type"] = old + sep + suffix
+        return f"asset {aid} field asset_type"
+    return mutate
+
+
+def mutate_asset_type_nonsense(assets):
     aid = "cmsb-mambong-cement"
     asset = next((a for a in assets["assets"] if isinstance(a, dict) and a.get("id") == aid), None)
     if asset is None:
         asset = assets["assets"][0]
         aid = asset.get("id") or "?"
-    asset["asset_type"] = str(asset.get("asset_type") or "") + "; new plant under construction for 2027 completion, raising capacity"
+    asset["asset_type"] = "widget"
     return f"asset {aid} field asset_type"
-
-
-def mutate_asset_type_life_extension(assets):
-    asset = next((a for a in assets["assets"] if isinstance(a, dict) and a.get("id") == PADCAL_ID), None)
-    if asset is None:
-        raise RuntimeError(f"asset {PADCAL_ID} not found in assets.geo.json")
-    if asset.get("asset_type") != PADCAL_NEUTRAL_ASSET_TYPE:
-        raise RuntimeError(
-            f"asset {PADCAL_ID} expected neutral asset_type {PADCAL_NEUTRAL_ASSET_TYPE!r}, "
-            f"actual {asset.get('asset_type')!r}"
-        )
-    asset["asset_type"] = PADCAL_OLD_ASSET_TYPE
-    return f"asset {PADCAL_ID} field asset_type"
 
 
 def main():
@@ -1011,8 +1166,37 @@ def main():
             mutation_proof("honest-label data field claims a physical change", CHECKS_REL, mutate_claim_flag, proofs)
             mutation_proof("honest-label data asset note claims a physical change", CHECKS_REL, mutate_claim_note, proofs)
             mutation_proof("honest-label page app.js claims a physical change", APP_REL, mutate_claim_page, proofs)
-            mutation_proof("honest-label asset_type claims change or expansion", ASSETS_REL, mutate_asset_type_change, proofs)
-            mutation_proof("honest-label asset_type life-extension wording", ASSETS_REL, mutate_asset_type_life_extension, proofs)
+            mutation_proof(
+                "asset_type mine life lengthened", ASSETS_REL,
+                mutate_asset_type_append(PADCAL_ID, "mine life lengthened to December 2032"), proofs,
+            )
+            mutation_proof(
+                "asset_type capacity raised", ASSETS_REL,
+                mutate_asset_type_append("cmsb-mambong-cement", "capacity raised to 1.9 Mt"), proofs,
+            )
+            mutation_proof(
+                "asset_type additional kiln", ASSETS_REL,
+                mutate_asset_type_append("cmsb-mambong-cement", "additional kiln"), proofs,
+            )
+            mutation_proof(
+                "asset_type second production line", ASSETS_REL,
+                mutate_asset_type_append("cmsb-mambong-cement", "second production line"), proofs,
+            )
+            mutation_proof(
+                "asset_type phase wording", ASSETS_REL,
+                mutate_asset_type_append("cmsb-mambong-cement", "phase 2", sep=", "), proofs,
+            )
+            mutation_proof(
+                "asset_type debottlenecking", ASSETS_REL,
+                mutate_asset_type_append("cmsb-mambong-cement", "debottlenecking"), proofs,
+            )
+            mutation_proof(
+                "asset_type bare date", ASSETS_REL,
+                mutate_asset_type_append("cmsb-mambong-cement", "2028 completion removed"), proofs,
+            )
+            mutation_proof(
+                "asset_type nonsense type", ASSETS_REL, mutate_asset_type_nonsense, proofs,
+            )
         except Exception as e:  # noqa: BLE001
             print(f"FAIL: {CHECKS_REL} field mutation_proof: {e}")
             print("check_physical_layer.py: FAIL (mutation proof did not hold)")
