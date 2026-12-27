@@ -319,8 +319,8 @@
     },
     {
       "path": "data/link_allowlist.json",
-      "sha256": "1d757089583aab47d7dea076a61743f07cd951618cb5f717b0fedc8505998a46",
-      "bytes": 12703,
+      "sha256": "63b0d72ddadce7ce152822031c96882e2b3f7bfa2bd9d960cd8f8900f327268d",
+      "bytes": 13106,
       "as_of": "2026-12-27"
     },
     {
