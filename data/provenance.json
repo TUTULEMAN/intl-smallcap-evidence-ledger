@@ -762352,14 +762352,6 @@
       "sha256": "f02bd1c563dfa6b133339a0b4e83c0e8bebbd573ca4e52829472844e00a068a3",
       "fetched": "2026-12-24"
     },
-    "fig-9085ec94fd0468fa": {
-      "id": "fig-9085ec94fd0468fa",
-      "value": "9",
-      "file": "data/ipo_pipeline.json",
-      "field": "ipo.pipeline.length",
-      "sha256": "0e5c967ae78558b981e62dadac63e866eb4d8aa0465ac61a588b478135e0a31c",
-      "fetched": "2026-12-27"
-    },
     "fig-9088aeb12ab79020": {
       "id": "fig-9088aeb12ab79020",
       "value": "9",
