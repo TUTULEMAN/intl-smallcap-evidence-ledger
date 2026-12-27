@@ -163,7 +163,7 @@ function collectNames(ast, src) {
   return names.sort();
 }
 const scopeNames = collectNames(appAst, appSrc);
-const scopeLiteral = "{" + scopeNames.map((n) => `${n}:function(){return ${n};}`).join(",") + "}";
+const scopeLiteral = "{" + scopeNames.map((n) => `${n}:function(){return typeof ${n}==="undefined"?undefined:${n};}`).join(",") + "}";
 
 /* ---------- instrument app.js ---------- */
 function instrument(src, ast) {
