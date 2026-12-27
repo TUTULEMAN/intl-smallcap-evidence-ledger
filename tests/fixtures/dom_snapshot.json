@@ -39651,10 +39651,8 @@
       "view": "physical",
       "file": "data/assets.geo.json",
       "field": "assets[40].asset_type",
-      "tokens": [
-        "2028"
-      ],
-      "text": "Underground block-cave copper-gold-silver mine and mill; mine life extended to December 2028"
+      "tokens": [],
+      "text": "Underground block-cave copper-gold-silver mine and mill"
     },
     {
       "view": "physical",

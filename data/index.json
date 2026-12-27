@@ -7,8 +7,8 @@
   "files": [
     {
       "path": "data/assets.geo.json",
-      "sha256": "c6580caf65b1aa8c30b04b43df35c427018b1630bf3ed73385862d0fc5fbc4ab",
-      "bytes": 139168,
+      "sha256": "5409fbcd5966c2605eae8b7b1fb1139d7e49f692ab7ff46b1e32022a5e1dbb3f",
+      "bytes": 139131,
       "as_of": "2026-12-27"
     },
     {
@@ -187,8 +187,8 @@
     },
     {
       "path": "data/companies/philex.json",
-      "sha256": "ae8a8158e462a6316b533f0be50a9e12d68e19405d2448ee57398fd6aa534fe7",
-      "bytes": 14348,
+      "sha256": "cfdfc044bc27d5f625b7c324ea17190aba4f766c63484cc982edda6479e4dcc5",
+      "bytes": 14311,
       "as_of": "2026-12-27"
     },
     {
@@ -325,19 +325,19 @@
     },
     {
       "path": "data/physical_checks.json",
-      "sha256": "8f1232eba66ace175e9948714a4ccd392112dd7b99b8fbeb408d48a58f7a66cc",
-      "bytes": 164480,
+      "sha256": "78f731c37413d1224c782b8842c178a11306047a14585c2cd33bd7c49e816dd2",
+      "bytes": 164443,
       "as_of": "2026-12-27"
     },
     {
       "path": "data/provenance.json",
-      "sha256": "1563a922543cd4c8b1ed3f66e919d447f6f37ee69c5ed3a46603b96837b0ec1c",
-      "bytes": 23045677,
+      "sha256": "3818ec5df3602beee114a700a27fab750002d285f0564b7bec0a9b6a3e423358",
+      "bytes": 23045389,
       "as_of": "2026-12-27"
     },
     {
       "path": "data/provenance_build.json",
-      "sha256": "e0249d57fa4c51e39a9292b2e9bdee800187617904cddeb8dfb417c5d118f1ad",
+      "sha256": "713e91d5a9c9b358daac99186223737e1e02aa77dbb89753566dd2aed6b38f11",
       "bytes": 64,
       "as_of": "2026-12-27"
     },
