@@ -6,16 +6,16 @@ and Daily exceptions (headers must wrap so name, ticker, score and bars stay
 visible), a filtered ledger deep link, filter hash updates and reload
 persistence. Run with --static for browser-free narrow CSS and hash guards.
 
-States checked across all 12 views:
+States checked across all 15 views:
   * view opened without a hash (default What changed)
   * view opened by hash deep link
-  * unknown hash, cold and changed from each of the 12 views
-  * reload mid-view on all 12 views (ledger reloaded with a filter active)
+  * unknown hash, cold and changed from each of the 15 views
+  * reload mid-view on all 15 views (ledger reloaded with a filter active)
   * ledger decision + country + search that match nothing
   * company with no physical check (Thesis contracts)
   * asset with no physical check (Physical Reality)
-  * online page loaded, then browser network off, all 12 views
-  * offline bundle over file:// with browser network off, all 12 views
+  * online page loaded, then browser network off, all 15 views
+  * offline bundle over file:// with browser network off, all 15 views
 
 Each state must show its short true sentence, a non-empty view, and no console
 or page error. Failures print the state, view, expected and actual values.
@@ -275,7 +275,7 @@ def main():
         return 1
     ob = data.get("offlineBundle", {})
     print(
-        f"check_ui_states.py: PASS ({data.get('passed', 0)} checks across {data.get('views', 12)} views; "
+        f"check_ui_states.py: PASS ({data.get('passed', 0)} checks across {data.get('views', 15)} views; "
         f"0 console errors; offline bundle loaded over file:// with network off, "
         f"{ob.get('requests', 0)} file request(s), {len(ob.get('externalRequests', []))} external request(s))"
     )

@@ -730,6 +730,19 @@ def build_derived(docs):
     add("ipo.countries.length", IPO,
         {"kind": "count", "file": IPO, "path": "rows", "distinct": "country"},
         "count of distinct country values among rows")
+    add("companies.universe.length", COMP,
+        {"kind": "count", "file": COMP, "path": "companies",
+         "where": [{"field": "lifecycle_state", "op": "eq", "value": "in-universe"}],
+         "conditions": ["lifecycle_state is in-universe"]},
+        'count of companies whose lifecycle_state is "in-universe"')
+    add("companies.exited.length", COMP,
+        {"kind": "count", "file": COMP, "path": "companies",
+         "where": [{"field": "lifecycle_state", "op": "eq", "value": "exited"}]},
+        'count of companies whose lifecycle_state is "exited"')
+    add("ipo.pipeline.length", IPO,
+        {"kind": "count", "file": IPO, "path": "rows",
+         "where": [{"field": "lifecycle_state", "op": "eq", "value": "pipeline"}]},
+        'count of rows whose lifecycle_state is "pipeline"')
 
     add("assets.length", ASSETS, {"kind": "length", "file": ASSETS, "path": "assets"},
         "count of entries in registered assets")

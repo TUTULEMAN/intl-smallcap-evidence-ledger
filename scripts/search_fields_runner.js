@@ -1,7 +1,8 @@
-/* Drives the real Evidence Ledger search input for check_search_fields.py.
-   Loads index.html and app.js from a local server in headless Chromium, types
-   each query into #f-text and returns the rendered row ids, shown count, hash
-   and no-match state. Requires playwright in LIVE_PLAYWRIGHT. */
+/* Drives the real Evidence Ledger search input and the named Universe, Pipeline
+   and Exited views for check_search_fields.py. Loads index.html and app.js from
+   a local server in headless Chromium, types each query into #f-text, then opens
+   each named view from its URL and by tab click and returns the rendered state.
+   Requires playwright in LIVE_PLAYWRIGHT. */
 const fs = require("fs");
 const path = require("path");
 const http = require("http");
@@ -58,7 +59,40 @@ const clean = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
       });
       results.push({ query: q, ids: state.ids, shown: state.shown, input: state.input, hash: state.hash, empty: state.empty });
     }
-    console.log(JSON.stringify({ results, errors }));
+    const NAMED = ["universe", "pipeline", "exited"];
+    const namedViews = [];
+    for (const v of NAMED) {
+      await page.goto(base + "?named=" + v + "#" + v, { waitUntil: "networkidle" });
+      await page.waitForSelector("#view h1");
+      await page.waitForTimeout(80);
+      const deep = await page.evaluate(() => {
+        const cleanText = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
+        const active = document.querySelector("#tabs button.active");
+        return {
+          hash: location.hash,
+          h1: cleanText((document.querySelector("#view h1") || {}).textContent || ""),
+          activeTab: active ? active.getAttribute("data-view") : "",
+          rows: document.querySelectorAll("#view tbody tr[data-company], #view tbody tr[data-pipeline-row]").length,
+          h2Count: cleanText((document.querySelector("#view h2 .count") || {}).textContent || ""),
+          footer: cleanText((document.querySelector("#foot-meta") || {}).textContent || ""),
+          text: cleanText((document.querySelector("#view") || {}).innerText || ""),
+        };
+      });
+      await page.goto(base + "?tab=" + v + "#ledger", { waitUntil: "networkidle" });
+      await page.waitForSelector(`#tabs button[data-view="${v}"]`);
+      await page.click(`#tabs button[data-view="${v}"]`);
+      await page.waitForTimeout(80);
+      const viaTab = await page.evaluate(() => {
+        const cleanText = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
+        return {
+          hash: location.hash,
+          h1: cleanText((document.querySelector("#view h1") || {}).textContent || ""),
+          activeTab: (document.querySelector("#tabs button.active") || { getAttribute: () => "" }).getAttribute("data-view") || "",
+        };
+      });
+      namedViews.push(Object.assign({ view: v, viaTab }, deep));
+    }
+    console.log(JSON.stringify({ results, namedViews, errors }));
   } finally {
     await browser.close();
     server.close();

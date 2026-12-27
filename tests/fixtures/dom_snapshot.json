@@ -1,6 +1,6 @@
 {
   "note": "Saved DOM snapshot fixture for browser-free static provenance checks. Captured from the app.js render in the browser runner; regenerate after an intentional app.js or data change.",
-  "app_sha256": "7c29aae13d39af96e4ea5c67bed0d15186916c0b9b59a0c83c1ef803a579772b",
+  "app_sha256": "9e4b39f90872f8caf99f1ba76dd52c6715dcd6f24aa2f53e2432f714fecd988d",
   "styles_sha256": "7c687417acc4447b07b9dd22cd59689f82ce28c3abc9e1d863a1dbb2c0c46a9e",
   "stringBindings": [
     {
@@ -17895,6 +17895,2674 @@
       "text": "2026-12-26T14:33:17Z"
     },
     {
+      "view": "universe",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-26"
+      ],
+      "text": "2026-12-26"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[0].name",
+      "tokens": [],
+      "text": "Nittetsu Mining Co., Ltd."
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[0].ticker",
+      "tokens": [
+        "1515"
+      ],
+      "text": "1515"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[0].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[0].country",
+      "tokens": [],
+      "text": "Japan"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[0].sector",
+      "tokens": [],
+      "text": "Limestone quarrying and copper mining"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[0].lifecycle",
+      "tokens": [],
+      "text": "Cash generator"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[0].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[1].name",
+      "tokens": [],
+      "text": "Nippon Soda Co., Ltd."
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[1].ticker",
+      "tokens": [
+        "4041"
+      ],
+      "text": "4041"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[1].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[1].country",
+      "tokens": [],
+      "text": "Japan"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[1].sector",
+      "tokens": [],
+      "text": "Industrial chemicals and agrochemicals"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[1].lifecycle",
+      "tokens": [],
+      "text": "Cash generator"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[1].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[2].name",
+      "tokens": [],
+      "text": "Nihon Yamamura Glass Co., Ltd."
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[2].ticker",
+      "tokens": [
+        "5210"
+      ],
+      "text": "5210"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[2].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Standard"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[2].country",
+      "tokens": [],
+      "text": "Japan"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[2].sector",
+      "tokens": [],
+      "text": "Glass bottles, plastic closures, logistics"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[2].lifecycle",
+      "tokens": [],
+      "text": "Mature"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[2].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[3].name",
+      "tokens": [],
+      "text": "Toho Zinc Co., Ltd."
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[3].ticker",
+      "tokens": [
+        "5707"
+      ],
+      "text": "5707"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[3].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Prime"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[3].country",
+      "tokens": [],
+      "text": "Japan"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[3].sector",
+      "tokens": [],
+      "text": "Non-ferrous metals and recycling"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[3].lifecycle",
+      "tokens": [],
+      "text": "Mature / restructuring"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[3].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[4].name",
+      "tokens": [],
+      "text": "Young Poong Corporation"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[4].ticker",
+      "tokens": [
+        "000670"
+      ],
+      "text": "000670"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[4].exchange",
+      "tokens": [],
+      "text": "KOSPI"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[4].country",
+      "tokens": [],
+      "text": "South Korea"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[4].sector",
+      "tokens": [],
+      "text": "Non-ferrous metals smelting"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[4].lifecycle",
+      "tokens": [],
+      "text": "Mature"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[4].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[5].name",
+      "tokens": [],
+      "text": "Taekwang Industrial Co., Ltd."
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[5].ticker",
+      "tokens": [
+        "003240"
+      ],
+      "text": "003240"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[5].exchange",
+      "tokens": [],
+      "text": "KOSPI"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[5].country",
+      "tokens": [],
+      "text": "South Korea"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[5].sector",
+      "tokens": [],
+      "text": "Petrochemicals, synthetic fibres"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[5].lifecycle",
+      "tokens": [],
+      "text": "Mature"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[5].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[6].name",
+      "tokens": [],
+      "text": "Dongkuk Steel Mill Co., Ltd."
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[6].ticker",
+      "tokens": [
+        "460860"
+      ],
+      "text": "460860"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[6].exchange",
+      "tokens": [],
+      "text": "KOSPI"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[6].country",
+      "tokens": [],
+      "text": "South Korea"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[6].sector",
+      "tokens": [],
+      "text": "Steel (plate, rebar, sections)"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[6].lifecycle",
+      "tokens": [],
+      "text": "Mature"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[6].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[7].name",
+      "tokens": [],
+      "text": "Salzgitter AG"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[7].ticker",
+      "tokens": [],
+      "text": "SZG"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[7].exchange",
+      "tokens": [],
+      "text": "Xetra (MDAX)"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[7].country",
+      "tokens": [],
+      "text": "Germany"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[7].sector",
+      "tokens": [],
+      "text": "Steel"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[7].lifecycle",
+      "tokens": [],
+      "text": "Mature / reinventing"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[7].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[8].name",
+      "tokens": [],
+      "text": "Bekaert"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[8].ticker",
+      "tokens": [],
+      "text": "BEKB"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[8].exchange",
+      "tokens": [],
+      "text": "Euronext Brussels"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[8].country",
+      "tokens": [],
+      "text": "Belgium"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[8].sector",
+      "tokens": [],
+      "text": "Steel wire and wire products"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[8].lifecycle",
+      "tokens": [],
+      "text": "Cash generator"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[8].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[9].name",
+      "tokens": [],
+      "text": "Heidelberger Druckmaschinen AG"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[9].ticker",
+      "tokens": [],
+      "text": "HDD"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[9].exchange",
+      "tokens": [],
+      "text": "Xetra"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[9].country",
+      "tokens": [],
+      "text": "Germany"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[9].sector",
+      "tokens": [],
+      "text": "Printing machinery"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[9].lifecycle",
+      "tokens": [],
+      "text": "Mature / reinventing"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[9].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[10].name",
+      "tokens": [],
+      "text": "Wacker Neuson SE"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[10].ticker",
+      "tokens": [],
+      "text": "WAC"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[10].exchange",
+      "tokens": [],
+      "text": "Xetra (SDAX)"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[10].country",
+      "tokens": [],
+      "text": "Germany"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[10].sector",
+      "tokens": [],
+      "text": "Compact construction equipment"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[10].lifecycle",
+      "tokens": [],
+      "text": "Grower / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[10].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[11].name",
+      "tokens": [],
+      "text": "Ponsse Plc"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[11].ticker",
+      "tokens": [],
+      "text": "PONSSE"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[11].exchange",
+      "tokens": [],
+      "text": "Nasdaq Helsinki"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[11].country",
+      "tokens": [],
+      "text": "Finland"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[11].sector",
+      "tokens": [],
+      "text": "Cut-to-length forest machines"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[11].lifecycle",
+      "tokens": [],
+      "text": "Grower / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[11].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[12].name",
+      "tokens": [],
+      "text": "Bulten AB"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[12].ticker",
+      "tokens": [],
+      "text": "BULTEN"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[12].exchange",
+      "tokens": [],
+      "text": "Nasdaq Stockholm"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[12].country",
+      "tokens": [],
+      "text": "Sweden"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[12].sector",
+      "tokens": [],
+      "text": "Fasteners and C-parts"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[12].lifecycle",
+      "tokens": [],
+      "text": "Mature / restructuring"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[12].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[13].name",
+      "tokens": [],
+      "text": "Danieli & C. Officine Meccaniche S.p.A."
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[13].ticker",
+      "tokens": [],
+      "text": "DAN"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[13].exchange",
+      "tokens": [],
+      "text": "Borsa Italiana (Milan)"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[13].country",
+      "tokens": [],
+      "text": "Italy"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[13].sector",
+      "tokens": [],
+      "text": "Steel plant engineering and steelmaking"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[13].lifecycle",
+      "tokens": [],
+      "text": "Mature"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[13].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[14].name",
+      "tokens": [],
+      "text": "MOIL Limited"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[14].ticker",
+      "tokens": [],
+      "text": "MOIL"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[14].exchange",
+      "tokens": [],
+      "text": "NSE / BSE"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[14].country",
+      "tokens": [],
+      "text": "India"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[14].sector",
+      "tokens": [],
+      "text": "Manganese ore mining and processing"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[14].lifecycle",
+      "tokens": [],
+      "text": "Grower / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[14].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[15].name",
+      "tokens": [],
+      "text": "Severfield plc"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[15].ticker",
+      "tokens": [],
+      "text": "SFR"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[15].exchange",
+      "tokens": [],
+      "text": "London Stock Exchange Main Market"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[15].country",
+      "tokens": [],
+      "text": "United Kingdom"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[15].sector",
+      "tokens": [],
+      "text": "Structural steel fabrication and construction"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[15].lifecycle",
+      "tokens": [],
+      "text": "Mature / restructuring"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[15].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[16].name",
+      "tokens": [],
+      "text": "Ibstock plc"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[16].ticker",
+      "tokens": [],
+      "text": "IBST"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[16].exchange",
+      "tokens": [],
+      "text": "London Stock Exchange Main Market"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[16].country",
+      "tokens": [],
+      "text": "United Kingdom"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[16].sector",
+      "tokens": [],
+      "text": "Clay bricks, concrete products and quarries"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[16].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[16].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[17].name",
+      "tokens": [],
+      "text": "Forterra plc"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[17].ticker",
+      "tokens": [],
+      "text": "FORT"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[17].exchange",
+      "tokens": [],
+      "text": "London Stock Exchange Main Market"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[17].country",
+      "tokens": [],
+      "text": "United Kingdom"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[17].sector",
+      "tokens": [],
+      "text": "Clay bricks, concrete blocks and precast concrete"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[17].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[17].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[18].name",
+      "tokens": [],
+      "text": "Sandur Manganese & Iron Ores Limited"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[18].ticker",
+      "tokens": [],
+      "text": "SANDUMA"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[18].exchange",
+      "tokens": [],
+      "text": "NSE / BSE"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[18].country",
+      "tokens": [],
+      "text": "India"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[18].sector",
+      "tokens": [],
+      "text": "Manganese and iron ore mining, ferroalloys"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[18].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[18].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[19].name",
+      "tokens": [],
+      "text": "Feng Hsin Steel Co., Ltd."
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[19].ticker",
+      "tokens": [
+        "2015"
+      ],
+      "text": "2015"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[19].exchange",
+      "tokens": [],
+      "text": "TWSE"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[19].country",
+      "tokens": [],
+      "text": "Taiwan"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[19].sector",
+      "tokens": [],
+      "text": "Electric-arc-furnace steelmaking, rebar and sections"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[19].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[19].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[20].name",
+      "tokens": [],
+      "text": "Tung Ho Steel Enterprise Corp."
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[20].ticker",
+      "tokens": [
+        "2006"
+      ],
+      "text": "2006"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[20].exchange",
+      "tokens": [],
+      "text": "TWSE"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[20].country",
+      "tokens": [],
+      "text": "Taiwan"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[20].sector",
+      "tokens": [],
+      "text": "Electric-arc-furnace steelmaking, sections and rebar"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[20].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[20].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[21].name",
+      "tokens": [],
+      "text": "TPI Polene Public Company Limited"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[21].ticker",
+      "tokens": [],
+      "text": "TPIPL"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[21].exchange",
+      "tokens": [],
+      "text": "SET"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[21].country",
+      "tokens": [],
+      "text": "Thailand"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[21].sector",
+      "tokens": [],
+      "text": "Cement, construction materials and petrochemicals"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[21].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[21].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[22].name",
+      "tokens": [],
+      "text": "Tata Steel (Thailand) Public Company Limited"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[22].ticker",
+      "tokens": [],
+      "text": "TSTH"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[22].exchange",
+      "tokens": [],
+      "text": "SET"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[22].country",
+      "tokens": [],
+      "text": "Thailand"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[22].sector",
+      "tokens": [],
+      "text": "Long steel: EAF billet, rebar, wire rods and sections"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[22].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[22].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[23].name",
+      "tokens": [],
+      "text": "Cahya Mata Sarawak Berhad"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[23].ticker",
+      "tokens": [],
+      "text": "CMSB"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[23].exchange",
+      "tokens": [],
+      "text": "Bursa Malaysia Main Market"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[23].country",
+      "tokens": [],
+      "text": "Malaysia"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[23].sector",
+      "tokens": [],
+      "text": "Cement, clinker, quarry, construction materials and phosphates"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[23].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical with project capex"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[23].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[24].name",
+      "tokens": [],
+      "text": "Philex Mining Corporation"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[24].ticker",
+      "tokens": [],
+      "text": "PX"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[24].exchange",
+      "tokens": [],
+      "text": "Philippine Stock Exchange"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[24].country",
+      "tokens": [],
+      "text": "Philippines"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[24].sector",
+      "tokens": [],
+      "text": "Copper-gold-silver mining and exploration (with an oil and gas associate)"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[24].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical with project capex"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[24].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[25].name",
+      "tokens": [],
+      "text": "Atlas Consolidated Mining and Development Corporation"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[25].ticker",
+      "tokens": [],
+      "text": "AT"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[25].exchange",
+      "tokens": [],
+      "text": "Philippine Stock Exchange"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[25].country",
+      "tokens": [],
+      "text": "Philippines"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[25].sector",
+      "tokens": [],
+      "text": "Copper mining and mineral development"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[25].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[25].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[26].name",
+      "tokens": [],
+      "text": "Companhia Ferro Ligas da Bahia - Ferbasa"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[26].ticker",
+      "tokens": [
+        "4"
+      ],
+      "text": "FESA4"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[26].exchange",
+      "tokens": [
+        "3"
+      ],
+      "text": "B3"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[26].country",
+      "tokens": [],
+      "text": "Brazil"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[26].sector",
+      "tokens": [],
+      "text": "Chromium and silicon ferroalloys, mining and lime"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[26].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[26].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[27].name",
+      "tokens": [],
+      "text": "Kepler Weber S.A."
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[27].ticker",
+      "tokens": [
+        "3"
+      ],
+      "text": "KEPL3"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[27].exchange",
+      "tokens": [
+        "3"
+      ],
+      "text": "B3"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[27].country",
+      "tokens": [],
+      "text": "Brazil"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[27].sector",
+      "tokens": [],
+      "text": "Grain silos and storage systems"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[27].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[27].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[28].name",
+      "tokens": [],
+      "text": "Cementos Pacasmayo S.A.A."
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[28].ticker",
+      "tokens": [
+        "1"
+      ],
+      "text": "CPACASC1"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[28].exchange",
+      "tokens": [],
+      "text": "Bolsa de Valores de Lima (BVL)"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[28].country",
+      "tokens": [],
+      "text": "Peru"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[28].sector",
+      "tokens": [],
+      "text": "Cement, lime, concrete and prefabricated products"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[28].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[28].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[29].name",
+      "tokens": [],
+      "text": "PPC Ltd"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[29].ticker",
+      "tokens": [],
+      "text": "PPC"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[29].exchange",
+      "tokens": [],
+      "text": "Johannesburg Stock Exchange (JSE)"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[29].country",
+      "tokens": [],
+      "text": "South Africa"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[29].sector",
+      "tokens": [],
+      "text": "Cement, lime, aggregates and readymix"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[29].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[29].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[30].name",
+      "tokens": [],
+      "text": "Afrimat Limited"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[30].ticker",
+      "tokens": [],
+      "text": "AFT"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[30].exchange",
+      "tokens": [],
+      "text": "Johannesburg Stock Exchange (JSE)"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[30].country",
+      "tokens": [],
+      "text": "South Africa"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[30].sector",
+      "tokens": [],
+      "text": "Open-pit mining and materials: iron ore, manganese, anthracite, industrial minerals, aggregates and cement"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[30].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[30].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[31].name",
+      "tokens": [],
+      "text": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş."
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[31].ticker",
+      "tokens": [],
+      "text": "KRDMD"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[31].exchange",
+      "tokens": [],
+      "text": "Borsa İstanbul (BIST)"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[31].country",
+      "tokens": [],
+      "text": "Turkey"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[31].sector",
+      "tokens": [],
+      "text": "Integrated iron and steel: coke, sinter and blast furnace, steelmaking, rail and profile rolling, railway wheels"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[31].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[31].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[32].name",
+      "tokens": [],
+      "text": "Cognor Holding S.A."
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[32].ticker",
+      "tokens": [],
+      "text": "COG"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[32].exchange",
+      "tokens": [],
+      "text": "Warsaw Stock Exchange (GPW)"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[32].country",
+      "tokens": [],
+      "text": "Poland"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[32].sector",
+      "tokens": [],
+      "text": "Scrap-based electric-arc steelmaking and long steel products, with scrap processing, non-ferrous metals and graphite-electrode operations"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[32].lifecycle",
+      "tokens": [],
+      "text": "Cyclical / turnaround"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[32].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[33].name",
+      "tokens": [],
+      "text": "ElvalHalcor Hellenic Copper and Aluminium Industry S.A."
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[33].ticker",
+      "tokens": [],
+      "text": "ELHA"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[33].exchange",
+      "tokens": [],
+      "text": "Euronext Athens"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[33].country",
+      "tokens": [],
+      "text": "Greece"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[33].sector",
+      "tokens": [],
+      "text": "Aluminium and copper rolling, extrusion and recycling"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[33].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[33].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[34].name",
+      "tokens": [],
+      "text": "Najran Cement Company"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[34].ticker",
+      "tokens": [
+        "3002"
+      ],
+      "text": "3002"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[34].exchange",
+      "tokens": [],
+      "text": "Tadawul"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[34].country",
+      "tokens": [],
+      "text": "Saudi Arabia"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[34].sector",
+      "tokens": [],
+      "text": "Cement"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[34].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[34].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[35].name",
+      "tokens": [],
+      "text": "Sinai Cement Company"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[35].ticker",
+      "tokens": [],
+      "text": "SCEM"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[35].exchange",
+      "tokens": [],
+      "text": "EGX"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[35].country",
+      "tokens": [],
+      "text": "Egypt"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[35].sector",
+      "tokens": [],
+      "text": "Cement"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[35].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[35].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[36].name",
+      "tokens": [],
+      "text": "Beta Glass Plc"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[36].ticker",
+      "tokens": [],
+      "text": "BETAGLAS"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[36].exchange",
+      "tokens": [],
+      "text": "NGX"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[36].country",
+      "tokens": [],
+      "text": "Nigeria"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[36].sector",
+      "tokens": [],
+      "text": "Glass packaging"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[36].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[36].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[37].name",
+      "tokens": [],
+      "text": "Vetropack Holding AG"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[37].ticker",
+      "tokens": [],
+      "text": "VETN"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[37].exchange",
+      "tokens": [],
+      "text": "SIX Swiss Exchange"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[37].country",
+      "tokens": [],
+      "text": "Switzerland"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[37].sector",
+      "tokens": [],
+      "text": "Glass packaging"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[37].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[37].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[38].name",
+      "tokens": [],
+      "text": "Tubacex, S.A."
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[38].ticker",
+      "tokens": [],
+      "text": "TUB"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[38].exchange",
+      "tokens": [],
+      "text": "BME Madrid"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[38].country",
+      "tokens": [],
+      "text": "Spain"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[38].sector",
+      "tokens": [],
+      "text": "Stainless-steel tubes"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[38].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[38].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[39].name",
+      "tokens": [],
+      "text": "Cembre S.p.A."
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[39].ticker",
+      "tokens": [],
+      "text": "CMB"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[39].exchange",
+      "tokens": [],
+      "text": "Euronext STAR Milan"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[39].country",
+      "tokens": [],
+      "text": "Italy"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[39].sector",
+      "tokens": [],
+      "text": "Electrical connectors and tools"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[39].lifecycle",
+      "tokens": [],
+      "text": "Mature / quality compounder"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[39].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[40].name",
+      "tokens": [],
+      "text": "Conpet S.A."
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[40].ticker",
+      "tokens": [],
+      "text": "COTE"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[40].exchange",
+      "tokens": [],
+      "text": "Bucharest Stock Exchange (BVB)"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[40].country",
+      "tokens": [],
+      "text": "Romania"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[40].sector",
+      "tokens": [],
+      "text": "Crude oil pipeline transport"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[40].lifecycle",
+      "tokens": [],
+      "text": "Mature / regulated utility"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[40].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[41].name",
+      "tokens": [],
+      "text": "Kakuzi Plc"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[41].ticker",
+      "tokens": [],
+      "text": "KUKZ"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[41].exchange",
+      "tokens": [],
+      "text": "Nairobi Securities Exchange (NSE)"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[41].country",
+      "tokens": [],
+      "text": "Kenya"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[41].sector",
+      "tokens": [],
+      "text": "Agricultural estates (avocado, macadamia, tea, blueberries)"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[41].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[41].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[42].name",
+      "tokens": [],
+      "text": "Fauji Cement Company Limited"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[42].ticker",
+      "tokens": [],
+      "text": "FCCL"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[42].exchange",
+      "tokens": [],
+      "text": "Pakistan Stock Exchange (PSX)"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[42].country",
+      "tokens": [],
+      "text": "Pakistan"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[42].sector",
+      "tokens": [],
+      "text": "Cement manufacturing"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[42].lifecycle",
+      "tokens": [],
+      "text": "Mature / cyclical"
+    },
+    {
+      "view": "universe",
+      "file": "data/companies.json",
+      "field": "companies[42].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "universe",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-26T14:33:17Z"
+      ],
+      "text": "2026-12-26T14:33:17Z"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-26"
+      ],
+      "text": "2026-12-26"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[0].company",
+      "tokens": [],
+      "text": "Chandan Steel Limited"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[0].country",
+      "tokens": [],
+      "text": "India"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[0].exchange",
+      "tokens": [],
+      "text": "BSE and NSE"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[0].status",
+      "tokens": [],
+      "text": "Filed (UDRHP)"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[0].filing_date",
+      "tokens": [
+        "2026-12-21"
+      ],
+      "text": "2026-12-21"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[0].staleness",
+      "tokens": [],
+      "text": "open"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[0].lifecycle_state",
+      "tokens": [],
+      "text": "pipeline"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[1].company",
+      "tokens": [],
+      "text": "Saffron Speciality Papers Limited"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[1].country",
+      "tokens": [],
+      "text": "India"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[1].exchange",
+      "tokens": [],
+      "text": "BSE and NSE"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[1].status",
+      "tokens": [],
+      "text": "Filed (DRHP)"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[1].filing_date",
+      "tokens": [
+        "2026-12-18"
+      ],
+      "text": "2026-12-18"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[1].staleness",
+      "tokens": [],
+      "text": "open"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[1].lifecycle_state",
+      "tokens": [],
+      "text": "pipeline"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].company",
+      "tokens": [],
+      "text": "PGT Co., Ltd."
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].country",
+      "tokens": [],
+      "text": "South Korea"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].exchange",
+      "tokens": [],
+      "text": "KOSDAQ"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].status",
+      "tokens": [],
+      "text": "Filed (corrected registration statement)"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].filing_date",
+      "tokens": [
+        "2026-12-16"
+      ],
+      "text": "2026-12-16"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].staleness",
+      "tokens": [],
+      "text": "open"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[2].lifecycle_state",
+      "tokens": [],
+      "text": "pipeline"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].company",
+      "tokens": [],
+      "text": "Bumhan Mecatec Co., Ltd."
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].country",
+      "tokens": [],
+      "text": "South Korea"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].exchange",
+      "tokens": [],
+      "text": "KOSDAQ"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].status",
+      "tokens": [],
+      "text": "Filed (corrected registration statement)"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].filing_date",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].staleness",
+      "tokens": [],
+      "text": "open"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].lifecycle_state",
+      "tokens": [],
+      "text": "pipeline"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[4].company",
+      "tokens": [],
+      "text": "GMO Cybersecurity by Ierae, Inc."
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[4].country",
+      "tokens": [],
+      "text": "Japan"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[4].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Growth Market"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[4].status",
+      "tokens": [],
+      "text": "Approved for listing"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[4].filing_date",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[4].scheduled_listing_date",
+      "tokens": [
+        "2027-02-03"
+      ],
+      "text": "2027-02-03"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[4].staleness",
+      "tokens": [],
+      "text": "open"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[4].lifecycle_state",
+      "tokens": [],
+      "text": "pipeline"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[5].company",
+      "tokens": [],
+      "text": "DAIOHS CORPORATION"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[5].country",
+      "tokens": [],
+      "text": "Japan"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[5].exchange",
+      "tokens": [],
+      "text": "Tokyo Stock Exchange Standard Market"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[5].status",
+      "tokens": [],
+      "text": "Approved for listing"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[5].filing_date",
+      "tokens": [
+        "2026-12-25"
+      ],
+      "text": "2026-12-25"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[5].scheduled_listing_date",
+      "tokens": [
+        "2027-02-02"
+      ],
+      "text": "2027-02-02"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[5].staleness",
+      "tokens": [],
+      "text": "open"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[5].lifecycle_state",
+      "tokens": [],
+      "text": "pipeline"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[6].company",
+      "tokens": [],
+      "text": "AlManhal Company"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[6].country",
+      "tokens": [],
+      "text": "Saudi Arabia"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[6].exchange",
+      "tokens": [],
+      "text": "Nomu (Saudi Exchange parallel market)"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[6].status",
+      "tokens": [],
+      "text": "Approved by CMA"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[6].filing_date",
+      "tokens": [
+        "2026-06-29"
+      ],
+      "text": "2026-06-29"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[6].staleness",
+      "tokens": [],
+      "text": "open"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[6].lifecycle_state",
+      "tokens": [],
+      "text": "pipeline"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[7].company",
+      "tokens": [],
+      "text": "Arabian Romoz Company"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[7].country",
+      "tokens": [],
+      "text": "Saudi Arabia"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[7].exchange",
+      "tokens": [],
+      "text": "Nomu (Saudi Exchange parallel market)"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[7].status",
+      "tokens": [],
+      "text": "Approved by CMA"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[7].filing_date",
+      "tokens": [
+        "2026-06-29"
+      ],
+      "text": "2026-06-29"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[7].staleness",
+      "tokens": [],
+      "text": "open"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[7].lifecycle_state",
+      "tokens": [],
+      "text": "pipeline"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[8].company",
+      "tokens": [],
+      "text": "BaraSeen Medical Company"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[8].country",
+      "tokens": [],
+      "text": "Saudi Arabia"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[8].exchange",
+      "tokens": [],
+      "text": "Nomu (Saudi Exchange parallel market)"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[8].status",
+      "tokens": [],
+      "text": "Approved by CMA"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[8].filing_date",
+      "tokens": [
+        "2026-06-24"
+      ],
+      "text": "2026-06-24"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[8].staleness",
+      "tokens": [],
+      "text": "lapsed"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[8].lifecycle_state",
+      "tokens": [],
+      "text": "pipeline"
+    },
+    {
+      "view": "pipeline",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-26T14:33:17Z"
+      ],
+      "text": "2026-12-26T14:33:17Z"
+    },
+    {
+      "view": "exited",
+      "file": "data/site.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-26"
+      ],
+      "text": "2026-12-26"
+    },
+    {
+      "view": "exited",
+      "file": "data/physical_checks.json",
+      "field": "as_of",
+      "tokens": [
+        "2026-12-26T14:33:17Z"
+      ],
+      "text": "2026-12-26T14:33:17Z"
+    },
+    {
       "view": "contracts",
       "file": "data/site.json",
       "field": "as_of",
@@ -17918,6 +20586,13 @@
       "field": "companies[0].exchange",
       "tokens": [],
       "text": "Tokyo Stock Exchange Prime"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[0].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
     },
     {
       "view": "contracts",
@@ -18084,6 +20759,13 @@
       "field": "companies[1].exchange",
       "tokens": [],
       "text": "Tokyo Stock Exchange Prime"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[1].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
     },
     {
       "view": "contracts",
@@ -18313,6 +20995,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[2].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[2].thesis",
       "tokens": [
         "5"
@@ -18515,6 +21204,13 @@
       "field": "companies[3].exchange",
       "tokens": [],
       "text": "Tokyo Stock Exchange Prime"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[3].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
     },
     {
       "view": "contracts",
@@ -18725,6 +21421,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[4].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[4].thesis",
       "tokens": [],
       "text": "Asset-heavy zinc smelter trading below tangible asset value; return hinge on smelter normalisation, environmental capex completion and the value of its Korea Zinc stake."
@@ -18883,6 +21586,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[5].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[5].thesis",
       "tokens": [],
       "text": "Deep-asset petrochemical and fibre producer with a cash-rich balance sheet; value is protected only if treasury shares are cancelled rather than used for control or related-party transactions."
@@ -19026,6 +21736,13 @@
       "field": "companies[6].exchange",
       "tokens": [],
       "text": "KOSPI"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[6].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
     },
     {
       "view": "contracts",
@@ -19189,6 +21906,13 @@
       "field": "companies[7].exchange",
       "tokens": [],
       "text": "Xetra (MDAX)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[7].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
     },
     {
       "view": "contracts",
@@ -19370,6 +22094,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[8].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[8].thesis",
       "tokens": [
         "200"
@@ -19547,6 +22278,13 @@
       "field": "companies[9].exchange",
       "tokens": [],
       "text": "Xetra"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[9].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
     },
     {
       "view": "contracts",
@@ -19766,6 +22504,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[10].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[10].thesis",
       "tokens": [
         "1.7",
@@ -19935,6 +22680,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[11].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[11].thesis",
       "tokens": [
         "12",
@@ -20092,6 +22844,13 @@
       "field": "companies[12].exchange",
       "tokens": [],
       "text": "Nasdaq Stockholm"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[12].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
     },
     {
       "view": "contracts",
@@ -20301,6 +23060,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[13].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[13].thesis",
       "tokens": [
         "2.97"
@@ -20448,6 +23214,13 @@
       "field": "companies[14].exchange",
       "tokens": [],
       "text": "NSE / BSE"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[14].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
     },
     {
       "view": "contracts",
@@ -20703,6 +23476,13 @@
       "field": "companies[15].exchange",
       "tokens": [],
       "text": "London Stock Exchange Main Market"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[15].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
     },
     {
       "view": "contracts",
@@ -20970,6 +23750,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[16].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[16].thesis",
       "tokens": [],
       "text": "UK clay brick and concrete products manufacturer with a network of factories, quarries and distribution sites, whose earnings track UK housing and repair, maintenance and improvement demand. The case depends on whether the Atlas and Nostell investments and cost actions lift returns as the market recovers and net debt falls."
@@ -21218,6 +24005,13 @@
       "field": "companies[17].exchange",
       "tokens": [],
       "text": "London Stock Exchange Main Market"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[17].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
     },
     {
       "view": "contracts",
@@ -21511,6 +24305,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[18].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[18].thesis",
       "tokens": [
         "26"
@@ -21695,6 +24496,13 @@
       "field": "companies[19].exchange",
       "tokens": [],
       "text": "TWSE"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[19].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
     },
     {
       "view": "contracts",
@@ -21887,6 +24695,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[20].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[20].thesis",
       "tokens": [],
       "text": "Taiwan's electric-arc-furnace producer of H-beams, sections and rebar runs plants in Taoyuan, Miaoli and Kaohsiung, so the case depends on scrap spreads, domestic construction and public-works steel demand and plant utilisation."
@@ -22056,6 +24871,13 @@
       "field": "companies[21].exchange",
       "tokens": [],
       "text": "SET"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[21].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
     },
     {
       "view": "contracts",
@@ -22232,6 +25054,13 @@
       "field": "companies[22].exchange",
       "tokens": [],
       "text": "SET"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[22].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
     },
     {
       "view": "contracts",
@@ -22434,6 +25263,13 @@
       "field": "companies[23].exchange",
       "tokens": [],
       "text": "Bursa Malaysia Main Market"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[23].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
     },
     {
       "view": "contracts",
@@ -22668,6 +25504,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[24].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[24].thesis",
       "tokens": [
         "2028,",
@@ -22893,6 +25736,13 @@
       "field": "companies[25].exchange",
       "tokens": [],
       "text": "Philippine Stock Exchange"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[25].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
     },
     {
       "view": "contracts",
@@ -23181,6 +26031,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[26].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[26].thesis",
       "tokens": [
         "14",
@@ -23439,6 +26296,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[27].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[27].thesis",
       "tokens": [
         "96.24%",
@@ -23679,6 +26543,13 @@
       "field": "companies[28].exchange",
       "tokens": [],
       "text": "Bolsa de Valores de Lima (BVL)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[28].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
     },
     {
       "view": "contracts",
@@ -23986,6 +26857,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[29].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[29].thesis",
       "tokens": [
         "78.61%",
@@ -24247,6 +27125,13 @@
       "field": "companies[30].exchange",
       "tokens": [],
       "text": "Johannesburg Stock Exchange (JSE)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[30].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
     },
     {
       "view": "contracts",
@@ -24552,6 +27437,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[31].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[31].thesis",
       "tokens": [
         "3.5",
@@ -24837,6 +27729,13 @@
       "field": "companies[32].exchange",
       "tokens": [],
       "text": "Warsaw Stock Exchange (GPW)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[32].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
     },
     {
       "view": "contracts",
@@ -25226,6 +28125,13 @@
       "field": "companies[33].exchange",
       "tokens": [],
       "text": "Euronext Athens"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[33].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
     },
     {
       "view": "contracts",
@@ -25695,6 +28601,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[34].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[34].thesis",
       "tokens": [
         "9",
@@ -26061,6 +28974,13 @@
       "field": "companies[35].exchange",
       "tokens": [],
       "text": "EGX"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[35].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
     },
     {
       "view": "contracts",
@@ -26446,6 +29366,13 @@
       "field": "companies[36].exchange",
       "tokens": [],
       "text": "NGX"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[36].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
     },
     {
       "view": "contracts",
@@ -26842,6 +29769,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[37].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[37].thesis",
       "tokens": [
         "1",
@@ -27198,6 +30132,13 @@
       "field": "companies[38].exchange",
       "tokens": [],
       "text": "BME Madrid"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[38].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
     },
     {
       "view": "contracts",
@@ -27592,6 +30533,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[39].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[39].thesis",
       "tokens": [
         "2025",
@@ -27974,6 +30922,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[40].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[40].thesis",
       "tokens": [
         "3,800",
@@ -28328,6 +31283,13 @@
     {
       "view": "contracts",
       "file": "data/companies.json",
+      "field": "companies[41].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
       "field": "companies[41].thesis",
       "tokens": [
         "2025",
@@ -28642,6 +31604,13 @@
       "field": "companies[42].exchange",
       "tokens": [],
       "text": "Pakistan Stock Exchange (PSX)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[42].lifecycle_state",
+      "tokens": [],
+      "text": "in-universe"
     },
     {
       "view": "contracts",
@@ -39312,7 +42281,7 @@
       "file": "data/ipo_pipeline.json",
       "field": "note",
       "tokens": [],
-      "text": "IPO pipeline watch. Free sources only: regulator filing pages, exchange listing outlines and regulator press releases. Each row shows the size or raise as the filing states it, the filing or approval date, and the source with the date that source published it. Approval rows also show the approval date, any approval expiry the source's own rule gives, and staleness: open while the approval is unexpired and no listing has happened, and lapsed when the expiry date is on or before the watch as-of date. Currencies are not converted unless the source gives both figures. A row with no primary source or no source date is not added. Filing date is the date of the filing or approval named by the source. This is a watch list, not investment advice."
+      "text": "IPO pipeline watch. Free sources only: regulator filing pages, exchange listing outlines and regulator press releases. Each row shows the size or raise as the filing states it, the filing or approval date, and the source with the date that source published it. Approval rows also show the approval date, any approval expiry the source's own rule gives, and staleness: open while the approval is unexpired and no listing has happened, and lapsed when the expiry date is on or before the watch as-of date. Currencies are not converted unless the source gives both figures. A row with no primary source or no source date is not added. Filing date is the date of the filing or approval named by the source. This is a watch list, not investment advice. A row with a scheduled listing date after the as-of date is waiting for a known day and stays open; if the source states no scheduled listing date, the field is null and the row copy says so. Each row has one lifecycle_state: pipeline while it is in the watch; when it lists, the new ledger row names the pipeline row it came from and the pipeline row names the ledger row it became."
     },
     {
       "view": "ipo-pipeline",
@@ -39384,6 +42353,13 @@
       "field": "rows[0].status",
       "tokens": [],
       "text": "Filed (UDRHP)"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[0].lifecycle_state",
+      "tokens": [],
+      "text": "pipeline"
     },
     {
       "view": "ipo-pipeline",
@@ -39470,6 +42446,13 @@
       "field": "rows[1].status",
       "tokens": [],
       "text": "Filed (DRHP)"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[1].lifecycle_state",
+      "tokens": [],
+      "text": "pipeline"
     },
     {
       "view": "ipo-pipeline",
@@ -39561,6 +42544,13 @@
     {
       "view": "ipo-pipeline",
       "file": "data/ipo_pipeline.json",
+      "field": "rows[2].lifecycle_state",
+      "tokens": [],
+      "text": "pipeline"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
       "field": "rows[2].staleness",
       "tokens": [],
       "text": "open"
@@ -39645,6 +42635,13 @@
       "field": "rows[3].status",
       "tokens": [],
       "text": "Filed (corrected registration statement)"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[3].lifecycle_state",
+      "tokens": [],
+      "text": "pipeline"
     },
     {
       "view": "ipo-pipeline",
@@ -39747,11 +42744,27 @@
     {
       "view": "ipo-pipeline",
       "file": "data/ipo_pipeline.json",
+      "field": "rows[4].lifecycle_state",
+      "tokens": [],
+      "text": "pipeline"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
       "field": "rows[4].approval_date",
       "tokens": [
         "2026-12-24"
       ],
       "text": "2026-12-24"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[4].scheduled_listing_date",
+      "tokens": [
+        "2027-02-03"
+      ],
+      "text": "2027-02-03"
     },
     {
       "view": "ipo-pipeline",
@@ -39850,11 +42863,27 @@
     {
       "view": "ipo-pipeline",
       "file": "data/ipo_pipeline.json",
+      "field": "rows[5].lifecycle_state",
+      "tokens": [],
+      "text": "pipeline"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
       "field": "rows[5].approval_date",
       "tokens": [
         "2026-12-25"
       ],
       "text": "2026-12-25"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[5].scheduled_listing_date",
+      "tokens": [
+        "2027-02-02"
+      ],
+      "text": "2027-02-02"
     },
     {
       "view": "ipo-pipeline",
@@ -39949,6 +42978,13 @@
         "2026-12-29"
       ],
       "text": "CMA Board resolution dated 2026-06-29; approval valid for six months from the resolution date; approval expiry 2026-12-29."
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[6].lifecycle_state",
+      "tokens": [],
+      "text": "pipeline"
     },
     {
       "view": "ipo-pipeline",
@@ -40065,6 +43101,13 @@
     {
       "view": "ipo-pipeline",
       "file": "data/ipo_pipeline.json",
+      "field": "rows[7].lifecycle_state",
+      "tokens": [],
+      "text": "pipeline"
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
       "field": "rows[7].approval_date",
       "tokens": [
         "2026-06-29"
@@ -40173,6 +43216,13 @@
         "2026-12-24"
       ],
       "text": "CMA Board resolution dated 2026-06-24; approval valid for six months from the resolution date; approval expiry 2026-12-24."
+    },
+    {
+      "view": "ipo-pipeline",
+      "file": "data/ipo_pipeline.json",
+      "field": "rows[8].lifecycle_state",
+      "tokens": [],
+      "text": "pipeline"
     },
     {
       "view": "ipo-pipeline",

@@ -1,5 +1,5 @@
 /* Playwright pass over the states a stranger can reach in Smallcap Codex.
-   Checks all 12 views: deep links, no hash, unknown hashes, reload, filters
+   Checks all 15 views: deep links, no hash, unknown hashes, reload, filters
    with no matches, companies/assets with no physical check, and the offline
    bundle with the browser network off. Requires playwright in LIVE_PLAYWRIGHT. */
 const fs = require("fs");
@@ -10,7 +10,7 @@ const { chromium } = require(process.env.LIVE_PLAYWRIGHT || "playwright");
 const ROOT = path.resolve(process.argv[2] || ".");
 const OFFLINE = path.resolve(process.argv[3] || path.join(ROOT, "dist", "smallcap-codex-offline.html"));
 const MIME = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json; charset=utf-8" };
-const VIEWS = ["changed", "dec-Enter", "dec-Hold", "dec-Add", "dec-Trim", "dec-Exit", "ledger", "contracts", "monday", "exceptions", "physical", "ipo-pipeline"];
+const VIEWS = ["changed", "dec-Enter", "dec-Hold", "dec-Add", "dec-Trim", "dec-Exit", "ledger", "universe", "pipeline", "exited", "contracts", "monday", "exceptions", "physical", "ipo-pipeline"];
 const H1 = {
   changed: "What changed since the last review",
   "dec-Enter": "Decision view: Enter",
@@ -19,6 +19,9 @@ const H1 = {
   "dec-Trim": "Decision view: Trim",
   "dec-Exit": "Decision view: Exit",
   ledger: "Evidence Ledger",
+  universe: "Universe",
+  pipeline: "Pipeline",
+  exited: "Exited",
   contracts: "Thesis contracts",
   monday: "Monday review pack",
   exceptions: "Daily exception list",
@@ -35,6 +38,9 @@ const QUESTION = {
 const SENTENCE = Object.assign({
   changed: "This screen ranks the evidence rows filed after the last review and the physical-reality checks run today.",
   ledger: "Each row: company, country, event, date, magnitude versus shares outstanding / free float / market cap, source link to the primary filing or notice, confidence, and the decision it touches.",
+  universe: "Companies in the ledger with lifecycle state in-universe.",
+  pipeline: "Companies in the IPO pipeline with lifecycle state pipeline.",
+  exited: "Companies that left the universe by delisting, acquisition or going dark",
   contracts: "One card per company: the thesis in one line, the kill criteria agreed in advance, and the evidence rows that confirm, break or watch the thesis.",
   monday: "No physical change is claimed.",
   exceptions: "Maximum five items.",

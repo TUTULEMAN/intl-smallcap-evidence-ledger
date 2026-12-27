@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the real Evidence Ledger search filter for country and exchange matches.
+"""Check the real Evidence Ledger search filter and the named lifecycle views.
 
 The check loads index.html and app.js from a local server in headless Chromium,
 types each query into the real #f-text search input, and compares the rendered
@@ -10,6 +10,10 @@ table rows with rows derived from data/evidence.json and data/companies.json:
     matched by the other searchable fields),
   * "BME" returns the rows on BME Madrid,
   * a nonsense query returns 0 rows and the no-match message.
+
+It then opens the named Universe, Pipeline and Exited views from their URL hash
+(#universe, #pipeline, #exited) and by tab click, and checks the heading, active
+tab, row count, heading count and footer counts against the data.
 
 It calls the real filter through the page input, not a copy of the filter.
 Exit 1 names each query, expected row ids and actual row ids. Browser mode
@@ -73,6 +77,7 @@ def main():
     docs = {
         "companies": json.loads((ROOT / "data" / "companies.json").read_text(encoding="utf-8")),
         "evidence": json.loads((ROOT / "data" / "evidence.json").read_text(encoding="utf-8")),
+        "ipo": json.loads((ROOT / "data" / "ipo_pipeline.json").read_text(encoding="utf-8")),
     }
     payload = json.dumps([q["query"] for q in QUERIES])
     try:
@@ -174,6 +179,62 @@ def main():
         if kind == "exchange":
             extra_note = f"; all {len(exchange_ids)} row(s) on an exchange matching {q} shown"
         passes.append(f'[{label}] query="{q}" -> {ids_text(actual)}{extra_note}')
+    companies = docs["companies"]["companies"]
+    ipo_rows = docs["ipo"]["rows"]
+    counts = {
+        "universe": sum(1 for c in companies if c.get("lifecycle_state") == "in-universe"),
+        "pipeline": sum(1 for r in ipo_rows if r.get("lifecycle_state") == "pipeline"),
+        "exited": sum(1 for c in companies if c.get("lifecycle_state") == "exited"),
+    }
+    labels = {"universe": "Universe", "pipeline": "Pipeline", "exited": "Exited"}
+    noun = {"universe": "companies", "pipeline": "pipeline rows", "exited": "companies"}
+    empty_sentence = {
+        "universe": "No company has lifecycle state in-universe.",
+        "pipeline": "No pipeline row has lifecycle state pipeline.",
+        "exited": "No company is marked exited.",
+    }
+    footer_want = f"Universe: {counts['universe']} · Pipeline: {counts['pipeline']} · Exited: {counts['exited']}"
+    named = {str(x.get("view")): x for x in data.get("namedViews", []) if isinstance(x, dict)}
+    for v in ("universe", "pipeline", "exited"):
+        label = f"named view {v}"
+        res = named.get(v)
+        want_h1 = labels[v]
+        want_rows = counts[v]
+        want_count = f"{want_rows} {noun[v]}"
+        if not res:
+            failures.append(f'[{label}] expected="view {v} opened from #{v} and by tab click" actual="no result from the page"')
+            continue
+        deep_actual = f'hash={res.get("hash")!r} h1={res.get("h1")!r} active={res.get("activeTab")!r} rows={res.get("rows")!r} count={res.get("h2Count")!r}'
+        deep_ok = (
+            res.get("hash") == "#" + v
+            and res.get("h1") == want_h1
+            and res.get("activeTab") == v
+            and res.get("rows") == want_rows
+            and res.get("h2Count") == want_count
+            and footer_want in str(res.get("footer") or "")
+        )
+        if not deep_ok:
+            failures.append(
+                f'[{label}] expected="#{v} -> H1 {want_h1!r}, active tab {v!r}, {want_rows} row(s), count {want_count!r}, footer contains {footer_want!r}" '
+                f'actual="{deep_actual} footer={res.get("footer")!r}" - named view URL did not render from data'
+            )
+            continue
+        if want_rows == 0 and empty_sentence[v] not in str(res.get("text") or ""):
+            failures.append(
+                f'[{label}] expected="empty view states {empty_sentence[v]!r}" actual="{str(res.get("text"))[:160]!r}" - empty view copy missing'
+            )
+            continue
+        tab = res.get("viaTab") if isinstance(res.get("viaTab"), dict) else {}
+        tab_ok = tab.get("hash") == "#" + v and tab.get("h1") == want_h1 and tab.get("activeTab") == v
+        if not tab_ok:
+            failures.append(
+                f'[{label}] expected="tab click writes #{v} and shows H1 {want_h1!r}" '
+                f'actual="hash={tab.get("hash")!r} h1={tab.get("h1")!r} active={tab.get("activeTab")!r}" - named view tab did not update the URL'
+            )
+            continue
+        passes.append(
+            f'[named view] #{v} and tab -> H1 "{want_h1}", {want_rows} row(s), count "{want_count}", footer contains "{footer_want}"'
+        )
     errors = data.get("errors") or []
     for e in errors[:10]:
         failures.append(f'[page] expected="no console or page error" actual="{str(e)[:240]}" - browser reported an error')
@@ -186,8 +247,8 @@ def main():
         return 1
     summary = ", ".join(f"{q['query']} -> {by_query[q['query']]['shown']}" for q in QUERIES)
     print(
-        f"check_search_fields.py: PASS ({len(passes)} queries typed into the real ledger search input in headless Chromium; "
-        f"{summary}; 0 browser errors)"
+        f"check_search_fields.py: PASS ({len(QUERIES)} queries typed into the real ledger search input in headless Chromium; "
+        f"{summary}; named views Universe, Pipeline and Exited opened from #universe, #pipeline and #exited and by tab click with data counts and footer counts; 0 browser errors)"
     )
     return 0
 

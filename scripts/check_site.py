@@ -74,7 +74,7 @@ def main():
         if f'key: "{d}"' not in js:
             err(f"app.js missing decision {d}")
     ok("five decision definitions present")
-    for needle in ["viewChanged", "viewDecision", "viewLedger", "viewContracts", "viewMonday", "viewExceptions", "viewPhysical", "viewIpoPipeline", "What changed", "Daily exception list", "Monday review pack", "Thesis contracts", "Physical Reality", "IPO pipeline"]:
+    for needle in ["viewChanged", "viewDecision", "viewLedger", "viewUniverse", "viewPipeline", "viewExited", "viewContracts", "viewMonday", "viewExceptions", "viewPhysical", "viewIpoPipeline", "What changed", "Daily exception list", "Monday review pack", "Universe", "Pipeline", "Exited", "Thesis contracts", "Physical Reality", "IPO pipeline"]:
         if needle not in js:
             err(f"app.js missing view marker: {needle}")
     ok("view functions present")

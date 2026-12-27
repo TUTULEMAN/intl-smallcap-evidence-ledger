@@ -12,11 +12,11 @@
 
   /* RENDERED_TEXT_FIELDS_BEGIN */
   const RENDERED_TEXT_FIELDS = {
-    "data/companies.json": ["name", "ticker", "exchange", "country", "sector", "lifecycle", "thesis", "kill_criteria", "market_cap.value", "market_cap.unit", "market_cap.as_of", "market_cap.note", "free_float.value", "free_float.note"],
+    "data/companies.json": ["name", "ticker", "exchange", "country", "sector", "lifecycle", "lifecycle_state", "from_pipeline_id", "exit_reason", "exit_date", "exit_source_title", "exit_source_url", "thesis", "kill_criteria", "market_cap.value", "market_cap.unit", "market_cap.as_of", "market_cap.note", "free_float.value", "free_float.note"],
     "data/assets.geo.json": ["name", "asset_type", "location", "source_note"],
     "data/evidence.json": ["date", "date_as_of", "category", "event_type", "source_type", "title_original", "summary_en", "magnitude_text", "confidence", "confidence_note", "thesis_effect", "decisions", "extra_sources.label", "source_url"],
     "data/physical_checks.json": ["method", "note", "point_source", "geocoded.matched"],
-    "data/ipo_pipeline.json": ["company", "country", "exchange", "status", "filing_date", "size_text", "size_value", "size_unit", "size_note", "source_title", "source_type", "source_url", "source_date", "approval_date", "approval_expiry", "approval_note", "staleness", "approval_rule_note", "approval_rule_source_title", "approval_rule_source_url", "note", "as_of"]
+    "data/ipo_pipeline.json": ["company", "country", "exchange", "status", "filing_date", "size_text", "size_value", "size_unit", "size_note", "source_title", "source_type", "source_url", "source_date", "approval_date", "approval_expiry", "approval_note", "staleness", "scheduled_listing_date", "lifecycle_state", "became_company_id", "approval_rule_note", "approval_rule_source_title", "approval_rule_source_url", "note", "as_of"]
   };
   /* RENDERED_TEXT_FIELDS_END */
 
@@ -357,7 +357,8 @@
 
   function ledgerRows() {
     const L = STATE.ledger;
-    let rows = withScore(D.evidence.rows);
+    const activeCompany = (id) => { const c = company(id); return !c || c.lifecycle_state !== "exited"; };
+    let rows = withScore(D.evidence.rows.filter((r) => activeCompany(r.company_id)));
     if (L.decision !== "All") rows = rows.filter((r) => (r.decisions || []).includes(L.decision));
     if (L.country !== "All") rows = rows.filter((r) => company(r.company_id).country === L.country);
     if (L.text.trim()) {
@@ -387,7 +388,7 @@
     const countMeta = { field: ledgerFilterField(L.decision, L.country, L.text, rows) };
     const countries = Array.from(new Set(D.companies.map((c) => c.country))).sort();
     let h = `<h1>Evidence Ledger</h1>
-    <p class="sub">Starter set of <span data-pf="data/evidence.json" data-pd="rows.length">${D.evidence.rows.length}</span> cited rows across <span data-pf="data/companies.json" data-pd="companies.length">${D.companies.length}</span> international small-cap companies.
+    <p class="sub">Starter set of <span data-pf="data/evidence.json" data-pd="rows.length">${D.evidence.rows.length}</span> cited rows across <span data-pf="data/companies.json" data-pd="companies.universe.length">${D.companies.filter((c) => c.lifecycle_state === "in-universe").length}</span> international small-cap companies.
     Each row: company, country, event, date, magnitude versus shares outstanding / free float / market cap, source link to the primary filing or notice, confidence, and the decision it touches.
     Magnitudes marked <em>derived</em> use only numbers stated in the cited sources; the inputs are in the magnitude text.
     Rows with no traceable magnitude say <em>not enough data</em>.</p>`;
@@ -440,7 +441,7 @@
       const linkRow = (r) => `<div class="ev-link"><span class="d" data-pf="data/evidence.json" data-pd="${esc(evPath(r, "date"))}">${esc(r.date)}</span><span class="chip ${r.thesis_effect}">${esc(r.thesis_effect)}</span><span><span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "event_type"))}">${esc(r.event_type)}</span>. <span data-pf="data/evidence.json" data-pd="${esc(evPath(r, "magnitude_text"))}">${esc(r.magnitude_text)}</span> <a href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer">source ↗</a>${extraLinks(r)}</span></div>`;
       h += `<div class="contract">
         <div class="contract-top">
-          <div><h3>${esc(c.name)}</h3><div class="meta"><span data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.ticker)}</span> · <span data-pf="data/companies.json" data-pd="${esc(coPath(c, "exchange"))}">${esc(c.exchange)}</span> · ${esc(c.country)} · ${esc(c.sector)} · lifecycle: ${esc(c.lifecycle)}</div></div>
+          <div><h3>${esc(c.name)}</h3><div class="meta"><span data-pf="data/companies.json" data-pd="${esc(coPath(c, "ticker"))}">${esc(c.ticker)}</span> · <span data-pf="data/companies.json" data-pd="${esc(coPath(c, "exchange"))}">${esc(c.exchange)}</span> · ${esc(c.country)} · ${esc(c.sector)} · lifecycle: ${esc(c.lifecycle)} · universe state: <span data-pf="data/companies.json" data-pd="${esc(coPath(c, "lifecycle_state"))}">${esc(c.lifecycle_state)}</span>${c.from_pipeline_id ? ` · from pipeline: <a href="#pipeline"><span data-pf="data/companies.json" data-pd="${esc(coPath(c, "from_pipeline_id"))}">${esc(c.from_pipeline_id)}</span></a>` : ""}</div></div>
           <div>${rows.map((r) => `<span class="chip ${r.thesis_effect}">${esc(r.thesis_effect)}</span>`).slice(0, 4).join(" ")}</div>
         </div>
         <div class="thesis"><strong>Thesis:</strong> <span data-pf="data/companies.json" data-pd="${esc(coPath(c, "thesis"))}">${esc(c.thesis)}</span></div>
@@ -656,6 +657,7 @@
       const approvalCell = r.approval_date
         ? `<div>Approval date <span class="mono">${form(r, "approval_date")}</span></div>
            <div>${r.approval_expiry ? `Expiry <span class="mono">${form(r, "approval_expiry")}</span>` : "Expiry not stated by the source"}</div>
+           <div>${r.scheduled_listing_date ? `Scheduled listing <span class="mono">${form(r, "scheduled_listing_date")}</span>` : "No scheduled listing date stated by the source"}</div>
            <div class="small">Staleness: ${form(r, "staleness")}</div>`
         : `<div>Not an approval (filing)</div><div class="small">Staleness: ${form(r, "staleness")}</div>`;
       return `<tr>
@@ -664,7 +666,7 @@
         <td>${form(r, "exchange")}</td>
         <td>${form(r, "size_text")}${r.size_note ? `<div class="small">${form(r, "size_note")}</div>` : ""}</td>
         <td><span class="mono">${form(r, "filing_date")}</span></td>
-        <td>${form(r, "status")}${r.approval_note ? `<div class="small">${form(r, "approval_note")}</div>` : ""}</td>
+        <td>${form(r, "status")}${r.approval_note ? `<div class="small">${form(r, "approval_note")}</div>` : ""}<div class="small">Lifecycle: ${form(r, "lifecycle_state")} · Ledger row: ${r.became_company_id ? `<a href="#universe">${form(r, "became_company_id")}</a>` : "not listed yet"}</div></td>
         <td>${approvalCell}</td>
         <td><a href="${esc(r.source_url || "#")}" target="_blank" rel="noopener noreferrer">${form(r, "source_title")} ↗</a><div class="small">${form(r, "source_type")} · source date <span class="mono">${form(r, "source_date")}</span></div></td>
       </tr>`;
@@ -685,6 +687,117 @@
       <tbody>${rows.map(rowHtml).join("")}</tbody>
     </table></div>
     <div class="panel" style="margin-top:12px"><div class="note">Figures are shown as the filing states them, including ranges. Currencies are not converted unless the source gives both figures. A row is added only when a free primary source and its source date exist.</div></div>`;
+    return h;
+  }
+
+  function viewUniverse() {
+    const rows = D.companies.filter((c) => c.lifecycle_state === "in-universe");
+    const total = rows.length;
+    const pipelineTotal = (D.ipo && Array.isArray(D.ipo.rows) ? D.ipo.rows : []).filter((r) => r.lifecycle_state === "pipeline").length;
+    const exitedTotal = D.companies.filter((c) => c.lifecycle_state === "exited").length;
+    const form = (c, field) => `<span data-pf="data/companies.json" data-pd="${esc(coPath(c, field))}">${esc(c[field])}</span>`;
+    let h = `<h1>Universe</h1>
+    <p class="sub">Companies in the ledger with lifecycle state in-universe. An exited company drops out of this view and out of the default Evidence Ledger, and stays on the Exited view with its reason, date and source link. A company that came from the pipeline names the pipeline row it came from here; the pipeline row names the ledger row it became.</p>
+    <div class="panel">
+      <div class="stat-strip">
+        <div class="stat"><div class="v"><span data-pf="data/companies.json" data-pd="companies.universe.length">${total}</span></div><div class="l">Universe companies</div></div>
+        <div class="stat"><div class="v"><span data-pf="data/ipo_pipeline.json" data-pd="ipo.pipeline.length">${pipelineTotal}</span></div><div class="l">Pipeline rows</div></div>
+        <div class="stat"><div class="v"><span data-pf="data/companies.json" data-pd="companies.exited.length">${exitedTotal}</span></div><div class="l">Exited companies</div></div>
+      </div>
+    </div>
+    <h2>Universe companies <span class="count"><span data-pf="data/companies.json" data-pd="companies.universe.length">${total}</span> companies</span></h2>`;
+    if (!rows.length) {
+      h += `<div class="empty">No company has lifecycle state in-universe.</div>`;
+    } else {
+      h += `<div class="table-wrap"><table>
+      <thead><tr><th>Company</th><th>Ticker</th><th>Exchange</th><th>Country</th><th>Sector</th><th>Research lifecycle</th><th>Lifecycle state</th><th>From pipeline</th></tr></thead>
+      <tbody>${rows.map((c) => `<tr data-company="${esc(c.id)}">
+        <td><strong>${form(c, "name")}</strong></td>
+        <td class="mono">${form(c, "ticker")}</td>
+        <td>${form(c, "exchange")}</td>
+        <td>${form(c, "country")}</td>
+        <td>${form(c, "sector")}</td>
+        <td>${form(c, "lifecycle")}</td>
+        <td>${form(c, "lifecycle_state")}</td>
+        <td>${c.from_pipeline_id ? `<a href="#pipeline">${form(c, "from_pipeline_id")}</a>` : "—"}</td>
+      </tr>`).join("")}</tbody></table></div>`;
+    }
+    h += `<div class="panel" style="margin-top:12px"><div class="note">Every ledger company has one lifecycle_state: in-universe or exited. A company with an exit reason, exit date and source link is marked exited and moves to the Exited view; it is not shown in the default Evidence Ledger.</div></div>`;
+    return h;
+  }
+
+  function viewPipeline() {
+    const all = D.ipo && Array.isArray(D.ipo.rows) ? D.ipo.rows : [];
+    const rows = all.filter((r) => r.lifecycle_state === "pipeline");
+    const total = rows.length;
+    const universeTotal = D.companies.filter((c) => c.lifecycle_state === "in-universe").length;
+    const exitedTotal = D.companies.filter((c) => c.lifecycle_state === "exited").length;
+    const form = (r, field) => `<span data-pf="data/ipo_pipeline.json" data-pd="${esc(ipoPath(r, field))}">${esc(r[field])}</span>`;
+    let h = `<h1>Pipeline</h1>
+    <p class="sub">Companies in the IPO pipeline with lifecycle state pipeline. When one lists, it moves into the ledger: the ledger row names the pipeline row it came from, and the pipeline row names the ledger row it became. A row with a scheduled listing date after the watch as-of date is waiting for a known day and stays open.</p>
+    <div class="panel">
+      <div class="stat-strip">
+        <div class="stat"><div class="v"><span data-pf="data/companies.json" data-pd="companies.universe.length">${universeTotal}</span></div><div class="l">Universe companies</div></div>
+        <div class="stat"><div class="v"><span data-pf="data/ipo_pipeline.json" data-pd="ipo.pipeline.length">${total}</span></div><div class="l">Pipeline rows</div></div>
+        <div class="stat"><div class="v"><span data-pf="data/companies.json" data-pd="companies.exited.length">${exitedTotal}</span></div><div class="l">Exited companies</div></div>
+      </div>
+    </div>
+    <h2>Pipeline companies <span class="count"><span data-pf="data/ipo_pipeline.json" data-pd="ipo.pipeline.length">${total}</span> pipeline rows</span></h2>`;
+    if (!rows.length) {
+      h += `<div class="empty">No pipeline row has lifecycle state pipeline.</div>`;
+    } else {
+      h += `<div class="table-wrap"><table>
+      <thead><tr><th>Company</th><th>Country</th><th>Exchange</th><th>Status</th><th>Filing date</th><th>Scheduled listing</th><th>Staleness</th><th>Lifecycle state</th><th>Ledger row</th></tr></thead>
+      <tbody>${rows.map((r) => `<tr data-pipeline-row="${esc(r.id)}">
+        <td><strong>${form(r, "company")}</strong></td>
+        <td>${form(r, "country")}</td>
+        <td>${form(r, "exchange")}</td>
+        <td>${form(r, "status")}</td>
+        <td class="mono">${form(r, "filing_date")}</td>
+        <td>${r.scheduled_listing_date ? `<span class="mono">${form(r, "scheduled_listing_date")}</span>` : "No scheduled listing date stated by the source"}</td>
+        <td>${form(r, "staleness")}</td>
+        <td>${form(r, "lifecycle_state")}</td>
+        <td>${r.became_company_id ? `<a href="#universe">${form(r, "became_company_id")}</a>` : "not listed yet"}</td>
+      </tr>`).join("")}</tbody></table></div>`;
+    }
+    h += `<div class="panel" style="margin-top:12px"><div class="note">Every pipeline row has one lifecycle_state: pipeline while it is in the watch; when it lists, the new ledger company has from_pipeline_id and the pipeline row has became_company_id. The full filing detail stays on the IPO pipeline view.</div></div>`;
+    return h;
+  }
+
+  function viewExited() {
+    const rows = D.companies.filter((c) => c.lifecycle_state === "exited");
+    const total = rows.length;
+    const universeTotal = D.companies.filter((c) => c.lifecycle_state === "in-universe").length;
+    const pipelineTotal = (D.ipo && Array.isArray(D.ipo.rows) ? D.ipo.rows : []).filter((r) => r.lifecycle_state === "pipeline").length;
+    const form = (c, field) => `<span data-pf="data/companies.json" data-pd="${esc(coPath(c, field))}">${esc(c[field])}</span>`;
+    let h = `<h1>Exited</h1>
+    <p class="sub">Companies that left the universe by delisting, acquisition or going dark, with lifecycle state exited. They drop out of the default Evidence Ledger and stay on this view with the reason, the date and the source link.</p>
+    <div class="panel">
+      <div class="stat-strip">
+        <div class="stat"><div class="v"><span data-pf="data/companies.json" data-pd="companies.universe.length">${universeTotal}</span></div><div class="l">Universe companies</div></div>
+        <div class="stat"><div class="v"><span data-pf="data/ipo_pipeline.json" data-pd="ipo.pipeline.length">${pipelineTotal}</span></div><div class="l">Pipeline rows</div></div>
+        <div class="stat"><div class="v"><span data-pf="data/companies.json" data-pd="companies.exited.length">${total}</span></div><div class="l">Exited companies</div></div>
+      </div>
+    </div>
+    <h2>Exited companies <span class="count"><span data-pf="data/companies.json" data-pd="companies.exited.length">${total}</span> companies</span></h2>`;
+    if (!rows.length) {
+      h += `<div class="empty">No company is marked exited. An exited company stays here with its reason, date and source link.</div>`;
+    } else {
+      h += `<div class="table-wrap"><table>
+      <thead><tr><th>Company</th><th>Ticker</th><th>Exchange</th><th>Country</th><th>Lifecycle state</th><th>Exit reason</th><th>Exit date</th><th>Exit source</th><th>From pipeline</th></tr></thead>
+      <tbody>${rows.map((c) => `<tr data-company="${esc(c.id)}">
+        <td><strong>${form(c, "name")}</strong></td>
+        <td class="mono">${form(c, "ticker")}</td>
+        <td>${form(c, "exchange")}</td>
+        <td>${form(c, "country")}</td>
+        <td>${form(c, "lifecycle_state")}</td>
+        <td>${form(c, "exit_reason")}</td>
+        <td class="mono">${form(c, "exit_date")}</td>
+        <td><a href="${esc(c.exit_source_url)}" target="_blank" rel="noopener noreferrer">${form(c, "exit_source_title")} ↗</a><div class="small src-url">${form(c, "exit_source_url")}</div></td>
+        <td>${c.from_pipeline_id ? `<a href="#pipeline">${form(c, "from_pipeline_id")}</a>` : "—"}</td>
+      </tr>`).join("")}</tbody></table></div>`;
+    }
+    h += `<div class="panel" style="margin-top:12px"><div class="note">An exited company carries exit_reason, exit_date, exit_source_title and exit_source_url. The checker fails if any of these is missing, if the state is unknown, or if a company is both in-universe and exited.</div></div>`;
     return h;
   }
 
@@ -807,7 +920,7 @@
       h += `<button class="dec ${STATE.view === "dec-" + d.key ? "active" : ""}" data-view="dec-${d.key}">${d.key}</button>`;
     });
     h += `</span>`;
-    const rest = [["ledger", "Evidence Ledger"], ["contracts", "Thesis contracts"], ["monday", "Monday pack"], ["exceptions", "Daily exceptions"], ["physical", "Physical Reality"], ["ipo-pipeline", "IPO pipeline"]];
+    const rest = [["ledger", "Evidence Ledger"], ["universe", "Universe"], ["pipeline", "Pipeline"], ["exited", "Exited"], ["contracts", "Thesis contracts"], ["monday", "Monday pack"], ["exceptions", "Daily exceptions"], ["physical", "Physical Reality"], ["ipo-pipeline", "IPO pipeline"]];
     rest.forEach(([k, label]) => { h += `<button data-view="${k}" class="${STATE.view === k ? "active" : ""}">${label}</button>`; });
     return h;
   }
@@ -836,6 +949,9 @@
     else if (v === "exceptions") html = viewExceptions();
     else if (v === "physical") html = viewPhysical();
     else if (v === "ipo-pipeline") html = viewIpoPipeline();
+    else if (v === "universe") html = viewUniverse();
+    else if (v === "pipeline") html = viewPipeline();
+    else if (v === "exited") html = viewExited();
     else html = viewChanged();
     if (STATE.unknownHash) html = `<div class="panel"><div class="note">Unknown link. Showing What changed instead.</div></div>` + html;
     $("#view").innerHTML = html;
@@ -905,7 +1021,7 @@
   }
 
   function validViews() {
-    return ["changed", "ledger", "contracts", "monday", "exceptions", "physical", "ipo-pipeline"].concat(DECISIONS.map((d) => "dec-" + d.key));
+    return ["changed", "ledger", "universe", "pipeline", "exited", "contracts", "monday", "exceptions", "physical", "ipo-pipeline"].concat(DECISIONS.map((d) => "dec-" + d.key));
   }
 
   function ledgerHash() {
@@ -978,7 +1094,7 @@
       asofEl.setAttribute("data-pd", "as_of");
       $("#asof-date").textContent = D.site.as_of;
       $("#owner-line").textContent = `${D.site.owner} · ${D.site.owner_mailing_address}`;
-      $("#foot-meta").innerHTML = `Evidence rows: <span data-pf="data/evidence.json" data-pd="rows.length">${D.evidence.rows.length}</span> · IPO pipeline rows: <span data-pf="data/ipo_pipeline.json" data-pd="ipo.rows.length">${D.ipo.rows.length}</span> · Companies: <span data-pf="data/companies.json" data-pd="companies.length">${D.companies.length}</span> · Physical checks: <span data-pf="data/physical_checks.json" data-pd="as_of">${esc(D.checks.as_of)}</span>`;
+      $("#foot-meta").innerHTML = `Universe: <span data-pf="data/companies.json" data-pd="companies.universe.length">${D.companies.filter((c) => c.lifecycle_state === "in-universe").length}</span> · Pipeline: <span data-pf="data/ipo_pipeline.json" data-pd="ipo.pipeline.length">${D.ipo.rows.filter((r) => r.lifecycle_state === "pipeline").length}</span> · Exited: <span data-pf="data/companies.json" data-pd="companies.exited.length">${D.companies.filter((c) => c.lifecycle_state === "exited").length}</span> · Evidence rows: <span data-pf="data/evidence.json" data-pd="rows.length">${D.evidence.rows.length}</span> · IPO pipeline rows: <span data-pf="data/ipo_pipeline.json" data-pd="ipo.rows.length">${D.ipo.rows.length}</span> · Physical checks: <span data-pf="data/physical_checks.json" data-pd="as_of">${esc(D.checks.as_of)}</span>`;
       applyHash(location.hash);
       $$("[data-zoom]").forEach((b) => { b.onclick = () => setZoom(b.getAttribute("data-zoom")); });
       const zr = $("#zoom-range"); if (zr) zr.oninput = () => setZoom(zr.value);

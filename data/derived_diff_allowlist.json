@@ -1255947,6 +1255947,27 @@
       "to": "9",
       "commit": "ipo-pipeline-approval-expiry",
       "reason": "IPO pipeline watch adds BaraSeen Medical (IPO09, CMA approval expired 2026-12-24, lapsed) and approval date/expiry/staleness fields; derived row count moves 8 to 9; no existing ledger row or other derived value changed."
+    },
+    {
+      "field": "companies.universe.length",
+      "from": null,
+      "to": "43",
+      "commit": "universe-plumbing",
+      "reason": "Universe plumbing adds lifecycle_state to every ledger company (43 in-universe) and declares the derived Universe count; new derived counter only; no existing ledger value changed."
+    },
+    {
+      "field": "ipo.pipeline.length",
+      "from": null,
+      "to": "9",
+      "commit": "universe-plumbing",
+      "reason": "Universe plumbing adds lifecycle_state to every pipeline row (9 pipeline) and declares the derived Pipeline count; new derived counter only; no existing pipeline value changed."
+    },
+    {
+      "field": "companies.exited.length",
+      "from": null,
+      "to": "0",
+      "commit": "universe-plumbing",
+      "reason": "Universe plumbing declares the derived Exited count (0 companies marked exited today); new derived counter only."
     }
   ]
 }

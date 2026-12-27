@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Verify provenance stamps for every rendered figure in Smallcap Codex.
 
-The browser runner (scripts/live_figures_runner.js) renders all 12 views,
+The browser runner (scripts/live_figures_runner.js) renders all 15 views,
 collects every visible numeric token, and reports the provenance stamp
 attributes attached to each figure (view, label, token, data-prov, data-file,
 data-sha256, data-field, data-fetched).
