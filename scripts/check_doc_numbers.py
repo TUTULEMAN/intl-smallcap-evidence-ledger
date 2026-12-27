@@ -86,6 +86,9 @@ def build_facts():
     rows = ev["rows"]
     assets = load("assets.geo.json")["assets"]
     checks = load("physical_checks.json")
+    ipo = load("ipo_pipeline.json")
+    ipo_rows = ipo["rows"]
+    ipo_countries = sorted({r["country"] for r in ipo_rows})
 
     countries = sorted({c["country"] for c in comp})
     region_order = [r for r in ("Japan", "Korea", "Europe", "India", "South Asia", "Taiwan", "Thailand", "Malaysia", "Philippines", "Brazil", "Peru", "South Africa", "Middle East", "Africa") if any(c["region"] == r for c in comp)]
@@ -129,6 +132,8 @@ def build_facts():
         data_fails.append("data/assets.geo.json: expected toho-onahama coordinates, actual missing")
     if on_scenes is None:
         data_fails.append("data/physical_checks.json: expected toho-onahama scenes_in_window, actual missing")
+    if not ipo_rows or len({r.get("id") for r in ipo_rows}) != len(ipo_rows):
+        data_fails.append("data/ipo_pipeline.json: expected non-empty rows with unique ids, actual missing rows or duplicate ids")
 
     chk = []
 
@@ -188,6 +193,14 @@ def build_facts():
     if on_scenes is not None:
         add("Onahama scenes", r"shows \*\*(\d+)\*\* scenes in its 90-day window", on_scenes)
     add("market cap not verified", r"\*\*(\d+)\*\* names \(Ponsse and Danieli\) show market cap not verified", len(mc_unverified))
+    add("IPO pipeline rows", r"\*\*IPO pipeline\*\*\. The watch lists \*\*(\d+)\*\* companies with a filed or approved IPO", len(ipo_rows))
+    add(
+        "IPO pipeline countries",
+        r"filed or approved IPO in \*\*(\d+)\*\* countries: ([^.]+)\.",
+        (len(ipo_countries), ", ".join(ipo_countries[:-1]) + " and " + ipo_countries[-1]),
+        ["countries", "country list"],
+    )
+    add("IPO pipeline as-of date", r"watch as-of date is \*\*(\d{4}-\d{2}-\d{2})\*\*", ipo["as_of"])
     return chk, data_fails
 
 

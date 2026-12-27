@@ -123,7 +123,7 @@ def load_allowlist(path=None):
             else:
                 seen_urls[url] = where
             if url not in citations:
-                errors.append(f"{where}.url: expected=\"a URL still cited by data/evidence.json, data/companies.json or data/assets.geo.json\" actual=\"not cited by any record: {url}\"")
+                errors.append(f"{where}.url: expected=\"a URL still cited by data/evidence.json, data/companies.json, data/assets.geo.json or data/ipo_pipeline.json\" actual=\"not cited by any record: {url}\"")
             host = entry.get("host")
             actual_host = urlparse(url).netloc
             if not isinstance(host, str) or not host:
@@ -197,6 +197,9 @@ def _all_citations():
     assets = json.loads((ROOT / "data" / "assets.geo.json").read_text(encoding="utf-8"))
     for a in assets["assets"]:
         out.append({"label": a["id"] + " asset", "url": a["source"], "row": None})
+    ipo = json.loads((ROOT / "data" / "ipo_pipeline.json").read_text(encoding="utf-8"))
+    for r in ipo["rows"]:
+        out.append({"label": r["id"] + " ipo " + str(r.get("company") or ""), "url": r["source_url"], "row": r, "date": r.get("source_date"), "title": r.get("source_title"), "kind": "ipo"})
     return out
 
 

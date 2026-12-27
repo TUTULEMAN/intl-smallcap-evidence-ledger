@@ -39,6 +39,10 @@ Open **Physical Reality**. It lists **110** registered assets across **43** comp
 
 Read the warning on the page: "What this is not: no footprint, yard, stockpile, ship or construction measurement was run. No claim is made that a plant is busy, idle, expanding or damaged." Each checked card shows the scene count, window, latest scene, clearest scene, point and check as-of. Unchecked cards show only the status and reason. The point is not the plant polygon for every asset; each card names the point source (OpenStreetMap Nominatim, an official site map, public map place data, Global Energy Monitor wiki or GLEIF), and shows the matched place name where OpenStreetMap Nominatim was used. The Onahama card uses the plant map point on the official Toho Zinc page, **36.9484 N, 140.8738 E**, and shows **45** scenes in its 90-day window.
 
+## IPO pipeline watch
+
+Open **IPO pipeline**. The watch lists **8** companies with a filed or approved IPO in **4** countries: India, Japan, Saudi Arabia and South Korea. Each row shows the company, country, exchange it will list on, the size or raise as filed, filing date, status, and the source with its source date. The watch as-of date is **2026-12-27**. Figures are shown as the filing states them, including ranges; currencies are not converted unless the source gives both figures. A row is added only when a free primary source and its source date exist.
+
 ## Minute 5: three limits to keep in mind
 
 1. **Free data only.** The site label says "FREE DATA ONLY". The Physical Reality page says commercial imagery (Planet, SkySat, SAR) was not bought or used. The checks use free Sentinel-2 scenes. Points come from OpenStreetMap Nominatim where a geocode is recorded, or from an official site map, public map place data, Global Energy Monitor wiki or GLEIF, named on each card.
