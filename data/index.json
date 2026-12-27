@@ -307,13 +307,13 @@
     },
     {
       "path": "data/provenance.json",
-      "sha256": "492474b94c0479cad027dba0aea02b73f166d82100a2759d12f06de0d9a07677",
+      "sha256": "4196e88d4493f149b1cf72a2b6833f05aafd190085b12e40336fd4d15ba315a6",
       "bytes": 22205667,
       "as_of": "2026-12-27"
     },
     {
       "path": "data/provenance_build.json",
-      "sha256": "691ab7a99676ae8bdd33964535e2952387dea29e06b089691102ae3e20a32ea1",
+      "sha256": "387a688437d9cbb798df6fe83ae4a239986fee8a44db8177d848b03c2437fa7b",
       "bytes": 64,
       "as_of": "2026-12-27"
     },
